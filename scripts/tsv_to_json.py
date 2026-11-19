@@ -35,6 +35,10 @@ DEFAULT_EPISODES = ROOT / "source_data" / "episodes.tsv"
 DEFAULT_OUT = ROOT / "data" / "titles"
 ORIGINAL_REV = "296d91c"
 TSV_REPO_PATH = "source_data/genetic_movies_and_shows.tsv"
+# Curator rows whose IMDb ID was missing or wrong in the original list and was
+# corrected during cleaning (Pokémon: The First Movie, Buffy "Go Fish", Gav-n,
+# Divergent: Allegiant).
+CORRECTED_CURATOR_IDS = {"tt0190641", "tt0533431", "tt1805236", "tt3410834"}
 
 COLUMNS = [
     "year", "title_es", "title_original", "type", "imdb", "filmaffinity", "description",
@@ -203,7 +207,8 @@ def main() -> int:
         label = f"line {row['line']} ({row['title_original'] or row['title_es']})"
         try:
             imdb_id = imdb_id_of(row)
-            is_curator = imdb_id in orig_ids or normalize_title(row["title_original"]) in orig_titles
+            is_curator = (imdb_id in orig_ids or imdb_id in CORRECTED_CURATOR_IDS
+                          or normalize_title(row["title_original"]) in orig_titles)
             entry = convert_row(row, is_curator, episodes)
         except RowError as exc:
             errors.append(f"{label}: {exc}")
