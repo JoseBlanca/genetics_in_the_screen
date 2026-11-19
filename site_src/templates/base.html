@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Genetics on Screen{% endblock %}</title>
   <meta name="description" content="{% block description %}Films, series and TV episodes about genetics and geneticists, and how they portray them.{% endblock %}">
-  <link rel="stylesheet" href="{{ root }}assets/style.css">
+  <link rel="stylesheet" href="{{ root }}assets/style.css?v={{ asset_version }}">
 </head>
 <body>
+  {% block header %}
   <header class="site-header">
     <a class="brand" href="{{ root }}index.html">Genetics on Screen</a>
   </header>
+  {% endblock %}
   <main>
 {% block content %}{% endblock %}
   </main>

@@ -1,0 +1,21 @@
+<section class="results" aria-labelledby="results-title">
+  <h2 id="results-title" class="visually-hidden">How genetics is portrayed</h2>
+  {% if charts.preview %}<p class="preview-note">Preview: based on {{ charts.n }} pilot titles, not the full list.</p>{% endif %}
+  <div class="pies">
+    {% for c in charts.pies %}
+    <figure class="pie">
+      <figcaption>{{ c.title }}</figcaption>
+      <svg viewBox="-100 -100 200 200" role="img" aria-label="{{ c.title }}: {% for s in c.slices %}{{ s.label }} {{ s.pct }}%{{ ', ' if not loop.last }}{% endfor %}">
+        {% for s in c.slices %}
+        <path class="slice r-{{ s.role }}" d="{{ s.path }}"><title>{{ s.label }}: {{ s.count }} of {{ c.n }} ({{ s.pct }}%)</title></path>
+        {% endfor %}
+      </svg>
+      <ul class="legend">
+        {% for s in c.slices %}
+        <li><span class="swatch r-{{ s.role }}" aria-hidden="true"></span><span class="legend-label">{{ s.label }}</span><span class="legend-value">{{ s.pct }}% <span class="muted">({{ s.count }})</span></span></li>
+        {% endfor %}
+      </ul>
+    </figure>
+    {% endfor %}
+  </div>
+</section>

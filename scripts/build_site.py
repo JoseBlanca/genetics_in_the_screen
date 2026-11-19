@@ -14,7 +14,9 @@ served from a sub-path such as jblanca.net/movies/.
 """
 
 import argparse
+import hashlib
 import json
+import math
 import shutil
 from pathlib import Path
 
@@ -28,9 +30,9 @@ LANG = "en"
 
 TYPE_LABELS = {"film": "Film", "series": "Series", "episode": "Episode"}
 EVAL_FIELDS = [
-    ("geneticist_intent", "Geneticists' intentions"),
-    ("intervention_outcome", "Outcome of the genetic intervention"),
     ("overall_portrayal", "Overall portrayal of genetics"),
+    ("intervention_outcome", "Outcome of the genetic intervention"),
+    ("geneticist_intent", "Geneticists' intentions"),
 ]
 
 
@@ -84,6 +86,65 @@ def view_model(entry: dict) -> dict:
     }
 
 
+# Pie slices in a fixed order, the same in every chart; role -> colour in CSS.
+SLICES = {
+    "geneticist_intent": [("good", "Good", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
+                          ("bad", "Bad", "neg"), ("not_applicable", "No geneticist", "na")],
+    "intervention_outcome": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
+                             ("negative", "Negative", "neg"), ("not_applicable", "No intervention", "na")],
+    "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
+                          ("negative", "Negative", "neg")],
+}
+PIE_ORDER = ["overall_portrayal", "intervention_outcome", "geneticist_intent"]
+PIE_TITLES = {
+    "geneticist_intent": "Geneticists' intentions",
+    "intervention_outcome": "Outcome of the genetic intervention",
+    "overall_portrayal": "Overall portrayal of genetics",
+}
+
+
+def arc_path(start: float, end: float, r: float = 96) -> str:
+    """SVG path of a pie slice between two fractions of the circle (0 = 12 o'clock, clockwise)."""
+    if end - start >= 0.9999:
+        return f"M 0 {-r} A {r} {r} 0 1 1 0 {r} A {r} {r} 0 1 1 0 {-r} Z"
+    pt = lambda f: (r * math.sin(2 * math.pi * f), -r * math.cos(2 * math.pi * f))
+    (x0, y0), (x1, y1) = pt(start), pt(end)
+    large = 1 if end - start > 0.5 else 0
+    return f"M 0 0 L {x0:.2f} {y0:.2f} A {r} {r} 0 {large} 1 {x1:.2f} {y1:.2f} Z"
+
+
+def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
+    """values: field -> list of evaluation values, one per evaluated title."""
+    if not any(values.values()):
+        return None
+    pies = []
+    for field in PIE_ORDER:
+        order = SLICES[field]
+        vals = values.get(field, [])
+        n = len(vals)
+        slices, start = [], 0.0
+        for key, label, role in order:
+            count = vals.count(key)
+            if not count:
+                continue
+            frac = count / n
+            slices.append({"label": label, "role": role, "count": count, "pct": round(100 * frac),
+                           "path": arc_path(start, start + frac)})
+            start += frac
+        pies.append({"title": PIE_TITLES[field], "n": n, "slices": slices})
+    return {"pies": pies, "n": max(len(v) for v in values.values()), "preview": preview}
+
+
+def preview_values(directory: Path) -> dict[str, list[str]]:
+    """Pilot ratings (rater A, overridden by the adjudicator) for previewing the charts."""
+    ratings = json.loads((directory / "rater_A.json").read_text())
+    adj = directory / "adjudication.json"
+    for d in json.loads(adj.read_text()) if adj.exists() else []:
+        if d["field"] in ratings.get(d["imdb_id"], {}):
+            ratings[d["imdb_id"]][d["field"]] = {"value": d["final"]}
+    return {f: [r[f]["value"] for r in ratings.values()] for f in SLICES}
+
+
 def search_record(vm: dict) -> dict:
     return {
         "id": vm["id"],
@@ -98,6 +159,8 @@ def search_record(vm: dict) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, default=ROOT / "_site")
+    parser.add_argument("--preview-eval", type=Path, metavar="DIR",
+                        help="draw the charts from pilot ratings in DIR (labelled as a preview)")
     args = parser.parse_args()
     out: Path = args.out
 
@@ -106,6 +169,12 @@ def main() -> None:
 
     env = Environment(loader=FileSystemLoader(SITE_SRC / "templates"), autoescape=select_autoescape(["html"]),
                       trim_blocks=True, lstrip_blocks=True)
+    # Cache-busting: links to CSS/JS carry a hash of their content.
+    digest = hashlib.sha256()
+    for f in sorted((SITE_SRC / "static").rglob("*")):
+        if f.is_file():
+            digest.update(f.read_bytes())
+    env.globals["asset_version"] = digest.hexdigest()[:10]
 
     if out.exists():
         shutil.rmtree(out)
@@ -126,8 +195,14 @@ def main() -> None:
     decades = sorted({vm["decade"] for vm in vms})
     themes = sorted({th for vm in vms for th in vm["themes"]})
     counts = {k: sum(vm["type"] == k for vm in vms) for k in TYPE_LABELS}
+    if args.preview_eval:
+        charts = build_charts(preview_values(args.preview_eval), preview=True)
+    else:
+        evaluated = [e["evaluation"] for e in entries if isinstance(e.get("evaluation"), dict)]
+        charts = build_charts({f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)]
+                               for f in SLICES}, preview=False)
     html = env.get_template("index.html").render(
-        root="", titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 

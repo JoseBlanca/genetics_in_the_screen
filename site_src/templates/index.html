@@ -1,14 +1,16 @@
 {% extends "base.html" %}
+{% block header %}{% endblock %}
 {% block content %}
 <section class="intro">
   <h1>Genetics on Screen</h1>
   <p>{{ total }} films, series and TV episodes in which genetics or geneticists play a part,
-    from {{ titles[0].year }} to {{ titles[-1].year }}: cloning, eugenics, genetic engineering, heredity,
-    DNA testing and the scientists behind them. Each title has a summary of its story and of the role genetics plays in it.</p>
+    from {{ titles[0].year }} to {{ titles[-1].year }}.</p>
   <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes · {{ n_documentaries }} documentaries</p>
 </section>
 
-{# Results charts go here once the evaluation is in the database. #}
+{% if charts %}
+{% include "charts.html" %}
+{% endif %}
 
 <section class="browse" aria-label="Browse and search">
   <form class="controls" role="search" onsubmit="return false">
@@ -59,5 +61,5 @@
 {% endblock %}
 {% block scripts %}
 <script src="assets/vendor/minisearch-7.1.0.min.js" defer></script>
-<script src="assets/search.js" defer></script>
+<script src="assets/search.js?v={{ asset_version }}" defer></script>
 {% endblock %}
