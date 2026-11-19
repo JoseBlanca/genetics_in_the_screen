@@ -39,12 +39,16 @@ TSV_REPO_PATH = "source_data/genetic_movies_and_shows.tsv"
 # corrected during cleaning (Pokémon: The First Movie, Buffy "Go Fish", Gav-n,
 # Divergent: Allegiant).
 CORRECTED_CURATOR_IDS = {"tt0190641", "tt0533431", "tt1805236", "tt3410834"}
+# The TSV has no documentary column. Three Identical Strangers, Human Nature,
+# Unnatural Selection, I'll Be Gone in the Dark, The Innocence Files,
+# Our Father, Make People Better.
+DOCUMENTARY_IDS = {"tt7664504", "tt9612680", "tt11063952", "tt8259114", "tt11958922", "tt19704638", "tt19298844"}
 
 COLUMNS = [
     "year", "title_es", "title_original", "type", "imdb", "filmaffinity", "description",
     "intent", "causes_harm", "serves_establishment", "clearly_positive", "nazi",
 ]
-TYPE_MAP = {"película": "film", "serie": "series", "documental": "documentary"}
+TYPE_MAP = {"película": "film", "serie": "series"}
 INTENT_MAP = {"dañinas": "harmful", "beneficiosas": "beneficial", "mixtas": "mixed"}
 YES_NO_MAP = {"sí": "yes", "si": "yes", "no": "no"}
 EPISODE_RE = re.compile(r"\b(episodio|episode|temporada \d+|season \d+|S\d+E\d+)\b", re.IGNORECASE)
@@ -168,6 +172,7 @@ def convert_row(row: dict[str, str], is_curator: bool, episodes: dict[str, dict[
     return {
         "imdb_id": imdb_id,
         "type": kind,
+        "documentary": "yes" if imdb_id in DOCUMENTARY_IDS else "no",
         "year": int(row["year"]),
         "title": title,
         "episode": episode,

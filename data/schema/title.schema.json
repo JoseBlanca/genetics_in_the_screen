@@ -5,10 +5,17 @@
   "description": "One film, series or episode that deals with genetics. Stored as data/titles/<imdb_id>.json. No-null policy: a value that may be missing is either a sentinel string ('pending', 'not_classified', 'not_applicable') or an object, never bare text or null.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["imdb_id", "type", "year", "title", "episode", "links", "curator_note", "plot", "genetics_summary", "themes", "classification"],
+  "required": ["imdb_id", "type", "documentary", "year", "title", "episode", "links", "curator_note", "plot", "genetics_summary", "themes", "classification"],
   "properties": {
     "imdb_id": {"$ref": "#/$defs/imdb_id"},
-    "type": {"enum": ["film", "series", "episode", "documentary"]},
+    "type": {
+      "description": "film = a feature or TV film; series = a whole show (or the part of it relevant here, explained in the texts); episode = one episode of a show.",
+      "enum": ["film", "series", "episode"]
+    },
+    "documentary": {
+      "description": "'yes' for documentary films and docuseries; dramatisations of real events are 'no'.",
+      "enum": ["yes", "no"]
+    },
     "year": {"type": "integer", "minimum": 1890, "maximum": 2100},
     "title": {
       "type": "object",
