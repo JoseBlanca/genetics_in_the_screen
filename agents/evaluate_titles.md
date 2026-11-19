@@ -16,6 +16,10 @@ You are an independent evaluator for a database of films and TV shows that deal 
 - **Scientists who appear only in the backstory** count if the story states what they wanted. Otherwise use `not_applicable` for intent.
 - **When several geneticists are involved**, rate the ones who drive the genetics plot. If their intentions differ, the intent is `mixed`.
 
+## Series
+
+Rate a series as a whole, as released so far, not a single season.
+
 ## Fields
 
 Give each field a value and a **rationale** of one or two sentences. The rationale must point to concrete events in the story ("X does Y, which leads to Z"), not to general impressions.
@@ -33,6 +37,7 @@ Give each field a value and a **rationale** of one or two sentences. The rationa
 | `not_applicable` | No geneticist (as defined above) appears or is described. |
 
 - Rate the intent, not the result: good intentions with disastrous results are still `good`.
+- A personal motive that is neither altruistic nor harmful (winning an argument, wanting to marry) is `neutral`. So is an aim stated only in the backstory that the story does not frame as noble or sinister (e.g. "they bred perfect humans").
 - For professionals working inside an unjust system, rate their own intent as the film presents it. Criticism of the system belongs in `overall_portrayal`.
 - In your rationale, say what in the film signals the framing: how it is staged, what other characters say about the geneticist, how the story resolves.
 
@@ -62,12 +67,12 @@ A genetic intervention is anything genetic actually done in the story or its bac
 
 ### `geneticist_affiliation`: who the geneticists work for
 
-List all that apply, with no duplicates:
+List who employs the geneticists who drive the story, with no duplicates. Do not infer: if the employer is never stated, use `unknown`. A lone villain working for himself is `independent`; add `criminal` only for a criminal organisation.
 `academia`, `corporation`, `government`, `military`, `medical` (hospital, clinic, fertility clinic), `religious` (church, religious order), `criminal` (criminal or terrorist organisation, fugitive), `independent` (private or lone researcher), `other` (explain in the rationale), `unknown` (a geneticist exists but their employer is never stated), `not_applicable` (no geneticist; used alone).
 
 ### `themes`: keywords
 
-List every theme that applies substantively, usually between 1 and 5, only from this vocabulary. An **empty list** is allowed when no theme applies.
+List every theme that applies substantively, usually between 1 and 5, only from this vocabulary. **A theme applies only if it drives at least one event of the plot or is an explicit subject of the work**, not if it is merely implied or mentioned in passing. An **empty list** is allowed when no theme applies.
 
 | Keyword | Meaning |
 |---|---|
