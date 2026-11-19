@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Genetics on Screen{% endblock %}</title>
+  <meta name="description" content="{% block description %}Films, series and TV episodes about genetics and geneticists, and how they portray them.{% endblock %}">
+  <link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ root }}index.html">Genetics on Screen</a>
+  </header>
+  <main>
+{% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <p>Plot and genetics texts are written by AI agents from the cited sources and checked against them; they may contain errors.
+      Posters come from Wikipedia and are shown for non-commercial educational purposes.</p>
+    <p>A project by <a href="https://jblanca.net/">Jose Blanca</a>.</p>
+  </footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro">
+  <h1>Genetics on Screen</h1>
+  <p>{{ total }} films, series and TV episodes in which genetics or geneticists play a part,
+    from {{ titles[0].year }} to {{ titles[-1].year }}: cloning, eugenics, genetic engineering, heredity,
+    DNA testing and the scientists behind them. Each title has a summary of its story and of the role genetics plays in it.</p>
+  <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes · {{ n_documentaries }} documentaries</p>
+</section>
+
+{# Results charts go here once the evaluation is in the database. #}
+
+<section class="browse" aria-label="Browse and search">
+  <form class="controls" role="search" onsubmit="return false">
+    <input id="q" type="search" placeholder="Search titles, themes, plots…" aria-label="Search" autocomplete="off">
+    <select id="f-type" aria-label="Type">
+      <option value="">All types</option>
+      <option value="film">Films</option>
+      <option value="series">Series</option>
+      <option value="episode">Episodes</option>
+      <option value="documentary">Documentaries</option>
+    </select>
+    <select id="f-decade" aria-label="Decade">
+      <option value="">All decades</option>
+      {% for d in decades %}<option value="{{ d }}">{{ d }}s</option>{% endfor %}
+    </select>
+    {% if themes %}
+    <select id="f-theme" aria-label="Theme">
+      <option value="">All themes</option>
+      {% for th in themes %}<option value="{{ th }}">{{ th }}</option>{% endfor %}
+    </select>
+    {% endif %}
+    <select id="f-sort" aria-label="Sort">
+      <option value="year">Oldest first</option>
+      <option value="-year">Newest first</option>
+      <option value="title">A–Z</option>
+    </select>
+  </form>
+  <p id="count" class="muted" aria-live="polite">{{ total }} titles</p>
+
+  <ul id="grid" class="grid">
+    {% for e in titles %}
+    <li data-id="{{ e.id }}" data-year="{{ e.year }}" data-decade="{{ e.decade }}" data-type="{{ e.type }}"
+        data-doc="{{ 'yes' if e.documentary else 'no' }}" data-themes="{{ e.themes | join('|') }}" data-title="{{ e.title | lower }}">
+      <a class="card" href="titles/{{ e.id }}.html">
+        {% if e.image %}
+        <img src="images/{{ e.id }}.webp" width="{{ e.image.width }}" height="{{ e.image.height }}" alt="" loading="lazy">
+        {% else %}
+        <div class="placeholder" aria-hidden="true"><span>{{ e.title }}</span></div>
+        {% endif %}
+        <span class="card-title">{{ e.title }}</span>
+        <span class="card-meta">{{ e.year }} · {{ e.type_label }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p id="empty" class="muted" hidden>No titles match.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="assets/vendor/minisearch-7.1.0.min.js" defer></script>
+<script src="assets/search.js" defer></script>
+{% endblock %}

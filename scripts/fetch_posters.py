@@ -62,7 +62,8 @@ WEBP_QUALITY = 80
 # One of Wikimedia's standard thumbnail widths (20, 40, 60, 120, 250, 330, 500,
 # 960, ...). The API returns the original instead when it is narrower.
 THUMB_WIDTH = 500
-CONTACT = os.environ.get("FILM_GENETICS_BOT_CONTACT", "").strip()
+# Contact URL approved by the project owner for Wikimedia's User-Agent policy.
+CONTACT = os.environ.get("FILM_GENETICS_BOT_CONTACT", "https://jblanca.net/movies/").strip()
 USER_AGENT = (
     "FilmAndGeneticsPosterBot/0.3 (educational non-commercial database of films about genetics"
     + (f"; {CONTACT}" if CONTACT else "")
@@ -73,32 +74,44 @@ USER_AGENT = (
 REQUEST_INTERVAL = 2.0 if CONTACT else 6.5
 MAX_RETRIES = 5
 BATCH = 50
+# CirrusSearch rejects queries over 300 characters: ~16 characters per P345 clause.
+SEARCH_BATCH = 15
 NON_WIKIPEDIA = {"commons", "species", "meta", "mediawiki", "wikidata", "sources", "outreach",
                  "incubator", "wikimania", "wikifunctions"}
 LANG_FALLBACK = ["fr", "de", "it", "pt", "ca", "nl", "sv", "pl", "ru", "ja", "ko", "zh"]
 
 _last_request = 0.0
+# Pause before each image download (upload/thumb.wikimedia.org). Unidentified
+# clients get far less there than on the APIs, so it starts slower and grows
+# on every 429.
+MEDIA_HOSTS = {"upload.wikimedia.org", "thumb.wikimedia.org"}
+_media_interval = REQUEST_INTERVAL if CONTACT else 15.0
 
 
-def get(url: str, params: dict | None = None) -> bytes:
+def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES) -> bytes:
     """Polite GET: one at a time, REQUEST_INTERVAL apart, honouring Retry-After."""
     global _last_request
     if params:
         url = f"{url}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
-    for attempt in range(MAX_RETRIES):
-        time.sleep(max(0.0, _last_request + REQUEST_INTERVAL - time.monotonic()))
+    global _media_interval
+    media = urllib.parse.urlparse(url).hostname in MEDIA_HOSTS
+    for attempt in range(retries):
+        interval = max(REQUEST_INTERVAL, _media_interval) if media else REQUEST_INTERVAL
+        time.sleep(max(0.0, _last_request + interval - time.monotonic()))
         _last_request = time.monotonic()
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 return resp.read()
         except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 503) or attempt == MAX_RETRIES - 1:
+            if media and exc.code == 429:  # media servers throttle unidentified clients hard
+                _media_interval = min(120.0, _media_interval * 1.5)
+            if exc.code not in (429, 503) or attempt == retries - 1:
                 raise
             retry_after = exc.headers.get("Retry-After", "")
             wait = int(retry_after) if retry_after.isdigit() else 60 * (attempt + 1)
-            host = urllib.parse.urlparse(url).hostname
-            print(f"    HTTP {exc.code} from {host}; waiting {wait} s (Retry-After)", flush=True)
+            shown = url if params is None else urllib.parse.urlparse(url).hostname
+            print(f"    HTTP {exc.code} from {shown[:160]}; waiting {wait} s (Retry-After)", flush=True)
             time.sleep(wait + 1)
     raise AssertionError("unreachable")
 
@@ -124,12 +137,14 @@ def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
     """
     result: dict[str, dict] = {}
     ids = sorted(imdb_ids)
-    for i in range(0, len(ids), BATCH):
-        chunk = ids[i:i + BATCH]
+    for i in range(0, len(ids), SEARCH_BATCH):
+        chunk = ids[i:i + SEARCH_BATCH]
         search = api("wikidata", {
             "action": "query", "list": "search", "srlimit": "max", "srprop": "",
             "srnamespace": "0", "srsearch": "haswbstatement:" + "|".join(f"P345={x}" for x in chunk),
         })
+        if "query" not in search:
+            raise RuntimeError(f"Wikidata search failed: {json.dumps(search)[:300]}")
         qids = [hit["title"] for hit in search["query"]["search"]]
         for j in range(0, len(qids), BATCH):
             data = api("wikidata", {"action": "wbgetentities", "props": "sitelinks|claims",
@@ -209,6 +224,26 @@ def find_images(wd: dict[str, dict]) -> dict[str, tuple[str, str]]:
     return result
 
 
+def download(url: str, retries: int = MAX_RETRIES) -> bytes:
+    """Fetch an image. upload.wikimedia.org throttles a client per file: a URL
+    that answered 429 stays blocked while it is retried, though other files
+    still load. A thumbnail that keeps answering 429 may also be one the
+    thumbnailer fails to render, so for thumbnails the original file (which
+    needs no rendering) is tried instead."""
+    try:
+        return get(url, retries=retries)
+    except urllib.error.HTTPError as exc:
+        parts = urllib.parse.urlsplit(url)
+        segs = parts.path.split("/")
+        if exc.code != 429 or "thumb" not in segs or retries == 1:
+            raise
+        i = segs.index("thumb")
+        original = urllib.parse.urlunsplit((parts.scheme, "upload.wikimedia.org",
+                                            "/".join(segs[:i] + segs[i + 1:-1]), "", ""))
+        print(f"    thumbnail throttled; fetching the original {original}", flush=True)
+        return get(original, retries=retries)
+
+
 def save_webp(raw: bytes, dest: Path) -> tuple[int, int]:
     img = Image.open(io.BytesIO(raw))
     img = img.convert("RGBA" if img.mode in ("RGBA", "LA", "P") else "RGB")
@@ -243,30 +278,46 @@ def main(argv: list[str]) -> int:
     print(f"{len(sources)} images located; downloading.", flush=True)
     downloaded: dict[str, bytes] = {}  # poster_id -> raw image
     found, missing = 0, []
-    for imdb_id, (path, data) in entries.items():
-        pid = poster_id(data)
-        if pid not in sources:
-            langs = sorted(wd.get(pid, {}).get("articles", {})) or "none"
-            missing.append(f"{imdb_id} {data['title']['original']} (no image; articles: {langs})")
-            continue
-        url, source_page = sources[pid]
-        try:
-            if pid not in downloaded:
-                downloaded[pid] = get(url)
-            width, height = save_webp(downloaded[pid], IMAGES_DIR / f"{imdb_id}.webp")
-        except (urllib.error.URLError, OSError, ValueError) as exc:
-            missing.append(f"{imdb_id} {data['title']['original']} (error: {exc})")
-            continue
-        image = {"file": f"images/{imdb_id}.webp", "width": width, "height": height,
-                 "source_page": source_page, "reviewed": "no"}
-        try:
-            # Locked, fresh read-modify-write of only this field: safe alongside other agents.
-            update_entry(imdb_id, {"image": image})
-        except UpdateError as exc:
-            missing.append(f"{imdb_id} {data['title']['original']} (not saved: {exc})")
-            continue
-        found += 1
-        print(f"ok  {imdb_id} {data['title']['original']}  {width}x{height}  {source_page}", flush=True)
+    todo = list(entries.items())
+    # First pass: one try per image; files answering 429 are put aside (retrying
+    # them at once only prolongs their block) and fetched in a second pass that
+    # honours Retry-After.
+    for retries in (1, MAX_RETRIES):
+        deferred = []
+        for imdb_id, (path, data) in todo:
+            pid = poster_id(data)
+            if pid not in sources:
+                langs = sorted(wd.get(pid, {}).get("articles", {})) or "none"
+                missing.append(f"{imdb_id} {data['title']['original']} (no image; articles: {langs})")
+                continue
+            url, source_page = sources[pid]
+            try:
+                if pid not in downloaded:
+                    downloaded[pid] = download(url, retries)
+                width, height = save_webp(downloaded[pid], IMAGES_DIR / f"{imdb_id}.webp")
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429 and retries == 1:
+                    print(f"    deferred {imdb_id} (HTTP 429)", flush=True)
+                    deferred.append((imdb_id, (path, data)))
+                else:
+                    missing.append(f"{imdb_id} {data['title']['original']} (error: {exc})")
+                continue
+            except (urllib.error.URLError, OSError, ValueError) as exc:
+                missing.append(f"{imdb_id} {data['title']['original']} (error: {exc})")
+                continue
+            image = {"file": f"images/{imdb_id}.webp", "width": width, "height": height,
+                     "source_page": source_page, "reviewed": "no"}
+            try:
+                # Locked, fresh read-modify-write of only this field: safe alongside other agents.
+                update_entry(imdb_id, {"image": image})
+            except UpdateError as exc:
+                missing.append(f"{imdb_id} {data['title']['original']} (not saved: {exc})")
+                continue
+            found += 1
+            print(f"ok  {imdb_id} {data['title']['original']}  {width}x{height}  {source_page}", flush=True)
+        todo = deferred
+        if deferred:
+            print(f"Second pass for {len(deferred)} deferred images.", flush=True)
 
     print(f"\n{found}/{len(entries)} posters saved; {len(missing)} not found:")
     for m in missing:

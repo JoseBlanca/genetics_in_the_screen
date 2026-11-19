@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}{{ e.title }} ({{ e.year }}) · Genetics on Screen{% endblock %}
+{% block description %}{{ (e.genetics or e.plot or e.title)[:155] }}{% endblock %}
+{% block content %}
+<article class="entry">
+  <div class="entry-head">
+    {% if e.image %}
+    <img class="entry-poster" src="{{ root }}images/{{ e.id }}.webp" width="{{ e.image.width }}" height="{{ e.image.height }}" alt="Poster of {{ e.title }}">
+    {% else %}
+    <div class="entry-poster placeholder" aria-hidden="true"><span>{{ e.title }}</span></div>
+    {% endif %}
+    <div class="entry-meta">
+      <h1>{{ e.title }}</h1>
+      {% if e.original %}<p class="alt-title">{{ e.original }}</p>{% endif %}
+      {% if e.title_es %}<p class="alt-title" lang="es">Spain: {{ e.title_es }}</p>{% endif %}
+      <p class="facts">
+        <span>{{ e.year }}</span>
+        <span>{{ e.type_label }}{% if e.documentary %} · documentary{% endif %}</span>
+      </p>
+      {% if e.episode %}<p class="facts">{{ e.episode }}</p>{% endif %}
+      {% if e.themes %}
+      <ul class="chips">{% for th in e.themes %}<li>{{ th }}</li>{% endfor %}</ul>
+      {% endif %}
+      <p class="links">
+        <a href="{{ e.imdb }}" rel="noopener">IMDb</a>
+        {% if e.filmaffinity %}<a href="{{ e.filmaffinity }}" rel="noopener">FilmAffinity</a>{% endif %}
+      </p>
+    </div>
+  </div>
+
+  {% if e.genetics %}
+  <section>
+    <h2>The genetics</h2>
+    <p>{{ e.genetics }}</p>
+  </section>
+  {% endif %}
+
+  {% if e.evaluation %}
+  <section>
+    <h2>How genetics is portrayed</h2>
+    <dl class="evaluation">
+      {% for v in e.evaluation %}
+      <div class="eval-row">
+        <dt>{{ v.label }}</dt>
+        <dd><span class="badge v-{{ v.key }}">{{ v.value }}</span> {{ v.rationale }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if e.plot %}
+  <section>
+    <h2>The story</h2>
+    <p>{{ e.plot }}</p>
+  </section>
+  {% endif %}
+
+  {% if not e.plot and not e.genetics %}
+  <p class="muted">No description yet: we could not find reliable sources for this title.</p>
+  {% endif %}
+
+  {% if e.sources %}
+  <details class="sources">
+    <summary>Sources</summary>
+    <ul>{% for s in e.sources %}<li><a href="{{ s }}" rel="noopener">{{ s }}</a></li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+
+  <nav class="prev-next" aria-label="Chronological navigation">
+    {% if prev %}<a href="{{ prev.id }}.html">← {{ prev.title }} ({{ prev.year }})</a>{% else %}<span></span>{% endif %}
+    <a href="{{ root }}index.html">All titles</a>
+    {% if next %}<a href="{{ next.id }}.html">{{ next.title }} ({{ next.year }}) →</a>{% else %}<span></span>{% endif %}
+  </nav>
+</article>
+{% endblock %}

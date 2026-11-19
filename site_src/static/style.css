@@ -1,0 +1,137 @@
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #1d1f23;
+  --muted: #5d636e;
+  --border: #e3e1db;
+  --accent: #2f6f6a;
+  --accent-soft: #e2efed;
+  --placeholder: #e9e6df;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.05);
+  --v-positive: #2f7d4f; --v-good: #2f7d4f;
+  --v-negative: #b3412f; --v-bad: #b3412f;
+  --v-mixed: #a8701b;
+  --v-neutral: #5d636e; --v-not_applicable: #8a8f98;
+  --radius: 10px;
+  --maxw: 72rem;
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-text: Charter, "Iowan Old Style", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a;
+    --surface: #1d2024;
+    --text: #e6e4df;
+    --muted: #9aa0a8;
+    --border: #2f3338;
+    --accent: #7cc4bc;
+    --accent-soft: #23393a;
+    --placeholder: #272a2f;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+    --v-positive: #6cc08f; --v-good: #6cc08f;
+    --v-negative: #e8806e; --v-bad: #e8806e;
+    --v-mixed: #e0b061;
+    --v-neutral: #a3a9b1; --v-not_applicable: #7d828a;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+}
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; padding: 0 1rem; }
+
+.site-header { padding-top: 1rem; padding-bottom: 0.5rem; }
+.brand { font-weight: 700; text-decoration: none; color: var(--text); letter-spacing: 0.01em; }
+.site-footer { margin-top: 4rem; padding-bottom: 2rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+.muted { color: var(--muted); }
+
+/* ---------- index ---------- */
+.intro { max-width: 46rem; margin: 2rem 0 1.5rem; }
+.intro h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 0.75rem; }
+.intro p { font-family: var(--font-text); font-size: 1.1rem; margin: 0 0 0.5rem; }
+.intro p.muted { font-family: var(--font); font-size: 0.95rem; }
+
+.controls {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  position: sticky; top: 0; z-index: 2;
+  background: var(--bg); padding: 0.75rem 0;
+}
+.controls input, .controls select {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.65rem; min-height: 2.5rem;
+}
+.controls input { flex: 1 1 16rem; }
+.controls select { flex: 0 1 auto; }
+.controls input:focus, .controls select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.grid {
+  list-style: none; margin: 0.5rem 0 0; padding: 0;
+  display: grid; gap: 1.25rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+}
+.grid li[hidden] { display: none; }
+.card { display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
+.card img, .card .placeholder {
+  width: 100%; aspect-ratio: 2 / 3; object-fit: cover;
+  border-radius: var(--radius); box-shadow: var(--shadow); background: var(--placeholder);
+}
+.card:hover img, .card:hover .placeholder, .card:focus-visible img { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card-title { font-weight: 600; font-size: 0.92rem; line-height: 1.3; margin-top: 0.5rem; }
+.card-meta { color: var(--muted); font-size: 0.8rem; }
+
+.placeholder {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 0.75rem; color: var(--muted); font-family: var(--font-text); font-size: 0.95rem;
+}
+
+/* ---------- entry ---------- */
+.entry { max-width: 46rem; margin: 1.5rem auto 0; }
+.entry-head { display: grid; grid-template-columns: minmax(0, 12rem) 1fr; gap: 1.5rem; align-items: start; }
+.entry-poster { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+.entry-poster.placeholder { aspect-ratio: 2 / 3; background: var(--placeholder); }
+.entry h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.15; margin: 0 0 0.35rem; }
+.alt-title { margin: 0; color: var(--muted); font-style: italic; }
+.facts { margin: 0.5rem 0 0; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.links { display: flex; gap: 1rem; margin: 0.9rem 0 0; }
+.chips { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chips li { background: var(--accent-soft); color: var(--text); border-radius: 999px; padding: 0.1rem 0.6rem; font-size: 0.8rem; }
+
+.entry section { margin-top: 2rem; }
+.entry h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 0.5rem; }
+.entry section p { font-family: var(--font-text); font-size: 1.12rem; line-height: 1.65; margin: 0; }
+
+.evaluation { margin: 0; }
+.eval-row { padding: 0.6rem 0; border-top: 1px solid var(--border); }
+.eval-row dt { font-weight: 600; font-size: 0.9rem; }
+.eval-row dd { margin: 0.2rem 0 0; font-family: var(--font-text); }
+.badge { font-family: var(--font); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+  padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid currentColor; margin-right: 0.35rem; }
+.v-positive, .v-good { color: var(--v-positive); }
+.v-negative, .v-bad { color: var(--v-negative); }
+.v-mixed { color: var(--v-mixed); }
+.v-neutral { color: var(--v-neutral); }
+.v-not_applicable { color: var(--v-not_applicable); }
+
+.sources { margin-top: 2rem; color: var(--muted); font-size: 0.85rem; }
+.sources summary { cursor: pointer; }
+.sources ul { padding-left: 1.2rem; overflow-wrap: anywhere; }
+
+.prev-next { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1rem;
+  border-top: 1px solid var(--border); font-size: 0.9rem; }
+.prev-next a:first-child { text-align: left; }
+.prev-next a:last-child { text-align: right; }
+
+@media (max-width: 34rem) {
+  .entry-head { grid-template-columns: 7.5rem 1fr; gap: 1rem; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); }
+  .prev-next { flex-direction: column; text-align: center; }
+  .prev-next a:first-child, .prev-next a:last-child { text-align: center; }
+}
