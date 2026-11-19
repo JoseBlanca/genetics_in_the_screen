@@ -62,6 +62,34 @@ its value.
 
 """
 
+# Rules the local models most often broke in the pilot, restated as a checklist.
+# Examples are invented, not titles from the test set.
+CHECKLIST = """
+
+## Checklist: apply these before answering
+
+1. **Who is a geneticist?** Anyone with a scientific role who does something genetic, whatever the
+   job title: a psychologist raising an animal to test heredity against environment, a psychiatrist
+   running a twin study, a doctor doing genetic tests, a backstory scientist who bred people. A character
+   whose job is genetics or biotech also counts even if the job plays no part in the plot (then intent
+   is `neutral`). Use `not_applicable` for intent ONLY when no such person exists at all.
+2. **`mixed` is rare.** For intent, use `mixed` only if the film itself presents the geneticist as
+   divided, or two main geneticists want opposite things. Good aims with a disastrous result are
+   `good`. Routine professionals inside an unjust system are `neutral`. A likeable entrepreneur who
+   ignores warnings is `mixed`; a profit-seeker the film does not excuse is `bad`.
+   For outcome and portrayal, use `mixed` only when good and bad are of comparable weight; a
+   catastrophe followed by a late fix is still `negative`.
+3. **What is a genetic intervention?** Something genetic actually done: engineering, cloning,
+   breeding or selection, genetic tests or sequencing, gene therapy, DNA identification, or an
+   experiment on heredity. Diets, ordinary drugs, surgery or care for a patient with a genetic
+   disease are NOT genetic interventions: if nothing else genetic is done, outcome is
+   `not_applicable`. Example: parents who find a dietary treatment for their son's inherited disease →
+   outcome `not_applicable`, and intent `not_applicable` unless a scientist does genetic work.
+4. **Portrayal** is about genetic science and its practitioners. When genetics is incidental or only
+   the backdrop for a story about something else, portrayal is `neutral`, not `mixed`.
+5. **Themes:** only themes that drive a plot event or are an explicit subject; usually 1 to 3.
+"""
+
 
 def call(url: str, model: str, system: str, user: str) -> dict:
     body = {
@@ -88,7 +116,7 @@ def main() -> int:
     parser.add_argument("--url", default="http://localhost:1234/v1")
     args = parser.parse_args()
 
-    system = SYSTEM_PREFIX + RUBRIC.read_text(encoding="utf-8")
+    system = SYSTEM_PREFIX + RUBRIC.read_text(encoding="utf-8") + CHECKLIST
     titles = json.loads(args.input.read_text(encoding="utf-8"))
     out = json.loads(args.output.read_text()) if args.output.exists() else {}
     for i, (imdb_id, t) in enumerate(titles.items(), 1):
