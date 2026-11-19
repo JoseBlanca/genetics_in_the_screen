@@ -25,8 +25,8 @@ Before starting, read `data/README.md` (rules) and `data/schema/title.schema.jso
 - **Do not change anything else.** That includes `curator_note`, `classification`, `themes`, `links`, `year`, `type`, `documentary`, `episode` and every Spanish text. Never touch values with `origin: "curator"`.
 - **Do not guess.** If you cannot find reliable information for a field, leave it `"pending"` and say so in your report. This matters most for obscure titles. A plausible-sounding invented plot is the worst possible outcome.
 - **Report conflicts, don't edit them.** If your sources contradict the curator note, the year or another field, report it.
-- **How to edit:** edit the JSON with a Python script run with `uv run` from the repo root. Load the file, change only the fields above, and write it back with `json.dumps(data, ensure_ascii=False, indent=2) + "\n"`. Keep scratch scripts in your scratchpad, not in the repo.
-- **Validate** after editing: `uv run scripts/validate.py data/titles/<id>.json ...`. Every file must be valid.
+- **How to edit:** never write files in `data/titles/` directly; other agents are editing the same files in parallel. Write your changes as a patch file in your scratchpad, mapping each IMDb ID to `{dotted.field.path: new value}` (for example `"plot.en"`, `"genetics_summary.en"`, `"title.en"`). Apply it with `uv run scripts/update_entry.py PATCH.json` from the repo root, after a `--dry-run` first if you like. The script locks each entry, re-reads it, changes only the given fields, refuses to overwrite curator or reviewed content, validates, and writes safely. If it reports FAILED for an entry, fix your patch; never work around it. Run `uv run scripts/update_entry.py --help` for the format.
+- **Validate** at the end: `uv run scripts/validate.py data/titles/<id>.json ...`. Every file must be valid.
 - **Stay in scope:** only edit the files you were assigned. Do not commit.
 
 ## Report

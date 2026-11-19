@@ -16,12 +16,22 @@ SCHEMA_PATH = ROOT / "data" / "schema" / "title.schema.json"
 TITLES_DIR = ROOT / "data" / "titles"
 
 
+def make_validator() -> Draft202012Validator:
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    Draft202012Validator.check_schema(schema)
+    return Draft202012Validator(schema)
+
+
 def check_file(path: Path, validator: Draft202012Validator) -> list[str]:
     try:
         entry = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
         return [f"invalid JSON: {exc}"]
+    return check_entry(entry, path, validator)
 
+
+def check_entry(entry, path: Path, validator: Draft202012Validator) -> list[str]:
+    """Errors for an entry that is (or will be) stored at `path`."""
     errors = [
         f"{'/'.join(map(str, err.absolute_path)) or '<root>'}: {err.message}"
         for err in sorted(validator.iter_errors(entry), key=lambda e: list(map(str, e.absolute_path)))
@@ -35,13 +45,17 @@ def check_file(path: Path, validator: Draft202012Validator) -> list[str]:
         imdb_url = entry.get("links", {}).get("imdb")
         if imdb_id and imdb_url and imdb_url != f"https://www.imdb.com/title/{imdb_id}/":
             errors.append(f"links/imdb {imdb_url!r} does not match imdb_id {imdb_id!r}")
+        image = entry.get("image")
+        if isinstance(image, dict) and isinstance(image.get("file"), str):
+            if image["file"] != f"images/{imdb_id}.webp":
+                errors.append(f"image/file {image['file']!r} does not match imdb_id {imdb_id!r}")
+            elif not (ROOT / "data" / image["file"]).is_file():
+                errors.append(f"image/file {image['file']!r} does not exist")
     return errors
 
 
 def main(argv: list[str]) -> int:
-    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-    Draft202012Validator.check_schema(schema)
-    validator = Draft202012Validator(schema)
+    validator = make_validator()
 
     paths = [Path(p) for p in argv] if argv else sorted(TITLES_DIR.glob("*.json"))
     n_bad = 0

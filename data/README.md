@@ -9,6 +9,8 @@ The contract is [`schema/title.schema.json`](schema/title.schema.json). Validate
 
 ## Rules
 
+- **All edits go through [`scripts/update_entry.py`](../scripts/update_entry.py)** (command line with a patch file, or `update_entry()` from Python). It locks the entry, re-reads it, changes only the named fields, protects curator and reviewed values, validates, and writes atomically, so several agents can work in parallel. Never write the JSON files directly.
+
 - **Key**: the IMDb ID. For a single episode, use the episode's own ID, not the series ID.
 - **No nulls.** A value that may be missing is a sentinel string or an object, never `null` or bare text:
   - `"pending"`: not written or looked up yet.
