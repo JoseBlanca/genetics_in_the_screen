@@ -89,7 +89,7 @@ def view_model(entry: dict) -> dict:
 # Pie slices in a fixed order, the same in every chart; role -> colour in CSS.
 SLICES = {
     "geneticist_intent": [("good", "Good", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
-                          ("bad", "Bad", "neg"), ("not_applicable", "No geneticist", "na")],
+                          ("bad", "Bad", "neg")],  # titles without a geneticist are left out
     "intervention_outcome": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                              ("negative", "Negative", "neg"), ("not_applicable", "No intervention", "na")],
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
@@ -120,7 +120,8 @@ def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
     pies = []
     for field in PIE_ORDER:
         order = SLICES[field]
-        vals = values.get(field, [])
+        keys = {key for key, _, _ in order}
+        vals = [v for v in values.get(field, []) if v in keys]  # values without a slice are left out
         n = len(vals)
         slices, start = [], 0.0
         for key, label, role in order:
