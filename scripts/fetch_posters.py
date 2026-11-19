@@ -139,10 +139,16 @@ def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
     ids = sorted(imdb_ids)
     for i in range(0, len(ids), SEARCH_BATCH):
         chunk = ids[i:i + SEARCH_BATCH]
-        search = api("wikidata", {
-            "action": "query", "list": "search", "srlimit": "max", "srprop": "",
-            "srnamespace": "0", "srsearch": "haswbstatement:" + "|".join(f"P345={x}" for x in chunk),
-        })
+        for attempt in range(8):
+            search = api("wikidata", {
+                "action": "query", "list": "search", "srlimit": "max", "srprop": "",
+                "srnamespace": "0", "srsearch": "haswbstatement:" + "|".join(f"P345={x}" for x in chunk),
+            })
+            busy = search.get("error", {}).get("code") in ("cirrussearch-too-busy-error", "maxlag")
+            if not busy:
+                break
+            print(f"    Wikidata search busy; retrying in {20 * (attempt + 1)} s", flush=True)
+            time.sleep(20 * (attempt + 1))
         if "query" not in search:
             raise RuntimeError(f"Wikidata search failed: {json.dumps(search)[:300]}")
         qids = [hit["title"] for hit in search["query"]["search"]]
