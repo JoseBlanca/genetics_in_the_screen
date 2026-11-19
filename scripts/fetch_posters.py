@@ -22,15 +22,27 @@ actor photo, a still), so results must be checked visually.
 Posters are copyrighted and are used under the educational, non-commercial
 exception; source_page records the file description page of each one.
 
-Wikimedia etiquette (https://wikitech.wikimedia.org/wiki/Robot_policy and
-https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy):
-a descriptive bot User-Agent, one request at a time, a pause between requests,
-only standard thumbnail sizes (via the imageinfo API, never a hand-built
-thumbnail URL) or originals, and Retry-After is honoured on 429/503.
+Wikimedia etiquette
+-------------------
+https://wikitech.wikimedia.org/wiki/Robot_policy,
+https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy and
+https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits:
+
+- A descriptive bot User-Agent. The policy asks for contact information (an
+  email or a URL); without it the client is in the "unidentified" tier, about
+  10 requests per minute, and upload.wikimedia.org answers 429 to anything
+  faster. Set FILM_GENETICS_BOT_CONTACT to a URL or email of the project to be
+  a compliant client, which allows a much shorter pause between requests.
+- One request at a time, a pause before every request (API and media alike),
+  and Retry-After is honoured on 429/503.
+- API queries are batched (50 titles per request) to keep the request count low.
+- Only API-provided thumbnails at a standard width (500 px) or originals are
+  downloaded, never a hand-built thumbnail URL.
 """
 
 import io
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -40,6 +52,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from update_entry import UpdateError, update_entry
+
 ROOT = Path(__file__).resolve().parent.parent
 TITLES_DIR = ROOT / "data" / "titles"
 IMAGES_DIR = ROOT / "data" / "images"
@@ -48,42 +62,53 @@ WEBP_QUALITY = 80
 # One of Wikimedia's standard thumbnail widths (20, 40, 60, 120, 250, 330, 500,
 # 960, ...). The API returns the original instead when it is narrower.
 THUMB_WIDTH = 500
+CONTACT = os.environ.get("FILM_GENETICS_BOT_CONTACT", "").strip()
 USER_AGENT = (
-    "FilmAndGeneticsPosterBot/0.2 (educational non-commercial database of films about "
-    f"genetics; fetches one poster per title) Python-urllib/{sys.version_info[0]}.{sys.version_info[1]}"
+    "FilmAndGeneticsPosterBot/0.3 (educational non-commercial database of films about genetics"
+    + (f"; {CONTACT}" if CONTACT else "")
+    + f") Python-urllib/{sys.version_info[0]}.{sys.version_info[1]}"
 )
-API_DELAY = 1.0       # seconds between API requests (policy: < 5/s, 1 concurrent)
-DOWNLOAD_DELAY = 2.0  # seconds between media downloads
+# Seconds between consecutive requests of any kind: 6.5 s keeps an unidentified
+# client under 10 requests/minute; a compliant one (with contact) may go faster.
+REQUEST_INTERVAL = 2.0 if CONTACT else 6.5
 MAX_RETRIES = 5
+BATCH = 50
 NON_WIKIPEDIA = {"commons", "species", "meta", "mediawiki", "wikidata", "sources", "outreach",
                  "incubator", "wikimania", "wikifunctions"}
 LANG_FALLBACK = ["fr", "de", "it", "pt", "ca", "nl", "sv", "pl", "ru", "ja", "ko", "zh"]
 
+_last_request = 0.0
 
-def get(url: str, params: dict | None = None, delay: float = API_DELAY) -> bytes:
-    """GET with a polite pause afterwards; honours Retry-After on 429/503."""
+
+def get(url: str, params: dict | None = None) -> bytes:
+    """Polite GET: one at a time, REQUEST_INTERVAL apart, honouring Retry-After."""
+    global _last_request
     if params:
         url = f"{url}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
     for attempt in range(MAX_RETRIES):
+        time.sleep(max(0.0, _last_request + REQUEST_INTERVAL - time.monotonic()))
+        _last_request = time.monotonic()
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                body = resp.read()
-            time.sleep(delay)
-            return body
+                return resp.read()
         except urllib.error.HTTPError as exc:
             if exc.code not in (429, 503) or attempt == MAX_RETRIES - 1:
                 raise
             retry_after = exc.headers.get("Retry-After", "")
-            wait = int(retry_after) if retry_after.isdigit() else 30 * (attempt + 1)
-            print(f"    HTTP {exc.code}; waiting {wait} s as asked (Retry-After)", flush=True)
+            wait = int(retry_after) if retry_after.isdigit() else 60 * (attempt + 1)
+            host = urllib.parse.urlparse(url).hostname
+            print(f"    HTTP {exc.code} from {host}; waiting {wait} s (Retry-After)", flush=True)
             time.sleep(wait + 1)
     raise AssertionError("unreachable")
 
 
-def api(lang: str, params: dict) -> dict:
-    base = "https://commons.wikimedia.org" if lang == "commons" else f"https://{lang}.wikipedia.org"
-    return json.loads(get(f"{base}/w/api.php", {"format": "json", "formatversion": "2", **params}))
+def api(site: str, params: dict) -> dict:
+    """Action API call; site is a Wikipedia language code, "commons" or "wikidata"."""
+    host = {"commons": "commons.wikimedia.org", "wikidata": "www.wikidata.org"}.get(
+        site, f"{site}.wikipedia.org")
+    return json.loads(get(f"https://{host}/w/api.php",
+                          {"format": "json", "formatversion": "2", **params}))
 
 
 def claim_values(entity: dict, prop: str) -> list[str]:
@@ -94,24 +119,21 @@ def claim_values(entity: dict, prop: str) -> list[str]:
 def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
     """IMDb ID -> {"articles": {lang: title}, "posters": [Commons file names]}.
 
-    Uses the Wikidata Action API (search by haswbstatement, then wbgetentities),
-    50 IDs per request, instead of the query service, which throttles hard.
+    Uses the Wikidata Action API (search by haswbstatement, then wbgetentities)
+    rather than the query service, which throttles bursts very hard.
     """
     result: dict[str, dict] = {}
     ids = sorted(imdb_ids)
-    for i in range(0, len(ids), 50):
-        chunk = ids[i:i + 50]
-        search = json.loads(get("https://www.wikidata.org/w/api.php", {
-            "action": "query", "format": "json", "formatversion": "2", "list": "search",
-            "srlimit": "max", "srprop": "", "srnamespace": "0",
-            "srsearch": "haswbstatement:" + "|".join(f"P345={x}" for x in chunk),
-        }))
+    for i in range(0, len(ids), BATCH):
+        chunk = ids[i:i + BATCH]
+        search = api("wikidata", {
+            "action": "query", "list": "search", "srlimit": "max", "srprop": "",
+            "srnamespace": "0", "srsearch": "haswbstatement:" + "|".join(f"P345={x}" for x in chunk),
+        })
         qids = [hit["title"] for hit in search["query"]["search"]]
-        for j in range(0, len(qids), 50):
-            data = json.loads(get("https://www.wikidata.org/w/api.php", {
-                "action": "wbgetentities", "format": "json", "props": "sitelinks|claims",
-                "ids": "|".join(qids[j:j + 50]),
-            }))
+        for j in range(0, len(qids), BATCH):
+            data = api("wikidata", {"action": "wbgetentities", "props": "sitelinks|claims",
+                                    "ids": "|".join(qids[j:j + BATCH])})
             for entity in data["entities"].values():
                 articles = {key[:-4].replace("_", "-"): link["title"]
                             for key, link in entity.get("sitelinks", {}).items()
@@ -125,53 +147,66 @@ def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
     return result
 
 
-def page_image(lang: str, title: str) -> str | None:
-    """File name of the article's main image (pageimages, any licence), or None."""
-    data = api(lang, {"action": "query", "redirects": "1", "prop": "pageimages",
-                      "piprop": "name", "pilicense": "any", "titles": title})
-    pages = data.get("query", {}).get("pages", [])
-    return pages[0].get("pageimage") if pages else None
+def file_page(site: str, thumb_url: str, file_name: str) -> str:
+    """Description page of a file: on Commons if it is hosted there, else on the wiki."""
+    host = ("commons.wikimedia.org" if "/wikipedia/commons/" in thumb_url
+            else f"{site}.wikipedia.org")
+    return f"https://{host}/wiki/File:{urllib.parse.quote(file_name.replace(' ', '_'))}"
 
 
-def image_info(lang: str, file_name: str) -> tuple[str, str] | None:
-    """(download URL at a standard size or original, file description page)."""
-    data = api(lang, {"action": "query", "prop": "imageinfo", "titles": f"File:{file_name}",
-                      "iiprop": "url|size|mime", "iiurlwidth": str(THUMB_WIDTH)})
-    pages = data.get("query", {}).get("pages", [])
-    if not pages or not pages[0].get("imageinfo"):
-        return None
-    info = pages[0]["imageinfo"][0]
-    if not info.get("mime", "").startswith("image/"):
-        return None
-    url = info.get("thumburl") or info["url"]
-    return url, info["descriptionurl"]
+def page_images(site: str, titles: list[str]) -> dict[str, tuple[str, str]]:
+    """Article (or Commons "File:" page) title -> (thumbnail URL, file page), batched."""
+    found: dict[str, tuple[str, str]] = {}
+    for i in range(0, len(titles), BATCH):
+        chunk = titles[i:i + BATCH]
+        data = api(site, {"action": "query", "redirects": "1", "prop": "pageimages",
+                          "piprop": "thumbnail|name", "pithumbsize": str(THUMB_WIDTH),
+                          "pilicense": "any", "titles": "|".join(chunk)})
+        query = data.get("query", {})
+        final = {t: t for t in chunk}
+        for key in ("normalized", "redirects"):
+            for m in query.get(key, []):
+                for t, cur in final.items():
+                    if cur == m["from"]:
+                        final[t] = m["to"]
+        by_title = {p["title"]: p for p in query.get("pages", [])}
+        for t in chunk:
+            page = by_title.get(final[t], {})
+            if "thumbnail" in page and "pageimage" in page:
+                src = page["thumbnail"]["source"]
+                found[t] = (src, file_page(site, src, page["pageimage"]))
+    return found
 
 
-def candidates(wd: dict) -> list[tuple[str, str]]:
-    """(wiki, article title or Commons file) in the order they are tried."""
-    articles = wd.get("articles", {})
-    out = [(lang, articles[lang]) for lang in ("en", "es") if lang in articles]
-    out += [("commons-file", name) for name in wd.get("posters", [])]
-    others = [lang for lang in LANG_FALLBACK if lang in articles]
-    others += sorted(lang for lang in articles if lang not in others and lang not in ("en", "es"))
-    out += [(lang, articles[lang]) for lang in others]
-    return out
+def find_images(wd: dict[str, dict]) -> dict[str, tuple[str, str]]:
+    """poster IMDb ID -> (download URL, file page), trying the sources in order."""
+    result: dict[str, tuple[str, str]] = {}
 
-
-def find_image(wd: dict) -> tuple[str, str] | None:
-    for wiki, name in candidates(wd):
+    def stage(site: str, wanted: dict[str, str]) -> None:
+        if not wanted:
+            return
         try:
-            if wiki == "commons-file":
-                info = image_info("commons", name)
-            else:
-                file_name = page_image(wiki, name)
-                info = image_info(wiki, file_name) if file_name else None
+            images = page_images(site, sorted(set(wanted.values())))
         except urllib.error.URLError as exc:  # e.g. a wiki code without its own domain
-            print(f"    skipped {wiki}:{name}: {exc}", flush=True)
-            continue
-        if info:
-            return info
-    return None
+            print(f"    skipped {site}: {exc}", flush=True)
+            return
+        for pid, title in wanted.items():
+            if title in images:
+                result[pid] = images[title]
+
+    def articles_in(lang: str) -> dict[str, str]:
+        return {pid: e["articles"][lang] for pid, e in wd.items()
+                if pid not in result and lang in e["articles"]}
+
+    stage("en", articles_in("en"))
+    stage("es", articles_in("es"))
+    # Commons files: the File: page's own image is the file itself.
+    stage("commons", {pid: f"File:{e['posters'][0]}" for pid, e in wd.items()
+                      if pid not in result and e["posters"]})
+    others = {lang for e in wd.values() for lang in e["articles"]} - {"en", "es"}
+    for lang in [x for x in LANG_FALLBACK if x in others] + sorted(others - set(LANG_FALLBACK)):
+        stage(lang, articles_in(lang))
+    return result
 
 
 def save_webp(raw: bytes, dest: Path) -> tuple[int, int]:
@@ -200,28 +235,36 @@ def main(argv: list[str]) -> int:
     def poster_id(data: dict) -> str:
         return data["episode"]["series_imdb_id"] if data["type"] == "episode" else data["imdb_id"]
 
+    if not CONTACT:
+        print("No FILM_GENETICS_BOT_CONTACT set: running at the unidentified-client rate "
+              f"(one request every {REQUEST_INTERVAL} s).", flush=True)
     wd = wikidata({poster_id(d) for _, d in entries.values()})
-    done: dict[str, tuple[bytes, str]] = {}  # poster_id -> (raw image, source page)
+    sources = find_images(wd)
+    print(f"{len(sources)} images located; downloading.", flush=True)
+    downloaded: dict[str, bytes] = {}  # poster_id -> raw image
     found, missing = 0, []
     for imdb_id, (path, data) in entries.items():
         pid = poster_id(data)
+        if pid not in sources:
+            langs = sorted(wd.get(pid, {}).get("articles", {})) or "none"
+            missing.append(f"{imdb_id} {data['title']['original']} (no image; articles: {langs})")
+            continue
+        url, source_page = sources[pid]
         try:
-            if pid not in done:
-                info = find_image(wd.get(pid, {}))
-                if info:
-                    done[pid] = (get(info[0], delay=DOWNLOAD_DELAY), info[1])
-            if pid not in done:
-                langs = sorted(wd.get(pid, {}).get("articles", {})) or "none"
-                missing.append(f"{imdb_id} {data['title']['original']} (no image; articles: {langs})")
-                continue
-            raw, source_page = done[pid]
-            width, height = save_webp(raw, IMAGES_DIR / f"{imdb_id}.webp")
+            if pid not in downloaded:
+                downloaded[pid] = get(url)
+            width, height = save_webp(downloaded[pid], IMAGES_DIR / f"{imdb_id}.webp")
         except (urllib.error.URLError, OSError, ValueError) as exc:
             missing.append(f"{imdb_id} {data['title']['original']} (error: {exc})")
             continue
-        data["image"] = {"file": f"images/{imdb_id}.webp", "width": width, "height": height,
-                         "source_page": source_page, "reviewed": "no"}
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        image = {"file": f"images/{imdb_id}.webp", "width": width, "height": height,
+                 "source_page": source_page, "reviewed": "no"}
+        try:
+            # Locked, fresh read-modify-write of only this field: safe alongside other agents.
+            update_entry(imdb_id, {"image": image})
+        except UpdateError as exc:
+            missing.append(f"{imdb_id} {data['title']['original']} (not saved: {exc})")
+            continue
         found += 1
         print(f"ok  {imdb_id} {data['title']['original']}  {width}x{height}  {source_page}", flush=True)
 
