@@ -20,18 +20,21 @@ You are an independent evaluator for a database of films and TV shows that deal 
 
 Give each field a value and a **rationale** of one or two sentences. The rationale must point to concrete events in the story ("X does Y, which leads to Z"), not to general impressions.
 
-### `geneticist_intent`: what the geneticists want, and how they pursue it
+### `geneticist_intent`: what the geneticists want, as the film presents it
+
+**The film's framing comes first.** Rate the intentions as the story presents them to the viewer, not as you would judge them yourself. A character the film presents as a villain is `bad`, even if they claim a noble goal. A character the film presents sympathetically is `good` or `mixed`, even if you find their methods questionable.
 
 | Value | Meaning |
 |---|---|
-| `good` | An altruistic aim (curing, saving lives, feeding people, knowledge for a benevolent purpose) pursued by acceptable means. |
-| `bad` | A selfish or harmful aim: **profit**, power, fame, domination, revenge, or cruelty. Profit counts as selfish even when there is no wish to harm anyone. |
-| `mixed` | An altruistic aim pursued with **ruthless or unethical means**, e.g. experimenting on people without consent "for the greater good". Also used when the main geneticists have opposing intentions. |
+| `good` | The film presents an altruistic aim (curing, saving lives, feeding people, knowledge for a benevolent purpose). |
+| `bad` | The film presents a selfish or harmful aim: **profit**, power, fame, domination, revenge or cruelty, or it casts the geneticist as a villain. Profit counts as selfish even when there is no wish to harm anyone. |
+| `mixed` | The film itself presents the geneticist as divided or ambivalent: a genuinely altruistic aim that it shows being pursued with ruthless or unethical means, and that it invites the viewer to weigh. Also used when the main geneticists have opposing intentions. |
 | `neutral` | No moral colouring: curiosity, routine professional work, or a geneticist whose profession plays no part in their actions. |
 | `not_applicable` | No geneticist (as defined above) appears or is described. |
 
 - Rate the intent, not the result: good intentions with disastrous results are still `good`.
-- For professionals working inside an unjust system, rate their own intent. Criticism of the system belongs in `overall_portrayal`.
+- For professionals working inside an unjust system, rate their own intent as the film presents it. Criticism of the system belongs in `overall_portrayal`.
+- In your rationale, say what in the film signals the framing: how it is staged, what other characters say about the geneticist, how the story resolves.
 
 ### `intervention_outcome`: how the genetic intervention turns out
 
@@ -101,7 +104,7 @@ If your sources show that the given `plot` or `genetics_summary` is wrong, misle
 
 - **A scientist engineers a virus to cure cancer, and it mutates and wipes out humanity.** Intent `good`, outcome `negative`. Portrayal is probably `negative`: hubris, playing God.
 - **A biotech CEO funds a cloning programme to sell organs.** Intent `bad` (profit), outcome `negative`, affiliation `corporation`.
-- **A doctor secretly experiments on patients to find a cure for a plague.** Intent `mixed` (altruistic aim, unethical means), theme `human_experimentation`.
+- **A doctor secretly experiments on patients to find a cure for a plague, and the film lets the viewer weigh his choice.** Intent `mixed`, theme `human_experimentation`. If the film instead stages him as the villain, who claims the greater good while the heroes stop him, the intent is `bad`.
 - **A comedy whose villain is a dean who opposes a marriage because of the groom's "bad blood", with no genetics done.** Intent `not_applicable` (the dean is not a scientist), outcome `not_applicable`, portrayal `negative`, themes `heredity`, perhaps `eugenics`.
 - **A thriller whose protagonist happens to be a genetics professor, with the profession irrelevant to the plot.** Intent `neutral`, outcome `not_applicable`, portrayal `neutral`, affiliation `academia`.
 - **A biopic of a researcher who locates a disease gene after years of resistance.** Intent `good`, outcome `positive`, portrayal `positive`, themes `real_science`, `genetic_disease`.
