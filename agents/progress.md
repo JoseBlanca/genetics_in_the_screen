@@ -4,7 +4,7 @@ Brief: agents/describe_titles.md. Status is maintained by the coordinator.
 
 | Batch | Entries | Status |
 |---|---|---|
-| 1 | 31 | running |
+| 1 | 31 | done, 1 pending (report: agents/reports/describe_batch1.md) |
 | 2 | 31 | running |
 | 3 | 31 | running |
 | 4 | 31 | running |
