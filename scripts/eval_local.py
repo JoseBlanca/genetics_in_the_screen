@@ -54,7 +54,8 @@ SCHEMA = {
 }
 
 SYSTEM_PREFIX = """You are an evaluator following the rubric below. You cannot browse the web: rate each title
-from the plot and genetics summary you are given, plus what you reliably know about the work.
+from the material you are given (plot, genetics summary and, when present, a detailed source-based dossier,
+which is the most complete and should guide you), plus what you reliably know about the work.
 If the summaries and your knowledge are not enough, say so in the rationale and use confidence "low".
 Ignore the rubric's instructions about sources, fetching pages, amendments and output files: just
 return the JSON object for the single title you are given. Write each rationale before choosing
