@@ -104,6 +104,7 @@ If your sources show that the given `plot` or `genetics_summary` is wrong, misle
 
 - **A scientist engineers a virus to cure cancer, and it mutates and wipes out humanity.** Intent `good`, outcome `negative`. Portrayal is probably `negative`: hubris, playing God.
 - **A biotech CEO funds a cloning programme to sell organs.** Intent `bad` (profit), outcome `negative`, affiliation `corporation`.
+- **A likeable entrepreneur builds a theme park of engineered animals and pushes on despite warnings, until disaster strikes.** Intent `mixed`. The film presents him as genuinely kind, but too driven to stop when warned. Profit or ambition is `bad` only when the film does not also present the character sympathetically.
 - **A doctor secretly experiments on patients to find a cure for a plague, and the film lets the viewer weigh his choice.** Intent `mixed`, theme `human_experimentation`. If the film instead stages him as the villain, who claims the greater good while the heroes stop him, the intent is `bad`.
 - **A comedy whose villain is a dean who opposes a marriage because of the groom's "bad blood", with no genetics done.** Intent `not_applicable` (the dean is not a scientist), outcome `not_applicable`, portrayal `negative`, themes `heredity`, perhaps `eugenics`.
 - **A thriller whose protagonist happens to be a genetics professor, with the profession irrelevant to the plot.** Intent `neutral`, outcome `not_applicable`, portrayal `neutral`, affiliation `academia`.
