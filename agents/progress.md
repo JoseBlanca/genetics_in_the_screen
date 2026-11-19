@@ -40,10 +40,10 @@ tt0083658 tt0091064 tt0101988 tt0106521 tt0114508 tt0118912 tt0533431 tt0120903 
 | Batch | Entries | Status |
 |---|---|---|
 | 7 | 29 | running |
-| 8 | 29 | running |
-| 9 | 28 | running |
+| 8 | 29 | done (report: agents/reports/describe_batch8.md) |
+| 9 | 28 | done (report: agents/reports/describe_batch9.md) |
 | 10 | 28 | running |
-| 11 | 28 | running |
+| 11 | 28 | done (report: agents/reports/describe_batch11.md) |
 
 ## Batch 7
 
