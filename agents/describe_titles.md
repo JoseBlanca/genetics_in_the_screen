@@ -36,3 +36,7 @@ Give a concise report with:
 - every title change, as old → new;
 - any conflicts with existing data;
 - anything you were unsure about.
+
+## Fetching pages
+
+Fetch web pages with `uv run scripts/webget.py URL` (run from the repo root; add `--max-chars N` to limit output) instead of your own fetch tool. It caches every page, so nothing is downloaded twice, and it identifies the project politely. Searching the web with your search tool is fine.

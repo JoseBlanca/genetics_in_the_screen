@@ -53,6 +53,7 @@ from pathlib import Path
 from PIL import Image
 
 from update_entry import UpdateError, update_entry
+from webget import CONTACT, REQUEST_INTERVAL, USER_AGENT, get  # noqa: F401  (shared, cached downloader)
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLES_DIR = ROOT / "data" / "titles"
@@ -62,16 +63,6 @@ WEBP_QUALITY = 80
 # One of Wikimedia's standard thumbnail widths (20, 40, 60, 120, 250, 330, 500,
 # 960, ...). The API returns the original instead when it is narrower.
 THUMB_WIDTH = 500
-# Contact URL approved by the project owner for Wikimedia's User-Agent policy.
-CONTACT = os.environ.get("FILM_GENETICS_BOT_CONTACT", "https://jblanca.net/movies/").strip()
-USER_AGENT = (
-    "FilmAndGeneticsPosterBot/0.3 (educational non-commercial database of films about genetics"
-    + (f"; {CONTACT}" if CONTACT else "")
-    + f") Python-urllib/{sys.version_info[0]}.{sys.version_info[1]}"
-)
-# Seconds between consecutive requests of any kind: 6.5 s keeps an unidentified
-# client under 10 requests/minute; a compliant one (with contact) may go faster.
-REQUEST_INTERVAL = 2.0 if CONTACT else 6.5
 MAX_RETRIES = 5
 BATCH = 50
 # CirrusSearch rejects queries over 300 characters: ~16 characters per P345 clause.
@@ -79,42 +70,6 @@ SEARCH_BATCH = 15
 NON_WIKIPEDIA = {"commons", "species", "meta", "mediawiki", "wikidata", "sources", "outreach",
                  "incubator", "wikimania", "wikifunctions"}
 LANG_FALLBACK = ["fr", "de", "it", "pt", "ca", "nl", "sv", "pl", "ru", "ja", "ko", "zh"]
-
-_last_request = 0.0
-# Pause before each image download (upload/thumb.wikimedia.org). Unidentified
-# clients get far less there than on the APIs, so it starts slower and grows
-# on every 429.
-MEDIA_HOSTS = {"upload.wikimedia.org", "thumb.wikimedia.org"}
-_media_interval = REQUEST_INTERVAL if CONTACT else 15.0
-
-
-def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES) -> bytes:
-    """Polite GET: one at a time, REQUEST_INTERVAL apart, honouring Retry-After."""
-    global _last_request
-    if params:
-        url = f"{url}?{urllib.parse.urlencode(params)}"
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
-    global _media_interval
-    media = urllib.parse.urlparse(url).hostname in MEDIA_HOSTS
-    for attempt in range(retries):
-        interval = max(REQUEST_INTERVAL, _media_interval) if media else REQUEST_INTERVAL
-        time.sleep(max(0.0, _last_request + interval - time.monotonic()))
-        _last_request = time.monotonic()
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                return resp.read()
-        except urllib.error.HTTPError as exc:
-            if media and exc.code == 429:  # media servers throttle unidentified clients hard
-                _media_interval = min(120.0, _media_interval * 1.5)
-            if exc.code not in (429, 503) or attempt == retries - 1:
-                raise
-            retry_after = exc.headers.get("Retry-After", "")
-            wait = int(retry_after) if retry_after.isdigit() else 60 * (attempt + 1)
-            shown = url if params is None else urllib.parse.urlparse(url).hostname
-            print(f"    HTTP {exc.code} from {shown[:160]}; waiting {wait} s (Retry-After)", flush=True)
-            time.sleep(wait + 1)
-    raise AssertionError("unreachable")
-
 
 def api(site: str, params: dict) -> dict:
     """Action API call; site is a Wikipedia language code, "commons" or "wikidata"."""
@@ -161,8 +116,9 @@ def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
                             if key.endswith("wiki") and key[:-4] not in NON_WIKIPEDIA}
                 for imdb in claim_values(entity, "P345"):
                     if imdb in chunk:
-                        entry = result.setdefault(imdb, {"articles": {}, "posters": []})
+                        entry = result.setdefault(imdb, {"articles": {}, "posters": [], "fandom": []})
                         entry["articles"] = {**articles, **entry["articles"]}
+                        entry["fandom"] += [f for f in claim_values(entity, "P6262") if f not in entry["fandom"]]
                         entry["posters"] += [p for p in claim_values(entity, "P3383")
                                              if p not in entry["posters"]]
     return result

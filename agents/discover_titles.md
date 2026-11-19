@@ -49,3 +49,7 @@ Report back concisely:
 - the borderline candidates you did not add, each with the reason for your doubt;
 - the sources you searched, so a later pass does not repeat them;
 - any errors or duplicates you noticed in the existing entries.
+
+## Fetching pages
+
+Fetch web pages with `uv run scripts/webget.py URL` (run from the repo root; add `--max-chars N` to limit output) instead of your own fetch tool. It caches every page, so nothing is downloaded twice, and it identifies the project politely. Searching the web with your search tool is fine.

@@ -30,3 +30,7 @@ Write a JSON list of these objects to the output path you are given. Check that 
 ## Report
 
 Report concisely: the number of decisions for A, for B and for neither, and any rubric rule that caused repeated disagreement and should be clarified.
+
+## Fetching pages
+
+Fetch web pages with `uv run scripts/webget.py URL` (run from the repo root; add `--max-chars N` to limit output) instead of your own fetch tool. It caches every page, so nothing is downloaded twice, and it identifies the project politely. Searching the web with your search tool is fine.

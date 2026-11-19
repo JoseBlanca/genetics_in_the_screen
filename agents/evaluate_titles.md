@@ -141,3 +141,7 @@ Report back concisely:
 - where the rubric was ambiguous or did not fit;
 - any keywords you would add;
 - the number of amendments you proposed.
+
+## Fetching pages
+
+Fetch web pages with `uv run scripts/webget.py URL` (run from the repo root; add `--max-chars N` to limit output) instead of your own fetch tool. It caches every page, so nothing is downloaded twice, and it identifies the project politely. Searching the web with your search tool is fine.

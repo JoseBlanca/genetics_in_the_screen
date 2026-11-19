@@ -9,6 +9,8 @@ The contract is [`schema/title.schema.json`](schema/title.schema.json). Validate
 
 ## Rules
 
+- **All downloads go through [`scripts/webget.py`](../scripts/webget.py)** (`get()` / `get_text()` from Python, or `uv run scripts/webget.py URL` from the command line). It is polite (spaced requests, Retry-After, project contact in the User-Agent) and caches every successful response in `data/cache/http/` (git-ignored), so nothing is downloaded twice.
+
 - **All edits go through [`scripts/update_entry.py`](../scripts/update_entry.py)** (command line with a patch file, or `update_entry()` from Python). It locks the entry, re-reads it, changes only the named fields, protects curator and reviewed values, validates, and writes atomically, so several agents can work in parallel. Never write the JSON files directly.
 
 - **Key**: the IMDb ID. For a single episode, use the episode's own ID, not the series ID.
