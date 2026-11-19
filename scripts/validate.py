@@ -1,0 +1,60 @@
+"""Validate every title JSON file against the schema.
+
+Usage: uv run scripts/validate.py [FILE ...]
+With no arguments, validates every file in data/titles/.
+Exits with status 1 if any file is invalid.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA_PATH = ROOT / "data" / "schema" / "title.schema.json"
+TITLES_DIR = ROOT / "data" / "titles"
+
+
+def check_file(path: Path, validator: Draft202012Validator) -> list[str]:
+    try:
+        entry = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return [f"invalid JSON: {exc}"]
+
+    errors = [
+        f"{'/'.join(map(str, err.absolute_path)) or '<root>'}: {err.message}"
+        for err in sorted(validator.iter_errors(entry), key=lambda e: list(map(str, e.absolute_path)))
+    ]
+
+    # Checks JSON Schema cannot express.
+    if isinstance(entry, dict):
+        imdb_id = entry.get("imdb_id")
+        if path.stem != imdb_id:
+            errors.append(f"file name {path.name!r} does not match imdb_id {imdb_id!r}")
+        imdb_url = entry.get("links", {}).get("imdb")
+        if imdb_id and imdb_url and imdb_url != f"https://www.imdb.com/title/{imdb_id}/":
+            errors.append(f"links/imdb {imdb_url!r} does not match imdb_id {imdb_id!r}")
+    return errors
+
+
+def main(argv: list[str]) -> int:
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    Draft202012Validator.check_schema(schema)
+    validator = Draft202012Validator(schema)
+
+    paths = [Path(p) for p in argv] if argv else sorted(TITLES_DIR.glob("*.json"))
+    n_bad = 0
+    for path in paths:
+        errors = check_file(path, validator)
+        if errors:
+            n_bad += 1
+            print(f"{path}:")
+            for err in errors:
+                print(f"  - {err}")
+    print(f"{len(paths) - n_bad}/{len(paths)} files valid")
+    return 1 if n_bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
