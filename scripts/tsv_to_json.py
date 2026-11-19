@@ -1,7 +1,7 @@
 """One-off conversion of the curated TSV into one JSON file per title.
 
 Usage:
-    uv run scripts/tsv_to_json.py [--tsv PATH] [--episodes PATH] [--out DIR]
+    uv run scripts/tsv_to_json.py [--tsv PATH] [--out DIR]
                                   [--original-rev REV] [--force]
 
 Rows present in the curator's original list (git revision --original-rev) get
@@ -10,10 +10,8 @@ origin "curator" for their description and classifications; rows added later
 "genetista nazi" cell means "no"; any other blank classification cell means
 "not_classified".
 
-A row is an episode if and only if its IMDb ID appears in the episodes TSV
-(rows whose title looks like an episode but are not listed there trigger a
-warning). The episodes TSV has (columns: imdb_id, series_imdb_id, series_title, season,
-number, title_original, title_es).
+A row is an episode if and only if its IMDb ID is in EPISODES below (rows whose
+title looks like an episode but are not listed there trigger a warning).
 
 After the conversion, data/titles/ is the source of truth. The script refuses
 to overwrite existing JSON files unless --force is given.
@@ -31,7 +29,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TSV = ROOT / "source_data" / "genetic_movies_and_shows.tsv"
-DEFAULT_EPISODES = ROOT / "source_data" / "episodes.tsv"
 DEFAULT_OUT = ROOT / "data" / "titles"
 ORIGINAL_REV = "296d91c"
 TSV_REPO_PATH = "source_data/genetic_movies_and_shows.tsv"
@@ -48,6 +45,22 @@ COLUMNS = [
     "year", "title_es", "title_original", "type", "imdb", "filmaffinity", "description",
     "intent", "causes_harm", "serves_establishment", "clearly_positive", "nazi",
 ]
+# Single-episode entries: episode IMDb ID -> (series IMDb ID, series title,
+# season, episode number, episode title). Checked against Wikidata.
+EPISODES = {
+    "tt0708447": ("tt0060028", "Star Trek: The Original Series", 1, 22, "Space Seed"),
+    "tt0708806": ("tt0092455", "Star Trek: The Next Generation", 5, 13, "The Masterpiece Society"),
+    "tt0708527": ("tt0106145", "Star Trek: Deep Space Nine", 5, 16, "Doctor Bashir, I Presume?"),
+    "tt0533431": ("tt0118276", "Buffy the Vampire Slayer", 2, 20, "Go Fish"),
+    "tt0701092": ("tt0096697", "The Simpsons", 11, 5, "E-I-E-I-(Annoyed Grunt)"),
+    "tt0394914": ("tt0112178", "Star Trek: Voyager", 7, 12, "Lineage"),
+    "tt0582444": ("tt0106004", "Frasier", 10, 13, "Lilith Needs a Favor"),
+    "tt0572179": ("tt0244365", "Star Trek: Enterprise", 4, 4, "Borderland"),
+    "tt0640319": ("tt0212671", "Malcolm in the Middle", 5, 19, "Experiment"),
+    "tt0702986": ("tt0279600", "Smallville", 4, 17, "Onyx"),
+    "tt18971274": ("tt12327578", "Star Trek: Strange New Worlds", 2, 2, "Ad Astra per Aspera"),
+    "tt5710974": ("tt2085059", "Black Mirror", 4, 1, "USS Callister"),
+}
 TYPE_MAP = {"película": "film", "serie": "series"}
 INTENT_MAP = {"dañinas": "harmful", "beneficiosas": "beneficial", "mixtas": "mixed"}
 YES_NO_MAP = {"sí": "yes", "si": "yes", "no": "no"}
@@ -100,14 +113,6 @@ def original_keys(rev: str) -> tuple[set[str], set[str]]:
     return ids, titles
 
 
-def read_episodes(path: Path) -> dict[str, dict[str, str]]:
-    if not path.exists():
-        return {}
-    with path.open(encoding="utf-8", newline="") as fh:
-        return {r["imdb_id"].strip(): {k: v.strip() for k, v in r.items()}
-                for r in csv.DictReader(fh, delimiter="\t")}
-
-
 def text_value(text: str, origin: str) -> dict:
     return {"text": text, "origin": origin, "reviewed": "yes" if origin == "curator" else "no", "sources": []}
 
@@ -125,7 +130,7 @@ def convert_classification(cell: str, mapping: dict[str, str], origin: str, blan
     return classified(value, origin)
 
 
-def convert_row(row: dict[str, str], is_curator: bool, episodes: dict[str, dict[str, str]]) -> dict:
+def convert_row(row: dict[str, str], is_curator: bool) -> dict:
     imdb_id = imdb_id_of(row)
     origin = "curator" if is_curator else "ai"
 
@@ -137,22 +142,22 @@ def convert_row(row: dict[str, str], is_curator: bool, episodes: dict[str, dict[
 
     title = {"original": row["title_original"], "es": row["title_es"], "en": row["title_original"]}
     episode = "not_applicable"
-    info = episodes.get(imdb_id)
+    info = EPISODES.get(imdb_id)
     if info is None and kind == "series" and EPISODE_RE.search(f"{row['title_es']} {row['title_original']}"):
         print(f"warning: line {row['line']} ({row['title_original']}) looks like an episode "
-              f"but {imdb_id} is not in the episodes TSV; treated as a series", file=sys.stderr)
+              f"but {imdb_id} is not in EPISODES; treated as a series", file=sys.stderr)
     if info is not None:
         if kind != "series":
-            raise RowError(f"{imdb_id} is in the episodes TSV but its type is {row['type']!r}, not 'serie'")
+            raise RowError(f"{imdb_id} is in EPISODES but its type is {row['type']!r}, not 'serie'")
         kind = "episode"
         episode = {
-            "series_imdb_id": info["series_imdb_id"],
-            "series_title": info["series_title"],
-            "season": int(info["season"]),
-            "number": int(info["number"]),
+            "series_imdb_id": info[0],
+            "series_title": info[1],
+            "season": info[2],
+            "number": info[3],
         }
-        title = {"original": info["title_original"], "es": info["title_es"] or info["title_original"],
-                 "en": info["title_original"]}
+        # Spanish episode titles are unknown; the description agents can correct them.
+        title = {"original": info[4], "es": info[4], "en": info[4]}
 
     fa = FA_ID_RE.search(row["filmaffinity"])
     if row["filmaffinity"] and not fa:
@@ -197,7 +202,6 @@ def convert_row(row: dict[str, str], is_curator: bool, episodes: dict[str, dict[
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--tsv", type=Path, default=DEFAULT_TSV)
-    parser.add_argument("--episodes", type=Path, default=DEFAULT_EPISODES)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--original-rev", default=ORIGINAL_REV)
     parser.add_argument("--force", action="store_true", help="overwrite existing JSON files")
@@ -205,7 +209,6 @@ def main() -> int:
 
     rows = read_tsv(args.tsv.read_text(encoding="utf-8"))
     orig_ids, orig_titles = original_keys(args.original_rev)
-    episodes = read_episodes(args.episodes)
 
     entries, errors, ai_rows = {}, [], []
     for row in rows:
@@ -214,7 +217,7 @@ def main() -> int:
             imdb_id = imdb_id_of(row)
             is_curator = (imdb_id in orig_ids or imdb_id in CORRECTED_CURATOR_IDS
                           or normalize_title(row["title_original"]) in orig_titles)
-            entry = convert_row(row, is_curator, episodes)
+            entry = convert_row(row, is_curator)
         except RowError as exc:
             errors.append(f"{label}: {exc}")
             continue
