@@ -25,4 +25,4 @@ The contract is [`schema/title.schema.json`](schema/title.schema.json). Validate
 - **Texts are localized** (`en`, `es`). We are working in English first; `es` stays `"pending"` unless it already exists.
 - **Never overwrite curator content** (`origin: "curator"`). AI agents only fill `"pending"` / `"not_classified"` values or replace their own unreviewed (`origin: "ai"`, `reviewed: "no"`) values.
 - **`plot`** is one paragraph summarising the plot. **`genetics_summary`** is one paragraph on the role of genetics and geneticists in the title. If reliable information is not found, leave the field `"pending"` rather than guess.
-- **`themes`** stays `"pending"` until its vocabulary is defined.
+- **`evaluation`** and **`themes`** follow agents/evaluate_titles.md (fixed vocabularies); `curator_rating` archives the curator's original ratings.

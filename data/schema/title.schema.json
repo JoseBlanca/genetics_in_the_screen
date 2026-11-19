@@ -5,42 +5,97 @@
   "description": "One film, series or episode that deals with genetics. Stored as data/titles/<imdb_id>.json. No-null policy: a value that may be missing is either a sentinel string ('pending', 'not_classified', 'not_applicable') or an object, never bare text or null.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["imdb_id", "type", "documentary", "year", "title", "episode", "links", "image", "curator_note", "plot", "genetics_summary", "themes", "classification"],
+  "required": [
+    "imdb_id",
+    "type",
+    "documentary",
+    "year",
+    "title",
+    "episode",
+    "links",
+    "image",
+    "curator_note",
+    "plot",
+    "genetics_summary",
+    "themes",
+    "curator_rating",
+    "evaluation"
+  ],
   "properties": {
-    "imdb_id": {"$ref": "#/$defs/imdb_id"},
+    "imdb_id": {
+      "$ref": "#/$defs/imdb_id"
+    },
     "type": {
       "description": "film = a feature or TV film; series = a whole show (or the part of it relevant here, explained in the texts); episode = one episode of a show.",
-      "enum": ["film", "series", "episode"]
+      "enum": [
+        "film",
+        "series",
+        "episode"
+      ]
     },
     "documentary": {
       "description": "'yes' for documentary films and docuseries; dramatisations of real events are 'no'.",
-      "enum": ["yes", "no"]
+      "enum": [
+        "yes",
+        "no"
+      ]
     },
-    "year": {"type": "integer", "minimum": 1890, "maximum": 2100},
+    "year": {
+      "type": "integer",
+      "minimum": 1890,
+      "maximum": 2100
+    },
     "title": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["original", "es", "en"],
+      "required": [
+        "original",
+        "es",
+        "en"
+      ],
       "description": "Release titles. When a title was not released under a local title, use the original.",
       "properties": {
-        "original": {"$ref": "#/$defs/nonempty_string"},
-        "es": {"$ref": "#/$defs/nonempty_string"},
-        "en": {"$ref": "#/$defs/nonempty_string"}
+        "original": {
+          "$ref": "#/$defs/nonempty_string"
+        },
+        "es": {
+          "$ref": "#/$defs/nonempty_string"
+        },
+        "en": {
+          "$ref": "#/$defs/nonempty_string"
+        }
       }
     },
     "episode": {
       "description": "Episode details. 'not_applicable' for films, documentaries and whole series.",
       "oneOf": [
-        {"const": "not_applicable"},
+        {
+          "const": "not_applicable"
+        },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["series_imdb_id", "series_title", "season", "number"],
+          "required": [
+            "series_imdb_id",
+            "series_title",
+            "season",
+            "number"
+          ],
           "properties": {
-            "series_imdb_id": {"$ref": "#/$defs/imdb_id"},
-            "series_title": {"$ref": "#/$defs/nonempty_string"},
-            "season": {"type": "integer", "minimum": 0},
-            "number": {"type": "integer", "minimum": 0}
+            "series_imdb_id": {
+              "$ref": "#/$defs/imdb_id"
+            },
+            "series_title": {
+              "$ref": "#/$defs/nonempty_string"
+            },
+            "season": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "number": {
+              "type": "integer",
+              "minimum": 0
+            }
           }
         }
       ]
@@ -48,14 +103,28 @@
     "links": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["imdb", "filmaffinity"],
+      "required": [
+        "imdb",
+        "filmaffinity"
+      ],
       "properties": {
-        "imdb": {"type": "string", "pattern": "^https://www\\.imdb\\.com/title/tt[0-9]{7,8}/$"},
+        "imdb": {
+          "type": "string",
+          "pattern": "^https://www\\.imdb\\.com/title/tt[0-9]{7,8}/$"
+        },
         "filmaffinity": {
           "description": "'pending' = not searched yet; 'not_applicable' = searched, the title is not on FilmAffinity.",
           "oneOf": [
-            {"enum": ["pending", "not_applicable"]},
-            {"type": "string", "pattern": "^https://www\\.filmaffinity\\.com/[a-z]{2}/film[0-9]+\\.html$"}
+            {
+              "enum": [
+                "pending",
+                "not_applicable"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^https://www\\.filmaffinity\\.com/[a-z]{2}/film[0-9]+\\.html$"
+            }
           ]
         }
       }
@@ -63,17 +132,44 @@
     "image": {
       "description": "Poster, resized to fit 342x513 px and stored as data/images/<imdb_id>.webp. Episodes use their series' poster. 'pending' = not found yet; 'not_applicable' = no poster exists or the curator chose not to show one.",
       "oneOf": [
-        {"enum": ["pending", "not_applicable"]},
+        {
+          "enum": [
+            "pending",
+            "not_applicable"
+          ]
+        },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["file", "width", "height", "source_page", "reviewed"],
+          "required": [
+            "file",
+            "width",
+            "height",
+            "source_page",
+            "reviewed"
+          ],
           "properties": {
-            "file": {"type": "string", "pattern": "^images/tt[0-9]{7,8}\\.webp$"},
-            "width": {"type": "integer", "minimum": 1, "maximum": 342},
-            "height": {"type": "integer", "minimum": 1, "maximum": 513},
-            "source_page": {"type": "string", "pattern": "^https://"},
-            "reviewed": {"$ref": "#/$defs/reviewed"}
+            "file": {
+              "type": "string",
+              "pattern": "^images/tt[0-9]{7,8}\\.webp$"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 342
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 513
+            },
+            "source_page": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/reviewed"
+            }
           }
         }
       ]
@@ -90,95 +186,501 @@
       "description": "One paragraph on the role genetics and geneticists play in the title.",
       "$ref": "#/$defs/localized_text"
     },
+    "evaluation": {
+      "description": "How the title portrays genetics, per agents/evaluate_titles.md.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overall_portrayal",
+        "intervention_outcome",
+        "geneticist_intent",
+        "geneticist_affiliation"
+      ],
+      "properties": {
+        "overall_portrayal": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "enum": [
+                    "positive",
+                    "negative",
+                    "neutral",
+                    "mixed"
+                  ]
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        },
+        "intervention_outcome": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "enum": [
+                    "positive",
+                    "negative",
+                    "neutral",
+                    "mixed",
+                    "not_applicable"
+                  ]
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        },
+        "geneticist_intent": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "enum": [
+                    "good",
+                    "bad",
+                    "mixed",
+                    "neutral",
+                    "not_applicable"
+                  ]
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        },
+        "geneticist_affiliation": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "enum": [
+                      "academia",
+                      "corporation",
+                      "government",
+                      "military",
+                      "medical",
+                      "religious",
+                      "criminal",
+                      "independent",
+                      "other",
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
     "themes": {
-      "description": "Thematic tags. Vocabulary still to be defined; 'pending' until then.",
+      "description": "Keywords from the fixed vocabulary of agents/evaluate_titles.md; may be empty.",
       "oneOf": [
-        {"const": "pending"},
+        {
+          "const": "pending"
+        },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["values", "origin", "reviewed"],
+          "required": [
+            "values",
+            "origin",
+            "reviewed",
+            "process"
+          ],
           "properties": {
-            "values": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/nonempty_string"}},
-            "origin": {"$ref": "#/$defs/origin"},
-            "reviewed": {"$ref": "#/$defs/reviewed"}
+            "values": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "nazi",
+                  "eugenics",
+                  "genetic_engineering",
+                  "cloning",
+                  "hybrids_chimeras",
+                  "human_enhancement",
+                  "mutants",
+                  "nature_nurture",
+                  "heredity",
+                  "genetic_disease",
+                  "genetic_testing",
+                  "genetic_discrimination",
+                  "dna_forensics",
+                  "gene_therapy",
+                  "engineered_pathogens",
+                  "pandemic",
+                  "gmo",
+                  "de_extinction",
+                  "evolution",
+                  "human_experimentation",
+                  "religion",
+                  "real_science"
+                ]
+              }
+            },
+            "origin": {
+              "$ref": "#/$defs/origin"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/reviewed"
+            },
+            "process": {
+              "$ref": "#/$defs/eval_process"
+            }
           }
         }
       ]
     },
-    "classification": {
+    "curator_rating": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["geneticist_intent", "action_causes_harm", "geneticist_serves_establishment", "consequences_clearly_positive", "nazi_geneticist"],
+      "required": [
+        "geneticist_intent",
+        "action_causes_harm",
+        "geneticist_serves_establishment",
+        "consequences_clearly_positive",
+        "nazi_geneticist"
+      ],
       "properties": {
-        "geneticist_intent": {"$ref": "#/$defs/intent_value"},
-        "action_causes_harm": {"$ref": "#/$defs/yes_no_value"},
-        "geneticist_serves_establishment": {"$ref": "#/$defs/yes_no_value"},
-        "consequences_clearly_positive": {"$ref": "#/$defs/yes_no_value"},
-        "nazi_geneticist": {"$ref": "#/$defs/yes_no_value"}
-      }
+        "geneticist_intent": {
+          "$ref": "#/$defs/intent_value"
+        },
+        "action_causes_harm": {
+          "$ref": "#/$defs/yes_no_value"
+        },
+        "geneticist_serves_establishment": {
+          "$ref": "#/$defs/yes_no_value"
+        },
+        "consequences_clearly_positive": {
+          "$ref": "#/$defs/yes_no_value"
+        },
+        "nazi_geneticist": {
+          "$ref": "#/$defs/yes_no_value"
+        }
+      },
+      "description": "The curator's original ratings from the first list (archived; superseded by 'evaluation')."
     }
   },
   "allOf": [
     {
-      "if": {"properties": {"type": {"const": "episode"}}},
-      "then": {"properties": {"episode": {"type": "object"}}},
-      "else": {"properties": {"episode": {"const": "not_applicable"}}}
+      "if": {
+        "properties": {
+          "type": {
+            "const": "episode"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "episode": {
+            "type": "object"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "episode": {
+            "const": "not_applicable"
+          }
+        }
+      }
     }
   ],
   "$defs": {
-    "imdb_id": {"type": "string", "pattern": "^tt[0-9]{7,8}$"},
-    "nonempty_string": {"type": "string", "minLength": 1, "pattern": "^\\S(.*\\S)?$"},
-    "origin": {"enum": ["curator", "ai"]},
-    "reviewed": {"enum": ["yes", "no"]},
+    "imdb_id": {
+      "type": "string",
+      "pattern": "^tt[0-9]{7,8}$"
+    },
+    "nonempty_string": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(.*\\S)?$"
+    },
+    "origin": {
+      "enum": [
+        "curator",
+        "ai"
+      ]
+    },
+    "reviewed": {
+      "enum": [
+        "yes",
+        "no"
+      ]
+    },
     "text": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["text", "origin", "reviewed", "sources"],
+      "required": [
+        "text",
+        "origin",
+        "reviewed",
+        "sources"
+      ],
       "properties": {
-        "text": {"$ref": "#/$defs/nonempty_string"},
-        "origin": {"$ref": "#/$defs/origin"},
-        "reviewed": {"$ref": "#/$defs/reviewed"},
-        "sources": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^https?://"}}
+        "text": {
+          "$ref": "#/$defs/nonempty_string"
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "reviewed": {
+          "$ref": "#/$defs/reviewed"
+        },
+        "sources": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^https?://"
+          }
+        }
       }
     },
     "localized_text": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["en", "es"],
+      "required": [
+        "en",
+        "es"
+      ],
       "properties": {
-        "en": {"oneOf": [{"const": "pending"}, {"$ref": "#/$defs/text"}]},
-        "es": {"oneOf": [{"const": "pending"}, {"$ref": "#/$defs/text"}]}
+        "en": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "$ref": "#/$defs/text"
+            }
+          ]
+        },
+        "es": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "$ref": "#/$defs/text"
+            }
+          ]
+        }
       }
     },
     "localized_text_optional": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["en", "es"],
+      "required": [
+        "en",
+        "es"
+      ],
       "properties": {
-        "en": {"oneOf": [{"enum": ["pending", "not_applicable"]}, {"$ref": "#/$defs/text"}]},
-        "es": {"oneOf": [{"enum": ["pending", "not_applicable"]}, {"$ref": "#/$defs/text"}]}
+        "en": {
+          "oneOf": [
+            {
+              "enum": [
+                "pending",
+                "not_applicable"
+              ]
+            },
+            {
+              "$ref": "#/$defs/text"
+            }
+          ]
+        },
+        "es": {
+          "oneOf": [
+            {
+              "enum": [
+                "pending",
+                "not_applicable"
+              ]
+            },
+            {
+              "$ref": "#/$defs/text"
+            }
+          ]
+        }
       }
     },
     "classified": {
       "type": "object",
-      "required": ["value", "origin", "reviewed"],
+      "required": [
+        "value",
+        "origin",
+        "reviewed"
+      ],
       "properties": {
-        "origin": {"$ref": "#/$defs/origin"},
-        "reviewed": {"$ref": "#/$defs/reviewed"}
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "reviewed": {
+          "$ref": "#/$defs/reviewed"
+        }
       }
     },
     "intent_value": {
       "description": "'not_applicable' when there is no geneticist (or equivalent) in the title.",
       "oneOf": [
-        {"enum": ["not_classified", "not_applicable"]},
-        {"allOf": [{"$ref": "#/$defs/classified"}], "properties": {"value": {"enum": ["harmful", "beneficial", "mixed"]}}, "unevaluatedProperties": false}
+        {
+          "enum": [
+            "not_classified",
+            "not_applicable"
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/classified"
+            }
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "harmful",
+                "beneficial",
+                "mixed"
+              ]
+            }
+          },
+          "unevaluatedProperties": false
+        }
       ]
     },
     "yes_no_value": {
       "oneOf": [
-        {"enum": ["not_classified", "not_applicable"]},
-        {"allOf": [{"$ref": "#/$defs/classified"}], "properties": {"value": {"enum": ["yes", "no"]}}, "unevaluatedProperties": false}
+        {
+          "enum": [
+            "not_classified",
+            "not_applicable"
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/classified"
+            }
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "unevaluatedProperties": false
+        }
+      ]
+    },
+    "eval_process": {
+      "description": "How the value was reached: 'agreed' (independent raters from different models agreed), 'adjudicated' (an adjudicator chose after they disagreed), 'single' (one rater), 'curator'.",
+      "enum": [
+        "agreed",
+        "adjudicated",
+        "single",
+        "curator"
       ]
     }
   }

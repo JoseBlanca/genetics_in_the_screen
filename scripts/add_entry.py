@@ -15,8 +15,8 @@ NEW.json is a list of objects with only the basic facts:
         "filmaffinity": "https://www.filmaffinity.com/es/film123456.html"   # optional; default "pending"
       }
     ]
-Everything else gets the defaults for an AI-added entry: texts "pending",
-classifications "not_classified", no curator note, image "pending".
+Everything else gets the defaults for an AI-added entry: texts and evaluation "pending",
+curator ratings "not_classified", no curator note, image "pending".
 An entry whose IMDb ID already exists is refused (never overwritten). Each
 entry is validated before it is written. Exit status 1 if any entry failed.
 """
@@ -54,8 +54,10 @@ def build_entry(spec: dict) -> dict:
         "curator_note": {"es": "not_applicable", "en": "not_applicable"},
         "plot": {"en": "pending", "es": "pending"},
         "genetics_summary": {"en": "pending", "es": "pending"},
+        "evaluation": {k: "pending" for k in
+                       ["overall_portrayal", "intervention_outcome", "geneticist_intent", "geneticist_affiliation"]},
         "themes": "pending",
-        "classification": {
+        "curator_rating": {
             "geneticist_intent": "not_classified",
             "action_causes_harm": "not_classified",
             "geneticist_serves_establishment": "not_classified",
