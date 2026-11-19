@@ -5,7 +5,7 @@
   "description": "One film, series or episode that deals with genetics. Stored as data/titles/<imdb_id>.json. No-null policy: a value that may be missing is either a sentinel string ('pending', 'not_classified', 'not_applicable') or an object, never bare text or null.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["imdb_id", "type", "documentary", "year", "title", "episode", "links", "curator_note", "plot", "genetics_summary", "themes", "classification"],
+  "required": ["imdb_id", "type", "documentary", "year", "title", "episode", "links", "image", "curator_note", "plot", "genetics_summary", "themes", "classification"],
   "properties": {
     "imdb_id": {"$ref": "#/$defs/imdb_id"},
     "type": {
@@ -59,6 +59,24 @@
           ]
         }
       }
+    },
+    "image": {
+      "description": "Poster, resized to fit 342x513 px and stored as data/images/<imdb_id>.webp. Episodes use their series' poster. 'pending' = not found yet; 'not_applicable' = no poster exists or the curator chose not to show one.",
+      "oneOf": [
+        {"enum": ["pending", "not_applicable"]},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["file", "width", "height", "source_page", "reviewed"],
+          "properties": {
+            "file": {"type": "string", "pattern": "^images/tt[0-9]{7,8}\\.webp$"},
+            "width": {"type": "integer", "minimum": 1, "maximum": 342},
+            "height": {"type": "integer", "minimum": 1, "maximum": 513},
+            "source_page": {"type": "string", "pattern": "^https://"},
+            "reviewed": {"$ref": "#/$defs/reviewed"}
+          }
+        }
+      ]
     },
     "curator_note": {
       "description": "The curator's own short description. 'not_applicable' when the curator has not written one and none is planned.",
