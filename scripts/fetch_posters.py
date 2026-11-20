@@ -116,7 +116,9 @@ def wikidata(imdb_ids: set[str]) -> dict[str, dict]:
                             if key.endswith("wiki") and key[:-4] not in NON_WIKIPEDIA}
                 for imdb in claim_values(entity, "P345"):
                     if imdb in chunk:
-                        entry = result.setdefault(imdb, {"articles": {}, "posters": [], "fandom": []})
+                        entry = result.setdefault(imdb, {"articles": {}, "posters": [], "fandom": [], "genres": []})
+                        entry["genres"] += [g["id"] for g in claim_values(entity, "P136")
+                                            if isinstance(g, dict) and g.get("id") and g["id"] not in entry["genres"]]
                         entry["articles"] = {**articles, **entry["articles"]}
                         entry["fandom"] += [f for f in claim_values(entity, "P6262") if f not in entry["fandom"]]
                         entry["posters"] += [p for p in claim_values(entity, "P3383")

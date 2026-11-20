@@ -19,7 +19,8 @@
     "genetics_summary",
     "themes",
     "curator_rating",
-    "evaluation"
+    "evaluation",
+    "tags"
   ],
   "properties": {
     "imdb_id": {
@@ -456,6 +457,128 @@
         }
       ]
     },
+    "tags": {
+      "description": "General browsing tags (see docs/methodology_story_analysis.md); separate from the genetics themes.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "genre",
+        "content",
+        "audience"
+      ],
+      "properties": {
+        "genre": {
+          "description": "Genres, mapped from Wikidata P136 (scripts/assign_genres.py).",
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "values",
+                "origin",
+                "reviewed"
+              ],
+              "properties": {
+                "values": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "enum": [
+                      "science_fiction",
+                      "horror",
+                      "thriller",
+                      "crime_mystery",
+                      "action",
+                      "adventure",
+                      "drama",
+                      "comedy",
+                      "fantasy",
+                      "animation",
+                      "documentary",
+                      "superhero",
+                      "family"
+                    ]
+                  }
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                }
+              }
+            }
+          ]
+        },
+        "content": {
+          "description": "What is in the story (vocabulary to be approved).",
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "values",
+                "origin",
+                "reviewed"
+              ],
+              "properties": {
+                "values": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "#/$defs/nonempty_string"
+                  }
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                }
+              }
+            }
+          ]
+        },
+        "audience": {
+          "description": "Audience and format (vocabulary to be approved).",
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "values",
+                "origin",
+                "reviewed"
+              ],
+              "properties": {
+                "values": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "#/$defs/nonempty_string"
+                  }
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
     "curator_rating": {
       "type": "object",
       "additionalProperties": false,
@@ -524,7 +647,8 @@
     "origin": {
       "enum": [
         "curator",
-        "ai"
+        "ai",
+        "wikidata"
       ]
     },
     "reviewed": {
