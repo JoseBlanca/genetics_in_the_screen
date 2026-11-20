@@ -91,3 +91,14 @@ tt0667880 Descent, tt0667936 Re-generation, tt0667948 Seeds of Destruction, tt06
   - Mixed vs negative portrayal for a good scientist plus a corporate misuser (Rampage, Hobbs & Shaw, Swamp Thing mixed; Amazing Spider-Man 2 negative).
   - Scientist under duress (American Ninja 2): not_stated.
 - Theme proposals: genetic identity / recurrence (Jupiter Ascending), inbreeding (Home).
+
+## Dossier rewrites (web research), 11 done
+tt0519432, tt0702930, tt0667917, tt0667979, tt0667882, tt0667874, tt0667880, tt0667936, tt0667948, tt0667938, tt0667984:
+full plots from subtitle transcripts (springfieldspringfield.co.uk), fan wikis (theouterlimits.fandom.com, dcau, smallville) and Wikipedia.
+
+### Corrections to the plot/genetics texts in data/titles (to apply as amendments)
+- tt0667938 Replica: Nora's coma came from her own untested "neuro-mapper" experiment (the drowning was a cover story); ending: Zach also clones himself and the two couples live together.
+- tt0667880 Descent: Zeller works in an anthropology department; the injected DNA is compared with Homo erectus.
+- tt0667874 Criminal Nature: the agency sends GRS children to labour camps abroad; Dylan claims his violence is inherited from his father.
+- tt0667948 Seeds of Destruction: discusses Agrobacterium tumefaciens and the particle gun; criticises safety tests run only on DNA from middle-aged white men.
+- tt0667984 The Shroud: nuclear transfer into one of Marie's eggs; earlier attempts implied.
