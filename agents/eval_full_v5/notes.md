@@ -102,3 +102,9 @@ full plots from subtitle transcripts (springfieldspringfield.co.uk), fan wikis (
 - tt0667874 Criminal Nature: the agency sends GRS children to labour camps abroad; Dylan claims his violence is inherited from his father.
 - tt0667948 Seeds of Destruction: discusses Agrobacterium tumefaciens and the particle gun; criticises safety tests run only on DNA from middle-aged white men.
 - tt0667984 The Shroud: nuclear transfer into one of Marie's eggs; earlier attempts implied.
+
+## Dossier rewrites, 3 more done: tt0388629 One Piece, tt0213338 Cowboy Bebop, tt8880894 Living with Yourself
+### Corrections to the plot/genetics texts (to apply as amendments)
+- One Piece: Sanji's enhancements awaken in Wano (Raid Suit) and he keeps his emotions; Reiju was also modified (keeps emotions, cannot disobey Judge); add Seraphim, Pacifista, Stussy (first clone), Saturn's experiments.
+- Cowboy Bebop: scientists in "Stray Dog Strut" are on screen and arrested; Gren's experimentation (Jupiter Jazz) is not genetic; the "Monkey Business" virus acts on DNA (Gateway Shuffle); Tongpu (Pierrot le Fou) enhancement experiment.
+- Living with Yourself: the spa gasses and buries its clients; the pitch is that his DNA is "rebuilt/purified"; Miles spent the fertility fund; FDA abduction.
