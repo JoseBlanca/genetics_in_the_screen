@@ -32,7 +32,7 @@ TYPE_LABELS = {"film": "Film", "series": "Series", "episode": "Episode"}
 EVAL_FIELDS = [
     ("overall_portrayal", "Overall portrayal of genetics"),
     ("intervention_outcome", "Outcome of the genetic intervention"),
-    ("geneticist_intent", "Geneticists' intentions"),
+    ("geneticist_framing", "How the geneticist is presented"),
 ]
 
 
@@ -88,16 +88,16 @@ def view_model(entry: dict) -> dict:
 
 # Pie slices in a fixed order, the same in every chart; role -> colour in CSS.
 SLICES = {
-    "geneticist_intent": [("good", "Good", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
-                          ("bad", "Bad", "neg")],  # titles without a geneticist are left out
+    "geneticist_framing": [("hero", "Hero", "pos"), ("neutral", "Neutral", "neu"), ("ambivalent", "Ambivalent", "mix"),
+                           ("villain", "Villain", "neg")],  # titles without a geneticist are left out
     "intervention_outcome": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                              ("negative", "Negative", "neg"), ("not_applicable", "No intervention", "na")],
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
 }
-PIE_ORDER = ["overall_portrayal", "intervention_outcome", "geneticist_intent"]
+PIE_ORDER = ["overall_portrayal", "intervention_outcome", "geneticist_framing"]
 PIE_TITLES = {
-    "geneticist_intent": "Geneticists' intentions",
+    "geneticist_framing": "How the geneticist is presented",
     "intervention_outcome": "Outcome of the genetic intervention",
     "overall_portrayal": "Overall portrayal of genetics",
 }

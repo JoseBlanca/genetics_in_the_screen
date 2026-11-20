@@ -20,7 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RUBRIC = ROOT / "agents" / "evaluate_titles.md"
 
-INTENT = ["good", "bad", "mixed", "neutral", "not_applicable"]
+PURPOSE = ["benevolent", "malevolent", "commercial", "military", "curiosity", "personal", "ideological", "not_stated", "not_applicable"]
+FRAMING = ["hero", "villain", "ambivalent", "neutral", "not_applicable"]
 OUTCOME = ["positive", "negative", "neutral", "mixed", "not_applicable"]
 PORTRAYAL = ["positive", "negative", "neutral", "mixed"]
 AFFILIATION = ["academia", "corporation", "government", "military", "medical", "religious", "criminal",
@@ -38,10 +39,14 @@ def rated(values: list[str]) -> dict:
 
 SCHEMA = {
     "type": "object", "additionalProperties": False,
-    "required": ["overall_portrayal", "intervention_outcome", "geneticist_intent",
+    "required": ["overall_portrayal", "intervention_outcome", "research_purpose", "geneticist_framing",
                  "geneticist_affiliation", "themes", "confidence"],
     "properties": {
-        "geneticist_intent": rated(INTENT),
+        "research_purpose": {
+            "type": "object", "additionalProperties": False, "required": ["rationale", "value"],
+            "properties": {"rationale": {"type": "string"},
+                           "value": {"type": "array", "items": {"enum": PURPOSE}, "minItems": 1}}},
+        "geneticist_framing": rated(FRAMING),
         "intervention_outcome": rated(OUTCOME),
         "overall_portrayal": rated(PORTRAYAL),
         "geneticist_affiliation": {
@@ -72,20 +77,19 @@ CHECKLIST = """
 1. **Who is a geneticist?** Anyone with a scientific role who does something genetic, whatever the
    job title: a psychologist raising an animal to test heredity against environment, a psychiatrist
    running a twin study, a doctor doing genetic tests, a backstory scientist who bred people. A character
-   whose job is genetics or biotech also counts even if the job plays no part in the plot (then intent
-   is `neutral`). Use `not_applicable` for intent ONLY when no such person exists at all.
-2. **`mixed` is rare.** For intent, use `mixed` only if the film itself presents the geneticist as
-   divided, or two main geneticists want opposite things. Good aims with a disastrous result are
-   `good`. Routine professionals inside an unjust system are `neutral`. A likeable entrepreneur who
-   ignores warnings is `mixed`; a profit-seeker the film does not excuse is `bad`.
-   For outcome and portrayal, use `mixed` only when good and bad are of comparable weight; a
-   catastrophe followed by a late fix is still `negative`.
+   whose job is genetics or biotech also counts even if the job plays no part in the plot (then framing
+   is `neutral`). Use `not_applicable` for framing ONLY when no such person exists at all.
+2. **Purpose vs framing.** `research_purpose` describes what the genetic work is for, not whether the person
+   is good. `geneticist_framing` is about the principal geneticist only (whose genetic work drives the plot);
+   secondary scientists do not make it `ambivalent`. Use `ambivalent` only if the film itself presents the
+   principal geneticist as divided. For outcome and portrayal, use `mixed` only when good and bad are of
+   comparable weight; a catastrophe followed by a late fix is still `negative`.
 3. **What is a genetic intervention?** Something genetic actually done: engineering, cloning,
    breeding or selection, genetic tests or sequencing, gene therapy, DNA identification, or an
    experiment on heredity. Diets, ordinary drugs, surgery or care for a patient with a genetic
    disease are NOT genetic interventions: if nothing else genetic is done, outcome is
    `not_applicable`. Example: parents who find a dietary treatment for their son's inherited disease →
-   outcome `not_applicable`, and intent `not_applicable` unless a scientist does genetic work.
+   outcome `not_applicable`, purpose `not_applicable`, framing `not_applicable` unless a scientist does genetic work.
 4. **Portrayal** is about genetic science and its practitioners. When genetics is incidental or only
    the backdrop for a story about something else, portrayal is `neutral`, not `mixed`.
 5. **Themes:** only themes that drive a plot event or are an explicit subject; usually 1 to 3.
@@ -134,7 +138,7 @@ def main() -> int:
         out[imdb_id] = result
         args.output.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
         print(f"[{i}/{len(titles)}] {imdb_id} {t['title']}: {result['overall_portrayal']['value']}, "
-              f"{result['intervention_outcome']['value']}, {result['geneticist_intent']['value']} "
+              f"{result['intervention_outcome']['value']}, {result['geneticist_framing']['value']} "
               f"({time.monotonic() - start:.0f} s)", flush=True)
     print(f"{len(out)}/{len(titles)} rated")
     return 0 if len(out) == len(titles) else 1

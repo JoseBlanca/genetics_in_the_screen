@@ -55,7 +55,7 @@ def build_entry(spec: dict) -> dict:
         "plot": {"en": "pending", "es": "pending"},
         "genetics_summary": {"en": "pending", "es": "pending"},
         "evaluation": {k: "pending" for k in
-                       ["overall_portrayal", "intervention_outcome", "geneticist_intent", "geneticist_affiliation"]},
+                       ["overall_portrayal", "intervention_outcome", "research_purpose", "geneticist_framing", "geneticist_affiliation"]},
         "themes": "pending",
         "curator_rating": {
             "geneticist_intent": "not_classified",

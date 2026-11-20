@@ -193,7 +193,8 @@
       "required": [
         "overall_portrayal",
         "intervention_outcome",
-        "geneticist_intent",
+        "research_purpose",
+        "geneticist_framing",
         "geneticist_affiliation"
       ],
       "properties": {
@@ -278,7 +279,57 @@
             }
           ]
         },
-        "geneticist_intent": {
+        "research_purpose": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "enum": [
+                      "benevolent",
+                      "malevolent",
+                      "commercial",
+                      "military",
+                      "curiosity",
+                      "personal",
+                      "ideological",
+                      "not_stated",
+                      "not_applicable"
+                    ]
+                  }
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        },
+        "geneticist_framing": {
           "oneOf": [
             {
               "const": "pending"
@@ -296,9 +347,9 @@
               "properties": {
                 "value": {
                   "enum": [
-                    "good",
-                    "bad",
-                    "mixed",
+                    "hero",
+                    "villain",
+                    "ambivalent",
                     "neutral",
                     "not_applicable"
                   ]

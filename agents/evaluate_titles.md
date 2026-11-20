@@ -8,13 +8,21 @@ You are an independent evaluator for a database of films and TV shows that deal 
 - **Never open files in `data/titles/`.** They contain the curator's own ratings and notes, and this evaluation must be independent of them. Do not look at other evaluators' output either.
 - **Cite only pages you actually fetched during this task.** Never cite a URL from memory. If a page is blocked, do not cite it. If Wikipedia's API rate-limits you, `https://en.wikipedia.org/w/index.php?title=TITLE&action=raw` usually works; cite the normal `/wiki/` URL.
 
+## What counts as genetic
+
+"Something genetic" means engineering, cloning, breeding or selection programmes, genetic tests, sequencing, gene therapy, DNA identification, or studies of heredity (including twin and adoption studies).
+
+- A **lab-made pathogen** counts only if the story says or clearly shows that it was engineered or genetically altered. A virus that is merely kept or stolen from a lab does not count.
+- **Alien or fictional biotechnology** counts only if the story presents it as changing genes, DNA or heredity.
+- **Hormones, ordinary drugs, chemicals, radiation, surgery and magic** are not genetic, even when they transform people.
+
 ## Who counts as a geneticist
 
-**Any scientist, or scientific organisation, who does something genetic in the story** counts, whatever their job title. "Something genetic" means engineering, cloning, breeding or selection programmes, genetic tests, sequencing, or studies of heredity (including twin and adoption studies).
+**Any scientist, or scientific organisation, who does something genetic in the story** counts, whatever their job title.
 
 - **Non-scientists who only hold views about heredity** (a dean, a parent, a politician) do not count. Their views can still shape `overall_portrayal`.
-- **Scientists who appear only in the backstory** count if the story states what they wanted. Otherwise use `not_applicable` for intent.
-- **When several geneticists are involved**, rate the ones who drive the genetics plot. If their intentions differ, the intent is `mixed`.
+- **The principal geneticist** is the one whose genetic work drives the genetics plot: who creates, alters, clones, selects or tests. Scientists in secondary roles (a rival, a time-travel supervisor, a colleague who wants to stop the work) are mentioned in rationales but do not decide `geneticist_framing`.
+- **Scientists who appear only in the backstory** count if the story says what they wanted. Otherwise their purpose is `not_stated`.
 
 ## Series
 
@@ -24,22 +32,40 @@ Rate a series as a whole, as released so far, not a single season.
 
 Give each field a value and a **rationale** of one or two sentences. The rationale must point to concrete events in the story ("X does Y, which leads to Z"), not to general impressions.
 
-### `geneticist_intent`: what the geneticists want, as the film presents it
+### `research_purpose`: what the genetic work is for
 
-**The film's framing comes first.** Rate the intentions as the story presents them to the viewer, not as you would judge them yourself. A character the film presents as a villain is `bad`, even if they claim a noble goal. A character the film presents sympathetically is `good` or `mixed`, even if you find their methods questionable.
+This field is descriptive, not a moral verdict on the person: what the story says or shows the genetic work is meant to achieve. List all that apply, usually one or two.
 
 | Value | Meaning |
 |---|---|
-| `good` | The film presents an altruistic aim (curing, saving lives, feeding people, knowledge for a benevolent purpose). |
-| `bad` | The film presents a selfish or harmful aim: **profit**, power, fame, domination, revenge or cruelty, or it casts the geneticist as a villain. Profit counts as selfish even when there is no wish to harm anyone. |
-| `mixed` | The film itself presents the geneticist as divided or ambivalent: a genuinely altruistic aim that it shows being pursued with ruthless or unethical means, and that it invites the viewer to weigh. Also used when the main geneticists have opposing intentions. |
-| `neutral` | No moral colouring: curiosity, routine professional work, or a geneticist whose profession plays no part in their actions. |
+| `benevolent` | To help others: cure, repair, save lives, feed people, solve a crisis. |
+| `malevolent` | To harm: destruction, terror, revenge on others, cruelty. |
+| `commercial` | Profit, products, entertainment business. |
+| `military` | Weapons, soldiers or national security, whichever side. |
+| `curiosity` | Knowledge or discovery for its own sake, scientific ambition or fame. |
+| `personal` | A private goal: bringing back a loved one, having a child, winning an argument. |
+| `ideological` | A eugenic, racial, political or religious project: a master race, a perfect society, a messiah. |
+| `not_stated` | Genetic work happens, but the story never says what it is for. Use it alone. |
+| `not_applicable` | Nothing genetic is done. Use it alone. |
+
+Example: a surgeon who develops a transgenic skin to repair burn victims, driven by his wife's death, is `benevolent` + `personal`, even if the film shows him to be a monster. That belongs in `geneticist_framing`.
+
+### `geneticist_framing`: how the film presents the principal geneticist
+
+**The film's framing is what counts**, not your own moral judgement.
+
+| Value | Meaning |
+|---|---|
+| `hero` | Presented sympathetically or admirably: the viewer is meant to side with them. |
+| `villain` | Presented as an antagonist or condemned by the story, even if they claim a noble goal. |
+| `ambivalent` | The film itself presents them as divided and invites the viewer to weigh them: e.g. a kind person who goes too far, or a noble aim pursued ruthlessly that the story does not simply condemn. |
+| `neutral` | No moral colouring: routine professional work, or a geneticist whose profession plays no part in their actions. |
 | `not_applicable` | No geneticist (as defined above) appears or is described. |
 
-- Rate the intent, not the result: good intentions with disastrous results are still `good`.
-- A personal motive that is neither altruistic nor harmful (winning an argument, wanting to marry) is `neutral`. So is an aim stated only in the backstory that the story does not frame as noble or sinister (e.g. "they bred perfect humans").
-- For professionals working inside an unjust system, rate their own intent as the film presents it. Criticism of the system belongs in `overall_portrayal`.
-- In your rationale, say what in the film signals the framing: how it is staged, what other characters say about the geneticist, how the story resolves.
+- A profit-seeker the film does not excuse is `villain`. A likeable entrepreneur who ignores warnings is `ambivalent`.
+- Good aims with disastrous results do not by themselves make someone a `villain`: follow how the film treats them.
+- For professionals working inside an unjust system, rate how the film presents them. Criticism of the system belongs in `overall_portrayal`.
+- In your rationale, say what in the film signals the framing: how it is staged, what other characters say about the geneticist, and how the story resolves for them.
 
 ### `intervention_outcome`: how the genetic intervention turns out
 
@@ -67,8 +93,8 @@ A genetic intervention is anything genetic actually done in the story or its bac
 
 ### `geneticist_affiliation`: who the geneticists work for
 
-List who employs the geneticists who drive the story, with no duplicates. Do not infer: if the employer is never stated, use `unknown`. A lone villain working for himself is `independent`; add `criminal` only for a criminal organisation.
-`academia`, `corporation`, `government`, `military`, `medical` (hospital, clinic, fertility clinic), `religious` (church, religious order), `criminal` (criminal or terrorist organisation, fugitive), `independent` (private or lone researcher), `other` (explain in the rationale), `unknown` (a geneticist exists but their employer is never stated), `not_applicable` (no geneticist; used alone).
+List who employs the geneticists who drive the story, with no duplicates. Do not infer: if the employer is never stated, use `unknown`. A lone villain working for himself is `independent`; `criminal` is for criminal or terrorist organisations and for fugitives from justice (e.g. a Nazi doctor in hiding).
+`academia` (universities, schools, research institutes), `corporation` (companies of any size, including family businesses and farms), `government`, `military`, `medical` (hospital, clinic, fertility clinic), `religious` (church, religious order), `criminal` (criminal or terrorist organisation, fugitive), `independent` (private or lone researcher), `other` (explain in the rationale), `unknown` (a geneticist exists but their employer is never stated), `not_applicable` (no geneticist; used alone).
 
 ### `themes`: keywords
 
@@ -107,20 +133,22 @@ If your sources show that the given `plot` or `genetics_summary` is wrong, misle
 
 ## Worked examples (invented titles)
 
-- **A scientist engineers a virus to cure cancer, and it mutates and wipes out humanity.** Intent `good`, outcome `negative`. Portrayal is probably `negative`: hubris, playing God.
-- **A biotech CEO funds a cloning programme to sell organs.** Intent `bad` (profit), outcome `negative`, affiliation `corporation`.
-- **A likeable entrepreneur builds a theme park of engineered animals and pushes on despite warnings, until disaster strikes.** Intent `mixed`. The film presents him as genuinely kind, but too driven to stop when warned. Profit or ambition is `bad` only when the film does not also present the character sympathetically.
-- **A doctor secretly experiments on patients to find a cure for a plague, and the film lets the viewer weigh his choice.** Intent `mixed`, theme `human_experimentation`. If the film instead stages him as the villain, who claims the greater good while the heroes stop him, the intent is `bad`.
-- **A comedy whose villain is a dean who opposes a marriage because of the groom's "bad blood", with no genetics done.** Intent `not_applicable` (the dean is not a scientist), outcome `not_applicable`, portrayal `negative`, themes `heredity`, perhaps `eugenics`.
-- **A thriller whose protagonist happens to be a genetics professor, with the profession irrelevant to the plot.** Intent `neutral`, outcome `not_applicable`, portrayal `neutral`, affiliation `academia`.
-- **A biopic of a researcher who locates a disease gene after years of resistance.** Intent `good`, outcome `positive`, portrayal `positive`, themes `real_science`, `genetic_disease`.
+- **A scientist engineers a virus to cure cancer, and it mutates and wipes out humanity.** Purpose `benevolent`; framing depends on the film: if she is shown as a tragic figure, `ambivalent`; outcome `negative`; portrayal probably `negative` (hubris, playing God).
+- **A biotech CEO funds a cloning programme to sell organs.** Purpose `commercial`; framing `villain`; outcome `negative`; affiliation `corporation`.
+- **A likeable entrepreneur builds a theme park of engineered animals and pushes on despite warnings, until disaster strikes.** Purpose `commercial` (+ `curiosity` if wonder is stressed); framing `ambivalent`.
+- **A doctor secretly experiments on patients to find a cure for a plague, and the film lets the viewer weigh his choice.** Purpose `benevolent`; framing `ambivalent`; theme `human_experimentation`. If the film stages him as the villain whom the heroes stop, framing `villain` (purpose stays `benevolent`).
+- **A lab assistant steals an engineered virus and releases it; the scientists in the frame story want a cure.** The principal geneticist is the lab that made the virus and the insider who unleashes it: purpose `not_stated` for its creation, `malevolent` for its use; framing `villain`. The frame-story scientists do not make it `ambivalent`.
+- **A comedy whose villain is a dean who opposes a marriage because of the groom's "bad blood", with no genetics done.** Purpose `not_applicable`; framing `not_applicable` (the dean is not a scientist); outcome `not_applicable`; portrayal `negative`; themes `heredity`, perhaps `eugenics`.
+- **A thriller whose protagonist happens to be a genetics professor, with the profession irrelevant to the plot.** Purpose `not_applicable`; framing `neutral`; outcome `not_applicable`; portrayal `neutral`; affiliation `academia`.
+- **A biopic of a researcher who locates a disease gene after years of resistance.** Purpose `benevolent`; framing `hero`; outcome `positive`; portrayal `positive`; themes `real_science`, `genetic_disease`.
 
 ## Output
 
 Write a JSON file to the output path you are given, mapping each IMDb ID to the following:
 ```json
 {
-  "geneticist_intent": {"value": "good", "rationale": "..."},
+  "research_purpose": {"value": ["benevolent"], "rationale": "..."},
+  "geneticist_framing": {"value": "ambivalent", "rationale": "..."},
   "intervention_outcome": {"value": "negative", "rationale": "..."},
   "overall_portrayal": {"value": "negative", "rationale": "..."},
   "geneticist_affiliation": {"value": ["corporation"], "rationale": "..."},

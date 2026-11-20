@@ -17,13 +17,13 @@ Two independent evaluators rated the same titles using the rubric in `agents/eva
 
 For each disagreement you are given, write the following:
 ```json
-{"imdb_id": "...", "field": "geneticist_intent", "final": "mixed",
+{"imdb_id": "...", "field": "geneticist_framing", "final": "ambivalent",
  "chosen": "A",
  "rationale": "One or two sentences: why this value, citing the story and the rubric.",
  "sources": ["https://..."]}
 ```
 - `chosen` is `A`, `B` or `neither`.
-- For list fields (`geneticist_affiliation`, `themes`), `final` is the full list.
+- For list fields (`research_purpose`, `geneticist_affiliation`, `themes`), `final` is the full list.
 
 Write a JSON list of these objects to the output path you are given. Check that it is valid JSON. Do not commit.
 
