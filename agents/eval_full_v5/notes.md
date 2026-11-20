@@ -108,3 +108,9 @@ full plots from subtitle transcripts (springfieldspringfield.co.uk), fan wikis (
 - One Piece: Sanji's enhancements awaken in Wano (Raid Suit) and he keeps his emotions; Reiju was also modified (keeps emotions, cannot disobey Judge); add Seraphim, Pacifista, Stussy (first clone), Saturn's experiments.
 - Cowboy Bebop: scientists in "Stray Dog Strut" are on screen and arrested; Gren's experimentation (Jupiter Jazz) is not genetic; the "Monkey Business" virus acts on DNA (Gateway Shuffle); Tongpu (Pierrot le Fou) enhancement experiment.
 - Living with Yourself: the spa gasses and buries its clients; the pitch is that his DNA is "rebuilt/purified"; Miles spent the fertility fund; FDA abduction.
+
+## Re-rating of 18 titles with new dossiers (Claude): done, claude_redo.json
+- No low-confidence titles. Rubric questions: ruthless cure (Biohackers) -> mixed/villain; private goals affecting others (clients, parents, coaches);
+  unseen alien seeders and antidote-makers as practitioners; One Piece portrayal mixed.
+- Theme proposal again: reproductive_technology.
+- Truncated dossiers (hit max_tokens; last section missing): tt9028138 A Dangerous Idea, tt2234222. Regenerate with a higher limit when the GPU is free.
