@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RUBRIC = ROOT / "agents" / "evaluate_titles.md"
 
-PURPOSE = ["benevolent", "malevolent", "commercial", "military", "curiosity", "personal", "ideological", "not_stated", "not_applicable"]
+PURPOSE = ["benevolent", "malevolent", "commercial", "military", "curiosity", "revenge", "personal", "ideological", "not_stated", "not_applicable"]
 FRAMING = ["hero", "villain", "ambivalent", "neutral", "not_applicable"]
 VALENCE = ["positive", "negative", "mixed", "neutral", "not_applicable"]
 OUTCOME = ["positive", "negative", "neutral", "mixed", "not_applicable"]

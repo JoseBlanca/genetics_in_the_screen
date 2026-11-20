@@ -40,25 +40,26 @@ This field is descriptive, not a moral verdict on the person: what the story say
 | Value | Meaning |
 |---|---|
 | `benevolent` | To help others: cure, repair, save lives, feed people, solve a crisis. |
-| `malevolent` | To harm others: destruction, terror, revenge, cruelty, punishment. |
+| `malevolent` | To harm others: destruction, terror, cruelty. |
+| `revenge` | To avenge a wrong: punishing someone held responsible. Whether it reads as justice or as cruelty goes into `purpose_valence`. |
 | `commercial` | Profit, products, entertainment business. |
 | `military` | Weapons, soldiers or national security, whichever side. |
 | `curiosity` | Knowledge or discovery for its own sake, scientific ambition or fame. |
-| `personal` | A private goal that does not aim to harm anyone: bringing back a loved one, having a child, winning an argument. (Revenge is `malevolent`.) |
+| `personal` | A private goal that does not aim at anyone: bringing back a loved one, having a child, winning an argument. (Revenge has its own value.) |
 | `ideological` | A eugenic, racial, political or religious project: a master race, a perfect society, a messiah. |
 | `not_stated` | Genetic work happens, but the story says nothing about what any of it is for. Use it alone. |
 | `not_applicable` | Nothing genetic is done. Use it alone. |
 
-Example: a surgeon who develops a transgenic skin to repair burn victims, driven by his wife's death, and who also uses it to transform by force the man he blames for his daughter's fate, is `benevolent` + `personal` + `malevolent` (valence `mixed`), whatever the film makes of him. How the film presents him belongs in `geneticist_framing`.
+Example: a surgeon who develops a transgenic skin to repair burn victims, driven by his wife's death, and who also uses it to transform by force the man he blames for his daughter's fate, is `benevolent` + `personal` + `revenge`. If the film presents that revenge as monstrous, the valence is `mixed` (a healing aim and a cruel one). How the film presents him belongs in `geneticist_framing`.
 
 ### `purpose_valence`: does the genetic work aim to help or to harm?
 
-One value summarising `research_purpose` from the point of view of the people affected:
+One value summarising `research_purpose`. **As everywhere in this rubric, follow the film's framing of the aim**, not your own moral view. For example, revenge the film presents as justice (the audience is invited to cheer it) is `positive` or `mixed`; revenge it presents as cruelty is `negative`.
 
 | Value | Meaning |
 |---|---|
-| `positive` | It aims to help others (cure, feed, save, protect). |
-| `negative` | It aims to harm others, or serves a project that harms them: weapons, domination, eugenic or racial programmes, revenge, exploitation. |
+| `positive` | The film presents the aim as good: helping others (cure, feed, save, protect), or justice. |
+| `negative` | The film presents the aim as harmful: weapons, domination, eugenic or racial programmes, exploitation, revenge framed as cruelty. |
 | `mixed` | It aims both to help and to harm (e.g. a cure tested by maiming people on purpose, or the surgeon above). |
 | `neutral` | It aims neither to help nor to harm others: curiosity, profit from a harmless product, a private goal. |
 | `not_applicable` | Nothing genetic is done, or its purpose is `not_stated`. |
