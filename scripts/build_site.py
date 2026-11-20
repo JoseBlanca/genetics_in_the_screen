@@ -152,6 +152,26 @@ def preview_values(directory: Path) -> dict[str, list[str]]:
     return {f: [r[f]["value"] for r in ratings if f in r] for f in SLICES}
 
 
+GENRE_LABELS = {
+    "science_fiction": "Science fiction", "horror": "Horror", "thriller": "Thriller", "crime_mystery": "Crime & mystery",
+    "action": "Action", "adventure": "Adventure", "drama": "Drama", "comedy": "Comedy", "fantasy": "Fantasy",
+    "animation": "Animation", "documentary": "Documentary", "superhero": "Superhero", "family": "Family",
+}
+
+
+def genre_bars(entries: list[dict]) -> dict | None:
+    """Share of titles per genre (titles can have several), largest first."""
+    tagged = [e["tags"]["genre"]["values"] for e in entries if isinstance(e.get("tags", {}).get("genre"), dict)]
+    if not tagged:
+        return None
+    n = len(tagged)
+    counts = {g: sum(g in vals for vals in tagged) for g in GENRE_LABELS}
+    top = max(counts.values())
+    bars = [{"label": GENRE_LABELS[g], "count": c, "pct": round(100 * c / n), "width": round(100 * c / top, 1)}
+            for g, c in sorted(counts.items(), key=lambda kv: -kv[1]) if c]
+    return {"n": n, "bars": bars}
+
+
 def search_record(vm: dict) -> dict:
     return {
         "id": vm["id"],
@@ -210,7 +230,7 @@ def main() -> None:
         charts = build_charts({f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)]
                                for f in SLICES}, preview=False)
     html = env.get_template("index.html").render(
-        root="", charts=charts, titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, genres=genre_bars(entries), titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 

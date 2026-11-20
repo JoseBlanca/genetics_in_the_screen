@@ -8,7 +8,7 @@
   <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes · {{ n_documentaries }} documentaries</p>
 </section>
 
-{% if charts %}
+{% if charts or genres %}
 {% include "charts.html" %}
 {% endif %}
 

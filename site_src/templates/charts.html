@@ -1,5 +1,6 @@
 <section class="results" aria-labelledby="results-title">
   <h2 id="results-title" class="visually-hidden">How genetics is portrayed</h2>
+  {% if charts %}
   {% if charts.preview %}<p class="preview-note">Preview: based on {{ charts.n }} pilot titles, not the full list.</p>{% endif %}
   <div class="pies">
     {% for c in charts.pies %}
@@ -18,4 +19,19 @@
     </figure>
     {% endfor %}
   </div>
+  {% endif %}
+  {% if genres %}
+  <figure class="genres">
+    <figcaption>Genres <span class="muted">(share of {{ genres.n }} titles; a title can have several genres)</span></figcaption>
+    <ul class="bars">
+      {% for b in genres.bars %}
+      <li title="{{ b.label }}: {{ b.count }} of {{ genres.n }} titles ({{ b.pct }}%)">
+        <span class="bar-label">{{ b.label }}</span>
+        <span class="bar-track"><span class="bar" style="width: {{ b.width }}%"></span></span>
+        <span class="bar-value">{{ b.count }} <span class="muted">({{ b.pct }}%)</span></span>
+      </li>
+      {% endfor %}
+    </ul>
+  </figure>
+  {% endif %}
 </section>

@@ -14,6 +14,7 @@
   --c-neg: #e34948;
   --c-neu: #8a8984;
   --c-na: #d6d5d0;
+  --c-bar: #2a78d6;
   /* Badge text: darker steps of the same hues for 4.5:1 text contrast. */
   --t-pos: #006b00; --t-mix: #8a5a00; --t-neg: #b3302f; --t-neu: #52514e; --t-na: #6f6e69;
   --radius: 10px;
@@ -37,6 +38,7 @@
     --c-neg: #c4383a;
     --c-neu: #8a8984;
     --c-na: #4a4a46;
+    --c-bar: #3987e5;
     --t-pos: #5cc99c; --t-mix: #e8b44a; --t-neg: #f08a86; --t-neu: #c3c2b7; --t-na: #9a998f;
   }
 }
@@ -166,3 +168,15 @@ main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; paddi
   .prev-next { flex-direction: column; text-align: center; }
   .prev-next a:first-child, .prev-next a:last-child { text-align: center; }
 }
+
+/* ---------- genre bars ---------- */
+.genres { margin: 2rem 0 0; max-width: 40rem; }
+.genres figcaption { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.6rem; }
+.genres figcaption .muted { font-weight: 400; font-size: 0.85rem; }
+.bars { list-style: none; margin: 0; padding: 0; font-size: 0.88rem; }
+.bars li { display: grid; grid-template-columns: 8.5rem 1fr 5.5rem; align-items: center; gap: 0.6rem; padding: 0.15rem 0; }
+.bar-track { height: 0.75rem; }
+.bar { display: block; height: 100%; background: var(--c-bar); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bars li:hover .bar { opacity: 0.85; }
+.bar-value { font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 34rem) { .bars li { grid-template-columns: 6.5rem 1fr 4.8rem; } }
