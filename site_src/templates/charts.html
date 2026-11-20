@@ -1,7 +1,6 @@
 <section class="results" aria-labelledby="results-title">
   <h2 id="results-title" class="visually-hidden">How genetics is portrayed</h2>
   {% if charts %}
-  {% if charts.preview %}<p class="preview-note">Preliminary: ratings by a single evaluator for {{ charts.n }} titles, before cross-checking with a second model.</p>{% endif %}
   <div class="pies">
     {% for c in charts.pies %}
     <figure class="pie">
