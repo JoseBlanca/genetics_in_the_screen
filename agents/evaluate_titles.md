@@ -69,7 +69,7 @@ One value summarising the **main** aim as the film presents it. If secondary aim
 |---|---|
 | `positive` | The film presents the aim as good: helping others (cure, feed, save, protect), or justice. |
 | `negative` | The film presents the aim as harmful or selfish: weapons, domination, eugenic or racial programmes, exploitation, **profit**, or revenge framed as cruelty. |
-| `mixed` | The aim both helps and harms with real weight on each side, e.g. healing burns but also a monstrous revenge. |
+| `mixed` | The aim both helps and harms with real weight on each side, e.g. a surgeon whose transgenic skin genuinely aims to heal burn victims and who also uses it for a monstrous revenge; both aims drive the story. |
 | `neutral` | The aim neither helps nor harms others: curiosity, or a private goal with no effect on anyone else. |
 | `not_applicable` | The purpose is `not_stated`. |
 
@@ -92,7 +92,7 @@ One value summarising the **main** aim as the film presents it. If secondary aim
 - In the rationale, say what in the film signals the framing: how it is staged, what other characters say about the practitioner, and how the story resolves for them.
 
 #### `affiliation`: who they work for
-A list with no duplicates. Do not infer: if the employer is never stated, use `unknown`.
+A list with no duplicates. Do not guess: if the employer is never stated, use `unknown`. Partly stated employers count: a private lab under contract to the navy is `corporation` + `military`; a state programme (e.g. a Nazi programme) is `government`, plus `military` if the military runs it.
 `academia` (universities, schools, research institutes), `corporation` (companies of any size, including family businesses and farms), `government`, `military`, `medical` (hospital, clinic, fertility clinic), `religious` (church, religious order), `criminal` (criminal or terrorist organisations, and fugitives from justice such as a Nazi doctor in hiding), `independent` (a private or lone actor working for themselves), `other` (explain in the rationale), `unknown`.
 
 #### `rationale`
@@ -148,6 +148,7 @@ List every theme that applies substantively, usually between 1 and 5, only from 
 | `de_extinction` | |
 | `evolution` | Evolution, including accelerated evolution |
 | `human_experimentation` | Research on people without valid consent |
+| `animal_experimentation` | Cruel or ethically questioned experiments on animals |
 | `religion` | Genetics entangled with faith, divinity or messiahs |
 | `real_science` | Biographies, documentaries or dramatisations of real research |
 
