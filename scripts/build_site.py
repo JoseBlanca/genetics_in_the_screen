@@ -97,19 +97,19 @@ def view_model(entry: dict) -> dict:
 
 # Pie slices in a fixed order, the same in every chart; role -> colour in CSS.
 SLICES = {
-    "framing_category": [("heroes", "Heroes only", "pos"), ("ambivalent_or_neutral", "Ambivalent or neutral", "neu"),
-                         ("heroes_and_villains", "Heroes and villains", "mix"), ("villains", "Villains only", "neg")],
-    # titles where nobody does genetic work are left out
-    "intervention_outcome": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
-                             ("negative", "Negative", "neg"), ("not_applicable", "No intervention", "na")],
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
+    "people_category": [("heroes", "Heroes", "pos"), ("other", "Other (ambivalent, neutral or both)", "neu"),
+                        ("villains", "Villains", "neg")],
+    "aims_category": [("helps", "To help", "pos"), ("neither", "Neither", "neu"), ("both", "Both", "mix"),
+                      ("harms", "To harm", "neg")],
+    # titles where nobody does genetic work ("none") are left out of the last two
 }
-PIE_ORDER = ["overall_portrayal", "intervention_outcome", "framing_category"]
+PIE_ORDER = ["overall_portrayal", "people_category", "aims_category"]
 PIE_TITLES = {
-    "framing_category": "Are the people doing the genetics heroes or villains?",
-    "intervention_outcome": "Outcome of the genetic intervention",
-    "overall_portrayal": "Overall portrayal of genetics",
+    "overall_portrayal": "How does genetics come across?",
+    "people_category": "Are the people doing the genetics heroes or villains?",
+    "aims_category": "Is the genetics meant to help or to harm?",
 }
 
 
@@ -147,8 +147,10 @@ def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
 
 
 def preview_values(directory: Path) -> dict[str, list[str]]:
-    """Trial ratings in DIR/claude.json (rubric v5 format) for previewing the charts."""
-    ratings = [derive(r) for r in json.loads((directory / "claude.json").read_text()).values()]
+    """Ratings in DIR/claude*.json (rubric v5 format), e.g. one evaluator before cross-checking."""
+    ratings = []
+    for f in sorted(directory.glob("claude*.json")):
+        ratings += [derive(r) for r in json.loads(f.read_text()).values()]
     return {f: [r[f]["value"] for r in ratings if f in r] for f in SLICES}
 
 

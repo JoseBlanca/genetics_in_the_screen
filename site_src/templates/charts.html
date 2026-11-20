@@ -1,11 +1,11 @@
 <section class="results" aria-labelledby="results-title">
   <h2 id="results-title" class="visually-hidden">How genetics is portrayed</h2>
   {% if charts %}
-  {% if charts.preview %}<p class="preview-note">Preview: based on {{ charts.n }} pilot titles, not the full list.</p>{% endif %}
+  {% if charts.preview %}<p class="preview-note">Preliminary: ratings by a single evaluator for {{ charts.n }} titles, before cross-checking with a second model.</p>{% endif %}
   <div class="pies">
     {% for c in charts.pies %}
     <figure class="pie">
-      <figcaption>{{ c.title }}</figcaption>
+      <figcaption>{{ c.title }} <span class="muted">({{ c.n }} titles)</span></figcaption>
       <svg viewBox="-100 -100 200 200" role="img" aria-label="{{ c.title }}: {% for s in c.slices %}{{ s.label }} {{ s.pct }}%{{ ', ' if not loop.last }}{% endfor %}">
         {% for s in c.slices %}
         <path class="slice r-{{ s.role }}" d="{{ s.path }}"><title>{{ s.label }}: {{ s.count }} of {{ c.n }} ({{ s.pct }}%)</title></path>

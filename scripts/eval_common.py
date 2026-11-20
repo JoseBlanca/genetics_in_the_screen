@@ -20,6 +20,31 @@ def framing_category(framings: set[str]) -> str:
     return "ambivalent_or_neutral"
 
 
+def people_category(framings: set[str]) -> str:
+    """Simplified for the main page: heroes only, villains only, or other (ambivalent, neutral, or both)."""
+    if not framings:
+        return "none"
+    if framings == {"hero"}:
+        return "heroes"
+    if framings == {"villain"}:
+        return "villains"
+    return "other"
+
+
+def aims_category(valences: set[str]) -> str:
+    """Do the practitioners' aims help or harm? helps / harms / both / neither / none."""
+    if not valences:
+        return "none"
+    pos, neg = "positive" in valences, "negative" in valences
+    if "mixed" in valences or (pos and neg):
+        return "both"
+    if pos:
+        return "helps"
+    if neg:
+        return "harms"
+    return "neither"
+
+
 def derive(rating: dict) -> dict:
     """Add derived fields (each shaped like a rated field: {"value", "rationale"}) to one title's rating."""
     pr = rating.get("practitioners", [])
@@ -31,6 +56,8 @@ def derive(rating: dict) -> dict:
     out = dict(rating)
     out.update({
         "framing_category": {"value": framing_category(framings), "rationale": rationale},
+        "people_category": {"value": people_category(framings), "rationale": rationale},
+        "aims_category": {"value": aims_category(valences), "rationale": rationale},
         "has_villain": {"value": "yes" if "villain" in framings else "no", "rationale": rationale},
         "has_hero": {"value": "yes" if "hero" in framings else "no", "rationale": rationale},
         "framing_set": {"value": sorted(framings), "rationale": rationale},
