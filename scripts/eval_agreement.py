@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SINGLE = ["geneticist_framing", "intervention_outcome", "overall_portrayal"]
+SINGLE = ["geneticist_framing", "purpose_valence", "intervention_outcome", "overall_portrayal"]
 SETS = ["research_purpose", "geneticist_affiliation", "themes"]
 
 
@@ -43,7 +43,7 @@ def curator_view(entry: dict) -> dict[str, str]:
     view = {}
     if (v := val("geneticist_intent")) in ("harmful", "beneficial"):
         # the curator's "intentions" read as the purpose of the research
-        view["research_purpose"] = {"harmful": "malevolent", "beneficial": "benevolent"}[v]
+        view["purpose_valence"] = {"harmful": "negative", "beneficial": "positive"}[v]
     if val("consequences_clearly_positive") == "yes":
         view["intervention_outcome"] = "positive"
     elif val("action_causes_harm") == "yes":
@@ -100,16 +100,16 @@ def main() -> None:
                 lines += [f"**{f}**", "", f"- A: **{va}**: {ra}", f"- B: **{vb}**: {rb}", ""]
 
     lines += ["## Compared with the curator's original ratings", "",
-              "Approximate mapping: dañinas→purpose malevolent, beneficiosas→purpose benevolent; 'consecuencias claramente positivas'→positive outcome; "
+              "Approximate mapping: dañinas→purpose valence negative, beneficiosas→positive; 'consecuencias claramente positivas'→positive outcome; "
               "'la acción causa daño'→negative outcome; 'genetista nazi'→keyword nazi.", ""]
     for i in ids:
         entry = json.loads((ROOT / "data" / "titles" / f"{i}.json").read_text())
         cur = curator_view(entry)
         rows = []
-        for f in ("research_purpose", "intervention_outcome"):
+        for f in ("purpose_valence", "intervention_outcome"):
             if f in cur:
                 va, vb = A[i][f]["value"], B[i][f]["value"]
-                hit = (lambda v: cur[f] in v) if f == "research_purpose" else (lambda v: cur[f].startswith(v))
+                hit = lambda v: cur[f].startswith(v)
                 if not (hit(va) and hit(vb)):
                     rows.append(f"- {f}: curator **{cur[f]}**, A **{va}**, B **{vb}**")
         nazi_a, nazi_b = ("yes" if "nazi" in A[i]["themes"] else "no"), ("yes" if "nazi" in B[i]["themes"] else "no")

@@ -194,6 +194,7 @@
         "overall_portrayal",
         "intervention_outcome",
         "research_purpose",
+        "purpose_valence",
         "geneticist_framing",
         "geneticist_affiliation"
       ],
@@ -312,6 +313,47 @@
                       "not_applicable"
                     ]
                   }
+                },
+                "rationale": {
+                  "$ref": "#/$defs/nonempty_string"
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                },
+                "reviewed": {
+                  "$ref": "#/$defs/reviewed"
+                },
+                "process": {
+                  "$ref": "#/$defs/eval_process"
+                }
+              }
+            }
+          ]
+        },
+        "purpose_valence": {
+          "oneOf": [
+            {
+              "const": "pending"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value",
+                "rationale",
+                "origin",
+                "reviewed",
+                "process"
+              ],
+              "properties": {
+                "value": {
+                  "enum": [
+                    "positive",
+                    "negative",
+                    "mixed",
+                    "neutral",
+                    "not_applicable"
+                  ]
                 },
                 "rationale": {
                   "$ref": "#/$defs/nonempty_string"

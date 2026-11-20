@@ -22,6 +22,7 @@ RUBRIC = ROOT / "agents" / "evaluate_titles.md"
 
 PURPOSE = ["benevolent", "malevolent", "commercial", "military", "curiosity", "personal", "ideological", "not_stated", "not_applicable"]
 FRAMING = ["hero", "villain", "ambivalent", "neutral", "not_applicable"]
+VALENCE = ["positive", "negative", "mixed", "neutral", "not_applicable"]
 OUTCOME = ["positive", "negative", "neutral", "mixed", "not_applicable"]
 PORTRAYAL = ["positive", "negative", "neutral", "mixed"]
 AFFILIATION = ["academia", "corporation", "government", "military", "medical", "religious", "criminal",
@@ -39,13 +40,14 @@ def rated(values: list[str]) -> dict:
 
 SCHEMA = {
     "type": "object", "additionalProperties": False,
-    "required": ["overall_portrayal", "intervention_outcome", "research_purpose", "geneticist_framing",
+    "required": ["overall_portrayal", "intervention_outcome", "research_purpose", "purpose_valence", "geneticist_framing",
                  "geneticist_affiliation", "themes", "confidence"],
     "properties": {
         "research_purpose": {
             "type": "object", "additionalProperties": False, "required": ["rationale", "value"],
             "properties": {"rationale": {"type": "string"},
                            "value": {"type": "array", "items": {"enum": PURPOSE}, "minItems": 1}}},
+        "purpose_valence": rated(VALENCE),
         "geneticist_framing": rated(FRAMING),
         "intervention_outcome": rated(OUTCOME),
         "overall_portrayal": rated(PORTRAYAL),
@@ -74,8 +76,8 @@ CHECKLIST = """
 
 ## Checklist: apply these before answering
 
-1. **Who is a geneticist?** Anyone with a scientific role who does something genetic, whatever the
-   job title: a psychologist raising an animal to test heredity against environment, a psychiatrist
+1. **Who carries out the genetics?** Any character who carries out or deploys genetic work, scientist or not,
+   human or not (a farmer breeding animals, a villain using stolen genetic technology). For example a psychologist raising an animal to test heredity against environment, a psychiatrist
    running a twin study, a doctor doing genetic tests, a backstory scientist who bred people. A character
    whose job is genetics or biotech also counts even if the job plays no part in the plot (then framing
    is `neutral`). Use `not_applicable` for framing ONLY when no such person exists at all.

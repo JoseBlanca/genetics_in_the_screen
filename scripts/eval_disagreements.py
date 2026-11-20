@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-FIELDS = ["geneticist_framing", "research_purpose", "intervention_outcome", "overall_portrayal", "geneticist_affiliation", "themes"]
+FIELDS = ["geneticist_framing", "purpose_valence", "research_purpose", "intervention_outcome", "overall_portrayal", "geneticist_affiliation", "themes"]
 
 
 def norm(value):
