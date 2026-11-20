@@ -35,7 +35,7 @@
   </section>
   {% endif %}
 
-  {% if e.evaluation %}
+  {% if e.evaluation or e.practitioners %}
   <section>
     <h2>How genetics is portrayed</h2>
     <dl class="evaluation">
@@ -43,6 +43,12 @@
       <div class="eval-row">
         <dt>{{ v.label }}</dt>
         <dd><span class="badge v-{{ v.key }}">{{ v.value }}</span> {{ v.rationale }}</dd>
+      </div>
+      {% endfor %}
+      {% for p in e.practitioners %}
+      <div class="eval-row">
+        <dt>{{ p.name }}</dt>
+        <dd><span class="badge f-{{ p.framing }}">{{ p.framing }}</span> <span class="muted">Aim: {{ p.purpose }} ({{ p.valence | replace("_", " ") }}).</span> {{ p.rationale }}</dd>
       </div>
       {% endfor %}
     </dl>

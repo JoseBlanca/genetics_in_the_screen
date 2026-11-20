@@ -14,9 +14,11 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from eval_common import derive_all
+
 ROOT = Path(__file__).resolve().parent.parent
-SINGLE = ["geneticist_framing", "purpose_valence", "intervention_outcome", "overall_portrayal"]
-SETS = ["research_purpose", "geneticist_affiliation", "themes"]
+SINGLE = ["overall_portrayal", "intervention_outcome", "framing_category", "has_villain", "has_hero"]
+SETS = ["framing_set", "valence_set", "purpose_set", "affiliation_set", "themes"]
 
 
 def kappa(a: list[str], b: list[str]) -> float:
@@ -43,7 +45,7 @@ def curator_view(entry: dict) -> dict[str, str]:
     view = {}
     if (v := val("geneticist_intent")) in ("harmful", "beneficial"):
         # the curator's "intentions" read as the purpose of the research
-        view["purpose_valence"] = {"harmful": "negative", "beneficial": "positive"}[v]
+        view["valence_set"] = {"harmful": "negative", "beneficial": "positive"}[v]
     if val("consequences_clearly_positive") == "yes":
         view["intervention_outcome"] = "positive"
     elif val("action_causes_harm") == "yes":
@@ -59,8 +61,8 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=ROOT / "review" / "eval_pilot.md")
     args = parser.parse_args()
 
-    A = json.loads((args.dir / "rater_A.json").read_text())
-    B = json.loads((args.dir / "rater_B.json").read_text())
+    A = derive_all(json.loads((args.dir / "rater_A.json").read_text()))
+    B = derive_all(json.loads((args.dir / "rater_B.json").read_text()))
     meta = json.loads((args.dir / "input.json").read_text())
     ids = [i for i in meta if i in A and i in B]
 
@@ -100,16 +102,16 @@ def main() -> None:
                 lines += [f"**{f}**", "", f"- A: **{va}**: {ra}", f"- B: **{vb}**: {rb}", ""]
 
     lines += ["## Compared with the curator's original ratings", "",
-              "Approximate mapping: dañinas→purpose valence negative, beneficiosas→positive; 'consecuencias claramente positivas'→positive outcome; "
+              "Approximate mapping: dañinas→some practitioner's valence negative, beneficiosas→positive; 'consecuencias claramente positivas'→positive outcome; "
               "'la acción causa daño'→negative outcome; 'genetista nazi'→keyword nazi.", ""]
     for i in ids:
         entry = json.loads((ROOT / "data" / "titles" / f"{i}.json").read_text())
         cur = curator_view(entry)
         rows = []
-        for f in ("purpose_valence", "intervention_outcome"):
+        for f in ("valence_set", "intervention_outcome"):
             if f in cur:
                 va, vb = A[i][f]["value"], B[i][f]["value"]
-                hit = lambda v: cur[f].startswith(v)
+                hit = (lambda v: cur[f] in v) if f == "valence_set" else (lambda v: cur[f].startswith(v))
                 if not (hit(va) and hit(vb)):
                     rows.append(f"- {f}: curator **{cur[f]}**, A **{va}**, B **{vb}**")
         nazi_a, nazi_b = ("yes" if "nazi" in A[i]["themes"] else "no"), ("yes" if "nazi" in B[i]["themes"] else "no")

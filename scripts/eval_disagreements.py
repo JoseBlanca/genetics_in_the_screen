@@ -12,7 +12,9 @@ import json
 import sys
 from pathlib import Path
 
-FIELDS = ["geneticist_framing", "purpose_valence", "research_purpose", "intervention_outcome", "overall_portrayal", "geneticist_affiliation", "themes"]
+from eval_common import derive_all
+
+FIELDS = ["overall_portrayal", "intervention_outcome", "framing_category", "valence_set", "purpose_set", "affiliation_set", "themes"]
 
 
 def norm(value):
@@ -21,8 +23,8 @@ def norm(value):
 
 def main(directory: str) -> None:
     d = Path(directory)
-    A = json.loads((d / "rater_A.json").read_text())
-    B = json.loads((d / "rater_B.json").read_text())
+    A = derive_all(json.loads((d / "rater_A.json").read_text()))
+    B = derive_all(json.loads((d / "rater_B.json").read_text()))
     meta = json.loads((d / "input.json").read_text())
     out = []
     for i in meta:

@@ -22,6 +22,8 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from eval_common import derive
+
 ROOT = Path(__file__).resolve().parent.parent
 TITLES_DIR = ROOT / "data" / "titles"
 IMAGES_DIR = ROOT / "data" / "images"
@@ -32,7 +34,6 @@ TYPE_LABELS = {"film": "Film", "series": "Series", "episode": "Episode"}
 EVAL_FIELDS = [
     ("overall_portrayal", "Overall portrayal of genetics"),
     ("intervention_outcome", "Outcome of the genetic intervention"),
-    ("geneticist_framing", "How the geneticist is presented"),
 ]
 
 
@@ -61,6 +62,13 @@ def view_model(entry: dict) -> dict:
             if isinstance(v, dict):
                 evaluation.append({"label": label, "value": v["value"].replace("_", " "),
                                    "key": v["value"], "rationale": v.get("rationale", "")})
+    practitioners = []
+    pr = ev.get("practitioners") if isinstance(ev, dict) else None
+    if isinstance(pr, dict):
+        for x in pr["value"]:
+            practitioners.append({"name": x["name"], "framing": x["framing"], "valence": x["purpose_valence"],
+                                  "purpose": ", ".join(v.replace("_", " ") for v in x["research_purpose"]),
+                                  "rationale": x["rationale"]})
     fa = entry["links"]["filmaffinity"]
     return {
         "id": entry["imdb_id"],
@@ -81,6 +89,7 @@ def view_model(entry: dict) -> dict:
         "sources": sources,
         "themes": [th.replace("_", " ") for th in themes],
         "evaluation": evaluation,
+        "practitioners": practitioners,
         "imdb": entry["links"]["imdb"],
         "filmaffinity": fa if fa.startswith("https://") else None,
     }
@@ -88,16 +97,17 @@ def view_model(entry: dict) -> dict:
 
 # Pie slices in a fixed order, the same in every chart; role -> colour in CSS.
 SLICES = {
-    "geneticist_framing": [("hero", "Hero", "pos"), ("neutral", "Neutral", "neu"), ("ambivalent", "Ambivalent", "mix"),
-                           ("villain", "Villain", "neg")],  # titles without a geneticist are left out
+    "framing_category": [("heroes", "Heroes only", "pos"), ("ambivalent_or_neutral", "Ambivalent or neutral", "neu"),
+                         ("heroes_and_villains", "Heroes and villains", "mix"), ("villains", "Villains only", "neg")],
+    # titles where nobody does genetic work are left out
     "intervention_outcome": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                              ("negative", "Negative", "neg"), ("not_applicable", "No intervention", "na")],
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
 }
-PIE_ORDER = ["overall_portrayal", "intervention_outcome", "geneticist_framing"]
+PIE_ORDER = ["overall_portrayal", "intervention_outcome", "framing_category"]
 PIE_TITLES = {
-    "geneticist_framing": "How the geneticist is presented",
+    "framing_category": "Are the people doing the genetics heroes or villains?",
     "intervention_outcome": "Outcome of the genetic intervention",
     "overall_portrayal": "Overall portrayal of genetics",
 }
@@ -137,13 +147,9 @@ def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
 
 
 def preview_values(directory: Path) -> dict[str, list[str]]:
-    """Pilot ratings (rater A, overridden by the adjudicator) for previewing the charts."""
-    ratings = json.loads((directory / "rater_A.json").read_text())
-    adj = directory / "adjudication.json"
-    for d in json.loads(adj.read_text()) if adj.exists() else []:
-        if d["field"] in ratings.get(d["imdb_id"], {}):
-            ratings[d["imdb_id"]][d["field"]] = {"value": d["final"]}
-    return {f: [r[f]["value"] for r in ratings.values()] for f in SLICES}
+    """Trial ratings in DIR/claude.json (rubric v5 format) for previewing the charts."""
+    ratings = [derive(r) for r in json.loads((directory / "claude.json").read_text()).values()]
+    return {f: [r[f]["value"] for r in ratings if f in r] for f in SLICES}
 
 
 def search_record(vm: dict) -> dict:
@@ -199,7 +205,8 @@ def main() -> None:
     if args.preview_eval:
         charts = build_charts(preview_values(args.preview_eval), preview=True)
     else:
-        evaluated = [e["evaluation"] for e in entries if isinstance(e.get("evaluation"), dict)]
+        evaluated = [derive(e["evaluation"]) for e in entries
+                     if isinstance(e["evaluation"].get("practitioners"), dict)]
         charts = build_charts({f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)]
                                for f in SLICES}, preview=False)
     html = env.get_template("index.html").render(

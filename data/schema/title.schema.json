@@ -193,10 +193,7 @@
       "required": [
         "overall_portrayal",
         "intervention_outcome",
-        "research_purpose",
-        "purpose_valence",
-        "geneticist_framing",
-        "geneticist_affiliation"
+        "practitioners"
       ],
       "properties": {
         "overall_portrayal": {
@@ -280,7 +277,8 @@
             }
           ]
         },
-        "research_purpose": {
+        "practitioners": {
+          "description": "Central genetics practitioners (rubric v5); an empty list when nothing genetic is done.",
           "oneOf": [
             {
               "const": "pending"
@@ -290,7 +288,6 @@
               "additionalProperties": false,
               "required": [
                 "value",
-                "rationale",
                 "origin",
                 "reviewed",
                 "process"
@@ -298,159 +295,91 @@
               "properties": {
                 "value": {
                   "type": "array",
-                  "minItems": 1,
-                  "uniqueItems": true,
+                  "maxItems": 5,
                   "items": {
-                    "enum": [
-                      "benevolent",
-                      "malevolent",
-                      "commercial",
-                      "military",
-                      "curiosity",
-                      "revenge",
-                      "personal",
-                      "ideological",
-                      "not_stated",
-                      "not_applicable"
-                    ]
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "name",
+                      "role",
+                      "research_purpose",
+                      "purpose_valence",
+                      "framing",
+                      "affiliation",
+                      "rationale"
+                    ],
+                    "properties": {
+                      "name": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "role": {
+                        "enum": [
+                          "creator",
+                          "deployer",
+                          "creator_and_deployer",
+                          "sponsor"
+                        ]
+                      },
+                      "research_purpose": {
+                        "type": "array",
+                        "minItems": 1,
+                        "uniqueItems": true,
+                        "items": {
+                          "enum": [
+                            "benevolent",
+                            "malevolent",
+                            "revenge",
+                            "commercial",
+                            "military",
+                            "power",
+                            "curiosity",
+                            "personal",
+                            "ideological",
+                            "not_stated"
+                          ]
+                        }
+                      },
+                      "purpose_valence": {
+                        "enum": [
+                          "positive",
+                          "negative",
+                          "mixed",
+                          "neutral",
+                          "not_applicable"
+                        ]
+                      },
+                      "framing": {
+                        "enum": [
+                          "hero",
+                          "villain",
+                          "ambivalent",
+                          "neutral"
+                        ]
+                      },
+                      "affiliation": {
+                        "type": "array",
+                        "minItems": 1,
+                        "uniqueItems": true,
+                        "items": {
+                          "enum": [
+                            "academia",
+                            "corporation",
+                            "government",
+                            "military",
+                            "medical",
+                            "religious",
+                            "criminal",
+                            "independent",
+                            "other",
+                            "unknown"
+                          ]
+                        }
+                      },
+                      "rationale": {
+                        "$ref": "#/$defs/nonempty_string"
+                      }
+                    }
                   }
-                },
-                "rationale": {
-                  "$ref": "#/$defs/nonempty_string"
-                },
-                "origin": {
-                  "$ref": "#/$defs/origin"
-                },
-                "reviewed": {
-                  "$ref": "#/$defs/reviewed"
-                },
-                "process": {
-                  "$ref": "#/$defs/eval_process"
-                }
-              }
-            }
-          ]
-        },
-        "purpose_valence": {
-          "oneOf": [
-            {
-              "const": "pending"
-            },
-            {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "value",
-                "rationale",
-                "origin",
-                "reviewed",
-                "process"
-              ],
-              "properties": {
-                "value": {
-                  "enum": [
-                    "positive",
-                    "negative",
-                    "mixed",
-                    "neutral",
-                    "not_applicable"
-                  ]
-                },
-                "rationale": {
-                  "$ref": "#/$defs/nonempty_string"
-                },
-                "origin": {
-                  "$ref": "#/$defs/origin"
-                },
-                "reviewed": {
-                  "$ref": "#/$defs/reviewed"
-                },
-                "process": {
-                  "$ref": "#/$defs/eval_process"
-                }
-              }
-            }
-          ]
-        },
-        "geneticist_framing": {
-          "oneOf": [
-            {
-              "const": "pending"
-            },
-            {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "value",
-                "rationale",
-                "origin",
-                "reviewed",
-                "process"
-              ],
-              "properties": {
-                "value": {
-                  "enum": [
-                    "hero",
-                    "villain",
-                    "ambivalent",
-                    "neutral",
-                    "not_applicable"
-                  ]
-                },
-                "rationale": {
-                  "$ref": "#/$defs/nonempty_string"
-                },
-                "origin": {
-                  "$ref": "#/$defs/origin"
-                },
-                "reviewed": {
-                  "$ref": "#/$defs/reviewed"
-                },
-                "process": {
-                  "$ref": "#/$defs/eval_process"
-                }
-              }
-            }
-          ]
-        },
-        "geneticist_affiliation": {
-          "oneOf": [
-            {
-              "const": "pending"
-            },
-            {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "value",
-                "rationale",
-                "origin",
-                "reviewed",
-                "process"
-              ],
-              "properties": {
-                "value": {
-                  "type": "array",
-                  "minItems": 1,
-                  "uniqueItems": true,
-                  "items": {
-                    "enum": [
-                      "academia",
-                      "corporation",
-                      "government",
-                      "military",
-                      "medical",
-                      "religious",
-                      "criminal",
-                      "independent",
-                      "other",
-                      "unknown",
-                      "not_applicable"
-                    ]
-                  }
-                },
-                "rationale": {
-                  "$ref": "#/$defs/nonempty_string"
                 },
                 "origin": {
                   "$ref": "#/$defs/origin"
