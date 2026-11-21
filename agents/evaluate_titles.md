@@ -148,7 +148,7 @@ List every theme that applies substantively, usually between 1 and 5, only from 
 | `genetic_disease` | |
 | `genetic_testing` | Screening, embryo selection, predictive tests |
 | `genetic_discrimination` | Treating people differently because of their genes |
-| `dna_forensics` | DNA identification in crime or justice |
+| `dna_identification` | Identifying a person by DNA: forensics, paternity tests, relatives, remains |
 | `gene_therapy` | |
 | `engineered_pathogens` | Engineered or man-made viruses and bioweapons |
 | `pandemic` | Epidemics and outbreaks, natural or not, and their virology |
