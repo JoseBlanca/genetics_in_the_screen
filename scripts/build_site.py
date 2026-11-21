@@ -76,7 +76,6 @@ def view_model(entry: dict) -> dict:
         "original": t["original"] if t["original"] != t["en"] else None,
         "title_es": t["es"] if t["es"] not in (t["en"], t["original"]) else None,
         "year": entry["year"],
-        "decade": entry["year"] // 10 * 10,
         "type": entry["type"],
         "type_label": TYPE_LABELS[entry["type"]],
         "documentary": entry["documentary"] == "yes",
@@ -227,7 +226,6 @@ def main() -> None:
         html = entry_tpl.render(root="../", e=vm, prev=prev_vm, next=next_vm)
         (out / "titles" / f"{vm['id']}.html").write_text(html, encoding="utf-8")
 
-    decades = sorted({vm["decade"] for vm in vms})
     themes = sorted({th for vm in vms for th in vm["themes"]})
     counts = {k: sum(vm["type"] == k for vm in vms) for k in TYPE_LABELS}
     if args.preview_eval:
@@ -242,7 +240,7 @@ def main() -> None:
         root="", charts=build_charts(values, preview, DETAIL_PIES), genres=genre_bars(entries))
     (out / "figures.html").write_text(html, encoding="utf-8")
     html = env.get_template("index.html").render(
-        root="", charts=charts, genres=None, titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, genres=None, titles=vms, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 

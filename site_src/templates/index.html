@@ -16,34 +16,18 @@
 <section class="browse" aria-label="Browse and search">
   <form class="controls" role="search" onsubmit="return false">
     <input id="q" type="search" placeholder="Search titles, themes, plots…" aria-label="Search" autocomplete="off">
-    <select id="f-type" aria-label="Type">
-      <option value="">All types</option>
-      <option value="film">Films</option>
-      <option value="series">Series</option>
-      <option value="episode">Episodes</option>
-    </select>
-    <select id="f-decade" aria-label="Decade">
-      <option value="">All decades</option>
-      {% for d in decades %}<option value="{{ d }}">{{ d }}s</option>{% endfor %}
-    </select>
     {% if themes %}
     <select id="f-theme" aria-label="Theme">
       <option value="">All themes</option>
       {% for th in themes %}<option value="{{ th }}">{{ th }}</option>{% endfor %}
     </select>
     {% endif %}
-    <select id="f-sort" aria-label="Sort">
-      <option value="year">Oldest first</option>
-      <option value="-year">Newest first</option>
-      <option value="title">A–Z</option>
-    </select>
   </form>
   <p id="count" class="muted" aria-live="polite">{{ total }} titles</p>
 
   <ul id="grid" class="grid">
     {% for e in titles %}
-    <li data-id="{{ e.id }}" data-year="{{ e.year }}" data-decade="{{ e.decade }}" data-type="{{ e.type }}"
-        data-doc="{{ 'yes' if e.documentary else 'no' }}" data-themes="{{ e.themes | join('|') }}" data-title="{{ e.title | lower }}">
+    <li data-id="{{ e.id }}" data-themes="{{ e.themes | join('|') }}">
       <a class="card" href="titles/{{ e.id }}.html">
         {% if e.image %}
         <img src="images/{{ e.id }}.webp" width="{{ e.image.width }}" height="{{ e.image.height }}" alt="" loading="lazy">
@@ -57,6 +41,10 @@
     {% endfor %}
   </ul>
   <p id="empty" class="muted" hidden>No titles match.</p>
+  <details id="more" class="more" hidden>
+    <summary id="more-summary"></summary>
+    <ul id="grid-more" class="grid"></ul>
+  </details>
 </section>
 {% endblock %}
 {% block scripts %}

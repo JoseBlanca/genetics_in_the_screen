@@ -86,6 +86,9 @@ main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; paddi
   grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
 }
 .grid li[hidden] { display: none; }
+.more { margin-top: 2rem; }
+.more summary { cursor: pointer; font-weight: 600; margin-bottom: 1rem; }
+.more summary:hover { color: var(--accent); }
 .card { display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
 .card img, .card .placeholder {
   width: 100%; aspect-ratio: 2 / 3; object-fit: cover;
