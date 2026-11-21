@@ -101,16 +101,23 @@ def main() -> int:
     parser.add_argument("--model", required=True)
     parser.add_argument("--url", default="http://localhost:1234/v1")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--candidates", type=Path, metavar="FILE",
+                        help="write dossiers for candidate titles in FILE (see fetch_sources.py) instead of entries")
+    parser.add_argument("--out-dir", type=Path, default=DOSSIER_DIR)
     args = parser.parse_args()
 
-    DOSSIER_DIR.mkdir(parents=True, exist_ok=True)
-    entries = [json.loads(p.read_text()) for p in sorted(TITLES_DIR.glob("*.json"))]
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    if args.candidates:
+        from fetch_sources import candidate_entries
+        entries = candidate_entries(args.candidates)
+    else:
+        entries = [json.loads(p.read_text()) for p in sorted(TITLES_DIR.glob("*.json"))]
     if args.ids:
         entries = [e for e in entries if e["imdb_id"] in args.ids]
     failed = 0
     for i, e in enumerate(entries, 1):
         imdb_id, title, year = e["imdb_id"], e["title"]["en"], e["year"]
-        out = DOSSIER_DIR / f"{imdb_id}.md"
+        out = args.out_dir / f"{imdb_id}.md"
         if out.exists() and not args.force:
             continue
         if not (SOURCES_DIR / imdb_id / "manifest.json").exists():

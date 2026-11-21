@@ -1,0 +1,265 @@
+<title>Candidate Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; a sticky bar with tier tabs and filters, then a list of candidate rows. */
+:root {
+  --bg: #f6f7f5; --panel: #ffffff; --fg: #1d2420; --muted: #5f6b64; --line: #dde2de;
+  --accent: #2f6f5e; --accent-ink: #ffffff;
+  --yes: #2e7d4f; --yes-bg: #e3f2e8; --no: #a23b3b; --no-bg: #f7e4e2; --maybe: #8a6a12; --maybe-bg: #f6efd6;
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141816; --panel: #1c2220; --fg: #e4e9e6; --muted: #9aa6a0; --line: #2e3633;
+  --accent: #6fbfa6; --accent-ink: #0f1513;
+  --yes: #7fd19c; --yes-bg: #1d3427; --no: #ee9a92; --no-bg: #3a2220; --maybe: #e2c46a; --maybe-bg: #352d16;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141816; --panel: #1c2220; --fg: #e4e9e6; --muted: #9aa6a0; --line: #2e3633;
+  --accent: #6fbfa6; --accent-ink: #0f1513;
+  --yes: #7fd19c; --yes-bg: #1d3427; --no: #ee9a92; --no-bg: #3a2220; --maybe: #e2c46a; --maybe-bg: #352d16;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 60rem; margin: 0 auto; padding-block: 1.25rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 .25rem; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0 0 1rem; max-width: 65ch; }
+.status { font-size: .85rem; color: var(--muted); min-height: 1.3em; }
+.status.err { color: var(--no); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: .6rem; border-bottom: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: .6rem; }
+.tabs { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tab { font: inherit; font-weight: 500; border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 6px; padding: .35rem .7rem; cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.tab .prog { font-family: var(--mono); font-size: .78rem; opacity: .85; margin-left: .35rem; font-variant-numeric: tabular-nums; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.filters input, .filters select { font: inherit; font-size: .9rem; padding: .3rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--fg); }
+.filters input[type=search] { flex: 1 1 14rem; min-width: 0; }
+.bulk { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font-size: .9rem; }
+.btn { font: inherit; font-size: .85rem; font-weight: 500; border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 6px; padding: .3rem .65rem; cursor: pointer; }
+.btn:hover { border-color: var(--muted); }
+.btn:focus-visible, .tab:focus-visible, .dec:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .5; cursor: default; }
+.count { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+ol.list { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .6rem; }
+.row { background: var(--panel); border: 1px solid var(--line); border-left-width: 4px; border-radius: 6px; padding: .75rem .9rem; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .4rem 1rem; }
+.row[data-d="accept"] { border-left-color: var(--yes); }
+.row[data-d="reject"] { border-left-color: var(--no); }
+.row[data-d="unsure"] { border-left-color: var(--maybe); }
+.head { min-width: 0; }
+.t { font-weight: 600; font-size: 1.02rem; }
+.meta { color: var(--muted); font-size: .85rem; display: flex; flex-wrap: wrap; gap: .2rem .7rem; font-variant-numeric: tabular-nums; }
+.meta a { color: var(--accent); }
+.chip { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; padding: .05rem .4rem; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); }
+.chip.dna { border-color: var(--accent); color: var(--accent); }
+.chip.warn { border-color: var(--maybe); color: var(--maybe); }
+.gen { grid-column: 1 / -1; margin: 0; max-width: 70ch; }
+.decs { display: flex; gap: .3rem; align-items: start; flex-wrap: wrap; justify-content: flex-end; }
+.dec { font: inherit; font-size: .82rem; font-weight: 500; border: 1px solid var(--line); background: transparent; color: var(--fg); border-radius: 6px; padding: .25rem .55rem; cursor: pointer; }
+.dec[data-v="accept"][aria-pressed="true"] { background: var(--yes-bg); border-color: var(--yes); color: var(--yes); }
+.dec[data-v="reject"][aria-pressed="true"] { background: var(--no-bg); border-color: var(--no); color: var(--no); }
+.dec[data-v="unsure"][aria-pressed="true"] { background: var(--maybe-bg); border-color: var(--maybe); color: var(--maybe); }
+.note { grid-column: 1 / -1; }
+.note textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: .88rem; padding: .35rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); resize: vertical; min-height: 2.1rem; }
+.empty { color: var(--muted); padding: 2rem 0; text-align: center; }
+@media (max-width: 560px) { .row { grid-template-columns: minmax(0,1fr); } .decs { justify-content: flex-start; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <h1>Discovery pass 3: candidate review</h1>
+  <p class="lede">404 titles found by the discovery agent that are not yet in the database. Mark each one Accept, Reject or Unsure, and add a note where useful. Decisions save as you click, and Claude reads them from here.</p>
+  <p id="status" class="status" role="status">Connecting to the decision store…</p>
+
+  <div class="bar">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search title or description" aria-label="Search">
+      <select id="f-dec" aria-label="Decision">
+        <option value="undecided">Undecided</option>
+        <option value="all">All</option>
+        <option value="accept">Accepted</option>
+        <option value="reject">Rejected</option>
+        <option value="unsure">Unsure</option>
+      </select>
+      <select id="f-type" aria-label="Type">
+        <option value="all">All types</option>
+        <option value="film">Films</option>
+        <option value="series">Series</option>
+        <option value="episode">Episodes</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="bulk" id="bulk">
+      <button type="button" class="btn" id="bulk-go">Accept all undecided in this tier</button>
+      <span id="bulk-confirm" hidden>Accept <b id="bulk-n"></b> titles?
+        <button type="button" class="btn primary" id="bulk-yes">Accept them</button>
+        <button type="button" class="btn" id="bulk-no">Cancel</button></span>
+    </div>
+  </div>
+
+  <ol class="list" id="list"></ol>
+</div>
+
+<script id="cands" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const C = JSON.parse(document.getElementById("cands").textContent);
+  const TIERS = [["core", "Core"], ["plot_point", "Plot point"], ["borderline", "Borderline"]];
+  const TIER_HELP = {
+    core: "Genetics is central to the story.",
+    plot_point: "Genetics rests on a single plot point (a DNA test, a bioweapon McGuffin). Review one by one.",
+    borderline: "Unclear whether it meets the criteria.",
+  };
+  const dec = {};      // key -> {d, note}
+  let db = null, tier = "core", writable = true;
+  const $ = id => document.getElementById(id);
+  const status = (msg, err) => { $("status").textContent = msg; $("status").classList.toggle("err", !!err); };
+
+  function keyOf(c) {
+    return c.imdb_id.startsWith("tt") ? c.imdb_id
+      : "x-" + (c.series_title + "-" + c.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+  C.forEach(c => { c.key = keyOf(c); });
+
+  function renderTabs() {
+    $("tabs").replaceChildren(...TIERS.map(([k, label]) => {
+      const items = C.filter(c => c.tier === k);
+      const done = items.filter(c => dec[c.key]?.d).length;
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "tab"; b.role = "tab"; b.dataset.tier = k;
+      b.setAttribute("aria-selected", String(k === tier));
+      b.title = TIER_HELP[k];
+      b.append(label);
+      const s = document.createElement("span"); s.className = "prog"; s.textContent = `${done}/${items.length}`;
+      b.append(s);
+      b.onclick = () => { tier = k; hideBulk(); render(); };
+      return b;
+    }));
+  }
+
+  function visible() {
+    const q = $("q").value.trim().toLowerCase(), fd = $("f-dec").value, ft = $("f-type").value;
+    return C.filter(c => c.tier === tier
+      && (ft === "all" || c.type === ft)
+      && (fd === "all" || (fd === "undecided" ? !dec[c.key]?.d : dec[c.key]?.d === fd))
+      && (!q || [c.title, c.original_title, c.series_title || "", c.genetics].join(" ").toLowerCase().includes(q)));
+  }
+
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function row(c) {
+    const li = el("li", "row"); li.dataset.key = c.key; li.dataset.d = dec[c.key]?.d || "";
+    const head = el("div", "head");
+    const t = el("div", "t", c.title);
+    head.append(t);
+    const meta = el("div", "meta");
+    if (c.original_title && c.original_title !== c.title) meta.append(el("span", "", c.original_title));
+    meta.append(el("span", "", String(c.year)));
+    meta.append(el("span", "chip", c.type));
+    if (c.type === "episode") meta.append(el("span", "", `${c.series_title}, S${c.season}E${c.episode}`));
+    if (c.dna_identification) meta.append(el("span", "chip dna", "DNA identification"));
+    if (!c.imdb_id.startsWith("tt")) meta.append(el("span", "chip warn", "no IMDb ID"));
+    if (c.imdb_id.startsWith("tt")) { const a = el("a", "", "IMDb"); a.href = `https://www.imdb.com/title/${c.imdb_id}/`; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
+    if (c.source) { const a = el("a", "", "Source"); a.href = c.source; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
+    head.append(meta);
+    const decs = el("div", "decs");
+    for (const [v, label] of [["accept", "Accept"], ["reject", "Reject"], ["unsure", "Unsure"]]) {
+      const b = el("button", "dec", label); b.type = "button"; b.dataset.v = v;
+      b.setAttribute("aria-pressed", String(dec[c.key]?.d === v));
+      b.disabled = !writable;
+      b.onclick = () => setDecision(c, dec[c.key]?.d === v ? "" : v);
+      decs.append(b);
+    }
+    const gen = el("p", "gen", c.genetics);
+    const note = el("label", "note");
+    const ta = el("textarea"); ta.id = "note-" + c.key; ta.rows = 1; ta.placeholder = "Note (optional)";
+    ta.value = dec[c.key]?.note || ""; ta.disabled = !writable;
+    ta.setAttribute("aria-label", `Note on ${c.title}`);
+    ta.onchange = () => setNote(c, ta.value.trim());
+    note.append(ta);
+    li.append(head, decs, gen, note);
+    return li;
+  }
+
+  function render() {
+    renderTabs();
+    const items = visible();
+    $("count").textContent = `${items.length} shown`;
+    const list = $("list");
+    if (!items.length) { list.replaceChildren(el("li", "empty", "Nothing here with these filters.")); }
+    else list.replaceChildren(...items.map(row));
+    const und = C.filter(c => c.tier === tier && !dec[c.key]?.d).length;
+    $("bulk-go").disabled = !writable || !db || !und;
+    $("bulk").hidden = tier !== "core";
+  }
+
+  // Writes: one at a time per document, in order.
+  let chain = Promise.resolve();
+  function save(c) {
+    const body = { d: dec[c.key]?.d || "", note: dec[c.key]?.note || "", imdb_id: c.imdb_id, title: c.title, tier: c.tier, at: new Date().toISOString() };
+    chain = chain.then(() => db.collection("decisions").doc(c.key).set(body))
+      .catch(e => { if (e?.code === "invalid_argument") { writable = false; render(); status("You can view these decisions but not change them.", true); }
+                    else status(`Could not save “${c.title}” (${e?.code || "error"}). Click again to retry.`, true); });
+    return chain;
+  }
+  function setDecision(c, v) {
+    if (!db) return;
+    dec[c.key] = { ...(dec[c.key] || {}), d: v };
+    const li = document.querySelector(`li[data-key="${CSS.escape(c.key)}"]`);
+    if (li) { li.dataset.d = v; li.querySelectorAll(".dec").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === v))); }
+    renderTabs();
+    save(c);
+  }
+  function setNote(c, note) {
+    if (!db || (dec[c.key]?.note || "") === note) return;
+    dec[c.key] = { ...(dec[c.key] || { d: "" }), note };
+    save(c);
+  }
+
+  function hideBulk() { $("bulk-confirm").hidden = true; $("bulk-go").hidden = false; }
+  $("bulk-go").onclick = () => {
+    $("bulk-n").textContent = C.filter(c => c.tier === tier && !dec[c.key]?.d).length;
+    $("bulk-go").hidden = true; $("bulk-confirm").hidden = false;
+  };
+  $("bulk-no").onclick = hideBulk;
+  $("bulk-yes").onclick = async () => {
+    const todo = C.filter(c => c.tier === tier && !dec[c.key]?.d);
+    hideBulk(); $("bulk-go").disabled = true;
+    let n = 0;
+    for (const c of todo) {
+      dec[c.key] = { ...(dec[c.key] || {}), d: "accept" };
+      await save(c); n++;
+      if (n % 10 === 0) status(`Accepting… ${n} of ${todo.length}`);
+    }
+    status(`Accepted ${n} titles.`);
+    render();
+  };
+
+  ["q", "f-dec", "f-type"].forEach(id => $(id).addEventListener("input", render));
+  render();
+
+  (async () => {
+    db = await window.claude?.use?.("db");
+    if (!db) { writable = false; render(); status("The decision store is not available in this view, so decisions cannot be saved.", true); return; }
+    const timer = setTimeout(() => status("The decision store is not answering yet. Decisions may not be up to date.", true), 10000);
+    let first = true;
+    db.collection("decisions").onSnapshot(snap => {
+      if (!snap.metadata.fromCache) clearTimeout(timer);
+      for (const ch of snap.docChanges()) {
+        if (ch.type === "removed") delete dec[ch.doc.id];
+        else { const d = ch.doc.data(); dec[ch.doc.id] = { d: d.d || "", note: d.note || "" }; }
+      }
+      if (first || !snap.metadata.hasPendingWrites) {
+        // Re-render only when nobody is typing in a note.
+        if (!(document.activeElement && document.activeElement.tagName === "TEXTAREA")) render(); else renderTabs();
+      }
+      if (first) { const n = Object.values(dec).filter(x => x.d).length; status(n ? `${n} decisions saved so far.` : "No decisions yet. Start with the Core tier."); first = false; }
+    }, e => { clearTimeout(timer); status(`The decision store stopped answering (${e.code}). Reload the page to reconnect.`, true); });
+    render();
+  })();
+})();
+</script>

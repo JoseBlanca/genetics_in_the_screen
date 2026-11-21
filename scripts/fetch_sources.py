@@ -93,7 +93,7 @@ def fetch_one(entry: dict, wd: dict) -> list[dict]:
     wiki_urls = {m["url"] for m in manifest}
     n = 0
     for url in cited_urls(entry):
-        if "wikipedia.org/wiki/" in url or url in wiki_urls:
+        if url in wiki_urls or ("wikipedia.org/wiki/" in url and articles):
             continue  # already have Wikipedia via the API
         try:
             text = web_text(url)
@@ -106,13 +106,36 @@ def fetch_one(entry: dict, wd: dict) -> list[dict]:
     return manifest
 
 
+def candidate_entries(path: Path) -> list[dict]:
+    """Minimal entries for candidate titles not yet in the database (e.g. agents/discovery_pass3/candidates.json).
+
+    Each candidate needs imdb_id, title, original_title, year, type, source, and for episodes series_title,
+    season and episode. Candidates without a verified IMDb ID use their "key" as the folder name.
+    """
+    entries = []
+    for c in json.loads(path.read_text(encoding="utf-8")):
+        imdb_id = c["imdb_id"] if c["imdb_id"].startswith("tt") else c["key"]
+        src = {"sources": [c["source"]]} if c.get("source") else {}
+        entries.append({
+            "imdb_id": imdb_id, "year": c["year"], "type": c["type"],
+            "title": {"en": c["title"], "original": c.get("original_title", c["title"])},
+            "episode": ({"series_title": c["series_title"], "season": c["season"], "number": c["episode"]}
+                        if c["type"] == "episode" else "not_applicable"),
+            "plot": {"en": src}, "genetics_summary": {"en": {}},
+        })
+    return entries
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("ids", nargs="*")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--candidates", type=Path, metavar="FILE",
+                        help="fetch for candidate titles in FILE instead of database entries")
     args = parser.parse_args()
 
-    entries = [json.loads(p.read_text()) for p in sorted(TITLES_DIR.glob("*.json"))]
+    entries = (candidate_entries(args.candidates) if args.candidates
+               else [json.loads(p.read_text()) for p in sorted(TITLES_DIR.glob("*.json"))])
     if args.ids:
         entries = [e for e in entries if e["imdb_id"] in args.ids]
     if not args.force:
@@ -121,7 +144,7 @@ def main() -> int:
         print("Nothing to do.")
         return 0
     # Episodes: use the episode's own Wikidata item (its article and fandom page), not the series'.
-    wd = wikidata({e["imdb_id"] for e in entries})
+    wd = wikidata({e["imdb_id"] for e in entries if e["imdb_id"].startswith("tt")})
     for i, e in enumerate(entries, 1):
         manifest = fetch_one(e, wd.get(e["imdb_id"], {}))
         total = sum(m["chars"] for m in manifest)
