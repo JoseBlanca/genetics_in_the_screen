@@ -59,6 +59,9 @@ def main() -> int:
             return v
 
         practitioners = [{k: p[k] for k in PRACTITIONER_KEYS} for p in rec.get("practitioners", [])]
+        for p in practitioners:  # standardise: Starfleet counts as military (raters disagreed on other/military)
+            if "starfleet" in (p["name"] + " " + p["rationale"]).lower() and "other" in p["affiliation"]:
+                p["affiliation"] = ["military"] + [a for a in p["affiliation"] if a not in ("other", "military")]
         themes = []
         for t in rec.get("themes", []):
             (themes.append(t) if t in vocab else dropped.update([t]))

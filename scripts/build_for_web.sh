@@ -8,5 +8,5 @@ set -eu
 [ $# -eq 1 ] || { echo "usage: $0 OUTPUT_DIR" >&2; exit 2; }
 OUT=$(cd "$(dirname "$1")" 2>/dev/null && pwd)/$(basename "$1") || OUT="$1"
 cd "$(dirname "$0")/.."
-# Until the cross-checked evaluation is imported into data/titles, the charts use Claude's ratings.
-uv run --quiet scripts/build_site.py --preview-eval agents/eval_full_v5 --out "$OUT"
+# The charts and evaluation sections come from the cross-checked evaluation in data/titles.
+uv run --quiet scripts/build_site.py --out "$OUT"
