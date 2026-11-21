@@ -12,7 +12,7 @@ A database and static website of fiction films, series and TV episodes in which 
 - **Schema:** `data/schema/title.schema.json`. **Rules:** `data/README.md`. **No nulls:** missing values use sentinels (`pending`, `not_classified`, `not_applicable`). **Provenance on every value:** `origin` (curator / ai / wikidata), `reviewed`, `sources`, and `process` for the evaluation (agreed / adjudicated / curator).
 - **Main fields:**
   - titles in three languages, type (film / series / episode), documentary flag, episode details, IMDb and FilmAffinity links;
-  - `image`: a WebP poster, 315 have one;
+  - `image`: a WebP poster, 317 have one (episodes use their season's DVD/Blu-ray cover where one exists; see `agents/posters_v2/`);
   - `curator_note`: the curator's original Spanish notes, protected;
   - `plot.en` and `genetics_summary.en`: AI-written, sourced, `reviewed: no`;
   - `evaluation`: `overall_portrayal`, `intervention_outcome`, and `practitioners`, a list of {name, role, research_purpose, purpose_valence, framing, affiliation, rationale};
