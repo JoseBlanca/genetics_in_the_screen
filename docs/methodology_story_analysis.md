@@ -51,6 +51,17 @@ The slots are a fixed set of questions asked of every story. Each answer comes f
   - Roslynn Haynes, *From Faust to Strangelove* (1994): a typology of recurring scientist stereotypes. This is a candidate source of values for a "scientist archetype" slot.
   - David A. Kirby, *Lab Coats in Hollywood* (2011): how films use science and scientists.
 
+A slot proposed by the curator during the evaluation:
+
+- **Why do things go wrong?** The recurring causes of bad outcomes:
+  - **power and abuse**: the science is co-opted by corporations, armies or states;
+  - **hubris**: tampering with biological systems that are not understood, "violating the natural order", "playing God";
+  - **malice**: the science is used deliberately to harm;
+  - **accident**: an escape or an error;
+  - **nothing goes wrong**.
+
+  The evaluation's affiliation data already supports the first cause: corporate, military and criminal practitioners are mostly villains, while academic ones are more often heroes. The slot would also show whether the dominant cause has changed over the decades.
+
 The first draft should have about 12–15 slots. Slots that overlap with the evaluation (intent, outcome, affiliation) reuse the evaluation's values; they are not coded again.
 
 ### 2.2 Finding the answers (bottom-up, open coding)

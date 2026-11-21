@@ -67,15 +67,16 @@ One value summarising the **main** aim as the film presents it. If secondary aim
 
 | Value | Meaning |
 |---|---|
-| `positive` | The film presents the aim as good: helping others (cure, feed, save, protect), or justice. |
-| `negative` | The film presents the aim as harmful or selfish: weapons, domination, eugenic or racial programmes, exploitation, **profit**, or revenge framed as cruelty. |
+| `positive` | The film presents the aim as good: helping others (cure, feed, save), protecting them (including military defence), or justice. |
+| `negative` | The film presents the aim as harmful or selfish: aggression (invasion, conquest), domination, eugenic or racial programmes, exploitation, **profit**, or revenge framed as cruelty. |
 | `mixed` | The aim both helps and harms with real weight on each side, e.g. a surgeon whose transgenic skin genuinely aims to heal burn victims and who also uses it for a monstrous revenge; both aims drive the story. |
 | `neutral` | The aim neither helps nor harms others: curiosity, or a private goal with no effect on anyone else. |
 | `not_applicable` | The purpose is `not_stated`. |
 
 - **Profit is a selfish aim**, and most films frame it that way: a purely `commercial` aim is `negative`. A commercial aim combined with genuinely helping people (a cure that is also sold) is `mixed`.
 - **Revenge** follows the film: presented as justice (the audience is invited to cheer it), `positive` or `mixed`; presented as cruelty, `negative`.
-- **Judge the aim, not the result**: a weapon programme is `negative` even if it fails; a cure that goes wrong is still `positive`.
+- **Military aims follow the film's framing**: defence against a threat is `positive`; aggression, invasion or conquest is `negative`.
+- **Judge the aim, not the result**: an aggressive weapon programme is `negative` even if it fails; a cure or a defence that goes wrong is still `positive`.
 
 #### `framing`: how the film presents this practitioner
 
