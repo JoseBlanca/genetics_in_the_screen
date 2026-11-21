@@ -56,11 +56,12 @@ A database and static website of fiction films, series and TV episodes in which 
 - **For jblanca.net:** `scripts/build_for_web.sh OUTPUT_DIR` is the stable interface. The website repo `/Users/jose/webs/web_jblanca` (Zensical; another Claude session, "web-jblanca") calls it in `building_scripts/build_web.py`. Never edit that repo from here.
 - **Rules:** fiction only; documentaries and `site_exclusion` entries are left out. Pies use green for positive, amber for mixed, red for negative and grey for neutral (palette validated for colour blindness). The curator dislikes academic hedging on the site: no "preliminary" labels.
 
-## In progress at handoff
+## Recently done
 
-- **Re-evaluation of 6 titles** under the new pathogen/DNA rule: *Outbreak*, *Spiral*, *28 Days Later*, *The Walking Dead: World Beyond*, *Tomorrowland*, *7aum Arivu*. An agent writes `agents/eval_v6_virus/final_1.json`. When it exists and is valid:
-  `uv run scripts/import_evaluation.py --dir agents/eval_v6_virus` (that directory has `input_all.json` with just these 6, so only they are imported), then `uv run scripts/validate.py`, `uv run scripts/build_site.py`, and commit.
-  If the agent didn't finish, re-run it: read the agent prompt pattern in `agents/adjudicate_v6.md` and the new rule under "What counts as genetic".
+- **The 6 virus/DNA titles were re-evaluated under the new pathogen rule and imported** (`agents/eval_v6_virus/`).
+  - *Outbreak* and *7aum Arivu*: mixed. *28 Days Later* and *The Walking Dead: World Beyond*: negative. *Tomorrowland*: positive (low confidence). *Spiral*: unchanged (its virus is a supernatural curse).
+  - Judgement calls for the curator: Spiral (could Sadako's curse count as a bioweapon?); Tomorrowland positive vs neutral.
+  - The rater suggested a `dna_technology` keyword for DNA-keyed devices.
 
 ## Open items (ask the curator before acting)
 
