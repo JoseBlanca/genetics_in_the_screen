@@ -99,15 +99,16 @@ def view_model(entry: dict) -> dict:
 SLICES = {
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
-    "villain_present": [("no", "No", "neu"), ("yes", "Yes", "neg")],
-    "harm_present": [("no", "No", "neu"), ("yes", "Yes", "neg")],
+    "villain_present": [("yes", "Yes", "neg"), ("no", "No", "neu")],
+    "harm_present": [("yes", "Yes", "neg"), ("no", "No", "neu")],
     # titles where nobody does genetic work ("none") are left out of the last two
 }
-PIE_ORDER = ["overall_portrayal", "villain_present", "harm_present"]
+MAIN_PIES = ["harm_present", "villain_present"]  # main page
+DETAIL_PIES = ["overall_portrayal"]  # "More figures" page
 PIE_TITLES = {
     "overall_portrayal": "How does genetics come across?",
     "villain_present": "Is there a villainous geneticist?",
-    "harm_present": "Does the genetics cause harm?",
+    "harm_present": "Does genetics cause harm?",
 }
 
 
@@ -121,12 +122,12 @@ def arc_path(start: float, end: float, r: float = 96) -> str:
     return f"M 0 0 L {x0:.2f} {y0:.2f} A {r} {r} 0 {large} 1 {x1:.2f} {y1:.2f} Z"
 
 
-def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
-    """values: field -> list of evaluation values, one per evaluated title."""
+def build_charts(values: dict[str, list[str]], preview: bool, fields: list[str]) -> dict | None:
+    """values: field -> list of evaluation values, one per evaluated title; one pie per field in FIELDS."""
     if not any(values.values()):
         return None
     pies = []
-    for field in PIE_ORDER:
+    for field in fields:
         order = SLICES[field]
         keys = {key for key, _, _ in order}
         vals = [v for v in values.get(field, []) if v in keys]  # values without a slice are left out
@@ -230,14 +231,18 @@ def main() -> None:
     themes = sorted({th for vm in vms for th in vm["themes"]})
     counts = {k: sum(vm["type"] == k for vm in vms) for k in TYPE_LABELS}
     if args.preview_eval:
-        charts = build_charts(preview_values(args.preview_eval), preview=True)
+        values, preview = preview_values(args.preview_eval), True
     else:
         evaluated = [derive(e["evaluation"]) for e in entries
                      if isinstance(e["evaluation"].get("practitioners"), dict)]
-        charts = build_charts({f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)]
-                               for f in SLICES}, preview=False)
+        values = {f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)] for f in SLICES}
+        preview = False
+    charts = build_charts(values, preview, MAIN_PIES)
+    html = env.get_template("figures.html").render(
+        root="", charts=build_charts(values, preview, DETAIL_PIES), genres=genre_bars(entries))
+    (out / "figures.html").write_text(html, encoding="utf-8")
     html = env.get_template("index.html").render(
-        root="", charts=charts, genres=genre_bars(entries), titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, genres=None, titles=vms, decades=decades, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 

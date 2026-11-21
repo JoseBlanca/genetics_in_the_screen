@@ -19,6 +19,9 @@
     {% endfor %}
   </div>
   {% endif %}
+  {% if more_link %}
+  <p class="more-figures"><a href="{{ root }}figures.html">More figures →</a></p>
+  {% endif %}
   {% if genres %}
   <figure class="genres">
     <figcaption>Genres <span class="muted">(share of {{ genres.n }} titles; a title can have several genres)</span></figcaption>
