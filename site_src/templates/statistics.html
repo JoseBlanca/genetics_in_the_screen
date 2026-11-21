@@ -5,5 +5,55 @@
   <h1>Statistics</h1>
   <p><a href="{{ root }}index.html">← Back to all titles</a></p>
 </section>
-{% include "charts.html" %}
+
+<section class="dash" aria-label="Statistics dashboard">
+  <div class="theme-filter">
+    <p class="filter-help muted">Pick themes to explore the titles that have any of them. With none picked, all titles are included.</p>
+    <ul class="theme-badges" role="group" aria-label="Themes">
+      {% for key, label in themes %}
+      <li><button type="button" class="theme-badge" data-theme="{{ key }}" aria-pressed="false">{{ label }} <span class="badge-n"></span></button></li>
+      {% endfor %}
+    </ul>
+    <p class="selection"><span id="sel-count"></span> <button type="button" id="clear" class="link-button" hidden>Clear selection</button></p>
+  </div>
+
+  <section class="dash-block">
+    <h2>Titles per decade</h2>
+    <div id="c-decades" class="chart-line"></div>
+  </section>
+
+  <section class="dash-block">
+    <h2>How genetics is portrayed</h2>
+    <div id="c-pies" class="pies"></div>
+  </section>
+
+  <section class="dash-block">
+    <h2>Negative portrayals per decade</h2>
+    <div id="c-negdecades" class="chart-line"></div>
+  </section>
+
+  <section class="dash-block">
+    <h2>The geneticists</h2>
+    <p class="block-note muted">How each geneticist or sponsor is framed by the story. A character with several affiliations or aims counts in each.</p>
+    <div class="two-col">
+      <figure class="stack-fig"><figcaption>By affiliation</figcaption><div id="c-aff"></div></figure>
+      <figure class="stack-fig"><figcaption>By aim</figcaption><div id="c-purpose"></div></figure>
+    </div>
+  </section>
+
+  <section class="dash-block">
+    <h2>Genres</h2>
+    <p class="block-note muted">A title can have several genres, so a title counts in each of its genres and the shares add up to more than 100%.</p>
+    <div class="two-col">
+      <figure class="stack-fig"><figcaption>Share of titles</figcaption><div id="c-genres"></div></figure>
+      <figure class="stack-fig"><figcaption>Portrayal of genetics within each genre</figcaption><div id="c-genre-portrayal"></div></figure>
+    </div>
+  </section>
+</section>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script id="stats-data" type="application/json">{{ stats_json | safe }}</script>
+<script id="genre-labels" type="application/json">{{ genre_labels | safe }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ root }}assets/stats.js?v={{ asset_version }}" defer></script>
 {% endblock %}

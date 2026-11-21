@@ -47,7 +47,8 @@ A database and static website of fiction films, series and TV episodes in which 
   - profit is a selfish aim; defence is positive and aggression negative;
   - lab-held viruses and bioweapons count as genetic; DNA-keyed technology counts.
 - **Results imported:** 148 adjudicated, 163 agreed, 11 curator (`scripts/import_evaluation.py`, source `agents/eval_v6/`).
-- **Main-page pies (fiction):** "Does genetics cause harm?" (Yes 91%) and "Is there a villainous geneticist?" (Yes 72%), Yes first. The portrayal pie (about 73% negative) and the genre bars are on `statistics.html` ("Statistics"), linked below the main pies.
+- **Main-page pies (fiction):** "Does genetics cause harm?" (Yes 91%) and "Is there a villainous geneticist?" (Yes 72%), Yes first, with a link to the statistics page.
+- **Statistics page** (`statistics.html`, `site_src/static/stats.js`): a client-side dashboard. Theme badges at the top (none selected = all; several = titles with any of them) filter every chart: titles per decade (before 1970 grouped), four evaluation pies, negative vs not negative per decade, geneticist framing by affiliation and by aim, genre shares and portrayal within each genre. Data is embedded by `stats_records()` in `build_site.py`.
 - **Notes for the curator:** `agents/eval_v6/notes.md` and `agents/eval_v6/adjudication_notes.md`, with the close calls (*Rampage*, *The Origin of Species*, *Minority Report*, *Godzilla vs. Biollante*, *Replicas*…).
 
 ## Website

@@ -22,18 +22,4 @@
   {% if more_link %}
   <p class="more-stats"><a href="{{ root }}statistics.html">Statistics →</a></p>
   {% endif %}
-  {% if genres %}
-  <figure class="genres">
-    <figcaption>Genres <span class="muted">(share of {{ genres.n }} titles; a title can have several genres)</span></figcaption>
-    <ul class="bars">
-      {% for b in genres.bars %}
-      <li title="{{ b.label }}: {{ b.count }} of {{ genres.n }} titles ({{ b.pct }}%)">
-        <span class="bar-label">{{ b.label }}</span>
-        <span class="bar-track"><span class="bar" style="width: {{ b.width }}%"></span></span>
-        <span class="bar-value">{{ b.count }} <span class="muted">({{ b.pct }}%)</span></span>
-      </li>
-      {% endfor %}
-    </ul>
-  </figure>
-  {% endif %}
 </section>

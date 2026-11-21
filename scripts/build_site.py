@@ -103,7 +103,6 @@ SLICES = {
     # titles where nobody does genetic work ("none") are left out of the last two
 }
 MAIN_PIES = ["harm_present", "villain_present"]  # main page
-DETAIL_PIES = ["overall_portrayal"]  # statistics page
 PIE_TITLES = {
     "overall_portrayal": "How does genetics come across?",
     "villain_present": "Is there a villainous geneticist?",
@@ -162,18 +161,27 @@ GENRE_LABELS = {
 }
 
 
-def genre_bars(entries: list[dict]) -> dict | None:
-    """Share of titles per genre (titles can have several), largest first."""
-    tagged = [e["tags"]["genre"]["values"] for e in entries if isinstance(e.get("tags", {}).get("genre"), dict)]
-    if not tagged:
-        return None
-    n = len(tagged)
-    # The site is fiction only; "documentary" survives only as Wikidata's "docudrama" on dramatisations.
-    counts = {g: sum(g in vals for vals in tagged) for g in GENRE_LABELS if g != "documentary"}
-    top = max(counts.values())
-    bars = [{"label": GENRE_LABELS[g], "count": c, "pct": round(100 * c / n), "width": round(100 * c / top, 1)}
-            for g, c in sorted(counts.items(), key=lambda kv: -kv[1]) if c]
-    return {"n": n, "bars": bars}
+def stats_records(entries: list[dict]) -> list[dict]:
+    """One compact record per title for the statistics dashboard (stats.js)."""
+    recs = []
+    for e in entries:
+        ev = e["evaluation"]
+        if not isinstance(ev.get("practitioners"), dict):
+            continue
+        d = derive(ev)
+        themes = e["themes"]["values"] if isinstance(e["themes"], dict) else e["themes"]
+        genre = e.get("tags", {}).get("genre")
+        recs.append({
+            "y": e["year"],
+            "th": themes,
+            "g": [g for g in genre["values"] if g != "documentary"] if isinstance(genre, dict) else [],
+            "p": d["overall_portrayal"]["value"],
+            "o": d["intervention_outcome"]["value"],
+            "h": d["harm_present"]["value"],
+            "v": d["villain_present"]["value"],
+            "pr": [[x["framing"], x["affiliation"], x["research_purpose"]] for x in ev["practitioners"]["value"]],
+        })
+    return recs
 
 
 def search_record(vm: dict) -> dict:
@@ -236,11 +244,15 @@ def main() -> None:
         values = {f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)] for f in SLICES}
         preview = False
     charts = build_charts(values, preview, MAIN_PIES)
+    theme_keys = sorted({th for e in entries
+                         for th in (e["themes"]["values"] if isinstance(e["themes"], dict) else e["themes"])})
     html = env.get_template("statistics.html").render(
-        root="", charts=build_charts(values, preview, DETAIL_PIES), genres=genre_bars(entries))
+        root="", themes=[(k, k.replace("_", " ")) for k in theme_keys],
+        stats_json=json.dumps(stats_records(entries), separators=(",", ":")),
+        genre_labels=json.dumps(GENRE_LABELS))
     (out / "statistics.html").write_text(html, encoding="utf-8")
     html = env.get_template("index.html").render(
-        root="", charts=charts, genres=None, titles=vms, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, titles=vms, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 
