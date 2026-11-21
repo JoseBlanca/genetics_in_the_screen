@@ -103,7 +103,7 @@ SLICES = {
     # titles where nobody does genetic work ("none") are left out of the last two
 }
 MAIN_PIES = ["harm_present", "villain_present"]  # main page
-DETAIL_PIES = ["overall_portrayal"]  # "More figures" page
+DETAIL_PIES = ["overall_portrayal"]  # statistics page
 PIE_TITLES = {
     "overall_portrayal": "How does genetics come across?",
     "villain_present": "Is there a villainous geneticist?",
@@ -236,9 +236,9 @@ def main() -> None:
         values = {f: [ev[f]["value"] for ev in evaluated if isinstance(ev.get(f), dict)] for f in SLICES}
         preview = False
     charts = build_charts(values, preview, MAIN_PIES)
-    html = env.get_template("figures.html").render(
+    html = env.get_template("statistics.html").render(
         root="", charts=build_charts(values, preview, DETAIL_PIES), genres=genre_bars(entries))
-    (out / "figures.html").write_text(html, encoding="utf-8")
+    (out / "statistics.html").write_text(html, encoding="utf-8")
     html = env.get_template("index.html").render(
         root="", charts=charts, genres=None, titles=vms, themes=themes, counts=counts, total=len(vms),
         n_documentaries=sum(vm["documentary"] for vm in vms))
