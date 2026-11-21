@@ -211,6 +211,8 @@ main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; paddi
 .dot { stroke: var(--bg); stroke-width: 2; }
 .line.l-bar { stroke: var(--c-bar); } .dot.l-bar { fill: var(--c-bar); }
 .line.l-neg { stroke: var(--c-neg); } .dot.l-neg { fill: var(--c-neg); }
+.line.l-mix { stroke: var(--c-mix); } .dot.l-mix { fill: var(--c-mix); }
+.line.l-pos { stroke: var(--c-pos); } .dot.l-pos { fill: var(--c-pos); }
 .hover-col { fill: transparent; }
 .hover-col:hover { fill: var(--accent-soft); fill-opacity: 0.5; }
 .legend-inline { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; max-width: none; margin-bottom: 0.6rem; }
@@ -226,3 +228,4 @@ main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; paddi
 .tip { position: fixed; z-index: 10; pointer-events: none; background: var(--text); color: var(--bg); font-size: 0.82rem;
   padding: 0.3rem 0.55rem; border-radius: 6px; max-width: 18rem; box-shadow: var(--shadow); }
 @media (max-width: 34rem) { .stack-rows li { grid-template-columns: 6.5rem 1fr 2.2rem; } }
+#neutral-note { margin: 0.5rem 0 0; }

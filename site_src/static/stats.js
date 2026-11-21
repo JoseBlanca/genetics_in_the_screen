@@ -198,8 +198,12 @@
     lineChart($("c-decades"), [{ label: "Titles", role: "bar", values: perDecade(() => true) }], "Titles per decade");
     lineChart($("c-negdecades"), [
       { label: "Negative", role: "neg", values: perDecade((r) => r.p === "negative") },
-      { label: "Not negative", role: "bar", values: perDecade((r) => r.p !== "negative") },
-    ], "Titles with a negative and a not negative portrayal of genetics, per decade");
+      { label: "Mixed", role: "mix", values: perDecade((r) => r.p === "mixed") },
+      { label: "Positive", role: "pos", values: perDecade((r) => r.p === "positive") },
+    ], "Titles with a negative, mixed and positive portrayal of genetics, per decade");
+    const nNeutral = recs.filter((r) => r.p === "neutral").length;
+    $("neutral-note").textContent = nNeutral
+      ? `Neutral portrayals (${titles(nNeutral)}) are not shown.` : "";
 
     $("c-pies").replaceChildren(...PIES.map(([f, title, order]) => pie(title, recs.map((r) => r[f]), order)));
 
