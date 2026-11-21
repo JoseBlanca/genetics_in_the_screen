@@ -53,8 +53,13 @@ def derive(rating: dict) -> dict:
     rationale = " | ".join(f"{p['name']}: {p['rationale']}" for p in pr)
     framings = {p["framing"] for p in pr}
     valences = {p["purpose_valence"] for p in pr}
+    outcome = rating.get("intervention_outcome")
+    outcome = outcome.get("value") if isinstance(outcome, dict) else None
     out = dict(rating)
     out.update({
+        # Does the genetics cause some harm? Any negative consequence counts (outcome negative or mixed).
+        "harm_present": {"value": {"negative": "yes", "mixed": "yes", "positive": "no", "neutral": "no"}.get(outcome, "none"),
+                         "rationale": rationale},
         "framing_category": {"value": framing_category(framings), "rationale": rationale},
         "people_category": {"value": people_category(framings), "rationale": rationale},
         "aims_category": {"value": aims_category(valences), "rationale": rationale},

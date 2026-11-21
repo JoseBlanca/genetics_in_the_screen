@@ -100,15 +100,14 @@ SLICES = {
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
     "villain_present": [("no", "No", "neu"), ("yes", "Yes", "neg")],
-    "aims_category": [("helps", "To help", "pos"), ("neither", "Neither", "neu"), ("both", "Both", "mix"),
-                      ("harms", "To harm", "neg")],
+    "harm_present": [("no", "No", "neu"), ("yes", "Yes", "neg")],
     # titles where nobody does genetic work ("none") are left out of the last two
 }
-PIE_ORDER = ["overall_portrayal", "villain_present", "aims_category"]
+PIE_ORDER = ["overall_portrayal", "villain_present", "harm_present"]
 PIE_TITLES = {
     "overall_portrayal": "How does genetics come across?",
     "villain_present": "Is there a villainous geneticist?",
-    "aims_category": "Is the genetics meant to help or to harm?",
+    "harm_present": "Does the genetics cause harm?",
 }
 
 
