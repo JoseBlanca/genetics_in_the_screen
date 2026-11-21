@@ -99,16 +99,15 @@ def view_model(entry: dict) -> dict:
 SLICES = {
     "overall_portrayal": [("positive", "Positive", "pos"), ("neutral", "Neutral", "neu"), ("mixed", "Mixed", "mix"),
                           ("negative", "Negative", "neg")],
-    "people_category": [("heroes", "Heroes", "pos"), ("other", "Other (ambivalent, neutral or both)", "neu"),
-                        ("villains", "Villains", "neg")],
+    "villain_present": [("no", "No", "neu"), ("yes", "Yes", "neg")],
     "aims_category": [("helps", "To help", "pos"), ("neither", "Neither", "neu"), ("both", "Both", "mix"),
                       ("harms", "To harm", "neg")],
     # titles where nobody does genetic work ("none") are left out of the last two
 }
-PIE_ORDER = ["overall_portrayal", "people_category", "aims_category"]
+PIE_ORDER = ["overall_portrayal", "villain_present", "aims_category"]
 PIE_TITLES = {
     "overall_portrayal": "How does genetics come across?",
-    "people_category": "Are the people doing the genetics heroes or villains?",
+    "villain_present": "Is there a villainous geneticist?",
     "aims_category": "Is the genetics meant to help or to harm?",
 }
 
@@ -148,9 +147,12 @@ def build_charts(values: dict[str, list[str]], preview: bool) -> dict | None:
 
 def preview_values(directory: Path) -> dict[str, list[str]]:
     """Ratings in DIR/claude*.json (rubric v5 format), e.g. one evaluator before cross-checking."""
-    ratings = []
-    for f in sorted(directory.glob("claude*.json")):
-        ratings += [derive(r) for r in json.loads(f.read_text()).values()]
+    fiction = {p.stem for p in TITLES_DIR.glob("*.json")
+               if json.loads(p.read_text(encoding="utf-8"))["documentary"] != "yes"}
+    merged = {}
+    for f in sorted(directory.glob("claude_[0-9]*.json")) + sorted(directory.glob("claude_redo.json")):
+        merged.update(json.loads(f.read_text()))  # redo files come last and override
+    ratings = [derive(r) for i, r in merged.items() if i in fiction]
     return {f: [r[f]["value"] for r in ratings if f in r] for f in SLICES}
 
 
@@ -167,7 +169,8 @@ def genre_bars(entries: list[dict]) -> dict | None:
     if not tagged:
         return None
     n = len(tagged)
-    counts = {g: sum(g in vals for vals in tagged) for g in GENRE_LABELS}
+    # The site is fiction only; "documentary" survives only as Wikidata's "docudrama" on dramatisations.
+    counts = {g: sum(g in vals for vals in tagged) for g in GENRE_LABELS if g != "documentary"}
     top = max(counts.values())
     bars = [{"label": GENRE_LABELS[g], "count": c, "pct": round(100 * c / n), "width": round(100 * c / top, 1)}
             for g, c in sorted(counts.items(), key=lambda kv: -kv[1]) if c]
@@ -193,7 +196,10 @@ def main() -> None:
     args = parser.parse_args()
     out: Path = args.out
 
-    entries = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(TITLES_DIR.glob("*.json"))]
+    # The site covers fiction only (including dramatisations of real events); documentaries stay in the
+    # database but are not published.
+    entries = [e for e in (json.loads(p.read_text(encoding="utf-8")) for p in sorted(TITLES_DIR.glob("*.json")))
+               if e["documentary"] != "yes"]
     vms = sorted((view_model(e) for e in entries), key=lambda v: (v["year"], v["title"].lower()))
 
     env = Environment(loader=FileSystemLoader(SITE_SRC / "templates"), autoescape=select_autoescape(["html"]),

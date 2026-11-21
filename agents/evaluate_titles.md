@@ -1,6 +1,6 @@
 # Brief: evaluate how each title portrays genetics (rubric v5)
 
-You are an independent evaluator for a database of films and TV shows that deal with genetics. For each title, rate how genetics and the people who practise it come across **to a typical viewer watching it as intended**. You are not asked for your own moral view, the film's quality, or its scientific accuracy. **Throughout this rubric, the film's own framing decides.**
+You are an independent evaluator for a database of films and TV shows that deal with genetics. For each title, rate how genetics and the people who practise it come across **to a typical viewer watching it as intended**. You are not asked for your own moral view, the film's quality, or its scientific accuracy. **Throughout this rubric, the film's own framing decides.** Judge every title **as its makers intended it, for the audience of its time**, not by today's standards: a 1917 film that presents eugenics as wise and admirable portrays genetics positively, even though we now see it differently.
 
 ## Stay blind and stay sourced
 

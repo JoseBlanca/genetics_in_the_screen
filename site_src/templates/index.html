@@ -5,7 +5,7 @@
   <h1>Genetics on Screen</h1>
   <p>{{ total }} films, series and TV episodes in which genetics or geneticists play a part,
     from {{ titles[0].year }} to {{ titles[-1].year }}.</p>
-  <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes · {{ n_documentaries }} documentaries</p>
+  <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes</p>
 </section>
 
 {% if charts or genres %}
@@ -20,7 +20,6 @@
       <option value="film">Films</option>
       <option value="series">Series</option>
       <option value="episode">Episodes</option>
-      <option value="documentary">Documentaries</option>
     </select>
     <select id="f-decade" aria-label="Decade">
       <option value="">All decades</option>

@@ -59,6 +59,8 @@ def derive(rating: dict) -> dict:
         "people_category": {"value": people_category(framings), "rationale": rationale},
         "aims_category": {"value": aims_category(valences), "rationale": rationale},
         "has_villain": {"value": "yes" if "villain" in framings else "no", "rationale": rationale},
+        "villain_present": {"value": ("yes" if "villain" in framings else "no") if framings else "none",
+                            "rationale": rationale},
         "has_hero": {"value": "yes" if "hero" in framings else "no", "rationale": rationale},
         "framing_set": {"value": sorted(framings), "rationale": rationale},
         "valence_set": {"value": sorted(valences), "rationale": rationale},
