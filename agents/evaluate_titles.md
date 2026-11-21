@@ -120,6 +120,7 @@ A genetic intervention is anything genetic actually done in the story or its bac
 | `mixed` | The work is genuinely ambivalent or balanced, and invites the viewer to weigh both sides (e.g. good scientists and a villain who misuses their work, with neither dominating). |
 
 - Rate the attitude to genetic science and the people who practise it. Sympathy for its products (mutants, clones, hybrids) is not, by itself, a positive portrayal of genetics.
+- **The portrayal follows what the genetics leads to in the story and the tone in which the story ends**, not whether the blame can be pinned on a person rather than on the science. When genetic work sets off the harm, even through human choices, and the work ends on an ominous or ironic note, the portrayal is `negative`.
 - Choose `mixed` only when ambivalence is a real feature of the work, not as a way to avoid deciding.
 
 ### `themes`: keywords
