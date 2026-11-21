@@ -86,7 +86,7 @@ def load_sources(imdb_id: str) -> str:
 
 
 def call(url: str, model: str, system: str, user: str) -> str:
-    body = {"model": model, "temperature": 0.2, "max_tokens": 6000, "reasoning_effort": "none",
+    body = {"model": model, "temperature": 0.2, "max_tokens": 9000, "reasoning_effort": "none",
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     req = urllib.request.Request(f"{url}/chat/completions", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})

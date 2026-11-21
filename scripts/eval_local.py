@@ -88,11 +88,19 @@ CHECKLIST = """
    `framing` is how the film presents the person. Use `ambivalent` only if the film itself presents that
    person as divided. For outcome and portrayal, use `mixed` only when good and bad are of comparable weight;
    a catastrophe followed by a late fix is still `negative`.
-3. **What is a genetic intervention?** Something presented in genetic terms and actually done. Diets, ordinary
+3. **What is a genetic intervention?** Something presented in genetic terms and actually done; the outcome also
+   counts what genetic power leads people to do (a betrayal, an attempt on someone's identity), even if stopped. Diets, ordinary
    drugs, surgery or care for a patient with a genetic disease are NOT genetic: if nothing else genetic is
    done, outcome is `not_applicable` and the practitioner list is empty.
-4. **Portrayal** is about genetic science and its practitioners. When genetics is incidental or only the
-   backdrop for a story about something else, portrayal is `neutral`, not `mixed`.
+4. **Portrayal** is about genetic science and its practitioners, judged as the work's makers intended it for
+   the audience of its time. It follows what the genetics LEADS TO in the story and how the story ENDS, not who
+   is to blame: if genetic work sets off harm, even through human choices, and the story ends on an ominous or
+   ironic note, it is `negative`. Follow the genetics the story is ABOUT (a routine therapy in the background
+   does not make a cautionary tale `mixed`). A happy ending that the work presents as fake or dystopian
+   (copies, conditioning) is `negative`. If a good character must RENOUNCE genetics as a temptation, the
+   portrayal is `negative` even though the character is a `hero`. When genetics is incidental, `neutral`.
+   Positive portrayals exist: e.g. scientists who save people with sequencing and a vaccine; biopics of real
+   research. Use `mixed` only when good and bad really carry comparable weight.
 5. **Themes:** only themes that drive a plot event or are an explicit subject; usually 1 to 3.
 """
 
