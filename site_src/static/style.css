@@ -229,3 +229,8 @@ main, .site-header, .site-footer { max-width: var(--maxw); margin: 0 auto; paddi
   padding: 0.3rem 0.55rem; border-radius: 6px; max-width: 18rem; box-shadow: var(--shadow); }
 @media (max-width: 34rem) { .stack-rows li { grid-template-columns: 6.5rem 1fr 2.2rem; } }
 #neutral-note { margin: 0.5rem 0 0; }
+.stack-fig { max-width: 46rem; }
+.stack-rows-wide li { grid-template-columns: 8.5rem 1fr 5.5rem; }
+.stack-outer { display: block; }
+.stack-rows-wide .bar-value { font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 34rem) { .stack-rows-wide li { grid-template-columns: 6.5rem 1fr 4.8rem; } }

@@ -17,9 +17,6 @@
   const FRAMING = [["hero", "Hero", "pos"], ["neutral", "Neutral", "neu"], ["ambivalent", "Ambivalent", "mix"], ["villain", "Villain", "neg"]];
   const AFFILIATION = { corporation: "Corporation", government: "Government", military: "Military", academia: "Academia",
     independent: "Independent", criminal: "Criminal", medical: "Medical", religious: "Religious", other: "Other", unknown: "Unknown" };
-  const PURPOSE = { benevolent: "Benevolent", personal: "Personal", curiosity: "Curiosity", commercial: "Profit",
-    power: "Power", military: "Military", ideological: "Ideological", revenge: "Revenge", malevolent: "Malevolent",
-    not_stated: "Not stated" };
   const PIES = [
     ["h", "Does genetics cause harm?", YESNO],
     ["v", "Is there a villainous geneticist?", YESNO],
@@ -159,19 +156,35 @@
     if (!list.children.length) box.append(el("p", { class: "muted" }, "No data for this selection."));
   }
 
-  // ---------- simple bars (share of titles) ----------
-  function bars(box, rows, n) {
+  // ---------- bars whose length is a count, split into segments: rows of {label, count, counts{key: n}} ----------
+  function stackedCounts(box, rows, order, n) {
     box.replaceChildren();
+    const legend = el("ul", { class: "legend legend-inline" });
+    for (const [, label, role] of order) {
+      const li = el("li");
+      li.append(el("span", { class: `swatch r-${role}`, "aria-hidden": "true" }), el("span", {}, label));
+      legend.append(li);
+    }
+    box.append(legend);
     const top = Math.max(1, ...rows.map((r) => r.count));
-    const list = el("ul", { class: "bars" });
+    const list = el("ul", { class: "stack-rows stack-rows-wide" });
     for (const r of rows) {
       if (!r.count) continue;
-      const li = el("li", { "data-tip": `${r.label}: ${r.count} of ${n} titles (${pct(r.count, n)}%)` });
-      const track = el("span", { class: "bar-track" });
-      track.append(el("span", { class: "bar", style: `width:${(100 * r.count) / top}%` }));
+      const li = el("li");
+      li.append(el("span", { class: "bar-label" }, r.label));
+      const outer = el("span", { class: "stack-outer" });
+      const track = el("span", { class: "stack-track", style: `width:${(100 * r.count) / top}%`, role: "img",
+        "aria-label": `${r.label}: ${r.count} titles; ` + order.filter(([k]) => r.counts[k]).map(([k, l]) => `${l} ${r.counts[k]}`).join(", ") });
+      for (const [k, label, role] of order) {
+        const c = r.counts[k] || 0;
+        if (!c) continue;
+        track.append(el("span", { class: `seg r-${role}`, style: `flex-grow:${c}`,
+          "data-tip": `${r.label}, ${label.toLowerCase()}: ${c} of ${r.count} titles (${pct(c, r.count)}%)` }));
+      }
+      outer.append(track);
       const val = el("span", { class: "bar-value" }, `${r.count} `);
       val.append(el("span", { class: "muted" }, `(${pct(r.count, n)}%)`));
-      li.append(el("span", { class: "bar-label" }, r.label), track, val);
+      li.append(outer, val);
       list.append(li);
     }
     box.append(list);
@@ -215,17 +228,14 @@
       return rows.sort((a, b) => villainShare(b) - villainShare(a));
     };
     stacked($("c-aff"), framingBy(1, AFFILIATION), FRAMING, "characters");
-    stacked($("c-purpose"), framingBy(2, PURPOSE), FRAMING, "characters");
 
-    const genreKeys = Object.keys(GENRES).filter((g) => g !== "documentary");
-    const gRows = genreKeys.map((g) => ({ key: g, label: GENRES[g], count: recs.filter((r) => r.g.includes(g)).length }))
-      .sort((a, b) => b.count - a.count);
-    bars($("c-genres"), gRows, recs.filter((r) => r.g.length).length);
-    stacked($("c-genre-portrayal"), gRows.map((g) => {
+    const genreRows = Object.keys(GENRES).filter((g) => g !== "documentary").map((g) => {
       const counts = {};
-      for (const r of recs) if (r.g.includes(g.key)) counts[r.p] = (counts[r.p] || 0) + 1;
-      return { label: g.label, counts };
-    }), PORTRAYAL, "titles");
+      let count = 0;
+      for (const r of recs) if (r.g.includes(g)) { count++; counts[r.p] = (counts[r.p] || 0) + 1; }
+      return { label: GENRES[g], count, counts };
+    }).sort((a, b) => b.count - a.count);
+    stackedCounts($("c-genres"), genreRows, PORTRAYAL, recs.filter((r) => r.g.length).length);
 
     const params = new URLSearchParams(location.search);
     if (selected.size) params.set("themes", [...selected].join(",")); else params.delete("themes");
