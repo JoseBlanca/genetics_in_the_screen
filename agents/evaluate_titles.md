@@ -13,7 +13,7 @@ You are an independent evaluator for a database of films and TV shows that deal 
 **The writer's framing decides, not scientific realism.** Something counts as genetic if the story presents it in genetic terms: engineering, cloning, breeding or selection programmes, genetic tests, sequencing, gene therapy, DNA identification, studies of heredity (including twin and adoption studies), or any change the story describes as affecting genes, DNA, mutation or heredity.
 
 - **Pathogens:** for the general public, a virus held or developed in a laboratory, or a pathogen used as a bioweapon, is close to genetic engineering, so it counts even when the story never says it was modified (curator decision). The scientists or military who hold, develop or deploy it are practitioners. Only a natural outbreak with no lab or weapons involvement does not count.
-- **DNA as a tool:** DNA identification or DNA-keyed technology counts (e.g. a device programmed for one person's DNA).
+- **DNA as a tool:** DNA identification or DNA-keyed technology counts (e.g. a device programmed for one person's DNA). A plot whose only genetic element is that identical twins share the same DNA does not count (curator decision).
 - **Substances, serums and biotechnology:** these count if the story presents them as changing genes or DNA, as creating hybrids, or if their effects are inherited (e.g. a drug whose powers pass to children). This applies to alien or fictional biotechnology too.
 - **Hormones, drugs, chemicals, radiation, surgery and magic** do not count when the story does not frame them in genetic terms.
 
