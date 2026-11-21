@@ -51,6 +51,7 @@ def build_entry(spec: dict) -> dict:
             "filmaffinity": spec.get("filmaffinity", "pending"),
         },
         "image": "pending",
+        "site_exclusion": "not_applicable",
         "curator_note": {"es": "not_applicable", "en": "not_applicable"},
         "plot": {"en": "pending", "es": "pending"},
         "genetics_summary": {"en": "pending", "es": "pending"},

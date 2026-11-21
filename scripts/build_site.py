@@ -198,7 +198,7 @@ def main() -> None:
     # The site covers fiction only (including dramatisations of real events); documentaries stay in the
     # database but are not published.
     entries = [e for e in (json.loads(p.read_text(encoding="utf-8")) for p in sorted(TITLES_DIR.glob("*.json")))
-               if e["documentary"] != "yes"]
+               if e["documentary"] != "yes" and e.get("site_exclusion", "not_applicable") == "not_applicable"]
     vms = sorted((view_model(e) for e in entries), key=lambda v: (v["year"], v["title"].lower()))
 
     env = Environment(loader=FileSystemLoader(SITE_SRC / "templates"), autoescape=select_autoescape(["html"]),

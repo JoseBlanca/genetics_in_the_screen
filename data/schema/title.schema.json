@@ -20,7 +20,8 @@
     "themes",
     "curator_rating",
     "evaluation",
-    "tags"
+    "tags",
+    "site_exclusion"
   ],
   "properties": {
     "imdb_id": {
@@ -607,6 +608,30 @@
         }
       },
       "description": "The curator's original ratings from the first list (archived; superseded by 'evaluation')."
+    },
+    "site_exclusion": {
+      "description": "Whether the title is left out of the published site (documentaries are left out by their own field).",
+      "oneOf": [
+        {
+          "const": "not_applicable"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reason",
+            "origin"
+          ],
+          "properties": {
+            "reason": {
+              "$ref": "#/$defs/nonempty_string"
+            },
+            "origin": {
+              "$ref": "#/$defs/origin"
+            }
+          }
+        }
+      ]
     }
   },
   "allOf": [
