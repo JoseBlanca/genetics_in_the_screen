@@ -100,7 +100,7 @@ One to three sentences justifying this practitioner's purpose, valence and frami
 
 ### `intervention_outcome`: how the genetic intervention turns out
 
-A genetic intervention is anything genetic actually done in the story or its backstory. When there are several, rate the title as a whole.
+A genetic intervention is anything genetic actually done in the story or its backstory. When there are several, rate the title as a whole. **The outcome includes what genetic power leads people to do** (a betrayal, a coercion, an attempt on someone's identity or body), even when it is stopped before it is carried out; it is not limited to completed interventions.
 
 | Value | Meaning |
 |---|---|
@@ -121,6 +121,7 @@ A genetic intervention is anything genetic actually done in the story or its bac
 
 - Rate the attitude to genetic science and the people who practise it. Sympathy for its products (mutants, clones, hybrids) is not, by itself, a positive portrayal of genetics.
 - **The portrayal follows what the genetics leads to in the story and the tone in which the story ends**, not whether the blame can be pinned on a person rather than on the science. When genetic work sets off the harm, even through human choices, and the work ends on an ominous or ironic note, the portrayal is `negative`.
+- **Main topic:** when a story contains both legitimate genetics and a temptation or misuse of it, the portrayal follows the one the story is *about*. A routine therapy in the background does not make a cautionary tale `mixed`.
 - Choose `mixed` only when ambivalence is a real feature of the work, not as a way to avoid deciding.
 
 ### `themes`: keywords
