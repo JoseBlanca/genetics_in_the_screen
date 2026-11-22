@@ -1,6 +1,6 @@
 # Project handoff: Genetics on Screen
 
-State as of 2026-11-21. Read this first in a new session.
+State as of 2026-11-22. Read this first in a new session.
 
 ## What this is
 
@@ -8,15 +8,16 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Data (single source of truth: `data/titles/<imdb_id>.json`)
 
-- **338 entries:** 16 documentaries plus 4 titles excluded via `site_exclusion` are not published, so **318 titles are on the site**.
+- **740 entries.** 16 documentaries, 4 `site_exclusion` titles and 20 titles in no scope group are not published, so **700 titles are on the site**: 608 in the default view (genetics plot theme or eugenics) and 92 more behind the "Titles" filter (genetics mentions, nature vs nurture, forensics).
+- **Scope** (`scope` field, rules in `agents/evaluate_titles.md`, "Scope: groups and prominence"): groups `genetics` (prominence `plot_theme` or `mention`), `eugenics`, `nature_nurture` (with a stance: nature / nurture / both) and `forensics`. A title can be in several. Counts of published titles: genetics plot theme 586, mention 54, eugenics 48, nature vs nurture 65, forensics 27. An empty group list means out of scope: kept in the database, not published.
 - **Schema:** `data/schema/title.schema.json`. **Rules:** `data/README.md`. **No nulls:** missing values use sentinels (`pending`, `not_classified`, `not_applicable`). **Provenance on every value:** `origin` (curator / ai / wikidata), `reviewed`, `sources`, and `process` for the evaluation (agreed / adjudicated / curator).
 - **Main fields:**
   - titles in three languages, type (film / series / episode), documentary flag, episode details, IMDb and FilmAffinity links;
-  - `image`: a WebP poster, 317 have one (episodes use their season's DVD/Blu-ray cover where one exists; see `agents/posters_v2/`);
+  - `image`: a WebP poster, 687 have one (episodes use a season DVD/Blu-ray cover or an episode still where one exists; logos and title cards were removed; see `agents/posters_v2/` to `posters_v5/`);
   - `curator_note`: the curator's original Spanish notes, protected;
   - `plot.en` and `genetics_summary.en`: AI-written, sourced, `reviewed: no`;
   - `evaluation`: `overall_portrayal`, `intervention_outcome`, and `practitioners`, a list of {name, role, research_purpose, purpose_valence, framing, affiliation, rationale};
-  - `themes`: a 23-keyword vocabulary;
+  - `themes`: a 26-keyword vocabulary (`bioweapon`, `donor_conception` and `regeneration` added 2026-11-22);
   - `tags.genre`: from Wikidata. `tags.content` and `tags.audience` are still pending;
   - `curator_rating`: the curator's archived original ratings;
   - `site_exclusion`.
@@ -35,7 +36,7 @@ A database and static website of fiction films, series and TV episodes in which 
 
 - **Two raters:** Claude (no web, from the dossiers) and the local Qwen3.6-27B in LM Studio (`scripts/eval_local.py`; load it with `lms load qwen/qwen3.6-27b -c 32768`).
 - **Adjudicator:** settles disagreements, with the brief `agents/adjudicate_v6.md`.
-- **Curator rulings:** `agents/curator_rulings.json`, 11 titles. They're final and serve as worked examples.
+- **Curator rulings:** `agents/curator_rulings.json`, 13 titles. They're final and serve as worked examples.
 - **Key curator decisions encoded in the rubric:**
   - judge as the makers intended, for the audience of their time (eugenic propaganda counts as a positive portrayal);
   - the portrayal follows what the genetics leads to and how the story ends, not who is to blame;
@@ -46,9 +47,11 @@ A database and static website of fiction films, series and TV episodes in which 
   - good genetics against bad genetics (science co-opted by corporations or institutions) is mixed;
   - profit is a selfish aim; defence is positive and aggression negative;
   - lab-held viruses and bioweapons count as genetic; DNA-keyed technology counts.
-- **Results imported:** 148 adjudicated, 163 agreed, 11 curator (`scripts/import_evaluation.py`, source `agents/eval_v6/`).
+- **Only genetics plot themes and eugenics titles are rated** (608). Mentions, nature-vs-nurture-only and forensics-only titles get `not_evaluated`; nature vs nurture has its own stance instead.
+- **Results imported:** the original 322 in `agents/eval_v6/` (148 adjudicated, 163 agreed, 11 curator); discovery pass 3 in `agents/eval_new/` (152 adjudicated, 160 agreed), `eval_new2/` (13 redone from rebuilt dossiers), `eval_nn/` (8 nature-vs-nurture titles) and `eval_mando/`. Import with `scripts/import_evaluation.py --dir DIR`.
+- **Main page:** a "Titles" select (URL parameter `show`): genetics and eugenics (default), genetics plot theme, all genetics, eugenics, nature vs nurture, forensics, all.
 - **Main-page pies (fiction):** "Does genetics cause harm?" (Yes 91%) and "Is there a villainous geneticist?" (Yes 72%), Yes first, with a link to the statistics page.
-- **Statistics page** (`statistics.html`, `site_src/static/stats.js`): a client-side dashboard. Theme badges at the top (none selected = all; several = titles with any of them) filter every chart: titles per decade (before 1970 grouped), four evaluation pies, negative, mixed and positive per decade, geneticist framing by affiliation, and genre counts split by portrayal. Data is embedded by `stats_records()` in `build_site.py`.
+- **Statistics page** (`statistics.html`, `site_src/static/stats.js`): a client-side dashboard. Theme badges at the top (none selected = all; several = titles with any of them) filter every chart, and the same "Titles" select sets the scope: titles per decade, a nature-or-nurture pie and per-decade lines (before 1970 grouped), four evaluation pies, negative, mixed and positive per decade, geneticist framing by affiliation, and genre counts split by portrayal. Data is embedded by `stats_records()` in `build_site.py`.
 - **Notes for the curator:** `agents/eval_v6/notes.md` and `agents/eval_v6/adjudication_notes.md`, with the close calls (*Rampage*, *The Origin of Species*, *Minority Report*, *Godzilla vs. Biollante*, *Replicas*…).
 
 ## Website
@@ -57,7 +60,24 @@ A database and static website of fiction films, series and TV episodes in which 
 - **For jblanca.net:** `scripts/build_for_web.sh OUTPUT_DIR` is the stable interface. The website repo `/Users/jose/webs/web_jblanca` (Zensical; another Claude session, "web-jblanca") calls it in `building_scripts/build_web.py`. Never edit that repo from here.
 - **Rules:** fiction only; documentaries and `site_exclusion` entries are left out. Pies use green for positive, amber for mixed, red for negative and grey for neutral (palette validated for colour blindness). The curator dislikes academic hedging on the site: no "preliminary" labels.
 
+## Pipeline for new titles
+
+1. **Discovery** (`agents/discover_titles.md`): candidates JSON (search genetics, eugenics and nature vs nurture actively; forensics only when found).
+2. **Sources and dossiers for candidates:** `fetch_sources.py --candidates FILE`, then `build_dossier.py --candidates FILE --out-dir DIR --model qwen/qwen3.6-27b`. Dossiers of rejected candidates stay in `agents/classify_pass3/dossiers/` (git-ignored).
+3. **Classify and tag scope** from the dossiers (Claude agents, `agents/scope_tagging/brief.md`); doubtful calls go to the curator on a review page (`agents/review_doubts/` is the model: evidence quotes from raw sources plus a suggestion, answers stored in the page's database).
+4. **Add:** `agents/new_titles/prepare_add.py` (titles from Wikidata) → `add_entry.py`; set scope with `update_entry`; copy dossiers to `data/dossiers/`.
+5. **Texts, themes and Opus rating** in one pass per dossier (`agents/new_titles/brief_texts_eval.md`).
+6. **Qwen rating** (`eval_local.py`), **adjudication** (`prepare_adjudication.py --dir`, `agents/adjudicate_v6.md`), **import** (`import_evaluation.py --dir`).
+7. **Genres** (`wikidata_genres.py`, `assign_genres.py`) and **posters** (`fetch_posters.py`, then a visual review: series logos must be replaced).
+
 ## Recently done
+
+- **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`agents/new_titles/`, `agents/new_titles_nn/`). All rated, texted and postered.
+- **Curator review of 54 doubtful scope and rating calls** applied (`agents/review_doubts/`): 15 titles out, eugenics removed from 5.
+- **Data errors fixed** (`agents/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
+- **Scope audit** of radiation-caused mutations and a 60-title sample of older entries: `agents/scope_audit/`.
+
+## Earlier
 
 - **The 6 virus/DNA titles were re-evaluated under the new pathogen rule and imported** (`agents/eval_v6_virus/`).
   - *Outbreak* and *7aum Arivu*: mixed. *28 Days Later* and *The Walking Dead: World Beyond*: negative. *Tomorrowland*: positive (low confidence). *Spiral*: unchanged (its virus is a supernatural curse).
@@ -71,12 +91,18 @@ A database and static website of fiction films, series and TV episodes in which 
 3. **Story analysis:** `docs/methodology_story_analysis.md`. Slots (including the curator's "Why do things go wrong?": power and abuse, hubris, malice, accident), story beats, clustering, typical stories per tag.
 4. **Spanish version of the site:** texts have `es` fields, still pending.
 5. **Curator review:** texts are all `reviewed: no`; `agents/reports/curator_note_issues.md` lists 37 possible errors in the curator's own notes.
-6. **Recurring keyword proposals from raters,** not adopted yet: immortality / life_extension, ancestry, dna_identification, reproductive_technology, memory/identity in clones.
+6. **Recurring keyword proposals from raters,** not adopted: immortality / life_extension, ancestry, artificial_humans, extraterrestrial_life, reanimation, memory/identity in clones.
+7. **Rubric gaps** raised by raters: no affiliation value for mixed organisations (Starfleet, the Atlantis expedition, NERV); whether doctors who cure a lab-made pathogen are practitioners; the "curiosity" purpose scores neutral even when the film celebrates it.
+8. **Open data questions:** *The Terror Beneath* vs "Seeds of Destruction" (title.en); *Perfect Creature* 2006 vs 2007; Spanish titles of *Dark Medicine* and *Teleios*.
 
 ## Lessons
 
 - **Keep the Mac awake during long agent runs** (`caffeinate -i`): sleep interrupted the agents once. Interrupted agents can be resumed with SendMessage; they write incrementally.
 - **Reasoning effort for local dossiers:** use `"reasoning_effort": "none"`, otherwise the Qwen models spend all their tokens thinking. Evaluation keeps reasoning on.
-- **LM Studio context:** if the model gets unloaded, LM Studio's automatic reload uses an 8K context and an idle timeout, and dossier and evaluation prompts then fail with HTTP 400. Load it explicitly (`lms load qwen/qwen3.6-27b -c 32768 --parallel 4`) and check `lms ps` before long runs. `agents/classify_pass3/run_guarded.sh` reloads at 32K between batches.
+- **LM Studio context:** if the model gets unloaded, LM Studio's automatic reload uses an 8K context and an idle timeout, and dossier and evaluation prompts then fail with HTTP 400. Load it explicitly (`lms load qwen/qwen3.6-27b -c 32768 --parallel 4`) and check `lms ps` before long runs. Only **one** process may (re)load the model: several runners that each reload it race and leave two copies loaded, one at 8K, which gets the requests. Run all Qwen work from one driver (`agents/new_titles/driver/run_all.sh`).
 - **Candidates before entries:** `fetch_sources.py` and `build_dossier.py` take `--candidates FILE` (and `--out-dir`), so new candidates get sources and dossiers before classification and nothing is read twice.
 - **Wikimedia** throttles clients without a contact in the User-Agent (already handled in `webget.py`).
+- **Few-source titles:** `build_dossier.py` shares the 75K-character budget among few sources; before, a single season page or episode guide was cut at 10K and dossiers missed endings and twists.
+- **Qwen dossiers invent details when sources are thin** (plots, quotes, endings). Texts and ratings must be checked against the raw sources in `data/sources/<id>/`; agents are told so.
+- **IMDb IDs:** check that the ID is the work itself and not a game, a season or a sequel (*Dune 2000*, *Trigun*).
+- **zsh does not split unquoted variables:** pass ID lists with `xargs`, not `$IDS`.

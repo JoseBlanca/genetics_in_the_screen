@@ -178,10 +178,13 @@ List every theme that applies substantively, usually between 1 and 5, only from 
 | `heredity` | Classical genetics, inheritance, family resemblance, paternity |
 | `genetic_disease` | |
 | `genetic_testing` | Screening, embryo selection, predictive tests |
+| `donor_conception` | Sperm, egg or embryo donation: donor-conceived children, their donors and the search for them |
 | `genetic_discrimination` | Treating people differently because of their genes |
 | `dna_identification` | Identifying a person by DNA: forensics, paternity tests, relatives, remains |
 | `gene_therapy` | |
-| `engineered_pathogens` | Engineered or man-made viruses and bioweapons |
+| `regeneration` | Biological regrowth of limbs, organs or tissue, or an accelerated healing factor |
+| `engineered_pathogens` | Engineered or man-made viruses and other pathogens |
+| `bioweapon` | A pathogen or organism used, or built to be used, as a weapon (add `engineered_pathogens` too when the pathogen itself is engineered) |
 | `pandemic` | Epidemics and outbreaks, natural or not, and their virology |
 | `gmo` | Engineered crops or animals for food or industry |
 | `de_extinction` | |

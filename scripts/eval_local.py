@@ -30,8 +30,8 @@ PORTRAYAL = ["positive", "negative", "neutral", "mixed"]
 AFFILIATION = ["academia", "corporation", "government", "military", "medical", "religious", "criminal",
                "independent", "other", "unknown"]
 THEMES = ["nazi", "eugenics", "genetic_engineering", "cloning", "hybrids_chimeras", "human_enhancement", "mutants",
-          "nature_nurture", "heredity", "genetic_disease", "genetic_testing", "genetic_discrimination",
-          "dna_identification", "gene_therapy", "engineered_pathogens", "pandemic", "gmo", "de_extinction",
+          "nature_nurture", "heredity", "genetic_disease", "genetic_testing", "donor_conception", "genetic_discrimination",
+          "dna_identification", "gene_therapy", "regeneration", "engineered_pathogens", "bioweapon", "pandemic", "gmo", "de_extinction",
           "evolution", "human_experimentation", "animal_experimentation", "religion", "real_science"]
 
 
