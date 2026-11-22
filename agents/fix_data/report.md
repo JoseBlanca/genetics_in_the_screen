@@ -1,0 +1,37 @@
+# Data fixes from agents/new_titles/issues.md
+
+Patch: agents/fix_data/patch.json (applied; `validate.py`: 740/740 valid). Evidence: Wikidata via `scripts/webget.py` (helper agents/fix_data/wd.py), Wikipedia (agents/fix_data/wp.py), and IMDb listings seen in WebSearch results.
+
+## Changed
+- tt5981944 The Invisible Boy: year 2017 → 2018 (Italian release 4 Jan 2018; IMDb shows 2018); title.en and title.es "The Invisible Boy – Second Generation" → "The Invisible Boy: Second Generation" (IMDb and https://en.wikipedia.org/wiki/The_Invisible_Boy:_Second_Generation). No Spanish release title found, so es follows en.
+- tt0102709 Primal Rage: title.original "Animal Rage" → "Rage - Furia primitiva" (https://it.wikipedia.org/wiki/Rage_-_Furia_primitiva; TMDb original title; Italian production).
+- tt11535228 Emergency Declaration: year 2022 → 2021 (Cannes premiere 16 Jul 2021, https://en.wikipedia.org/wiki/Emergency_Declaration_(film); IMDb shows 2021).
+- tt0165275: type film → series; title.original "Dune" → "Frank Herbert's Dune"; title.es "Dune 2000" (the game's title) → "Dune" (https://es.wikipedia.org/wiki/Dune_(serie_de_televisi%C3%B3n)). SEE PROBLEM 1 BELOW: the IMDb ID itself is the video game.
+- tt0110263: title.original/en/es "Killing Machine" → "The Killing Machine" (IMDb Pro primary title; https://en.wikipedia.org/wiki/The_Killing_Machine_(1994_film)). "The Killing Man" is an alternate release title.
+- tt18413900: title.original "Mutant Ghost Wargirl" → "变种人：幽灵战姬" (Chinese film; native-script convention as in other CJK entries; Chinese title from TMDb mirror and Chinese search results); title.en and title.es "Mutant Ghost War Girl" → "Mutant Ghost Wargirl" (IMDb title; Filmin Spain https://www.filmin.es/pelicula/mutant-ghost-wargirl).
+- tt22352854 Gyeongseong Creature: title.original "京城 크리처2" (season-2 Wikidata label) → "경성크리처" (https://ko.wikipedia.org/wiki/경성크리처); title.es "Gyeongseong Creature 2" → "El monstruo de la vieja Seúl" (https://es.wikipedia.org/wiki/El_monstruo_de_la_vieja_Se%C3%BAl). The IMDb ID covers the whole series (IMDb: TV series 2023–2024, 2 seasons); the texts describe both seasons and year 2023 is right. No ID problem.
+- tt0078187: title.en "Mystery of Mamo" → "Lupin the 3rd: The Mystery of Mamo" (IMDb primary title; https://en.wikipedia.org/wiki/Lupin_the_3rd:_The_Mystery_of_Mamo).
+- tt0059914 Wild, Wild Planet: year 1965 → 1966 (Italian release 10 Jun 1966, https://en.wikipedia.org/wiki/Wild,_Wild_Planet; IMDb shows 1966).
+- tt0082910 Piranha II: year 1981 → 1982 (premiere Italy 14 Aug 1982, https://en.wikipedia.org/wiki/Piranha_II:_The_Spawning; IMDb shows 1982).
+- tt21068514 Woken: year 2024 → 2023 (Trieste Science+Fiction Festival premiere 29 Oct 2023, https://en.wikipedia.org/wiki/Woken; IMDb shows 2023).
+- tt0091343 The Kindred: year 1986 → 1987 (released 9 Jan 1987, https://en.wikipedia.org/wiki/The_Kindred_(1987_film); IMDb release 9 Jan 1987).
+- tt15865914: title.en "Just Breathe" → "Aire: Just Breathe" (IMDb; https://en.wikipedia.org/wiki/Aire:_Just_Breathe); title.es "Just Breathe" → "Aire: Just Breathe" (Wikidata P1476 in Spanish; Cineuropa). title.original already "Aire: Just Breathe".
+- tt4536768: title.en "Science Fiction Volume One: The Osiris Child" → "The Osiris Child: Science Fiction Volume One" (https://en.wikipedia.org/wiki/The_Osiris_Child:_Science_Fiction_Volume_One; Prime Video, MUBI). title.original (Australian on-screen title) and title.es unchanged.
+- tt0130423 The Third Twin: title.original "El tercer gemelo" → "The Third Twin" (1997 English-language TV film from Ken Follett's novel); title.es "El tercer gemelo (película)" → "El tercer gemelo" (drop the eswiki disambiguator).
+- tt21216104: title.original "TRIGUN STARGAZE" → "TRIGUN STAMPEDE"; title.en/es "Trigun Stargaze" → "Trigun Stampede". The ID is Trigun Stampede (2023): IMDb listing for tt21216104 is "Trigun Stampede", 1 season, 12 episodes; Wikidata Q115614814. Stargaze has its own ID, tt36294552 (Wikidata Q133442440). The plot says the adaptation came "in two parts: Trigun Stampede (2023) and its conclusion, Trigun Stargaze (2026)"; the rest of the texts cover Stampede. That is acceptable as context, but the curator may want the Stargaze mention trimmed.
+
+## Unchanged
+- tt0080806 Golem: year 1980 kept. Premiere 18 Mar 1980 in Poland per Filmweb, IMDb and Wikidata; 1979 is the production year (en.wikipedia "1979 film").
+- tt0114658 Theodore Rex: year 1995 kept. German theatrical release 14 Dec 1995 (Wikidata), and IMDb labels it 1995; the US video release was 1996.
+- tt0403407 Perfect Creature: year 2006 kept. IMDb and Wikidata say 2006, but the release dates found are 2007 (US Mar 2007, NZ Oct 2007), and I found no 2006 screening. Evidence unclear.
+- tt0318819 WXIII: year 2001 kept (Tokyo International Fantastic Film Festival screening 10 Dec 2001; Japanese release 2002).
+- tt2093255 Dark Medicine: title.original "The Eugenist" kept. Wikipedia: "Dark Medicine (originally known as The Eugenist)"; it was released as The Eugenist (iTunes, FilmAffinity). title.es "Dark Medicine" is doubtful (FilmAffinity Spain appears to list "The Eugenist"), but I could not verify it, so it is unchanged.
+- tt1706680: title.original "Seeds of Destruction" kept (US Syfy premiere title, 8 Oct 2011). title.en "The Terror Beneath" kept: IMDb/TCM use it, while AllMovie, Apple TV and FilmAffinity use "Seeds of Destruction". The curator should choose.
+- tt3198000 Teleios: no `sources` list cites it.wikipedia.org/wiki/Beyond_the_Trek (both texts cite only en.wikipedia + Moria). BUT the texts rely on that page's existence: plot.en ends "An Italian summary of the film describes a quite different plot, set aboard a submarine." and genetics_summary.en says "The sources disagree sharply about the plot, and this summary follows the English-language ones." Those sentences should be removed (not done: text rewrite). The page is still cached as data/sources/tt3198000/wikipedia_it.txt and listed in its manifest. Also title.es "Beyond the Trek" comes from the Italian/Wikidata label (an alternate English title), not a verified Spanish title.
+- tt0017621 Alraune: the genetics_summary agrees with the sources on the outcome (the film sides with nature: Alraune inherits her parents' corruption). It does not mention Moria's statement that the professor "wants to prove that genetics have no influence over human development". It says only that he wants to see "what her origins will make of her". So nothing is contradicted, and the professor's stated aim is left out.
+
+## PROBLEM 1: tt0165275 is not the miniseries
+- IMDb tt0165275 is the 1998 video game "Dune 2000" (IMDb Pro "Dune 2000", video game, 31 Aug 1998; Wikidata Q1153468, P345 = tt0165275). The 2000 miniseries "Frank Herbert's Dune" is tt0142032 (Wikidata Q987305), and it is not in the database.
+- Sources: 3 of the 4 sources (data/sources/tt0165275/wikipedia_en/es/it.txt, the Dune_2000 pages) describe the game. plot.en and genetics_summary.en both cite only https://moriareviews.com/sciencefiction/dune-2000-tv.htm (the miniseries review), and their content is the miniseries, so neither text was written from the game sources.
+- Also wrong for the miniseries: links.imdb (game), image (Dune_2000_Boxart.jpg, the game's box art; source_page en.wikipedia File:Dune_2000_Boxart.jpg).
+- Not changed: the ID. The curator should decide whether to re-key the entry to tt0142032 (then replace the image and drop the game sources).

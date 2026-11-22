@@ -1,5 +1,7 @@
 # Issues raised by the text/evaluation agents (for the curator)
 
+**Status (2026-11-22):** the data errors (titles, years, types) were checked and fixed; see `agents/fix_data/report.md`. Dune: the entry was the 1998 video game's IMDb ID (tt0165275) and was moved to the miniseries, tt0142032. Scope doubts were settled by the curator in `agents/review_doubts/`.
+
 ## Scope membership looks weak (check)
 - Whispers (DS9, tt0708664): the copy is a "replicant", not a clone, per the episode and the writer.
 - 28 Years Later, Happiness, Black Crab: included only under the lab/weaponised pathogen rule, and the evidence is weak.
