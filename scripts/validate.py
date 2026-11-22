@@ -51,6 +51,18 @@ def check_entry(entry, path: Path, validator: Draft202012Validator) -> list[str]
                 errors.append(f"image/file {image['file']!r} does not match imdb_id {imdb_id!r}")
             elif not (ROOT / "data" / image["file"]).is_file():
                 errors.append(f"image/file {image['file']!r} does not exist")
+        scope = entry.get("scope")
+        if isinstance(scope, dict) and isinstance(scope.get("groups"), list):
+            if ("genetics" in scope["groups"]) == (scope.get("prominence") == "not_applicable"):
+                errors.append("scope/prominence must be plot_theme or mention exactly when groups include genetics")
+            if ("nature_nurture" in scope["groups"]) == (scope.get("nature_nurture") == "not_applicable"):
+                errors.append("scope/nature_nurture must be set exactly when groups include nature_nurture")
+        rated = isinstance(scope, dict) and (
+            ("genetics" in scope.get("groups", []) and scope.get("prominence") == "plot_theme")
+            or "eugenics" in scope.get("groups", []))
+        ev = entry.get("evaluation")
+        if isinstance(ev, dict) and rated and "not_evaluated" in ev.values():
+            errors.append("evaluation is not_evaluated but scope says genetics plot theme or eugenics")
     return errors
 
 

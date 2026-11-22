@@ -3,9 +3,12 @@
 {% block content %}
 <section class="intro">
   <h1>Genetics on Screen</h1>
-  <p>{{ total }} films, series and TV episodes in which genetics or geneticists play a part,
-    from {{ titles[0].year }} to {{ titles[-1].year }}.</p>
+  <p>{{ total }} films, series and TV episodes in which genetics, geneticists or eugenics play a part in the story,
+    from {{ first_year }} to {{ last_year }}.</p>
   <p class="muted">{{ counts.film }} films · {{ counts.series }} series · {{ counts.episode }} episodes</p>
+  {% if extra.gm or extra.nn or extra.fo %}
+  <p class="muted">The filter below adds{% if extra.gm %} {{ extra.gm }} titles that only mention genetics in passing{% endif %}{% if extra.gm and (extra.nn or extra.fo) %},{% endif %}{% if extra.nn %} {{ extra.nn }} about nature versus nurture{% endif %}{% if extra.nn and extra.fo %} and{% endif %}{% if extra.fo %} {{ extra.fo }} with DNA forensics{% endif %}. Those lists are not exhaustive.</p>
+  {% endif %}
 </section>
 
 {% if charts %}
@@ -16,6 +19,9 @@
 <section class="browse" aria-label="Browse and search">
   <form class="controls" role="search" onsubmit="return false">
     <input id="q" type="search" placeholder="Search titles, themes, plots…" aria-label="Search" autocomplete="off">
+    <select id="f-scope" aria-label="Which titles">
+      {% for key, label in scopes %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+    </select>
     {% if themes %}
     <select id="f-theme" aria-label="Theme">
       <option value="">All themes</option>
@@ -27,7 +33,7 @@
 
   <ul id="grid" class="grid">
     {% for e in titles %}
-    <li data-id="{{ e.id }}" data-themes="{{ e.themes | join('|') }}">
+    <li data-id="{{ e.id }}" data-themes="{{ e.themes | join('|') }}" data-scope="{{ e.scope | join(' ') }}"{% if 'gp' not in e.scope and 'eu' not in e.scope %} hidden{% endif %}>
       <a class="card" href="titles/{{ e.id }}.html">
         {% if e.image %}
         <img src="images/{{ e.id }}.webp" width="{{ e.image.width }}" height="{{ e.image.height }}" alt="" loading="lazy">

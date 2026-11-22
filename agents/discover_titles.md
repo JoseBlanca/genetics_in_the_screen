@@ -6,19 +6,20 @@ You are expanding a database of films and TV shows that deal with genetics or fe
 
 The owner's criterion is broad: titles that **talk about genetics** or **in which geneticists appear**.
 
-**Include**, among others:
-- genetic engineering, gene editing, GMOs, hybrids and chimeras;
-- cloning, eugenics, selective breeding of humans, "designer babies", genetic determinism;
-- heredity and nature versus nurture; genetic diseases and genetic testing when they are central;
-- DNA forensics or paternity when central to the plot;
-- biographies and documentaries about genetics and geneticists;
-- mutants when the story frames them in genetic terms;
-- a character who is a geneticist, even when the profession plays a minor role (the owner includes *The Hand That Rocks the Cradle* for this reason).
+The site has three groups; read "Scope: groups and prominence" in `agents/evaluate_titles.md`, and "What counts as genetic" there for the curator's rulings.
+
+**Search actively for:**
+- **genetics**, both as a plot theme and as a mention: genetic engineering, gene editing, GMOs, hybrids and chimeras; cloning, eugenics, selective breeding of humans, "designer babies", genetic determinism; genetic diseases and testing; lab-held or weaponised pathogens; mutants framed in genetic terms; a character presented as a geneticist, even in a minor role (the owner includes *The Hand That Rocks the Cradle* for this reason); passing mentions of DNA or genetics;
+- **eugenics**: breeding programmes, forced sterilisation, hereditarian social policy, as a plot element;
+- **nature versus nurture** when it is a main topic of the story.
+
+**Do not search for forensics** (DNA identification in crime, paternity, remains). Keep such a title only when you come across it and DNA identification is a plot point.
 
 **Exclude:**
-- purely supernatural or magical transformations;
-- radiation monsters with no genetic framing;
-- titles where "DNA" is a single throwaway line.
+- purely supernatural or magical transformations, and radiation monsters with no genetic framing;
+- reproductive technology (sperm donation, IVF) with no genetic framing and no nature-versus-nurture theme;
+- plots whose only genetic element is that identical twins share DNA;
+- a child resembling a parent, and a passing DNA test in a crime story.
 
 All countries, eras and formats count: films, TV films, series, single TV episodes, anime and documentaries. For a series where only one episode is relevant, add the **episode**, not the series. Add a whole series only when genetics runs through it.
 

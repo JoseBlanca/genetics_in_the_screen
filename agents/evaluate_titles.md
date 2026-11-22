@@ -16,6 +16,33 @@ You are an independent evaluator for a database of films and TV shows that deal 
 - **DNA as a tool:** DNA identification or DNA-keyed technology counts (e.g. a device programmed for one person's DNA). A plot whose only genetic element is that identical twins share the same DNA does not count (curator decision).
 - **Substances, serums and biotechnology:** these count if the story presents them as changing genes or DNA, as creating hybrids, or if their effects are inherited (e.g. a drug whose powers pass to children). This applies to alien or fictional biotechnology too.
 - **Hormones, drugs, chemicals, radiation, surgery and magic** do not count when the story does not frame them in genetic terms.
+- **Reproductive technology** (sperm donation, IVF, artificial wombs) does not count by itself; such a title qualifies only through another rule, e.g. nature versus nurture as a main topic (curator decision).
+
+## Scope: groups and prominence (curator decision)
+
+Every title gets a `scope` with one or more **groups**:
+
+| Group | What qualifies | Discovery |
+|---|---|---|
+| `genetics` | Genetic science or technology (engineering, cloning, hybrids, mutation, gene therapy, genetic tests, sequencing), lab-held or weaponised pathogens, a hereditary disease the story presents as inherited and makes central, or a character presented as a geneticist. | Searched actively |
+| `eugenics` | Improving a population by controlling who reproduces: breeding programmes, forced sterilisation, hereditarian social policy (*Where Are My Children?*, *Blood of the Condor*, the *Dune* breeding programme). Must be a plot element, not a passing remark. | Searched actively |
+| `nature_nurture` | Heredity versus upbringing is a **main topic** of the story (*Mighty Aphrodite*, *Delivery Man*). A remark that a child resembles a parent does not qualify, not even as a mention. | Searched actively |
+| `forensics` | DNA identification (crime, paternity, relatives, remains) is a **plot point**. A passing DNA test does not qualify. | Added only when found; not searched for |
+
+A title can belong to several groups: *GATTACA* is `genetics` and `eugenics`; *The Boys from Brazil* is `genetics` and `nature_nurture`. The site's default view is genetics (plot theme) and eugenics.
+
+Rulings that decide the group:
+- **DNA identification as the only genetic element** is `forensics` only, not `genetics`. When a title also has other genetics, DNA identification is part of its genetics too.
+- **Eugenics without genetic technology** (breeding, sterilisation, hereditarian policy) is `eugenics` only. Eugenic aims pursued with genetic technology are both groups.
+- **A hereditary disease** is `genetics` (plot theme) when it is central and the story presents it as inherited; if the story never presents it as inherited, it does not count.
+- **Clone stories** are also `nature_nurture` only when the story makes upbringing versus genes an explicit question.
+- **Reproductive technology** alone (sperm donation, IVF) belongs to no group; it can qualify through another group (e.g. `nature_nurture`).
+
+**Prominence** (genetics group only): `plot_theme` if removing the genetic element would change the story. This includes genetics that only appears in the backstory but creates the premise: when the story's central threat or character exists because of genetic work (Khan in *The Wrath of Khan*, the virus in *28 Days Later*, the dinosaurs of the *Jurassic Park* sequels), it is `plot_theme` even if the film does not dwell on it. `mention` only when the genetic element is incidental to what happens: a passing reference to DNA or genetics, a geneticist whose profession plays no part, mutants or clones the story barely frames in genetic terms. Outside the genetics group, prominence is `not_applicable`.
+
+**Nature vs nurture** (that group only): what the story favours, `nature`, `nurture` or `both` (*Mighty Aphrodite*: `nurture`). Otherwise `not_applicable`.
+
+**Evaluation:** titles that are genetics plot themes or in the eugenics group are rated with the fields below (for eugenics, the eugenicists are the practitioners and the portrayal is of eugenics, judged as the makers intended). All other titles get `not_evaluated`.
 
 ## Genetics practitioners
 

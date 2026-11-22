@@ -77,4 +77,6 @@ A database and static website of fiction films, series and TV episodes in which 
 
 - **Keep the Mac awake during long agent runs** (`caffeinate -i`): sleep interrupted the agents once. Interrupted agents can be resumed with SendMessage; they write incrementally.
 - **Reasoning effort for local dossiers:** use `"reasoning_effort": "none"`, otherwise the Qwen models spend all their tokens thinking. Evaluation keeps reasoning on.
+- **LM Studio context:** if the model gets unloaded, LM Studio's automatic reload uses an 8K context and an idle timeout, and dossier and evaluation prompts then fail with HTTP 400. Load it explicitly (`lms load qwen/qwen3.6-27b -c 32768 --parallel 4`) and check `lms ps` before long runs. `agents/classify_pass3/run_guarded.sh` reloads at 32K between batches.
+- **Candidates before entries:** `fetch_sources.py` and `build_dossier.py` take `--candidates FILE` (and `--out-dir`), so new candidates get sources and dossiers before classification and nothing is read twice.
 - **Wikimedia** throttles clients without a contact in the User-Agent (already handled in `webget.py`).

@@ -93,8 +93,8 @@ def fetch_one(entry: dict, wd: dict) -> list[dict]:
     wiki_urls = {m["url"] for m in manifest}
     n = 0
     for url in cited_urls(entry):
-        if url in wiki_urls or ("wikipedia.org/wiki/" in url and articles):
-            continue  # already have Wikipedia via the API
+        if urllib.parse.unquote(url) in {urllib.parse.unquote(u) for u in wiki_urls}:
+            continue  # already have this Wikipedia article via the API
         try:
             text = web_text(url)
         except (urllib.error.URLError, ValueError, TimeoutError, OSError) as exc:

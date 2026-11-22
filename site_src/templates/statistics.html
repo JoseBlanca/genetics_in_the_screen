@@ -8,6 +8,10 @@
 
 <section class="dash" aria-label="Statistics dashboard">
   <div class="theme-filter">
+    <p class="scope-row"><label for="f-scope">Titles</label>
+      <select id="f-scope">
+        {% for key, label in scopes %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+      </select></p>
     <p class="filter-help muted">Pick themes to explore the titles that have any of them. With none picked, all titles are included.</p>
     <ul class="theme-badges" role="group" aria-label="Themes">
       {% for key, label in themes %}
@@ -22,8 +26,16 @@
     <div id="c-decades" class="chart-line"></div>
   </section>
 
+  <section class="dash-block" id="b-nn" hidden>
+    <h2>Nature or nurture?</h2>
+    <p class="block-note muted">What the story favours, for titles about nature versus nurture.</p>
+    <div id="c-nn" class="pies"></div>
+    <div id="c-nn-decades" class="chart-line"></div>
+  </section>
+
   <section class="dash-block">
     <h2>How genetics is portrayed</h2>
+    <p id="eval-note" class="block-note muted" hidden></p>
     <div id="c-pies" class="pies"></div>
   </section>
 

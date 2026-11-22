@@ -42,6 +42,36 @@ def text_of(field: dict, lang: str = LANG):
     return value if isinstance(value, dict) else None
 
 
+SCOPES = [  # filter value, label; the first is the default view
+    ("ge", "Genetics and eugenics"),
+    ("gp", "Genetics"),
+    ("g", "Genetics, including passing mentions"),
+    ("eu", "Eugenics"),
+    ("nn", "Nature versus nurture"),
+    ("fo", "DNA forensics"),
+    ("all", "All titles"),
+]
+DEFAULT_TOKENS = {"gp", "eu"}
+
+
+def scope_tokens(entry: dict) -> list[str]:
+    """gp genetics plot theme, gm genetics mention, eu eugenics, nn nature vs nurture, fo forensics.
+    Titles not yet tagged count as genetics plot theme (what the database held before groups existed)."""
+    sc = entry.get("scope", "pending")
+    if not isinstance(sc, dict):
+        return ["gp"]
+    tokens = []
+    if "genetics" in sc["groups"]:
+        tokens.append("gp" if sc["prominence"] == "plot_theme" else "gm")
+    if "eugenics" in sc["groups"]:
+        tokens.append("eu")
+    if "nature_nurture" in sc["groups"]:
+        tokens.append("nn")
+    if "forensics" in sc["groups"]:
+        tokens.append("fo")
+    return tokens
+
+
 def view_model(entry: dict) -> dict:
     t = entry["title"]
     plot = text_of(entry["plot"])
@@ -91,6 +121,9 @@ def view_model(entry: dict) -> dict:
         "practitioners": practitioners,
         "imdb": entry["links"]["imdb"],
         "filmaffinity": fa if fa.startswith("https://") else None,
+        "scope": scope_tokens(entry),
+        "nature_nurture": (entry["scope"]["nature_nurture"] if isinstance(entry.get("scope"), dict)
+                           and entry["scope"]["nature_nurture"] != "not_applicable" else None),
     }
 
 
@@ -165,22 +198,29 @@ def stats_records(entries: list[dict]) -> list[dict]:
     """One compact record per title for the statistics dashboard (stats.js)."""
     recs = []
     for e in entries:
-        ev = e["evaluation"]
-        if not isinstance(ev.get("practitioners"), dict):
-            continue
-        d = derive(ev)
-        themes = e["themes"]["values"] if isinstance(e["themes"], dict) else e["themes"]
+        themes = e["themes"]["values"] if isinstance(e["themes"], dict) else []
         genre = e.get("tags", {}).get("genre")
-        recs.append({
+        rec = {
             "y": e["year"],
             "th": themes,
             "g": [g for g in genre["values"] if g != "documentary"] if isinstance(genre, dict) else [],
-            "p": d["overall_portrayal"]["value"],
-            "o": d["intervention_outcome"]["value"],
-            "h": d["harm_present"]["value"],
-            "v": d["villain_present"]["value"],
-            "pr": [[x["framing"], x["affiliation"], x["research_purpose"]] for x in ev["practitioners"]["value"]],
-        })
+            "s": scope_tokens(e),
+            "pr": [],
+        }
+        sc = e.get("scope")
+        if isinstance(sc, dict) and sc["nature_nurture"] != "not_applicable":
+            rec["nn"] = sc["nature_nurture"]
+        ev = e["evaluation"]
+        if isinstance(ev.get("practitioners"), dict):  # evaluated titles only
+            d = derive(ev)
+            rec.update({
+                "p": d["overall_portrayal"]["value"],
+                "o": d["intervention_outcome"]["value"],
+                "h": d["harm_present"]["value"],
+                "v": d["villain_present"]["value"],
+                "pr": [[x["framing"], x["affiliation"], x["research_purpose"]] for x in ev["practitioners"]["value"]],
+            })
+        recs.append(rec)
     return recs
 
 
@@ -206,7 +246,8 @@ def main() -> None:
     # The site covers fiction only (including dramatisations of real events); documentaries stay in the
     # database but are not published.
     entries = [e for e in (json.loads(p.read_text(encoding="utf-8")) for p in sorted(TITLES_DIR.glob("*.json")))
-               if e["documentary"] != "yes" and e.get("site_exclusion", "not_applicable") == "not_applicable"]
+               if e["documentary"] != "yes" and e.get("site_exclusion", "not_applicable") == "not_applicable"
+               and scope_tokens(e)]  # a title in no group is out of scope
     vms = sorted((view_model(e) for e in entries), key=lambda v: (v["year"], v["title"].lower()))
 
     env = Environment(loader=FileSystemLoader(SITE_SRC / "templates"), autoescape=select_autoescape(["html"]),
@@ -235,7 +276,9 @@ def main() -> None:
         (out / "titles" / f"{vm['id']}.html").write_text(html, encoding="utf-8")
 
     themes = sorted({th for vm in vms for th in vm["themes"]})
-    counts = {k: sum(vm["type"] == k for vm in vms) for k in TYPE_LABELS}
+    default = [vm for vm in vms if DEFAULT_TOKENS & set(vm["scope"])]
+    counts = {k: sum(vm["type"] == k for vm in default) for k in TYPE_LABELS}
+    extra = {k: sum(k in vm["scope"] and not DEFAULT_TOKENS & set(vm["scope"]) for vm in vms) for k in ("gm", "nn", "fo")}
     if args.preview_eval:
         values, preview = preview_values(args.preview_eval), True
     else:
@@ -247,12 +290,13 @@ def main() -> None:
     theme_keys = sorted({th for e in entries
                          for th in (e["themes"]["values"] if isinstance(e["themes"], dict) else e["themes"])})
     html = env.get_template("statistics.html").render(
-        root="", themes=[(k, k.replace("_", " ")) for k in theme_keys],
+        root="", themes=[(k, k.replace("_", " ")) for k in theme_keys], scopes=SCOPES,
         stats_json=json.dumps(stats_records(entries), separators=(",", ":")),
         genre_labels=json.dumps(GENRE_LABELS))
     (out / "statistics.html").write_text(html, encoding="utf-8")
     html = env.get_template("index.html").render(
-        root="", charts=charts, titles=vms, themes=themes, counts=counts, total=len(vms),
+        root="", charts=charts, titles=vms, themes=themes, counts=counts, total=len(default), extra=extra,
+        scopes=SCOPES, first_year=min(vm["year"] for vm in default), last_year=max(vm["year"] for vm in default),
         n_documentaries=sum(vm["documentary"] for vm in vms))
     (out / "index.html").write_text(html, encoding="utf-8")
 

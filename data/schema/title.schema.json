@@ -17,6 +17,7 @@
     "curator_note",
     "plot",
     "genetics_summary",
+    "scope",
     "themes",
     "curator_rating",
     "evaluation",
@@ -189,7 +190,7 @@
       "$ref": "#/$defs/localized_text"
     },
     "evaluation": {
-      "description": "How the title portrays genetics, per agents/evaluate_titles.md.",
+      "description": "How the title portrays genetics, per agents/evaluate_titles.md. \"not_evaluated\": the title is neither a genetics plot theme nor in the eugenics group (see scope), so it is not rated.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -202,6 +203,9 @@
           "oneOf": [
             {
               "const": "pending"
+            },
+            {
+              "const": "not_evaluated"
             },
             {
               "type": "object",
@@ -244,6 +248,9 @@
               "const": "pending"
             },
             {
+              "const": "not_evaluated"
+            },
+            {
               "type": "object",
               "additionalProperties": false,
               "required": [
@@ -284,6 +291,9 @@
           "oneOf": [
             {
               "const": "pending"
+            },
+            {
+              "const": "not_evaluated"
             },
             {
               "type": "object",
@@ -453,6 +463,65 @@
             },
             "process": {
               "$ref": "#/$defs/eval_process"
+            }
+          }
+        }
+      ]
+    },
+    "scope": {
+      "description": "Which of the site's groups the title belongs to (see agents/evaluate_titles.md, 'Scope'). groups: one or more of genetics, eugenics, nature_nurture, forensics. prominence: for the genetics group, plot_theme if removing the genetic element would change the story, mention if not; not_applicable outside the genetics group. nature_nurture: for that group, what the story favours. An empty groups list means the title is out of scope: kept in the database, not published.",
+      "oneOf": [
+        {
+          "const": "pending"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "groups",
+            "prominence",
+            "nature_nurture",
+            "rationale",
+            "origin",
+            "reviewed"
+          ],
+          "properties": {
+            "groups": {
+              "type": "array",
+              "minItems": 0,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "genetics",
+                  "eugenics",
+                  "nature_nurture",
+                  "forensics"
+                ]
+              }
+            },
+            "prominence": {
+              "enum": [
+                "plot_theme",
+                "mention",
+                "not_applicable"
+              ]
+            },
+            "nature_nurture": {
+              "enum": [
+                "nature",
+                "nurture",
+                "both",
+                "not_applicable"
+              ]
+            },
+            "rationale": {
+              "$ref": "#/$defs/nonempty_string"
+            },
+            "origin": {
+              "$ref": "#/$defs/origin"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/reviewed"
             }
           }
         }
