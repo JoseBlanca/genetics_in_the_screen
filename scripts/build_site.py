@@ -288,7 +288,7 @@ def main() -> None:
         preview = False
     charts = build_charts(values, preview, MAIN_PIES)
     theme_keys = sorted({th for e in entries
-                         for th in (e["themes"]["values"] if isinstance(e["themes"], dict) else e["themes"])})
+                         for th in (e["themes"]["values"] if isinstance(e["themes"], dict) else [])})
     html = env.get_template("statistics.html").render(
         root="", themes=[(k, k.replace("_", " ")) for k in theme_keys], scopes=SCOPES,
         stats_json=json.dumps(stats_records(entries), separators=(",", ":")),

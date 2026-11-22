@@ -75,7 +75,9 @@ def load_sources(imdb_id: str) -> str:
             name = m["file"].removesuffix(".txt")
             if m["file"] in used or not name.startswith(prefix):
                 continue
-            text = (folder / m["file"]).read_text(encoding="utf-8")[:cap]
+            # A title with few sources shares the whole budget among them (a season page or episode
+            # guide can hold the plot far past the usual per-source cap).
+            text = (folder / m["file"]).read_text(encoding="utf-8")[:max(cap, TOTAL_CAP // len(manifest))]
             text = text[:max(0, TOTAL_CAP - total)]
             if not text:
                 continue

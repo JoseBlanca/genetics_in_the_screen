@@ -1,0 +1,193 @@
+<title>Scope Doubts Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of decision cards under a sticky bar with section filters and progress. */
+:root {
+  --bg: #f4f6f5; --panel: #ffffff; --fg: #1b2321; --muted: #5d6a66; --line: #d9e0dd; --quote: #eef2f0;
+  --accent: #23695a; --accent-ink: #ffffff; --accent-soft: #dcebe6;
+  --rec: #7a5b10; --rec-bg: #f7efd8;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "IBM Plex Serif", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121715; --panel: #1a211f; --fg: #e3e9e6; --muted: #98a6a1; --line: #2c3532; --quote: #202926;
+  --accent: #74c3ab; --accent-ink: #0e1412; --accent-soft: #1f3530;
+  --rec: #e3c675; --rec-bg: #342c16; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121715; --panel: #1a211f; --fg: #e3e9e6; --muted: #98a6a1; --line: #2c3532; --quote: #202926;
+  --accent: #74c3ab; --accent-ink: #0e1412; --accent-soft: #1f3530;
+  --rec: #e3c675; --rec-bg: #342c16; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 50rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+header.top { padding-block: 2rem 1rem; display: grid; gap: .6rem; }
+h1 { font-family: var(--serif); font-weight: 500; font-size: 1.9rem; margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); max-width: 65ch; margin: 0; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-block: .6rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; }
+.tabs { display: flex; flex-wrap: wrap; gap: .35rem; }
+.tabs button { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--panel); color: var(--fg); padding: .3rem .7rem; border-radius: 999px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.progress { font-family: var(--mono); font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.status { font-size: .8rem; color: var(--muted); }
+section.sec { display: grid; gap: 1rem; padding-top: 1.5rem; }
+.sec-head h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 .3rem; font-weight: 600; }
+.sec-head p { margin: 0; max-width: 65ch; color: var(--muted); font-size: .9rem; }
+article.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.2rem; display: grid; gap: .75rem; min-width: 0; }
+article.card.done { border-color: var(--accent); }
+.head { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: baseline; }
+.head h3 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 1.2rem; }
+.meta { color: var(--muted); font-size: .85rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.chip { font-family: var(--mono); font-size: .72rem; padding: .1rem .45rem; border-radius: 4px; background: var(--accent-soft); color: var(--fg); }
+.q { font-weight: 600; margin: 0; }
+.doubt { margin: 0; color: var(--muted); font-size: .9rem; }
+.label { font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 .25rem; }
+.context { margin: 0; }
+blockquote { margin: 0; padding: .5rem .8rem; background: var(--quote); border-radius: 4px; font-family: var(--serif); font-style: italic; font-size: .93rem; }
+blockquote cite { display: block; font-family: var(--mono); font-style: normal; font-size: .72rem; color: var(--muted); margin-top: .2rem; }
+.quotes { display: grid; gap: .4rem; }
+.nosrc { margin: 0; font-size: .9rem; color: var(--muted); font-style: italic; }
+.rec { background: var(--rec-bg); color: var(--fg); border-radius: 4px; padding: .5rem .8rem; font-size: .9rem; }
+.rec b { color: var(--rec); }
+details { font-size: .9rem; }
+details summary { cursor: pointer; color: var(--accent); }
+details p { margin: .4rem 0 0; max-width: 65ch; }
+.opts { display: flex; flex-wrap: wrap; gap: .4rem; }
+.opts button { font: inherit; font-size: .9rem; padding: .4rem .8rem; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+.opts button:hover { border-color: var(--accent); }
+.opts button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.opts button.is-rec::after { content: " · suggested"; font-size: .75rem; opacity: .75; }
+textarea { font: inherit; font-size: .9rem; width: 100%; box-sizing: border-box; min-height: 2.6rem; border: 1px solid var(--line); border-radius: 6px; padding: .4rem .6rem; background: var(--bg); color: var(--fg); resize: vertical; }
+button:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.saved { font-size: .78rem; color: var(--muted); min-height: 1em; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Scope and rating doubts</h1>
+    <p class="lede">54 cases the agents could not settle, among the new titles. Each card gives the current classification, what the cached sources actually say (verbatim quotes), and a suggestion. Pick an answer, or leave a note; "Don't know" keeps the title as it is. Answers save as you go.</p>
+  </header>
+  <div class="bar">
+    <div class="tabs" id="tabs" role="toolbar" aria-label="Sections"></div>
+    <div><span class="progress" id="progress"></span> <span class="status" id="status">Connecting…</span></div>
+  </div>
+  <main id="main"></main>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const SECS = [
+  ["eugenics", "Eugenics", "Eugenics means improving a population by controlling who reproduces (breeding programmes, forced sterilisation, hereditarian policy). Removing the tag from a title with no other group takes it out of the site."],
+  ["genetics", "Is it genetics?", "Plot theme: removing the genetic element would change the story. Mention: incidental (a passing reference, mutants or clones barely framed genetically). Out: nothing genetic under the rules (e.g. radiation mutations)."],
+  ["pathogen", "Pathogen rule", "Your rule: lab-held or weaponised pathogens count as genetics. A natural outbreak with no lab or weapon in the story does not. The question for each title is whether the story itself puts the pathogen in a lab or uses it as a weapon."],
+  ["rating", "Ratings", "Overall portrayal of genetics. Mixed when a central hero's own genetic work does real good against bad genetics; negative when the heroes' own well-meant work causes the disaster."],
+];
+const DONT = "Don't know (keep as is)";
+const state = {};   // key -> {choice, note}
+let db = null, filter = "all";
+
+function esc(s) { const d = document.createElement("div"); d.textContent = s ?? ""; return d.innerHTML; }
+
+function card(it) {
+  const tags = [...it.groups.map(g => g.replace("_", " ")), it.prominence !== "not_applicable" ? it.prominence.replace("_", " ") : null,
+    it.sec === "rating" ? `portrayal: ${it.portrayal}` : null, it.sec === "rating" ? `outcome: ${it.outcome}` : null].filter(Boolean);
+  const kind = it.series ? `${it.series} episode` : it.type;
+  const quotes = it.evidence.length
+    ? `<div class="quotes">${it.evidence.map(q => `<blockquote>${esc(q.quote)}<cite>${esc(q.source)}</cite></blockquote>`).join("")}</div>`
+    : `<p class="nosrc">The cached sources say nothing on this point.</p>`;
+  const opts = [...it.options, DONT].map(o =>
+    `<button type="button" data-opt="${esc(o)}" class="${o === it.rec ? "is-rec" : ""}" aria-pressed="false">${esc(o)}</button>`).join("");
+  return `<article class="card" id="c-${it.key}" data-key="${it.key}">
+    <div class="head"><h3>${esc(it.title)}</h3><span class="meta">${it.year} · ${esc(kind)} · <a href="https://www.imdb.com/title/${it.id}/" target="_blank" rel="noopener">IMDb</a></span></div>
+    <div class="chips">${tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+    <p class="q">${esc(it.question)}</p>
+    <p class="doubt">${esc(it.doubt)}</p>
+    <div><p class="label">What the sources say</p><p class="context">${esc(it.context)}</p></div>
+    ${quotes}
+    <div class="rec"><b>Suggested: ${esc(it.rec)}.</b> ${esc(it.why)}</div>
+    <details><summary>Our current texts</summary>
+      <p><b>Plot.</b> ${esc(it.plot)}</p><p><b>Genetics.</b> ${esc(it.summary)}</p>
+      ${it.sec === "rating" && it.portrayal_why ? `<p><b>Portrayal rationale.</b> ${esc(it.portrayal_why)}</p>` : ""}
+      ${it.rationale ? `<p><b>Scope rationale.</b> ${esc(it.rationale)}</p>` : ""}
+    </details>
+    <div class="opts" role="group" aria-label="Decision">${opts}</div>
+    <textarea id="n-${it.key}" placeholder="Note (optional)" aria-label="Note for ${esc(it.title)}"></textarea>
+    <div class="saved" aria-live="polite"></div>
+  </article>`;
+}
+
+function render() {
+  const main = document.getElementById("main");
+  main.innerHTML = SECS.map(([k, name, text]) => {
+    const its = ITEMS.filter(i => i.sec === k);
+    return `<section class="sec" data-sec="${k}"><div class="sec-head"><h2>${name} (${its.length})</h2><p>${text}</p></div>${its.map(card).join("")}</section>`;
+  }).join("");
+  const tabs = document.getElementById("tabs");
+  tabs.innerHTML = [["all", "All"], ["open", "Unanswered"], ...SECS.map(s => [s[0], s[1]])]
+    .map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${k === filter}">${n}</button>`).join("");
+}
+
+function paint() {
+  let done = 0;
+  for (const it of ITEMS) {
+    const el = document.getElementById("c-" + it.key), s = state[it.key] || {};
+    if (s.choice) done++;
+    el.classList.toggle("done", !!s.choice);
+    el.querySelectorAll(".opts button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.opt === s.choice)));
+    const ta = el.querySelector("textarea");
+    if (document.activeElement !== ta && s.note !== undefined) ta.value = s.note;
+    const sec = el.closest("section").dataset.sec;
+    el.hidden = filter === "open" ? !!s.choice : (filter !== "all" && filter !== sec);
+  }
+  document.querySelectorAll("section.sec").forEach(sec => { sec.hidden = filter !== "all" && filter !== "open" && sec.dataset.sec !== filter; });
+  document.getElementById("progress").textContent = `${done} / ${ITEMS.length} answered`;
+}
+
+async function save(key, patch, el) {
+  state[key] = { ...(state[key] || {}), ...patch };
+  paint();
+  const msg = el.querySelector(".saved");
+  if (!db) { msg.textContent = "Not saved: storage is unavailable in this view."; return; }
+  try {
+    await db.doc("decisions/" + key).set({ ...state[key], at: new Date().toISOString() });
+    msg.textContent = "Saved";
+  } catch (e) { msg.textContent = "Not saved (" + (e?.code || "error") + "). Try again."; }
+}
+
+render(); paint();
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button[data-f]"); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  paint();
+});
+document.getElementById("main").addEventListener("click", e => {
+  const b = e.target.closest(".opts button"); if (!b) return;
+  const el = b.closest("article");
+  save(el.dataset.key, { choice: b.dataset.opt }, el);
+});
+const timers = {};
+document.getElementById("main").addEventListener("input", e => {
+  if (e.target.tagName !== "TEXTAREA") return;
+  const el = e.target.closest("article"), key = el.dataset.key;
+  clearTimeout(timers[key]);
+  timers[key] = setTimeout(() => save(key, { note: e.target.value }, el), 700);
+});
+
+(async () => {
+  const status = document.getElementById("status");
+  const timer = setTimeout(() => { status.textContent = "Answers are not being saved in this view."; }, 10000);
+  try { db = await window.claude?.use?.("db"); } catch { db = null; }
+  if (!db) { clearTimeout(timer); status.textContent = "Answers are not being saved in this view."; return; }
+  db.collection("decisions").onSnapshot(snap => {
+    clearTimeout(timer);
+    snap.docs.forEach(d => { const v = d.data() || {}; state[d.id] = { choice: v.choice, note: v.note }; });
+    status.textContent = "Saving on";
+    paint();
+  }, err => { clearTimeout(timer); status.textContent = "Could not load saved answers (" + err.code + ")."; });
+})();
+</script>

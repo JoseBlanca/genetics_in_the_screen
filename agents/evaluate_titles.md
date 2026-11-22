@@ -37,6 +37,10 @@ Rulings that decide the group:
 - **A hereditary disease** is `genetics` (plot theme) when it is central and the story presents it as inherited; if the story never presents it as inherited, it does not count.
 - **Clone stories** are also `nature_nurture` only when the story makes upbringing versus genes an explicit question.
 - **Reproductive technology** alone (sperm donation, IVF) belongs to no group; it can qualify through another group (e.g. `nature_nurture`).
+- **Inherited character** (evil, madness, a compulsion to kill) as a main topic is `nature_nurture`, not `genetics` (*The Bad Seed*, *La Bête humaine*). The hereditary-disease ruling covers diseases, not character.
+- **Biological versus social parenthood** as a main topic (donor fathers, adoption, children switched at birth) is `nature_nurture`.
+- **Innate versus environment without heredity** (feral children, "born or made") is `nature_nurture` only when the story or its makers frame it explicitly as nature against nurture. A debate left implicit does not qualify (*East of Eden*).
+- **Mutations caused by radiation or a nuclear accident** are not genetics, even when inherited (*The Invisible Boy*).
 
 **Prominence** (genetics group only): `plot_theme` if removing the genetic element would change the story. This includes genetics that only appears in the backstory but creates the premise: when the story's central threat or character exists because of genetic work (Khan in *The Wrath of Khan*, the virus in *28 Days Later*, the dinosaurs of the *Jurassic Park* sequels), it is `plot_theme` even if the film does not dwell on it. `mention` only when the genetic element is incidental to what happens: a passing reference to DNA or genetics, a geneticist whose profession plays no part, mutants or clones the story barely frames in genetic terms. Outside the genetics group, prominence is `not_applicable`.
 
