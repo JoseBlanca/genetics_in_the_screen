@@ -54,18 +54,22 @@
   });
 
   // ---------- line chart (counts per decade, one or more series) ----------
-  function lineChart(box, series, ariaLabel) {
+  // With opts.totals (one denominator per decade), values are drawn as percentages of it.
+  function lineChart(box, series, ariaLabel, opts = {}) {
     box.replaceChildren();
-    const W = 640, H = 230, L = 36, R = 110, T = 12, B = 30;
-    const max = Math.max(1, ...series.flatMap((s) => s.values));
-    const step = niceStep(max);
+    const W = 640, H = 230, L = 44, R = 110, T = 12, B = 30;
+    const totals = opts.totals;
+    if (totals) series = series.map((s) => ({ ...s, counts: s.values,
+      values: s.values.map((v, i) => (totals[i] ? (100 * v) / totals[i] : 0)) }));
+    const max = totals ? 100 : Math.max(1, ...series.flatMap((s) => s.values));
+    const step = totals ? 25 : niceStep(max);
     const top = Math.ceil(max / step) * step;
     const x = (i) => L + (i * (W - L - R)) / (DECADES.length - 1);
     const y = (v) => T + (H - T - B) * (1 - v / top);
     const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": ariaLabel, class: "line-svg" });
     for (let v = 0; v <= top; v += step) {
       svg.append(el("svg:line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: v ? "grid" : "axis" }));
-      svg.append(el("svg:text", { x: L - 6, y: y(v) + 4, class: "tick", "text-anchor": "end" }, String(v)));
+      svg.append(el("svg:text", { x: L - 6, y: y(v) + 4, class: "tick", "text-anchor": "end" }, totals ? `${v}%` : String(v)));
     }
     DECADES.forEach((d, i) => svg.append(el("svg:text", { x: x(i), y: H - 8, class: "tick", "text-anchor": "middle" }, d)));
     const ends = [];
@@ -82,7 +86,9 @@
     // hover columns: one per decade, with every series' value
     DECADES.forEach((d, i) => {
       const half = (W - L - R) / (DECADES.length - 1) / 2;
-      const text = `${d}: ` + series.map((s) => (series.length > 1 ? `${s.label} ${s.values[i]}` : titles(s.values[i]))).join(", ");
+      const text = totals
+        ? `${d}: ` + series.map((s) => `${s.label} ${Math.round(s.values[i])}%`).join(", ") + ` (${titles(totals[i])} rated)`
+        : `${d}: ` + series.map((s) => (series.length > 1 ? `${s.label} ${s.values[i]}` : titles(s.values[i]))).join(", ");
       svg.append(el("svg:rect", { x: x(i) - half, y: T, width: 2 * half, height: H - T - B, class: "hover-col", "data-tip": text }));
     });
     box.append(svg);
@@ -220,10 +226,11 @@
       { label: "Negative", role: "neg", values: perDecade((r) => r.p === "negative") },
       { label: "Mixed", role: "mix", values: perDecade((r) => r.p === "mixed") },
       { label: "Positive", role: "pos", values: perDecade((r) => r.p === "positive") },
-    ], "Titles with a negative, mixed and positive portrayal of genetics, per decade");
+    ], "Share of rated titles with a negative, mixed and positive portrayal of genetics, per decade",
+    { totals: perDecade((r) => !!r.p) });
     const nNeutral = recs.filter((r) => r.p === "neutral").length;
-    $("neutral-note").textContent = nNeutral
-      ? `Neutral portrayals (${titles(nNeutral)}) are not shown.` : "";
+    $("neutral-note").textContent = "Share of the rated titles in each decade."
+      + (nNeutral ? ` Neutral portrayals (${titles(nNeutral)}) count in the total but are not drawn.` : "");
 
     const rated = recs.filter((r) => r.p);
     $("eval-note").hidden = rated.length === n;
