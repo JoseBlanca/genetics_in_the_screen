@@ -17,7 +17,7 @@ A database and static website of fiction films, series and TV episodes in which 
   - `curator_note`: the curator's original Spanish notes, protected;
   - `plot.en` and `genetics_summary.en`: AI-written, sourced, `reviewed: no`;
   - `evaluation`: `overall_portrayal`, `intervention_outcome`, and `practitioners`, a list of {name, role, research_purpose, purpose_valence, framing, affiliation, rationale};
-  - `themes`: a 27-keyword vocabulary (`bioweapon`, `donor_conception`, `regeneration` and `post_apocalyptic` added 2026-11-22/23; `post_apocalyptic` is the only theme that applies to the setting alone);
+  - `themes`: a 28-keyword vocabulary (`bioweapon`, `donor_conception`, `regeneration`, `post_apocalyptic` and `zombies` added 2026-11-22/23; `post_apocalyptic` is the only theme that applies to the setting alone);
   - `tags.genre`: from Wikidata. `tags.content` and `tags.audience` are still pending;
   - `curator_rating`: the curator's archived original ratings;
   - `site_exclusion`.

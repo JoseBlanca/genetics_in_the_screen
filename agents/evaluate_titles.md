@@ -185,6 +185,7 @@ List every theme that applies substantively, usually between 1 and 5, only from 
 | `regeneration` | Biological regrowth of limbs, organs or tissue, or an accelerated healing factor |
 | `engineered_pathogens` | Engineered or man-made viruses and other pathogens |
 | `bioweapon` | A pathogen or organism used, or built to be used, as a weapon (add `engineered_pathogens` too when the pathogen itself is engineered) |
+| `zombies` | Zombies or "infected": people turned into mindless, violent or undead hosts, usually by a pathogen |
 | `pandemic` | Epidemics and outbreaks, natural or not, and their virology |
 | `gmo` | Engineered crops or animals for food or industry |
 | `de_extinction` | |
