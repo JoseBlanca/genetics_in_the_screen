@@ -17,7 +17,7 @@ A database and static website of fiction films, series and TV episodes in which 
   - `curator_note`: the curator's original Spanish notes, protected;
   - `plot.en` and `genetics_summary.en`: AI-written, sourced, `reviewed: no`;
   - `evaluation`: `overall_portrayal`, `intervention_outcome`, and `practitioners`, a list of {name, role, research_purpose, purpose_valence, framing, affiliation, rationale};
-  - `themes`: a 26-keyword vocabulary (`bioweapon`, `donor_conception` and `regeneration` added 2026-11-22);
+  - `themes`: a 27-keyword vocabulary (`bioweapon`, `donor_conception`, `regeneration` and `post_apocalyptic` added 2026-11-22/23; `post_apocalyptic` is the only theme that applies to the setting alone);
   - `tags.genre`: from Wikidata. `tags.content` and `tags.audience` are still pending;
   - `curator_rating`: the curator's archived original ratings;
   - `site_exclusion`.
@@ -75,7 +75,7 @@ A database and static website of fiction films, series and TV episodes in which 
 - **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`agents/new_titles/`, `agents/new_titles_nn/`). All rated, texted and postered.
 - **Curator review of 54 doubtful scope and rating calls** applied (`agents/review_doubts/`): 15 titles out, eugenics removed from 5.
 - **Data errors fixed** (`agents/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
-- **Scope audit** of radiation-caused mutations and a 60-title sample of older entries: `agents/scope_audit/`.
+- **Scope audit** of radiation-caused mutations and a 60-title sample of older entries (`agents/scope_audit/`): 53 of 60 older titles were right; the curator's 17 answers are applied. Radiation, nuclear or chemical mutations count only when the story frames them in genetic terms.
 
 ## Earlier
 

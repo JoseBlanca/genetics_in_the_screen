@@ -40,7 +40,7 @@ Rulings that decide the group:
 - **Inherited character** (evil, madness, a compulsion to kill) as a main topic is `nature_nurture`, not `genetics` (*The Bad Seed*, *La Bête humaine*). The hereditary-disease ruling covers diseases, not character.
 - **Biological versus social parenthood** as a main topic (donor fathers, adoption, children switched at birth) is `nature_nurture`.
 - **Innate versus environment without heredity** (feral children, "born or made") is `nature_nurture` only when the story or its makers frame it explicitly as nature against nurture. A debate left implicit does not qualify (*East of Eden*).
-- **Mutations caused by radiation or a nuclear accident** are not genetics, even when inherited (*The Invisible Boy*).
+- **Mutations caused by radiation, a nuclear experiment or accident, or chemical pollution** are not genetics, even when inherited, unless the story frames them explicitly in genetic terms (genes, DNA, hybridisation, GMOs). Without that framing it is atomic or nuclear fiction, outside this site (*The Invisible Boy*, *Fallout*, *The Fantastic Four: First Steps* are out). With it, it counts: in *E-I-E-I-(Annoyed Grunt)* plutonium triggers a tomato–tobacco hybrid presented as a GMO.
 
 **Prominence** (genetics group only): `plot_theme` if removing the genetic element would change the story. This includes genetics that only appears in the backstory but creates the premise: when the story's central threat or character exists because of genetic work (Khan in *The Wrath of Khan*, the virus in *28 Days Later*, the dinosaurs of the *Jurassic Park* sequels), it is `plot_theme` even if the film does not dwell on it. `mention` only when the genetic element is incidental to what happens: a passing reference to DNA or genetics, a geneticist whose profession plays no part, mutants or clones the story barely frames in genetic terms. Outside the genetics group, prominence is `not_applicable`.
 
@@ -189,6 +189,7 @@ List every theme that applies substantively, usually between 1 and 5, only from 
 | `gmo` | Engineered crops or animals for food or industry |
 | `de_extinction` | |
 | `evolution` | Evolution, including accelerated evolution |
+| `post_apocalyptic` | Set in the aftermath of a catastrophe (nuclear war, a plague, a genetic accident that created zombies or monsters) that is the setting, not what the story is about. This is the one theme that applies to the setting alone. |
 | `human_experimentation` | Research on people without valid consent |
 | `animal_experimentation` | Cruel or ethically questioned experiments on animals |
 | `religion` | Genetics entangled with faith, divinity or messiahs |
