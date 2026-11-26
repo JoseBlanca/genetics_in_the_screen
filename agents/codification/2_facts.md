@@ -1,6 +1,6 @@
 # Coding genetics stories, 2: facts (draft 4, 2026-11-26)
 
-Run 1. What happens in the work, with no judgement of it. Read `1_foundations.md` first (principles,
+Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first (principles,
 evidence rules, glossary). A work is coded in five parts:
 
 | Part | What it is |
@@ -55,7 +55,7 @@ and `modify` actions. "Monster", "mutant", "clone", "zombie" and "super-soldier"
 
 They fill action slots like any participant (Frankenstein `discover` → the secret of life; a
 law `rule` → cloning). An idea voiced, argued or demonstrated is the `topic` of the action that
-voices it (§2.6). Their only trait is `kind`. Run 2 judges them like any participant.
+voices it (§2.6). Their only trait is `kind`. The value judgement coding judges them like any participant.
 
 ---
 

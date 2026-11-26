@@ -4,9 +4,9 @@ The coding is described in four documents:
 
 | Document | Contents | Used by |
 |---|---|---|
-| **1. Foundations** (this one) | objectives, principles, the two runs, evidence rules, units, map of terms, glossary | everyone |
-| **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | run 1 coders |
-| **3. Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | run 2 coders |
+| **1. Foundations** (this one) | objectives, principles, the two codings, evidence rules, units, map of terms, glossary | everyone |
+| **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | fact coding |
+| **3. Value Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | value judgement coding |
 | **4. Analysis** (`4_analysis.md`, later) | what is computed from the coding: roles, descriptors, clusters, typical plots, agent types | the analysis |
 
 Nothing changes in the project data until a pilot has been run.
@@ -30,44 +30,72 @@ Nothing changes in the project data until a pilot has been run.
    the roles gay characters were given and the fates they met. Ours: the roles and fates of
    geneticists, clones, created beings, carriers, designed children, and of the knowledge and
    ideas about heredity.
-3. **Facts and judgements are coded apart, in two runs.** Run 1 codes what happens (document 2).
-   Run 2 infers how the work judges it (document 3). Works rarely state their judgement; it shows
-   in intentions, consequences, and who is rewarded or punished. Keeping the runs apart keeps the
+3. **Facts and value judgements are coded apart.** The fact coding records what happens (document
+   2). The value judgement coding then infers how the work judges it (document 3). Works rarely state their judgement; it shows
+   in intentions, consequences, and who is rewarded or punished. Keeping the two apart keeps the
    coder's judgement out of the facts, and lets works whose judgement contradicts their facts be
    found (*The Black Stork* endorses an unconsented killing of a disabled newborn).
-4. **Nothing is coded that can be computed.** Victims, victim and victimiser, the creator punished,
-   the warning ignored, scientist types and story types are computed (document 4).
-5. **Acts never say who acts** (Propp). "The creature rebels" is `damage` with a created being as
-   agent and its maker as patient.
-6. **Vocabularies** are hierarchies with one criterion per level, disjoint siblings and a decision
+4. **Use only the terms of the vocabularies.** Code what happens with the action and relation
+   templates and the values listed for each slot. Do not describe characters or stories with words
+   of your own, such as "victim", "villain", "monster", "mad scientist", "hubris" or "the creature
+   turns on its maker". Those are conclusions, and the analysis draws them later from what you
+   coded (document 4): a victim is any patient with a harmful outcome; "the creature turns on its
+   maker" is a `damage` action whose agent is a created being and whose patient is its maker.
+   **New terms.** If nothing in a vocabulary fits, code the closest listed value and propose a new
+   term in the work's `proposals` field: the slot, the term, a one-line definition and the dossier
+   sentence that needs it. A proposed term is never used as a value until the curator approves it
+   and it is added to the vocabulary.
+5. **Vocabularies** are hierarchies with one criterion per level, disjoint siblings and a decision
    key, like biological ontologies (curator). Several values may apply where the slot says so.
-7. **Sentinels.** Every slot can take `none` (coded, nothing there), `not_stated` (the dossier does
+6. **Sentinels.** Every slot can take `none` (coded, nothing there), `not_stated` (the dossier does
    not say) or `not_applicable` (cannot apply; set by rule where the documents say so). No slot is
    left empty.
 
 ## Evidence
 
-- The evidence is the work's **dossier** (`data/dossiers/<id>.md`), a source-cited summary. The
-  makers' intent is read from the production sections of the cached sources.
+- The evidence is the work's **dossier** (`data/dossiers/<id>.md`), a source-cited summary.
 - Code only what the dossier states. The dossiers are synopses: no slot asks for staging, camera
   or the tone of a scene.
 - Sentences from critics and reviews ("a heartfelt celebration") are never evidence.
-- Each coded value of run 2, and each uncertain value of run 1, quotes the dossier sentence or
-  cites the coded facts it rests on.
+- **Fact coding:** each action and each relation quotes the dossier sentence it is coded from. A
+  slot whose value that sentence does not show (a motive or a consent taken from elsewhere in the
+  dossier) quotes its own sentence.
+- **Value judgement coding:** each judgement and each fate meaning cites the coded facts it rests
+  on (action numbers and their slots, relations) and, when used, a dossier sentence.
+- The quotes let a reviewer check any value without rereading the dossier, and show which values
+  rest on nothing.
 
 ## Units
 
-- The unit is a **work**: a title in the database (a film, a series or an episode).
-- A serial (one continuing story) is coded as one arc. A procedural or anthology series (CSI, The
-  X-Files as a series) gets the coding note `anthology` and only its context; its genetics episodes
-  are coded when they are titles of their own.
+- The unit is a **work**: an entry in the database (a film, a series or an episode). Each work is
+  coded on its own, from its own dossier.
+- A series entry whose genetics is one continuing story is coded as one arc. A series entry with
+  no continuing genetic story (a procedural or anthology series such as CSI) gets the coding note
+  `anthology` and only its context.
+- **Work sets.** Works that are not independent of each other are grouped in work sets (curator), so
+  that the analyses can avoid counting one story world many times, and can compare attitudes within
+  a set (a franchise that changes its view of genetics over its sequels). Kinds:
+  - `series`: the episodes of one series that are entries of their own (built from the episodes'
+    `series_imdb_id`);
+  - `franchise`: sequels, prequels and works sharing one **continuity** (Jurassic Park, Planet of
+    the Apes). A reboot starts a new set (curator): reboots are made by other people at other times
+    and reflect other attitudes (Spider-Man's spider was radioactive, in the reboots it is
+    genetically engineered). A franchise set links separate works, not episodes of one series;
+  - `source`: remakes and adaptations of the same original work (the versions of *The Island of
+    Dr. Moreau*, the two *Bad Seed* films).
 
-## The two runs and the pilot
+  A work can belong to several sets (a *Star Trek: The Next Generation* episode is in its series set
+  and in the Star Trek franchise set): a many-to-many relation, stored as two tables,
+  `data/work_sets.csv` (`set_id, kind, name`) and `data/work_set_members.csv` (`set_id, imdb_id`),
+  with their own script and validation. How the sets are used is decided in the analysis
+  (document 4).
 
-| Run | Passes | Coders |
+## The two codings and the pilot
+
+| Coding | Passes | Coders |
 |---|---|---|
-| **1. Facts** | participants and relations (shared list); segmentation into actions (shared list); slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
-| **2. Judgements** | the judgement on each element and the meaning of each participant's fate, inferred from run 1 and the dossier | Claude and the local model independently |
+| **Fact coding** | participants and relations (shared list); segmentation into actions (shared list); slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
+| **Value judgement coding** | the judgement on each element and the meaning of each participant's fate, inferred from the fact coding and the dossier | Claude and the local model independently |
 
 Agreement between coders: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
 merged up a level before the full run.
@@ -87,7 +115,7 @@ of one action and the agent of another.
 
 ```
 work
-├── FACTS (run 1, document 2)
+├── FACTS (fact coding, document 2)
 │   ├── participants             characters, groups, populations, things, knowledge, ideas, practices
 │   │   └── traits               kind, collectivity, sex, expertise, affiliation...
 │   ├── actions (ordered)        template: agent → act → patient ...
@@ -99,7 +127,7 @@ work
 │   ├── relations                template: A is the <relation> of B, known or secret at the start
 │   ├── context                  time, setting, genre... (to be defined)
 │   └── coding notes             complete · thin · anthology
-├── JUDGEMENTS (run 2, document 3)
+├── VALUE JUDGEMENTS (value judgement coding, document 3)
 │   ├── judgement                on each action, relation and participant
 │   ├── fate meaning             earned or unearned, per participant
 │   └── portrayal                derived from the judgements (to be tested)
@@ -120,12 +148,13 @@ work
 | **consent** | whether a patient agreed to the act, could not decide, or was deceived, forced or kept unaware |
 | **context** | properties of the whole work: time, setting, genre... (to be defined) |
 | **dossier** | the source-cited summary of a work; the coders' evidence |
-| **fate meaning** | whether the story links what befalls a participant to its own acts or nature (`earned`: a natural consequence, punishment or reward) or not (`unearned`: injustice, misfortune); inferred in run 2 |
+| **fact coding** | the first coding of a work: what happens (participants, actions, relations, context), with no judgement (document 2) |
+| **fate meaning** | whether the story links what befalls a participant to its own acts or nature (`earned`: a natural consequence, punishment or reward) or not (`unearned`: injustice, misfortune); inferred in the value judgement coding |
 | **foresight** | for one outcome, whether the agent intended it, knew of the risk, or did not foresee it; it links what happened to the agent's purpose |
 | **genetic action** | an action whose act is create, transmit, prevent or modify, a genetic test, or any act done because of the patient's genotype |
 | **genetic thread** | the genetic actions and the events that cause or resolve them; only these are coded |
 | **instigator** | the participant who orders or funds an act without doing it (the company behind the scientist) |
-| **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in run 2 |
+| **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in the value judgement coding |
 | **makers' intent** | what the writers, directors or source authors said they meant (postponed) |
 | **motive** | what the agent personally seeks (money, love, curiosity...); distinct from purpose |
 | **outcome** | one change an action brings to one patient; an action can have several, each with its own domain (life, body, mind...), valence and foresight |
@@ -135,13 +164,14 @@ work
 | **product** | a patient that begins to exist through the act (a clone, a child, a vaccine) |
 | **purpose** | what the act is meant to do in the world (heal, weapon, spare parts...); distinct from motive |
 | **relation** | a lasting link between two participants, coded with the relation template: A is the <relation> of B, known or secret at the start |
-| **run** | run 1 codes the facts; run 2 infers the judgements |
 | **sentinel** | a value saying why a slot has no ordinary value: `none`, `not_stated`, `not_applicable` |
 | **slot** | one field of an action, a relation or a participant, with its own list of values |
 | **success** | whether, and how far, the purpose was achieved; measured against the purpose, not the outcomes |
 | **trait** | a stable property of a participant (kind, sex, expertise, affiliation...) |
 | **valence** | for one outcome, whether it is a harm or a benefit, judged from the patient's side |
-| **work** | a title in the database: a film, a series or an episode |
+| **value judgement coding** | the second coding of a work: how the work judges each action, relation and participant, inferred from the fact coding (document 3) |
+| **work** | an entry in the database: a film, a series or an episode |
+| **work set** | a group of works that are not independent: the episodes of one series, the works of one franchise, the remakes and adaptations of one source |
 
 ## Sources of this design
 

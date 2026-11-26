@@ -4,7 +4,7 @@ What is computed from the coding. A separate question from how to code (curator)
 analyses can select different data. This draft is carried over from the previous single document
 and will be revised once documents 2 and 3 are settled. Section references to the old document
 (§1.x, §4, §5) point to `codification_draft3.md`; the current slots are in `2_facts.md` and
-`3_judgements.md` (`framing` and `stance` are now the run-2 `judgement`; `fate` is now the outcome
+`3_judgements.md` (`framing` and `stance` are now the `judgement` of the value judgement coding; `fate` is now the outcome
 of the action that ends a participant's story).
 
 ## 1. Computed, not coded
@@ -35,7 +35,7 @@ signatures: `maker` > `sponsor` > `product` > `tester` > `source` > `carrier` > 
 | Descriptor | Computed as |
 |---|---|
 | victims | patients with a harm outcome, by genetic role, kind and relation (the curator's facet 4: created being = product; test subject; practitioner = maker; close ones via relations; social group, descendants, public via collectivity) |
-| punished | the same for patients judged `condemned` (run 2) |
+| punished | the same for patients judged `condemned` (value judgement coding) |
 | victim and victimiser | a product that is later the agent of a harm |
 | creator punished | a maker later harmed by its product, or that dies after its product's harm |
 | defies design | a product made with purpose weapon, labour, spare_parts or control that later acts with purpose protect, or accepts or frees others |
@@ -100,7 +100,7 @@ reported as **beats**, with their frequency per decade.
 
 The unit is the participant. Features: traits (§3), genetic roles, acts performed and suffered,
 purposes, motives, instigator present or not, success, outcomes caused and received, consents
-obtained and given, and the run-2 judgements and fate meanings. Clustered separately for:
+obtained and given, and the value judgements and fate meanings. Clustered separately for:
 - **scientists and clinicians who are makers or testers**: the kinds of scientist. Haynes's and
   the new types are then tested as patterns: alchemist = ambition or curiosity + indifferent +
   work_only; idealist = compassion + heal + scrupulous; helpless (§6.2); company or military

@@ -1,13 +1,13 @@
 # Coding genetics stories, 3: judgements (draft 4, 2026-11-26)
 
-Run 2. How the work judges what happens. Read `1_foundations.md` first. The input is the run-1
+Value judgement coding. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
 
-## 1. What run 2 does
+## 1. What the value judgement coding does
 
 Works rarely state their judgement: no one in a film lists the arguments for and against. The
 judgement shows in **intentions** (selfish or not), **consequences** (who suffers what) and **what
-befalls each participant** in the light of what it did or was. Run 2 reads the coded facts with the
+befalls each participant** in the light of what it did or was. The coder reads the coded facts with the
 dossier and infers the work's judgement on each element.
 
 Rules:
@@ -22,7 +22,7 @@ Rules:
 
 ## 2. The cues
 
-| Cue | Where it is in the run-1 coding |
+| Cue | Where it is in the fact coding |
 |---|---|
 | **intention** | motives of the agent (wealth, power, ambition, pleasure, cruelty are self-serving; compassion, love, duty, redress serve others or a cause), purposes, foresight (`foreseen` harms: the risk was known) |
 | **consequences** | outcomes: harms and benefits, to whom, in which domains; consent of the patients |
@@ -91,7 +91,7 @@ portrayal stays derived. If not, the disagreements show what the element judgeme
 
 ## 5. Examples
 
-**Jurassic Park** (run-1 coding in `2_facts.md` §7):
+**Jurassic Park** (fact coding in `2_facts.md` §7):
 - action 1, the cloning: `condemned` (it brings the deaths; its purpose is spectacle for profit;
   the warning of action 4 is ignored). Action 8, the halt: `endorsed`.
 - HA Hammond: `contested` (well-meaning, wrong); MA Malcolm: `endorsed`; NE Nedry: `condemned`;
@@ -100,7 +100,7 @@ portrayal stays derived. If not, the disagreements show what the element judgeme
   killed: `unearned`.
 - portrayal derived: negative.
 
-**The Bad Seed** (run-1 coding in `2_facts.md` §7):
+**The Bad Seed** (fact coding in `2_facts.md` §7):
 - ID "evil is inherited": `endorsed` (the story bears it out: Rhoda kills like her grandmother;
   the argument against it, action 6, fails).
 - RH Rhoda: `condemned`; CH Christine: `endorsed`; RB's concealment (action 2): `contested`.
@@ -113,7 +113,10 @@ portrayal stays derived. If not, the disagreements show what the element judgeme
 
 What the makers (writers, directors, producers, source authors; not distinguished, curator) said
 they meant: `stated_intent` (`warn` · `endorse` · `explore` · `entertain` · `not_documented`) with
-the quoted evidence and its source, read from the production and themes sections of the cached
-sources, never from critics. To be compared with portrayal (`warn` ↔ negative, `endorse` ↔
+the quoted evidence and its source, never from critics. To be compared with portrayal (`warn` ↔ negative, `endorse` ↔
 positive, `explore` ↔ mixed or contested, `entertain` ↔ neutral). To be reviewed with the curator
 before it is used.
+
+The makers' intent is read not from the dossier, which covers the plot, but from the source texts
+downloaded for each work (`data/sources/<id>/`), in the sections where makers' statements usually
+appear: Production, Development, Writing, Themes.
