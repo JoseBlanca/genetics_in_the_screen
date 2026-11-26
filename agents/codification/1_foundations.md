@@ -1,0 +1,152 @@
+# Coding genetics stories, 1: foundations (draft 4, 2026-11-26)
+
+The coding is described in four documents:
+
+| Document | Contents | Used by |
+|---|---|---|
+| **1. Foundations** (this one) | objectives, principles, the two runs, evidence rules, units, map of terms, glossary | everyone |
+| **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | run 1 coders |
+| **3. Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | run 2 coders |
+| **4. Analysis** (`4_analysis.md`, later) | what is computed from the coding: roles, descriptors, clusters, typical plots, agent types | the analysis |
+
+Nothing changes in the project data until a pilot has been run.
+
+## Objectives
+
+1. **The perspective each work gives on genetics** (its moral valence), continuing the site's
+   `overall_portrayal` but grounded in what happens and explainable.
+2. **Clustering the works.**
+3. **Typical plots and agent types** (kinds of scientist, of created being, of institution).
+4. **What the makers said they intended**, compared with what the work shows and how it judges it
+   (postponed).
+
+## Principles
+
+1. **A story illustrates; it is not an essay** (curator). The instance stands for the general: a
+   film shows one cloning, and the viewer is led to think about cloning through it. The work's
+   judgement on that cloning is its perspective on cloning. The perspective on a technology is the
+   aggregate of the judgements on its instances, within a work and across works.
+2. **The model is *The Celluloid Closet*** (curator), which read Hollywood's view of gay people from
+   the roles gay characters were given and the fates they met. Ours: the roles and fates of
+   geneticists, clones, created beings, carriers, designed children, and of the knowledge and
+   ideas about heredity.
+3. **Facts and judgements are coded apart, in two runs.** Run 1 codes what happens (document 2).
+   Run 2 infers how the work judges it (document 3). Works rarely state their judgement; it shows
+   in intentions, consequences, and who is rewarded or punished. Keeping the runs apart keeps the
+   coder's judgement out of the facts, and lets works whose judgement contradicts their facts be
+   found (*The Black Stork* endorses an unconsented killing of a disabled newborn).
+4. **Nothing is coded that can be computed.** Victims, victim and victimiser, the creator punished,
+   the warning ignored, scientist types and story types are computed (document 4).
+5. **Acts never say who acts** (Propp). "The creature rebels" is `damage` with a created being as
+   agent and its maker as patient.
+6. **Vocabularies** are hierarchies with one criterion per level, disjoint siblings and a decision
+   key, like biological ontologies (curator). Several values may apply where the slot says so.
+7. **Sentinels.** Every slot can take `none` (coded, nothing there), `not_stated` (the dossier does
+   not say) or `not_applicable` (cannot apply; set by rule where the documents say so). No slot is
+   left empty.
+
+## Evidence
+
+- The evidence is the work's **dossier** (`data/dossiers/<id>.md`), a source-cited summary. The
+  makers' intent is read from the production sections of the cached sources.
+- Code only what the dossier states. The dossiers are synopses: no slot asks for staging, camera
+  or the tone of a scene.
+- Sentences from critics and reviews ("a heartfelt celebration") are never evidence.
+- Each coded value of run 2, and each uncertain value of run 1, quotes the dossier sentence or
+  cites the coded facts it rests on.
+
+## Units
+
+- The unit is a **work**: a title in the database (a film, a series or an episode).
+- A serial (one continuing story) is coded as one arc. A procedural or anthology series (CSI, The
+  X-Files as a series) gets the coding note `anthology` and only its context; its genetics episodes
+  are coded when they are titles of their own.
+
+## The two runs and the pilot
+
+| Run | Passes | Coders |
+|---|---|---|
+| **1. Facts** | participants and relations (shared list); segmentation into actions (shared list); slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
+| **2. Judgements** | the judgement on each element and the meaning of each participant's fate, inferred from run 1 and the dossier | Claude and the local model independently |
+
+Agreement between coders: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
+merged up a level before the full run.
+
+**Pilot (24 works):** The Island, The Boys from Brazil, GATTACA, Lorenzo's Oil, 28 Days Later,
+Splice, Conviction, Twins, TMNT: Mutant Mayhem, Okja, My Sister's Keeper, The Fly, Where Are My
+Children?, Orphan Black, Never Let Me Go, Lilo & Stitch (2002), Rise of the Planet of the Apes,
+Like Father, Like Son, Still Alice, The Black Stork, the episodes "Rightful Heir", "Home" and
+"Fragile Balance", and CSI (to test the anthology rule). Jurassic Park and The Bad Seed are left
+out: they are the examples given to the coders.
+
+## Map of the terms
+
+A hierarchy of parts ("is part of", not "is a kind of"). Agent and patient are **roles** a
+participant plays in one action, not kinds of participant: Frankenstein's creature is the patient
+of one action and the agent of another.
+
+```
+work
+├── FACTS (run 1, document 2)
+│   ├── participants             characters, groups, populations, things, knowledge, ideas, practices
+│   │   └── traits               kind, collectivity, sex, expertise, affiliation...
+│   ├── actions (ordered)        template: agent → act → patient ...
+│   │   ├── who                  agent (+ agency) · patient (+ role, consent) · instigator · beneficiary
+│   │   ├── what                 act + technique, trait, by_genotype
+│   │   ├── why                  purpose · motive
+│   │   ├── result               success · outcomes (each: domain, valence, foresight)
+│   │   └── links                n · caused_by · salience · revealed_late
+│   ├── relations                template: A is the <relation> of B, known or secret at the start
+│   ├── context                  time, setting, genre... (to be defined)
+│   └── coding notes             complete · thin · anthology
+├── JUDGEMENTS (run 2, document 3)
+│   ├── judgement                on each action, relation and participant
+│   ├── fate meaning             earned or unearned, per participant
+│   └── portrayal                derived from the judgements (to be tested)
+└── COMPUTED (document 4)        genetic roles, victims, shape, clusters, typical plots, agent types
+```
+
+## Glossary
+
+| Term | Meaning |
+|---|---|
+| **act** | what the agent does in an action; it says what changes in the patient (create, modify, damage, reveal, confine...) |
+| **action** | one event of the story, coded with the action template: an agent does an act to a patient, with or without consent, for a purpose (and out of a motive), with more or less success; and the action has outcomes for each patient |
+| **agency** | whether and how the agent wills the act: intentional, instinctive, nonvolitional, or none |
+| **agent** | the participant the story holds responsible for an act; `none` when nothing causes it (a spontaneous mutation) |
+| **beneficiary** | the participant the act is meant to benefit, whether or not it is a patient |
+| **coder** | whoever applies these documents to a work: Claude or the local model |
+| **coding notes** | notes on the quality of the evidence for a work (complete, thin, anthology); not about the work itself |
+| **consent** | whether a patient agreed to the act, could not decide, or was deceived, forced or kept unaware |
+| **context** | properties of the whole work: time, setting, genre... (to be defined) |
+| **dossier** | the source-cited summary of a work; the coders' evidence |
+| **fate meaning** | whether the story links what befalls a participant to its own acts or nature (`earned`: a natural consequence, punishment or reward) or not (`unearned`: injustice, misfortune); inferred in run 2 |
+| **foresight** | for one outcome, whether the agent intended it, knew of the risk, or did not foresee it; it links what happened to the agent's purpose |
+| **genetic action** | an action whose act is create, transmit, prevent or modify, a genetic test, or any act done because of the patient's genotype |
+| **genetic thread** | the genetic actions and the events that cause or resolve them; only these are coded |
+| **instigator** | the participant who orders or funds an act without doing it (the company behind the scientist) |
+| **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in run 2 |
+| **makers' intent** | what the writers, directors or source authors said they meant (postponed) |
+| **motive** | what the agent personally seeks (money, love, curiosity...); distinct from purpose |
+| **outcome** | one change an action brings to one patient; an action can have several, each with its own domain (life, body, mind...), valence and foresight |
+| **participant** | anything that participates in an action or in a relation with another participant: a character, a group acting as one, a population, a thing, a piece of knowledge, an idea or a practice |
+| **patient** | a participant the act is done to; its role says how: affected, product, source, addressee or topic |
+| **portrayal** | the work's overall perspective on genetics, as on the site's statistics page; to be derived from the judgements |
+| **product** | a patient that begins to exist through the act (a clone, a child, a vaccine) |
+| **purpose** | what the act is meant to do in the world (heal, weapon, spare parts...); distinct from motive |
+| **relation** | a lasting link between two participants, coded with the relation template: A is the <relation> of B, known or secret at the start |
+| **run** | run 1 codes the facts; run 2 infers the judgements |
+| **sentinel** | a value saying why a slot has no ordinary value: `none`, `not_stated`, `not_applicable` |
+| **slot** | one field of an action, a relation or a participant, with its own list of values |
+| **success** | whether, and how far, the purpose was achieved; measured against the purpose, not the outcomes |
+| **trait** | a stable property of a participant (kind, sex, expertise, affiliation...) |
+| **valence** | for one outcome, whether it is a harm or a benefit, judged from the patient's side |
+| **work** | a title in the database: a film, a series or an episode |
+
+## Sources of this design
+
+- The curator's earlier facet rulings: `agents/facets/facets.md` (superseded, kept as record).
+- Three independent proposals: `proposal_1` (event semantics), `proposal_2` (bioethics),
+  `proposal_3` (narrative studies), each tested on 15-16 works.
+- An adversarial review: `review/review.md`, tested on four more works.
+- The previous single document: `codification.md` (draft 3, superseded by these four).
