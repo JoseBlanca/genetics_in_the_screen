@@ -8,7 +8,9 @@ the owner, as Wikimedia's User-Agent policy asks).
 From Python (scripts in this directory):
     from webget import get, get_text
     raw = get(url, params)          # bytes, from the cache if present
+    raw = get(url, headers={...})   # extra headers (an API key); the cache key is the URL alone
     text = get_text(url)            # visible text of an HTML page
+    data = post_json(url, payload)  # JSON API call (login, download tickets): spaced, never cached
 
 Command line (for agents: use this instead of fetching pages yourself):
     uv run scripts/webget.py URL [--raw] [--max-chars N] [--refresh]
@@ -60,7 +62,8 @@ def cached(url: str) -> bool:
     return _cache_paths(url)[0].exists()
 
 
-def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES, refresh: bool = False) -> bytes:
+def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES, refresh: bool = False,
+        headers: dict | None = None) -> bytes:
     """GET a URL, from the cache if possible; otherwise politely from the network, then cache it."""
     global _last_request, _media_interval
     if params:
@@ -69,7 +72,7 @@ def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES, refres
     if body_path.exists() and not (refresh or os.environ.get("WEBGET_REFRESH")):
         return body_path.read_bytes()
 
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*", **(headers or {})})
     media = urllib.parse.urlparse(url).hostname in MEDIA_HOSTS
     for attempt in range(retries):
         interval = max(REQUEST_INTERVAL, _media_interval) if media else REQUEST_INTERVAL
@@ -100,6 +103,29 @@ def get(url: str, params: dict | None = None, retries: int = MAX_RETRIES, refres
     meta_path.write_text(json.dumps({"url": url, "fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                      "content_type": content_type, "bytes": len(body)}) + "\n")
     return body
+
+
+def post_json(url: str, payload: dict, headers: dict | None = None, retries: int = MAX_RETRIES) -> dict:
+    """POST a JSON payload and return the JSON answer. Spaced like get(), never cached: use it only for
+    calls whose answer changes (a login token, a one-time download link)."""
+    global _last_request
+    data = json.dumps(payload).encode()
+    req = urllib.request.Request(url, data=data, method="POST", headers={
+        "User-Agent": USER_AGENT, "Accept": "application/json", "Content-Type": "application/json", **(headers or {})})
+    for attempt in range(retries):
+        time.sleep(max(0.0, _last_request + REQUEST_INTERVAL - time.monotonic()))
+        _last_request = time.monotonic()
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 503) or attempt == retries - 1:
+                raise
+            retry_after = exc.headers.get("Retry-After", "")
+            wait = int(retry_after) if retry_after.isdigit() else 60 * (attempt + 1)
+            print(f"    HTTP {exc.code} from {urllib.parse.urlparse(url).hostname}; waiting {wait} s", file=sys.stderr, flush=True)
+            time.sleep(wait + 1)
+    raise AssertionError("unreachable")
 
 
 class _TextExtractor(HTMLParser):

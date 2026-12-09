@@ -70,6 +70,15 @@ A database and static website of fiction films, series and TV episodes in which 
 6. **Qwen rating** (`eval_local.py`), **adjudication** (`prepare_adjudication.py --dir`, `agents/adjudicate_v6.md`), **import** (`import_evaluation.py --dir`).
 7. **Genres** (`wikidata_genres.py`, `assign_genres.py`) and **posters** (`fetch_posters.py`, then a visual review: series logos must be replaced).
 
+## Dialogue (subtitles), started 2026-12-09
+
+- **Why:** the dialogue is first-hand evidence (what characters say about genetics, mention vs plot theme, vocabulary), strongest where Wikipedia is thin (episodes). Not yet used by dossiers or evaluation: how to use it is the curator's decision.
+- **Tool:** `scripts/opensubtitles.py` (`search`, `download`, `verify ID yes|no`, `status`), OpenSubtitles REST API through `webget.py`. Credentials in `~/.config/opensubtitles/credentials` (outside the project, mode 600). Free account: **20 downloads a day**, reset at 00:00 UTC; searches are free.
+- **Output:** `data/sources/<id>/dialogue/` (srt, dialogue-only txt, meta.json), deliberately not in the sources manifest. Availability in `agents/subtitles/availability.json`: English subtitles for 131/133 episodes, 435/484 films, 94/108 series.
+- **Files are often mislabelled** (wrong episode under the right label), so every download is `verified: pending` until checked against the dossier (guest characters and plot devices, not recurring characters). Episodes are matched by title, falling back to series + season + number. Rejected files are blocked and the next candidate is tried.
+- **Queue:** episodes first, then films with the thinnest sources. Series entries: which episodes to fetch is still to be decided.
+- **Daily job:** launchd `net.jblanca.subtitles` (`~/Library/LaunchAgents/net.jblanca.subtitles.plist`) runs `scripts/subtitles_daily.sh` at 09:00; log in `agents/subtitles/daily.log`. It removes itself after 2027-02-09 or when the queue is empty. Downloads still need verifying (`opensubtitles.py status`).
+
 ## Recently done
 
 - **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`agents/new_titles/`, `agents/new_titles_nn/`). All rated, texted and postered.
