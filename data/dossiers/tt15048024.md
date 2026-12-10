@@ -1,0 +1,19 @@
+<!-- dossier: tt15048024; model: claude-opus; sources: https://www.themoviedb.org/movie/716831 -->
+# Land Shark (陆行鲨, 2020)
+
+Chinese creature feature directed by Cheng Siyi, written by Tao Siwei; released in China on 16 June 2020; running time 1 h 15 min [https://www.themoviedb.org/movie/716831]. Cast includes Luo Liqun (Song Yi), Xi Meili (Ye Xin), Tang Xin (Pang Yu), Yang Yong (Qian Cheng) [https://www.themoviedb.org/movie/716831].
+
+## Synopsis
+Qian Cheng, head of a pharmaceutical company, has invested in a biopharmaceutical research laboratory deep in the jungle, which modifies the genes of a shark to develop a new type of anti-cancer drug [https://www.themoviedb.org/movie/716831]. In the dialogue: at the "Poseidon Project" undersea lab off a Southeast Asian island, Qian Cheng shows investors a shark kept for genetic experiments and orders phase three of the experiment despite the warnings of Dr. Ye Xin, whose late father started the project; a gene transfer is carried out. The shark plays dead, kills staff and escapes onto land, burrowing like a worm. A survivor from the lab reveals that the shark was mixed with genes of other animals and that only earthworm genes fused successfully, which explains its ability to move on land, its tough skin and its asexual reproduction. Shark handler Song Yi leads the survivors and rescues a little girl, You You; Qian Cheng insists the shark be taken alive because of its value and plans to turn it into a biological weapon. The shark, grown huge, attacks an island; Song Yi's plan to kill it is to shoot a grenade into its mouth, exploiting the earthworm's vulnerable gut lining [dialogue].
+
+## Genetic content
+Genetic engineering creates the monster: a shark–earthworm hybrid made by gene transfer to obtain an anti-cancer substance [https://www.themoviedb.org/movie/716831] [dialogue]. The lab's on-screen procedure is shown as "editing genetic data", "analyzing genetic code sequences" and "gene transfer" with "100% gene fusion" [dialogue]. Scientists warn that "genetic modification can have unpredictable effects", and the shark's "disturbed genetic sequencing" is said to cause "persistent mutations" [dialogue]. The company boss is the main villain: he rushes the experiment for investors, values the creature above human lives, and wants to sell it as a bioweapon; Dr. Ye Xin, who did the work for a medical goal and her father's dream, sides with the heroes [dialogue]. The science is pure creature-feature fantasy.
+
+## Dialogue
+- "This is the core area of the four major genetic laboratories." ... "There is a shark inside for genetic experiments." [dialogue]
+- "...during the research, we've found that sharks contain a kind of anti-cancer substance. Through genetic modification, it can be obtained constantly." [dialogue]
+- "Genetic modification can have unpredictable effects on experimental organisms." Qian: "Science means exploration. I believe what we do will benefit more people. We're not only changing genes, but also the whole world." [dialogue]
+- "(Preparing to edit the genetic data.) (Analyzing genetic code sequences.) (Gene transfer is ready.)" ... "(100% gene fusion) (completed.)" [dialogue]
+- "We mixed the shark with genes from other animals, which may have caused its genetic mutation. It was meant to save patients, but..." "Earthworm." ... "We have tried to introduce many types of genes, but all have failed. Finally, it mixed only with the gene of earthworm perfectly." [dialogue]
+- Qian: "It would be more valuable if we make it a biological weapon." Ye Xin: "Studying it in the first place was to save more people, not to create a weapon." Qian: "Developing drugs and making biological weapons are all about making money." [dialogue]
+- Song Yi: "Since it is mixed with earthworm genes, it can move on land and its skin is indestructible." [dialogue]

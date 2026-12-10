@@ -1,6 +1,6 @@
 # Project handoff: Genetics on Screen
 
-State as of 2026-11-22. Read this first in a new session.
+State as of 2026-12-10. Read this first in a new session. **The work in progress is the subtitle discovery run: see "Ongoing: subtitle discovery" below.**
 
 ## What this is
 
@@ -8,7 +8,7 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Data (single source of truth: `data/titles/<imdb_id>.json`)
 
-- **740 entries.** 16 documentaries, 4 `site_exclusion` titles and 20 titles in no scope group are not published, so **700 titles are on the site**: 608 in the default view (genetics plot theme or eugenics) and 92 more behind the "Titles" filter (genetics mentions, nature vs nurture, forensics).
+- **1014 entries** (273 added by discovery run 1 on 2026-12-09; the counts in the rest of this bullet predate them and were for 740 entries). 16 documentaries, 4 `site_exclusion` titles and 20 titles in no scope group are not published, so **700 titles are on the site**: 608 in the default view (genetics plot theme or eugenics) and 92 more behind the "Titles" filter (genetics mentions, nature vs nurture, forensics).
 - **Scope** (`scope` field, rules in `agents/evaluate_titles.md`, "Scope: groups and prominence"): groups `genetics` (prominence `plot_theme` or `mention`), `eugenics`, `nature_nurture` (with a stance: nature / nurture / both) and `forensics`. A title can be in several. Counts of published titles: genetics plot theme 586, mention 54, eugenics 48, nature vs nurture 65, forensics 27. An empty group list means out of scope: kept in the database, not published.
 - **Schema:** `data/schema/title.schema.json`. **Rules:** `data/README.md`. **No nulls:** missing values use sentinels (`pending`, `not_classified`, `not_applicable`). **Provenance on every value:** `origin` (curator / ai / wikidata), `reviewed`, `sources`, and `process` for the evaluation (agreed / adjudicated / curator).
 - **Main fields:**
@@ -78,6 +78,9 @@ A database and static website of fiction films, series and TV episodes in which 
 - **Files are often mislabelled** (wrong episode under the right label), so every download is `verified: pending` until checked against the dossier (guest characters and plot devices, not recurring characters). Episodes are matched by title, falling back to series + season + number. Rejected files are blocked and the next candidate is tried.
 - **Queue:** episodes first, then films with the thinnest sources. Series entries: which episodes to fetch is still to be decided.
 - **Daily job:** launchd `net.jblanca.subtitles` (`~/Library/LaunchAgents/net.jblanca.subtitles.plist`) runs `scripts/subtitles_daily.sh` at 09:00; log in `agents/subtitles/daily.log`. It removes itself after 2027-02-09 or when the queue is empty. Downloads still need verifying (`opensubtitles.py status`).
+- **OPUS corpus (2026-12-09):** `scripts/subtitle_corpus.py`. The OPUS OpenSubtitles v2024 English dump (36 GB, 444,501 IMDb IDs; folders are `<imdb>` or `<episode>_<series>_<season>_<number>`) was scanned once and deleted. Kept (git-ignored): `data/cache/opus/hits/` (every line with a genetics term, for re-scoring), `data/cache/opus/texts/` (full dialogue of the 25,827 new fiction titles scoring >= 3), and `data/sources/<id>/dialogue/opus_en.txt` for 572 of our titles (14/14 hand-checked episodes were right). The API queue now skips those, leaving 49 titles.
+- **Discovery prefilter (no AI):** term classes with weights; DNA next to police words is `dna_forensic` (worth 0), DNA about family ties `dna_kinship`; idioms, the name Gene, cloned phones dropped; non-fiction by IMDb genre (`data/cache/imdb/`). Output `agents/subtitle_discovery/scores.tsv`. Recall on our plot-theme titles in the corpus: 400/431 at score >= 1, 364 at >= 4, 306 at >= 8 (new fiction titles: 42k, 14k, 6k). Misses are mostly stories that never name the science (*Never Let Me Go*). *Evil* "C Is for Cop" scores 10. Next: a local-model pass reading full dialogue in descending score order, stopping when the yield falls.
+- **Discovery run 1 (night of 2026-12-09):** 273 entries added from the OPUS dialogue (741 -> 1014). Details and how to continue: "Ongoing: subtitle discovery" below.
 
 ## Recently done
 
@@ -85,6 +88,39 @@ A database and static website of fiction films, series and TV episodes in which 
 - **Curator review of 54 doubtful scope and rating calls** applied (`agents/review_doubts/`): 15 titles out, eugenics removed from 5.
 - **Data errors fixed** (`agents/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
 - **Scope audit** of radiation-caused mutations and a 60-title sample of older entries (`agents/scope_audit/`): 53 of 60 older titles were right; the curator's 17 answers are applied. Radiation, nuclear or chemical mutations count only when the story frames them in genetic terms.
+
+## Ongoing: subtitle discovery (continue here)
+
+Finding new titles by reading the dialogue of the OPUS corpus titles in `agents/subtitle_discovery/`. Nothing of it is committed yet.
+
+**Pipeline.**
+1. `reading_order.txt`: 25,536 new fiction titles with prefilter score >= 3, in descending score order (from `scores.tsv`).
+2. Qwen reads each title's full dialogue and says whether it is fiction and which scope groups apply (`scripts/triage_dialogue.py run`, output appended to `reading.jsonl`). It resumes by itself: `--limit N` reads the next N unread titles.
+3. `make_batch.py` takes the titles Qwen cleared, drops those already dispatched (`dispatched.json`), in the database or whose series is, groups episodes by series, writes `batches/bNNN/` (`input.json`, `candidates.json`) and fetches web sources (`fetch_sources.py --candidates`). `--pending` only counts what waits.
+4. One Opus agent per batch (general-purpose subagent, background) follows `brief_opus.md`: for each title it adds the entry (`add_entry.py`), writes an Opus dossier, patches plot, genetics summary, scope and themes, and puts a rubric v6 rating (only for genetics plot themes and eugenics) in the batch's `evaluation.json`, not in the entry. It also writes `decisions.json`, `doubts.json`, `leads.json`. Prompt used:
+   > You are a decision agent for the "Genetics on Screen" project at /Users/jose/analyses/film_and_genetics (run commands from that folder; run Python with `uv run`). Read and follow `agents/subtitle_discovery/brief_opus.md` exactly. Your batch folder is `agents/subtitle_discovery/batches/bNNN/` (input.json is there). Other agents are working on other batches in parallel: write only in your folder, and change entries only through scripts/add_entry.py and scripts/update_entry.py. Do the work yourself: do not spawn or fork other agents. Never commit. Finish with the report the brief asks for.
+5. `summarize.py` writes `summary.md` (yield per 100 titles read, decisions, the added list, doubts, leads). Then `uv run scripts/validate.py`.
+
+**Curator rules for this run.**
+- An independent genetics episode (like *Evil* S2E6) is added as an episode; genetics as a recurring theme adds the series as one entry. A genetics arc in only one or two seasons of a long series is a doubt.
+- **Doubts are not added, and not reviewed** (ruling of 2026-12-10). They stay recorded in each batch's `doubts.json`, nothing more. No review page.
+- Reconsider every day with the titles seen that day (yield, quality of the additions) before the next run.
+
+**How to run a night** (the Mac must stay awake: `caffeinate -i`; check `lms ps` shows qwen/qwen3.6-27b loaded with ctx 49152, parallel 4):
+```
+uv run scripts/triage_dialogue.py run agents/subtitle_discovery/reading.jsonl --ids agents/subtitle_discovery/reading_order.txt --limit 600 --workers 2 >> agents/subtitle_discovery/reading.log 2>&1
+```
+Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss either). Meanwhile, in the session: a background loop waits until `make_batch.py --pending` reports 12 or more cleared titles (or the reader has ended), runs `make_batch.py`, and launches an Opus agent on the new batch; at most about 4 agents at a time. When the reader ends, flush the rest with `make_batch.py` until it prints nothing, wait for all agents, then `summarize.py` and `validate.py`.
+
+**Run 1 results** (ranks 1-717): Qwen cleared 572; Opus decided 485 (41 batches): 233 added, 52 episodes covered by 23 series entries, 132 doubts, 35 rejected, 28 mislabelled dialogue files (`not_this_title`), 5 already in the database. Added per 100 titles read by rank window: 55, 42, 40, 35, 36, 37, 35; flat at about 35, so the list is far from exhausted. Of the 273 added, 240 are genetics plot themes. Next run starts at rank 718.
+
+**Known issues to watch.**
+- Opus adds generously (e.g. *24* as a series for two bioweapon seasons, *Pinky and the Brain*, parodies such as *2001: A Space Travesty*). The curator has not yet spot-checked the additions.
+- Parallel batches can decide related titles differently (*Ruby Red* doubt vs its sequel *Sapphire Blue* added; *Appleseed XIII: Tartaros* doubt vs *Ouranos* added).
+- `make_batch.py` skips OpenSubtitles internal IDs (longer than 10 characters) and titles without a name, and has a `SAME_WORK` set for re-edits of titles we have (*Starhunter ReduX*, the *Clone High* revival); extend it if other duplicates recur.
+- Mislabelled dialogue is common; the agents check it against the web sources.
+
+**Still to do for the added titles** (runs 1 and later): second Qwen rating (`eval_local.py`), adjudication (`prepare_adjudication.py`, `agents/adjudicate_v6.md`, with the batches' `evaluation.json` as the Claude rating) and `import_evaluation.py`; genres (`wikidata_genres.py`, `assign_genres.py`); posters (`fetch_posters.py` plus visual review); copying their OPUS dialogue (`data/cache/opus/texts/`) to `data/sources/<id>/dialogue/`. The 92 leads in `summary.md` (related titles the agents noticed while researching, e.g. *X-Men Origins: Wolverine*, *Carnosaur 3*, *20th Century Boys*) are not yet acted on.
 
 ## Earlier
 

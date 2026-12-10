@@ -177,9 +177,16 @@ def downloaded(imdb_id: str) -> bool:
     return (SOURCES_DIR / imdb_id / "dialogue" / "meta.json").exists()
 
 
+def in_corpus(imdb_id: str) -> bool:
+    """Dialogue already taken from the OPUS corpus (scripts/subtitle_corpus.py extract --ours)."""
+    return (SOURCES_DIR / imdb_id / "dialogue" / "opus_en.txt").exists()
+
+
 def queue() -> list[str]:
+    """Titles still without dialogue: the API only fills the gaps the OPUS corpus leaves."""
     found = json.loads(AVAILABILITY.read_text())
-    ids = [i for i, r in found.items() if r["type"] != "series" and r["candidates"] and not downloaded(i)]
+    ids = [i for i, r in found.items()
+           if r["type"] != "series" and r["candidates"] and not downloaded(i) and not in_corpus(i)]
     return sorted(ids, key=lambda i: (found[i]["type"] != "episode", source_chars(i), i))
 
 

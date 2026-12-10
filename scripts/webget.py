@@ -11,6 +11,7 @@ From Python (scripts in this directory):
     raw = get(url, headers={...})   # extra headers (an API key); the cache key is the URL alone
     text = get_text(url)            # visible text of an HTML page
     data = post_json(url, payload)  # JSON API call (login, download tickets): spaced, never cached
+    download_file(url, dest)        # a large file in parallel resumable ranges (not cached)
 
 Command line (for agents: use this instead of fetching pages yourself):
     uv run scripts/webget.py URL [--raw] [--max-chars N] [--refresh]
@@ -126,6 +127,72 @@ def post_json(url: str, payload: dict, headers: dict | None = None, retries: int
             print(f"    HTTP {exc.code} from {urllib.parse.urlparse(url).hostname}; waiting {wait} s", file=sys.stderr, flush=True)
             time.sleep(wait + 1)
     raise AssertionError("unreachable")
+
+
+def _fetch_range(url: str, part: Path, first: int, last: int, chunk: int, retries: int) -> None:
+    """Fetch bytes first..last of url into part, resuming from what part already holds."""
+    want = last - first + 1
+    for attempt in range(retries):
+        have = part.stat().st_size if part.exists() else 0
+        if have >= want:
+            return
+        headers = {"User-Agent": USER_AGENT, "Accept": "*/*", "Range": f"bytes={first + have}-{last}"}
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as resp:
+                if resp.status != 206:
+                    raise RuntimeError("the server ignored the Range request")
+                with open(part, "ab") as out:
+                    while block := resp.read(chunk):
+                        out.write(block)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as exc:
+            if attempt == retries - 1:
+                raise
+            print(f"    {part.name} interrupted ({exc}); resuming in 30 s", file=sys.stderr, flush=True)
+            time.sleep(30)
+    if part.stat().st_size < want:
+        raise OSError(f"{part.name}: incomplete after {retries} attempts")
+
+
+def download_file(url: str, dest: Path, connections: int = 8, chunk: int = 1 << 22, retries: int = 30) -> Path:
+    """Stream a large file (a corpus dump) to dest in parallel byte ranges, each resumable: rerun to
+    continue an interrupted download. Pieces are dest.partN; dest appears only once complete. Not cached."""
+    from concurrent.futures import ThreadPoolExecutor
+    dest = Path(dest)
+    if dest.exists():
+        return dest
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    head = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(head, timeout=60) as resp:
+        size = int(resp.headers["Content-Length"])
+    step = -(-size // connections)
+    pieces = [(dest.with_name(f"{dest.name}.part{i}"), i * step, min(size, (i + 1) * step) - 1)
+              for i in range(connections)]
+    done = {"stop": False}
+
+    def report():
+        while not done["stop"]:
+            time.sleep(60)
+            have = sum(p.stat().st_size for p, _, _ in pieces if p.exists())
+            print(f"    {have / 1e9:.2f} of {size / 1e9:.2f} GB", file=sys.stderr, flush=True)
+
+    import threading
+    threading.Thread(target=report, daemon=True).start()
+    with ThreadPoolExecutor(connections) as pool:
+        for future in [pool.submit(_fetch_range, url, p, a, b, chunk, retries) for p, a, b in pieces]:
+            future.result()
+    done["stop"] = True
+    tmp = dest.with_name(dest.name + ".joining")
+    with open(tmp, "wb") as out:
+        for p, _, _ in pieces:
+            with open(p, "rb") as src:
+                while block := src.read(1 << 24):
+                    out.write(block)
+    if tmp.stat().st_size != size:
+        raise OSError(f"joined size {tmp.stat().st_size} differs from {size}")
+    os.replace(tmp, dest)
+    for p, _, _ in pieces:
+        p.unlink()
+    return dest
 
 
 class _TextExtractor(HTMLParser):
