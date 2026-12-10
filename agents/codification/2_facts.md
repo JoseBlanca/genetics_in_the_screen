@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 7, 2026-12-10)
+# Coding genetics stories, 2: facts (draft 8, 2026-12-10)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -110,11 +110,16 @@ are good science; a film is not a research paper):
 | Slot | Values |
 |---|---|
 | `claim` | what the idea says heredity decides: `health` (disease and its risks) · `body` (appearance, physical abilities, lifespan) · `mind` (character, intelligence, talent, behaviour, criminality) · `group` (the worth or rank of races, classes, bloodlines; purity; eugenic improvement) · `identity` (who someone is or who their kin are: a clone is the same person, blood ties make a family) · `natural_order` (claims about meddling with heredity itself: it is wrong, it cannot be controlled, life finds a way) |
-| `polarity` | `asserts` (heredity does decide it) · `denies` (it does not: upbringing, will or chance decide) |
+| `polarity` | `asserts` (heredity does decide it) · `denies` (it does not: upbringing, will or chance decide). For `natural_order`: `asserts` = meddling with heredity is wrong, or cannot be controlled · `denies` = heredity can be, or may rightly be, mastered |
 
 Ideas also have the fact slot `borne_out`: do the story-world events bear the idea out? `yes` · `no` ·
 `mixed` · `open` (the story leaves it undecided) · `not_tested` (voiced, but nothing in the story
 tests it). *Trading Places*, "breeding decides": `no` (Valentine thrives, Winthorpe falls apart).
+When `borne_out` is `no` or `mixed`, `decided_by` records what the story shows deciding it instead
+(several allowed): `upbringing` (how the being was raised or taught) · `circumstances` (the
+situation it is put in: wealth, opportunity, treatment by others) · `will` (the being's own effort
+or choice) · `chance` · `not_stated`; `not_applicable` otherwise. *Trading Places*: `circumstances`;
+*GATTACA*, "genes decide what one can achieve": `will`.
 *The Bad Seed*, "evil is inherited": `yes`. Whether the **work endorses** the idea is a separate
 question for the value judgement coding: usually it follows `borne_out`, and the cases where it does
 not are findings.
@@ -253,7 +258,9 @@ Decision key (the first yes wins):
 7. A project, its samples or records? → `halt`.
 
 **Declining** a test or an intervention that then never happens is the act declined, with the
-decliner as agent and success `stopped`. A refusal later reversed is not coded: it is the consent of
+decliner as agent and success `stopped`. **Leaving someone in peril** whom the agent could help
+(a member left behind, a rescue refused) is the same: the help declined (`care` or `free`, success
+`stopped`), not `reject` (which breaks a bond) and not `by_omission` (which is negligence). A refusal later reversed is not coded: it is the consent of
 the act that does happen (`agreed` if persuaded, `coerced` if threatened). **Overuse** (a clinic
 using one donor for 533 children) is `use` on the donor. Plans that are never carried out are not
 coded. **Sex** between a maker and its creation (or any sex the genetic thread turns on) is `accept`
@@ -294,13 +301,15 @@ the doctor who withholds treatment). The act is named by its effect, and foresig
 (`foreseen` when the agent had been warned). Use it only when the dossier makes the failure the
 cause of the outcome; when no one is to blame, the agent is `none`.
 
-`defies` (several allowed), on genetic actions: what the act was done against, as stated anywhere
+`defies` (several allowed), on every action with an intentional agent (curator, 2026-12-10; first
+on genetic actions only): what the act was done against, as stated anywhere
 in the dossier, backstory included: `warning` (the agent was warned of the danger beforehand) ·
 `ban` (a law, a court order, the rules of the agent's institution, an employer's prohibition) ·
 `refusal` (the patient's, or the agent's own earlier refusal, as when a scientist does what he had
 refused to do) · `none` · `not_stated`. A slot, so that the transgression survives the action cap
 (S8) even when the warning or ban is not coded as an action of its own. This is the fact behind
-the "forbidden" of Prometheus stories.
+the "forbidden" of Prometheus stories, and of rebellion off the genetic thread (the replicants'
+return to Earth defies the ban on them).
 
 `heritable` (`create`, `modify`): `yes` · `no` · `not_stated`: is the change passed on to the
 being's offspring? The line between germline and somatic intervention, the main ethical line in real
@@ -400,6 +409,9 @@ domain
 `foresight` (intentional agents only; else `not_applicable`): `intended` (what the agent sought,
 or the chosen means) · `foreseen` (the dossier says the agent knew of the risk or was warned) ·
 `unforeseen` · `contested` (the story leaves it open).
+`after` (optional): for an outcome that happens later in the story than its act, the `order` of the
+last action before it (Roy's built-in lifespan ends after his meeting with Tyrell; an inherited
+disease shows in adulthood). Without it, the outcome happens with the act.
 
 Rules:
 - Coming into existence is never a harm or a benefit (the non-identity problem). A product's
@@ -427,8 +439,8 @@ purpose
 │                other people) · protect (keep someone safe, including killing to save them) ·
 │                punish (retaliate, sanction, bring to justice) · reform (change someone's
 │                character or conduct: education, reprogramming, rehabilitation)
-├── nature       mastery (power over nature, life or death: to create life, to conquer death or
-│                ageing, to surpass the limits of the species) · contain (keep a product or a
+├── nature       mastery (to create life, to end death or ageing, to bring back the dead, to
+│                surpass the limits of the species) · contain (keep a product or a
 │                pathogen from spreading or reproducing: biocontainment)
 ├── knowledge    know (research) · identify (who someone is, their kin, guilt, genetic status,
 │                including predicting it) · inform (make the truth known to someone)
@@ -446,7 +458,8 @@ agent urges for.
 
 ```
 motive
-├── self               wealth · power · ambition · curiosity · pleasure · self_preservation
+├── self               wealth · power · ambition (career, glory, credit and recognition) ·
+│                      curiosity · pleasure · self_preservation
 ├── particular others  love · redress (righting or avenging a wrong) · cruelty
 ├── a cause            compassion · belief (ideology, faith) · orders (obeying a superior or
 │                      an employer) · obligation (professional duty to patients, the public
@@ -465,7 +478,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 | Slot | Values |
 |---|---|
 | `instigator` | participant id, `none` or `not_stated`: who orders or funds without doing it |
-| `beneficiary` | participant id(s), `none` or `not_stated`: whom the act is meant to benefit |
+| `beneficiary` | participant id(s), `none` or `not_stated`: whom the act is meant to benefit. Coded on every action with an intentional agent. The agent can be its own beneficiary (Rhoda kills for the medal). A beneficiary the story names but that is not yet a participant ("the public", "future patients", "the other children") is created as a population participant |
 | `revealed_late` | `yes` only when the dossier says the fact is revealed late or is a twist; else `no` |
 
 ---
@@ -497,7 +510,7 @@ Every relation is coded following this template:
 
 | Slot | Values |
 |---|---|
-| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is presented as the same person as B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, a captive scientist working for captors; coded for scientists, clinicians and their assistants) |
+| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is made, raised or presented by someone to stand for B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; whether A *is* B is left to the ideas and the judgements; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, an operative, a captive scientist working for captors, a product made or kept to serve its maker or owner; coded for every participant who acts on another's orders in a coded action) |
 | `known_at_start` | `known` (both know it) · `secret_to_one` · `secret_to_both` · `not_stated` · `not_applicable` (the relation begins during the story) |
 | `revealed_late` | as for actions |
 | `changes` | relations can start, end or change during the story (a scientist defects to a rival company, a lover leaves, a parent bond is formed). Each change records `status` (`begins` · `ends`), `after` and `because_of`, as for traits (§1). A relation that begins during the story starts with `known_at_start: not_applicable` |
@@ -523,11 +536,12 @@ context but is **joined from the data, not coded**.
 | `time` | `past` · `contemporary` · `near_future` · `far_future` · `other_world` (relative to the production year) |
 | `regime` | the status of genetic intervention in the story world: `natural_only` · `clandestine` · `exceptional` · `normalised` |
 | `access` | who can get the technology: `universal` · `unequal` (some can buy it or are chosen: *GATTACA*) · `imposed` · `not_applicable` |
+| (several societies) | when the story contrasts societies (*Brave New World*: the World State and the reservation; *Code 46*: the city and the *afuera*), `regime` and `access` take one value per society, each tagged with the participant that stands for it |
 | `realism` | the central genetic act judged by today's science: `real` · `extrapolated` · `impossible` · `supernatural`. A fact for the analysis (how science is shown per decade); it never enters the value judgements: what matters in *Jurassic Park* is what the dinosaurs do, not whether ancient DNA can be cloned (curator) |
 | `register` (several) | `dramatic` · `comic` · `satirical` · `didactic` |
 | `audience` | `children` · `family` · `adult` |
-| `social_axis` (several) | which social distinction the story ties to heredity: `race_ethnicity` · `class` · `sex_gender` · `disability_health` · `minority_allegory` (made or mutant beings as a persecuted group) · `none` |
-| `practice_at_end` | the genetic practice when the story ends: `abolished` · `contained` · `continues_covert` · `continues_open` · `not_addressed` |
+| `social_axis` (several) | which social distinction the story ties to heredity: `race_ethnicity` · `class` · `sex_gender` · `disability_health` · `minority_allegory` (made or mutant beings shown as a social group set apart, however they are treated) · `none` |
+| `practice_at_end` | the genetic practice when the story ends, or the released product or pathogen: `abolished` (gone, destroyed, eradicated) · `contained` · `continues_covert` · `continues_open` (spreads or survives openly) · `not_addressed`. When both a practice and a released product or pathogen matter, one value for each, tagged with the participant |
 | `version` | the cut or edition the dossier describes, or `not_stated` |
 
 ## 6. Coding notes
@@ -540,7 +554,7 @@ context but is **joined from the data, not coded**.
 
 ## 7. Examples (not pilot works)
 
-Notation: `order. AGENT act{technique; trait} → PATIENT(role, consent; domain:valence:foresight) | purpose | motive | success | instigator | caused_by`. Omitted slots are `not_applicable` by rule.
+Notation: `order. AGENT act{technique; trait} → PATIENT(role, consent; domain:valence:foresight) | purpose | motive | success | instigator | beneficiary | caused_by`. Omitted slots are `not_applicable` by rule.
 
 **Jurassic Park (1993).** HA Hammond (human, single, authority, corporation, member_of IG); WU Wu
 (scientist, corporation, member_of IG); IG InGen (organisation, corporation); DN dinosaurs
@@ -548,23 +562,23 @@ Notation: `order. AGENT act{technique; trait} → PATIENT(role, consent; domain:
 corporation); BS Biosyn (organisation); VI visitors and staff (human, group); EM embryos (animal,
 population, unborn, origin cloned); PK the park (thing); ID the idea "life cannot be contained"
 (idea, claim natural_order, polarity asserts, borne_out yes).
-1. WU create{cloning, engineering; whole_genome, sex, fertility} heritable no, expression contrary → DN(product; reproduction:benefit:unforeseen — made all female and sterile, they breed through the frog DNA) | spectacle, contain | orders | achieved | instigator IG
-2. IG confine → DN(affected, incapable/no_one; liberty:harm:intended) | spectacle | wealth | achieved | caused_by 1
-3. MA argue stance for → HA(addressee), ID(topic) | protect | obligation | failed
-4. NE use → EM(affected, incapable/no_one) (stolen) | acquire | wealth | failed | instigator BS
-5. NE free → DN(affected; liberty:benefit:unforeseen), VI(affected, not_applicable; life:harm:unforeseen) | evade | wealth | achieved | caused_by 4
+1. WU create{cloning, engineering; whole_genome, sex, fertility} heritable no, expression contrary → DN(product; reproduction:benefit:unforeseen — made all female and sterile, they breed through the frog DNA) | spectacle, contain | orders | achieved | instigator IG | beneficiary IG
+2. IG confine → DN(affected, incapable/no_one; liberty:harm:intended) | spectacle | wealth | achieved | beneficiary IG | caused_by 1
+3. MA argue stance for → HA(addressee), ID(topic) | protect | obligation | failed | beneficiary VI
+4. NE use → EM(affected, incapable/no_one) (stolen) | acquire | wealth | failed | instigator BS | beneficiary NE, BS
+5. NE free → DN(affected; liberty:benefit:unforeseen), VI(affected, not_applicable; life:harm:unforeseen) | evade | wealth | achieved | beneficiary NE | caused_by 4
 6. DN damage → NE, VI(affected; life:harm) | agency instinctive, motive drive | caused_by 5
-7. HA halt → PK | protect | obligation | achieved | caused_by 6
+7. HA halt → PK | protect | obligation | achieved | beneficiary VI | caused_by 6
 
 **The Bad Seed (1956).** GM Bessie Denker; CH Christine; RB Richard Bravo; RH Rhoda (child); FA
-Rhoda's father; CL Claude (child); ID the idea "evil is inherited" (idea, claim mind, polarity asserts, borne_out yes).
+Rhoda's father; CL Claude (child); PU Rhoda's future victims (human, population); ID the idea "evil is inherited" (idea, claim mind, polarity asserts, borne_out yes).
 Relations: GM genetic_parent_of CH (secret_to_one: CH does not know; revealed_late yes);
 RB rearing_parent_of CH (secret_to_one); CH genetic_parent_of RH (known).
 1. GM, not_stated (the father) transmit{natural_reproduction; behaviour} expression as_predicted → CH(product; genome:none) agency nonvolitional
-2. RB conceal → CH(addressee; mind:harm:intended) (her origin) | protect | love | achieved
+2. RB conceal → CH(addressee; mind:harm:intended) (her origin) | protect | love | achieved | beneficiary CH
 3. CH, FA transmit{natural_reproduction; behaviour} expression as_predicted → RH(product; genome:none) agency nonvolitional
-4. RH damage → CL(affected; life:harm:intended) | acquire | not_stated | achieved
-5. RB reveal → CH(addressee; mind:harm:unforeseen) (her origin) | inform | obligation | achieved | revealed_late yes
-6. RB argue stance against → CH(addressee), ID(topic) ("nurture, not nature") | protect | compassion | failed
-7. CH damage by_heredity yes → RH(affected) | protect | obligation, love | failed (no outcome: RH survives) | caused_by 4
+4. RH damage → CL(affected; life:harm:intended) | acquire | not_stated | achieved | beneficiary RH
+5. RB reveal → CH(addressee; mind:harm:unforeseen) (her origin) | inform | obligation | achieved | beneficiary CH | revealed_late yes
+6. RB argue stance against → CH(addressee), ID(topic) ("nurture, not nature") | protect | compassion | failed | beneficiary CH
+7. CH damage by_heredity yes → RH(affected) | protect | obligation, love | failed (no outcome: RH survives) | beneficiary PU, RH | caused_by 4
 8. (agent none) damage → RH(affected; life:harm) (lightning)

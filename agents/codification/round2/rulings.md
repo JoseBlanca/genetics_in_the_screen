@@ -7,7 +7,8 @@ problem (show the case); otherwise work within them.
 - A work is coded in five parts: participants, actions, relations, context, coding notes.
 - Two codings: fact coding (`2_facts.md`) records what happens with no judgement; value judgement
   coding (`3_judgements.md`) infers how the work judges it, afterwards, from the facts. Judgements
-  are an inference, not a formula; the coder chooses which elements are worth judging.
+  are an inference, not a formula; a minimum set of elements is always judged (`3_judgements.md`
+  §3.1), and beyond it the coder chooses; unexamined elements are `not_judged`.
 - Actions follow one template: an agent does an act to a patient, with or without consent, for a
   purpose (and out of a motive), with more or less success; the action has outcomes for each patient.
 - Relations follow one template: A is the <relation> of B, known or secret at the start. Relations
@@ -41,8 +42,8 @@ problem (show the case); otherwise work within them.
 - `by_omission` for harm caused by failing to act; `by_heredity` for acts done because of what the
   patient inherits or to test, reproduce or counter it.
 - `order` and `caused_by` place actions in the story; "core" actions are computed, not coded.
-- `backstory` marks actions before the first scene; `defies` (warning, ban, refusal) records what a
-  genetic act was done against; S8: 8 actions per episode, ends of stories never dropped.
+- `backstory` marks actions before the first scene; `defies` (warning, ban, refusal) records what an
+  intentional act, genetic or not, was done against; S8: 8 actions per episode, ends of stories never dropped.
 - A maker's refusal of its product's request is `reject`, its attempt to destroy it `damage`, even
   when it fails. The patient of a released pathogen or organism is the exposed population.
 - `knows_origin` records whether a being knows what it is; `continues` relates a copy to the dead or
@@ -62,6 +63,13 @@ problem (show the case); otherwise work within them.
   evade genetic intervention or a genetic regime have direction −1.
 
 - Context (§5 of `2_facts.md`) was accepted by the curator on 2026-12-09.
+- `central_conflict` (2026-12-10): one sentence per work, written on first reading the dossier,
+  before the fact coding, and never revised (`3_judgements.md` §3.5).
+- Coverage review (2026-12-10): `beneficiary` on every action with an intentional agent (the agent
+  can be its own; unnamed beneficiaries become populations); an outcome later than its act takes
+  `after`; ideas borne out `no` or `mixed` take `decided_by`; `works_under` for anyone acting on
+  another's orders; leaving someone in peril is the help declined (success `stopped`); `regime` and
+  `access` per contrasted society; `practice_at_end` also for a released product or pathogen.
 
 ## Still open (you may propose)
 - Anything the coding test shows to be unclear, missing or useless.

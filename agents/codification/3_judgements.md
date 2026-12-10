@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 4, 2026-11-26)
+# Coding genetics stories, 3: judgements (draft 5, 2026-12-10)
 
 Value judgement coding. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -10,8 +10,8 @@ happens (Malcolm in *Jurassic Park*: the scientists were so preoccupied with whe
 that they didn't stop to think if they should), in its **framing** (whose story it tells, its
 genre, its narration, the ending it chooses), in **intentions** (selfish or not), in **consequences**
 (who suffers what) and in **what befalls each participant** in the light of what it did or was. The
-coder reads the coded facts with the dossier and infers the work's judgement on each element it
-chooses to judge.
+coder reads the coded facts with the dossier and infers the work's judgement on a minimum set of
+elements and on any other it chooses to judge (§3.1).
 
 Rules:
 1. **An inference, not a formula** (curator). Most judgements follow from intentions and
@@ -46,12 +46,21 @@ One slot, one scale, for every kind of element:
 | `endorsed` | the work presents it favourably |
 | `condemned` | the work presents it unfavourably |
 | `contested` | the work clearly presents both sides and does not settle it |
-| `unmarked` | no clear judgement can be inferred |
+| `unmarked` | examined, and no clear judgement can be inferred |
+| `not_judged` | not examined (the default) |
 
-Which elements to judge is left to the coder (curator): many actions are dull or inconsequential
-and carry no judgement worth recording. The coder judges the actions, participants and relations
-whose judgement matters to the work's perspective on genetics and can be clearly inferred; every
-other element keeps the default `unmarked`. Elements that usually deserve a look:
+**The minimum set** (curator, 2026-12-10), defined by the structure of the coding, never by its
+content, is always judged:
+- the actions that end a participant's story (S9);
+- every action whose agent is a protagonist or an antagonist and that has a harm outcome for
+  another participant, genetic or not;
+- every participant with `narrative_role` protagonist or antagonist.
+
+Beyond it, which elements to judge is left to the coder (curator): many actions are dull or
+inconsequential and carry no judgement worth recording. The coder judges the further actions,
+participants and relations whose judgement matters to the work's perspective on genetics; every
+other element keeps the default `not_judged`, so that "not looked at" is never confused with "no
+clear judgement". Elements that usually deserve a look:
 - **actions:** the genetic actions and their main consequences;
 - **participants:** the scientists, the created or altered beings, the carriers, and the abstract
   participants (knowledge, ideas, practices). The judgement on a scientist and the judgement on the
@@ -67,7 +76,7 @@ captivity, an escape, a reward), is what befalls it earned: does the story link 
 | `fate_earned` | Meaning |
 |---|---|
 | `yes` | it follows from the participant's own acts or nature: a natural consequence, a punishment, a reward |
-| `no` | it does not: injustice, misfortune, sacrifice, luck. A sacrifice that atones for the participant's own earlier acts (the scientist who dies repairing what she made) is `yes`: it is linked to its own acts |
+| `no` | it does not: injustice, misfortune, sacrifice, luck. A sacrifice that atones for the participant's own earlier acts (the scientist who dies repairing what she made) is `yes`: it is linked to its own acts. A sacrifice freely chosen for others that atones for nothing (Neville dying so the cure reaches the survivors) is `no`, although choosing it is the participant's own act |
 | `unmarked` | no clear link can be inferred |
 
 Combined with the outcome's valence this gives the four classic fates: earned harm (punishment,
@@ -77,8 +86,9 @@ from the pattern of acts and fates (curator).
 
 ### 3.3 scientist ethics (scientists and clinicians)
 
-How the work presents their weighing of people against the work: `scrupulous` · `conflicted`
-(crosses lines but struggles or regrets) · `indifferent` · `unmarked`. Inferred from their acts,
+How the work presents their weighing of people against the work: `scrupulous` (weighs people
+first, without visible struggle) · `conflicted` (the weighing is shown as a struggle or a regret,
+whether or not lines are crossed) · `indifferent` · `unmarked`. Inferred from their acts,
 consents obtained, foresight and motives.
 
 ### 3.4 Changes during the story
@@ -88,6 +98,20 @@ the scientist who repents, the creature who turns, the hero who falls. They are 
 changes (`2_facts.md` §1): a starting value and, for each change, the new `value`, `after` (the
 `order` of the last action before it) and `because_of` (the actions that contribute, and/or
 `development`, or `not_stated`).
+
+### 3.5 central_conflict (the work; written first)
+
+One sentence, in the coder's own words: the conflict at the heart of the story. The fact coder
+writes it on first reading the dossier, **before the fact coding**, so that neither the codebook's
+templates nor any list of tensions shapes it, and stores it in the work's judgements file; it is
+not revised afterwards. It is the one free-text slot, an
+exception to principle 4 of `1_foundations.md`: it is never a value of the coding, only material
+for the analysis, where it is compared with the tensions found (`4_analysis.md` §3) and can reveal
+tensions nobody listed. If the coder sees no conflict, the sentence says so ("no conflict: a
+procedural investigation"). Examples of the form, from works outside the corpus: "A family
+must decide whether to keep a farm that is ruining them or leave the land their ancestors
+worked"; "Two friends compete for the same job, and their friendship does not survive it";
+"A village must survive a winter flood".
 
 ## 4. Portrayal (to be tested on the pilot)
 

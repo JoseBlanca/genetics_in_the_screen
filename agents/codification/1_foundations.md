@@ -8,7 +8,8 @@ The coding is described in four documents:
 | **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | fact coding |
 | **3. Value Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | value judgement coding |
 | **4. Analysis** (`4_analysis.md`, later) | what is computed from the coding: roles, descriptors, clusters, typical plots, agent types | the analysis |
-| **5. Prototypes** (`5_prototypes.md`) | the prototypical stories (Prometheus, golem, Brave New World...) defined as patterns over the coding | the analysis |
+| **5. Prototypes** (`5_prototypes.md`) | the prototypical stories (Prometheus, golem, Brave New World...): references for the analysis, defined as patterns over the coding | the analysis; never read by the fact and judgement coders |
+| **6. Elemental tensions** (`6_tensions.md`) | the tensions stories are composed of (nature / nurture, maker / made, knowledge / safety...): references for the analysis, and what the coding must record to find them | the analysis, the codebook; never read by the fact and judgement coders |
 
 Nothing changes in the project data until a pilot has been run.
 
@@ -51,6 +52,19 @@ Nothing changes in the project data until a pilot has been run.
 6. **Sentinels.** Every slot can take `none` (coded, nothing there), `not_stated` (the dossier does
    not say) or `not_applicable` (cannot apply; set by rule where the documents say so). No slot is
    left empty.
+7. **No framework is neutral, but bias can be limited** (curator, 2026-12-10). Every coding is a
+   view of what matters; the action template is already a view of responsibility. The coding is
+   built in three layers of rising inference, kept apart:
+   - **facts**, low-inference: what happens;
+   - **value judgements**, medium-inference: what the work endorses;
+   - **elemental tensions and prototypes**, high-inference: results of the analysis (`4_analysis.md` §3).
+
+   The tensions and prototypes may motivate a slot in the lower layers, but only under one rule:
+   **every slot must be answerable by a coder who has never heard of the tension.** `beneficiary`
+   ("whom is the act meant to benefit?") passes; "a sacrifice for the many" fails. The tensions bias
+   what we look at, not what we see. The coding must also be able to record the opposite of each
+   tension (no conflict, the other answer) and stories the tensions do not foresee. The fact and
+   judgement coders do not read `5_prototypes.md` or `6_tensions.md`.
 
 ## Evidence
 
@@ -103,6 +117,11 @@ Nothing changes in the project data until a pilot has been run.
 |---|---|---|
 | **Fact coding** | participants and relations; segmentation into actions; slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
 | **Value judgement coding** | the judgement on each element and the meaning of each participant's fate, inferred from the fact coding and the dossier | Claude and the local model independently |
+| **Tension reading** (after both, separate coders) | the tensions each work stages, read directly from the dossier with the tension list, free text allowed; compared with the tensions computed from the two codings (`4_analysis.md` §3) | coders who did not code that work |
+
+**The open question.** Before any coding, on first reading the dossier, each coder writes in one
+sentence the conflict at the heart of the story (`central_conflict`, `3_judgements.md` §3.5),
+without any list of tensions. It is how tensions nobody foresaw can appear.
 
 Agreement between coders: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
 merged up a level before the full run.

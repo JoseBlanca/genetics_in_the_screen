@@ -2,7 +2,9 @@
 
 The stories that genetics fiction keeps retelling, most of them much older than genetics. They
 are interesting in themselves (curator), and for the project they are what the scientist types are
-for characters: **results of the analysis, never coded labels**. Each prototype is defined here as
+for characters: **results of the analysis, never coded labels**. The list is a set of
+**references** (curator): the analysis should find these prototypes or others. Prototypes are
+combinations of elemental tensions (`6_tensions.md`). Each prototype is defined here as
 a pattern over the fact and value judgement codings (`2_facts.md`, `3_judgements.md`), so that
 whether a work tells it can be computed, and how often each is told, per decade and in which
 combinations, becomes a finding.
@@ -66,12 +68,12 @@ and differ by its answer:
 | Prototype | The story | Core pattern | Examples |
 |---|---|---|---|
 | **The curse of the blood** (House of Atreus) | an inherited taint comes out, whatever is done | `transmit` or `create` (assisted, selected) of a `mind` or `disease` trait, `expression: as_predicted`; an idea claim `mind` or `group`, asserts, `borne_out: yes`; efforts against it (`by_heredity`, purpose `reform`, `heal` or `protect`) fail | *The Bad Seed*, *Heredity* (1912), *Alraune* |
-| **The prince and the pauper** | a swap or a separation tests nature against nurture | `substitute`, a swapped `raise`, or two who `shares_genome_with` raised apart; the idea is `built_to_test`; `borne_out` (often `mixed`) tells which side wins | *Trading Places*, *Twins* |
+| **The prince and the pauper** | a swap or a separation tests nature against nurture | `substitute`, a swapped `raise`, or two who `shares_genome_with` raised apart; the idea is one the work is built to test (`built_to_test: yes`, `2_facts.md` §1.2); `decided_by` says what decides instead; `borne_out` (often `mixed`) tells which side wins | *Trading Places*, *Twins* |
 | **Defying destiny** | the hero overcomes the genetic prediction | a genetic test or classification of the protagonist (`discover`, `rule`, `reject` by heredity) predicts or ranks him; he succeeds against it (`conceal`, `substitute`); the idea asserts, `borne_out: no`, `expression: contrary` | *GATTACA* |
 
 | Prototype | The story | Core pattern | Examples |
 |---|---|---|---|
-| **The foundling** | a hidden origin is discovered | a genetic relation of a central participant `secret` at the start, or its `knows_origin: no`; `discover` and `reveal` of it, `revealed_late` or the cause of later acts; `bonds` and `mind` outcomes; `accept` or `reject` follows | *Switched at Birth*, *Starbuck* |
+| **The foundling** | a hidden origin is discovered | a genetic relation of a central participant `secret_to_one` or `secret_to_both` at the start, or its `knows_origin: no`; `discover` and `reveal` of it, `revealed_late` or the cause of later acts; `bonds` and `mind` outcomes; `accept` or `reject` follows | *Switched at Birth*, *Starbuck* |
 | **Oedipus** (kin incest) | an unknowing union between genetic kin | `accept`, `partner_of` or a sexual `use` between two participants with a genetic relation (`genetic_parent_of`, `genetic_sibling_of`, `continues` a parent), usually secret at the start | *Code 46*, *Womb*, *Splice* |
 | **The sins of the father** | the child pays for the parent's genetic act | a parent's `modify` (often on himself) with `heritable: yes` → `transmit` to a child → the child's story (its body, its persecution, its acts) | *Hulk*, *The Fly II* |
 

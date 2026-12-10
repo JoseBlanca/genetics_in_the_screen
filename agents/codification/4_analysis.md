@@ -121,3 +121,54 @@ obtained and given, and the value judgements and `fate_earned` values. Clustered
 
 ---
 
+
+## 3. Elemental tensions and prototypes (curator, 2026-12-10)
+
+Elemental tensions (`6_tensions.md`) and prototypes (`5_prototypes.md`) are results of the analysis, never coded
+labels. They are the third layer of the coding, the one of highest inference (`1_foundations.md`
+principle 7), and are found by two tracks that are compared.
+
+### 3.1 Computed from the coding
+Each tension is a set of explicit rules over the facts and judgements: indicators of each pole, the
+mode (dilemma, opposition, implicit) and the answer (a pole, compromise, open, tragic) from the
+pole-tagged judgements. The rules are written down, so anyone can inspect them, and they can fail:
+a work where the rules find no tension is a result, not an error. Prototypes are matched as
+combinations of tensions and plot patterns.
+
+The pole tags and the mode are computed here, never coded (`6_tensions.md`). The rules read motives by
+leaf, never by the branches of the motive tree: `curiosity` sits under "self" and `belief` under "a
+cause" for coding's sake, and a rule reading branches would score pure research as selfishness and
+an ideologue as devoted to others.
+
+Alongside, the **discovery** track: a works × features matrix decomposed (non-negative matrix
+factorisation or latent classes), its components named by the curator (`6_tensions.md`, "How tensions can
+be found"). Components that match no listed tension are candidates for new ones.
+
+### 3.2 Read directly
+A separate pass, by coders who did not code that work: they read the dossier with the tension list
+and record, for each tension staged, the tension (or a new one in free text), its mode, the bearer of
+each pole and the work's answer. This is interpretation, done in the open and kept apart from the
+facts.
+
+### 3.3 Comparing
+- **Computed against read:** agreement per tension (precision and recall of the rules against the
+  reading). Where they disagree, either a rule is wrong or the reading is; both are inspected.
+- **Against `central_conflict`** (`3_judgements.md` §3.5): the sentences written before any list
+  are grouped and mapped to tensions. Sentences that fit no tension are candidates for new tensions (human
+  against nature and one against many came up this way, from the curator).
+- **Against a curator gold set:** a set of works the curator labels for tensions without seeing the
+  computation.
+
+### 3.4 Checks against bias
+The coding is judged by four tests (curator, 2026-12-10):
+1. **Inference level.** Facts should be answerable by watching; agreement between coders measures
+   how much interpretation enters each slot.
+2. **It can say no.** No slot presupposes a tension or an answer; a tension is never coded directly in
+   the facts or the judgements.
+3. **It can express the opposite.** For each tension, the coding can record its absence and its other
+   answer (science plainly good; a maker who simply cares), and stories no tension foresees.
+4. **It supports several readings.** The same facts allow different moral readings (a sacrifice
+   read as a Kantian violation or a utilitarian good); the coding does not choose between them.
+
+**Blindness.** The fact and judgement coders never read `5_prototypes.md`, `6_tensions.md` or the
+notes and reviews about them; the tension readers do not code facts for the works they read.

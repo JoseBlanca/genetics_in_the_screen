@@ -63,6 +63,7 @@ slot.
       "claim": "natural_order",
       "polarity": "asserts",
       "borne_out": "yes",
+      "decided_by": ["not_applicable"],
       "built_to_test": "no"
     }
   ],
@@ -144,7 +145,13 @@ slot.
 Notes:
 - The five portrayal traits, `life_outside_work` and `attitude_to_own_work` apply only as the documents say (otherwise
   `not_applicable`). Abstract participants carry only `id`, `name`, `abstract` (`knowledge` ·
-  `idea` · `practice`), and for ideas `claim`, `polarity`, `borne_out`, `built_to_test`.
+  `idea` · `practice`), and for ideas `claim`, `polarity`, `borne_out`, `decided_by`, `built_to_test`.
+- An outcome that happens later than its act adds `"after": <order>`.
+- `beneficiary` is coded on every action with an intentional agent (`2_facts.md` §2.10).
+- When the story contrasts societies, `regime` and `access` are lists of
+  `{"society": "<participant id>", "value": "..."}`; `practice_at_end` likewise takes
+  `{"of": "<participant id>", "value": "..."}` entries when a practice and a released product or
+  pathogen both matter.
 - Membership (`member_of`, `works_under`) goes in `relations`.
 - `changes` lists trait changes; empty when none.
 - `doubts` records every place where the rules did not decide the value. It is as important as the
@@ -156,6 +163,7 @@ Notes:
 {
   "imdb_id": "tt0107290",
   "coder": "A1",
+  "central_conflict": "one sentence, written on first reading the dossier, before the fact coding (3_judgements.md §3.5)",
   "judgements": [
     {"element": "action", "ref": 1, "judgement": "condemned", "cues": "facts and cues that support it", "evidence": ["action 6", "dossier sentence"]},
     {"element": "participant", "ref": "ID", "judgement": "endorsed", "cues": "...", "evidence": ["..."]}
