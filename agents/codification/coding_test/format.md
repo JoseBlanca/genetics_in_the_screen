@@ -35,6 +35,7 @@ slot.
       "origin": "natural",
       "genetic_status": ["none"],
       "variant_origin": "not_applicable",
+      "knows_origin": "not_applicable",
       "mind": "person",
       "life_stage": "adult",
       "sex": "male",
@@ -69,6 +70,7 @@ slot.
     {
       "order": 1,
       "caused_by": [],
+      "backstory": "no",
       "agents": ["WU"],
       "agency": "intentional",
       "act": "create",
@@ -77,6 +79,7 @@ slot.
       "trait": ["whole_genome", "sex", "fertility"],
       "by_heredity": "no",
       "by_omission": "no",
+      "defies": ["warning"],
       "heritable": "no",
       "expression": "contrary",
       "patients": [

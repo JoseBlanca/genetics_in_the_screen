@@ -1,0 +1,165 @@
+{
+ "imdb_id": "tt0948470",
+ "coder": "Q",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "the self-experiment turns a sympathetic scientist into a rampaging monster",
+   "evidence": [
+    "action 8",
+    "action 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "deceptive trial on veterans by a ruthless executive",
+   "evidence": [
+    "action 7 consent deceived"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "condemned",
+   "cues": "forced mass mutation, stopped by the hero",
+   "evidence": [
+    "action 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "cues": "the hero's powers",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "the antidote saves the city",
+   "evidence": [
+    "action 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "endorsed",
+   "cues": "cures Connors and victims",
+   "evidence": [
+    "action 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "the warning against human trials is borne out",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "CC",
+   "judgement": "contested",
+   "cues": "sympathetic, refuses unsafe trials, then becomes the Lizard; protects Peter at the end",
+   "evidence": [
+    "action 4",
+    "action 10",
+    "action 15"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "RR",
+   "judgement": "condemned",
+   "cues": "",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "the plan is stopped and reversed",
+   "evidence": [
+    "action 12"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CC",
+   "action": 14,
+   "fate_earned": "yes",
+   "cues": "imprisoned after his rampage"
+  },
+  {
+   "participant": "GE",
+   "action": 13,
+   "fate_earned": "no",
+   "cues": "killed protecting the city"
+  },
+  {
+   "participant": "RR",
+   "action": 9,
+   "fate_earned": "unmarked",
+   "cues": "saved"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "CC",
+   "ethics": "conflicted",
+   "cues": "refuses unsafe trials, then experiments on himself",
+   "changes": [
+    {
+     "value": "indifferent",
+     "after": 9,
+     "because_of": [
+      10,
+      "development"
+     ]
+    },
+    {
+     "value": "conflicted",
+     "after": 14,
+     "because_of": [
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "participant": "RR",
+   "ethics": "indifferent",
+   "cues": "deceptive human trial",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "working": "tier 1: actions 2 (+1), 11 (+1), 12 (+1) endorsed; 6, 7, 10 (+1 x condemned) = -3; sum 0 -> tier 2: ID (+1 x condemned) = -1 -> negative"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "derived",
+   "chosen": "negative",
+   "alternative": "mixed",
+   "why": "tier 1 is balanced; the reversal by antidote counts +1 because its act is modify; a balanced tier passes to the next instead of giving 'mixed'"
+  }
+ ]
+}

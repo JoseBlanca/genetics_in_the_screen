@@ -41,6 +41,13 @@ problem (show the case); otherwise work within them.
 - `by_omission` for harm caused by failing to act; `by_heredity` for acts done because of what the
   patient inherits or to test, reproduce or counter it.
 - `order` and `caused_by` place actions in the story; "core" actions are computed, not coded.
+- `backstory` marks actions before the first scene; `defies` (warning, ban, refusal) records what a
+  genetic act was done against; S8: 8 actions per episode, ends of stories never dropped.
+- A maker's refusal of its product's request is `reject`, its attempt to destroy it `damage`, even
+  when it fails. The patient of a released pathogen or organism is the exposed population.
+- `knows_origin` records whether a being knows what it is; `continues` relates a copy to the dead or
+  copied person it stands for; every copy is a participant of its own.
+- A tested question of heredity is one idea in its asserting form; characters argue for or against it.
 - Radiation counts as genetic only when the story frames it genetically.
 - Purpose `mastery` (power over nature, life or death) is distinct from `control` (over people).
 - Motive `orders` (obeying a superior or employer) is distinct from `obligation` (professional duty).
@@ -51,7 +58,8 @@ problem (show the case); otherwise work within them.
 ## Value judgements
 - One scale: endorsed, condemned, contested, unmarked. `fate_earned`: yes, no, unmarked.
 - Portrayal is derived through a direction toward genetics, in two values: `science_valence` and
-  `heredity_stance`; a hereditarian stance makes `overall_portrayal` negative.
+  `heredity_stance`; a hereditarian stance makes `overall_portrayal` negative. Acts that resist or
+  evade genetic intervention or a genetic regime have direction −1.
 
 - Context (§5 of `2_facts.md`) was accepted by the curator on 2026-12-09.
 

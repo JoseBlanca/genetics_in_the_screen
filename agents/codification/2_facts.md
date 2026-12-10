@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 6, 2026-12-10)
+# Coding genetics stories, 2: facts (draft 7, 2026-12-10)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -54,6 +54,7 @@ outcome of the action that ends its story (§3, S9).
 | `origin` | how it came to exist: `natural` · `assisted` · `selected` · `cloned` · `engineered` · `not_stated` · `not_applicable`. Always coded, also when its making is a coded action; a member of a created population takes the population's origin |
 | `genetic_status` (several allowed) | what the story makes genetically distinctive about it. **copy** (shares its genome with another being): `clone` (made as a copy) · `identical_twin` (a natural copy). **variant** (carries a genetic difference the story cares about): `disease_variant` (hereditary disease, carrier status, a predicted risk) · `trait_variant` (a non-disease trait: a power, a talent, a temperament, designed traits). `lineage` (belongs to a line or group the story treats as heritably distinct: a royal bloodline, a cursed family, a "race" in hereditarian films) · `none` · `not_applicable` |
 | `variant_origin` (variants only) | `inherited` (received from its parents) · `new_mutation` (a new natural mutation, not inherited: the X-Men) · `induced` (produced by an intervention: a serum, gene therapy, engineering) · `not_stated` · `not_applicable` |
+| `knows_origin` (beings whose origin or genetic status the story makes an issue: clones, products, switched or donor-conceived children, carriers) | `yes` · `no` · `not_applicable`: does the participant know what it is or where it comes from? Changeable: the change from `no` to `yes` is the turn of many stories (*The Island*, *Moon*, *Starbuck*'s children) |
 | `mind` | `person` · `sentient` (feels, does not reason) · `non_sentient` · `contested` (the story leaves it open) · `not_applicable` |
 | `life_stage` | `unborn` · `child` · `adolescent` · `adult` · `mixed` · `not_applicable` (as the story presents it, not by body or calendar age: the two-week-old Jem'Hadar is an adolescent) |
 | `sex` | `female` · `male` · `intersex` · `mixed` · `not_stated` · `not_applicable` (biological) |
@@ -94,6 +95,14 @@ They fill action slots like any participant (Frankenstein `discover` → the sec
 work also lists the **ideas it is built to test**, even when no action names them: in *Trading
 Places* no one argues "breeding decides", but the swap is built to test it.
 
+A question of heredity that the story tests is coded **once**, as one idea in its asserting form,
+"heredity decides X" (breeding makes the man; evil is inherited; animal nature will out), whatever
+the characters believe; the characters' positions for or against it are `argue` actions with their
+`stance`, and the story's answer is `borne_out`. An experimenter who sets out to prove that heredity
+does *not* matter (*Alraune*) is arguing against the idea, not holding a separate one. An idea that
+a made being's inherited nature will resurface (animal nature, violence in its genes) claims `mind`;
+`natural_order` is kept for claims about meddling with heredity itself.
+
 Ideas are named in a few words, as the story puts them, and classified so that they can be compared
 across works (curator: by what they claim, from the work's own point of view, not by whether they
 are good science; a film is not a research paper):
@@ -122,10 +131,10 @@ Every action is coded following this template:
 
 ```
 action
-  order · caused_by                     when; the earlier action it responds to
+  order · caused_by · backstory         when; the earlier action it responds to; before the story
   agent(s) · agency                     who is responsible, and whether they will it
   act · stance · technique · trait      what is done
-  by_heredity · by_omission · heritable · expression
+  by_heredity · by_omission · defies · heritable · expression
   patient(s), each with role · consent · outcomes (domain, valence, foresight)
   purpose · motive · success            what for, why, and whether it worked
   instigator · beneficiary              who ordered it; whom it is meant to benefit
@@ -143,7 +152,10 @@ and `care` (an amputation that saves a life is `care`).
 `order`: the action's place in the story-world chronology (1, 2, 3...). When the dossier gives no
 chronology for two actions, they may share an order number. `caused_by`: the `order` of the earlier
 action this one is a consequence of or a response to (the rescue of the clones responds to their
-confinement), or `none`.
+confinement), or `none`. `backstory`: `yes` when the action happens before the first scene of the
+story as told (the war that made the world, the experiment that made the hero), whether it is shown
+in flashback or only told; else `no`. World-level stories (the world was already like this) depend
+on it.
 
 ### 2.2 agent and agency
 
@@ -249,9 +261,17 @@ if mutual, `use` if imposed, with consent coded either way. **Loss of control:**
 sample or project is taken from its maker or holder (seized, stolen, shut down by others), the
 previous holder is also an `affected` patient of that `use`, `confine` or `halt`, with an outcome
 in the domain lost (`wealth` for a product, project or property; `standing` for a position or
-reputation). This records the scientist who loses control of their creation.
+reputation). This records the scientist who loses control of their creation. **The maker against its product:**
+after the making, a maker's (or its institution's) refusal of a product's request about its life,
+body, standing or bonds is `reject` (the request itself is an `argue`), and an attempt to destroy,
+mutilate or disable the product is `damage` (or `prevent` if it stops its reproduction), coded
+even when it fails (success `failed` or `stopped`). These acts are the turn of many creation
+stories (Tyrell refusing Roy more life; Fitch gassing Sil), and they must not be left out as mere
+plot. **Pathogens and released organisms:** the patient of a `free` of a pathogen, a carrier or an
+organism is the exposed population (as for consent, §2.7), with its outcomes on that act, also when
+the pathogen only sickens or kills.
 
-### 2.4 genetic, by_heredity, by_omission, heritable, expression
+### 2.4 genetic, by_heredity, by_omission, defies, heritable, expression
 
 An action is **genetic** (computed) if its act is `create`, `transmit`, `prevent` or `modify`; or
 `discover`, `reveal` or `conceal` of a genetic fact (its `trait` is not `none`); or any act with
@@ -273,6 +293,14 @@ skimps on containment, the guard who leaves the door open, the scientist who ski
 the doctor who withholds treatment). The act is named by its effect, and foresight still applies
 (`foreseen` when the agent had been warned). Use it only when the dossier makes the failure the
 cause of the outcome; when no one is to blame, the agent is `none`.
+
+`defies` (several allowed), on genetic actions: what the act was done against, as stated anywhere
+in the dossier, backstory included: `warning` (the agent was warned of the danger beforehand) ·
+`ban` (a law, a court order, the rules of the agent's institution, an employer's prohibition) ·
+`refusal` (the patient's, or the agent's own earlier refusal, as when a scientist does what he had
+refused to do) · `none` · `not_stated`. A slot, so that the transgression survives the action cap
+(S8) even when the warning or ban is not coded as an action of its own. This is the fact behind
+the "forbidden" of Prometheus stories.
 
 `heritable` (`create`, `modify`): `yes` · `no` · `not_stated`: is the change passed on to the
 being's offspring? The line between germline and somatic intervention, the main ethical line in real
@@ -451,9 +479,9 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 | S3 | **One tuple per action.** A new action starts when the agent, the act or the purpose changes. The same act on several patients at once is one action. Repeated identical acts are one action whose patient is the group or population. Two agents on opposite sides are two actions. |
 | S4 | **Preparation merges** into the act it prepares. |
 | S5 | **Consequences are outcomes** of the act that caused them, unless a participant acts anew or a non-volitional process reaches new patients. |
-| S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the organisation (or the person who orders) is the `instigator`. A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. |
+| S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the organisation (or the person who orders) is the `instigator`. A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
 | S7 | **Speech** is an action when it moves a fact about the genetic thread (`reveal`, `conceal`) or urges a course of action or voices an idea about it (`argue`). Narration and title cards that state a view are `argue` with agent `the_work`. |
-| S8 | **Length.** Up to 15 actions per film, 6 per episode, 15 for a serial. If more qualify, keep (a) and (b) first, then (d), then (c). |
+| S8 | **Length.** Up to 15 actions per film, 8 per episode, 15 for a serial. If more qualify, keep first (a), (b), (d) and the `discover` or `reveal` of a central being's origin; then (c). Ends of stories (S9) are never dropped. |
 | S9 | **Ends of stories.** For each participant central to the genetic thread, code the action that ends its story (death, transformation, confinement, escape, a reward) if the dossier states it. This is how fates are recorded. |
 | S10 | **Natural inheritance.** The agents of `transmit` are the parent or parents the story names as the source of the variant (a parent the story does not name is `not_stated`); the child is the `product`. Agency is `nonvolitional`, or `intentional` when the dossier says the parents knew of the risk (then foresight applies). |
 | S11 | **Works where genetics is only mentioned** (scope `mention`): code only the genetic actions, the actions done because of a genetic status, and the ends of beings with a genetic status (coding note `minor`). |
@@ -469,7 +497,7 @@ Every relation is coded following this template:
 
 | Slot | Values |
 |---|---|
-| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, a captive scientist working for captors; coded for scientists, clinicians and their assistants) |
+| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is presented as the same person as B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, a captive scientist working for captors; coded for scientists, clinicians and their assistants) |
 | `known_at_start` | `known` (both know it) · `secret_to_one` · `secret_to_both` · `not_stated` · `not_applicable` (the relation begins during the story) |
 | `revealed_late` | as for actions |
 | `changes` | relations can start, end or change during the story (a scientist defects to a rival company, a lover leaves, a parent bond is formed). Each change records `status` (`begins` · `ends`), `after` and `because_of`, as for traits (§1). A relation that begins during the story starts with `known_at_start: not_applicable` |

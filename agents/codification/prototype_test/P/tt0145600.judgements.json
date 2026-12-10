@@ -1,0 +1,127 @@
+{
+ "imdb_id": "tt0145600",
+ "coder": "P",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "the engineered class society is the one the protagonists flee for genuine emotions",
+   "evidence": [
+    "actions 2, 8, 9",
+    "He has seen and learned to appreciate genuine emotions and human experiences thanks to knowing John"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "the natural conception leads to the happy ending",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "banishment for a natural birth",
+   "evidence": [
+    "actions 6, 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "cues": "John's challenge changes the protagonists",
+   "evidence": [
+    "actions 2, 8"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "the protagonists find the engineered society lacking and leave it",
+   "evidence": [
+    "actions 8, 9"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "WS",
+   "judgement": "condemned",
+   "cues": "",
+   "evidence": [
+    "actions 1, 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BM",
+   "judgement": "endorsed",
+   "cues": "protagonist who chooses love",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "LC",
+   "judgement": "endorsed",
+   "cues": "",
+   "evidence": [
+    "actions 4, 9"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "BM",
+   "action": 9,
+   "fate_earned": "yes",
+   "cues": "reward for choosing love"
+  },
+  {
+   "participant": "LC",
+   "action": 9,
+   "fate_earned": "yes",
+   "cues": "reward"
+  },
+  {
+   "participant": "JC",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "unexplained death"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [
+  {
+   "participant": "BM",
+   "value": "endorsed",
+   "after": 8,
+   "because_of": [
+    2,
+    8,
+    "development"
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "tier 1: 1 create (+1) condemned -1; 4 transmit (+1) endorsed +1; 6 rule (banning natural birth: by the list a 'rule that bans' is -1, but it bans natural reproduction, not genetic intervention) condemned. Taking 6 as -1 direction: +1; sum +1 positive. Taking 6 as a genetic practice (+1): -1; sum -1 negative. I take the latter (the rule enforces the engineered order). heredity_stance anti_determinist (ID group/asserts condemned)."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "direction of action 6",
+   "chosen": "+1 (enforces genetic order)",
+   "alternative": "-1 (a ban)",
+   "why": "the direction list does not say what to do with a ban on natural reproduction"
+  }
+ ]
+}

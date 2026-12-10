@@ -1,0 +1,101 @@
+{
+ "imdb_id": "tt0091064",
+ "coder": "P",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "the self-experiment done in jealousy, alone, and its catastrophic unforeseen harms on himself and those he loves",
+   "evidence": [
+    "actions 1, 7, 9, 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "condemned",
+   "cues": "forced fusion of Ronnie and the child; stopped by the rescue",
+   "evidence": [
+    "actions 9, 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "a mercy killing at his request, done tearfully",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "SB",
+   "judgement": "contested",
+   "cues": "protagonist whose ambition destroys him; tragic",
+   "evidence": [
+    "actions 1, 3, 9, 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "VQ",
+   "judgement": "endorsed",
+   "cues": "protagonist, suffers his acts",
+   "evidence": [
+    "actions 7, 9"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "SB",
+   "action": 11,
+   "fate_earned": "yes",
+   "cues": "his own experiment and his escalating acts bring his end, which he asks for"
+  },
+  {
+   "participant": "VQ",
+   "action": 10,
+   "fate_earned": "no",
+   "cues": "survives in despair; suffers for his acts"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "SB",
+   "ethics": "indifferent",
+   "cues": "tries to force others to undergo the process; abducts Ronnie; plans to fuse her",
+   "changes": [
+    {
+     "value": "indifferent",
+     "after": 1,
+     "because_of": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "SB",
+   "value": "condemned",
+   "after": 7,
+   "because_of": [
+    2,
+    7
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "working": "tier 1 genetic actions: 1 modify (+1) condemned = -1; 9 modify (+1) condemned = -1; 6 prevent (-1) unmarked = 0. Sum -2: negative."
+ },
+ "proposals": [],
+ "doubts": []
+}

@@ -1,0 +1,157 @@
+{
+ "imdb_id": "tt0096320",
+ "coder": "Q",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "contested",
+   "cues": "a comic experiment gone awry; it gives two brothers who find each other",
+   "evidence": [
+    "action 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "the lie separates a mother from her sons",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "the abandoned twin's hard life",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "the scientist's 'genetic failure' is rebuked and refuted",
+   "evidence": [
+    "action 8",
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "the 'failure' chooses to save his brother",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "judgement": "endorsed",
+   "cues": "the reunion",
+   "evidence": [
+    "action 13"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "refuted: Vincent's choice redeems him; Julius defends him",
+   "evidence": [
+    "action 8",
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "TV",
+   "judgement": "condemned",
+   "cues": "",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "VI",
+   "judgement": "endorsed",
+   "cues": "",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "JU",
+   "judgement": "endorsed",
+   "cues": "",
+   "evidence": [
+    "action 6"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "VI",
+   "action": 13,
+   "fate_earned": "yes",
+   "cues": "reunited and married after choosing his brother"
+  },
+  {
+   "participant": "JU",
+   "action": 13,
+   "fate_earned": "yes",
+   "cues": ""
+  },
+  {
+   "participant": "MA",
+   "action": 13,
+   "fate_earned": "no",
+   "cues": "reunited by chance news"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "TV",
+   "ethics": "indifferent",
+   "cues": "calls a person a genetic failure",
+   "changes": []
+  },
+  {
+   "participant": "WE",
+   "ethics": "unmarked",
+   "cues": "",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "tier 1: 1 create contested 0; 2 conceal -1; 4 reject by_heredity -1; 7 reveal -1; 6, 11, 13 accept by_heredity +3; 5 reveal unmarked; 12 discover unmarked -> +0? sum = 0 ... recount: -3 +3 = 0 -> tier 2: ID (claim mind) condemned, direction 0 for ideas -> tier 3 makers: TV condemned (+1 x -1) = -1 -> negative by rule"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "science_valence",
+   "chosen": "negative (by rule)",
+   "alternative": "neutral",
+   "why": "the rule makes accept by_heredity (+1) and the condemned genetic acts cancel, then a condemned scientist decides; the film is a comedy whose genetic premise is neither praised nor condemned: 'neutral' would be my reading"
+  }
+ ]
+}

@@ -8,6 +8,7 @@ The coding is described in four documents:
 | **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | fact coding |
 | **3. Value Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | value judgement coding |
 | **4. Analysis** (`4_analysis.md`, later) | what is computed from the coding: roles, descriptors, clusters, typical plots, agent types | the analysis |
+| **5. Prototypes** (`5_prototypes.md`) | the prototypical stories (Prometheus, golem, Brave New World...) defined as patterns over the coding | the analysis |
 
 Nothing changes in the project data until a pilot has been run.
 

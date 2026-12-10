@@ -1,0 +1,112 @@
+{
+ "imdb_id": "tt0086465",
+ "coder": "P",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "a cruel experiment for a $1 bet; the antagonists are ruined by its subjects",
+   "evidence": [
+    "actions 3, 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "the protagonists' revenge, rewarded",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "RD",
+   "judgement": "condemned",
+   "cues": "antagonist",
+   "evidence": [
+    "actions 3, 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "MD",
+   "judgement": "condemned",
+   "cues": "antagonist; argues breeding decides",
+   "evidence": [
+    "actions 1, 3, 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "borne out no: Valentine thrives, Winthorpe falls; both thrive together",
+   "evidence": [
+    "actions 3, 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "LW",
+   "judgement": "endorsed",
+   "cues": "protagonist",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BV",
+   "judgement": "endorsed",
+   "cues": "protagonist",
+   "evidence": [
+    "actions 5, 7"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "RD",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "ruined by the men they experimented on"
+  },
+  {
+   "participant": "MD",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "idem"
+  },
+  {
+   "participant": "LW",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "reward"
+  },
+  {
+   "participant": "BV",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "reward"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "tier 1: action 3 (use, by_heredity: genetic, direction +1) condemned = -1; argue 1 (stance for, +1) unmarked; argue 2 (against, -1) unmarked. Negative by the rule. heredity_stance anti_determinist (ID mind/asserts condemned). overall follows science_valence: negative. The rule counts a social wager about breeding as 'genetic science' condemned."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "derived science_valence",
+   "chosen": "negative (rule)",
+   "alternative": "neutral",
+   "why": "no genetic science in the work; the by_heredity experiment enters tier 1 as if it were genetics"
+  }
+ ]
+}

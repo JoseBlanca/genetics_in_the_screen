@@ -1,0 +1,110 @@
+{
+ "imdb_id": "tt1216520",
+ "coder": "Q",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "the clone of a lover raised as a son ends in rape and rupture; isolation and prejudice follow",
+   "evidence": [
+    "action 7",
+    "action 11",
+    "action 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "prejudice against copies forces isolation",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "the secret drives the clone's rage",
+   "evidence": [
+    "action 11 'demanding to know who he is'"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "RE",
+   "judgement": "contested",
+   "cues": "grieving lover, but her choice produces the incestuous catastrophe",
+   "evidence": [
+    "action 5",
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "TC",
+   "judgement": "contested",
+   "cues": "isolated and lied to; rapes his mother",
+   "evidence": [
+    "action 7",
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "borne out: he grows into the original",
+   "evidence": [
+    "action 5 expression"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "condemned",
+   "cues": "shown as prejudice that isolates a child",
+   "evidence": [
+    "action 7"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "TO",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "accidental death"
+  },
+  {
+   "participant": "RE",
+   "action": 12,
+   "fate_earned": "yes",
+   "cues": "raped and abandoned by the clone she made of her lover: the consequence of her choice"
+  },
+  {
+   "participant": "TC",
+   "action": 12,
+   "fate_earned": "unmarked",
+   "cues": "leaves to find himself"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "tier 1: action 5 (+1 x condemned) = -1 -> negative; ideas: ID1 claim identity (not counted), ID2 claim group asserts condemned -> anti_determinist by the rule, though ID1 (endorsed) says the clone becomes the original"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "heredity_stance",
+   "chosen": "anti_determinist",
+   "alternative": "hereditarian",
+   "why": "ID1 is coded claim identity, which does not enter the stance; if coded mind (he becomes the original in character) it is hereditarian; ID2 (prejudice) is condemned, which gives anti_determinist: the two pull apart"
+  }
+ ]
+}

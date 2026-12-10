@@ -67,7 +67,7 @@ captivity, an escape, a reward), is what befalls it earned: does the story link 
 | `fate_earned` | Meaning |
 |---|---|
 | `yes` | it follows from the participant's own acts or nature: a natural consequence, a punishment, a reward |
-| `no` | it does not: injustice, misfortune, sacrifice, luck |
+| `no` | it does not: injustice, misfortune, sacrifice, luck. A sacrifice that atones for the participant's own earlier acts (the scientist who dies repairing what she made) is `yes`: it is linked to its own acts |
 | `unmarked` | no clear link can be inferred |
 
 Combined with the outcome's valence this gives the four classic fates: earned harm (punishment,
@@ -98,16 +98,22 @@ genetic science, its practitioners and hereditarian ideas.
 It is **derived** from the judgements with a rule fixed before the pilot. A judgement says whether
 the work favours an element, not whether that favours genetics, so each judged element first gets
 a **direction toward genetics** (computed):
-- `+1`: genetic actions and their makers, sponsors and practices, and knowledge gained by them;
-- `−1`: actions that stop, destroy, ban or argue against them (`halt`, `prevent` of a product, a
-  `damage` to a product to end the threat, `argue` with stance against, a `rule` that bans);
+- `+1`: actions that **advance** genetic intervention, selection or a genetic regime (creating,
+  modifying, testing, selecting, classifying by heredity), their makers, sponsors and practices, and
+  knowledge gained by them;
+- `−1`: actions that **stop, resist or evade** them: `halt`, `prevent` of a product, a `damage` to a
+  product to end the threat, `argue` with stance against, a `rule` that bans a genetic technology
+  (not a rule that imposes a genetic order), and genetic acts done to defeat a genetic
+  classification or regime (passing as valid, declining a test, hiding a result, reversing an
+  alteration, exposing a secret programme). *GATTACA*: Vincent's endorsed deceptions count against
+  the genetic order, not for it;
 - `0`: products and victims as such (sympathy for a clone is not a view of cloning; it is reported
   apart as "sympathy for the product").
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `contested` and `unmarked` 0).
 Then by tiers: genetic actions first, then abstract participants (practices, knowledge, ideas), then
-makers and sponsors. The highest tier with a non-zero sum decides: positive or negative; split
-within that tier → mixed; nothing → neutral.
+makers and sponsors. The highest tier with a non-zero contribution decides: a positive sum → positive, a negative sum
+→ negative; contributions of both signs in that tier (whatever their sum) → mixed; nothing → neutral.
 
 **Two derived values** (curator, 2026-12-09), because the rubric's portrayal mixes two things:
 1. **`science_valence`**: the work's view of genetics as science and technology, from the judgements

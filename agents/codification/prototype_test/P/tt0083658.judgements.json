@@ -1,0 +1,149 @@
+{
+ "imdb_id": "tt0083658",
+ "coder": "P",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "made as slave labour with a four-year lifespan that the replicants suffer; the design 'lack empathy' is refuted; the maker is killed by his creation",
+   "evidence": [
+    "actions 2, 12, 13, 14"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "slave labour; the escape and Roy's plea follow from it",
+   "evidence": [
+    "actions 6, 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "contested",
+   "cues": "the ban and 'retirement' carried out by the protagonist, who then abandons it",
+   "evidence": [
+    "actions 9, 15"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "judgement": "endorsed",
+   "cues": "the replicant saves his hunter",
+   "evidence": [
+    "action 14"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ET",
+   "judgement": "condemned",
+   "cues": "creator of slaves, dismisses Roy's plea, killed by him",
+   "evidence": [
+    "actions 1, 12, 13"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "RB",
+   "judgement": "contested",
+   "cues": "kills his maker, then saves Deckard; dies of his designed lifespan",
+   "evidence": [
+    "actions 13, 14"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "RA",
+   "judgement": "endorsed",
+   "cues": "sympathetic product; loved by the protagonist",
+   "evidence": [
+    "actions 10, 15"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "borne out no: Roy and Rachael show empathy and love",
+   "evidence": [
+    "actions 11, 14, 15"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "ET",
+   "action": 13,
+   "fate_earned": "yes",
+   "cues": "killed by the being he made and refused"
+  },
+  {
+   "participant": "JS",
+   "action": 13,
+   "fate_earned": "no",
+   "cues": "compliant, sympathetic; killed"
+  },
+  {
+   "participant": "RB",
+   "action": 1,
+   "fate_earned": "no",
+   "cues": "dies of a designed lifespan; an injustice"
+  },
+  {
+   "participant": "ZP",
+   "action": 9,
+   "fate_earned": "no",
+   "cues": "hunted for what they are"
+  },
+  {
+   "participant": "LK",
+   "action": 11,
+   "fate_earned": "unmarked",
+   "cues": "killed while attacking Deckard"
+  },
+  {
+   "participant": "RA",
+   "action": 15,
+   "fate_earned": "no",
+   "cues": "escapes with Deckard; luck, uncertain future"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "ET",
+   "ethics": "indifferent",
+   "cues": "designs slaves with a four-year life, experiments on Rachael's mind",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "RB",
+   "value": "endorsed",
+   "after": 14,
+   "because_of": [
+    14
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "tier 1: action 1 create (+1) condemned = -1; action 4 create unmarked; action 3 rule against products (-1) contested = 0; action 9 (damage to products, -1) unmarked. Sum -1: negative. heredity_stance: ID (mind, asserts) condemned -> anti_determinist (though the idea is about design, not inheritance)."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "heredity_stance",
+   "chosen": "anti_determinist",
+   "alternative": "unmarked",
+   "why": "the idea concerns what design decides, not inheritance"
+  }
+ ]
+}
