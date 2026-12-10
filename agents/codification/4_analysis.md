@@ -23,7 +23,7 @@ signatures: `maker` > `sponsor` > `product` > `tester` > `source` > `carrier` > 
 | `product` | product of `create` or `transmit`, or patient of `modify` |
 | `tester` | agent of a genetic `discover` |
 | `source` | patient with role `source` |
-| `carrier` | agent of `transmit`, or `mark` disease_variant or trait_variant |
+| `carrier` | agent of `transmit`, or `genetic_status` disease_variant or trait_variant |
 | `investigator` | agent of a non-genetic `discover` or of `reveal`, not a maker |
 | `authority` | agent of `rule`, or of `confine` or `halt` with collectivity organisation |
 | `kin` | related (§3.3) to a maker, product, source or carrier |
@@ -100,14 +100,21 @@ reported as **beats**, with their frequency per decade.
 
 The unit is the participant. Features: traits (§3), genetic roles, acts performed and suffered,
 purposes, motives, instigator present or not, success, outcomes caused and received, consents
-obtained and given, and the value judgements and fate meanings. Clustered separately for:
+obtained and given, and the value judgements and `fate_earned` values. Clustered separately for:
 - **scientists and clinicians who are makers or testers**: the kinds of scientist. Haynes's and
   the new types are then tested as patterns: alchemist = ambition or curiosity + indifferent +
   work_only; idealist = compassion + heal + scrupulous; helpless (§6.2); company or military
-  scientist = an organisation instigator of that affiliation + duty; saving a loved one = love;
-  detective = tester or investigator, not a maker; unfeeling = sacrificed; stupid virtuoso =
-  register comic. The share of scientists each pattern covers, and the clusters none covers, are
-  results;
+  scientist = an organisation instigator of that affiliation + orders; saving a loved one = love;
+  detective = tester or investigator, not a maker; unfeeling = `warmth: cold`; stupid virtuoso =
+  `eccentric` + `unworldly`; repentant = `attitude_to_own_work: regretful`. The share of
+  scientists each pattern covers, and the clusters none covers, are results. (To rewrite, from the
+  scientist-types review, 2026-12-10: the population is every scientist and clinician plus every
+  intentional agent or instigator of a genetic act; types are built as cells of three computed
+  axes, function (maker, sponsor, tester, warner, explainer, opponent, subject) × setting
+  (independent, institutional, captive, real person) × disposition (motive, consent, foresight,
+  ethics, attitude to own work, portrayal traits, with `not_stated` as its own level), plus each
+  figure's arc and fate; clustering is the check. Participants with fewer than 2 actions are
+  reported by rule, not clustered.)
 - **products**: the kinds of creation;
 - **sponsors and authorities**: the kinds of institution;
 - **carriers and kin**: the figures of heredity dramas.

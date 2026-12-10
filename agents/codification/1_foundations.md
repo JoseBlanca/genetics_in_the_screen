@@ -56,11 +56,17 @@ Nothing changes in the project data until a pilot has been run.
 - The evidence is the work's **dossier** (`data/dossiers/<id>.md`), a source-cited summary.
 - Code only what the dossier states. The dossiers are synopses: no slot asks for staging, camera
   or the tone of a scene.
-- Sentences from critics and reviews ("a heartfelt celebration") are never evidence.
+- Sentences from critics and reviews ("a heartfelt celebration") are never evidence. The fact
+  coding quotes only the dossier's account of the plot and its characters (the synopsis, the people
+  and their methods, aims and fate, the genetic elements), never the sections on how the work
+  presents them, its framing and tone, or its reception, which mix in critics' views. The value
+  judgement coding may read those sections, but cites a plot sentence for each value.
+- For works based on real events, only sentences that describe the work count; a dossier sentence
+  about the real person (a biography, a blog) is not evidence about the film.
 - **Fact coding:** each action and each relation quotes the dossier sentence it is coded from. A
   slot whose value that sentence does not show (a motive or a consent taken from elsewhere in the
   dossier) quotes its own sentence.
-- **Value judgement coding:** each judgement and each fate meaning cites the coded facts it rests
+- **Value judgement coding:** each judgement and each `fate_earned` value cites the coded facts it rests
   on (action numbers and their slots, relations) and, when used, a dossier sentence.
 - The quotes let a reviewer check any value without rereading the dossier, and show which values
   rest on nothing.
@@ -94,7 +100,7 @@ Nothing changes in the project data until a pilot has been run.
 
 | Coding | Passes | Coders |
 |---|---|---|
-| **Fact coding** | participants and relations (shared list); segmentation into actions (shared list); slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
+| **Fact coding** | participants and relations; segmentation into actions; slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
 | **Value judgement coding** | the judgement on each element and the meaning of each participant's fate, inferred from the fact coding and the dossier | Claude and the local model independently |
 
 Agreement between coders: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
@@ -120,16 +126,17 @@ work
 │   │   └── traits               kind, collectivity, sex, expertise, affiliation...
 │   ├── actions (ordered)        template: agent → act → patient ...
 │   │   ├── who                  agent (+ agency) · patient (+ role, consent) · instigator · beneficiary
-│   │   ├── what                 act + technique, trait, by_genotype
+│   │   ├── what                 act + technique, trait, by_heredity, by_omission
 │   │   ├── why                  purpose · motive
 │   │   ├── result               success · outcomes (each: domain, valence, foresight)
-│   │   └── links                n · caused_by · salience · revealed_late
+│   │   ├── sequence             order · caused_by
+│   │   └── telling              revealed_late
 │   ├── relations                template: A is the <relation> of B, known or secret at the start
 │   ├── context                  time, setting, genre... (to be defined)
 │   └── coding notes             complete · thin · anthology
 ├── VALUE JUDGEMENTS (value judgement coding, document 3)
-│   ├── judgement                on each action, relation and participant
-│   ├── fate meaning             earned or unearned, per participant
+│   ├── judgement                on the actions, relations and participants that matter
+│   ├── fate_earned              whether what befalls a participant is earned (yes, no), per participant
 │   └── portrayal                derived from the judgements (to be tested)
 └── COMPUTED (document 4)        genetic roles, victims, shape, clusters, typical plots, agent types
 ```
@@ -143,33 +150,37 @@ work
 | **agency** | whether and how the agent wills the act: intentional, instinctive, nonvolitional, or none |
 | **agent** | the participant the story holds responsible for an act; `none` when nothing causes it (a spontaneous mutation) |
 | **beneficiary** | the participant the act is meant to benefit, whether or not it is a patient |
+| **by omission** | an action whose agent is responsible for the outcome by failing to do something it should have done (negligence), not by doing something |
 | **coder** | whoever applies these documents to a work: Claude or the local model |
 | **coding notes** | notes on the quality of the evidence for a work (complete, thin, anthology); not about the work itself |
 | **consent** | whether a patient agreed to the act, could not decide, or was deceived, forced or kept unaware |
 | **context** | properties of the whole work: time, setting, genre... (to be defined) |
 | **dossier** | the source-cited summary of a work; the coders' evidence |
+| **fate earned** | whether what befalls a participant is earned: `yes` when the story links it to the participant's own acts or nature (a natural consequence, punishment or reward), `no` when it does not (injustice, misfortune); inferred in the value judgement coding |
 | **fact coding** | the first coding of a work: what happens (participants, actions, relations, context), with no judgement (document 2) |
-| **fate meaning** | whether the story links what befalls a participant to its own acts or nature (`earned`: a natural consequence, punishment or reward) or not (`unearned`: injustice, misfortune); inferred in the value judgement coding |
 | **foresight** | for one outcome, whether the agent intended it, knew of the risk, or did not foresee it; it links what happened to the agent's purpose |
-| **genetic action** | an action whose act is create, transmit, prevent or modify, a genetic test, or any act done because of the patient's genotype |
+| **genetic action** | an action whose act is create, transmit, prevent or modify, a genetic test, or any act done because of what the patient inherits, or to test, reproduce or counter it (`by_heredity`) |
 | **genetic thread** | the genetic actions and the events that cause or resolve them; only these are coded |
 | **instigator** | the participant who orders or funds an act without doing it (the company behind the scientist) |
 | **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in the value judgement coding |
 | **makers' intent** | what the writers, directors or source authors said they meant (postponed) |
 | **motive** | what the agent personally seeks (money, love, curiosity...); distinct from purpose |
+| **narrative role** | a participant's place in the story's structure (protagonist, antagonist, supporting, minor); a fact about the story, not a judgement of the character |
 | **outcome** | one change an action brings to one patient; an action can have several, each with its own domain (life, body, mind...), valence and foresight |
 | **participant** | anything that participates in an action or in a relation with another participant: a character, a group acting as one, a population, a thing, a piece of knowledge, an idea or a practice |
 | **patient** | a participant the act is done to; its role says how: affected, product, source, addressee or topic |
 | **portrayal** | the work's overall perspective on genetics, as on the site's statistics page; to be derived from the judgements |
 | **product** | a patient that begins to exist through the act (a clone, a child, a vaccine) |
 | **purpose** | what the act is meant to do in the world (heal, weapon, spare parts...); distinct from motive |
-| **relation** | a lasting link between two participants, coded with the relation template: A is the <relation> of B, known or secret at the start |
+| **relation** | a lasting link between two participants, coded with the relation template: A is the <relation> of B, known or secret at the start; it can begin or end during the story |
 | **sentinel** | a value saying why a slot has no ordinary value: `none`, `not_stated`, `not_applicable` |
 | **slot** | one field of an action, a relation or a participant, with its own list of values |
+| **story world** | the events of the fiction in the order they happen in it (chronological order), as opposed to the telling |
 | **success** | whether, and how far, the purpose was achieved; measured against the purpose, not the outcomes |
-| **trait** | a stable property of a participant (kind, sex, expertise, affiliation...) |
+| **telling** | the order in which the work shows the events (flashbacks, late reveals, twists), as opposed to the story world |
+| **trait** | a property of a participant (kind, sex, expertise, affiliation...); it has a starting value and can change during the story, each change recording when it happens and what contributed to it |
 | **valence** | for one outcome, whether it is a harm or a benefit, judged from the patient's side |
-| **value judgement coding** | the second coding of a work: how the work judges each action, relation and participant, inferred from the fact coding (document 3) |
+| **value judgement coding** | the second coding of a work: how the work judges the actions, relations and participants that matter, inferred from the fact coding (document 3) |
 | **work** | an entry in the database: a film, a series or an episode |
 | **work set** | a group of works that are not independent: the episodes of one series, the works of one franchise, the remakes and adaptations of one source |
 
