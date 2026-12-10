@@ -121,7 +121,7 @@ situation it is put in: wealth, opportunity, treatment by others) · `will` (the
 or choice) · `chance` · `not_stated`; `not_applicable` otherwise. *Trading Places*: `circumstances`;
 *GATTACA*, "genes decide what one can achieve": `will`.
 *The Bad Seed*, "evil is inherited": `yes`. Whether the **work endorses** the idea is a separate
-question for the value judgement coding: usually it follows `borne_out`, and the cases where it does
+question for the value judgement analysis: usually it follows `borne_out`, and the cases where it does
 not are findings.
 
 ---

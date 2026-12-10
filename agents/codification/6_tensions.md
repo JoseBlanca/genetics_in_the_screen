@@ -28,7 +28,7 @@ Rules:
 2. **The coding must record the information from which tensions can be found.** For each tension, "In
    the coding" says which coded facts show each pole, and "Gaps" what the coding cannot yet record.
 3. **Presence and answer are coded apart.** The fact coding shows that a tension is staged; the
-   value judgement coding shows the work's answer.
+   value judgement analysis shows the work's answer.
 4. **A tension may motivate a slot, never be one** (`1_foundations.md` principle 7): every slot must
    be answerable by a coder who has never heard of the tension, and the coding must be able to record
    the tension's absence, its other answer, and tensions not listed here. The fact and judgement
@@ -57,7 +57,7 @@ by an agent, the other only harmed.
 ## The work's answer
 
 Each judged element that carries a pole is tagged with its pole by the analysis, never by the
-judgement coder, who does not know the tensions (as `science_valence` tags elements with a direction
+judgement analyst, who does not know the tensions (as `science_valence` tags elements with a direction
 toward genetics, `3_judgements.md` §4), and the answer is derived:
 
 | Answer | How it is derived |
@@ -127,7 +127,7 @@ condemned or contested while the product is endorsed or its harms are `fate_earn
   decline, 1.2.1; as the ultimate sacrifice for others, 2.3.1; out of guilt or a sense of
   worthlessness, 2.7. (Suicide as pure defiance of nature is not found.)
 - **Gaps:** acceptance that is not a declined act (Roy's last speech) has no indicator; left to the
-  tension reading.
+  tension analysis.
 
 #### 1.2.1 Ending one's own suffering (curator)
 - **A case of defiance:** the person's will over their own death, to end suffering or decline,
@@ -340,7 +340,7 @@ pole, in others the other, and in most a compromise.
   `accept` that restores a bond after a harm by the patient; `fate_earned` (an atoning sacrifice is
   `yes`); changes of judgement on a participant (`3_judgements.md` §3.4).
 - **Gaps:** forgiving oneself, and guilt in participants other than scientists (no trait outside
-  `attitude_to_own_work`), are left to the tension reading.
+  `attitude_to_own_work`), are left to the tension analysis.
 
 ## 3. Social order against freedom
 
@@ -356,7 +356,7 @@ highly structured.
 - **In the coding:** context `regime` (one value per contrasted society), `practice_at_end`;
   organisations acting on populations; populations outside the organisation; actions with
   `backstory: yes` that destroyed an order.
-- **Gaps:** whether a population accepts its order or has it imposed (left to the tension reading).
+- **Gaps:** whether a population accepts its order or has it imposed (left to the tension analysis).
 
 ## 4. Strife
 
@@ -478,15 +478,15 @@ is not one more conflict between values.
 
 ## How tensions can be found
 
-The method is in `4_analysis.md` §3: tensions computed from the coding, tensions read directly by a
-separate pass, and both compared with each other, with the coders' `central_conflict` sentences and
-with a curator gold set. As references, each tension is a pair of pole indicators over the coding (the "In the coding" lines),
+The method is in `4_analysis.md` §3: tensions computed from the coding, tensions found directly by
+tension analysts, and both compared with each other and with the coders' `central_conflict`
+sentences (no curator gold set: the curator judges the results). As references, each tension is a pair of pole indicators over the coding (the "In the coding" lines),
 with its mode (dilemma, opposition, implicit) and its answer derived from pole-tagged judgements.
 
 For tensions to **come out** of the analysis rather than be imposed, two tracks (reviewer, to be
 decided in `4_analysis.md`):
-1. **Confirmation:** the pole-indicator rules checked against a set of works the curator labels for
-   tensions without seeing the computation, with precision and recall per tension.
+1. **Confirmation:** the pole-indicator rules checked against the tension analysts' findings, with
+   precision and recall per tension.
 2. **Discovery:** a works × features matrix (relational moves: act × relation between agent and
    patient; value moves: motive × whose outcomes; transgressions: `defies` × act × fate; theses:
    idea × `borne_out` × judgement; order moves: organisation × act × population × consent), with

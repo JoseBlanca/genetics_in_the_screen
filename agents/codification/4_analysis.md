@@ -4,7 +4,7 @@ What is computed from the coding. A separate question from how to code (curator)
 analyses can select different data. This draft is carried over from the previous single document
 and will be revised once documents 2 and 3 are settled. Section references to the old document
 (§1.x, §4, §5) point to `codification_draft3.md`; the current slots are in `2_facts.md` and
-`3_judgements.md` (`framing` and `stance` are now the `judgement` of the value judgement coding; `fate` is now the outcome
+`3_judgements.md` (`framing` and `stance` are now the `judgement` of the value judgement analysis; `fate` is now the outcome
 of the action that ends a participant's story).
 
 ## 1. Computed, not coded
@@ -35,7 +35,7 @@ signatures: `maker` > `sponsor` > `product` > `tester` > `source` > `carrier` > 
 | Descriptor | Computed as |
 |---|---|
 | victims | patients with a harm outcome, by genetic role, kind and relation (the curator's facet 4: created being = product; test subject; practitioner = maker; close ones via relations; social group, descendants, public via collectivity) |
-| punished | the same for patients judged `condemned` (value judgement coding) |
+| punished | the same for patients judged `condemned` (value judgement analysis) |
 | victim and victimiser | a product that is later the agent of a harm |
 | creator punished | a maker later harmed by its product, or that dies after its product's harm |
 | defies design | a product made with purpose weapon, labour, spare_parts or control that later acts with purpose protect, or accepts or frees others |
@@ -144,20 +144,22 @@ Alongside, the **discovery** track: a works × features matrix decomposed (non-n
 factorisation or latent classes), its components named by the curator (`6_tensions.md`, "How tensions can
 be found"). Components that match no listed tension are candidates for new ones.
 
-### 3.2 Read directly
-A separate pass, by coders who did not code that work: they read the dossier with the tension list
-and record, for each tension staged, the tension (or a new one in free text), its mode, the bearer of
+### 3.2 Found directly
+A separate pass by **tension analysts**, part of the analysis pipeline, not coders: they work from
+the dossier with the tension list, never from the fact coding, and record, for each tension staged, the tension (or a new one in free text), its mode, the bearer of
 each pole and the work's answer. This is interpretation, done in the open and kept apart from the
-facts.
+facts. The list is a starting point, not a limit: tensions it does not name are recorded as new.
 
 ### 3.3 Comparing
-- **Computed against read:** agreement per tension (precision and recall of the rules against the
-  reading). Where they disagree, either a rule is wrong or the reading is; both are inspected.
+- **Computed against direct:** agreement per tension (precision and recall of the rules against the
+  tension analysts, and between the two analysts). Where they disagree, either a rule is wrong or
+  the analysis is; both are inspected.
 - **Against `central_conflict`** (`3_judgements.md` §3.5): the sentences written before any list
   are grouped and mapped to tensions. Sentences that fit no tension are candidates for new tensions (human
   against nature and one against many came up this way, from the curator).
-- **Against a curator gold set:** a set of works the curator labels for tensions without seeing the
-  computation.
+- **No gold set** (curator, 2026-12-10): labels from the curator would bias the result toward what
+  the curator already thinks; the analysts must be free to find what nobody listed. The curator
+  judges the results.
 
 ### 3.4 Checks against bias
 The coding is judged by four tests (curator, 2026-12-10):
@@ -170,5 +172,5 @@ The coding is judged by four tests (curator, 2026-12-10):
 4. **It supports several readings.** The same facts allow different moral readings (a sacrifice
    read as a Kantian violation or a utilitarian good); the coding does not choose between them.
 
-**Blindness.** The fact and judgement coders never read `5_prototypes.md`, `6_tensions.md` or the
-notes and reviews about them; the tension readers do not code facts for the works they read.
+**Blindness.** The fact coders and judgement analysts never read `5_prototypes.md`, `6_tensions.md` or the
+notes and reviews about them; the tension analysts do not code facts and never see the codings.

@@ -4,12 +4,12 @@ The coding is described in four documents:
 
 | Document | Contents | Used by |
 |---|---|---|
-| **1. Foundations** (this one) | objectives, principles, the two codings, evidence rules, units, map of terms, glossary | everyone |
+| **1. Foundations** (this one) | objectives, principles, the coding and the analyses, evidence rules, units, map of terms, glossary | everyone |
 | **2. Facts** (`2_facts.md`) | participants, actions, relations, context, coding notes: what happens in the work | fact coding |
-| **3. Value Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | value judgement coding |
+| **3. Value Judgements** (`3_judgements.md`) | how the work judges what happens, inferred from the coded facts | value judgement analysis |
 | **4. Analysis** (`4_analysis.md`, later) | what is computed from the coding: roles, descriptors, clusters, typical plots, agent types | the analysis |
-| **5. Prototypes** (`5_prototypes.md`) | the prototypical stories (Prometheus, golem, Brave New World...): references for the analysis, defined as patterns over the coding | the analysis; never read by the fact and judgement coders |
-| **6. Elemental tensions** (`6_tensions.md`) | the tensions stories are composed of (nature / nurture, maker / made, knowledge / safety...): references for the analysis, and what the coding must record to find them | the analysis, the codebook; never read by the fact and judgement coders |
+| **5. Prototypes** (`5_prototypes.md`) | the prototypical stories (Prometheus, golem, Brave New World...): references for the analysis, defined as patterns over the coding | the analysis; never read by the fact coders and judgement analysts |
+| **6. Elemental tensions** (`6_tensions.md`) | the tensions stories are composed of (nature / nurture, maker / made, knowledge / safety...): references for the analysis, and what the coding must record to find them | the analysis, the codebook; never read by the fact coders and judgement analysts |
 
 Nothing changes in the project data until a pilot has been run.
 
@@ -33,7 +33,7 @@ Nothing changes in the project data until a pilot has been run.
    geneticists, clones, created beings, carriers, designed children, and of the knowledge and
    ideas about heredity.
 3. **Facts and value judgements are coded apart.** The fact coding records what happens (document
-   2). The value judgement coding then infers how the work judges it (document 3). Works rarely state their judgement; it shows
+   2). The value judgement analysis then infers how the work judges it (document 3). Works rarely state their judgement; it shows
    in intentions, consequences, and who is rewarded or punished. Keeping the two apart keeps the
    coder's judgement out of the facts, and lets works whose judgement contradicts their facts be
    found (*The Black Stork* endorses an unconsented killing of a disabled newborn).
@@ -64,7 +64,7 @@ Nothing changes in the project data until a pilot has been run.
    ("whom is the act meant to benefit?") passes; "a sacrifice for the many" fails. The tensions bias
    what we look at, not what we see. The coding must also be able to record the opposite of each
    tension (no conflict, the other answer) and stories the tensions do not foresee. The fact and
-   judgement coders do not read `5_prototypes.md` or `6_tensions.md`.
+   judgement analysts do not read `5_prototypes.md` or `6_tensions.md`.
 
 ## Evidence
 
@@ -75,13 +75,13 @@ Nothing changes in the project data until a pilot has been run.
   coding quotes only the dossier's account of the plot and its characters (the synopsis, the people
   and their methods, aims and fate, the genetic elements), never the sections on how the work
   presents them, its framing and tone, or its reception, which mix in critics' views. The value
-  judgement coding may read those sections, but cites a plot sentence for each value.
+  judgement analysis may read those sections, but cites a plot sentence for each value.
 - For works based on real events, only sentences that describe the work count; a dossier sentence
   about the real person (a biography, a blog) is not evidence about the film.
 - **Fact coding:** each action and each relation quotes the dossier sentence it is coded from. A
   slot whose value that sentence does not show (a motive or a consent taken from elsewhere in the
   dossier) quotes its own sentence.
-- **Value judgement coding:** each judgement and each `fate_earned` value cites the coded facts it rests
+- **Value judgement analysis:** each judgement and each `fate_earned` value cites the coded facts it rests
   on (action numbers and their slots, relations) and, when used, a dossier sentence.
 - The quotes let a reviewer check any value without rereading the dossier, and show which values
   rest on nothing.
@@ -111,27 +111,32 @@ Nothing changes in the project data until a pilot has been run.
   with their own script and validation. How the sets are used is decided in the analysis
   (document 4).
 
-## The two codings and the pilot
+## The coding, the analyses and the pilot
 
-| Coding | Passes | Coders |
+| Pass | What it does | Who |
 |---|---|---|
 | **Fact coding** | participants and relations; segmentation into actions; slot coding of each action; context | Claude for the shared lists; Claude and the local model independently for slots and context |
-| **Value judgement coding** | the judgement on each element and the meaning of each participant's fate, inferred from the fact coding and the dossier | Claude and the local model independently |
-| **Tension reading** (after both, separate coders) | the tensions each work stages, read directly from the dossier with the tension list, free text allowed; compared with the tensions computed from the two codings (`4_analysis.md` §3) | coders who did not code that work |
+| **Value judgement analysis** | the judgement on each element and the meaning of each participant's fate, inferred from the fact coding and the dossier | Claude and the local model independently |
+| **Tension analysis** (after both, separate analysts) | the tensions each work stages, read directly from the dossier with the tension list, free text allowed; compared with the tensions computed from the facts and judgements (`4_analysis.md` §3) | analysts who did not code that work |
 
 **The open question.** Before any coding, on first reading the dossier, each coder writes in one
 sentence the conflict at the heart of the story (`central_conflict`, `3_judgements.md` §3.5),
 without any list of tensions. It is how tensions nobody foresaw can appear.
 
-Agreement between coders: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
+Agreement between coders, and between analysts: Krippendorff's α per slot; slots under 0.67 get a sharper key or are
 merged up a level before the full run.
 
-**Pilot (24 works):** The Island, The Boys from Brazil, GATTACA, Lorenzo's Oil, 28 Days Later,
-Splice, Conviction, Twins, TMNT: Mutant Mayhem, Okja, My Sister's Keeper, The Fly, Where Are My
-Children?, Orphan Black, Never Let Me Go, Lilo & Stitch (2002), Rise of the Planet of the Apes,
-Like Father, Like Son, Still Alice, The Black Stork, the episodes "Rightful Heir", "Home" and
-"Fragile Balance", and CSI (to test the anthology rule). Jurassic Park and The Bad Seed are left
-out: they are the examples given to the coders.
+**Pilot (20 works, 2026-12-10):** the works and the design are in `pilot/`: two coders code facts
+and judgements for every work, two tension analysts find the tensions from the dossiers, and the
+tensions are also computed from the codings by rules written before the run
+(`pilot/tension_rules.md`). There is no gold set (curator): the analysts must be free to find
+what the curator has not thought of, and the curator judges the results. **Validation set (24 works):** The Island, The Boys from Brazil, GATTACA, Lorenzo's Oil,
+28 Days Later, Splice, Conviction, Twins, TMNT: Mutant Mayhem, Okja, My Sister's Keeper, The Fly,
+Where Are My Children?, Orphan Black, Never Let Me Go, Lilo & Stitch (2002), Rise of the Planet of
+the Apes, Like Father, Like Son, Still Alice, The Black Stork, the episodes "Rightful Heir", "Home"
+and "Fragile Balance", and CSI (to test the anthology rule): first chosen for the pilot, now kept
+to test the tension rules after they are revised on the pilot. Jurassic Park and The Bad Seed are
+left out: they are the examples given to the coders.
 
 ## Map of the terms
 
@@ -154,7 +159,7 @@ work
 │   ├── relations                template: A is the <relation> of B, known or secret at the start
 │   ├── context                  time, setting, genre... (to be defined)
 │   └── coding notes             complete · thin · anthology
-├── VALUE JUDGEMENTS (value judgement coding, document 3)
+├── VALUE JUDGEMENTS (value judgement analysis, document 3)
 │   ├── judgement                on the actions, relations and participants that matter
 │   ├── fate_earned              whether what befalls a participant is earned (yes, no), per participant
 │   └── portrayal                derived from the judgements (to be tested)
@@ -171,18 +176,19 @@ work
 | **agent** | the participant the story holds responsible for an act; `none` when nothing causes it (a spontaneous mutation) |
 | **beneficiary** | the participant the act is meant to benefit, whether or not it is a patient |
 | **by omission** | an action whose agent is responsible for the outcome by failing to do something it should have done (negligence), not by doing something |
-| **coder** | whoever applies these documents to a work: Claude or the local model |
+| **coder** | whoever records the facts of a work (document 2): Claude or the local model |
+| **analyst** | whoever interprets a work in the analysis pipeline: the value judgement analysis (document 3) or the tension analysis (`4_analysis.md` §3). In the pilot, each fact coder is also the judgement analyst of its own works |
 | **coding notes** | notes on the quality of the evidence for a work (complete, thin, anthology); not about the work itself |
 | **consent** | whether a patient agreed to the act, could not decide, or was deceived, forced or kept unaware |
 | **context** | properties of the whole work: time, setting, genre... (to be defined) |
 | **dossier** | the source-cited summary of a work; the coders' evidence |
-| **fate earned** | whether what befalls a participant is earned: `yes` when the story links it to the participant's own acts or nature (a natural consequence, punishment or reward), `no` when it does not (injustice, misfortune); inferred in the value judgement coding |
+| **fate earned** | whether what befalls a participant is earned: `yes` when the story links it to the participant's own acts or nature (a natural consequence, punishment or reward), `no` when it does not (injustice, misfortune); inferred in the value judgement analysis |
 | **fact coding** | the first coding of a work: what happens (participants, actions, relations, context), with no judgement (document 2) |
 | **foresight** | for one outcome, whether the agent intended it, knew of the risk, or did not foresee it; it links what happened to the agent's purpose |
 | **genetic action** | an action whose act is create, transmit, prevent or modify, a genetic test, or any act done because of what the patient inherits, or to test, reproduce or counter it (`by_heredity`) |
 | **genetic thread** | the genetic actions and the events that cause or resolve them; only these are coded |
 | **instigator** | the participant who orders or funds an act without doing it (the company behind the scientist) |
-| **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in the value judgement coding |
+| **judgement** | how the work presents one action, relation or participant: endorsed, condemned, contested or unmarked; inferred in the value judgement analysis |
 | **makers' intent** | what the writers, directors or source authors said they meant (postponed) |
 | **motive** | what the agent personally seeks (money, love, curiosity...); distinct from purpose |
 | **narrative role** | a participant's place in the story's structure (protagonist, antagonist, supporting, minor); a fact about the story, not a judgement of the character |
@@ -200,7 +206,7 @@ work
 | **telling** | the order in which the work shows the events (flashbacks, late reveals, twists), as opposed to the story world |
 | **trait** | a property of a participant (kind, sex, expertise, affiliation...); it has a starting value and can change during the story, each change recording when it happens and what contributed to it |
 | **valence** | for one outcome, whether it is a harm or a benefit, judged from the patient's side |
-| **value judgement coding** | the second coding of a work: how the work judges the actions, relations and participants that matter, inferred from the fact coding (document 3) |
+| **value judgement analysis** | the second coding of a work: how the work judges the actions, relations and participants that matter, inferred from the fact coding (document 3) |
 | **work** | an entry in the database: a film, a series or an episode |
 | **work set** | a group of works that are not independent: the episodes of one series, the works of one franchise, the remakes and adaptations of one source |
 

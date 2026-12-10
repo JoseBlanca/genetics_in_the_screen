@@ -1,22 +1,22 @@
 # Coding genetics stories, 3: judgements (draft 5, 2026-12-10)
 
-Value judgement coding. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
+Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
 
-## 1. What the value judgement coding does
+## 1. What the value judgement analysis does
 
 A work seldom states its judgement outright. It shows it in **what its characters say** about what
 happens (Malcolm in *Jurassic Park*: the scientists were so preoccupied with whether they could
 that they didn't stop to think if they should), in its **framing** (whose story it tells, its
 genre, its narration, the ending it chooses), in **intentions** (selfish or not), in **consequences**
 (who suffers what) and in **what befalls each participant** in the light of what it did or was. The
-coder reads the coded facts with the dossier and infers the work's judgement on a minimum set of
+analyst reads the coded facts with the dossier and infers the work's judgement on a minimum set of
 elements and on any other it chooses to judge (§3.1).
 
 Rules:
 1. **An inference, not a formula** (curator). Most judgements follow from intentions and
    consequences, but not all: *The Black Stork* shows a harmful, unconsented killing and endorses
-   it. The coder weighs the cues; the exceptions are what the study must be able to find.
+   it. The analyst weighs the cues; the exceptions are what the study must be able to find.
 2. **The work's judgement, not the characters'.** A character condemning cloning is a fact (an
    `argue` action); the work's judgement is what the story as a whole leads the viewer to think. What
    characters say counts as far as the story backs them: events prove them right, the story follows
@@ -56,8 +56,8 @@ content, is always judged:
   another participant, genetic or not;
 - every participant with `narrative_role` protagonist or antagonist.
 
-Beyond it, which elements to judge is left to the coder (curator): many actions are dull or
-inconsequential and carry no judgement worth recording. The coder judges the further actions,
+Beyond it, which elements to judge is left to the analyst (curator): many actions are dull or
+inconsequential and carry no judgement worth recording. The analyst judges the further actions,
 participants and relations whose judgement matters to the work's perspective on genetics; every
 other element keeps the default `not_judged`, so that "not looked at" is never confused with "no
 clear judgement". Elements that usually deserve a look:

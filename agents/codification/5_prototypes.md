@@ -5,7 +5,7 @@ are interesting in themselves (curator), and for the project they are what the s
 for characters: **results of the analysis, never coded labels**. The list is a set of
 **references** (curator): the analysis should find these prototypes or others. Prototypes are
 combinations of elemental tensions (`6_tensions.md`). Each prototype is defined here as
-a pattern over the fact and value judgement codings (`2_facts.md`, `3_judgements.md`), so that
+a pattern over the fact and value judgement analysiss (`2_facts.md`, `3_judgements.md`), so that
 whether a work tells it can be computed, and how often each is told, per decade and in which
 combinations, becomes a finding.
 

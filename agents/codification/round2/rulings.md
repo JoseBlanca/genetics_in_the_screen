@@ -5,10 +5,10 @@ problem (show the case); otherwise work within them.
 
 ## Structure
 - A work is coded in five parts: participants, actions, relations, context, coding notes.
-- Two codings: fact coding (`2_facts.md`) records what happens with no judgement; value judgement
-  coding (`3_judgements.md`) infers how the work judges it, afterwards, from the facts. Judgements
+- The fact coding (`2_facts.md`) records what happens with no judgement; the value judgement
+  analysis (`3_judgements.md`) infers how the work judges it, afterwards, from the facts. Judgements
   are an inference, not a formula; a minimum set of elements is always judged (`3_judgements.md`
-  §3.1), and beyond it the coder chooses; unexamined elements are `not_judged`.
+  §3.1), and beyond it the analyst chooses; unexamined elements are `not_judged`.
 - Actions follow one template: an agent does an act to a patient, with or without consent, for a
   purpose (and out of a motive), with more or less success; the action has outcomes for each patient.
 - Relations follow one template: A is the <relation> of B, known or secret at the start. Relations

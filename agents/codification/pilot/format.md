@@ -1,15 +1,18 @@
-# Coding test: output format and works
+# Pilot: output format and works (fact coders and judgement analysts)
 
 Two coders (A and B) independently code the same 20 works with `1_foundations.md`, `2_facts.md`
-and `3_judgements.md`. Each coder is run as two agents of 10 works (A1, A2, B1, B2). The coders
-never see each other's output. Each agent writes to its own folder, `coding_test/<agent>/`.
+and `3_judgements.md`. Each coder is run as two agents of 10 works (A1, A2, B1, B2); each agent then does the value
+judgement analysis of its own works, as their judgement analyst. The coders
+never see each other's output. Each agent writes to its own folder, `pilot/<agent>/`. The tension
+analysts (T1, T2) work separately, with `tension_format.md`.
 
 ## Files per work
 
 | File | Contents |
 |---|---|
+| `<imdb_id>.judgements.json` (first, only `central_conflict`) | on first reading the dossier, before anything else, the coder writes the file with its `central_conflict` sentence (`3_judgements.md` §3.5); the rest of the file is added later and the sentence is never changed |
 | `<imdb_id>.facts.json` | the fact coding (participants, actions, relations, context, coding notes) |
-| `<imdb_id>.judgements.json` | the value judgement coding, written **after** all the fact codings of the agent's works are done, from the facts and the dossier |
+| `<imdb_id>.judgements.json` | the value judgement analysis, written **after** all the fact codings of the agent's works are done, from the facts and the dossier |
 
 And one `feedback.md` per agent (see the end).
 
@@ -103,6 +106,35 @@ slot.
       "evidence_extra": [
         {"slot": "expression", "quote": "a sentence for a slot taken from elsewhere"}
       ]
+    },
+    {
+      "order": 5,
+      "caused_by": [4],
+      "backstory": "no",
+      "agents": ["NE"],
+      "agency": "intentional",
+      "act": "free",
+      "stance": "not_applicable",
+      "technique": ["not_applicable"],
+      "trait": ["none"],
+      "by_heredity": "no",
+      "by_omission": "no",
+      "defies": ["ban"],
+      "heritable": "not_applicable",
+      "expression": "not_applicable",
+      "patients": [
+        {"id": "DN", "role": "affected", "consent": "not_applicable",
+         "outcomes": [{"domain": "liberty", "valence": "benefit", "foresight": "unforeseen"}]},
+        {"id": "VI", "role": "affected", "consent": "not_applicable",
+         "outcomes": [{"domain": "life", "valence": "harm", "foresight": "unforeseen", "after": 6}]}
+      ],
+      "purpose": ["evade"],
+      "motive": ["wealth"],
+      "success": "achieved",
+      "instigator": ["BS"],
+      "beneficiary": ["NE", "BS"],
+      "revealed_late": "no",
+      "evidence": "the dossier sentence the action is coded from"
     }
   ],
   "relations": [
@@ -147,7 +179,10 @@ Notes:
   `not_applicable`). Abstract participants carry only `id`, `name`, `abstract` (`knowledge` ·
   `idea` · `practice`), and for ideas `claim`, `polarity`, `borne_out`, `decided_by`, `built_to_test`.
 - An outcome that happens later than its act adds `"after": <order>`.
-- `beneficiary` is coded on every action with an intentional agent (`2_facts.md` §2.10).
+- `beneficiary` and `defies` are coded on every action with an intentional agent, genetic or not
+  (`2_facts.md` §2.4, §2.10). The second action above is not genetic and still has both.
+- Leaving someone in peril whom the agent could help is the help declined (`care` or `free`,
+  success `stopped`), `2_facts.md` §2.3.
 - When the story contrasts societies, `regime` and `access` are lists of
   `{"society": "<participant id>", "value": "..."}`; `practice_at_end` likewise takes
   `{"of": "<participant id>", "value": "..."}` entries when a practice and a released product or
@@ -162,8 +197,8 @@ Notes:
 ```json
 {
   "imdb_id": "tt0107290",
-  "coder": "A1",
-  "central_conflict": "one sentence, written on first reading the dossier, before the fact coding (3_judgements.md §3.5)",
+  "analyst": "A1",
+  "central_conflict": "one sentence, written on first reading the dossier, before the fact coding, never changed (3_judgements.md §3.5)",
   "judgements": [
     {"element": "action", "ref": 1, "judgement": "condemned", "cues": "facts and cues that support it", "evidence": ["action 6", "dossier sentence"]},
     {"element": "participant", "ref": "ID", "judgement": "endorsed", "cues": "...", "evidence": ["..."]}
@@ -188,8 +223,14 @@ Notes:
 }
 ```
 
-The derived values are computed by the coder with the rule in `3_judgements.md` §4 and its
-working shown, so that the rule itself is tested. The coder must not look up the work's existing
+**The minimum set** (`3_judgements.md` §3.1) must always be in `judgements`: every action that
+ends a participant's story, every action by a protagonist or an antagonist with a harm outcome for
+another participant, and every protagonist and antagonist. Elements not listed are `not_judged`;
+`unmarked` means the element was examined and no clear judgement could be inferred. Add
+`"minimum_set": "yes"` to each judgement that belongs to the minimum set.
+
+The derived values are computed by the analyst with the rule in `3_judgements.md` §4 and its
+working shown, so that the rule itself is tested. The analyst must not look up the work's existing
 `overall_portrayal` in `data/titles/`.
 
 ## `feedback.md` (one per agent)
@@ -198,16 +239,19 @@ working shown, so that the rule itself is tested. The coder must not look up the
 2. Rules that were unclear, contradictory, or that the coder had to interpret (cite the section).
 3. Vocabularies: missing terms (with the cases), terms never used, terms hard to tell apart.
 4. What the coding misses that matters for the objectives (the work's perspective on genetics;
-   clustering the works; typical plots and scientist types as results), and what it records that
-   seems useless for them.
-5. The changes the coder would make, ranked by importance.
-6. Time and effort: which parts took most of the work.
+   clustering the works; typical plots, scientist types and the conflicts that drive the stories,
+   as results), and what it records that seems useless for them.
+5. Whether writing `central_conflict` first was easy, and whether the coding later made you want
+   to change it (do not change it; say why here).
+6. The changes the coder would make, ranked by importance.
+7. Time and effort: which parts took most of the work.
 
 ## The 20 works
 
 Chosen to cover films, episodes and a series, every decade from the 1920s, the four scope
 groups, comic and children's works, real events, a mention, positive works, and many kinds of
-scientists. Excluded: the 24 pilot works, the examples (*Jurassic Park*, *The Bad Seed*) and the
+scientists. Excluded: the 24 works first listed for the pilot in `1_foundations.md` (now kept as a
+validation set for the tension rules), the examples (*Jurassic Park*, *The Bad Seed*) and the
 works the round-2 reviewers coded.
 
 | Agent | IMDb | Work | Why |
