@@ -1,0 +1,69 @@
+# Curator review of discovery runs 2 and 3 (from 2026-12-11)
+
+One line per ruling; patches applied with scripts/update_entry.py are in this folder.
+
+- tt0080360 *Altered States*: out of scope (too far from genetics; the "genetic regression" is only how the characters explain a drug-and-tank devolution). Evaluation set to not_evaluated; its rating in b059/evaluation.json is not to be imported.
+- tt0910869 *E* (2006): kept as genetics plot_theme (opens with a GM cotton caption; typical bioweapon plot). Scope marked curator-reviewed.
+- tt12327578 *Star Trek: Strange New Worlds*: kept as series; episodes tt14426234 and tt18971274 moved to curator_series/strange_new_worlds/replaced_episodes/ (see curator_series/rulings.md).
+- tt0106126 *seaQuest DSV*: kept as series, genetics plot_theme (G.E.L.F.s and engineered regulars in seasons 2-3). Scope marked curator-reviewed.
+- tt1622696 *Ben 10: Ultimate Alien*: out of scope; the original *Ben 10* (tt0760437) stands for the franchise. Sequel series (Alien Force, Omniverse) are not added. Its rating in b066/evaluation.json is not to be imported.
+- tt15977804 *Going Nowhere*: kept as genetics mention. Scope marked curator-reviewed.
+- tt0720919 *Third Watch* "History": kept as genetics mention. Scope marked curator-reviewed.
+- tt0078290 *The Soldier with Great Maneuvers*: kept as genetics mention (XYY courtroom scene). Scope marked curator-reviewed.
+- tt3197486 *Infinite Santa 8000*: kept as genetics plot_theme (dialogue-only evidence accepted). Scope marked curator-reviewed.
+- tt0224759 *Skyscraper Hunting*: kept as genetics plot_theme + eugenics (dialogue-only evidence accepted). Scope marked curator-reviewed.
+- tt1340798 *Stem Cell*: kept as genetics plot_theme (dialogue-only evidence accepted). Scope marked curator-reviewed.
+- tt3223980 *Unhuman*: kept as genetics plot_theme; IMDb ID verified in the IMDb tables; title.original fixed to "Amanut". Scope marked curator-reviewed.
+- tt1021759 *Dobie Gillis* "The Fast White Mouse": eugenics removed (individual comic mate choice is not eugenics: eugenics means a programme or ideology); genetics plot_theme kept; the eugenics theme keyword removed too. Scope marked curator-reviewed.
+- tt0517658 *Babylon 5* "Infection": kept as genetics plot_theme + eugenics (genetic-purity ideology enforced by extermination). Scope marked curator-reviewed.
+- tt0572245 *Star Trek: Enterprise* "Terra Prime": kept as genetics plot_theme + eugenics (genetic-purity ideology). Scope marked curator-reviewed.
+- tt7588054 *Roswell, New Mexico*: nature_nurture stance changed from nurture to both. Scope marked curator-reviewed.
+- tt5475468 *20 Weeks*: kept as genetics plot_theme. Scope marked curator-reviewed.
+- tt0260136 *The Avenging Fist*: kept as genetics plot_theme. Scope marked curator-reviewed.
+- tt5361182 *Elementary* "Hounded": kept as genetics plot_theme. Scope marked curator-reviewed.
+- tt4981318 *Limitless* "Page 44": downgraded to genetics mention (gene therapy is only a prop); evaluation set to not_evaluated, its rating in b068/evaluation.json is not to be imported.
+- tt0261463 *Ceres, Celestial Legend*: kept as genetics plot_theme + eugenics. Scope marked curator-reviewed.
+- tt3696720 *Ascension*: kept as eugenics only (no genetics group). Scope marked curator-reviewed.
+- tt9165444 *Almost Family*: kept as forensics + nature_nurture (nature). Scope marked curator-reviewed.
+- tt0508586 *Alias* "A Missing Link" kept as plot_theme, and tt0508635 "Repercussions" raised from mention to plot_theme (same DNA-targeted bioweapon); Repercussions now needs a rating (evaluation set to pending).
+- tt0118480 *Stargate SG-1*: now a series (reverses 2026-12-10 ruling); entry built in curator_series/sg1/, 11 episodes moved to curator_series/sg1/replaced_episodes/.
+- *Fringe*: stays as episodes (see curator_series/rulings.md).
+- tt0106179 *The X-Files*: series added for the mythology (curator_series/xfiles/); 9 mythology episodes moved to curator_series/xfiles/replaced_episodes/; 7 standalone episodes kept.
+- *House*: stays as episodes; no series entry for the Thirteen Huntington arc.
+- *The 4400*: stays as episodes.
+- tt0123816 *Earth: Final Conflict*: series added (curator_series/efc/); Crackdown kept as forensics episode.
+- tt2150915 *God's Quiz*: series added, genetics plot_theme + forensics (curator_series/gods_quiz/).
+- tt1756988 *Appleseed XIII*: series added (curator_series/appleseed_xiii/); compilation film Ouranos tt6302292 moved to replaced_episodes/.
+- tt5296406 *Designated Survivor*: series added, genetics plot_theme + eugenics (curator_series/designated_survivor/).
+- tt6025022 *Justice League Unlimited*: series added (curator_series/jlu/); Epilogue kept as episode.
+- tt5420376 *Riverdale*: series added as nature_nurture (nature) only (curator_series/riverdale/).
+- tt6964748 *Alex Rider*: series added (curator_series/alex_rider/).
+- tt5515212 *Big Hero 6: The Series*: series added (curator_series/big_hero_6/).
+- *Strange Days at Blake Holsey High*: stays as episodes.
+- tt0115320 *The Pretender*: series added for the mythology (curator_series/pretender/); "A Virus Among Us" kept as episode.
+- tt0965394 *Sanctuary*: series added (curator_series/sanctuary/); Revelations Part 1 tt1179691 moved to replaced_episodes/.
+- tt0247827 *X-Men: Evolution*: kept as series (consistent with other X-Men series). Scope marked curator-reviewed.
+- tt0772145 *Wolverine and the X-Men*: series added (curator_series/wolverine_xmen/).
+- tt3830828 *Temporarily Dead*: series added (curator_series/temporarily_dead/).
+- tt0155425 *Black Scorpion*: series added (curator_series/black_scorpion/).
+- *Silent Witness* "History": all six parts as episodes (Parts 1, 3, 4, 5 added in curator_series/silent_witness_history/).
+- tt2792284 *24: India*: kept as series (season-2 virus arc). Scope marked curator-reviewed.
+- tt0112173 *Space: Above and Beyond*: kept as series, plot_theme. Scope marked curator-reviewed.
+- tt6045840 *Black Lightning*: kept as series, genetics plot_theme (meta-gene from A.S.A. experiments built into the world). Scope marked curator-reviewed.
+- tt8022978 *Power Rangers Beast Morphers*: kept as series, genetics plot_theme. Scope marked curator-reviewed.
+- tt0805960 *Speed Grapher*: kept as series, genetics plot_theme (b058 reject suggestion overruled). Scope marked curator-reviewed.
+- tt9686194 *War of the Worlds* (2019): kept as series, genetics plot_theme. Scope marked curator-reviewed.
+- *Silent Witness* "History": curator accepted the agent scopes (Part One forensics only, Part Four genetics mention + forensics, Parts Three and Five genetics plot_theme + forensics).
+- tt5926494 *Extinct*: kept as series, genetics plot_theme (b058 reject suggestion overruled). Scope marked curator-reviewed.
+- tt2429840 *Seed*: kept as series, nature_nurture both. Scope marked curator-reviewed.
+- tt11680642 *Pantheon*: kept as series, genetics plot_theme + nature_nurture both. Scope marked curator-reviewed.
+- **Forensics-only titles are out of scope** (curator ruling, raised by *Criminal Code* tt22459586). All 39 entries whose only group was `forensics` set to groups [] (patch_forensics_only_out.json, includes *Criminal Code*, *The Nest* tt9059820 and *Silent Witness* "History" Part One). `forensics` stays as a secondary group alongside others. Rules updated in agents/evaluate_titles.md, discover_titles.md, subtitle_discovery/brief.md and brief_opus.md.
+- tt8783930 *The Time Traveler's Wife* (2022): kept as series, genetics mention. Scope marked curator-reviewed.
+- tt0497298 *Jekyll* (2007): kept as series, genetics plot_theme. Scope marked curator-reviewed.
+- tt19899752 *The Fortress* (2023): kept as series, genetics plot_theme. Scope marked curator-reviewed.
+- tt6258050 *Sisters* (2017): kept as series, nature_nurture both + forensics. Scope marked curator-reviewed.
+- tt8755226 *Daybreak* (2019): kept as series, downgraded to genetics mention; evaluation not_evaluated (do not import the b091 rating). Scope marked curator-reviewed.
+- tt5031234 *Time After Time* (2017): kept as series, genetics plot_theme. Scope marked curator-reviewed.
+- tt21216104 *Trigun Stampede*: FilmAffinity link fixed to film837404 (was 771248; confirmed by FilmAffinity search).
+- tt0796678 *Danny Phantom* "Kindred Spirits": set to S2E17 and 2006 (Wikipedia broadcast order, first aired 2006-04-07; IMDb has S2E14, 2005).
+- *Swamp Thing* tt0084745: FilmAffinity 703441 confirmed correct (Wikidata 219903 is wrong).

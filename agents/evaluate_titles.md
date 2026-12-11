@@ -27,12 +27,12 @@ Every title gets a `scope` with one or more **groups**:
 | `genetics` | Genetic science or technology (engineering, cloning, hybrids, mutation, gene therapy, genetic tests, sequencing), lab-held or weaponised pathogens, a hereditary disease the story presents as inherited and makes central, or a character presented as a geneticist. | Searched actively |
 | `eugenics` | Improving a population by controlling who reproduces: breeding programmes, forced sterilisation, hereditarian social policy (*Where Are My Children?*, *Blood of the Condor*, the *Dune* breeding programme). Must be a plot element, not a passing remark. | Searched actively |
 | `nature_nurture` | Heredity versus upbringing is a **main topic** of the story (*Mighty Aphrodite*, *Delivery Man*). A remark that a child resembles a parent does not qualify, not even as a mention. | Searched actively |
-| `forensics` | DNA identification (crime, paternity, relatives, remains) is a **plot point**. A passing DNA test does not qualify. | Added only when found; not searched for |
+| `forensics` | DNA identification (crime, paternity, relatives, remains) is a **plot point**. A passing DNA test does not qualify. Recorded only alongside another group: a title whose only genetic element is forensics is out of scope. | Added only when found; not searched for |
 
 A title can belong to several groups: *GATTACA* is `genetics` and `eugenics`; *The Boys from Brazil* is `genetics` and `nature_nurture`. The site's default view is genetics (plot theme) and eugenics.
 
 Rulings that decide the group:
-- **DNA identification as the only genetic element** is `forensics` only, not `genetics`. When a title also has other genetics, DNA identification is part of its genetics too.
+- **DNA identification as the only genetic element** puts a title out of scope (empty group list), not in `genetics` (curator ruling, 2026-12-11; until then such titles were `forensics` only). `forensics` is still recorded on a title that is in another group, when DNA identification is a plot point. When a title also has other genetics, DNA identification is part of its genetics too.
 - **Eugenics without genetic technology** (breeding, sterilisation, hereditarian policy) is `eugenics` only. Eugenic aims pursued with genetic technology are both groups.
 - **A hereditary disease** is `genetics` (plot theme) when it is central and the story presents it as inherited; if the story never presents it as inherited, it does not count.
 - **Clone stories** are also `nature_nurture` only when the story makes upbringing versus genes an explicit question.

@@ -38,8 +38,8 @@ is about, not how often a word appears.
 `not_applicable` exactly when `nature_nurture` is not in the groups.
 
 Common traps:
-- **Police DNA:** DNA identification as the only genetic element is `forensics` at most, and only when it is a
-  plot point (the case turns on it). A routine DNA test in passing is no group.
+- **Police DNA:** DNA identification as the only genetic element is out of scope (curator ruling, 2026-12-11).
+  `forensics` is recorded only alongside another group, and only when it is a plot point (the case turns on it).
 - **Mutants, clones and hybrids** count only when the story frames them in genetic terms (genes, DNA,
   engineering, cloning as a science). Magic copies, radiation monsters with no genetic framing, and the
   word "clone" for a copycat or a duplicate object do not count.

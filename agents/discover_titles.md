@@ -13,7 +13,7 @@ The site has three groups; read "Scope: groups and prominence" in `agents/evalua
 - **eugenics**: breeding programmes, forced sterilisation, hereditarian social policy, as a plot element;
 - **nature versus nurture** when it is a main topic of the story.
 
-**Do not search for forensics** (DNA identification in crime, paternity, remains). Keep such a title only when you come across it and DNA identification is a plot point.
+**Do not search for forensics** (DNA identification in crime, paternity, remains). A title whose only genetic element is DNA identification is out of scope; record `forensics` only on a title that is in another group and where DNA identification is a plot point.
 
 **Exclude:**
 - purely supernatural or magical transformations, and radiation monsters with no genetic framing;
