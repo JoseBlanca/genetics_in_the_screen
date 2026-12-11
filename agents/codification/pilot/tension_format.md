@@ -67,17 +67,19 @@ Rules:
   how this story stages the pole; `bearers` are the characters (or groups) who carry it, by the
   names the dossier uses, or `["the viewer"]` for the unstaged pole of an implicit tension (the
   harm must still fall on someone the story shows: list them in `at_stake`).
-- `centrality`: `central` (the main plot or the resolution of the genetic thread turns on it;
-  several can be) ·
-  `secondary` (also a conflict that arises only in the last scene).
+- `centrality`: `central` (by the sheet's test: it launches the genetic thread's main plot and is
+  staged again, or the climax is set in it, or the resolution settles it; several can be) ·
+  `secondary` (a premise, a backdrop, a one-scene debate, a closing vow, a conflict that arises
+  only in the last scene).
 - `mode`: `dilemma` · `opposition` · `implicit`. A character who changes sides is not a dilemma
   (the change shows the answer); class 4 is `opposition` unless someone hesitates to struggle.
 - `answer` after a twist that dissolves the conflict: the side the work argued before the twist;
   `open` only if it never chose.
-- `answer`: `pole` · `compromise` · `open` · `tragic` (classes 1, 2, 3, 7); for class 4 (4.1 and
-  4.2) `overcome` · `survived_at_cost` · `lost`; for class 5 `pole` (the account the story world
-  bears out) · `compromise` (both, in part) · `open`; for 6 `brother` · `included` · `tolerated` ·
-  `attacked`. `answer_pole` is `first` or `second` when the answer is `pole`, else
+- `answer`: `pole` · `compromise` · `open` · `tragic` · `no_ending` (classes 1, 2, 3, 7); for
+  class 4 (4.1 and 4.2) `overcome` · `survived_at_cost` · `lost` · `no_ending`; for class 5 `pole`
+  (the account the story world bears out) · `compromise` (both, in part) · `open` · `no_ending`;
+  for 6 `brother` · `included` · `tolerated` · `attacked`. `no_ending` only when the dossier gives
+  no ending and the work has not shown its side (`open` is a work that leaves it unsettled). `answer_pole` is `first` or `second` when the answer is `pole`, else
   `not_applicable`. For 2.4, `first` is the creature's claim (owed care and freedom).
 - `considered_absent`: the listed tensions you weighed for this work and rejected, with the
   reason. It shows that a tension can be absent; do not list every tension on the sheet, only those

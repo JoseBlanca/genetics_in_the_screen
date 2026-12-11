@@ -1,4 +1,4 @@
-# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stages 1 and 1b and the stopped stage 2 run)
+# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stages 1 and 1b, the stopped stage 2 run and stage 2)
 
 For the tension analysts. It is `6_tensions.md` (draft 10) without the coding indicators. It was
 first written without examples from the validation set, on which it was tested in stage 1 of the
@@ -34,6 +34,17 @@ with no follow-up, a line about someone's fate, or a side effect does not carry 
 catastrophe that proves a warning right is its follow-up: the warning then carries its pole
 (stopped run, 2026-12-11).
 
+**Carrying a pole** (stage 2). A character carries a pole by acting or speaking for its good, even
+without arguing it. A victim who only suffers or complies, without resisting or arguing, does not
+carry it, nor does a character who acts only after the harm, to undo it. A threat never carried
+out, or an objection only implied by another character's reply, carries no pole. The dossier's own
+framing lines ("Framing", "Message", how the work presents them), a critic quoted there and a
+maker's statement are readings or production facts: they never carry a pole, show a harm or show
+the answer. **An implicit tension needs a weighed harm:** the story shows the harm falling on
+someone it names and dwells on it as a harm, a cost or a wrong; a side effect, or a method that
+goes wrong with no one weighing it, stages nothing (7.2 needs someone who argues or acts for
+caution or for urgency).
+
 **One conflict, one number.** One scene can stage two tensions, but record a second number for the
 same conflict only when a scene shows a character arguing or acting for a good that is not one of
 the first number's poles; another victim, another beat of the same struggle, or another reading of
@@ -44,8 +55,35 @@ about the role or the personhood itself; 7.2 rather than 1.1 when someone warns 
 organism but would accept the work done later and more safely, 1.1 when the making itself is
 held wrong.
 
-**Central** means that the main plot or the resolution turns on the tension. Several can be
-central. A conflict that arises only in the last scene is secondary. Centrality is judged within the genetic thread, not the whole work: in a work whose
+**Map each bearer's good onto the first number's poles first** (stage 2): only a good that fits
+neither pole gets a second number. A new bearer acting for the same good, another victim, or a line
+that protests or defends within the first conflict stays in it, unless the story follows the line
+with an act or a reply on another good.
+
+**Precedence for the numbers that collide** (stage 2; the first that fits wins, the other goes in
+`doubts`):
+- **A creature treated as a product or an experiment:** **2.4** when whoever uses, disposes of or
+  is detached from the creature is its maker or owner; **5.6** only when someone argues whether the
+  made being is a person at all; **7.3** only when the detached scientist is neither its maker nor
+  its owner, or the protocol itself is argued; **2.1.1** only when someone other than the maker or
+  the buyer harvests, sells or uses it.
+- **Bettering humans:** **1.4** when the aim is to remove disease, disability or imperfection, or
+  to enhance (eugenic sterilisation and prevention of births included); **1.3** when a designed
+  social order is set against a given one; **1.1** when the making or the power itself is held
+  wrong. Eugenic sterilisation is also 2.3.1 only when public health or the public purse is argued
+  in a scene of its own.
+- **Kinds and natures:** a made being's nature resurfacing is 5.2; it, or a hybrid, is also 1.5
+  only when someone argues the boundary of kinds.
+- **Destroying to prevent:** 2.9 only when those destroyed are the future evildoers themselves (the
+  Hitler clones, the Daleks); killing innocents of one's own group or of mankind to prevent an evil
+  is 2.3.1.
+
+**Central** (test, stage 2): the tension launches the main plot of the genetic thread and is
+staged again, or the climax is set in it, or the resolution settles it; removing it would change
+what the characters do in the climax or how the genetic thread ends. Several can be central. A
+premise that only sets the story going, a backdrop, a frame whose outcome is not given, a conflict
+argued in one scene that the resolution does not settle, a cost the resolution names, a closing
+vow, and a conflict that arises only in the last scene are secondary. Centrality is judged within the genetic thread, not the whole work: in a work whose
 genetics is a subplot, a conflict the genetic thread's resolution turns on is central (stage 1b,
 2026-12-11). The same number may be recorded twice in one work for two distinct conflicts, each
 with its own bearers and its own answer (a rescue and a self-sacrifice, both 2.3.1; stage 1b,
@@ -58,7 +96,7 @@ genetics is not read.
 
 | Mode | What the story shows | Example |
 |---|---|---|
-| **dilemma** | one character holds both poles, torn or undecided between them | a guard between his duty to the rules and his sympathy for the man he should report |
+| **dilemma** | one character holds both poles, torn or undecided between them, and the hesitation is shown (a self-sacrifice with no hesitation shown is not a dilemma) | a guard between his duty to the rules and his sympathy for the man he should report |
 | **opposition** | each pole carried by a different character, and the story gives both their due. A harmed character who resists, flees, fights back or argues carries its pole: a villain and a victim who resists are an opposition | the entrepreneur's dream against the scientist's warning |
 | **implicit** | one pole carried by a character; the other only harmed, with no character acting or speaking for it: it is the viewer's, who recognises the problem at once. The story has already chosen | the corporate villain who sacrifices an unseen public for profit |
 
@@ -73,9 +111,10 @@ genetics is not read.
 | Answer | Meaning |
 |---|---|
 | **pole** | the work sides with one pole (say which) |
-| **compromise** | the work endorses both, or settles on a resolution that keeps both |
-| **open** | the work presents both and does not settle it |
-| **tragic** | the bearers of both poles are destroyed; both goods affirmed, the one-sided bearers ruined |
+| **compromise** | the work endorses both, or settles on a resolution that keeps both goods (a cost paid by the winning side is not a compromise; keeping the old labels while changing the substance is the new side, not a compromise) |
+| **open** | the work presents both and does not settle it (an ending left ambiguous) |
+| **no_ending** | the dossier does not tell how the conflict ends and the work has not shown which side it takes; if it has shown it, give that side and note the missing ending in `doubts` (stage 2) |
+| **tragic** | only when the work affirms both goods and the bearers of both poles are ruined; not when it endorses one side, nor when one side or its institution survives or profits |
 
 Every class has an answer:
 - **classes 1, 2, 3 and 7:** the table above, read as **the side the work endorses**, not who wins
@@ -84,10 +123,14 @@ Every class has an answer:
   answer is the side the work argued before the twist, if it argued one; **open** only if it
   never chose (stopped run, 2026-12-11; replaces the stage 1b ruling that a twist makes it open). **Tragic** only when the bearers of both poles are ruined,
   not when one side survives or profits;
-- **class 4** (4.1 and 4.2): the outcome of the struggle: **overcome** · **survived_at_cost** ·
-  **lost** (for 4.1: the risk taken and the growth achieved; achieved at a cost; refused or failed);
+- **class 4** (4.1 and 4.2): the outcome of the struggle: **overcome** (only when the dossier says
+  the threat is ended) · **survived_at_cost** (alive, with heavy loss) · **lost** (the person dies or
+  the struggle is abandoned) (for 4.1: the risk taken and the growth achieved; achieved at a cost;
+  refused or failed); **no_ending** when the dossier does not say;
 - **class 5:** the account of us that the **story world** bears out (what happens, not where the
-  work's sympathy lies): **pole** (the account borne out) · **compromise** (both, in part) · **open**;
+  work's sympathy lies; in *Code 46* destiny is borne out and freedom mourned: destiny): **pole**
+  (the account borne out) · **compromise** (events bear out both, in part; a character's statement
+  is not an event) · **open** · **no_ending**;
 - **class 6:** the treatment of the other that the work endorses (not the treatments it shows):
   **brother** · **included** · **tolerated** · **attacked**.
 
@@ -103,7 +146,10 @@ Nature and tradition are akin: both are given, both sacred.
   The clear defiance is the act of creating a being itself. (Whether the making defines the
   creature is another question: 5.6.) A made threat stages 1.1 only when someone in the story carries the will to make
   it or argues against making it; a maker who exists only in the backstory gives 4.2 alone (stage
-  1b, 2026-12-11). *Jurassic Park*, *Deep Blue Sea*, *Alraune*.
+  1b, 2026-12-11). **The defiance** (stage 2): 1.1 needs, besides the will to make, someone who
+  names the making as wrong or a catastrophe that follows from the making itself; harm from the
+  maker's other crimes or from his use of the creature is 2.1.1 or 2.4, not 1.1. *Jurassic Park*,
+  *Deep Blue Sea*, *Alraune*.
 - **1.2 Mortality.** Accepting our finitude and letting the dead go · going on living, and bringing
   back those we love. *Godsend*, *Womb*, *The 6th Day*; *Blade Runner* (the demand for more life).
   Choosing one's own death stages the tension of its motive: to end suffering, 1.2.1; as a
@@ -121,8 +167,9 @@ Nature and tradition are akin: both are given, both sacred.
   or others a life of suffering, is a case (*The Black Stork*). Forgoing children so as not to pass on a hereditary disease is a case: the duty to
   the children who would be born with it (first pole) against the parents' wish for children, the
   given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11). Preventing the births of
-  children expected to be born unfit (eugenic birth control, sterilisation) is a case. "The
-  Masterpiece Society",
+  children expected to be born unfit (eugenic birth control, sterilisation) is a case. **Enhancement** above
+  the human norm (super-soldiers, a designed superiority, positive eugenics) is a case: improving on
+  the given is the first pole (*One Piece*, *Yor*; stage 2). "The Masterpiece Society",
   *Tomorrow's Children*.
 - **1.5 Purity against mixture.** The boundaries of kinds kept pure (human and animal, species,
   lineages) · mixture and crossing, as enrichment or a new kind of life. Mixing caused by an alien
@@ -135,7 +182,7 @@ What we should do; no general rule settles them.
 
 - **2.1 One's own life against duty to others.** One's own life, desires and interests (money,
   power, pleasure, credit and recognition), and those of one's own (my child before others) · the
-  welfare of others. Greed is only its extreme. *Jurassic Park* (profit), *Multiplicity*. When the
+  welfare of others. Greed is only its extreme. *Jurassic Park* (profit). When the
   claim against one's own life comes from one's own child, spouse or parent (a career against the
   family), it is 2.3; 2.1 is one's own interests against people outside the relation.
   - **2.1.1 Using another for one's own ends.** Not failing to help, but harming someone, using
@@ -149,7 +196,7 @@ What we should do; no general rule settles them.
 - **2.3 The obligations of a relation against freedom or another duty.** What a relation (parent
   and child, siblings, partners, class, community, loyalty, a secret kept) demands · the
   individual's freedom, or another duty that pulls against the relation. *Starbuck*, *Switched at
-  Birth*. A claim from one's own child, spouse or parent against one's own interests (a career
+  Birth*, *Multiplicity* (a career against the family). A claim from one's own child, spouse or parent against one's own interests (a career
   against the family) is 2.3, not 2.1. Cases: **forbidden kinship**, the taboo of a kin relation (first pole: the relation's
   obligation) against love (second pole: freedom) (*Code 46*, *Womb*); **loyalty to a partner**
   against an urgent duty to others (*Extraordinary Measures*); **a woman's choice over her
@@ -228,7 +275,10 @@ The struggle to overcome; the opponent is a weakness or a force, not a value.
   *Starbuck* (an immature man grows into a father).
 - **4.2 Humans against nature.** People must survive a natural force: a catastrophe, an epidemic,
   a predator, a hostile environment. Say where the threat comes from: natural, or made and released
-  by humans (then it is also 1.1 when someone in the story carries or opposes the making). *Outbreak*, *Contagion*, *The Andromeda Strain*.
+  by humans (then it is also 1.1 when someone in the story carries or opposes the making). **A
+  hereditary or chronic disease** fought by a person or a family is a case (*Lorenzo's Oil*, *Still
+  Alice*; stage 2). An opponent with ends of its own (invaders, a villain) is not a force: 4.2 needs a
+  threat without a will, or one the story treats as such. *Outbreak*, *Contagion*, *The Andromeda Strain*.
 
 ## 5. Contested accounts of human nature
 
@@ -245,7 +295,9 @@ What we are; answered by the account the story world bears out.
   circumstances made me. When heredity simply wins and no one tries to be otherwise, it is 5.2,
   not 5.1; a made being's nature resurfacing against its training is 5.2 (and 1.5); others
   changing a person by upbringing or therapy (a conversion camp, a creature taught to be good) is
-  5.2. *The Bad
+  5.2. Whether heredity itself
+  is fixed or can be directed by environment and training (Michurin's directed heredity against
+  Mendelism, *Life in Bloom*) is a case (stage 2). *The Bad
   Seed*, *Trading Places*, "Eve".
 - **5.3 Original against copy.** Each of us is unique, and a copy defies our identity · a copy is,
   or can be, the same person. *Moon*, *The 6th Day*, *Multiplicity*, *Womb*.
@@ -283,8 +335,9 @@ The goods of inquiry itself, whoever carries them (lay or expert).
   persistence, urgency, the refusal to wait (a child is dying now), by an outsider or by an expert
   who breaks the rules. *Extraordinary Measures*, *Junior*, *Contagion*.
 - **7.3 Detachment against care.** The scientist's detachment, the subject as a case and the
-  protocol first · care and attachment to the subject as a being. *Junior*, *Pokémon: The First
-  Movie* (the clone treated as a mere experiment).
+  protocol first · care and attachment to the subject as a being. *Junior* (the protocol against the
+  fetus the scientist carries). When the detached scientist is the creature's maker, it is 2.4
+  (*Pokémon: The First Movie*).
 
 ## Not on this list
 

@@ -1,4 +1,4 @@
-# Coding genetics stories, 6: elemental tensions (draft 12, 2026-12-11; revised after stage 1, 1b and the stopped run)
+# Coding genetics stories, 6: elemental tensions (draft 13, 2026-12-11; revised after stage 1, 1b, the stopped run and stage 2)
 
 ## What an elemental tension is (curator, 2026-12-10)
 
@@ -93,6 +93,28 @@ mirrored in `pilot/tension_sheet.md`):
 - an institution covering up its own wrongdoing is 2.1.1; family claims are 2.3 (repeated there);
 - class 6 running both ways is one entry; a truce answers `tolerated`.
 
+**After stage 2** (curator, 2026-12-11; `study/stage2/results.md`, the adjudicators' feedback;
+written out in `pilot/tension_sheet.md`):
+- **precedence** for the numbers that collide: a creature treated as a product or an experiment
+  (2.4, then 5.6, 7.3, 2.1.1), bettering humans (1.4, 1.3, 1.1), kinds and natures (5.2 before
+  1.5), destroying to prevent (2.9 only for the future evildoers themselves, else 2.3.1); and
+  each bearer's good mapped onto the first number's poles before a second number is given;
+- **a test for centrality:** central when the tension launches the genetic thread's main plot and
+  is staged again, or the climax is set in it, or the resolution settles it; a premise, a backdrop,
+  a one-scene debate the resolution does not settle, a cost the resolution names or a closing vow
+  is secondary;
+- **carrying a pole:** by acting or speaking for its good; a victim who only suffers or complies
+  carries none; the dossier's framing lines, critics and makers' statements carry nothing; an
+  implicit tension needs a harm the story weighs; 1.1 needs someone who names the making as wrong
+  or a catastrophe from the making itself; a dilemma needs the hesitation shown;
+- **answers:** `no_ending` (new) when the dossier gives no ending, kept apart from `open`;
+  `tragic` only when both goods are affirmed; a cost paid by the winner is not a compromise; class
+  4 outcomes defined; class 5 compromise needs events, not statements;
+- **cases:** enhancement (1.4); a hereditary or chronic disease (4.2), whose force has no will;
+  fixed against directed heredity (5.2, *Life in Bloom*, the one new tension of the run);
+- **examples corrected:** *Multiplicity* is 2.3 (career against family), not 2.1; *Pokémon: The
+  First Movie* is 2.4, not 7.3 (the detached scientist is the maker).
+
 The mode is not coded: it is computed, because the three say different things (a dilemma makes the
 viewer feel the pull, an opposition argues it, an implicit tension takes the answer for granted).
 **dilemma:** one agent with acts or motives on both poles, a change of motive, a `doubting` or
@@ -113,6 +135,7 @@ toward genetics, `3_judgements.md` §4), and the answer is derived:
 | **a pole** | the elements of one pole endorsed, those of the other condemned |
 | **compromise** | the elements of both poles endorsed, or a resolution that keeps both (a practice `contained`, a being accepted on terms) |
 | **open** | the work presents both and does not settle it (`contested`) |
+| **no_ending** | the dossier does not tell how it ends, and the work has not shown its side (stage 2) |
 | **tragic** | the bearers of both poles are destroyed (Hegel's tragedy: both goods affirmed, the one-sided bearers ruined), read from the fates |
 
 Some classes have their own answers (pilot, 2026-12-11: every class now has one):
@@ -214,7 +237,8 @@ as a general rule.
   screening and selection. Letting a disabled newborn die, to spare it or others a life of
   suffering, is a case (*The Black Stork*; stage 1: one analyst recorded it as new). Forgoing children so as not to pass on a hereditary disease is a case: the duty to
   the children who would be born with it (first pole) against the parents' wish for children, the
-  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11).
+  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11). Enhancement above the
+  human norm (super-soldiers, a designed superiority, positive eugenics) is a case (stage 2).
 - **In the coding:** `prevent` and `create{selection}` with purpose `heal`, `enhance` or
   `shape_heredity`; `rule` by heredity; ideas of claim `health` or `body`; the lives of carriers
   (`genetic_status: disease_variant`) and the judgement on them.
@@ -514,7 +538,9 @@ The struggle with ourselves to grow (Schwartz: openness to change against conser
 - **Answer:** overcome · survived at a cost · lost (the post-apocalyptic world): from
   `practice_at_end` of the pathogen or released product (`abolished`, `contained`,
   `continues_open`) and the fates of the populations.
-- **Examples:** *Contagion*, *Outbreak*, *The Andromeda Strain*, *Annihilation*, *Helix*.
+- **Examples:** *Contagion*, *Outbreak*, *The Andromeda Strain*, *Annihilation*, *Helix*. A
+  hereditary or chronic disease fought by a person or a family is a case (*Lorenzo's Oil*, *Still
+  Alice*; stage 2); an opponent with ends of its own is not a force.
 - **In the coding:** agents with agency `nonvolitional`, `instinctive` or `none` (a pathogen, an
   organism, a spontaneous mutation) whose harm falls on a population; the `origin` of the threat
   (`natural` against `engineered`) and the acts that released it (`free`, with `caused_by`); the
@@ -548,7 +574,9 @@ culture is their old name.)
 ### 5.2 Nature against nurture
 - **Accounts:** I am my biological endowment · I am what my environment made me (upbringing,
   circumstances; Pygmalion).
-- **Examples:** *The Bad Seed*, *Alraune* (nature); *Trading Places*, *Twins* (a test).
+- **Examples:** *The Bad Seed*, *Alraune* (nature); *Trading Places*, *Twins* (a test). Whether
+  heredity itself is fixed or can be directed by environment and training is a case (*Life in
+  Bloom*: Michurin's directed heredity against Mendelism; stage 2).
 - **In the coding:** the tested idea in asserting form ("heredity decides X"), `borne_out`; `raise`,
   `substitute` and swaps with `by_heredity: yes`; `expression`; `shares_genome_with` raised apart.
 - **Told apart from 5.1** by `decided_by`: `upbringing` or `circumstances` (5.2, *Trading
@@ -658,8 +686,8 @@ The first tensions about science itself: two goods of inquiry that pull apart, w
 - **Poles:** the scientist's detachment, the subject as a case and the protocol first · care and
   attachment to the subject as a being.
 - **Examples:** *Junior* (the protocol says terminate at three months; the scientist carrying the
-  fetus comes to want the child); *Pokémon: The First Movie* (the clone treated as a mere
-  experiment).
+  fetus comes to want the child). When the detached scientist is the creature's maker, it is 2.4
+  (*Pokémon: The First Movie*; stage 2).
 - **In the coding:** a scientist's `use` of a subject (purpose `know`) and that scientist's or
   another's `care` or `accept` of it; a change of `attitude_to_own_work` or of `warmth`; a `halt`
   or a protocol defied for the subject's sake; the judgements.

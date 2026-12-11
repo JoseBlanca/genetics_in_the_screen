@@ -51,7 +51,8 @@ Nothing changes in the project data until a pilot has been run.
    key, like biological ontologies (curator). Several values may apply where the slot says so.
 6. **Sentinels.** Every slot can take `none` (coded, nothing there), `not_stated` (the dossier does
    not say) or `not_applicable` (cannot apply; set by rule where the documents say so). No slot is
-   left empty.
+   left empty. This holds even where a slot's list of values does not show the sentinel (`mind`,
+   `knows_origin`, `regime`, `expression`: stage 2).
 7. **No framework is neutral, but bias can be limited** (curator, 2026-12-10). Every coding is a
    view of what matters; the action template is already a view of responsibility. The coding is
    built in three layers of rising inference, kept apart:
@@ -98,11 +99,23 @@ Nothing changes in the project data until a pilot has been run.
 - A series entry whose genetics is one continuing story is coded as one arc. A series entry with
   no continuing genetic story (a procedural or anthology series such as CSI) gets the coding note
   `anthology` and only its context.
-- A series entry with **a continuing genetic arc and stand-alone genetic episodes** (curator,
-  2026-12-11, after the stopped stage 2 run) is coded in **units**: the arc, and each stand-alone
-  episode the dossier describes. Every action records its `unit`. The arc and each episode are
-  judged independently: each has its own minimum set, its own derived values and its own
-  `analyst_reading`. The series entry's own values pool the contributions of all its units.
+- A series entry with **more than one genetic story** (curator, 2026-12-11, after the stopped stage
+  2 run; extended after stage 2) is coded in **units**: each continuing genetic arc, named by a
+  short label (`"Asgard"`, `"Egghead"`), and each stand-alone genetic episode the dossier
+  describes. This covers an arc with stand-alone episodes, several arcs, and both. Backstory shared
+  by several units is coded once, in the first unit it serves, and referred to by `caused_by` from
+  the others. Every action records its `unit`. Each unit is judged independently: its own minimum
+  set, its own judgements (a participant in two units is judged in each, since the work may judge
+  it differently in each), its own derived values, `central_conflict` and `analyst_reading`. A
+  participant's `narrative_role` is the one it has in the unit where it matters most; a different
+  role elsewhere goes in `doubts`.
+- **Pooling units** (after stage 2): the series entry's values come from the units' derived values,
+  not from adding their contributions, so that many short episodes do not outweigh an arc. Each arc
+  counts as one vote, and all the stand-alone episodes together count as one vote (their own pooled
+  value, by the same rule). Neutral votes are set aside; among the rest, the result is `mixed` when
+  the smaller side has at least a third of the votes, else the larger side; all neutral gives
+  neutral. A series of very many episodes with a one-paragraph dossier is coded as one arc and
+  marked thin in `doubts`.
 - **An episode that is one part of a serial** (Part I of a two-part story) may take into account
   what happens in the following part (curator, 2026-12-11): if the dossier of that part exists in
   `data/dossiers/`, the coder may read it for the resolution, quoting it with its id in `evidence`.

@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 12, 2026-12-11; stage 1, 1b and stopped-run fixes)
+# Coding genetics stories, 2: facts (draft 13, 2026-12-11; stage 1, 1b, stopped-run and stage 2 fixes)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -211,7 +211,8 @@ Level-1 criterion: **what the act changes in the patient.**
 act
 ├── existence          whether a being exists
 │   ├── create         a new being or genetic product begins to exist by design or technique
-│   │                  (clone, engineer, hybridise, IVF, a vaccine or virus made in a lab)
+│   │                  (clone, engineer, hybridise, IVF, a virus, vaccine or enzyme made in a
+│   │                  lab; not a drug or other chemical substance: §2.4)
 │   ├── transmit       a new being is conceived by ordinary descent and inherits a variant the
 │   │                  story cares about
 │   └── prevent        stops a being from being conceived, born or reproducing (sterilisation,
@@ -321,7 +322,8 @@ made being's reproduction), or with `by_heredity: yes`; or `discover`, `reveal` 
 genetic fact (its `trait` is not `none`); or a `use` that takes DNA or other genetic material for
 its genetic content (to clone, to sequence, to extract or transfer genes: draining a man for his
 DNA); blood counts only when taken for its genes, not for a transfusion, food or a non-genetic
-serum (stage 1b, 2026-12-11); or any act with `by_heredity: yes`. An abortion or a
+serum (stage 1b, 2026-12-11); or a `care` or `damage` done with a biological agent; or any act
+with `by_heredity: yes`. An abortion or a
 contraception for other reasons (social, personal) is a `prevent` that is not genetic (stage 1,
 2026-12-11: *Where Are My Children?* keeps its eugenic acts on the thread, not every abortion).
 
@@ -343,6 +345,17 @@ for the race (*My Daughter Hildegart*: `raise`, technique `upbringing`). This is
 nature-versus-nurture stories and the eugenics of conduct enter the genetic thread. Kinship used
 only as leverage (a threat to a villain's son, a hostage taken because he is someone's child) is
 not `by_heredity`: the act is not done because of what the patient inherits.
+
+**Biological agents against drugs** (curator, after stage 2). Writers seldom separate genetics from
+biotechnology, so the study draws a conventional line. A **virus, vaccine, enzyme, antibody or
+engineered cells** is a biological agent: making it is a `create`, and treating, protecting or
+harming with it is genetic (`care` or `damage`, technique `biologic`). *Extraordinary Measures*'s
+enzyme and *Contagion*'s vaccine are genetic. A **drug, oil, poison or other chemical substance** is
+pharmacology or chemistry, not genetics, even when made in a laboratory: making it is not a
+`create`, and treating or harming with it is a `care` or `damage` that is not genetic (*Lorenzo's
+Oil*; a chemical antidote). When the dossier does not say which a remedy is ("a cure", "a
+serum"), the work's own framing decides: biological or genetic words (strain, antibodies, gene,
+DNA) make it a biological agent; otherwise it is a drug.
 
 `by_omission` (`yes` · `no`), coded on every action with an intentional agent: the agent is
 responsible for the outcomes by **failing to do** something it should have done (the company that
@@ -397,6 +410,8 @@ technique (genetic actions; several allowed)
 ├── environment    upbringing · swap (nurture interventions done `by_heredity`: a controlled
 │                  upbringing, exchanged lives)
 ├── reading        molecular_test · inference (records, resemblance, symptoms, deduction)
+├── biologic       treating, protecting or harming with a virus, vaccine, enzyme, antibody or
+│                  engineered cells (genome unchanged; §2.4)
 ├── unexplained    genetics is named, no mechanism given
 ├── none           no genetic method (the act is genetic by its patient, product or reason)
 └── not_stated
@@ -484,7 +499,8 @@ domain
 `valence`: `harm` · `benefit` · `none` (from the patient's side).
 `foresight` (intentional agents only; else `not_applicable`): `intended` (what the agent sought,
 or the chosen means) · `foreseen` (the dossier says the agent knew of the risk or was warned) ·
-`unforeseen` · `contested` (the story leaves it open).
+`unforeseen` · `contested` (the story leaves it open) · `not_stated` (the dossier does not say
+whether the agent knew; stage 2).
 `after` (optional): for an outcome that happens later in the story than its act, the `order` of the
 last action before it (Roy's built-in lifespan ends after his meeting with Tyrell; an inherited
 disease shows in adulthood). Without it, the outcome happens with the act.
@@ -576,7 +592,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 | S5 | **Consequences are outcomes** of the act that caused them, unless a participant acts anew or a non-volitional process reaches new patients. |
 | S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the person who orders (or the organisation, when no person is named) is the `instigator` (§2.10). A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
 | S7 | **Speech** is an action when it moves a fact about the genetic thread (`reveal`, `conceal`) or urges a course of action or voices an idea about it (`argue`). Narration and title cards that state a view are `argue` with agent `the_work`. |
-| S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`; the target is a guide, never a reason to drop an action the rules protect. |
+| S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. The target counts only the actions not protected below (stage 2): a film with many protected acts may exceed it without merging them. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`; the target is a guide, never a reason to drop an action the rules protect. |
 | S9 | **Ends of stories.** For each participant central to the genetic thread, code the action that ends its story (death, transformation, confinement, escape, a reward) if the dossier states it. This is how fates are recorded. |
 | S10 | **Natural inheritance.** The agents of `transmit` are the parent or parents the story names as the source of the variant (a parent the story does not name is `not_stated`); the child is the `product`. Agency is `nonvolitional`, or `intentional` when the dossier says the parents knew of the risk (then foresight applies). |
 | S11 | **Works where genetics is only mentioned** (scope `mention`): code only the genetic actions, the actions done because of a genetic status, and the ends of beings with a genetic status (coding note `minor`). |

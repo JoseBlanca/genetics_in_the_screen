@@ -222,3 +222,60 @@ problem (show the case); otherwise work within them.
     ruling); one conflict, one number, with a scene test (T2); 5.1 and 5.2 (T3); the maker of 2.4
     (T4, T5); a proved warning carries its pole (T6); 1.1 and 7.2 (T7); new cases (T8, T9); class 6
     (T10); an institution's cover-up is 2.1.1 (T11); family claims under 2.3 (T12).
+
+## After stage 2 of the study (curator, 2026-12-11; `study/stage2/results.md`)
+
+- **Acts that touch a genetic programme or its products point by their purpose** (`3_judgements.md`
+  draft 10 §4; §6 point 1 of the results). The fixed `−1` worked readings (halting, banning,
+  passing, declining a test, hiding a result, reversing an alteration, exposing a programme, an
+  upbringing overcoming an engineered nature, a maker destroying its product, others ending a
+  threat) become one question: does the act keep the programme going (`+1`), end it when that is
+  what it is done for (`−1`), or touch it only on the way to another end (`0`)? It fixes the sign of
+  condemned acts done for other ends (*Dual*, "Family Gay", *Ultraviolet*), the act that fits both
+  "a maker controlling" and "a maker destroying" (*The Witch: Part 2*), and the moral hesitation
+  over destroying a programme's products, which now points `0` (the Daleks). The next stage checks
+  that direction agreement holds.
+- **A genetic MacGuffin counts** when it has a maker or is acted on as a product of science: the
+  study measures what the authors think of genetics, which need not be a major plot point when the
+  portrayal is clear. Prominence and register do not weigh in the derivation (results §6 point 6).
+  The plot-device rule (no act of the practice and nobody acting on it as a product of science: `0`)
+  stays.
+- **Practitioners are judged by their genetic work, not their character** (`3_judgements.md` draft
+  10 §4; results §6 point 3). Good intentions do not redeem the practice: a well-meaning scientist
+  whose work brings disaster is the classic lesson that such power should not be wielded, even by
+  good people, so the act is `condemned` and the scientist `contested` or `condemned`, never
+  `endorsed` (*Hobbs & Shaw*). A practitioner who is neither maker nor sponsor enters the third
+  tier when the work endorses or condemns their genetic work. Sympathy for a made being, or for a
+  practitioner as a person, does not enter the portrayal (it goes to `identity_stance`): in a
+  Frankenstein where the town loves the monster, the doctor is still a negative figure.
+- **No minimum weight before a tier decides** (results §6 point 2, declined): it would make a clear
+  MacGuffin portrayal neutral (*Hobbs & Shaw*). The tier rule and the "a third" threshold for `mixed`
+  stay as they are. *Rightful Heir* and *Starbuck* are to be checked in the next stage under the
+  revised rules (they look like the wrong elements judged, not too little weight).
+- **Biological agents against drugs** (`2_facts.md` draft 13 §2.4; results §6 point 4): a
+  conventional line, since writers seldom separate genetics from biotechnology. A virus, vaccine,
+  enzyme, antibody or engineered cells is a biological agent: making it is a `create` and treating
+  or harming with it is genetic (technique `biologic`; *Extraordinary Measures*, *Contagion*'s
+  vaccine). A drug, oil, poison or other chemical substance is pharmacology or chemistry, not
+  genetic, even when made in a laboratory (*Lorenzo's Oil*).
+- **Genetics as the work understands it** (`3_judgements.md` draft 10 §4; point 5): the portrayal
+  measures the view of what the work's makers present as genetic science. *Life in Bloom* is
+  positive: it favours what it takes for true genetics (Michurinism), and its attacks on Mendelism
+  point `0`. Its new tension, fixed against directed heredity, is recorded as a case of 5.2, not as
+  a new number.
+- **Points 7 to 10** (results §6), decided by the analysis where the curator left it to it:
+  - the curator reads six works the rulings do not settle (`study/stage2/curator_reading.md`);
+  - units (`1_foundations.md`): a series with more than one genetic story is coded in units, each
+    continuing arc named and each stand-alone episode; participants judged in each unit; the series
+    pools the units' derived values, each arc one vote and the stand-alone episodes together one;
+    action `order` unique within the work (`pilot/format.md`); the S8 target counts only the
+    actions the rules do not protect; every slot takes the sentinels even where its list does not
+    show them (`foresight: not_stated` added);
+  - the tension sheet (`6_tensions.md` draft 13, `pilot/tension_sheet.md`, `pilot/tension_format.md`):
+    precedence for the numbers that collide, and a test for centrality (both approved by the
+    curator); what carries a pole and what an implicit tension needs; 1.1's defiance narrowed; the
+    answer `no_ending` apart from `open`; `tragic`, `compromise`, class 4 and class 5 answers made
+    precise; enhancement under 1.4; a hereditary disease under 4.2; the *Multiplicity* and
+    *Pokémon* examples corrected;
+  - the prompts tell agents that temporary files go in their own folder too.
+

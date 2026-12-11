@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 9, 2026-12-11; directions judged by the analyst)
+# Coding genetics stories, 3: judgements (draft 10, 2026-12-11; directions judged by the analyst, acts against genetics by their purpose, practitioners by their work)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -158,6 +158,14 @@ whether it is good: whether the work approves enters through the judgement. A pl
 society by genetic means is `+1` (it advances genetic intervention); the work condemning it makes
 its contribution negative.
 
+**Genetics as the work understands it** (curator, after stage 2). The portrayal measures the
+work's view of what its makers present as genetic science and intervention, from their point of
+view (§1, rule 5), not of today's genetics. A work that champions a science of heredity we now
+know is false, and attacks the genetics of its day as a false science, is positive about genetics
+as it understands it: *Life in Bloom* (Michurin, 1949) celebrates directed heredity and the
+breeder who practises it, so its planned breeding points `+1`, and its attacks on Mendelism, a
+quarrel within the science as the makers see it, point `0`.
+
 **Which elements can point** (curator, after stage 1b): what is measured is how genetics and its
 practitioners are portrayed, so an element can have a direction when it helps to show that, whether
 it is genetic or not: the genetic acts; the acts of a maker, scientist or their institution in the
@@ -165,6 +173,21 @@ work that makes, alters or studies beings, also when the method is not genetic (
 bodies from corpses in *Flesh for Frankenstein*); and the acts for or against that work or its
 products. A genetic element that is only a device of the plot, with no act of the practice shown and
 nobody acting on it as a product of science, shows nothing about genetics or its practitioners: `0`.
+A genetic MacGuffin that has a maker or is acted on as a product of science counts like any other
+genetic element: what is measured is what the work's authors think of genetics, and that need not
+be a major plot point when the portrayal is clear (curator, after stage 2). Prominence and register
+do not weigh.
+
+**Practitioners are judged by their genetic work, not their character** (curator, after stage 2).
+For the portrayal, a maker, sponsor or other practitioner is judged by how the work presents their
+genetic work, not by how likeable they are. Good intentions do not redeem the practice: a
+well-meaning scientist whose work brings disaster is the classic lesson that this power should not
+be wielded, even by good people. The act is `condemned` when the work shows it bringing the harm,
+whatever its motive, and the scientist is `contested` (Hammond) or `condemned`, never `endorsed`
+(the sympathetic maker of the virus in *Hobbs & Shaw*, meant for vaccines). A practitioner who is
+neither the maker nor a sponsor (a sympathetic geneticist whose work others misuse) enters the
+third tier when the work endorses or condemns their genetic work. Sympathy for them as a person,
+like sympathy for a made being, does not enter the portrayal.
 
 **Worked readings** (guidance from the pilot and stages 1 and 1b, not a closed list; when a case
 differs, apply the question above and say why):
@@ -178,18 +201,31 @@ differs, apply the question above and say why):
   hereditary disease, a planned eugenic upbringing: `2_facts.md` §2.4), so that a work presenting
   it as wise or a duty is positive from its makers' perspective (§1, rule 5). Makers and sponsors as
   participants: usually `+1`.
-- Halting a project, banning a technology (not a rule that imposes a genetic order), and genetic
-  acts done to defeat a genetic classification or regime (passing as valid, declining a test,
-  hiding a result, reversing an alteration, exposing a secret programme): `−1`. *GATTACA*: Vincent's
-  endorsed deceptions count against the genetic order. An upbringing that overcomes an engineered
-  nature resists the fate the intervention tried to dictate: `−1`.
-- Acts on a product: what matters is what the act does to the practice. A maker exploiting,
-  controlling or punishing its product carries the practice on (`+1`: a maker's condemned cruelty
-  to its creature counts against genetics, the Frankenstein pattern; Elsa mutilating Dren in
-  *Splice*). A maker destroying or disabling its product to end its threat or undo the work
-  renounces it (`−1`), as do others ending a threat that comes from the being's making (the heroes
-  destroying the monster; the recombinant soldiers made to hunt the hero in *Avatar: The Way of
-  Water*). Acts on a made being for what it is as a person, by fear, prejudice, cruelty or
+- **Acts that touch a programme or its products point by their purpose** (curator, after stage 2;
+  replaces fixed `−1` readings for halting, banning, passing, declining a test, hiding a result,
+  reversing an alteration, exposing a programme, an upbringing overcoming an engineered nature, a
+  maker destroying its product and others ending a threat, which gave the wrong sign whenever the
+  work condemned such an act done for another end). Ask: **does the act keep the genetic programme,
+  practice or regime going, or end it?**
+  - It **keeps it going** (protects, hides, completes or enforces it): `+1`. A secret institute
+    killing an escaped subject to keep its programme secret (*The Witch: Part 2*); a maker
+    exploiting, controlling or punishing its product (a maker's condemned cruelty to its creature
+    counts against genetics, the Frankenstein pattern; Elsa mutilating Dren in *Splice*).
+  - It **ends, undoes, escapes or defeats it, and that is what it is done for**: `−1`. Halting a
+    project; banning a technology (not a rule that imposes a genetic order); passing, declining a
+    test or hiding a result to defeat a genetic classification (*GATTACA*: Vincent's endorsed
+    deceptions count against the genetic order); reversing an alteration to undo the work; exposing
+    a secret programme; an upbringing that overcomes an engineered nature, against the fate the
+    intervention tried to dictate; a maker destroying or disabling its product to end its threat or
+    undo the work; others ending a threat that comes from the being's making (the heroes destroying
+    the monster; the recombinant soldiers made to hunt the hero in *Avatar: The Way of Water*).
+  - It is done **for another end** and only touches the programme or its product on the way: `0`.
+    A murderer passing as their clone to escape justice (*Dual*); a police step aimed at a crime,
+    not at the programme; an attempt to "cure" a trait for what it is, not because it was made
+    (conversion therapy on a man made gay by a gene in "Family Gay").
+  When one act could be read both ways (a maker controlling or destroying its product), this
+  question decides it, and the reason line says which.
+- Acts on a made being for what it is as a person, by fear, prejudice, cruelty or
   compassion (capturing, freeing, protecting, persecuting it), and fights in which its making plays
   no part: usually `0`; their meaning goes to `identity_stance`. Self-defence against a made being
   is not by itself a view of the science.
@@ -199,16 +235,21 @@ differs, apply the question above and say why):
   point `0` here: they have their own values below. An idea that proposes a practice (breeding
   people as carefully as animals, sterilising carriers) points `+1` even when it rests on a
   hereditarian claim; the claim itself (evil is inherited) points `0` and goes to `heredity_stance`. A character's moral hesitation over a genetic
-  act (`2_facts.md` §2.3) points like an `argue` against that act.
+  act (`2_facts.md` §2.3) points like an `argue` against that act. A hesitation over ending a
+  programme or destroying its products is not a view in favour of the science unless the work
+  shows it as one: `0` (the Doctor's scruple over destroying the Daleks is a scruple about killing,
+  curator, after stage 2).
 - `0` as a rule: products and victims as such (sympathy for a clone is not a view of cloning);
   genetic change with no human agent, natural or alien, and the acts of a pathogen or product;
-  therapy that does not alter or select genes (a drug, an enzyme: *Extraordinary Measures*); acts
+  therapy with a drug or other chemical substance (*Lorenzo's Oil*; a therapy with a virus,
+  vaccine, enzyme or antibody is genetic, `2_facts.md` §2.4, and points like any genetic act: the
+  enzyme of *Extraordinary Measures*, the vaccine that ends *Contagion*'s pandemic, `+1`); acts
   of kinship done because of a genetic tie (*Starbuck*); a test used only to identify a person or
   their kin (forensics alone is no view of genetics).
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `contested` and `unmarked` 0).
 Then by tiers: **every action with a non-zero direction** first, then abstract participants
-(practices, knowledge, ideas), then makers and sponsors. The highest tier with a non-zero contribution decides. In that tier, the result is `mixed` only
+(practices, knowledge, ideas), then makers, sponsors and other practitioners. The highest tier with a non-zero contribution decides. In that tier, the result is `mixed` only
 when the smaller side carries at least a third of the absolute weight (with one +1 and four −1 the
 smaller side is a fifth: negative; with two +1 and three −1 it is two fifths: mixed); otherwise the
 sign of the sum decides (positive or negative). Nothing in any tier → neutral (stage 1, 2026-12-11:

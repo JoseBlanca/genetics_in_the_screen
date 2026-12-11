@@ -10,7 +10,13 @@ read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs
 
 All 32 agents finished. The results, the ranked feedback and the points for the curator are in
 `stage2/results.md`; the launch log is `stage2/launch.md`. The next step is the curator's decisions on
-`stage2/results.md` §6. Nothing is running. The section below is kept as the record of how the run
+`stage2/results.md` §6. Decided so far (`3_judgements.md` draft 10; `pilot/rulings.md`, "After stage 2"): point 1
+(directions by purpose), point 3 (practitioners by their genetic work, not their character) and
+point 6 (a MacGuffin counts; register does not weigh). Point 2 (minimum weight) is declined: the tier rule and the `mixed` threshold stay.
+Points 4, 5 and 8–10 are decided too (`2_facts.md` draft 13, `6_tensions.md` draft 13, the tension
+sheet and format, `1_foundations.md` Units, `pilot/format.md`, the prompts). Point 7: the curator
+reads the six works in `stage2/curator_reading.md` and gives the value each should have; that tests
+the revised rules before the next run. Nothing is running. The section below is kept as the record of how the run
 was launched.
 
 ## Start here: launch stage 2 (state on 2026-12-11, end of day)

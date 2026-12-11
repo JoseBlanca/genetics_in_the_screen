@@ -32,7 +32,7 @@ Write agents/codification/study/{STAGE}/{AJ}/<imdb_id>.tensions.json in the form
 ```
 
 `issue` is one of `presence`, `number`, `mode`, `answer`, `centrality`, `missed`. Agreements are not listed. Then write agents/codification/study/{STAGE}/{AJ}/feedback.md: the disagreements that recur, what in the sheet causes them, and the sheet changes that would prevent them (under 600 words). If the harness refuses to let you write it, put its full text in your final message instead. Validate that every JSON file parses.
-- If you write any helper script, put it in {SCRATCH}/{AJ}/ and nowhere else.
+- Any helper script or temporary file you write (scripts, extracts or dumps of a dossier, notes) goes in {SCRATCH}/{AJ}/ and nowhere else: never in {SCRATCH} itself or a shared file.
 
 Rules:
 - Read nothing else in agents/codification/ (not the coders' folders, not 6_tensions.md, 5_prototypes.md, pilot/tension_rules.md, pilot/compute_tensions.py, round2/), not data/titles/, nothing in source_data/ (copyrighted).

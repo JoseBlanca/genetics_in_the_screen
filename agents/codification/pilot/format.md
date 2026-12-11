@@ -16,6 +16,10 @@ analysts (T1, T2) work separately, with `tension_format.md`.
 
 And one `feedback.md` per agent (see the end).
 
+Every action's `order` is **unique within the work** (stage 2): two actions at the same point of
+the story take consecutive numbers, and in a work coded in units the numbering runs on across units
+without restarting, so that every `ref` names one action.
+
 Every value is a vocabulary term, a participant id, an action `order`, or a sentinel. No `null`:
 use `not_stated`, `not_applicable`, `none` as the documents say. Slots that take several values
 are always lists, even with one value. A term the coder misses goes in `proposals`, never in a
@@ -243,8 +247,9 @@ itself is tested. `analyst_reading` is required: the analyst's own reading of th
 after the derivation and never used to change it. In a series coded in units (`1_foundations.md`, Units),
 every action and every judgement carries `"unit": "arc"` or `"unit": "<episode title>"`, and
 `derived_by_unit` holds, for each unit, its own `science_valence`, `heredity_stance`,
-`overall_portrayal`, `identity_stance`, `working` and `analyst_reading`; `derived` then pools all
-the units. In every other work `derived_by_unit` is `{}` and no `unit` is written. The analyst must not look up the work's existing
+`overall_portrayal`, `identity_stance`, `working`, `central_conflict` and `analyst_reading`;
+`derived` then pools the units by the rule in `1_foundations.md` (Units: each arc one vote, all
+stand-alone episodes together one vote). In every other work `derived_by_unit` is `{}` and no `unit` is written. The analyst must not look up the work's existing
 `overall_portrayal` in `data/titles/`.
 
 ## `feedback.md` (one per agent)

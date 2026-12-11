@@ -18,7 +18,7 @@ Procedure:
 - For each work, read the dossier and write agents/codification/study/{STAGE}/{TA}/<imdb_id>.tensions.json.
 - Then write agents/codification/study/{STAGE}/{TA}/feedback.md as tension_format.md specifies. If the harness refuses to let you write it, put its full text in your final message instead.
 - Validate that every JSON file parses (e.g. `uv run python -c "import json,sys; [json.load(open(f)) for f in sys.argv[1:]]" agents/codification/study/{STAGE}/{TA}/*.json`).
-- If you write any helper script, put it in {SCRATCH}/{TA}/ and nowhere else.
+- Any helper script or temporary file you write (scripts, extracts or dumps of a dossier, notes) goes in {SCRATCH}/{TA}/ and nowhere else: never in {SCRATCH} itself or a shared file.
 
 Rules:
 - Work independently: read no folder in agents/codification/study/ besides your own (in particular no coder's, no other analyst's, no adjudicator's), nothing in agents/codification/pilot/ except tension_sheet.md and tension_format.md, and nothing else in agents/codification/ (not 6_tensions.md, 5_prototypes.md, atom_ideas.md, round2/, prototype_test/).

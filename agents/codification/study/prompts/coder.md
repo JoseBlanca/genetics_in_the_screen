@@ -23,7 +23,7 @@ Procedure:
 - Then do the value judgement analysis of all of them, from your fact codings and the dossiers, completing each <imdb_id>.judgements.json (always including the minimum set, 3_judgements.md §3.1).
 - Finally write agents/codification/study/{STAGE}/{AG}/feedback.md as format.md specifies. If the harness refuses to let you write it, put its full text in your final message instead.
 - Validate that every JSON file parses (e.g. `uv run python -c "import json,sys; [json.load(open(f)) for f in sys.argv[1:]]" agents/codification/study/{STAGE}/{AG}/*.json`).
-- If you write any helper script, put it in {SCRATCH}/{AG}/ and nowhere else.
+- Any helper script or temporary file you write (scripts, extracts or dumps of a dossier, notes) goes in {SCRATCH}/{AG}/ and nowhere else: never in {SCRATCH} itself or a shared file.
 
 Rules:
 - Use only vocabulary terms from the documents; a missing term goes in `proposals`, never in a slot. Record every place where the rules did not decide a value in `doubts`.
