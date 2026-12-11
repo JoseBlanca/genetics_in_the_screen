@@ -1,0 +1,207 @@
+{
+ "imdb_id": "tt0909690",
+ "analyst": "B2",
+ "central_conflict": "Trapped agents must stop a prison break run by an imprisoned villain's clone, whom the agents try to turn by warning that his original will discard him once he is free.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "the clone is the villain's tool for a prison break the story sets out to stop",
+   "evidence": [
+    "actions 2, 3",
+    "who better than my exact genetic duplicate to orchestrate my breakout? [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "the heads of MIB taken prisoner; the heroes must rescue them",
+   "evidence": [
+    "action 2",
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "the breakout the heroes stop",
+   "evidence": [
+    "action 3",
+    "the only ones able to rescue Zed and Kay and stop the breakout [wikipedia]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "cues": "Zed's warning that Lupo will discard his copy is a hero's taunt; it is never tested",
+   "evidence": [
+    "action 4",
+    "ID1 borne_out not_tested"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "the clone's reply; untested",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "Zed defeats the clone: 'Gotta give you an A for effort, clone'",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "the protagonist's rescue",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "the convicts recaptured: the heroes' success",
+   "evidence": [
+    "action 10",
+    "In the end the convicts are recaptured and sent to the Protonean Gulag [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "cues": "the villain gets away: the open, unwelcome end",
+   "evidence": [
+    "action 11",
+    "but Lupo escapes [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JA",
+   "judgement": "endorsed",
+   "cues": "the hero who saves the day",
+   "evidence": [
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LU",
+   "judgement": "condemned",
+   "cues": "the mastermind of the breakout",
+   "evidence": [
+    "actions 1, 3, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LC",
+   "judgement": "condemned",
+   "cues": "the villain's double who runs the breakout and imprisons the MIB heads",
+   "evidence": [
+    "actions 2, 3, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "unmarked",
+   "cues": "voiced, never tested",
+   "evidence": [
+    "ID1 borne_out not_tested"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "endorsed",
+   "cues": "Zed's quip that a clone is never as tough as the original is borne out by his win",
+   "evidence": [
+    "action 6",
+    "action 8"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "LC",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "overcome after running the breakout"
+  },
+  {
+   "participant": "IN",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "recaptured after escaping"
+  },
+  {
+   "participant": "LU",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "cues": "his own preparations get him away; the work presents the escape as the villain's unwelcome luck"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "LU",
+   "ethics": "unmarked",
+   "cues": "he made a copy of himself to serve his escape; nothing shows how he weighs people",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 cloning (+1) condemned = -1; action 8 defeat of the product by others to end its threat (-1) endorsed = -1. The clone's own acts (2, 3, 7) have direction 0 (acts of a product). Sum -2: negative. heredity_stance: ID2 is about a copy's body, not natural human heredity of mind or group; unmarked. identity_stance: ID1 untested; ID2 (a copy is lesser) endorsed only as a quip: unmarked."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1, judgement",
+   "chosen": "condemned",
+   "alternative": "unmarked",
+   "why": "the cloning is never shown or explained, a plot device in a comic caper; it is condemned only as a villain's means"
+  },
+  {
+   "where": "derived",
+   "chosen": "negative",
+   "alternative": "neutral",
+   "why": "the rule counts a villain's plot-device clone and its defeat as two judgements against genetics; nothing in the episode is about genetics as science"
+  },
+  {
+   "where": "identity_stance",
+   "chosen": "unmarked",
+   "alternative": "origin_defines",
+   "why": "Zed's 'a clone's never as tough as the genuine article' is endorsed by the fight, which would make the copy lesser; but it is a taunt, not a thesis"
+  }
+ ]
+}

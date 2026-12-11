@@ -1,0 +1,288 @@
+{
+ "imdb_id": "tt0394905",
+ "analyst": "B1",
+ "central_conflict": "A starship crew, infected by the plague a failed life-extension experiment left on a planet of ageless children, must win the trust of the hostile children and find a cure before the disease kills them all.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The life-extension experiment destroyed the adult population and left the children orphaned, ageless and doomed at puberty; the dossier calls the scientists' error a 'miscalculation' and the whole plot is spent undoing its plague.",
+   "evidence": [
+    "action 1 outcomes GR life harm, ON bonds/body harm",
+    "actions 2, 11",
+    "\"a 'miscalculation' led to the annihilation of the adult population [fandom_2]\""
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "The theft cuts the party off from the computers needed for the cure; it is undone when Jahn is convinced.",
+   "evidence": [
+    "action 4",
+    "actions 8, 9"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "Kirk's telling Miri the truth wins her help and leads to the resolution.",
+   "evidence": [
+    "action 5",
+    "\"Miri leads Kirk to where Rand is held.\""
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "cues": "An inadvertent death reported only in a side note; no cue on how the work presents it.",
+   "evidence": [
+    "action 6"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "Kirk tells the children that they are now hurting others just like the grups did, and they accept it.",
+   "evidence": [
+    "action 7",
+    "action 8"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "The protagonist's appeal succeeds and turns the plot.",
+   "evidence": [
+    "action 8 success achieved",
+    "action 9"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "Jahn's return of the communicators, after Kirk's appeal, allows the cure.",
+   "evidence": [
+    "action 9",
+    "action 11"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "McCoy's self-injection with the unverified vaccine is what proves the cure; the dossier quotes Spock ('a beaker full of death') and the cure works.",
+   "evidence": [
+    "action 10 outcomes body benefit",
+    "action 11"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "The cure saves the landing party and the children.",
+   "evidence": [
+    "action 11 outcomes life benefit"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "endorsed",
+   "cues": "The ending the story chooses: a medical team and teachers left for the children.",
+   "evidence": [
+    "action 12",
+    "\"A leader who prioritizes the welfare of the 'Onlies'\""
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KI",
+   "judgement": "endorsed",
+   "cues": "Protagonist; resolves the conflict by persuasion and care.",
+   "evidence": [
+    "actions 5, 8, 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JA",
+   "judgement": "condemned",
+   "cues": "Antagonist who steals the communicators and leads the attack on Kirk, then is convinced and returns them (see judgement_changes).",
+   "evidence": [
+    "actions 4, 7, 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ON",
+   "judgement": "condemned",
+   "cues": "The children as antagonists (theft, beating), until they hand back the communicators and are cured and cared for (see judgement_changes).",
+   "evidence": [
+    "actions 4, 7, 9, 11, 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SC",
+   "judgement": "condemned",
+   "cues": "The scientists whose experiment annihilated their society.",
+   "evidence": [
+    "action 1",
+    "\"Their work is presented as a cautionary tale\""
+   ],
+   "direction": 1
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "endorsed",
+   "cues": "Risks his life on himself to find the cure.",
+   "evidence": [
+    "action 10",
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "cues": "The attempt to master ageing is borne out as a disaster.",
+   "evidence": [
+    "idea ID borne_out yes",
+    "action 1 outcomes"
+   ],
+   "direction": -1
+  },
+  {
+   "element": "participant",
+   "ref": "LX",
+   "judgement": "condemned",
+   "cues": "The life-extension treatment is known only through the catastrophe it caused.",
+   "evidence": [
+    "action 1"
+   ],
+   "direction": 1
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "GR",
+   "action": 1,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "The adults (the scientists among them) die of their own society's experiment: a natural consequence; the dossier does not show whether the work presents it as deserved."
+  },
+  {
+   "participant": "GI",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "An infected child killed by accident."
+  },
+  {
+   "participant": "ON",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "The children are cured after they return the communicators (action 9); presented as the right ending."
+  },
+  {
+   "participant": "MI",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Cured after she leads Kirk to Rand (action 5)."
+  },
+  {
+   "participant": "MC",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "His survival and the cure follow from his own risky self-test."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MC",
+   "ethics": "scrupulous",
+   "cues": "Tests the unverified vaccine on himself, not on others (action 10, consent agreed).",
+   "changes": []
+  },
+  {
+   "participant": "SC",
+   "ethics": "unmarked",
+   "cues": "Only the outcome of their experiment is known; consents and foresight not stated.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "JA",
+   "value": "endorsed",
+   "after": 8,
+   "because_of": [
+    8,
+    "development"
+   ]
+  },
+  {
+   "participant": "ON",
+   "value": "endorsed",
+   "after": 9,
+   "because_of": [
+    8,
+    9
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 (modify, +1 × condemned) −1. All other judged actions have direction 0 (the vaccine is non-genetic therapy for a disease caused by a genetic change; the rest are not genetic). Tier 1 decides: −1 → negative. (Tier 2 agrees: ID −1 × endorsed, LX +1 × condemned; tier 3: SC +1 × condemned.) No mind/group idea → heredity_stance unmarked. The ageless children are sympathetic but no identity idea is at stake → identity_stance unmarked."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1, genetic at all",
+   "chosen": "genetic (modify)",
+   "alternative": "non-genetic life-extension (direction 0 → neutral)",
+   "why": "the dossier itself does not know whether the experiment was genetic; the portrayal of this work rests entirely on that one fact coding decision."
+  },
+  {
+   "where": "ON and JA judgements",
+   "chosen": "condemned, changing to endorsed",
+   "alternative": "contested throughout",
+   "why": "the children are antagonists but also the experiment's victims; the story redeems them."
+  }
+ ]
+}

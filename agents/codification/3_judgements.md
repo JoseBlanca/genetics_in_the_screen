@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 7, 2026-12-11; stage 1 fixes)
+# Coding genetics stories, 3: judgements (draft 8, 2026-12-11; stage 1 and 1b fixes)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -139,10 +139,25 @@ practitioners, as the work's makers present them (§1, rule 5).
 It is **derived** from the judgements with a rule fixed before the pilot and revised after it and
 after stage 1 of the study (curator, 2026-12-11; `study/stage1/results.md`). A judgement says whether
 the work favours an element, not whether that favours genetics, so each judged element first gets
-a **direction toward genetics** (computed):
+a **direction toward genetics** (computed).
+
+**Which acts count** (curator, 2026-12-11, after stage 1b): what is measured is how genetics and
+its practitioners are portrayed, so an act enters the portrayal when it helps to show that,
+whether it is genetic or not: the genetic acts; the acts of a maker, scientist or their institution
+in the work that makes, alters or studies beings, also when the method is not genetic (the Baron
+assembling bodies from corpses in *Flesh for Frankenstein*); and the acts for or against that work
+or its products. A genetic element that is only a device of the plot, with no act of the practice
+shown and nobody acting on it as a product of science (a clone that serves only to hide an
+identity, whose making the story never shows or discusses), shows nothing about genetics or its
+practitioners: its acts get direction `0`.
+
+The directions:
 - `+1`: actions that **advance** genetic intervention, selection or a genetic regime (creating,
   modifying, testing, selecting, classifying by heredity), their makers, sponsors and practices, and
-  knowledge gained by them;
+  knowledge gained by them; this includes **eugenics without technology** (stage 1b, 2026-12-11):
+  a couple forgoing children so as not to pass on a hereditary disease, a planned eugenic upbringing
+  (`2_facts.md` §2.4), so that a work that presents them as wise or as a duty is positive from its
+  makers' perspective (§1, rule 5: *Married in Name Only*);
 - `−1`: actions that **stop, resist or evade** them: `halt`, `prevent` of a product, a `damage` to a
   product by others than its maker to end the threat it poses (the heroes destroying the monster), a
   `rule` that bans a genetic technology
@@ -154,7 +169,11 @@ a **direction toward genetics** (computed):
   `use` of a product by its **maker**, or by the maker's institution or sponsor, is an act of the
   practice: `+1` (so a maker's cruelty to its creature that the work condemns counts against
   genetics: the Frankenstein pattern, part of the blame goes to the creator; Elsa mutilating Dren in
-  *Splice*). By **others to end the threat** it poses: `−1`, as above. By **others out of fear,
+  *Splice*). By **others to end the threat** it poses: `−1`, as above, when the threat comes from its making
+(its engineered nature or powers, or its being made as a weapon or a tool: the recombinant
+soldiers the company makes to hunt the hero, *Avatar: The Way of Water*); a made being who is a
+threat only as any person can be (a rival, a criminal, whose making plays no part in the conflict)
+gives `0` (stage 1b, 2026-12-11). By **others out of fear,
   prejudice or cruelty** (the villagers, a cruel keeper, a hostile society): `0`; that share of the
   blame goes to `identity_stance`;
 - **`argue`, by what the idea proposes** (stage 1, 2026-12-11): the direction is the stance (`for`

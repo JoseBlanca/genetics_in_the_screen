@@ -1,4 +1,4 @@
-# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stage 1)
+# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stages 1 and 1b)
 
 For the tension analysts. It is `6_tensions.md` (draft 10) without the coding indicators. It was
 first written without examples from the validation set, on which it was tested in stage 1 of the
@@ -24,7 +24,10 @@ is a valid result.
 character or a group the story names and shows. The viewer can stand for the unstaged pole of an
 implicit tension, but not for the harm: a villain stages 2.1 only if someone the story shows is
 harmed. A critic's reading of the work, or a fact about its production (a scene changed to keep
-the audience's sympathy), never carries a pole.
+the audience's sympathy), never carries a pole. Unborn and future people can carry a pole (stage 1b, 2026-12-11): the children a
+couple would conceive, the generations a eugenic policy or a plague would shape, when a character
+argues or acts for them (the couple who forgo children so as not to pass on a hereditary
+disease carry the good of the children who would be born with it).
 
 **Argued for** means that a character argues or acts for the pole in a scene. A single warning
 with no follow-up, a line about someone's fate, or a side effect does not carry a pole.
@@ -36,7 +39,11 @@ objection is to wait for trials or approval; 2.4 rather than 5.5 or 5.6 unless s
 about the role or the personhood itself.
 
 **Central** means that the main plot or the resolution turns on the tension. Several can be
-central. A conflict that arises only in the last scene is secondary.
+central. A conflict that arises only in the last scene is secondary. Centrality is judged within the genetic thread, not the whole work: in a work whose
+genetics is a subplot, a conflict the genetic thread's resolution turns on is central (stage 1b,
+2026-12-11). The same number may be recorded twice in one work for two distinct conflicts, each
+with its own bearers and its own answer (a rescue and a self-sacrifice, both 2.3.1; stage 1b,
+2026-12-11).
 
 Read only what concerns the story's genetic thread and what grows from it; a subplot unrelated to
 genetics is not read.
@@ -67,7 +74,8 @@ genetics is not read.
 Every class has an answer:
 - **classes 1, 2, 3 and 7:** the table above, read as **the side the work endorses**, not who wins
   or what happens: villains who escape at the end do not make the answer open, and a partial
-  rescue is not by itself a compromise. **Tragic** only when the bearers of both poles are ruined,
+  rescue is not by itself a compromise. When a twist dissolves the conflict and both goods survive (the feared inheritance
+  turns out false), the answer is **open**: the work has not chosen (stage 1b, 2026-12-11). **Tragic** only when the bearers of both poles are ruined,
   not when one side survives or profits;
 - **class 4** (4.1 and 4.2): the outcome of the struggle: **overcome** · **survived_at_cost** ·
   **lost** (for 4.1: the risk taken and the growth achieved; achieved at a cost; refused or failed);
@@ -86,7 +94,9 @@ Nature and tradition are akin: both are given, both sacred.
 - **1.1 Knowledge and power.** Humility before the order; only God or nature can wield such power
   without harm · curiosity and beneficence: humans can use knowledge to heal, improve and free.
   The clear defiance is the act of creating a being itself. (Whether the making defines the
-  creature is another question: 5.6.) *Jurassic Park*, *Deep Blue Sea*, *Alraune*.
+  creature is another question: 5.6.) A made threat stages 1.1 only when someone in the story carries the will to make
+  it or argues against making it; a maker who exists only in the backstory gives 4.2 alone (stage
+  1b, 2026-12-11). *Jurassic Park*, *Deep Blue Sea*, *Alraune*.
 - **1.2 Mortality.** Accepting our finitude and letting the dead go · going on living, and bringing
   back those we love. *Godsend*, *Womb*, *The 6th Day*; *Blade Runner* (the demand for more life).
   Choosing one's own death stages the tension of its motive: to end suffering, 1.2.1; as a
@@ -99,7 +109,9 @@ Nature and tradition are akin: both are given, both sacred.
   World*, "The Masterpiece Society".
 - **1.4 Perfection against acceptance.** Removing disease, disability and imperfection · accepting
   the given, valuing the lives that would not be chosen. Letting a disabled newborn die, to spare it
-  or others a life of suffering, is a case (*The Black Stork*). "The Masterpiece Society",
+  or others a life of suffering, is a case (*The Black Stork*). Forgoing children so as not to pass on a hereditary disease is a case: the duty to
+  the children who would be born with it (first pole) against the parents' wish for children, the
+  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11). "The Masterpiece Society",
   *Tomorrow's Children*.
 - **1.5 Purity against mixture.** The boundaries of kinds kept pure (human and animal, species,
   lineages) · mixture and crossing, as enrichment or a new kind of life. *The Island of Dr. Moreau*,
@@ -174,6 +186,12 @@ What we should do; no general rule settles them.
   other): here the price of belonging is paid in one's own self or values. *X-Men: The Last Stand*
   (a mutant takes the cure to be accepted); the company scientist who stays silent to keep her
   place, or turns whistleblower.
+- **2.9 Preventing a future evil against the right to destroy** (stage 1b, 2026-12-11). Destroying
+  or killing now, to prevent an evil that is foreseen but not yet done · the right of the not yet
+  guilty to exist, and the limits of one's own right to destroy. Told apart from 2.3.1: no group of
+  one's own is weighed against one of its members, and the victims have not yet done the evil. It is
+  often staged as one character's hesitation ("Have I the right?"). *Doctor Who*, "Genesis of the
+  Daleks".
 
 ## 3. Social order against freedom
 
@@ -192,7 +210,7 @@ The struggle to overcome; the opponent is a weakness or a force, not a value.
   *Starbuck* (an immature man grows into a father).
 - **4.2 Humans against nature.** People must survive a natural force: a catastrophe, an epidemic,
   a predator, a hostile environment. Say where the threat comes from: natural, or made and released
-  by humans (then it is often 1.1 as well). *Outbreak*, *Contagion*, *The Andromeda Strain*.
+  by humans (then it is also 1.1 when someone in the story carries or opposes the making). *Outbreak*, *Contagion*, *The Andromeda Strain*.
 
 ## 5. Contested accounts of human nature
 

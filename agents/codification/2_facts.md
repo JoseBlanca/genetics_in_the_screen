@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 10, 2026-12-11; stage 1 fixes)
+# Coding genetics stories, 2: facts (draft 11, 2026-12-11; stage 1 and 1b fixes)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -82,8 +82,12 @@ records its basis in `trait_basis`: `plot` (an event or a line shows it) or `lab
 characterisation in the dossier, with its source tag quoted in `evidence`). A label is the only
 reading allowed in the fact coding, and only for these five slots (curator, 2026-12-11, after stage 1:
 the dossiers describe characters mostly by labels, and the traits were almost always empty).
-`not_stated` when the dossier gives neither. Stereotypes such as the mad scientist or the stupid virtuoso
-are not coded: whether they appear is a result of the analysis. Arrogance and hubris are judgements
+`not_stated` when the dossier gives neither. A label counts only when the dossier cites a source for
+it (a source tag such as `[wikipedia_en]` or a review); an untagged characterisation by the
+dossier's writer is not used. Stereotypes such as the mad scientist or the stupid virtuoso are not
+values: whether they appear is a result of the analysis. But a sourced stereotype label fills the
+traits it states (stage 1b, 2026-12-11): "a mad scientist" → `mental_state: unstable`; "an
+absent-minded professor" → `practical_sense: unworldly`; a label that states no trait fills none. Arrogance and hubris are judgements
 (hubris is computed from `foreseen` harms); courage shows in the actions.
 
 The curator's created-being tree is recovered from kind, hybrid, origin and genetic status.
@@ -244,7 +248,10 @@ act
 Decision key (the first yes wins):
 1. A new being begins to exist? by ordinary descent with an inherited variant the story cares
    about → `transmit`; otherwise → `create`. A being kept from existing or reproducing →
-   `prevent` (destroying embryos is `prevent`). A condition built into a product at its making
+   `prevent` (destroying embryos is `prevent`). Forgoing children, or a marriage's consummation, so
+   as not to pass on a hereditary disease or trait is a `prevent` by the people who forgo them, with
+   `by_heredity: yes` and technique `none` (*Married in Name Only*; stage 1b, 2026-12-11); forgoing
+   children for other reasons is not coded. A condition built into a product at its making
    (sterility, a kill switch) is an outcome of the `create`, not a separate `prevent`.
 2. An existing body's genome changes? → `modify`. The story's framing decides: a pathogen that
    transforms its host (zombie, mutant) is `modify` with technique `contagion` even if no genetic
@@ -277,7 +284,12 @@ decliner as agent and success `stopped`. **Leaving someone in peril** whom the a
 holds for a doctor who decides not to treat or operate (*The Black Stork*): the treatment declined
 (`care`, success `stopped`), with the patient's death as its outcome; it is not a killing, which is
 always an act that kills (step 3), and not `by_omission` (stage 1, 2026-12-11). A refusal later reversed is not coded: it is the consent of
-the act that does happen (`agreed` if persuaded, `coerced` if threatened). **Overuse** (a clinic
+the act that does happen (`agreed` if persuaded, `coerced` if threatened). **A moral hesitation**
+is coded, though: an agent who voices doubt about the rightness of its own act ("Have I the
+right?") is an `argue` by that agent, stance `against` the act, also when it then goes ahead; it
+records the tension the agent holds (the Doctor at the Dalek incubators, *Doctor Who*, "Genesis
+of the Daleks"; stage 1b, 2026-12-11). Practical second thoughts (will it work, will I be caught)
+are not a moral hesitation. **Overuse** (a clinic
 using one donor for 533 children) is the `create` itself, with the donor as `source` (his consent
 coded on the extent of the use: `deceived` or `unaware` if he did not know) and the children as its
 `product`; it is not a separate `use`. Plans that are never carried out are not
@@ -301,7 +313,10 @@ the pathogen only sickens or kills.
 An action is **genetic** (computed) if its act is `create`, `transmit` or `modify`; or a `prevent`
 done by a genetic technique (selection, sterilising carriers), on a genetic product (stopping a
 made being's reproduction), or with `by_heredity: yes`; or `discover`, `reveal` or `conceal` of a
-genetic fact (its `trait` is not `none`); or any act with `by_heredity: yes`. An abortion or a
+genetic fact (its `trait` is not `none`); or a `use` that takes DNA or other genetic material for
+its genetic content (to clone, to sequence, to extract or transfer genes: draining a man for his
+DNA); blood counts only when taken for its genes, not for a transfusion, food or a non-genetic
+serum (stage 1b, 2026-12-11); or any act with `by_heredity: yes`. An abortion or a
 contraception for other reasons (social, personal) is a `prevent` that is not genetic (stage 1,
 2026-12-11: *Where Are My Children?* keeps its eugenic acts on the thread, not every abortion).
 
@@ -312,8 +327,13 @@ refusal and the registration of mutants (because of it); the Dukes swapping two 
 whether breeding or circumstances make a man (*Trading Places*), a boy raised as a girl to show that
 upbringing decides (*SVU* "Identity"), the murders that recreate Hitler's childhood for his clones
 (*The Boys from Brazil*), a mother killing her daughter because she believes her evil inherited
-(*The Bad Seed*) (to test, reproduce or counter it). This is how the nature-versus-nurture stories
-enter the genetic thread.
+(*The Bad Seed*) (to test, reproduce or counter it). `yes` also for **eugenics without technology**
+(stage 1b, 2026-12-11): forgoing children so as not to pass on a hereditary disease (§2.3), and a
+planned eugenic upbringing, a child conceived or raised to be a better human being as a model
+for the race (*My Daughter Hildegart*: `raise`, technique `upbringing`). This is how the
+nature-versus-nurture stories and the eugenics of conduct enter the genetic thread. Kinship used
+only as leverage (a threat to a villain's son, a hostage taken because he is someone's child) is
+not `by_heredity`: the act is not done because of what the patient inherits.
 
 `by_omission` (`yes` · `no`), coded on every action with an intentional agent: the agent is
 responsible for the outcomes by **failing to do** something it should have done (the company that
@@ -348,7 +368,10 @@ the factual core of determinism across works.
 who argue opposite sides are two actions (Mortimer and Randolph Duke).
 
 On an action that is not genetic (§2.4), `technique` is `not_applicable`; on a genetic action whose
-method the dossier does not give, `not_stated` (stage 1, 2026-12-11).
+method the dossier does not give, `not_stated` (stage 1, 2026-12-11); on a genetic action done by
+no genetic method, `none` (stage 1b, 2026-12-11): an act that is genetic by its patient, its
+product or its reason and not by its method (explosives on the Dalek incubators, bodies assembled
+from corpses, a couple forgoing children, a job refused by genotype).
 
 ```
 technique (genetic actions; several allowed)
@@ -361,6 +384,7 @@ technique (genetic actions; several allowed)
 │                  upbringing, exchanged lives)
 ├── reading        molecular_test · inference (records, resemblance, symptoms, deduction)
 ├── unexplained    genetics is named, no mechanism given
+├── none           no genetic method (the act is genetic by its patient, product or reason)
 └── not_stated
 ```
 

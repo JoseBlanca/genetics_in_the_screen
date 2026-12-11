@@ -61,7 +61,10 @@ def load(path):
 
 
 def canon(v):
-    """A hashable canonical value: lists become sorted tuples of canonical items."""
+    """A hashable canonical value: lists become sorted tuples of canonical items; a one-item list of
+    a plain value equals the plain value (one coder writes ["x"], another "x")."""
+    if isinstance(v, list) and len(v) == 1 and not isinstance(v[0], (dict, list)):
+        return "MISSING" if v[0] is None else str(v[0])
     if isinstance(v, list):
         return tuple(sorted(json.dumps(canon(x), sort_keys=True) if isinstance(x, (dict, list, tuple)) else str(x) for x in v))
     if isinstance(v, dict):
@@ -391,8 +394,8 @@ def coder_agreement():
                 jac[f"action.{s}"].append(jaccard(x.get(s), y.get(s)))
             # the same slots with the two "no value" sentinels merged (not_stated = not_applicable),
             # and by_omission as yes against not-yes
-            na = lambda v: "NO_VALUE" if as_set(v if v is not None else "not_applicable") <= {"not_stated", "not_applicable"} else canon(v)
-            pairs["action.technique(sentinels merged)"].append((na(x.get("technique")), na(y.get("technique"))))
+            no_val = lambda v: "NO_VALUE" if as_set(v if v is not None else "not_applicable") <= {"not_stated", "not_applicable"} else canon(v)
+            pairs["action.technique(sentinels merged)"].append((no_val(x.get("technique")), no_val(y.get("technique"))))
             pairs["action.by_omission(yes/not)"].append((x.get("by_omission") == "yes", y.get("by_omission") == "yes"))
             for s in ("agents", "instigator", "beneficiary"):
                 va, vb = mapped_ids(x.get(s, []), inv, "a"), mapped_ids(y.get(s, []), inv, "b")
@@ -571,7 +574,7 @@ def prf(pred, gold, works, universe):
 
 
 TENS = ["1.1", "1.2", "1.2.1", "1.3", "1.4", "1.5", "2.1", "2.1.1", "2.2", "2.3", "2.3.1",
-        "2.4", "2.5", "2.6", "2.7", "2.8", "3", "4.1", "4.2", "5.1", "5.2", "5.3", "5.4", "5.5",
+        "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "3", "4.1", "4.2", "5.1", "5.2", "5.3", "5.4", "5.5",
         "5.6", "6", "7.1", "7.2", "7.3"]
 
 

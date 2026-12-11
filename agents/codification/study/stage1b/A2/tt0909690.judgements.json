@@ -1,0 +1,189 @@
+{
+  "imdb_id": "tt0909690",
+  "analyst": "A2",
+  "central_conflict": "Agents trapped in their own headquarters must stop a prison break run by an imprisoned villain's clone, who trusts that his original would never turn on him.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "cues": "The clone is made as a villain's tool to break him and two dangerous inmates out of prison.",
+      "evidence": [
+        "action 1",
+        "Lupo: \"who better than my exact genetic duplicate to orchestrate my breakout?\" [dialogue]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "cues": "The clone holds the heroes' chiefs prisoner; undone by the rescue.",
+      "evidence": [
+        "action 2",
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "cues": "The break-out of 'dangerous inmates' the heroes must stop.",
+      "evidence": [
+        "action 3",
+        "action 9"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "unmarked",
+      "cues": "Zed's warning that Lupo will discard the clone is not tested in the episode.",
+      "evidence": [
+        "action 5",
+        "idea ID borne_out not_tested"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "unmarked",
+      "cues": "The clone's faith in his original is mocked by Zed but not tested.",
+      "evidence": [
+        "action 6"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "cues": "The hero's rescue of Zed and Kay.",
+      "evidence": [
+        "action 7"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "endorsed",
+      "cues": "Zed overcomes the clone in the final fight ('Gotta give you an A for effort, clone').",
+      "evidence": [
+        "action 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "endorsed",
+      "cues": "The convicts are recaptured and sent to the Gulag.",
+      "evidence": [
+        "action 9"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "judgement": "condemned",
+      "cues": "The villain gets away: an unfavourable loose end (a 'but').",
+      "evidence": [
+        "action 10",
+        "In the end the convicts are recaptured ..., but Lupo escapes [dialogue]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "LU",
+      "judgement": "condemned",
+      "cues": "The mastermind of the break-out.",
+      "evidence": [
+        "actions 1, 3, 10"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "CL",
+      "judgement": "condemned",
+      "cues": "Runs the break-out and fights the agents; also mocked as a dupe who trusts his original.",
+      "evidence": [
+        "actions 2, 3, 6, 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "JA",
+      "judgement": "endorsed",
+      "cues": "The protagonist who rescues the chiefs.",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "unmarked",
+      "cues": "Neither confirmed nor refuted.",
+      "evidence": [
+        "idea ID borne_out not_tested"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "CL",
+      "action": 8,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "Overcome in the fight after running the break-out."
+    },
+    {
+      "participant": "IN",
+      "action": 9,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "Recaptured after escaping."
+    },
+    {
+      "participant": "LU",
+      "action": 10,
+      "fate_earned": "yes",
+      "fate_just": "no",
+      "cues": "His escape follows from his own scheme (earned) but is presented as a villain getting away (not deserved)."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "LU",
+      "ethics": "unmarked",
+      "cues": "Uses his clone as a tool; Zed says he will discard it, but this is not shown.",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "Top tier: action 1 create (+1) x condemned = -1; action 8 damage to the product by others to end its threat (-1) x endorsed = -1; actions 2, 3, 6 acts of the product: 0; action 5 argue on an identity idea: 0; action 4 (reveal by the maker, +1) not judged. Sum -2, no positive side: negative."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "derived portrayal",
+      "chosen": "negative (by the rule)",
+      "alternative": "neutral",
+      "why": "the cloning is 'a plot device in a comic caper' (dossier); the rule gives a villain's cloning full weight; register comic and prominence subplot do not enter the portrayal"
+    },
+    {
+      "where": "action 10",
+      "chosen": "condemned",
+      "why": "a villain's escape at the end; whether an escape is 'presented unfavourably' or just left open for a sequel is not clear from the dossier"
+    }
+  ]
+}

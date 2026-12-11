@@ -1,0 +1,306 @@
+{
+ "imdb_id": "tt0071508",
+ "analyst": "B1",
+ "central_conflict": "A baron who kills and dismembers people to build an obedient master race of sexually perfect creatures is destroyed by his own creature, in whom the murdered man's memory and will return.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The Baron makes his creatures from corpses to found an obedient 'Serbian race'; the work presents him as 'villainous and grotesque' and his project ends in his own death by his creature.",
+   "evidence": [
+    "action 1 purpose shape_heredity, control",
+    "actions 12, 13",
+    "\"Villainous and grotesque\" (dossier, How the work presents them)"
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "A murder of an innocent for his head, based on a mistaken guess.",
+   "evidence": [
+    "action 2",
+    "\"The Baron mistakenly assumes the repressed friend is a suitable donor\""
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "The transplant fails ('remains sexually unresponsive') and is the root of the creature's turning on its maker.",
+   "evidence": [
+    "action 3 expression contrary, success failed",
+    "action 12"
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "The protagonist is seized as a spare head.",
+   "evidence": [
+    "action 5"
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "The maker hands his creature over for sex as a reward for a betrayal; it ends in a death.",
+   "evidence": [
+    "action 6",
+    "action 7"
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "cues": "An accidental death in a grotesque comic scene; no clear cue.",
+   "evidence": [
+    "action 7 foresight unforeseen"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "cues": "The maker's necrophilic use of his female creature.",
+   "evidence": [
+    "action 8",
+    "\"A victim of sexual exploitation by both the Baron and Otto\""
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "condemned",
+   "cues": "The assistant's sexual exploitation kills the female creature.",
+   "evidence": [
+    "action 9",
+    "relation OT works_under BA"
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "unmarked",
+   "cues": "The Baron kills Otto in a rage for destroying his creature; one grotesque act against another.",
+   "evidence": [
+    "action 10"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "cues": "The order to kill the protagonist is what makes the creature turn.",
+   "evidence": [
+    "action 11",
+    "action 12"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "endorsed",
+   "cues": "The creature's memory of being Sacha returns and it kills its maker rather than his friend; the work ends the Baron's story this way.",
+   "evidence": [
+    "action 12 caused_by 11",
+    "\"His return of memory allows him to reject the Baron's control.\""
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "judgement": "unmarked",
+   "cues": "The creature's suicide 'believing he is better off dead'; no cue whether the work favours it.",
+   "evidence": [
+    "action 13"
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "judgement": "unmarked",
+   "cues": "The ending is deliberately ambiguous.",
+   "evidence": [
+    "action 14 success unresolved",
+    "\"It is unclear if they intend to cut the rope to free him or continue the Baron's work\""
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BA",
+   "judgement": "condemned",
+   "cues": "Antagonist; kills, mutilates, abuses his creatures, and is killed by his creature.",
+   "evidence": [
+    "actions 1, 2, 5, 6, 8, 11, 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "NI",
+   "judgement": "unmarked",
+   "cues": "Protagonist, but the dossier gives no cue beyond his curiosity about his friend; the satire spares no one and his fate is left open.",
+   "evidence": [
+    "actions 4, 5, 14"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "endorsed",
+   "cues": "The made being in whom the murdered man's memory and will return; he saves Nicholas by killing his maker.",
+   "evidence": [
+    "actions 3, 12, 13",
+    "MC knows_origin no → yes"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "OT",
+   "judgement": "condemned",
+   "cues": "The assistant who helps murder Sacha and kills the female creature.",
+   "evidence": [
+    "actions 2, 9"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PJ",
+   "judgement": "condemned",
+   "cues": "The project of a new obedient race ends in the deaths of its maker, assistant and creatures.",
+   "evidence": [
+    "actions 1, 3, 9, 12, 13"
+   ],
+   "direction": 1
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "SA",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "Killed for his head by mistake; an innocent."
+  },
+  {
+   "participant": "KA",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "Killed by the creature she was given as a reward for betraying Nicholas; tied to her own act, presented as grotesque comedy."
+  },
+  {
+   "participant": "FC",
+   "action": 9,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "Killed by Otto's sexual exploitation; she did nothing."
+  },
+  {
+   "participant": "OT",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Killed by the Baron for killing the female creature."
+  },
+  {
+   "participant": "BA",
+   "action": 12,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Killed by his own creature after ordering it to kill Nicholas."
+  },
+  {
+   "participant": "MC",
+   "action": 13,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Kills himself over what he was made into by another; not linked to his own acts."
+  },
+  {
+   "participant": "NI",
+   "action": 14,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "Left hanging, fate unresolved."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "BA",
+   "ethics": "indifferent",
+   "cues": "Kills Sacha for a head, keeps Nicholas as a spare, uses his creatures for sex (actions 2, 5, 6, 8); no sign of struggle.",
+   "changes": []
+  },
+  {
+   "participant": "OT",
+   "ethics": "indifferent",
+   "cues": "Helps kill Sacha, kills the female creature through his own exploitation (actions 2, 9).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "person_defines",
+  "working": "Tier 1: action 1 (+1 × condemned) −1; action 2 (killing for parts, advancing the project, +1 × condemned) −1; action 3 −1; action 5 −1; action 6 (maker's use of product) −1; action 8 (maker's use of product) −1; action 9 (maker's assistant on product) −1. No +1 contribution → negative. heredity_stance: no idea participant (the 'Serbian race' aim was not coded as an idea) → unmarked. identity_stance: the creature, endorsed, reasserts Sacha's memory and will against the maker's design and orders (actions 12, 13) → person_defines."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "science_valence for a non-genetic work",
+   "chosen": "negative",
+   "alternative": "neutral",
+   "why": "the dossier says there is no genetic intervention (surgery and electricity); the portrayal is negative only because act create is genetic by definition. A reanimation film is judged as a genetics film by this rule."
+  },
+  {
+   "where": "NI judgement",
+   "chosen": "unmarked",
+   "alternative": "endorsed",
+   "why": "a protagonist usually carries the work's sympathy, but in a satire that mocks 'universal insensitivity' no cue in the dossier favours him."
+  },
+  {
+   "where": "identity_stance",
+   "chosen": "person_defines",
+   "alternative": "unmarked",
+   "why": "the return of Sacha's memory may be a horror twist rather than a thesis on personhood; no idea of claim identity was coded."
+  },
+  {
+   "where": "action 12 judgement",
+   "chosen": "endorsed",
+   "alternative": "unmarked",
+   "why": "a gruesome killing in a satire; endorsed because the maker's death follows his order to kill the protagonist and the creature acts on the memory of who it was."
+  }
+ ]
+}

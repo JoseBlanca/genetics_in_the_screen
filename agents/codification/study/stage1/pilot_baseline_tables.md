@@ -119,7 +119,7 @@ Mean F1 of relation triples per work: 0.67
 - Judgement on elements judged by both: n = 275, α = 0.72, identical = 0.80
   - action: n = 179, α = 0.67
   - participant: n = 96, α = 0.82
-- Disagreements (A|B): endorsed|unmarked ×9, contested|unmarked ×7, contested|condemned ×7, unmarked|condemned ×6, unmarked|endorsed ×4, endorsed|condemned ×4, condemned|unmarked ×4, contested|endorsed ×4, unmarked|contested ×3, condemned|endorsed ×3, endorsed|contested ×2, condemned|contested ×1
+- Disagreements (A|B): endorsed|unmarked ×9, contested|unmarked ×7, contested|condemned ×7, unmarked|condemned ×6, endorsed|condemned ×4, unmarked|endorsed ×4, condemned|unmarked ×4, contested|endorsed ×4, unmarked|contested ×3, condemned|endorsed ×3, endorsed|contested ×2, condemned|contested ×1
 - fate_earned: n = 79, α = 0.72
 - scientist_ethics: n = 27, α = 0.82
 - science_valence: n = 20, α = 0.70, identical = 0.85
@@ -129,26 +129,26 @@ Mean F1 of relation triples per work: 0.67
 
 | work | title | participants A/B/matched | actions A/B/aligned | science_valence A / B | heredity_stance A / B | overall_portrayal A / B | identity_stance A / B |
 |---|---|---|---|---|---|---|---|
-| tt0017621 | Alraune (1928) | 7/6/6 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/10 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
-| tt0076210 | The Island of Dr. Moreau (1977) | 10/10/10 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/14/12 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
-| tt0083658 | Blade Runner (1982) | 12/14/11 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/15/14 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
-| tt0093815 | Life Story (1987) | 5/5/5 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/4/2 | positive / positive | unmarked / unmarked | positive / positive | None / None |
-| tt0110216 | Junior (1994) | 7/6/6 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/6/4 | positive / positive | unmarked / unmarked | positive / positive | None / None |
-| tt0114508 | Species (1995) | 16/15/12 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/13 | mixed / negative | hereditarian / unmarked | negative / negative | None / None |
-| tt0117108 | Multiplicity (1996) | 8/8/7 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/10 | negative / negative | unmarked / unmarked | negative / negative | None / None |
-| tt0130423 | The Third Twin | 15/14/14 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/12/10 | mixed / mixed | unmarked / unmarked | mixed / mixed | None / None |
-| tt0190641 | Pokémon: The First Movie | 16/16/16 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/14/13 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
-| tt0220107 | Tomorrow's Children (1934) | 8/8/7 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/8 | negative / negative | unmarked / unmarked | negative / negative | None / None |
-| tt0335121 | Godsend | 10/8/7 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/9/9 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
-| tt0345061 | Code 46 | 11/10/6 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/14/12 | negative / negative | unmarked / unmarked | negative / negative | None / None |
-| tt0708806 | Star Trek: The Next Generation, "The Masterpiece Society" (1992) | 9/9/8 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/8/7 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
-| tt0751116 | The X-Files, "Eve" (1993) | 12/13/11 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/8/8 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
-| tt1216520 | Womb | 10/11/9 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/12 | negative / negative | hereditarian / anti_determinist | negative / negative | None / None |
-| tt1244659 | Extraordinary Measures | 9/7/6 | <function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/12/11 | positive / positive | unmarked / unmarked | positive / positive | None / None |
-| tt1598778 | Contagion | 16/16/13 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/10 | positive / positive | unmarked / unmarked | positive / positive | None / None |
-| tt1756750 | Starbuck | 10/10/7 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/12/11 | positive / negative | unmarked / unmarked | positive / negative | None / None |
-| tt2758950 | Helix | 16/16/14 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/14/13 | negative / negative | unmarked / unmarked | negative / negative | None / None |
-| tt2798920 | Annihilation | 12/12/12 | <function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/13/11 | neutral / negative | unmarked / unmarked | neutral / negative | None / None |
+| tt0017621 | Alraune (1928) | 7/6/6 | 11/13/10 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
+| tt0076210 | The Island of Dr. Moreau (1977) | 10/10/10 | 15/14/12 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
+| tt0083658 | Blade Runner (1982) | 12/14/11 | 15/15/14 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
+| tt0093815 | Life Story (1987) | 5/5/5 | 5/4/2 | positive / positive | unmarked / unmarked | positive / positive | None / None |
+| tt0110216 | Junior (1994) | 7/6/6 | 5/6/4 | positive / positive | unmarked / unmarked | positive / positive | None / None |
+| tt0114508 | Species (1995) | 16/15/12 | 14/13/13 | mixed / negative | hereditarian / unmarked | negative / negative | None / None |
+| tt0117108 | Multiplicity (1996) | 8/8/7 | 13/10/10 | negative / negative | unmarked / unmarked | negative / negative | None / None |
+| tt0130423 | The Third Twin | 15/14/14 | 12/12/10 | mixed / mixed | unmarked / unmarked | mixed / mixed | None / None |
+| tt0190641 | Pokémon: The First Movie | 16/16/16 | 14/14/13 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
+| tt0220107 | Tomorrow's Children (1934) | 8/8/7 | 10/10/8 | negative / negative | unmarked / unmarked | negative / negative | None / None |
+| tt0335121 | Godsend | 10/8/7 | 11/9/9 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
+| tt0345061 | Code 46 | 11/10/6 | 14/14/12 | negative / negative | unmarked / unmarked | negative / negative | None / None |
+| tt0708806 | Star Trek: The Next Generation, "The Masterpiece Society" (1992) | 9/9/8 | 8/8/7 | negative / negative | anti_determinist / anti_determinist | negative / negative | None / None |
+| tt0751116 | The X-Files, "Eve" (1993) | 12/13/11 | 9/8/8 | negative / negative | hereditarian / hereditarian | negative / negative | None / None |
+| tt1216520 | Womb | 10/11/9 | 12/13/12 | negative / negative | hereditarian / anti_determinist | negative / negative | None / None |
+| tt1244659 | Extraordinary Measures | 9/7/6 | 12/12/11 | positive / positive | unmarked / unmarked | positive / positive | None / None |
+| tt1598778 | Contagion | 16/16/13 | 13/10/10 | positive / positive | unmarked / unmarked | positive / positive | None / None |
+| tt1756750 | Starbuck | 10/10/7 | 14/12/11 | positive / negative | unmarked / unmarked | positive / negative | None / None |
+| tt2758950 | Helix | 16/16/14 | 15/14/13 | negative / negative | unmarked / unmarked | negative / negative | None / None |
+| tt2798920 | Annihilation | 12/12/12 | 14/13/11 | neutral / negative | unmarked / unmarked | neutral / negative | None / None |
 
 ### Derived overall_portrayal against the site (data/titles, read after the coding)
 
@@ -182,7 +182,7 @@ Mean F1 of relation triples per work: 0.67
 - leaf level: tensions listed T1 = 94, T2 = 100, both = 85; presence α over all work × tension cells = 0.85
 - parent level: tensions listed T1 = 91, T2 = 97, both = 82; presence α over all work × tension cells = 0.84
 - mode (tensions both listed): n = 85, identical = 0.85, α = 0.70; disagreements: implicit|opposition ×6, opposition|implicit ×4, dilemma|opposition ×2, opposition|dilemma ×1
-- answer (tensions both listed): n = 85, identical = 0.89, α = 0.86; disagreements: pole:second|overcome:not_applicable ×2, included:not_applicable|tolerated:not_applicable ×1, pole:first|tragic:not_applicable ×1, pole:first|open:not_applicable ×1, pole:first|compromise:not_applicable ×1, pole:second|open:not_applicable ×1, tragic:not_applicable|pole:second ×1, tolerated:not_applicable|brother:not_applicable ×1
+- answer (tensions both listed): n = 85, identical = 0.89, α = 0.86; disagreements: pole:second|overcome:not_applicable ×2, included:not_applicable|tolerated:not_applicable ×1, pole:first|open:not_applicable ×1, pole:first|tragic:not_applicable ×1, pole:first|compromise:not_applicable ×1, pole:second|open:not_applicable ×1, tragic:not_applicable|pole:second ×1, tolerated:not_applicable|brother:not_applicable ×1
 - centrality (tensions both listed): n = 85, identical = 0.82, α = 0.65; disagreements: secondary|central ×8, central|secondary ×7
 
 | tension | T1 | T2 | both | α presence |
@@ -252,7 +252,7 @@ Computed tensions: A = 159 over 20 codings, B = 150 over 20.
 - Computed A against T1, answer: n = 61, identical = 0.57; tragic:not_applicable|pole:first ×3, open:not_applicable|pole:first ×3, open:not_applicable|pole:second ×2, compromise:not_applicable|pole:second ×2, brother:not_applicable|included:not_applicable ×2
 - Computed A against T2, answer: n = 65, identical = 0.63; pole:first|open:not_applicable ×4, open:not_applicable|pole:first ×3, compromise:not_applicable|pole:first ×3, open:not_applicable|pole:second ×2, tragic:not_applicable|pole:first ×2
 - Computed B against T1, answer: n = 58, identical = 0.67; open:not_applicable|pole:second ×2, compromise:not_applicable|pole:second ×2, brother:not_applicable|included:not_applicable ×2, tragic:not_applicable|pole:first ×2, open:not_applicable|pole:first ×2
-- Computed B against T2, answer: n = 62, identical = 0.74; pole:first|open:not_applicable ×3, open:not_applicable|pole:first ×2, open:not_applicable|pole:second ×2, compromise:not_applicable|pole:second ×1, brother:not_applicable|tolerated:not_applicable ×1
+- Computed B against T2, answer: n = 62, identical = 0.74; pole:first|open:not_applicable ×3, open:not_applicable|pole:second ×2, open:not_applicable|pole:first ×2, compromise:not_applicable|pole:second ×1, brother:not_applicable|tolerated:not_applicable ×1
 - Central tensions (∪): 32; recalled by computed A 24, B 21; missed with both codings: tt0076210 2.4, tt0083658 1.2, tt0114508 4.2, tt0708806 1.3, tt0708806 1.4, tt0708806 2.3, tt0751116 5.2, tt2798920 4.2
 - Over-firing (computed where ∪ has no such tension, summed over coder folders): 168, of which an analyst weighed and rejected 38; by tension: 2.1 ×17, 5.6 ×17, 2.8 ×12, 2.3.1 ×12, 2.3 ×11, 2.5 ×11, 6 ×11, 1.1 ×8, 2.1.1 ×8, 2.2 ×7, 1.2 ×7, 2.6 ×7, 5.4 ×7, 5.1 ×6, 5.3 ×6, 2.4 ×4, 4.1 ×4, 1.3 ×3, 2.7 ×3, 5.2 ×3, 7.2 ×2, 4.2 ×1, 5.5 ×1
 

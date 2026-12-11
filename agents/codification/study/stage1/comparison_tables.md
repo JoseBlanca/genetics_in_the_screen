@@ -120,8 +120,8 @@ Mean F1 of relation triples per work: 0.71
 ## 3. Coder A against coder B (judgements)
 
 - Judgement on elements judged by both: n = 385, α = 0.86, identical = 0.91
-  - action: n = 248, α = 0.88
   - participant: n = 137, α = 0.83
+  - action: n = 248, α = 0.88
 - Disagreements (A|B): unmarked|condemned ×7, contested|condemned ×5, contested|endorsed ×4, condemned|contested ×4, endorsed|unmarked ×3, condemned|endorsed ×3, unmarked|endorsed ×2, condemned|unmarked ×2, endorsed|condemned ×1, unmarked|contested ×1, endorsed|contested ×1, contested|unmarked ×1
 - fate_earned: n = 89, α = 0.92
 - scientist_ethics: n = 34, α = 0.76
@@ -132,28 +132,28 @@ Mean F1 of relation triples per work: 0.71
 
 | work | title | participants A/B/matched | actions A/B/aligned | science_valence A / B | heredity_stance A / B | overall_portrayal A / B | identity_stance A / B |
 |---|---|---|---|---|---|---|---|
-| tt0007558 | Where Are My Children? (1916) | 12/12/12 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/14/11 | positive / positive | hereditarian / hereditarian | negative / negative | unmarked / unmarked |
-| tt0077269 | The Boys from Brazil (1978) | 14/16/14 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/17/15 | negative / negative | unmarked / unmarked | negative / negative | contested / contested |
-| tt0091064 | The Fly (1986) | 9/9/8 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6c40>/14/12 | negative / negative | unmarked / unmarked | negative / negative | unmarked / unmarked |
-| tt0096320 | Twins (1988) | 7/8/7 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6c40>/14/13 | mixed / mixed | anti_determinist / anti_determinist | mixed / mixed | person_defines / person_defines |
-| tt0104756 | Lorenzo's Oil (1992) | 9/10/9 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6c40>/11/11 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
-| tt0118480 | Stargate SG-1 | 16/23/14 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6c40>/18/11 | mixed / mixed | unmarked / unmarked | mixed / mixed | unmarked / unmarked |
-| tt0119177 | GATTACA | 11/12/10 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/20/16 | negative / negative | anti_determinist / anti_determinist | negative / negative | person_defines / person_defines |
-| tt0160056 | The Black Stork (1917) | 6/6/5 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6c40>/6/6 | positive / positive | hereditarian / hereditarian | negative / negative | unmarked / unmarked |
-| tt0275847 | Lilo & Stitch | 10/10/10 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/15/14 | negative / mixed | unmarked / unmarked | negative / mixed | person_defines / person_defines |
-| tt0289043 | 28 Days Later | 14/17/12 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/17/13 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
-| tt0399201 | The Island | 12/11/11 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/17/17 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
-| tt0708767 | Star Trek: The Next Generation, "Rightful Heir" (1993) | 9/10/9 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/11/10 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
-| tt0751137 | Home (The X-Files) | 9/10/9 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/13/9 | mixed / mixed | unmarked / unmarked | mixed / mixed | unmarked / unmarked |
-| tt1017460 | Splice | 9/9/9 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/20/19 | mixed / mixed | unmarked / unmarked | mixed / mixed | contested / contested |
-| tt1078588 | My Sister's Keeper | 8/8/8 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/14/13 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
-| tt1318514 | Rise of the Planet of the Apes | 20/20/19 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/28/24 | mixed / mixed | unmarked / unmarked | mixed / mixed | person_defines / person_defines |
-| tt1334260 | Never Let Me Go | 11/11/10 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6cf0>/12/11 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
-| tt2234222 | Orphan Black (2013-2017) | 25/26/23 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/17/16 | mixed / mixed | unmarked / unmarked | mixed / mixed | person_defines / person_defines |
-| tt2331143 | Like Father, Like Son | 8/8/8 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/11/9 | neutral / neutral | unmarked / unmarked | neutral / neutral | person_defines / person_defines |
-| tt3316960 | Still Alice | 9/10/8 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/15/11 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
-| tt3967856 | Okja | 13/13/12 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/17/15 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
-| tt8589698 | Teenage Mutant Ninja Turtles: Mutant Mayhem | 12/11/11 | <function coder_agreement.<locals>.<lambda> at 0x10a9a6b90>/18/17 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt0007558 | Where Are My Children? (1916) | 12/12/12 | 13/14/11 | positive / positive | hereditarian / hereditarian | negative / negative | unmarked / unmarked |
+| tt0077269 | The Boys from Brazil (1978) | 14/16/14 | 16/17/15 | negative / negative | unmarked / unmarked | negative / negative | contested / contested |
+| tt0091064 | The Fly (1986) | 9/9/8 | 15/14/12 | negative / negative | unmarked / unmarked | negative / negative | unmarked / unmarked |
+| tt0096320 | Twins (1988) | 7/8/7 | 15/14/13 | mixed / mixed | anti_determinist / anti_determinist | mixed / mixed | person_defines / person_defines |
+| tt0104756 | Lorenzo's Oil (1992) | 9/10/9 | 11/11/11 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
+| tt0118480 | Stargate SG-1 | 16/23/14 | 12/18/11 | mixed / mixed | unmarked / unmarked | mixed / mixed | unmarked / unmarked |
+| tt0119177 | GATTACA | 11/12/10 | 21/20/16 | negative / negative | anti_determinist / anti_determinist | negative / negative | person_defines / person_defines |
+| tt0160056 | The Black Stork (1917) | 6/6/5 | 7/6/6 | positive / positive | hereditarian / hereditarian | negative / negative | unmarked / unmarked |
+| tt0275847 | Lilo & Stitch | 10/10/10 | 17/15/14 | negative / mixed | unmarked / unmarked | negative / mixed | person_defines / person_defines |
+| tt0289043 | 28 Days Later | 14/17/12 | 16/17/13 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
+| tt0399201 | The Island | 12/11/11 | 21/17/17 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt0708767 | Star Trek: The Next Generation, "Rightful Heir" (1993) | 9/10/9 | 12/11/10 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt0751137 | Home (The X-Files) | 9/10/9 | 15/13/9 | mixed / mixed | unmarked / unmarked | mixed / mixed | unmarked / unmarked |
+| tt1017460 | Splice | 9/9/9 | 23/20/19 | mixed / mixed | unmarked / unmarked | mixed / mixed | contested / contested |
+| tt1078588 | My Sister's Keeper | 8/8/8 | 15/14/13 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt1318514 | Rise of the Planet of the Apes | 20/20/19 | 27/28/24 | mixed / mixed | unmarked / unmarked | mixed / mixed | person_defines / person_defines |
+| tt1334260 | Never Let Me Go | 11/11/10 | 16/12/11 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt2234222 | Orphan Black (2013-2017) | 25/26/23 | 19/17/16 | mixed / mixed | unmarked / unmarked | mixed / mixed | person_defines / person_defines |
+| tt2331143 | Like Father, Like Son | 8/8/8 | 13/11/9 | neutral / neutral | unmarked / unmarked | neutral / neutral | person_defines / person_defines |
+| tt3316960 | Still Alice | 9/10/8 | 12/15/11 | neutral / neutral | unmarked / unmarked | neutral / neutral | unmarked / unmarked |
+| tt3967856 | Okja | 13/13/12 | 16/17/15 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
+| tt8589698 | Teenage Mutant Ninja Turtles: Mutant Mayhem | 12/11/11 | 20/18/17 | negative / negative | unmarked / unmarked | negative / negative | person_defines / person_defines |
 
 ### Derived overall_portrayal against the site (data/titles, read after the coding)
 
@@ -189,7 +189,7 @@ Mean F1 of relation triples per work: 0.71
 - leaf level: tensions listed T1 = 97, T2 = 95, both = 84; presence α over all work × tension cells = 0.85
 - parent level: tensions listed T1 = 95, T2 = 93, both = 82; presence α over all work × tension cells = 0.85
 - mode (tensions both listed): n = 84, identical = 0.90, α = 0.68; disagreements: dilemma|opposition ×4, opposition|dilemma ×2, implicit|opposition ×1, implicit|dilemma ×1
-- answer (tensions both listed): n = 84, identical = 0.89, α = 0.86; disagreements: tragic:not_applicable|open:not_applicable ×2, open:not_applicable|tragic:not_applicable ×1, pole:second|pole:first ×1, pole:second|open:not_applicable ×1, compromise:not_applicable|pole:second ×1, open:not_applicable|pole:first ×1, pole:first|compromise:not_applicable ×1, pole:first|open:not_applicable ×1
+- answer (tensions both listed): n = 84, identical = 0.89, α = 0.86; disagreements: tragic:not_applicable|open:not_applicable ×2, open:not_applicable|tragic:not_applicable ×1, pole:second|pole:first ×1, pole:second|open:not_applicable ×1, compromise:not_applicable|pole:second ×1, open:not_applicable|pole:first ×1, pole:first|open:not_applicable ×1, pole:first|compromise:not_applicable ×1
 - centrality (tensions both listed): n = 84, identical = 0.86, α = 0.70; disagreements: central|secondary ×8, secondary|central ×4
 
 | tension | T1 | T2 | both | α presence |
@@ -272,7 +272,7 @@ Computed tensions: A = 193 over 22 codings, B = 182 over 22.
 - Computed B against J1, mode: n = 66, identical = 0.42; dilemma|opposition ×17, implicit|opposition ×15, opposition|dilemma ×3, implicit|dilemma ×2, dilemma|implicit ×1
 - Computed A against B, answer: n = 160, identical = 0.79
 - Computed A against T1, answer: n = 72, identical = 0.53; pole:second|pole:first ×4, compromise:not_applicable|pole:first ×4, tragic:not_applicable|pole:first ×3, compromise:not_applicable|pole:second ×3, pole:first|compromise:not_applicable ×3
-- Computed A against T2, answer: n = 67, identical = 0.57; compromise:not_applicable|pole:first ×4, tragic:not_applicable|pole:first ×3, pole:second|pole:first ×3, open:not_applicable|pole:second ×3, pole:first|compromise:not_applicable ×3
+- Computed A against T2, answer: n = 67, identical = 0.57; compromise:not_applicable|pole:first ×4, pole:second|pole:first ×3, tragic:not_applicable|pole:first ×3, open:not_applicable|pole:second ×3, pole:first|compromise:not_applicable ×3
 - Computed A against J1, answer: n = 69, identical = 0.55; pole:second|pole:first ×4, compromise:not_applicable|pole:first ×4, tragic:not_applicable|pole:first ×3, pole:first|compromise:not_applicable ×3, pole:first|pole:second ×3
 - Computed B against T1, answer: n = 68, identical = 0.47; compromise:not_applicable|pole:second ×6, pole:first|pole:second ×5, compromise:not_applicable|pole:first ×5, tragic:not_applicable|pole:first ×4, pole:second|pole:first ×4
 - Computed B against T2, answer: n = 63, identical = 0.51; tragic:not_applicable|pole:first ×5, pole:first|pole:second ×4, compromise:not_applicable|pole:first ×4, compromise:not_applicable|pole:second ×3, pole:second|pole:first ×2

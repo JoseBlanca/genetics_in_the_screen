@@ -1,0 +1,148 @@
+{
+ "imdb_id": "tt0059914",
+ "analyst": "A1",
+ "central_conflict": "A space commander, obstructed by his own superiors, must expose and stop a secret scientist who abducts people and wants to fuse himself with the commander's girlfriend to breed a perfect, immortal race.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The antagonist's secret, illegal abductions are what the protagonist investigates and stops.",
+   "evidence": [
+    "action 1 (defies ban, consent overridden, liberty and body harms)",
+    "Halstead becomes suspicious of Nurmi's illegal activities"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "The villain seduces and takes the hero's girlfriend as material for his eugenic experiment; the climax is her rescue.",
+   "evidence": [
+    "action 6 (consent deceived, success stopped)",
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "cues": "The protagonist's investigation uncovers the scheme.",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "The protagonist confronts the scientist whose experiments he disapproves of.",
+   "evidence": [
+    "action 3",
+    "He disapproves of Nurmi's experiments"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "The superiors' confinement obstructs the hero and is undone by his allies.",
+   "evidence": [
+    "actions 4, 5",
+    "An authority figure who obstructs the protagonist."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "Allies free the protagonist.",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The rescue is the culmination of the story.",
+   "evidence": [
+    "action 7",
+    "The narrative culminates with Halstead coming to the rescue of Gomez"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "judgement": "endorsed",
+   "cues": "Protagonist who uncovers the scheme and rescues Gomez.",
+   "evidence": [
+    "actions 2, 3, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "NU",
+   "judgement": "condemned",
+   "cues": "Antagonist; secret illegal experiments, abductions, deception.",
+   "evidence": [
+    "actions 1, 6",
+    "He is presented as a villain."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "EP",
+   "judgement": "condemned",
+   "cues": "The eugenic programme to build a 'genetically perfect, immortal race' is the villain's secret aim, opposed by the hero.",
+   "evidence": [
+    "actions 3, 6"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "GO",
+   "action": 7,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "Rescued from the villain by the hero; not linked to her own acts."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "NU",
+   "ethics": "indifferent",
+   "cues": "Abducts and shrinks people and deceives Gomez in order to use her body (actions 1, 6: consent overridden and deceived); no sign of weighing people.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 6 (use for a eugenic experiment, advances genetic intervention) +1 x condemned = -1; action 3 (argue against the practice) -1 x endorsed = -1; action 2 (exposing a secret programme) -1 x endorsed = -1; action 7 (rescue from the experiment) -1 x endorsed = -1; action 1 (abductions, purpose unknown) direction 0; actions 4, 5 direction 0. Sum -4, no positive side: negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1 direction",
+   "chosen": "0",
+   "alternative": "+1 (part of the bio-engineering programme)",
+   "why": "The dossier says the link between the abductions and the eugenic aim is never made clear; the result is negative either way."
+  },
+  {
+   "where": "overall",
+   "chosen": "negative",
+   "alternative": "neutral",
+   "why": "The genetic content is a villain's barely explained aim in a camp B-movie; the negative reading rests on one foiled eugenic act and the acts against it."
+  }
+ ]
+}

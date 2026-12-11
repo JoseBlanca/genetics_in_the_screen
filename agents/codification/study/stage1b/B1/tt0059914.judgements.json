@@ -1,0 +1,154 @@
+{
+ "imdb_id": "tt0059914",
+ "analyst": "B1",
+ "central_conflict": "A space commander, obstructed by his own superiors, must expose and stop a scientist who abducts and shrinks people for an alien planet and wants to fuse himself with the commander's girlfriend to found a perfect immortal race.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The antagonist abducts and shrinks world leaders for an alien power; the protagonist's investigation is built against it.",
+   "evidence": [
+    "action 1 AB outcomes liberty/body harm, consent overridden",
+    "\"Halstead becomes suspicious of Nurmi's illegal activities\""
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "The seduction and abduction of the hero's girlfriend for the eugenic experiment is what the hero rescues her from.",
+   "evidence": [
+    "action 5 CG consent deceived, liberty harm",
+    "action 6"
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "The rescue is the story's culmination, done by the protagonist.",
+   "evidence": [
+    "action 6",
+    "\"The narrative culminates with Halstead coming to the rescue of Gomez in outer space\""
+   ],
+   "direction": -1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "cues": "The protagonist uncovers the illegal scheme; the plot follows his investigation.",
+   "evidence": [
+    "action 2",
+    "\"Halstead investigates further, uncovering Nurmi's scheme\""
+   ],
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "The hero's confrontation of the villain over his experiments; borne out by what the scheme turns out to be.",
+   "evidence": [
+    "action 3",
+    "\"He disapproves of Nurmi's experiments\""
+   ],
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "The superiors' confinement obstructs the protagonist and is undone by his allies.",
+   "evidence": [
+    "action 4",
+    "relation HA works_under MA"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "judgement": "endorsed",
+   "cues": "Protagonist; investigator and rescuer.",
+   "evidence": [
+    "actions 2, 3, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "NU",
+   "judgement": "condemned",
+   "cues": "Antagonist; abducts, deceives, works secretly for a foreign planet.",
+   "evidence": [
+    "actions 1, 5",
+    "relation NU works_under DE (secret_to_others)"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PE",
+   "judgement": "condemned",
+   "cues": "The eugenics programme is the villain's secret, illegal scheme, stopped by the hero.",
+   "evidence": [
+    "actions 1, 5, 6",
+    "\"secretly engaged in bio-engineering and eugenics programs\""
+   ],
+   "direction": 1
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CG",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "She is rescued by her partner; nothing she did earns it (grace); presented as the right ending."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "NU",
+   "ethics": "indifferent",
+   "cues": "Abducts people without consent and seduces Gomez under false pretences to use her body (actions 1, 5).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 (+1 × condemned) −1; action 5 (+1 × condemned) −1; action 2 (exposing a secret programme, −1 × endorsed) −1; action 3 (urging against the programme, −1 × endorsed) −1; action 6 (freeing the programme's source from it, −1 × endorsed) −1; action 4 direction 0. Five −1, no +1 → negative. No idea participants → heredity_stance unmarked; no made being judged → identity_stance unmarked."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1, direction",
+   "chosen": "+1",
+   "alternative": "0",
+   "why": "the abductions belong to Nurmi's 'bio-engineering' work, but their link to the eugenics programme is unclear in the dossier; with 0 the result is unchanged."
+  },
+  {
+   "where": "action 3, direction",
+   "chosen": "−1",
+   "alternative": "0",
+   "why": "§4 gives argue a direction through the idea it argues; here the topic is a practice (the programme), not an idea, so the rule does not apply literally."
+  },
+  {
+   "where": "fates",
+   "chosen": "only CG",
+   "alternative": "",
+   "why": "the dossier states no fate for Nurmi, so the antagonist's fate, usually the strongest cue, is missing."
+  }
+ ]
+}

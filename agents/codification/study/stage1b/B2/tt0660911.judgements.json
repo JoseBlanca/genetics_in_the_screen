@@ -1,0 +1,227 @@
+{
+ "imdb_id": "tt0660911",
+ "analyst": "B2",
+ "central_conflict": "A vampire countess who wants to become human again needs a man's blood to finish her cure and must escape the vampire lover who controls her, while the hero has to protect his father and keep his secret identity.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "cues": "her research is the path to the cure that frees her; the episode presents her as sympathetic and lets it succeed",
+   "evidence": [
+    "action 9 success achieved",
+    "Erica, the practitioner, is a sympathetic figure who wants to free herself from Volkov [dossier, Genetic content]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "Keith, the hero's fellow musician, is found drained of blood: a victim of the hunt for DNA sequences",
+   "evidence": [
+    "action 2 life harm",
+    "a customs agent and Keith are found drained of blood [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "a cover story; no consequence is judged",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "cues": "she lures Frank to take his blood; the plan is stopped by Volkov and never judged as such",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "the kidnapping by the controlling vampire; the hero's father in danger",
+   "evidence": [
+    "action 5",
+    "Volkov, the vampire who controls her, kidnaps him [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "she breaks free of the possessive lover; the turn that makes her an ally",
+   "evidence": [
+    "action 7",
+    "she defies Volkov [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "the villain destroyed at dawn: the episode's climax",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "the genetic cure succeeds and resolves her story happily",
+   "evidence": [
+    "action 9",
+    "I've become human again [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "unmarked",
+   "cues": "the paternity deduction serves only to reveal NightMan's identity to her",
+   "evidence": [
+    "action 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "she keeps the hero's secret: her gratitude, the episode's close",
+   "evidence": [
+    "action 11",
+    "she promises to keep NightMan's secret [dialogue]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "JO",
+   "judgement": "endorsed",
+   "cues": "the hero",
+   "evidence": [
+    "actions 8, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "VO",
+   "judgement": "condemned",
+   "cues": "the possessive, controlling vampire, destroyed",
+   "evidence": [
+    "actions 5, 8",
+    "a vampire with a possessive lover [rottentomatoes]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ER",
+   "judgement": "contested",
+   "cues": "she drains Keith and lures Frank, but is presented as sympathetic and freed; her judgement turns favourable after she defies Volkov",
+   "evidence": [
+    "actions 2, 4, 7, 9, 11",
+    "Erica, the practitioner, is a sympathetic figure who wants to free herself from Volkov"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "KE",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "a bystander drained for his DNA sequence"
+  },
+  {
+   "participant": "VO",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "the controlling vampire destroyed after kidnapping Frank and opposing Erica's freedom"
+  },
+  {
+   "participant": "ER",
+   "action": 9,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "her years of work and her defiance of Volkov earn her humanity; presented as a happy end"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "ER",
+   "ethics": "indifferent",
+   "cues": "she takes DNA sequences from unconsenting people, Keith dying of it (action 2), and lures Frank (action 4, consent deceived); no struggle is shown",
+   "changes": [
+    {
+     "value": "unmarked",
+     "after": 11,
+     "because_of": [
+      11,
+      "development"
+     ]
+    }
+   ]
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "ER",
+   "value": "endorsed",
+   "after": 9,
+   "because_of": [
+    7,
+    9,
+    11
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 genetic research (+1) endorsed = +1; action 2 killing to obtain DNA for the cure (+1, advances the intervention) condemned = -1; action 5 kidnapping done to stop the genetic cure (-1) condemned = +1; action 9 self-modification (+1) endorsed = +1. Action 3 unmarked; actions 7, 8, 10, 11 direction 0. Weights: +3 against -1; the smaller side is a quarter (< a third): positive. heredity_stance: no idea coded. identity_stance: no thesis on identity; becoming 'fully human' is a cure, not a judgement on a made being."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 2, direction",
+   "chosen": "+1",
+   "alternative": "0",
+   "why": "a killing done to obtain a DNA sequence for a genetic modification advances the intervention; the rule lists no such case"
+  },
+  {
+   "where": "action 5, direction",
+   "chosen": "-1 (stops the genetic cure)",
+   "alternative": "0",
+   "why": "Volkov kidnaps Frank to keep his blood from Erica; the act resists a genetic intervention, so the condemned villain counts for genetics"
+  },
+  {
+   "where": "ER judgement",
+   "chosen": "contested, then endorsed",
+   "alternative": "endorsed throughout",
+   "why": "the dossier's 'sympathetic figure' versus her draining Keith; the episode does not dwell on Keith's death"
+  },
+  {
+   "where": "derived",
+   "chosen": "positive",
+   "alternative": "neutral",
+   "why": "the genetic rationale is 'a pseudo-scientific gloss on a vampire story'; the rule turns a gloss into a positive view because the cure works for a sympathetic character"
+  }
+ ]
+}

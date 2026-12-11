@@ -147,3 +147,39 @@ problem (show the case); otherwise work within them.
 ## Still open (you may propose)
 - Anything the pilot shows to be unclear, missing or useless.
 - The makers' intent is postponed: do not code it.
+
+## After stage 1b of the study (curator, 2026-12-11; `study/stage1b/results.md`)
+
+- **Portrayal** (`3_judgements.md` draft 8):
+  - an act enters the portrayal when it helps to show how genetics and its practitioners are
+    portrayed, genetic or not: the genetic acts, a maker's or scientist's acts in the work that
+    makes, alters or studies beings (bodies assembled from corpses), and acts for or against that
+    work; a genetic element that is only a plot device gets direction 0;
+  - damaging a product to end its threat is −1 only when the threat comes from its making
+    (engineered nature or powers, made as a weapon or tool); otherwise 0;
+  - eugenics without technology (forgoing children because of heredity, a eugenic upbringing)
+    advances a genetic practice: +1.
+- **Facts** (`2_facts.md` draft 11):
+  - forgoing children so as not to pass on a hereditary disease is a `prevent`, `by_heredity: yes`;
+    a eugenic upbringing is a `raise`, `by_heredity: yes`, technique `upbringing`; kinship used only
+    as leverage is not `by_heredity`;
+  - taking DNA or genetic material for its genetic content is a genetic `use`; blood only when
+    taken for its genes;
+  - `technique: none` for a genetic act done by no genetic method;
+  - a moral hesitation over one's own act is an `argue` by the agent, stance `against`, coded even
+    when the act goes ahead;
+  - portrayal traits from a label only when the dossier cites a source for it; a sourced stereotype
+    label fills the traits it states.
+- **Tensions** (`6_tensions.md` draft 11, `tension_sheet.md`): unborn and future people can carry
+  a pole; new tension 2.9, preventing a future evil against the right to destroy.
+  Also: forgoing children because of heredity is a case of 1.4 (the duty to the children who would
+  be born against the parents' wish for children); a made threat stages 1.1 only when someone in
+  the story carries the will to make it or argues against making it (a backstory maker gives 4.2
+  alone); centrality is judged within the genetic thread; a twist that dissolves the conflict with
+  both goods intact is answered `open`; a number may repeat in one work for two distinct
+  conflicts, each with its own bearers and answer.
+  The smaller tie-breakers (7.2 or 2.3.1 for a risky self-test; 2.2 or 2.8 for the whistleblower;
+  5.1 for acquired natures; 6, 5.4 or 1.5 for excluding the genetically different) and the
+  analysts' other points (2.4 with evil creatures, sides carried only by the dead or by records, an
+  uncontested self-sacrifice) are left to the adjudicator case by case, to be revisited after
+  stage 2.

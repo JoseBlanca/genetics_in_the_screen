@@ -1,0 +1,173 @@
+{
+ "imdb_id": "tt0076390",
+ "analyst": "B2",
+ "central_conflict": "A mother who bred and drilled her daughter to be a perfect woman for a cause cannot bear the daughter becoming her own person and falling in love, and kills her rather than lose her creation.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "the eugenic conception is the root of the story's catastrophe: the project 'fails, resulting in murder'; the film ties it to 'eugenic delirium'",
+   "evidence": [
+    "action 6",
+    "The eugenic project fails, resulting in murder [web_1]",
+    "The film ends with the implication that Aurora's actions were driven by a \"eugenic delirium\" [web_1]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "the iron-discipline upbringing makes Hildegart a 'doll', constantly controlled; she is presented as a victim of her mother's eugenic obsession",
+   "evidence": [
+    "action 3 outcome liberty harm",
+    "She is presented as a victim of her mother's eugenic obsession [web_1]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "her escape from control is the sympathetic victim's growth into her own person; the story follows it as natural",
+   "evidence": [
+    "action 4",
+    "action 5",
+    "She is presented as a victim of her mother's eugenic obsession [web_1]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "the unconsented killing in her sleep of the sympathetic title character; Aurora's justification is undercut by the ending's 'eugenic delirium'",
+   "evidence": [
+    "action 6 consent unaware, life harm intended",
+    "action 9 success failed"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "cues": "the surrender is shown; the film does not state her sentence or present it as punishment or injustice",
+   "evidence": [
+    "action 8",
+    "The sources do not state her final fate in the film [web_1]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "condemned",
+   "cues": "the whole film is her self-justification, but it ends implying delirium, not logic",
+   "evidence": [
+    "action 9",
+    "The film ends with the implication that Aurora's actions were driven by a \"eugenic delirium\" [web_1]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "AU",
+   "judgement": "condemned",
+   "cues": "she kills her daughter to keep control of her creation; the film lets her speak but frames her project as delirium; 'a tragic figure' softens but does not reverse it",
+   "evidence": [
+    "actions 3, 6, 9",
+    "She is presented as a tragic figure who preferred to kill her creation rather than lose control of it [web_1]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HI",
+   "judgement": "endorsed",
+   "cues": "a gifted young woman, presented as the victim, whose independence the story follows",
+   "evidence": [
+    "actions 4, 5, 6",
+    "She is presented as a victim of her mother's eugenic obsession [web_1]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "condemned",
+   "cues": "the idea that a perfect woman can be bred and modelled is borne out only in part and ends in murder; the film links eugenics and madness",
+   "evidence": [
+    "ID1 borne_out mixed",
+    "The film explores the link between eugenics, feminism, and madness [web_1]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "EU",
+   "judgement": "condemned",
+   "cues": "the eugenic project is the 'delirium' of the ending",
+   "evidence": [
+    "actions 2, 6, 9"
+   ]
+  },
+  {
+   "element": "relation",
+   "ref": "AU genetic_parent_of HI",
+   "judgement": "condemned",
+   "cues": "motherhood used as a means of a project: 'Aurora viewed Hildegart as her personal creation'",
+   "evidence": [
+    "Aurora viewed Hildegart as her personal creation and monitored her activities closely [web_1]"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "HI",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "killed asleep for becoming independent: not linked to any wrong of hers; the work presents her as a victim"
+  },
+  {
+   "participant": "AU",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "her surrender follows from her own killing; the film does not say how her fate is to be seen"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "identity_stance": "person_defines",
+  "working": "Tier 1 (actions with non-zero direction): action 2 create (+1) condemned = -1; action 4 escape from the eugenic mould (resists a genetic project, -1) endorsed = -1; action 6 killing of the product by its maker (+1) condemned = -1; action 9 argue for the eugenic practice (+1 x +1) condemned = -1. Sum -4, no positive side: negative. Action 3 (upbringing, not by_heredity) and 8 have direction 0. heredity_stance: ID1 (claim group, asserts) condemned -> anti_determinist. identity_stance: the work condemns treating the daughter as a creation and sides with her becoming her own person -> person_defines."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 4, direction",
+   "chosen": "-1 (evades a genetic project)",
+   "alternative": "0 (not a genetic act)",
+   "why": "the rule gives -1 to acts that resist or evade genetic intervention or a regime; Hildegart escapes the mould of a eugenic project, but by growing up, not by a genetic act"
+  },
+  {
+   "where": "heredity_stance",
+   "chosen": "anti_determinist",
+   "alternative": "unmarked",
+   "why": "the film condemns the eugenic idea, but the project relied on education more than breeding; ID1 mixes heredity and upbringing, so condemning it is only partly a view on heredity"
+  },
+  {
+   "where": "AU judgement",
+   "chosen": "condemned",
+   "alternative": "contested",
+   "why": "the film is told through her own narrative and questions whether she was mad or logical, but it never makes the killing defensible"
+  },
+  {
+   "where": "scientist_ethics",
+   "chosen": "none coded",
+   "alternative": "AU",
+   "why": "Aurora is a lay eugenicist, not a scientist or clinician, though she is the only practitioner of the genetic act; §3.3 then has nothing to say about the story's 'maker'"
+  }
+ ]
+}

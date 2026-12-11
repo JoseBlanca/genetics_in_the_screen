@@ -1,4 +1,4 @@
-# Coding genetics stories, 6: elemental tensions (draft 10, 2026-12-11; revised after stage 1)
+# Coding genetics stories, 6: elemental tensions (draft 11, 2026-12-11; revised after stage 1 and 1b)
 
 ## What an elemental tension is (curator, 2026-12-10)
 
@@ -51,7 +51,10 @@ are harmed); ambition that harms no one, or science that is plainly good, does n
 or harmed in a character or a group the story names and shows. The viewer can stand for the unstaged
 pole of an implicit tension, but not for the harm: a villain stages 2.1 only if someone the story
 shows is harmed. A critic's reading of the work, or a fact about its production (a scene changed to
-keep sympathy), never carries a pole.
+keep sympathy), never carries a pole. Unborn and future people can carry a pole (stage 1b, 2026-12-11): the children a
+couple would conceive, the generations a eugenic policy or a plague would shape, when a character
+argues or acts for them (the couple who forgo children so as not to pass on a hereditary
+disease carry the good of the children who would be born with it).
 
 **After stage 1** (curator, 2026-12-11; `study/stage1/results.md`, the adjudicator's feedback):
 - **Argued for** means that a character argues or acts for the pole in a scene; a single warning
@@ -60,7 +63,8 @@ keep sympathy), never carries a pole.
   its own scene; otherwise the more specific number. Tie-breakers: 7.2 over 7.1 when the objection
   is to wait for trials or approval; 2.4 over 5.5 and 5.6 unless the role or the personhood itself
   is argued.
-- **Central:** the main plot or the resolution turns on it; several can be; a conflict that arises
+- **Central:** the main plot or the resolution turns on it, within the genetic thread (stage 1b);
+  several can be; a conflict that arises
   only in the last scene is secondary.
 - **Mode:** a character who holds both poles, torn or undecided, makes a dilemma. A character who
   changes sides is not a dilemma: the change shows the work's answer (the former position shown as
@@ -68,7 +72,10 @@ keep sympathy), never carries a pole.
   hesitates over whether to struggle. (The computed rules, frozen, still read a change of motive as
   a dilemma.)
 - **Answer:** for classes 1, 2, 3 and 7, the side the work endorses, not who wins or what happens;
-  `tragic` only when the bearers of both poles are ruined.
+  `tragic` only when the bearers of both poles are ruined; `open` when a twist dissolves the
+  conflict and both goods survive (stage 1b).
+- **Repeats** (stage 1b): the same number may be recorded twice in one work for two distinct
+  conflicts, each with its own bearers and answer.
 
 The mode is not coded: it is computed, because the three say different things (a dilemma makes the
 viewer feel the pull, an opposition argues it, an implicit tension takes the answer for granted).
@@ -137,7 +144,9 @@ as a general rule.
 - **The act of creation (curator):** the clear defiance is the act of creating a being itself, not
   the being: what is born can be monstrous or not, and so can what is made. Whether the making
   defines the creature is a different question, with answers that can differ from this one (a work
-  can condemn the maker and affirm the creature): it is its own tension, 5.6 (pilot, 2026-12-11).
+  can condemn the maker and affirm the creature): it is its own tension, 5.6 (pilot, 2026-12-11). A made threat stages 1.1 only when someone in the story carries the will to make
+  it or argues against making it; a maker who exists only in the backstory gives 4.2 alone (stage
+  1b, 2026-12-11).
 - **Examples:** *Jurassic Park*, *The Fly*, *Deep Blue Sea*; *Lorenzo's Oil*, *Extraordinary
   Measures*.
 - **In the coding:** humility: `defies` (warning, ban) on the act, `argue` against before it, an
@@ -187,7 +196,9 @@ as a general rule.
   the lives that would not be chosen (Sandel's "giftedness", openness to the unbidden).
 - **Examples:** *The Black Stork*, *Where Are My Children?*, *GATTACA* (embryo selection), works on
   screening and selection. Letting a disabled newborn die, to spare it or others a life of
-  suffering, is a case (*The Black Stork*; stage 1: one analyst recorded it as new).
+  suffering, is a case (*The Black Stork*; stage 1: one analyst recorded it as new). Forgoing children so as not to pass on a hereditary disease is a case: the duty to
+  the children who would be born with it (first pole) against the parents' wish for children, the
+  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11).
 - **In the coding:** `prevent` and `create{selection}` with purpose `heal`, `enhance` or
   `shape_heredity`; `rule` by heredity; ideas of claim `health` or `body`; the lives of carriers
   (`genetic_status: disease_variant`) and the judgement on them.
@@ -421,6 +432,19 @@ pole, in others the other, and in most a compromise.
 - **Gaps:** rejection by peers that is not an act (being looked down on) is not coded; left to the
   tension analysis.
 
+### 2.9 Preventing a future evil against the right to destroy (curator, 2026-12-11, after stage 1b)
+- **Poles:** destroying or killing now, to prevent an evil that is foreseen but not yet done (care
+  for its future victims) · the right of the not yet guilty to exist, and the limits of one's own
+  right to destroy (fairness, sanctity).
+- **Told apart:** from 2.3.1 (the one against the many): no group of one's own is weighed against
+  one of its members, and the victims have not yet done the evil.
+- **Examples:** the Doctor at the Dalek incubators, "Have I the right?" (*Doctor Who*, "Genesis of
+  the Daleks"; both analysts of stage 1b found it independently, as central).
+- **In the coding:** a `damage` or `prevent` of a product or a population with purpose `protect`
+  and a harm `foreseen` from the patient, not yet done; the agent's moral hesitation, an `argue`
+  against its own act (`2_facts.md` §2.3).
+- **Gaps:** the computed rules (frozen) do not compute it; left to the tension analysis.
+
 ## 3. Social order against freedom
 
 Which kind of society is better: a conflict at the level of the collective, not of the individual
@@ -469,7 +493,8 @@ The struggle with ourselves to grow (Schwartz: openness to change against conser
 - **What decides its meaning in this corpus:** where the threat comes from. A natural threat that
   science overcomes (*Contagion*, *Outbreak*: science as the rescuer) against a threat made by
   humans and released (*28 Days Later*, *Rise of the Planet of the Apes*, *Jurassic Park*: then it
-  is 1.1 disguised as 4.2).
+  is 1.1 disguised as 4.2, when someone in the story carries or opposes the making; a maker only
+  in the backstory gives 4.2 alone).
 - **Answer:** overcome · survived at a cost · lost (the post-apocalyptic world): from
   `practice_at_end` of the pathogen or released product (`abolished`, `contained`,
   `continues_open`) and the fates of the populations.

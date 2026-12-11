@@ -1,0 +1,146 @@
+{
+ "imdb_id": "tt0008273",
+ "analyst": "B1",
+ "central_conflict": "A bride who learns that madness runs in her fiance's family must choose between marrying him in a childless, loveless union to avoid public shame and her wish for a real marriage and children, until his adoption frees them from the inherited taint.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "contested",
+   "cues": "The abstention is the course the story treats as forced by the hereditary premise, which it never questions (the happy end comes only when Robert is shown to be outside the lineage, so the couple can 'procreate without fear'); but the story dwells on its cost: Madeline in despair, treated 'like a sister', contemplating suicide. Both sides shown; neither settled.",
+   "evidence": [
+    "action 3 outcomes MF reproduction/bonds/mind harm",
+    "action 5",
+    "\"This platonic arrangement leaves Madeline in a state of deep despair.\"",
+    "\"joy returns\" ... \"procreate without fear\""
+   ],
+   "direction": 1,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The ending the story chooses: 'joy returns' and the couple resume a normal marriage.",
+   "evidence": [
+    "action 5",
+    "\"The source states that 'joy returns' when this truth is revealed\""
+   ],
+   "direction": 0,
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "Mrs. Worthing's report starts the conflict; the dossier says nothing of how the work presents her or her act, and the report is never shown to be wrong about the Worthings.",
+   "evidence": [
+    "action 1",
+    "\"The source does not explicitly describe her character traits or moral alignment\""
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The revelation of the adoption resolves the conflict and brings joy.",
+   "evidence": [
+    "action 4 outcomes MF, RW mind:benefit",
+    "\"His adoption is the key plot twist that resolves the eugenic conflict.\""
+   ],
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "MF",
+   "judgement": "endorsed",
+   "cues": "Protagonist; her suffering is presented sympathetically and the story ends with her joy.",
+   "evidence": [
+    "action 3 MF outcomes",
+    "action 5",
+    "\"The resolution brings her 'joy'\""
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RW",
+   "judgement": "endorsed",
+   "cues": "Protagonist who abstains to avoid passing on madness and is rewarded with a full marriage; nothing in the story faults him.",
+   "evidence": [
+    "action 3",
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "cues": "The premise that the madness would pass to the children is never challenged: the resolution works only because Robert is outside the line, which leaves the hereditary claim standing.",
+   "evidence": [
+    "idea ID borne_out not_tested",
+    "action 5 (by_heredity yes)",
+    "\"The narrative is explicitly based on the concept of eugenics\""
+   ],
+   "direction": 0
+  },
+  {
+   "element": "relation",
+   "ref": "MW rearing_parent_of RW",
+   "judgement": "endorsed",
+   "cues": "The rearing bond is the hidden fact that frees the couple; the work values that Robert is not of the Worthing blood (the genetic tie, not the rearing one, carries the taint).",
+   "evidence": [
+    "relation MW rearing_parent_of RW",
+    "action 4"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MF",
+   "action": 5,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "Her release comes from a fact about Robert's birth, not from anything she did (luck); the story presents the joy as her due after her suffering."
+  },
+  {
+   "participant": "RW",
+   "action": 5,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "Freed by the chance of his adoption; presented as a happy, deserved end."
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "Tier 1 (actions with non-zero direction): action 1 (family-history report used to decide reproduction, +1) unmarked → 0; action 3 (abstention by heredity, a eugenic selection, +1) contested → 0. Sum 0. Tier 2 (abstract): ID endorsed but direction 0 (a descriptive claim of health heredity, proposing no intervention); K1, K2 not judged. Tier 3 (makers, sponsors): none. Nothing in any tier → neutral. heredity_stance: the only idea is claim health, which does not enter it → unmarked (it would be hereditarian if insanity were classed as claim mind). identity_stance: no identity idea or made being → unmarked."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 3, judgement",
+   "chosen": "contested",
+   "alternative": "endorsed (→ science_valence positive)",
+   "why": "a 1917 film 'explicitly based on the concept of eugenics' may present the abstention as the right, dutiful choice (rule 5, the makers' perspective); the dossier gives only the despair and the happy escape, not how the film frames the decision."
+  },
+  {
+   "where": "idea ID, claim",
+   "chosen": "health",
+   "alternative": "mind",
+   "why": "insanity is both a disease and a mental trait; the choice alone decides heredity_stance (unmarked vs hereditarian)."
+  },
+  {
+   "where": "idea ID, direction",
+   "chosen": "0",
+   "alternative": "+1 (it underwrites eugenic marriage restriction)",
+   "why": "§4 gives directions to ideas that propose intervention; a descriptive claim that a disease is inherited proposes nothing, although in this film it carries the eugenic message."
+  }
+ ]
+}
