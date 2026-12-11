@@ -1,0 +1,203 @@
+{
+  "imdb_id": "tt1756750",
+  "analyst": "B2",
+  "central_conflict": "An irresponsible man who learns he fathered hundreds of children as an anonymous sperm donor must choose between hiding to protect himself and stepping forward as their father, and he grows up by choosing to be one.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "contested",
+      "cues": "donating for money looks irresponsible, but the late reveal that it paid for his dying mother's holiday redeems it",
+      "evidence": [
+        "action 1 motive wealth, love",
+        "It is revealed that David sent his family on a vacation to Venice when his mother was terminally ill, secretly funded by his sperm donation fees"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "cues": "the clinic used one donor for 533 children; it is sued by the children and pays him damages",
+      "evidence": [
+        "action 2",
+        "action 10"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "contested",
+      "cues": "anonymity is what the children sue against and what David first defends; the story ends by giving it up",
+      "evidence": [
+        "action 3",
+        "action 5",
+        "action 11"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "condemned",
+      "cues": "hiding is what he comes to regret and undoes",
+      "evidence": [
+        "action 5",
+        "David regrets not revealing his identity"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "cues": "he helps his unknown children as a guardian angel",
+      "evidence": [
+        "action 7",
+        "Through these encounters, David saves a life and has his own life saved"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "unmarked",
+      "cues": "a comic lie to escape recognition",
+      "evidence": [
+        "action 8"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "endorsed",
+      "cues": "he tells them he loves them; they take him camping",
+      "evidence": [
+        "action 9"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "judgement": "contested",
+      "cues": "he wins money and secrecy but regrets it",
+      "evidence": [
+        "action 10",
+        "David regrets not revealing his identity"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 11,
+      "judgement": "endorsed",
+      "cues": "he reveals himself: the turn the story builds to",
+      "evidence": [
+        "action 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 12,
+      "judgement": "endorsed",
+      "cues": "the children gather as a family around him and the baby: the ending",
+      "evidence": [
+        "action 12"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "DW",
+      "judgement": "unmarked",
+      "cues": "irresponsible at first; endorsed by the end (see judgement_changes)",
+      "evidence": [
+        "action 5",
+        "action 11",
+        "action 12"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "SB",
+      "judgement": "condemned",
+      "cues": "overused a donor and pays damages",
+      "evidence": [
+        "action 2",
+        "action 10"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "DC",
+      "judgement": "unmarked",
+      "cues": "products; sympathy, not a view of donor conception",
+      "evidence": [
+        "action 12"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "endorsed",
+      "cues": "the genetic tie draws the children to him and him to them, and ends in a family",
+      "evidence": [
+        "idea borne_out yes",
+        "action 12"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "DW",
+      "action": 12,
+      "fate_earned": "yes",
+      "cues": "accepted by his children after choosing to reveal himself (reward)"
+    },
+    {
+      "participant": "DC",
+      "action": 12,
+      "fate_earned": "yes",
+      "cues": "find their father and each other after seeking him"
+    },
+    {
+      "participant": "SB",
+      "action": 10,
+      "fate_earned": "yes",
+      "cues": "pays damages for overusing the donor"
+    }
+  ],
+  "scientist_ethics": [],
+  "judgement_changes": [
+    {
+      "participant": "DW",
+      "value": "endorsed",
+      "after": 11,
+      "because_of": [
+        7,
+        9,
+        11,
+        "development"
+      ]
+    }
+  ],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "working": "Tier 1: action 2 create, donor insemination (+1) condemned = -1; action 3 anonymity (+1) contested = 0. Actions 7, 9, 12 (by_heredity acts of kinship) and 5, 11 (hiding and revealing a donor's identity) have no direction under §4: they neither advance nor resist a genetic intervention or regime. Only -1: negative. Heredity: ID is an identity claim: unmarked. Overall: negative."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "derived",
+      "chosen": "negative (by the rule)",
+      "alternative": "positive or neutral",
+      "why": "the rule turns the single condemned act (the clinic's overuse) into a negative portrayal, while the work celebrates the family that donor conception made; the direction rule has no place for kinship acts done by_heredity, which carry the work's view"
+    },
+    {
+      "where": "participant DW",
+      "chosen": "unmarked, changing to endorsed",
+      "alternative": "endorsed throughout",
+      "why": "the protagonist's development is the story; a single value would hide it"
+    }
+  ]
+}

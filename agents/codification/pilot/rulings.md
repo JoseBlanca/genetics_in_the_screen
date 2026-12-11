@@ -43,7 +43,7 @@ problem (show the case); otherwise work within them.
   patient inherits or to test, reproduce or counter it.
 - `order` and `caused_by` place actions in the story; "core" actions are computed, not coded.
 - `backstory` marks actions before the first scene; `defies` (warning, ban, refusal) records what an
-  intentional act, genetic or not, was done against; S8: 8 actions per episode, ends of stories never dropped.
+  intentional act, genetic or not, was done against; S8 is a target, not a cap (about 15 per film, 10 per episode), and ends of stories, the tests of an idea the work is built to test, and the maker-product acts are never dropped (2026-12-11).
 - A maker's refusal of its product's request is `reject`, its attempt to destroy it `damage`, even
   when it fails. The patient of a released pathogen or organism is the exposed population.
 - `knows_origin` records whether a being knows what it is; `continues` relates a copy to the dead or
@@ -70,6 +70,36 @@ problem (show the case); otherwise work within them.
   `after`; ideas borne out `no` or `mixed` take `decided_by`; `works_under` for anyone acting on
   another's orders; leaving someone in peril is the help declined (success `stopped`); `regime` and
   `access` per contrasted society; `practice_at_end` also for a released product or pathogen.
+
+## After the pilot (curator, 2026-12-11; `pilot/results.md`)
+- **Evidence:** fact coders may quote what characters say and do from any section of the dossier;
+  never a critic's reading or an unsourced label ("sinister", "obsessive").
+- **Weak slots made precise** (`2_facts.md`): `affiliation` (`not_applicable` for anyone who acts
+  for no organisation); which patients are listed (one `topic` per speech act, a named addressee
+  only; every named participant a `damage`, `free` or `care` changes); `instigator` (who ordered or
+  funded this act); `known_at_start` (existing bonds `known`; new value `secret_to_others`);
+  `practice_at_end` (always a list); `defies` (`none` by default; `warning` includes an objection
+  by anyone).
+- **Act rules:** a killing is always `damage` (mercy: purpose `relieve`, consent coded); refusing or
+  ending a job is `reject`; donor overuse is the `create` (donor `source`); testing an intervention
+  on a body is `use`, testing what a body is is `discover`; consent is coded on sex and on mercy
+  killings.
+- **S1 (e):** in pathogen works, the pathogen's spread and the acts that fight, exploit or lie about
+  it are on the thread.
+- **New terms:** `kind` and `origin` `contested`; patient role `carrier`; technique
+  `recombination`; purposes `bond`, `prove`; relation `rival_of`; scientist trait `method`
+  (`rigorous` · `intuitive`). **Dropped:** `heritable`, `version`.
+- **Judgements:** `fate_just` beside `fate_earned`; the portrayal tiers use every action with a
+  direction; direction 0 for agentless or alien genetic change, non-genetic therapy and kinship
+  acts; `hereditarian` only for natural human heredity; `identity_stance` reported apart.
+- **Tensions** (`6_tensions.md` draft 9): 5.6 what makes a person (out of 1.1); forbidden kinship
+  and loyalty to a partner as cases of 2.3 (second pole: freedom or another duty);
+  non-interference against rescue in 2.3.1; 2.4 with one coherent pair of poles and precedence over
+  2.2 and 2.1.1; 2.5 excludes cover-ups; 2.8 integrity against belonging (new); class 7, how
+  science is done (7.1 rigour against intuition, 7.2 caution against urgency, formerly 2.2.1, 7.3
+  detachment against care); answers for every class.
+- **Method:** the tension analysts' direct reading, two analysts and an adjudicator, is the
+  measurement; the computed rules are a check (`4_analysis.md` §3).
 
 ## Still open (you may propose)
 - Anything the pilot shows to be unclear, missing or useless.

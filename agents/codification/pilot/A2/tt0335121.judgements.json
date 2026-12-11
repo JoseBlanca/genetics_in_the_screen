@@ -1,0 +1,229 @@
+{
+ "imdb_id": "tt0335121",
+ "analyst": "A2",
+ "central_conflict": "Grieving parents accept an illegal cloning of their dead son, and the scientist who offered it has secretly used the clone to bring back his own murderous dead son, so the parents must fight the dead boy's personality for possession of their child.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "Zachary's murder of his mother and his death in the fire he set: the deed the clone is drawn to repeat.",
+   "evidence": [
+    "action 1",
+    "action 8 'mirroring how Zachary killed his mother'"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "An accident.",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "An illegal cloning, the parents deceived, the dead son of the scientist secretly mixed in to bring him back; it brings violence on the family and the clone's loss of self.",
+   "evidence": [
+    "action 3 defies ban, consent deceived / proxy_deceived, revealed_late",
+    "actions 5, 8, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "Wells hides the mixing and dismisses the night terrors; the concealment endangers Jessie.",
+   "evidence": [
+    "action 4",
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "Whether Adam drowned the boy is left open.",
+   "evidence": [
+    "action 5 agents contested"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The father's investigation uncovers the truth and lets him save his wife.",
+   "evidence": [
+    "action 7",
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "cues": "The attempted hammer murder of his mother, under the dead boy's personality.",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "The father saves his wife.",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "contested",
+   "cues": "The parents' attempt to free their son from Zachary by a new environment is sympathetic but fails.",
+   "evidence": [
+    "action 10 success failed",
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "unmarked",
+   "cues": "The horror ending: Zachary regains control; no agent to judge.",
+   "evidence": [
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PD",
+   "judgement": "endorsed",
+   "cues": "Protagonist; grieving father who uncovers the truth and protects his family.",
+   "evidence": [
+    "actions 7, 9, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JD",
+   "judgement": "endorsed",
+   "cues": "Protagonist; grieving mother, deceived, nearly killed.",
+   "evidence": [
+    "actions 3, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RW",
+   "judgement": "condemned",
+   "cues": "Antagonist; illegal cloning, secret mixing of his own son's DNA, deceit.",
+   "evidence": [
+    "actions 3, 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "A2",
+   "judgement": "unmarked",
+   "cues": "Sympathy for the product: an innocent child overtaken by another's personality.",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "The events bear out that the dead boy's mind (memories, violence) returns through his DNA; the parents' attempt to counter it by environment fails.",
+   "evidence": [
+    "idea ID1 borne_out yes",
+    "actions 8, 10, 11",
+    "The mixed DNA results in a child with dual personalities."
+   ]
+  },
+  {
+   "element": "relation",
+   "ref": "A2 continues ZA",
+   "judgement": "condemned",
+   "cues": "The scientist's attempt to have the clone stand for his dead son is the source of the horror.",
+   "evidence": [
+    "relation A2 continues ZA, revealed_late yes"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "ZA",
+   "action": 1,
+   "fate_earned": "yes",
+   "cues": "Dies in the fire he set after killing his mother."
+  },
+  {
+   "participant": "ZM",
+   "action": 1,
+   "fate_earned": "no",
+   "cues": "Killed by her disturbed son."
+  },
+  {
+   "participant": "AD",
+   "action": 2,
+   "fate_earned": "no",
+   "cues": "An accident."
+  },
+  {
+   "participant": "BB",
+   "action": 5,
+   "fate_earned": "no",
+   "cues": "A bullied child drowned."
+  },
+  {
+   "participant": "A2",
+   "action": 11,
+   "fate_earned": "no",
+   "cues": "An innocent child overtaken by the personality put into him."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "RW",
+   "ethics": "indifferent",
+   "cues": "Deceives his former student and her husband, uses their dead child's cells for his own son, and dismisses the warning signs (actions 3, 4).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 3 create, +1, condemned → −1; 4 conceal of the mixing (to keep the experiment), +1, condemned → −1; 7 discover exposing the secret, −1, endorsed → −1; 10 raise to counter the inherited mind, −1, contested → 0. Sum −3: negative. Heredity: ID1 (mind, asserts) endorsed → hereditarian. Overall: hereditarian → negative (and science negative)."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "derived, heredity_stance",
+   "chosen": "hereditarian",
+   "alternative": "unmarked",
+   "why": "The idea endorsed is that a dead boy's personality returns through his DNA: a horror premise rather than a hereditarian claim about people in general; the rule cannot tell supernatural inheritance from hereditarian prejudice."
+  },
+  {
+   "where": "action 4, direction",
+   "chosen": "+1 (concealment keeps the programme going)",
+   "alternative": "−1",
+   "why": "The direction list mentions 'hiding a result' as −1 when it defeats a genetic regime; concealment by the maker to protect his experiment is not listed."
+  }
+ ]
+}

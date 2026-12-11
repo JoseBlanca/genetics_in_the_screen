@@ -72,16 +72,19 @@ Nothing changes in the project data until a pilot has been run.
 - Code only what the dossier states. The dossiers are synopses: no slot asks for staging, camera
   or the tone of a scene.
 - Sentences from critics and reviews ("a heartfelt celebration") are never evidence. The fact
-  coding quotes only the dossier's account of the plot and its characters (the synopsis, the people
-  and their methods, aims and fate, the genetic elements), never the sections on how the work
-  presents them, its framing and tone, or its reception, which mix in critics' views. The value
-  judgement analysis may read those sections, but cites a plot sentence for each value.
+  coding quotes what happens in the story and what the characters say and do, **from any section
+  of the dossier** (curator, 2026-12-11: quoting dialogue is not a problem): a line of dialogue or a
+  plot fact reported under "How the work presents them" or "Framing" is evidence like the synopsis.
+  It never quotes a reading or a label: a critic's or reviewer's interpretation, the work's reception,
+  or a characterisation with no source in the story ("sinister", "obsessive", "a sympathetic rebel")
+  that the dossier's writer or a critic gives. Such labels are evidence for the value judgement
+  analysis only, which also cites a plot sentence for each value.
 - For works based on real events, only sentences that describe the work count; a dossier sentence
   about the real person (a biography, a blog) is not evidence about the film.
 - **Fact coding:** each action and each relation quotes the dossier sentence it is coded from. A
   slot whose value that sentence does not show (a motive or a consent taken from elsewhere in the
   dossier) quotes its own sentence.
-- **Value judgement analysis:** each judgement and each `fate_earned` value cites the coded facts it rests
+- **Value judgement analysis:** each judgement and each `fate_earned` and `fate_just` value cites the coded facts it rests
   on (action numbers and their slots, relations) and, when used, a dossier sentence.
 - The quotes let a reviewer check any value without rereading the dossier, and show which values
   rest on nothing.
@@ -162,6 +165,7 @@ work
 ├── VALUE JUDGEMENTS (value judgement analysis, document 3)
 │   ├── judgement                on the actions, relations and participants that matter
 │   ├── fate_earned              whether what befalls a participant is earned (yes, no), per participant
+│   ├── fate_just                whether the work presents that fate as deserved (yes, no), per participant
 │   └── portrayal                derived from the judgements (to be tested)
 └── COMPUTED (document 4)        genetic roles, victims, shape, clusters, typical plots, agent types
 ```

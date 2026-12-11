@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 5, 2026-12-10)
+# Coding genetics stories, 3: judgements (draft 6, 2026-12-11; pilot fixes)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -68,10 +68,15 @@ clear judgement". Elements that usually deserve a look:
 - **relations:** those the plot turns on (a father cloning himself to perpetuate himself; a rearing
   bond the work values above the genetic one).
 
-### 3.2 fate_earned (participants)
+### 3.2 fate_earned and fate_just (participants)
 
 For each participant whose story ends with a significant outcome (a death, a transformation, a
-captivity, an escape, a reward), is what befalls it earned: does the story link it to the participant's own acts or nature?
+captivity, an escape, a reward), two questions, kept apart because the pilot showed they can part
+(curator, 2026-12-11): in *Code 46* the lovers are punished for what they did (`fate_earned: yes`),
+and the film presents the punishment as an injustice (`fate_just: no`).
+
+**`fate_earned`**: is what befalls it earned, in the sense that the story links it to the
+participant's own acts or nature?
 
 | `fate_earned` | Meaning |
 |---|---|
@@ -83,6 +88,13 @@ Combined with the outcome's valence this gives the four classic fates: earned ha
 or "a natural consequence"), earned benefit (reward), unearned harm (injustice, tragedy), unearned
 benefit (luck, grace). As in *The Celluloid Closet*, the meaning is rarely stated: it is inferred
 from the pattern of acts and fates (curator).
+
+**`fate_just`**: does the work present the outcome as deserved? `yes` (deserved: a just
+punishment, a merited reward) · `no` (undeserved: an injustice, a cruelty of the world, a reward
+that should not have come) · `unmarked`. It is the work's judgement on the fate, read like any
+judgement (§2), and it can disagree with `fate_earned` either way: a punishment that follows from
+the participant's acts and is shown as unjust; a misfortune not linked to its acts and shown as
+deserved.
 
 ### 3.3 scientist ethics (scientists and clinicians)
 
@@ -119,7 +131,8 @@ The work's overall perspective on genetics, as `overall_portrayal` on the site's
 (`positive` · `negative` · `mixed` · `neutral`), with the rubric's definition: the impression about
 genetic science, its practitioners and hereditarian ideas.
 
-It is **derived** from the judgements with a rule fixed before the pilot. A judgement says whether
+It is **derived** from the judgements with a rule fixed before the pilot and revised after it
+(curator, 2026-12-11). A judgement says whether
 the work favours an element, not whether that favours genetics, so each judged element first gets
 a **direction toward genetics** (computed):
 - `+1`: actions that **advance** genetic intervention, selection or a genetic regime (creating,
@@ -132,11 +145,18 @@ a **direction toward genetics** (computed):
   alteration, exposing a secret programme). *GATTACA*: Vincent's endorsed deceptions count against
   the genetic order, not for it;
 - `0`: products and victims as such (sympathy for a clone is not a view of cloning; it is reported
-  apart as "sympathy for the product").
+  apart, in `identity_stance` below); and, explicitly (pilot, 2026-12-11):
+  - genetic change with no human agent, natural or alien (a natural virus, a mutation, an alien
+    force: *Contagion*'s virus, *Annihilation*'s Shimmer), and the acts of a pathogen or product;
+  - therapy that does not alter or select genes, given for a genetic disease (a drug, an enzyme:
+    *Extraordinary Measures*);
+  - acts of kinship done because of a genetic tie (claiming or refusing one's genetic children:
+    *Starbuck*).
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `contested` and `unmarked` 0).
-Then by tiers: genetic actions first, then abstract participants (practices, knowledge, ideas), then
-makers and sponsors. The highest tier with a non-zero contribution decides: a positive sum → positive, a negative sum
+Then by tiers: **every action with a non-zero direction** first (genetic or not: `halt`, a `damage`
+to a product and an evasion count here, as the list above says), then abstract participants
+(practices, knowledge, ideas), then makers and sponsors. The highest tier with a non-zero contribution decides: a positive sum → positive, a negative sum
 → negative; contributions of both signs in that tier (whatever their sum) → mixed; nothing → neutral.
 
 **Two derived values** (curator, 2026-12-09), because the rubric's portrayal mixes two things:
@@ -149,7 +169,20 @@ makers and sponsors. The highest tier with a non-zero contribution decides: a po
    (it endorses ideas that deny it, or condemns ideas that assert it) · `unmarked`. Ideas about
    health, body and identity do not enter it: endorsing that some breast cancer is hereditary
    (*Decoding Annie Parker*) is not hereditarianism, while endorsing that evil is inherited (*The Bad
-   Seed*) is.
+   Seed*) is. Only claims about **natural human heredity** enter it (pilot, 2026-12-11): "animal
+   or alien nature will out" in a made or hybrid being (*The Island of Dr. Moreau*, *Species*) and
+   a horror premise in which a dead person's character returns through a copy (*Godsend*) are not
+   hereditarian prejudice about people. When endorsed ideas pull both ways, the value is the one
+   the idea the work is built to test supports; if neither is built to test, `unmarked`.
+
+**Reported apart, not entering the portrayal** (curator, 2026-12-11): **`identity_stance`**, the
+work's view of what makes a being who it is, from the judgements on ideas of `claim` identity and on
+the made beings: `origin_defines` (the work endorses that one's making or genome decides who one is
+or what one is worth: a copy is the person copied, a made being is lesser or a product) ·
+`person_defines` (the work endorses that a being is a person in its own right, whatever its origin,
+or condemns the opposite: *Pokémon: The First Movie*, *Blade Runner*) · `contested` · `unmarked`. It
+records the sympathy for the product and the theses on copies and personhood, a major theme of the
+corpus, without making them a view of genetic science.
 
 Ideas are judged from the work's own point of view, never by whether they are good science (curator:
 a film is not a research paper). `overall_portrayal` is then derived from both with a rule fixed
@@ -157,7 +190,9 @@ before the pilot: a `hereditarian` stance makes it negative, as the rubric count
 prejudice; otherwise it follows `science_valence`. On the pilot the result is compared with the
 existing values.
 
-On the pilot the derived value is compared with the existing `overall_portrayal`. If they agree,
+On the pilot the derived value matched the site's existing value in 17 of 18 works for one coder
+and 16 of 18 for the other (`pilot/results.md`); the revisions above fix the gaps the coders
+found, and the validation set tests them again. If they agree,
 portrayal stays derived. If not, the disagreements show what the element judgements miss
 (perhaps genre, or a thesis carried by the whole story), and the rule or the context is revised.
 

@@ -1,0 +1,266 @@
+{
+ "imdb_id": "tt1598778",
+ "analyst": "A2",
+ "central_conflict": "A new natural virus spreads around the world faster than public-health scientists can identify it and make a vaccine, while fear, disinformation and self-interest threaten social order and the fair sharing of the cure.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "A natural recombination; the story assigns no blame.",
+   "evidence": [
+    "action 1 agency none"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "The final flashback shows a human disturbance starting the spillover, without comment.",
+   "evidence": [
+    "action 2 revealed_late yes"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "The virus kills Beth, her son, Mears and 26 million.",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The CDC scientist identifies the virus's origin: the first step to the vaccine.",
+   "evidence": [
+    "action 5",
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "contested",
+   "cues": "A safety order to destroy samples, prudent but overtaken by Sussman's disobedience that makes the vaccine possible.",
+   "evidence": [
+    "action 6 success stopped",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "Sussman's secret research finds the cell culture that makes the vaccine possible.",
+   "evidence": [
+    "action 7 defies ban",
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "The vaccine halts the pandemic.",
+   "evidence": [
+    "action 8",
+    "action 10",
+    "The pandemic is halted by the introduction of a vaccine"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "Hextall's self-test proves the vaccine.",
+   "evidence": [
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "Vaccination returns life to normal.",
+   "evidence": [
+    "action 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "contested",
+   "cues": "Kidnapping, for his village's sake.",
+   "evidence": [
+    "action 11 beneficiary VL"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "condemned",
+   "cues": "Placebos given to a village; Orantes goes back to warn it.",
+   "evidence": [
+    "action 12",
+    "action 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "judgement": "endorsed",
+   "cues": "Orantes warns the village.",
+   "evidence": [
+    "action 13"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "VI",
+   "judgement": "condemned",
+   "cues": "The threat the protagonists fight.",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ME",
+   "judgement": "endorsed",
+   "cues": "Protagonist, the bereaved father who protects his daughter.",
+   "evidence": [
+    "participant ME"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HX",
+   "judgement": "endorsed",
+   "cues": "Protagonist scientist who identifies the virus and makes and tests the vaccine.",
+   "evidence": [
+    "actions 5, 8, 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CH",
+   "judgement": "endorsed",
+   "cues": "Protagonist official who directs the response.",
+   "evidence": [
+    "participant CH"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "OR",
+   "judgement": "endorsed",
+   "cues": "Protagonist epidemiologist; hostage who returns to warn the village.",
+   "evidence": [
+    "actions 11, 13"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SU",
+   "judgement": "endorsed",
+   "cues": "Disobeys an order and makes the vaccine possible.",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "VA",
+   "judgement": "endorsed",
+   "cues": "The vaccine ends the pandemic.",
+   "evidence": [
+    "actions 8, 10"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "BE",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "Infected by chance through a handshake: misfortune."
+  },
+  {
+   "participant": "CL",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "A child infected by his mother."
+  },
+  {
+   "participant": "MS",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "Dies doing her duty."
+  },
+  {
+   "participant": "HX",
+   "action": 9,
+   "fate_earned": "yes",
+   "cues": "Her own test succeeds: a reward for her work."
+  },
+  {
+   "participant": "OR",
+   "action": 13,
+   "fate_earned": "unmarked",
+   "cues": "Released and goes back to warn the village."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HX",
+   "ethics": "scrupulous",
+   "cues": "Tests the vaccine on herself before others (action 9); orders samples destroyed for safety (action 6).",
+   "changes": []
+  },
+  {
+   "participant": "SU",
+   "ethics": "conflicted",
+   "cues": "Disobeys a safety order to continue research that proves vital (action 7 defies ban).",
+   "changes": []
+  },
+  {
+   "participant": "MS",
+   "ethics": "unmarked",
+   "cues": "Her work is contact tracing; not shown weighing.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "working": "Tier 1 (genetic actions): 1 natural create (agent none), 0; 5 genetic analysis, +1, endorsed → +1; 7 research, +1, endorsed → +1 (genetic only if the cell culture is a genetic fact; counted by trait disease); 8 vaccine create, +1, endorsed → +1. Action 6 halt, −1, contested → 0. Sum +3: positive. No ideas. Overall: positive."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "participant VI, judgement",
+   "chosen": "condemned",
+   "alternative": "unmarked",
+   "why": "The minimum set requires judging the antagonist; a natural virus is not a moral agent, but the work clearly presents it as the threat."
+  },
+  {
+   "where": "action 7, genetic",
+   "chosen": "counted in tier 1",
+   "alternative": "not genetic",
+   "why": "Finding a cell culture is research on a pathogen; whether its trait 'disease' makes it a genetic fact is not decided."
+  }
+ ]
+}

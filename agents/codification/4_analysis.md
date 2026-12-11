@@ -128,6 +128,13 @@ Elemental tensions (`6_tensions.md`) and prototypes (`5_prototypes.md`) are resu
 labels. They are the third layer of the coding, the one of highest inference (`1_foundations.md`
 principle 7), and are found by two tracks that are compared.
 
+**Which track measures** (curator, 2026-12-11, after the pilot, `pilot/results.md`): the direct
+analysis (§3.2) is the measurement of the tensions a work stages, their mode and their answer. The
+two tension analysts agreed at α 0.85 on presence; the computed rules, though reliable across coders
+(α 0.80), had a precision of about 0.4 against the analysts and no simple filter improved it. The
+computed track (§3.1) is a check: it ties each tension the analysts find to coded facts, so a result
+can be traced, and it flags tensions the analysts may have missed, which are then looked at again.
+
 ### 3.1 Computed from the coding
 Each tension is a set of explicit rules over the facts and judgements: indicators of each pole, the
 mode (dilemma, opposition, implicit) and the answer (a pole, compromise, open, tragic) from the
@@ -144,11 +151,16 @@ Alongside, the **discovery** track: a works × features matrix decomposed (non-n
 factorisation or latent classes), its components named by the curator (`6_tensions.md`, "How tensions can
 be found"). Components that match no listed tension are candidates for new ones.
 
-### 3.2 Found directly
+### 3.2 Found directly (the measurement)
 A separate pass by **tension analysts**, part of the analysis pipeline, not coders: they work from
 the dossier with the tension list, never from the fact coding, and record, for each tension staged, the tension (or a new one in free text), its mode, the bearer of
 each pole and the work's answer. This is interpretation, done in the open and kept apart from the
 facts. The list is a starting point, not a limit: tensions it does not name are recorded as new.
+
+Two analysts read each work independently. Where they disagree on a tension's presence, mode or
+answer, a third pass (an adjudicator who reads both analyses and the dossier, but not the codings)
+decides, and records why. The adjudicated result is the work's tensions; the agreement between the
+two analysts is reported per tension, as the reliability of the measurement.
 
 ### 3.3 Comparing
 - **Computed against direct:** agreement per tension (precision and recall of the rules against the

@@ -62,13 +62,15 @@ Rules:
   is present by the sheet's rule (one pole carried, the other pole's good visibly at stake).
 - `poles`: always two, `first` and `second` in the order the sheet gives them; `as_staged` says
   how this story stages the pole; `bearers` are the characters (or groups) who carry it, by the
-  names the dossier uses, or `["the viewer"]` for the unstaged pole of an implicit tension.
+  names the dossier uses, or `["the viewer"]` for the unstaged pole of an implicit tension (the
+  harm must still fall on someone the story shows: list them in `at_stake`).
 - `centrality`: `central` (the story turns on it) · `secondary`.
 - `mode`: `dilemma` · `opposition` · `implicit`.
-- `answer`: `pole` · `compromise` · `open` · `tragic`; for 4.2 `overcome` · `survived_at_cost` ·
-  `lost`; for 6 `brother` · `included` · `tolerated` · `attacked`; for class 5 `pole` (the account
-  borne out) · `compromise` (both, in part) · `open`. `answer_pole` is `first` or `second` when
-  the answer is `pole`, else `not_applicable`.
+- `answer`: `pole` · `compromise` · `open` · `tragic` (classes 1, 2, 3, 7); for class 4 (4.1 and
+  4.2) `overcome` · `survived_at_cost` · `lost`; for class 5 `pole` (the account the story world
+  bears out) · `compromise` (both, in part) · `open`; for 6 `brother` · `included` · `tolerated` ·
+  `attacked`. `answer_pole` is `first` or `second` when the answer is `pole`, else
+  `not_applicable`. For 2.4, `first` is the creature's claim (owed care and freedom).
 - `considered_absent`: the listed tensions you weighed for this work and rejected, with the
   reason. It shows that a tension can be absent; do not list every tension on the sheet, only those
   the story brushes against.

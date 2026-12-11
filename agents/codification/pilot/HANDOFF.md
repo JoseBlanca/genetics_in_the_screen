@@ -1,4 +1,50 @@
-# Handoff: running the codebook pilot (written 2026-12-10)
+# Handoff: the codebook pilot (written 2026-12-10; status updated 2026-12-11)
+
+## Status (2026-12-11): pilot run, results recorded, revisions applied
+
+- **Run** 2026-12-10: six agents (A1, A2, B1, B2, T1, T2), all files valid, blindness checked in
+  the transcripts. Results: `results.md` (interpretation), `comparison_tables.md` and `.json`
+  (made by `compare.py`). Frozen-rule output: `computed/`.
+- **Curator decisions** (2026-12-11), all applied and listed in `rulings.md` ("After the pilot"):
+  - the coding fixes in `2_facts.md` (draft 9) and the evidence rule in `1_foundations.md`;
+  - the portrayal fixes, `fate_just` and `identity_stance` in `3_judgements.md` (draft 6);
+  - `6_tensions.md` draft 9: 5.6, 2.8, class 7 (2.2.1 is now 7.2), 2.3 widened, 2.4 poles, answers
+    for every class;
+  - the method in `4_analysis.md` §3: **the analysts' direct reading (two analysts plus an
+    adjudicator) is the measurement; the computed rules are a check**.
+- **Revised artefacts:**
+  - `tension_sheet.md` was rebuilt from draft 9, with **no examples from the validation set** (the
+    old sheet cited several validation works);
+  - `tension_format.md` has the new answers;
+  - `compute_tensions.py` and `tension_rules.md` hold the revised rules (output on the pilot
+    codings: `computed_revised/`; in sample, precision 0.52 and recall 0.65 against the union of
+    the analysts, 7.0 tensions per coding);
+  - `compare.py` has the new slots and numbering.
+
+## Next: the validation run (not yet prepared)
+
+1. List the 24 validation works with their IMDb ids (from `1_foundations.md`). Check that each has
+   a dossier, and note thin ones. CSI tests the anthology rule.
+2. Write the validation prompts. They can be copies of `prompts/coder.md` and
+   `prompts/tension_analyst.md`, with the new work lists and an output folder such as
+   `validation/<agent>/`. Also write a new **adjudicator** prompt. The adjudicator reads T1's and
+   T2's analyses and the dossier, never the codings, and decides each disagreement with a reason.
+3. Run the agents. Then run the revised rules **unchanged** and compare, as on the pilot, against
+   the adjudicated tensions.
+4. Open points to watch:
+   - whether the evidence change fills the portrayal traits and `method`;
+   - whether `affiliation`, `patients`, `instigator`, `known_at_start` and `practice_at_end` agree
+     better;
+   - whether the derived portrayal still matches the site;
+   - whether judgements look anchored on the coder's own facts (if so, separate the judgement
+     analyst from the coder).
+5. The coding documents (`2_facts.md`, `1_foundations.md`) still use some validation works as
+   examples (*GATTACA*, *Lorenzo's Oil*, *The Island* and others). Only the tension sheet was
+   cleaned. Decide whether that matters for the fact coders.
+
+---
+
+# The original handoff (2026-12-10), for the record
 
 For a fresh session that will launch the pilot, compute the tensions and compare the results.
 Read this, then `pilot/README.md`. The project's general handoff is `docs/HANDOFF.md`; the
@@ -13,11 +59,11 @@ The codebook for "Genetics on Screen" (fiction films and TV about genetics) is i
 | Document | What it is |
 |---|---|
 | `1_foundations.md` | objectives, principles (7: three layers of rising inference; a slot must be answerable without knowing any tension), the coding and the analyses, glossary (coder · analyst) |
-| `2_facts.md` (draft 8) | the fact coding: participants, actions (agent → act → patient, consent, purpose, motive, success, outcomes, beneficiary, defies), relations, context |
-| `3_judgements.md` (draft 5) | the value judgement analysis: endorsed · condemned · contested · unmarked · not_judged, a minimum set always judged, fate_earned, scientist ethics, `central_conflict` (§3.5), portrayal rule (§4) |
+| `2_facts.md` (draft 9 since 2026-12-11) | the fact coding: participants, actions (agent → act → patient, consent, purpose, motive, success, outcomes, beneficiary, defies), relations, context |
+| `3_judgements.md` (draft 6 since 2026-12-11) | the value judgement analysis: endorsed · condemned · contested · unmarked · not_judged, a minimum set always judged, fate_earned, scientist ethics, `central_conflict` (§3.5), portrayal rule (§4) |
 | `4_analysis.md` | what is computed; §3 is the method for elemental tensions (computed, found directly, compared; no gold set; checks against bias) |
 | `5_prototypes.md` | prototypical stories (references; compounds of tensions) |
-| `6_tensions.md` (draft 8) | the elemental tensions, formerly "atoms": six classes, modes, answers, "In the coding" indicators |
+| `6_tensions.md` (draft 9 since 2026-12-11) | the elemental tensions, formerly "atoms": seven classes, modes, answers, "In the coding" indicators |
 
 Reviews and curator decisions are in `round2/` (`reviewer_atoms/`, `reviewer_coverage/`,
 `reviewer_types/`) and `atom_ideas.md` (the curator's own notes).

@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 8, 2026-12-10)
+# Coding genetics stories, 2: facts (draft 9, 2026-12-11; pilot fixes)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -48,10 +48,10 @@ outcome of the action that ends its story (§3, S9).
 
 | Trait | Values |
 |---|---|
-| `kind` (one or more) | `human` · `animal` · `plant` · `microbe` · `alien` · `machine` · `supernatural` · `environment` (an ecosystem, crops, a planet) · `thing` (sample, serum, vaccine, record, lab, project; embryos are beings, not things). Several values for a being made of several kinds (Dren: `human`, `animal`) |
+| `kind` (one or more) | `human` · `animal` · `plant` · `microbe` · `alien` · `machine` · `supernatural` · `environment` (an ecosystem, crops, a planet) · `thing` (sample, serum, vaccine, record, lab, project; embryos are beings, not things) · `contested` (the story deliberately leaves open what it is: Deckard, human or replicant), with the candidates listed after it. Several values for a being made of several kinds (Dren: `human`, `animal`) |
 | `hybrid` | `yes` · `no` · `not_applicable`: the story presents its genome as a mix of species (one transgene is not enough). Independent of `kind`: a hybrid of two animals is `kind: animal`, `hybrid: yes` |
 | `collectivity` | `single` · `group` (a few, individually distinguishable) · `organisation` (a structured body acting as one will: company, army, state, church; a species ruling a state) · `population` (not individually distinguishable: the clones, the infected, the 533 children, humanity; a species as a kind of being) |
-| `origin` | how it came to exist: `natural` · `assisted` · `selected` · `cloned` · `engineered` · `not_stated` · `not_applicable`. Always coded, also when its making is a coded action; a member of a created population takes the population's origin |
+| `origin` | how it came to exist: `natural` · `assisted` · `selected` · `cloned` · `engineered` · `contested` (the story deliberately leaves it open) · `not_stated` · `not_applicable`. Always coded, also when its making is a coded action; a member of a created population takes the population's origin |
 | `genetic_status` (several allowed) | what the story makes genetically distinctive about it. **copy** (shares its genome with another being): `clone` (made as a copy) · `identical_twin` (a natural copy). **variant** (carries a genetic difference the story cares about): `disease_variant` (hereditary disease, carrier status, a predicted risk) · `trait_variant` (a non-disease trait: a power, a talent, a temperament, designed traits). `lineage` (belongs to a line or group the story treats as heritably distinct: a royal bloodline, a cursed family, a "race" in hereditarian films) · `none` · `not_applicable` |
 | `variant_origin` (variants only) | `inherited` (received from its parents) · `new_mutation` (a new natural mutation, not inherited: the X-Men) · `induced` (produced by an intervention: a serum, gene therapy, engineering) · `not_stated` · `not_applicable` |
 | `knows_origin` (beings whose origin or genetic status the story makes an issue: clones, products, switched or donor-conceived children, carriers) | `yes` · `no` · `not_applicable`: does the participant know what it is or where it comes from? Changeable: the change from `no` to `yes` is the turn of many stories (*The Island*, *Moon*, *Starbuck*'s children) |
@@ -60,11 +60,12 @@ outcome of the action that ends its story (§3, S9).
 | `sex` | `female` · `male` · `intersex` · `mixed` · `not_stated` · `not_applicable` (biological) |
 | `gender` | coded only when it differs from `sex` or is at issue (a boy raised as a girl): `woman` · `man` · `other` · `mixed` (as presented and raised) |
 | `expertise` (several) | `scientist` · `clinician` · `investigator` (police, forensic, journalist) · `authority` (official, executive, judge, officer) · `operative` (agent, soldier, enforcer) · `lay` · `not_applicable`. Key: `clinician` if the character treats or tests patients; add `scientist` if shown doing research; add `authority` if they run the organisation (the IVF geneticist who designs embryos for clients: `clinician`, `scientist`) |
-| `affiliation` | `independent` · `family` · `corporation` · `military` · `civil_government` (civilian state bodies, including intelligence services) · `academia` · `medical_institution` · `criminal` · `religious` · `unknown` · `not_applicable` |
+| `affiliation` | the organisation the participant acts for: `independent` (a professional working on their own account: a lone scientist, a private detective) · `family` (only when the family acts as a body: a family firm, parents who commission a child) · `corporation` · `military` · `civil_government` (civilian state bodies, including intelligence services) · `academia` · `medical_institution` · `criminal` · `religious` · `unknown` (an organisation exists but the story does not say which) · `not_applicable` (acts for no organisation: most lay people, children, animals, things). A lay person living with a family is `not_applicable`, not `family` |
 | `real_person` | `yes` (a historical person portrayed: Mengele, Watson, Franklin) · `no` |
 | `narrative_role` | the participant's place in the story's structure, not a judgement of it: `protagonist` (whose story it is; several allowed) · `antagonist` (who opposes the protagonist) · `supporting` · `minor` · `not_applicable` (things, abstract participants). Can change (in *28 Weeks Later* Don goes from protagonist to antagonist) |
 | `life_outside_work` (scientists and clinicians; curator: they are often shown wholly absorbed by the work) | `balanced` · `sacrificed` (loses relationships to the work) · `work_only` · `not_stated` |
 | `attitude_to_own_work` (scientists and clinicians; can change) | how the character regards their own genetic work, as a fact of the plot, apart from the work's judgement: `committed` · `doubting` (has misgivings but goes on) · `regretful` (repents of it, whether or not they act on it) · `not_stated` |
+| `method` (scientists; curator, 2026-12-11) | how the character does science, as the plot shows it: `rigorous` (patient, methodical, makes no claim before the evidence) · `intuitive` (leaps ahead, believes before the evidence, reasons from hunches) · `not_stated`. *Life Story*: Franklin `rigorous`, Watson `intuitive` |
 | `manner` (individuals with a person's mind) | does the character keep to social conventions? `conventional` · `eccentric` (odd, out of step with norms: the professors of *Ball of Fire*) · `not_stated` |
 | `practical_sense` (idem) | can the character cope with ordinary life? `practical` · `unworldly` (brilliant in their field, inept or absent-minded outside it) · `not_stated` |
 | `warmth` (idem) | how does the character relate to people emotionally? `warm` · `cold` (detached, unemotional, treats people as objects) · `not_stated` |
@@ -139,7 +140,7 @@ action
   order · caused_by · backstory         when; the earlier action it responds to; before the story
   agent(s) · agency                     who is responsible, and whether they will it
   act · stance · technique · trait      what is done
-  by_heredity · by_omission · defies · heritable · expression
+  by_heredity · by_omission · defies · expression
   patient(s), each with role · consent · outcomes (domain, valence, foresight)
   purpose · motive · success            what for, why, and whether it worked
   instigator · beneficiary              who ordered it; whom it is meant to benefit
@@ -243,7 +244,11 @@ Decision key (the first yes wins):
    transforms its host (zombie, mutant) is `modify` with technique `contagion` even if no genetic
    mechanism is named. A pathogen that only sickens or kills is `damage`.
 3. The patient's lot changes, genome unchanged (body, life, wealth, standing)? by the agent's
-   intention: worse → `damage`, better or safer → `care`.
+   intention: worse → `damage`, better or safer → `care`. A killing is always `damage`, also a mercy
+   killing (purpose `relieve`, with consent coded); the intention decides only for acts on the body
+   that do not kill (an amputation that saves a life is `care`). Refusing or ending a job, a place
+   or a membership is not `damage`: it is `reject` (step 6), with its `wealth` or `standing`
+   outcome.
 4. What someone knows or believes changes? found by own inquiry, test or overhearing → `discover`;
    told → `reveal` (being told is not `discover`); hidden or falsified → `conceal`; an identity
    occupied → `substitute`; a course of action urged or an idea voiced → `argue` (testimony of a
@@ -251,7 +256,9 @@ Decision key (the first yes wins):
    tests, then `reveal` to whoever is told; the harm of learning sits on the `reveal`.
 5. Who holds the patient changes? kept or used to serve someone (including an experiment on people,
    coded as one `use` whose parts are outcomes) → `use`; held as an end in itself → `confine`;
-   released → `free`. Testing a being's body or genome is `discover` (the being is the `source`).
+   released → `free`. Testing a being's body or genome to learn what it is (a diagnosis, a DNA test,
+   a forensic match) is `discover` (the being is the `source`); testing an intervention on a body (a
+   trial, a self-test of a vaccine) is `use`, with purpose `know`.
 6. Status, bonds or upbringing? a state, court or law → `rule`; an upbringing arranged → `raise`;
    a bond formed → `accept`; broken, refused or excluded otherwise → `reject` (a company refusing a
    job by genotype is `reject` with `by_heredity: yes`).
@@ -262,9 +269,11 @@ decliner as agent and success `stopped`. **Leaving someone in peril** whom the a
 (a member left behind, a rescue refused) is the same: the help declined (`care` or `free`, success
 `stopped`), not `reject` (which breaks a bond) and not `by_omission` (which is negligence). A refusal later reversed is not coded: it is the consent of
 the act that does happen (`agreed` if persuaded, `coerced` if threatened). **Overuse** (a clinic
-using one donor for 533 children) is `use` on the donor. Plans that are never carried out are not
+using one donor for 533 children) is the `create` itself, with the donor as `source` (his consent
+coded on the extent of the use: `deceived` or `unaware` if he did not know) and the children as its
+`product`; it is not a separate `use`. Plans that are never carried out are not
 coded. **Sex** between a maker and its creation (or any sex the genetic thread turns on) is `accept`
-if mutual, `use` if imposed, with consent coded either way. **Loss of control:** when a product,
+if mutual, `use` if imposed, with consent coded either way (§2.7 lists both). **Loss of control:** when a product,
 sample or project is taken from its maker or holder (seized, stolen, shut down by others), the
 previous holder is also an `affected` patient of that `use`, `confine` or `halt`, with an outcome
 in the domain lost (`wealth` for a product, project or property; `standing` for a position or
@@ -278,7 +287,7 @@ plot. **Pathogens and released organisms:** the patient of a `free` of a pathoge
 organism is the exposed population (as for consent, §2.7), with its outcomes on that act, also when
 the pathogen only sickens or kills.
 
-### 2.4 genetic, by_heredity, by_omission, defies, heritable, expression
+### 2.4 genetic, by_heredity, by_omission, defies, expression
 
 An action is **genetic** (computed) if its act is `create`, `transmit`, `prevent` or `modify`; or
 `discover`, `reveal` or `conceal` of a genetic fact (its `trait` is not `none`); or any act with
@@ -303,17 +312,15 @@ cause of the outcome; when no one is to blame, the agent is `none`.
 
 `defies` (several allowed), on every action with an intentional agent (curator, 2026-12-10; first
 on genetic actions only): what the act was done against, as stated anywhere
-in the dossier, backstory included: `warning` (the agent was warned of the danger beforehand) ·
+in the dossier, backstory included: `warning` (the agent was warned beforehand, or someone objected
+beforehand: a colleague, a partner, a bystander; not only the patient) ·
 `ban` (a law, a court order, the rules of the agent's institution, an employer's prohibition) ·
 `refusal` (the patient's, or the agent's own earlier refusal, as when a scientist does what he had
-refused to do) · `none` · `not_stated`. A slot, so that the transgression survives the action cap
-(S8) even when the warning or ban is not coded as an action of its own. This is the fact behind
+refused to do) · `none` (the dossier mentions no warning, objection, ban or refusal: the default)
+· `not_stated` (the dossier mentions one but leaves unclear whether the act defied it). A slot, so that the transgression survives when the warning or ban is not coded
+as an action of its own. This is the fact behind
 the "forbidden" of Prometheus stories, and of rebellion off the genetic thread (the replicants'
 return to Earth defies the ban on them).
-
-`heritable` (`create`, `modify`): `yes` · `no` · `not_stated`: is the change passed on to the
-being's offspring? The line between germline and somatic intervention, the main ethical line in real
-genetics.
 
 `expression` (`create`, `modify`, `transmit`): `as_predicted` · `partly` · `contrary` · `not_shown`:
 does the designed or inherited trait show in the story world as the agent or the story predicted?
@@ -330,7 +337,8 @@ who argue opposite sides are two actions (Mortimer and Randolph Duke).
 technique (genetic actions; several allowed)
 ├── reproduction   natural_reproduction · assisted_reproduction · selection · cloning
 ├── alteration     engineering · mutagenesis (radiation only when framed genetically: curator) ·
-│                  contagion · spontaneous (a single natural mutation) · evolution (accelerated
+│                  contagion · spontaneous (a single natural mutation) · recombination (a natural
+│                  exchange of genes that makes a new organism or virus) · evolution (accelerated
 │                  or natural selection over generations)
 ├── environment    upbringing · swap (nurture interventions done `by_heredity`: a controlled
 │                  upbringing, exchanged lives)
@@ -352,9 +360,18 @@ genetic: `disease` · `intelligence` · `ability` (strength, senses, powers, reg
 |---|---|
 | `affected` | existed before the act and is changed by it (includes collateral victims) |
 | `product` | begins to exist through the act (`create` or `transmit`) |
-| `source` | its body or genome is the material used (a clone's original, a donor, a surrogate, a tested person) |
+| `source` | its body or genome is the material used (a clone's original, a donor, a tested person) |
+| `carrier` | gestates a being whose genetic source it is not (a gestational surrogate, a mother implanted with a clone or another's embryo) |
 | `addressee` | its knowledge is what changes (whoever is told, warned or deceived) |
 | `topic` | the knowledge or idea the act is about (the secret sought, the truth hidden, the idea voiced); required on `argue` |
+
+Who is listed (pilot, 2026-12-11):
+- Every `discover`, `reveal`, `conceal` and `argue` has exactly one `topic`: what is found, told,
+  hidden or urged (a knowledge, an idea or a practice participant; a practice may be a topic of
+  `argue`). Its `addressee` is listed only when the dossier names who is told, warned or deceived.
+- A `damage`, `free` or `care` lists every named participant it changes, bystanders included, as
+  `affected`; an unnamed crowd is one population participant.
+- A participant is listed only once per action, with the role that fits first in the table.
 
 The agent may also be a patient: of its own act (self-experimentation, suicide, escape, a
 self-test), and whenever it gains or loses by its own act (the scientist made famous by her
@@ -362,8 +379,9 @@ discovery, the speculators ruined by their own scheme).
 
 ### 2.7 consent (per patient)
 
-Coded only on genetic actions, `use`, `confine`, medical `care`, and `free` of an organism or
-pathogen (the exposed population is the patient); `not_applicable` by rule elsewhere, and for
+Coded only on genetic actions, `use`, `confine`, medical `care`, `free` of an organism or
+pathogen (the exposed population is the patient), `accept` or `use` that is sex (§2.3), and a
+`damage` with purpose `relieve` (a killing the patient may have asked for); `not_applicable` by rule elsewhere, and for
 products, things and abstract participants.
 
 ```
@@ -438,14 +456,16 @@ purpose
 ├── others       weapon (make or deploy a means of harm against an enemy) · control (power over
 │                other people) · protect (keep someone safe, including killing to save them) ·
 │                punish (retaliate, sanction, bring to justice) · reform (change someone's
-│                character or conduct: education, reprogramming, rehabilitation)
+│                character or conduct: education, reprogramming, rehabilitation) · bond (form,
+│                keep or win back a personal bond for its own sake: court, marry, adopt)
 ├── nature       mastery (to create life, to end death or ageing, to bring back the dead, to
 │                surpass the limits of the species) · contain (keep a product or a
 │                pathogen from spreading or reproducing: biocontainment)
 ├── knowledge    know (research) · identify (who someone is, their kin, guilt, genetic status,
 │                including predicting it) · inform (make the truth known to someone)
 └── possession   acquire (obtain, steal, buy, win) · preserve (keep what one has: a project, a
-                 position, a secret) · evade (escape control, detection or classification)
+                 position, a secret) · evade (escape control, detection or classification) ·
+                 prove (show one's own or one's kind's worth or superiority: a contest, a feat)
 ```
 Key: the branch by what is changed (a body, who is born, something to be used, other people's
 fate, nature's limits, knowledge, what the agent holds or where it stands). Code the immediate use
@@ -477,7 +497,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 
 | Slot | Values |
 |---|---|
-| `instigator` | participant id, `none` or `not_stated`: who orders or funds without doing it |
+| `instigator` | participant id, `none` or `not_stated`: who ordered or funded **this** act without doing it. An employer or organisation is the instigator only of the acts it ordered or funded (the programme it runs), not of an employee's own initiatives (a scientist who on her own exposes the programme has instigator `none`). `none` when no one else ordered it |
 | `beneficiary` | participant id(s), `none` or `not_stated`: whom the act is meant to benefit. Coded on every action with an intentional agent. The agent can be its own beneficiary (Rhoda kills for the medal). A beneficiary the story names but that is not yet a participant ("the public", "future patients", "the other children") is created as a population participant |
 | `revealed_late` | `yes` only when the dossier says the fact is revealed late or is a twist; else `no` |
 
@@ -487,14 +507,14 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 
 | # | Rule |
 |---|---|
-| S1 | **The genetic thread.** Code an action if (a) it is genetic (§2.4); or (b) an agent or patient is a genetic product or has a `genetic_status` other than `none` *and* the dossier names that status as a reason for the act; or (c) it is one `caused_by` step from an (a) or (b) action, causing it or following directly from it; or (d) it ends the story of a participant central to the thread (S9). Nothing further is followed: a thriller that follows from one genetic act is not coded whole. These are the **core** actions. |
+| S1 | **The genetic thread.** Code an action if (a) it is genetic (§2.4); or (b) an agent or patient is a genetic product or has a `genetic_status` other than `none` *and* the dossier names that status as a reason for the act; or (c) it is one `caused_by` step from an (a) or (b) action, causing it or following directly from it; or (d) it ends the story of a participant central to the thread (S9); or (e) in a work whose genetic thread is a pathogen (made or natural, identified or traced genetically), the pathogen's spread and the acts that fight, exploit or lie about it (*Contagion*'s fraudster selling a false cure). Nothing further is followed: a thriller that follows from one genetic act is not coded whole. These are the **core** actions. |
 | S2 | **Story-world order.** Backstory goes where it happened. |
 | S3 | **One tuple per action.** A new action starts when the agent, the act or the purpose changes. The same act on several patients at once is one action. Repeated identical acts are one action whose patient is the group or population. Two agents on opposite sides are two actions. |
 | S4 | **Preparation merges** into the act it prepares. |
 | S5 | **Consequences are outcomes** of the act that caused them, unless a participant acts anew or a non-volitional process reaches new patients. |
 | S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the organisation (or the person who orders) is the `instigator`. A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
 | S7 | **Speech** is an action when it moves a fact about the genetic thread (`reveal`, `conceal`) or urges a course of action or voices an idea about it (`argue`). Narration and title cards that state a view are `argue` with agent `the_work`. |
-| S8 | **Length.** Up to 15 actions per film, 8 per episode, 15 for a serial. If more qualify, keep first (a), (b), (d) and the `discover` or `reveal` of a central being's origin; then (c). Ends of stories (S9) are never dropped. |
+| S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`. |
 | S9 | **Ends of stories.** For each participant central to the genetic thread, code the action that ends its story (death, transformation, confinement, escape, a reward) if the dossier states it. This is how fates are recorded. |
 | S10 | **Natural inheritance.** The agents of `transmit` are the parent or parents the story names as the source of the variant (a parent the story does not name is `not_stated`); the child is the `product`. Agency is `nonvolitional`, or `intentional` when the dossier says the parents knew of the risk (then foresight applies). |
 | S11 | **Works where genetics is only mentioned** (scope `mention`): code only the genetic actions, the actions done because of a genetic status, and the ends of beings with a genetic status (coding note `minor`). |
@@ -510,8 +530,8 @@ Every relation is coded following this template:
 
 | Slot | Values |
 |---|---|
-| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is made, raised or presented by someone to stand for B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; whether A *is* B is left to the ideas and the judgements; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, an operative, a captive scientist working for captors, a product made or kept to serve its maker or owner; coded for every participant who acts on another's orders in a coded action) |
-| `known_at_start` | `known` (both know it) · `secret_to_one` · `secret_to_both` · `not_stated` · `not_applicable` (the relation begins during the story) |
+| `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is made, raised or presented by someone to stand for B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; whether A *is* B is left to the ideas and the judgements; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · `rival_of` (competitors for the same prize: a discovery, a post, a person) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, an operative, a captive scientist working for captors, a product made or kept to serve its maker or owner; coded for every participant who acts on another's orders in a coded action) |
+| `known_at_start` | `known` (A and B both know it) · `secret_to_one` (one of A and B does not know it; say which in `evidence`) · `secret_to_both` (neither A nor B knows it) · `secret_to_others` (A and B know it, but it is kept from others the story cares about: the parents in *Godsend*) · `not_stated` · `not_applicable` (the relation begins during the story). A membership, job or bond that already holds when the story starts is `known` unless the story says it is hidden; `not_applicable` only when it begins during the story |
 | `revealed_late` | as for actions |
 | `changes` | relations can start, end or change during the story (a scientist defects to a rival company, a lover leaves, a parent bond is formed). Each change records `status` (`begins` · `ends`), `after` and `because_of`, as for traits (§1). A relation that begins during the story starts with `known_at_start: not_applicable` |
 
@@ -541,8 +561,7 @@ context but is **joined from the data, not coded**.
 | `register` (several) | `dramatic` · `comic` · `satirical` · `didactic` |
 | `audience` | `children` · `family` · `adult` |
 | `social_axis` (several) | which social distinction the story ties to heredity: `race_ethnicity` · `class` · `sex_gender` · `disability_health` · `minority_allegory` (made or mutant beings shown as a social group set apart, however they are treated) · `none` |
-| `practice_at_end` | the genetic practice when the story ends, or the released product or pathogen: `abolished` (gone, destroyed, eradicated) · `contained` · `continues_covert` · `continues_open` (spreads or survives openly) · `not_addressed`. When both a practice and a released product or pathogen matter, one value for each, tagged with the participant |
-| `version` | the cut or edition the dossier describes, or `not_stated` |
+| `practice_at_end` | the genetic practice when the story ends, or the released product or pathogen: `abolished` (gone, destroyed, eradicated) · `contained` · `continues_covert` · `continues_open` (spreads or survives openly) · `not_addressed`. Always a list of `{"of": <participant id>, "value": ...}`, one entry for each genetic practice, product or pathogen whose fate the story shows (usually one or two), even when there is only one |
 
 ## 6. Coding notes
 
@@ -562,7 +581,7 @@ Notation: `order. AGENT act{technique; trait} → PATIENT(role, consent; domain:
 corporation); BS Biosyn (organisation); VI visitors and staff (human, group); EM embryos (animal,
 population, unborn, origin cloned); PK the park (thing); ID the idea "life cannot be contained"
 (idea, claim natural_order, polarity asserts, borne_out yes).
-1. WU create{cloning, engineering; whole_genome, sex, fertility} heritable no, expression contrary → DN(product; reproduction:benefit:unforeseen — made all female and sterile, they breed through the frog DNA) | spectacle, contain | orders | achieved | instigator IG | beneficiary IG
+1. WU create{cloning, engineering; whole_genome, sex, fertility} expression contrary → DN(product; reproduction:benefit:unforeseen — made all female and sterile, they breed through the frog DNA) | spectacle, contain | orders | achieved | instigator IG | beneficiary IG
 2. IG confine → DN(affected, incapable/no_one; liberty:harm:intended) | spectacle | wealth | achieved | beneficiary IG | caused_by 1
 3. MA argue stance for → HA(addressee), ID(topic) | protect | obligation | failed | beneficiary VI
 4. NE use → EM(affected, incapable/no_one) (stolen) | acquire | wealth | failed | instigator BS | beneficiary NE, BS

@@ -1,0 +1,210 @@
+{
+ "imdb_id": "tt1216520",
+ "analyst": "A2",
+ "central_conflict": "A woman who cannot accept her lover's death bears and raises his clone as her son, and the boy, growing into the man she loved without knowing what he is, comes to demand the truth, so that the love she sought to recover can only return as a violation.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "The cloned-animal park is the target of Tommy's activism but the story drops it after his death.",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "Tommy's activism is not followed up.",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "An accident; the death that sets the story in motion.",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "Judith's objection is borne out by what follows (prejudice, the son's lost identity, the rape).",
+   "evidence": [
+    "action 4",
+    "actions 6, 11, 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "Rebecca's cloning of her dead lover to bear and raise him leads to his isolation, his confusion about who he is and the violation of the mother-lover; the opposite of what she sought.",
+   "evidence": [
+    "action 5 purpose replicate, reproduce",
+    "actions 6, 7, 10, 11, 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "Prejudice against 'copies' leaves a child alone on his birthday.",
+   "evidence": [
+    "action 6",
+    "Tommy is forced to celebrate his birthday alone with his mother"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "cues": "Rebecca isolates her son 'though upset': neither praised nor blamed.",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "contested",
+   "cues": "Her silence about his origin protects him and drives his anger.",
+   "evidence": [
+    "action 8",
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "unmarked",
+   "cues": "The revelation is forced by his demand.",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "cues": "The rape of his rearing mother.",
+   "evidence": [
+    "action 11 consent overridden"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "unmarked",
+   "cues": "He leaves, thanking her: the end of both stories, without verdict.",
+   "evidence": [
+    "action 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RB",
+   "judgement": "contested",
+   "cues": "A grieving lover whose wish to have him back makes her a mother who keeps her son from the truth; sympathetic and disturbing.",
+   "evidence": [
+    "actions 5, 7, 8, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TC",
+   "judgement": "contested",
+   "cues": "An innocent child shunned for being a copy, who becomes his original and violates his mother.",
+   "evidence": [
+    "actions 6, 11, 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "The clone becomes 'increasingly similar to the original Tommy', and in the end acts as the lover rather than the son.",
+   "evidence": [
+    "idea ID1 borne_out yes",
+    "action 5 expression as_predicted",
+    "He has become increasingly similar to the original Tommy."
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "unmarked",
+   "cues": "The prejudice that copies differ is shown as cruel to the child but never tested.",
+   "evidence": [
+    "idea ID2 borne_out not_tested",
+    "action 6"
+   ]
+  },
+  {
+   "element": "relation",
+   "ref": "RB rearing_parent_of TC",
+   "judgement": "contested",
+   "cues": "A mother raising her dead lover's clone: the relation the story turns on, never settled.",
+   "evidence": [
+    "relation RB rearing_parent_of TC",
+    "relation RB partner_of TC"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "TO",
+   "action": 3,
+   "fate_earned": "no",
+   "cues": "An accident."
+  },
+  {
+   "participant": "RB",
+   "action": 12,
+   "fate_earned": "yes",
+   "cues": "Raped and left by the clone she made of her lover: it follows from her own act (action 5)."
+  },
+  {
+   "participant": "TC",
+   "action": 12,
+   "fate_earned": "unmarked",
+   "cues": "He leaves free, thanking her; no reward or punishment inferable."
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 1 create animals, +1, unmarked → 0; 2 argue against cloning, −1, unmarked → 0; 4 argue against, −1, endorsed → −1; 5 create clone, +1, condemned → −1; 6 reject by_heredity (classifying by origin), +1, condemned → −1; 7 reject by_heredity, +1, unmarked → 0; 8 conceal, 0; 10 reveal, 0. Sum −3: negative. Heredity: ID1 (mind, asserts) endorsed → hereditarian. Overall: negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 6, direction",
+   "chosen": "+1 (classifying by heredity)",
+   "alternative": "0",
+   "why": "Condemning prejudice against clones counts, under the rule, against genetics; but it is sympathy for products. The rule treats social discrimination by origin as part of the 'genetic regime'."
+  },
+  {
+   "where": "derived, heredity_stance",
+   "chosen": "hereditarian",
+   "alternative": "unmarked",
+   "why": "The work endorses that a clone becomes its original (genes over environment). By the rule that is hereditarian (mind, asserts, endorsed) and makes the portrayal negative, though the work does not endorse prejudice against people."
+  }
+ ]
+}

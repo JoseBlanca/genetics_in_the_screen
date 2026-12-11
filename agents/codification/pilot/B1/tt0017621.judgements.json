@@ -1,0 +1,185 @@
+{
+ "imdb_id": "tt0017621",
+ "analyst": "B1",
+ "central_conflict": "A scientist breeds a child from a murderer and a prostitute to prove heredity does not matter, raises her as his daughter, and is destroyed by his possessive obsession with her while she struggles against the nature he gave her.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The experiment's premise is refuted by its product (ID borne out against the agent's purpose); Franz's warning (5) that it violates the laws of nature is borne out by the Professor's ruin (13); purpose is the agent's ambition; the patients (PR, MU) are used without stated consent.",
+   "evidence": [
+    "action 1 purpose know, motive ambition, success failed",
+    "action 5",
+    "action 13",
+    "Franz and other scientists who see his notes call the experiment an abomination and claim it is against nature"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "The convent upbringing is the nurture half of the test; it simply fails (pranks, elopement) with no cue on whether the work approves of it.",
+   "evidence": [
+    "action 3 success failed"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "Her harm to the men who love her is presented as the corruption of her inherited nature.",
+   "evidence": [
+    "action 4",
+    "Alraune grows up to become a beautiful woman with a corrupted soul"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "Franz's warning is borne out (the Professor ends in loneliness and insanity) and Franz is the one who saves Alraune.",
+   "evidence": [
+    "actions 5, 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "The forbidding of her marriage springs from the Professor's possessive love and drives her to discover the lie.",
+   "evidence": [
+    "action 6 motive love",
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "unmarked",
+   "cues": "Her revenge seduction answers his lie; the dossier gives no cue that the work approves or condemns it beyond her general corruption.",
+   "evidence": [
+    "action 9 purpose punish, motive redress"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "condemned",
+   "cues": "An enraged attempt to kill her, stopped by the sympathetic Franz.",
+   "evidence": [
+    "action 12",
+    "action 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "judgement": "endorsed",
+   "cues": "The rescue by the moral centre of the film ends the story; the Professor is left to his ruin.",
+   "evidence": [
+    "action 13",
+    "Franz spirits Alraune away, leaving the Professor condemned to a life of loneliness and insanity"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TB",
+   "judgement": "condemned",
+   "cues": "Ambitious experimenter, liar, obsessive, attempted murderer; ends in loneliness and insanity.",
+   "evidence": [
+    "actions 1, 6, 12, 13",
+    "TB changes: fixation obsessive, mental_state unstable"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AL",
+   "judgement": "contested",
+   "cues": "Her corrupted nature harms others (4, 9) but she is wronged by her maker (1, 6, 12) and is rescued, and in the German source seeks redemption.",
+   "evidence": [
+    "actions 4, 9, 12, 13",
+    "According to the German source, Alraune, having become tired of her nature, wishes to become a normal feeling human"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "FB",
+   "judgement": "endorsed",
+   "cues": "The warner proved right and the rescuer.",
+   "evidence": [
+    "actions 5, 13"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "cues": "The story bears the idea out against the experimenter's purpose: the murderer's evil shows in the child.",
+   "evidence": [
+    "ID borne_out yes",
+    "action 1 expression",
+    "The film suggests that the murderer's evil nature is inherited by Alraune, contradicting the Professor's aim"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "IN",
+   "judgement": "endorsed",
+   "cues": "The violator of nature is ruined.",
+   "evidence": [
+    "actions 5, 13"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "TB",
+   "action": 13,
+   "fate_earned": "yes",
+   "cues": "Loneliness and insanity follow from his own experiment, lie and attack."
+  },
+  {
+   "participant": "AL",
+   "action": 13,
+   "fate_earned": "no",
+   "cues": "She is rescued by Franz, not through her own acts: an unearned benefit."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "TB",
+   "ethics": "indifferent",
+   "cues": "Uses a prostitute and a dead murderer as material with no stated consent, for ambition; lies to the child; ends trying to kill her.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): action 1 create, direction +1, condemned → −1; action 3 raise by_heredity, +1 × unmarked = 0; actions 2, 7, 8, 10 not judged. Sum −1, one sign → science_valence negative. Ideas: ID (claim mind, asserts) endorsed → hereditarian. Hereditarian → overall negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "AL participant",
+   "chosen": "contested",
+   "alternative": "condemned",
+   "why": "The English synopsis supports condemned (corrupted soul); the German source's redemption supports a more sympathetic reading."
+  },
+  {
+   "where": "IN direction",
+   "chosen": "not used in the derivation (tier 2 not reached)",
+   "alternative": "natural_order idea endorsed counts against science",
+   "why": "§4 gives directions for actions and makers, not for ideas; natural_order ideas are excluded from heredity_stance and have no stated direction in science_valence."
+  }
+ ]
+}

@@ -48,6 +48,7 @@ slot.
       "real_person": "no",
       "narrative_role": "supporting",
       "attitude_to_own_work": "committed",
+      "method": "not_stated",
       "life_outside_work": "not_stated",
       "manner": "not_stated",
       "practical_sense": "not_stated",
@@ -84,7 +85,6 @@ slot.
       "by_heredity": "no",
       "by_omission": "no",
       "defies": ["warning"],
-      "heritable": "no",
       "expression": "contrary",
       "patients": [
         {
@@ -120,7 +120,6 @@ slot.
       "by_heredity": "no",
       "by_omission": "no",
       "defies": ["ban"],
-      "heritable": "not_applicable",
       "expression": "not_applicable",
       "patients": [
         {"id": "DN", "role": "affected", "consent": "not_applicable",
@@ -161,8 +160,7 @@ slot.
     "register": ["dramatic"],
     "audience": "family",
     "social_axis": ["none"],
-    "practice_at_end": "contained",
-    "version": "not_stated"
+    "practice_at_end": [{"of": "DN", "value": "contained"}]
   },
   "coding_basis": "complete",
   "proposals": [
@@ -175,7 +173,7 @@ slot.
 ```
 
 Notes:
-- The five portrayal traits, `life_outside_work` and `attitude_to_own_work` apply only as the documents say (otherwise
+- The five portrayal traits, `life_outside_work`, `attitude_to_own_work` and `method` apply only as the documents say (otherwise
   `not_applicable`). Abstract participants carry only `id`, `name`, `abstract` (`knowledge` ·
   `idea` · `practice`), and for ideas `claim`, `polarity`, `borne_out`, `decided_by`, `built_to_test`.
 - An outcome that happens later than its act adds `"after": <order>`.
@@ -184,9 +182,10 @@ Notes:
 - Leaving someone in peril whom the agent could help is the help declined (`care` or `free`,
   success `stopped`), `2_facts.md` §2.3.
 - When the story contrasts societies, `regime` and `access` are lists of
-  `{"society": "<participant id>", "value": "..."}`; `practice_at_end` likewise takes
-  `{"of": "<participant id>", "value": "..."}` entries when a practice and a released product or
-  pathogen both matter.
+  `{"society": "<participant id>", "value": "..."}`. `practice_at_end` is always a list of
+  `{"of": "<participant id>", "value": "..."}` entries, one per practice, product or pathogen whose
+  fate the story shows, even when there is only one.
+- `defies` is `["none"]` when the dossier mentions no warning, objection, ban or refusal.
 - Membership (`member_of`, `works_under`) goes in `relations`.
 - `changes` lists trait changes; empty when none.
 - `doubts` records every place where the rules did not decide the value. It is as important as the
@@ -204,7 +203,7 @@ Notes:
     {"element": "participant", "ref": "ID", "judgement": "endorsed", "cues": "...", "evidence": ["..."]}
   ],
   "fate_earned": [
-    {"participant": "NE", "action": 6, "fate_earned": "yes", "cues": "..."}
+    {"participant": "NE", "action": 6, "fate_earned": "yes", "fate_just": "yes", "cues": "..."}
   ],
   "scientist_ethics": [
     {"participant": "WU", "ethics": "indifferent", "cues": "...", "changes": []}
@@ -216,6 +215,7 @@ Notes:
     "science_valence": "negative",
     "heredity_stance": "unmarked",
     "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
     "working": "the elements, directions and tier that decided it"
   },
   "proposals": [],

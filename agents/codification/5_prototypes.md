@@ -75,7 +75,7 @@ and differ by its answer:
 |---|---|---|---|
 | **The foundling** | a hidden origin is discovered | a genetic relation of a central participant `secret_to_one` or `secret_to_both` at the start, or its `knows_origin: no`; `discover` and `reveal` of it, `revealed_late` or the cause of later acts; `bonds` and `mind` outcomes; `accept` or `reject` follows | *Switched at Birth*, *Starbuck* |
 | **Oedipus** (kin incest) | an unknowing union between genetic kin | `accept`, `partner_of` or a sexual `use` between two participants with a genetic relation (`genetic_parent_of`, `genetic_sibling_of`, `continues` a parent), usually secret at the start | *Code 46*, *Womb*, *Splice* |
-| **The sins of the father** | the child pays for the parent's genetic act | a parent's `modify` (often on himself) with `heritable: yes` → `transmit` to a child → the child's story (its body, its persecution, its acts) | *Hulk*, *The Fly II* |
+| **The sins of the father** | the child pays for the parent's genetic act | a parent's `modify` (often on himself) followed by a `transmit` of the altered trait to a child (`heritable` was dropped after the pilot: the `transmit` shows it) → the child's story (its body, its persecution, its acts) | *Hulk*, *The Fly II* |
 
 ### Plots of action and investigation
 

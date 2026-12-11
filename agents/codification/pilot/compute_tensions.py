@@ -1,8 +1,11 @@
 """Compute elemental tensions from a fact coding and a value judgement analysis.
 
-The rules are written before the pilot is run (pilot/tension_rules.md describes them in words; this
-script is authoritative). They are not to be tuned on the pilot codings until the first comparison
-with the tension analysts has been made and recorded.
+The rules were written before the pilot (frozen at commit c215afe) and revised after the pilot's
+comparison was recorded (pilot/results.md; curator, 2026-12-11). pilot/tension_rules.md describes
+them in words; this script is authoritative. Since the revision the computed tensions are a check
+on the tension analysts' direct reading, which is the measurement (4_analysis.md §3): they tie the
+analysts' tensions to coded facts and flag tensions the analysts may have missed. The revised rules
+are to be tested on the validation set before they are revised again.
 
 Usage:
     uv run agents/codification/pilot/compute_tensions.py <coder_dir> [<coder_dir> ...] --out <dir>
@@ -23,9 +26,11 @@ KNOWLEDGE_ACTS = {"discover", "reveal", "conceal"}
 NOT_AGREED = {"overridden", "deceived", "unaware", "coerced", "no_one"}
 KIN = {"genetic_parent_of", "rearing_parent_of", "genetic_sibling_of", "rearing_sibling_of",
        "partner_of", "twin_of", "close_to"}
-TENSIONS = ["1.1", "1.2", "1.2.1", "1.3", "1.4", "1.5", "2.1", "2.1.1", "2.2", "2.2.1", "2.3",
-            "2.3.1", "2.4", "2.5", "2.6", "2.7", "3", "4.1", "4.2", "5.1", "5.2", "5.3", "5.4",
-            "5.5", "6"]
+SENTINELS = {"none", "not_stated", "not_applicable"}
+RESIST_ACTS = {"free", "damage", "reject", "halt", "argue", "reveal", "conceal"}
+TENSIONS = ["1.1", "1.2", "1.2.1", "1.3", "1.4", "1.5", "2.1", "2.1.1", "2.2", "2.3", "2.3.1",
+            "2.4", "2.5", "2.6", "2.7", "2.8", "3", "4.1", "4.2", "5.1", "5.2", "5.3", "5.4",
+            "5.5", "5.6", "6", "7.1", "7.2", "7.3"]
 
 
 def as_list(value):
@@ -119,7 +124,8 @@ class Work:
         return set(as_list(a.get("motive")))
 
     def defies(self, a):
-        return set(as_list(a.get("defies")))
+        # pilot fix: a list such as ["none"] is not a defiance
+        return set(as_list(a.get("defies"))) - SENTINELS
 
     def topics(self, a):
         return [p.get("id") for p in self.patients(a) if p.get("role") == "topic"]
@@ -158,6 +164,19 @@ class Work:
 
     def j_part(self, pid):
         return self.jud.get(("participant", str(pid)), "not_judged")
+
+    def harmed_by(self, pid, before=None):
+        """Agents of earlier actions that harmed pid."""
+        out = set()
+        for a in self.actions:
+            if before is not None and a.get("order", 0) >= before:
+                continue
+            if any(x == pid for x, _ in self.harms(a)):
+                out |= set(self.agents(a))
+        return out
+
+    def changed(self, pid, trait=None):
+        return [c for c in self.part(pid).get("changes", []) or [] if trait is None or c.get("trait") == trait]
 
     def died(self, pid):
         for a in self.actions:
@@ -213,7 +232,22 @@ def mode_of(work, f):
         return "dilemma"
     if b1 and b2:
         return "opposition" if not torn else "dilemma"
-    return "dilemma" if torn else "implicit"
+    if torn:
+        return "dilemma"
+    # pilot revision: a harmed character who resists, flees, fights back or argues carries its pole
+    carried = f.first or f.second
+    bearers_c = b1 | b2
+    harmed = set()
+    for kind, ref, _ in carried:
+        if kind == "action" and ref in work.by_order:
+            harmed |= {pid for pid, _ in work.harm_to_others(work.by_order[ref])}
+    harmed = {h for h in harmed if "abstract" not in work.part(h) and work.part(h).get("mind") in ("person", "contested")}
+    for a in work.actions:
+        if set(work.agents(a)) & harmed and work.intentional(a) and (
+                (a.get("act") in RESIST_ACTS and set(work.patient_ids(a)) & bearers_c)
+                or "evade" in work.purposes(a) or (a.get("act") == "argue")):
+            return "opposition"
+    return "implicit"
 
 
 def answer_of(work, f):
@@ -244,7 +278,16 @@ def answer_of(work, f):
     elif contested:
         ans, pole = "open", "not_applicable"
     else:
-        ans, pole = "undetermined", "not_applicable"
+        # pilot revision: no `undetermined`; fall back on the fates of the bearers
+        d1 = b1 and any(work.died(x) for x in b1)
+        d2 = b2 and any(work.died(x) for x in b2)
+        if d1 and not d2:
+            ans, pole = "pole", "second"
+        elif d2 and not d1:
+            ans, pole = "pole", "first"
+        else:
+            ans, pole = "open", "not_applicable"
+        support = {**support, "fallback": "fates"}
     return {"answer": ans, "answer_pole": pole, "support": support}
 
 
@@ -256,11 +299,17 @@ def t1_1(w):
              and (w.purposes(a) & {"know", "mastery", "heal", "enhance"} or a.get("act") in ("create", "modify"))]
     for a in power:
         f.add("second", "action", a.get("order"), "intentional genetic act of making, knowing or healing")
-        if w.defies(a) & {"warning", "ban"}:
+        # pilot revision: a rule defied to heal or to know is 7.2 (urgency), not hubris
+        if w.defies(a) & {"warning", "ban"} and (a.get("act") in ("create", "modify") or w.purposes(a) & {"mastery", "enhance"}) \
+                and not w.purposes(a) & {"heal"}:
             f.at_stake.append(("first", f"action {a.get('order')} defies {sorted(w.defies(a) & {'warning', 'ban'})}"))
+        made = {p.get("id") for p in w.patients(a) if p.get("role") == "product"}
+        if w.harm_to_others(a):
+            f.at_stake.append(("first", f"harm to others in action {a.get('order')} itself"))
         for d in w.descendants(a.get("order")):
-            if w.harm_to_others(d):
-                f.at_stake.append(("first", f"harm to others in action {d.get('order')}, a consequence of {a.get('order')}"))
+            # pilot revision: only harm done by what the act made or released, not any later harm
+            if w.harm_to_others(d) and (set(w.agents(d)) & made or d.get("act") == "free"):
+                f.at_stake.append(("first", f"harm to others in action {d.get('order')}, by what action {a.get('order')} made"))
                 break
     for idea in w.ideas():
         if idea.get("claim") == "natural_order" and idea.get("polarity") == "asserts":
@@ -289,9 +338,10 @@ def t1_2(w):
                     f.at_stake.append(("first", f"harms follow in action {d.get('order')}"))
                     break
     for r in w.relations:
-        if r.get("relation") == "continues":
-            f.add("second", "participant", r.get("a"), f"{r.get('a')} stands for {r.get('b')}")
-            f.at_stake.append(("first", "a copy stands for the dead or copied"))
+        # pilot revision: a copy of a living person is 5.3, not mortality
+        if r.get("relation") == "continues" and w.died(r.get("b")):
+            f.add("second", "participant", r.get("a"), f"{r.get('a')} stands for the dead {r.get('b')}")
+            f.at_stake.append(("first", "a copy stands for the dead"))
     return f
 
 
@@ -370,7 +420,10 @@ def t2_1(w):
             continue
         own = w.motives(a) & SELF_MOTIVES or ("love" in w.motives(a))
         if own:
-            hurt = w.harm_to_others(a)
+            # pilot revision: harming one's own attacker (self-defence, defending one's own) is not selfishness
+            mine = set(w.agents(a)) | set(as_list(a.get("beneficiary")))
+            attackers = set().union(*[w.harmed_by(x, a.get("order")) for x in mine]) if mine else set()
+            hurt = [(pid, o) for pid, o in w.harm_to_others(a) if pid not in attackers]
             if hurt or is_yes(a.get("by_omission")):
                 f.add("first", "action", a.get("order"), f"for one's own or one's own people ({sorted(w.motives(a))})")
                 f.at_stake.append(("second", f"others harmed in action {a.get('order')}"))
@@ -405,39 +458,42 @@ def t2_1_1(w):
 
 def t2_2(w):
     f = Finding("2.2")
+    # pilot revision: a maker is not such an authority (2.4); a ban defied is at stake, not a carried pole
     product_makers = {pid: makers for pid, makers, _ in w.products()}
     for a in w.actions:
         if not w.intentional(a):
             continue
         for ag in w.agents(a):
-            sup = w.superiors(ag) | product_makers.get(ag, set())
+            sup = w.superiors(ag) - product_makers.get(ag, set())
             hit = set(w.patient_ids(a)) & sup
             if hit and a.get("act") in ("free", "damage", "reject", "halt", "conceal", "reveal", "argue"):
                 f.add("second", "action", a.get("order"), f"{ag} acts against its authority {sorted(hit)}")
                 f.at_stake.append(("first", "the authority defied"))
-            if "orders" in w.motives(a):
+            if "orders" in w.motives(a) and ag not in product_makers:
                 f.add("first", "action", a.get("order"), f"{ag} obeys orders")
-        if w.defies(a) & {"ban"}:
-            f.add("second", "action", a.get("order"), "defies a ban")
+                if w.harm_to_others(a, {"intended", "foreseen"}):
+                    f.at_stake.append(("second", "obeying harms others: conscience at stake"))
+        if w.defies(a) & {"ban"} and f.second:
             f.at_stake.append(("first", "a law or rule defied"))
-    if not f.second:
-        f.first = []  # obedience alone, with nothing defied, does not stage the tension
+    if not f.second and not any(p == "second" for p, _ in f.at_stake):
+        f.first = []  # obedience alone, with nothing defied and no conscience at stake, does not stage it
     return f
 
 
-def t2_2_1(w):
-    f = Finding("2.2.1")
-    experts = {pid for pid, p in w.parts.items() if set(as_list(p.get("expertise"))) & {"scientist", "clinician"}}
-    lay = {pid for pid, p in w.parts.items() if "lay" in as_list(p.get("expertise"))}
+def t7_2(w):
+    """Caution against urgency (formerly 2.2.1, lay persistence; widened to experts after the pilot)."""
+    f = Finding("7.2")
+    hasty = set()
     for a in w.actions:
-        ags = set(w.agents(a))
-        if ags & lay and w.intentional(a) and (w.genetic(a) or "heal" in w.purposes(a)):
-            f.add("second", "action", a.get("order"), "lay persistence")
-            if w.defies(a) & {"warning", "ban"}:
-                f.at_stake.append(("first", f"expert warning or rule defied in action {a.get('order')}"))
-        if ags & experts and set(w.patient_ids(a)) & lay and (
-                (a.get("act") == "argue" and a.get("stance") == "against") or a.get("act") == "reject"):
-            f.add("first", "action", a.get("order"), "experts urge caution or reject the lay agents")
+        if w.intentional(a) and w.purposes(a) & {"heal", "know"} and w.defies(a) & {"warning", "ban"} and (
+                w.genetic(a) or a.get("act") in ("care", "use", "create", "modify")):
+            f.add("second", "action", a.get("order"), "persists against the safe method or the rules")
+            f.at_stake.append(("first", f"caution defied in action {a.get('order')}"))
+            hasty |= set(w.agents(a))
+    for a in w.actions:
+        if w.intentional(a) and set(w.patient_ids(a)) & hasty and (
+                (a.get("act") == "argue" and a.get("stance") == "against") or a.get("act") in ("reject", "rule")):
+            f.add("first", "action", a.get("order"), "urges caution, or rejects or rules against the hasty")
     return f
 
 
@@ -446,9 +502,19 @@ def t2_3(w):
     for a in w.actions:
         if not w.intentional(a):
             continue
+        makers_of = {pid: makers for pid, makers, _ in w.products()}
         for ag in w.agents(a):
             for pid in w.patient_ids(a):
-                if pid == ag or not w.related(ag, pid, KIN | {"member_of"}):
+                # pilot revision: kin and partners only (not employers or organisations), and not
+                # maker and product (2.4)
+                if pid == ag or not w.related(ag, pid, KIN) or ag in makers_of.get(pid, set()) \
+                        or pid in makers_of.get(ag, set()):
+                    continue
+                consent = [p.get("consent") for p in w.patients(a) if p.get("id") == pid]
+                if a.get("act") == "accept" and consent and consent[0] not in ("not_applicable", None) and \
+                        w.related(ag, pid, {"genetic_parent_of", "rearing_parent_of", "genetic_sibling_of", "rearing_sibling_of"}):
+                    f.add("second", "action", a.get("order"), f"forbidden kinship: {ag} and {pid}")
+                    f.at_stake.append(("first", "the taboo of a kin relation"))
                     continue
                 if a.get("act") in ("reject", "free") or "evade" in w.purposes(a):
                     f.add("second", "action", a.get("order"), f"{ag} frees itself from or refuses {pid}")
@@ -458,6 +524,20 @@ def t2_3(w):
                 elif a.get("act") in ("use", "damage"):
                     f.add("second", "action", a.get("order"), f"{ag} uses or harms a relation, {pid}")
                     f.at_stake.append(("first", f"the obligation to {pid}"))
+    # forbidden kinship through a copy: one partner stands for the other's parent
+    stands = {}
+    for r in w.relations:
+        if r.get("relation") in ("continues", "shares_genome_with"):
+            stands.setdefault(r.get("a"), set()).add(r.get("b"))
+            stands.setdefault(r.get("b"), set()).add(r.get("a"))
+    for a in w.actions:
+        if a.get("act") == "accept" and w.intentional(a):
+            for ag in w.agents(a):
+                for pid in w.patient_ids(a):
+                    for x in stands.get(pid, set()):
+                        if w.related(x, ag, {"genetic_parent_of", "rearing_parent_of"}):
+                            f.add("second", "action", a.get("order"), f"forbidden kinship: {pid} stands for a parent of {ag}")
+                            f.at_stake.append(("first", "the taboo of a kin relation"))
     if not f.at_stake:
         f.first = []  # obligations met with nothing against them do not stage the tension
     return f
@@ -473,7 +553,9 @@ def t2_3_1(w):
         for x in list(own_side):
             own_side |= w.superiors(x)
         many = {b for b in ben if w.collectivity(b) in ("population", "organisation", "group") and b not in own_side}
-        if w.self_harm(a, {"intended", "foreseen"}) and ben and not ben <= set(w.agents(a)):
+        # pilot revision: self-sacrifice is a risk to one's life for a group, not any risk for anyone
+        if any(o.get("domain") == "life" for _, o in w.self_harm(a, {"intended", "foreseen"})) and any(
+                w.collectivity(b) in ("population", "group", "organisation") for b in ben - set(w.agents(a))):
             f.add("second", "action", a.get("order"), "self-sacrifice for others")
             f.at_stake.append(("first", "the one's own life or body"))
         for p in w.patients(a):
@@ -509,15 +591,20 @@ def t2_4(w):
                 continue
             ags = set(w.agents(a)) | set(as_list(a.get("instigator")))
             pats = set(w.patient_ids(a))
+            # pilot revision, one coherent pair: first = the creature is owed (care, recognition,
+            # freedom); second = the creature is owned (use, sale, disposal, obedience)
             if ags & makers and pid in pats:
                 if a.get("act") in ("use", "confine", "reject", "damage", "halt", "prevent"):
                     f.add("second", "action", a.get("order"), f"the maker treats {pid} as owned")
                     f.at_stake.append(("first", f"what is owed to {pid}"))
                 elif a.get("act") in ("care", "raise", "accept"):
                     f.add("first", "action", a.get("order"), f"the maker cares for {pid}")
-            if pid in ags and pats & makers and a.get("act") in ("free", "damage", "reject", "halt"):
-                f.add("second", "action", a.get("order"), f"{pid} turns against or leaves its maker")
-                f.at_stake.append(("first", "the maker's claim"))
+            if pid in ags and w.intentional(a):
+                if pats & makers and a.get("act") in ("free", "damage", "reject", "halt", "argue"):
+                    f.add("first", "action", a.get("order"), f"{pid} claims its freedom or turns against its maker")
+                    f.at_stake.append(("second", "the maker's claim"))
+                elif "orders" in w.motives(a) and (set(as_list(a.get("instigator"))) & makers or w.superiors(pid) & makers):
+                    f.add("second", "action", a.get("order"), f"{pid} obeys its maker")
     if not f.at_stake:
         f.first = []  # a maker who simply cares: the tension is absent
     return f
@@ -525,10 +612,18 @@ def t2_4(w):
 
 def t2_5(w):
     f = Finding("2.5")
+    secret_parties = set()
+    for r in w.relations:
+        if str(r.get("known_at_start", "")).startswith("secret"):
+            secret_parties |= {r.get("a"), r.get("b")}
     for a in w.actions:
-        genetic_fact = as_list(a.get("trait")) or is_yes(a.get("by_heredity"))
-        if a.get("act") == "conceal" and genetic_fact:
-            f.add("second", "action", a.get("order"), "a genetic truth hidden")
+        genetic_fact = [t for t in as_list(a.get("trait")) if t not in SENTINELS] or is_yes(a.get("by_heredity"))
+        # pilot revision: a cover-up of one's own wrongdoing is not 2.5; the secret must protect
+        # someone (purpose protect, motive love or compassion) or be the keeper's own kin secret (privacy)
+        protects = "protect" in w.purposes(a) or w.motives(a) & {"love", "compassion"} or (
+            set(w.agents(a)) & secret_parties and not w.motives(a) & {"wealth", "power", "ambition"})
+        if a.get("act") == "conceal" and genetic_fact and protects:
+            f.add("second", "action", a.get("order"), "a genetic truth hidden to protect")
             f.at_stake.append(("first", "someone's right to know"))
         if a.get("act") in ("reveal", "discover") and genetic_fact:
             f.add("first", "action", a.get("order"), "a genetic truth told or found")
@@ -540,6 +635,8 @@ def t2_5(w):
     for r in w.relations:
         if str(r.get("known_at_start", "")).startswith("secret") and r.get("relation") in (KIN | {"genetic_source_of", "shares_genome_with"}):
             f.at_stake.append(("first", f"a secret relation {r.get('a')} {r.get('relation')} {r.get('b')}"))
+    if not f.second and not any(p == "second" for p, _ in f.at_stake):
+        f.first = []  # truths told, with no protection at stake, do not stage it
     return f
 
 
@@ -547,7 +644,9 @@ def t2_6(w):
     f = Finding("2.6")
     excluded = set()
     for a in w.actions:
-        if a.get("act") in ("rule", "reject") and is_yes(a.get("by_heredity")):
+        # pilot revision: only exclusions from jobs, rights or status (wealth, standing)
+        if a.get("act") in ("rule", "reject") and is_yes(a.get("by_heredity")) and any(
+                o.get("domain") in ("wealth", "standing") for _, o in w.harms(a)):
             f.add("second", "action", a.get("order"), "rights or jobs by endowment")
             excluded |= set(w.patient_ids(a))
     for a in w.actions:
@@ -584,6 +683,10 @@ def t2_7(w):
                 if set(w.patient_ids(a)) & harmed_by.get(ag, set()):
                     f.add("second", "action", a.get("order"), f"{ag} forgives one who harmed it")
                     f.at_stake.append(("first", "the harm done"))
+    # pilot revision: revenge alone, with no forgiveness or guilt at stake, does not stage it
+    guilt = [e for e in f.first if e[2] != "punishes one who harmed it"]
+    if not f.second and not guilt:
+        f.first, f.at_stake = [], []
     return f
 
 
@@ -611,6 +714,22 @@ def t4_1(w):
                 set(as_list(a.get("beneficiary"))) - ags):
             f.add("second", "action", a.get("order"), "the protagonist risks itself to overcome")
             f.at_stake.append(("first", "its own safety"))
+    # pilot revision: the protagonist who first evades, hides or refuses, then faces the same people
+    for a in w.actions:
+        if not w.intentional(a):
+            continue
+        ags = {x for x in w.agents(a) if "protagonist" in w.roles(x)}
+        if ags and (a.get("act") in ("conceal", "reject") or "evade" in w.purposes(a)):
+            for b in w.actions:
+                if b.get("order", 0) > a.get("order", 0) and set(w.agents(b)) & ags and \
+                        b.get("act") in ("reveal", "accept", "care") and set(w.patient_ids(b)) & set(w.patient_ids(a)):
+                    f.add("first", "action", a.get("order"), "the protagonist keeps to safety")
+                    f.add("second", "action", b.get("order"), "and then faces what it fled")
+                    ok = b.get("success") in ("achieved", "partly")
+                    f.answer_override = {"answer": "overcome" if b.get("success") == "achieved" else (
+                        "survived_at_cost" if ok else "lost"), "answer_pole": "not_applicable",
+                        "support": {"success": b.get("success")}}
+                    break
     return f
 
 
@@ -658,7 +777,13 @@ def idea_answer(idea, first_if_yes=True):
 
 def t5_1(w):
     f = Finding("5.1")
-    predicted = any(is_yes(a.get("by_heredity")) and a.get("act") in ("discover", "rule", "reject") for a in w.actions)
+    # pilot revision: staged only when someone tries to be otherwise, or a classification meets a will
+    classified = set()
+    for a in w.actions:
+        if is_yes(a.get("by_heredity")) and a.get("act") in ("discover", "rule", "reject"):
+            classified |= set(w.patient_ids(a))
+    predicted = any(set(w.agents(a)) & classified and (a.get("act") in ("substitute", "conceal") or w.defies(a) & {"ban"})
+                    for a in w.actions)
     for idea in w.ideas():
         if idea.get("claim") in ("mind", "body", "health", "group") and idea.get("polarity") == "asserts" and \
                 idea.get("borne_out") in ("yes", "no", "mixed", "open"):
@@ -669,7 +794,8 @@ def t5_1(w):
                     f.add("second", "participant", idea["id"], "will decides instead")
                 f.answer_override = idea_answer(idea, True)
     for a in w.actions:
-        if a.get("expression") == "contrary" and a.get("act") in ("create", "modify", "transmit"):
+        # pilot revision: a trait that does not show stages 5.1 only with a will or a classification at stake
+        if a.get("expression") == "contrary" and a.get("act") in ("create", "modify", "transmit") and (f.first or predicted):
             f.add("second", "action", a.get("order"), "the designed or inherited trait does not show")
             f.at_stake.append(("first", "a predicted endowment"))
     return f
@@ -717,15 +843,22 @@ def t5_4(w):
             gen_parents.setdefault(r.get("b"), set()).add(r.get("a"))
         if r.get("relation") == "rearing_parent_of":
             rear_parents.setdefault(r.get("b"), set()).add(r.get("a"))
-        if r.get("relation") == "member_of" and any(c.get("status") in ("begins", "ends") for c in r.get("changes", []) or []):
+        # pilot revision: only for beings whose birth or making marks their group
+        marked = [g for g in as_list(w.part(r.get("a")).get("genetic_status")) if g not in SENTINELS] or \
+            w.part(r.get("a")).get("origin") not in ("natural", "not_stated", "not_applicable", None)
+        if r.get("relation") == "member_of" and marked and any(c.get("status") in ("begins", "ends") for c in r.get("changes", []) or []):
             f.add("second", "participant", r.get("a"), f"{r.get('a')} joins or leaves {r.get('b')}")
             f.at_stake.append(("first", "the group one was born or made into"))
     for child in set(gen_parents) & set(rear_parents):
+        # pilot revision: blood against bond only when both make a claim on the child
         if gen_parents[child] != rear_parents[child]:
-            f.add("first", "participant", child, "child of the blood")
-            f.add("second", "participant", child, "child of the bond")
+            claims = lambda ps: any(set(w.agents(a)) & ps and child in w.patient_ids(a) and a.get("act") not in ("create", "transmit")
+                                    for a in w.actions)
+            if claims(gen_parents[child] - rear_parents[child]) and claims(rear_parents[child]):
+                f.add("first", "participant", child, "child of the blood")
+                f.add("second", "participant", child, "child of the bond")
     for a in w.actions:
-        if a.get("act") == "substitute":
+        if a.get("act") == "substitute" and is_yes(a.get("by_heredity")):
             f.add("second", "action", a.get("order"), "passing as another")
             f.at_stake.append(("first", "the group one belongs to by birth"))
     return f
@@ -738,10 +871,14 @@ def t5_5(w):
         if w.purposes(create) & {"labour", "reproduce", "weapon", "spare_parts", "spectacle"}:
             made_for[pid] = create
             f.add("first", "action", create.get("order"), f"{pid} made for a role")
+    # pilot revision: a product leaving its maker's use is 2.4; it is 5.5 only when the role is argued
+    argued = any(a.get("act") == "argue" and (set(w.patient_ids(a)) | set(w.agents(a))) & set(made_for) for a in w.actions)
     for a in w.actions:
-        if set(w.agents(a)) & set(made_for) and (a.get("act") in ("free", "reject") or w.defies(a)):
+        if argued and set(w.agents(a)) & set(made_for) and (a.get("act") in ("free", "reject") or w.defies(a)):
             f.add("second", "action", a.get("order"), "leaves the assigned role")
             f.at_stake.append(("first", "the assigned role"))
+    if not argued:
+        f.first = [e for e in f.first if not e[2].endswith("made for a role")]
     if "sex_gender" in as_list(w.context.get("social_axis")):
         f.at_stake.append(("first", "sex and gender roles"))
         for a in w.actions:
@@ -757,7 +894,8 @@ def t6(w):
     for a in w.actions:
         if is_yes(a.get("by_heredity")):
             for pid in w.patient_ids(a):
-                if w.collectivity(pid) in ("group", "population") or a.get("act") in ("rule", "reject", "damage", "confine"):
+                # pilot revision: the other is a group the story marks, not one person harmed for its genes
+                if w.collectivity(pid) in ("group", "population"):
                     others.add(pid)
     if not axis and not others:
         return f
@@ -790,18 +928,112 @@ def t6(w):
         ans = "included"
     elif "brother" in endorsed or condemned_attacks:
         ans = "brother"
-    elif treatments.get("attacked") and not any(w.j_action(x) == "endorsed" for x in treatments["attacked"]):
-        ans = "undetermined"
     else:
-        ans = "undetermined"
+        ans = "open"  # pilot revision: no treatment judged; the judgements do not settle it
     f.answer_override = {"answer": ans, "answer_pole": "not_applicable", "support": {"treatments": sorted(treatments)}}
     return f
 
 
+# ---------------------------------------------------------------- tensions added after the pilot (2026-12-11)
+
+def t2_8(w):
+    """Integrity against belonging: the outcast and the insider."""
+    f = Finding("2.8")
+    for a in w.actions:
+        if not w.intentional(a):
+            continue
+        for ag in w.agents(a):
+            groups = w.superiors(ag)
+            # the insider who keeps its integrity: exposes, defies or turns against its own group
+            if groups and (set(w.patient_ids(a)) & groups) and a.get("act") in ("reveal", "argue", "free", "halt", "damage"):
+                f.add("first", "action", a.get("order"), f"{ag} turns against its own group")
+                f.at_stake.append(("second", f"{ag}'s place in the group"))
+            # complicity: obeying the group to harm others, with misgivings
+            if groups and "orders" in w.motives(a) and w.harm_to_others(a, {"intended", "foreseen"}) and (
+                    w.part(ag).get("attitude_to_own_work") in ("doubting", "regretful") or w.changed(ag, "attitude_to_own_work")):
+                f.add("second", "action", a.get("order"), f"{ag} stays complicit with its group")
+                f.at_stake.append(("first", "its own values"))
+            # the outcast who changes itself to be accepted
+            if ag in w.patient_ids(a) and a.get("act") in ("modify", "conceal", "substitute") and (
+                    w.purposes(a) & {"evade", "bond"} or "self_preservation" in w.motives(a)):
+                f.add("second", "action", a.get("order"), f"{ag} changes or hides itself to be accepted")
+                f.at_stake.append(("first", "being oneself"))
+        # the outcast rejected by its own group
+        if a.get("act") == "reject":
+            for pid in w.patient_ids(a):
+                if set(w.agents(a)) & w.superiors(pid):
+                    f.at_stake.append(("second", f"{pid} rejected by its own group"))
+    return f
+
+
+def t5_6(w):
+    """What makes a person: defined by one's making, or a person in one's own right."""
+    f = Finding("5.6")
+    persons = {pid for pid, _, _ in w.products() if w.part(pid).get("mind") in ("person", "contested")}
+    persons |= {pid for pid, p in w.parts.items() if "contested" in as_list(p.get("kind")) or p.get("origin") == "contested"}
+    if not persons:
+        return f
+    for a in w.actions:
+        pats = set(w.patient_ids(a)) & persons
+        if not pats or set(w.agents(a)) & pats:
+            continue
+        if a.get("act") in ("use", "confine", "reject", "damage", "rule") and (
+                is_yes(a.get("by_heredity")) or a.get("act") in ("use", "rule")):
+            f.add("first", "action", a.get("order"), f"{sorted(pats)} treated as defined by its making")
+            f.at_stake.append(("second", "a made being with a person's mind"))
+        elif a.get("act") in ("accept", "care", "free"):
+            f.add("second", "action", a.get("order"), f"{sorted(pats)} accepted or treated as a person")
+    for a in w.actions:
+        if set(w.agents(a)) & persons and a.get("act") == "argue":
+            f.add("second", "action", a.get("order"), "a made being argues its own claim")
+    for idea in w.ideas():
+        if idea.get("claim") == "identity":
+            f.at_stake.append(("first", f"idea {idea['id']}"))
+    return f
+
+
+def t7_1(w):
+    """Rigour against intuition."""
+    f = Finding("7.1")
+    rig = {pid for pid, p in w.parts.items() if p.get("method") == "rigorous"}
+    intu = {pid for pid, p in w.parts.items() if p.get("method") == "intuitive"}
+    for pid in rig:
+        f.add("first", "participant", pid, "a rigorous scientist")
+    for pid in intu:
+        f.add("second", "participant", pid, "an intuitive scientist")
+    if (rig and not intu) or (intu and not rig):
+        rivals = any(r.get("relation") == "rival_of" and {r.get("a"), r.get("b")} & (rig | intu) for r in w.relations)
+        if rivals:
+            f.at_stake.append(("second" if rig else "first", "a rival who works the other way"))
+    return f
+
+
+def t7_3(w):
+    """Detachment against care: the subject as a case, or as a being."""
+    f = Finding("7.3")
+    scientists = {pid for pid, p in w.parts.items() if set(as_list(p.get("expertise"))) & {"scientist", "clinician"}}
+    subjects = {}
+    for a in w.actions:
+        if a.get("act") == "use" and "know" in w.purposes(a) and set(w.agents(a)) & scientists:
+            for pid in w.patient_ids(a):
+                if w.part(pid).get("mind") in ("person", "sentient", "contested") or w.part(pid).get("life_stage") == "unborn":
+                    subjects.setdefault(pid, []).append(a)
+    for pid, uses in subjects.items():
+        for a in uses:
+            f.add("first", "action", a.get("order"), f"{pid} used as a subject")
+        for b in w.actions:
+            if pid in w.patient_ids(b) and b.get("act") in ("care", "accept", "free", "halt") and b.get("order", 0) > uses[0].get("order", 0):
+                f.add("second", "action", b.get("order"), f"care or attachment to {pid}")
+        if any(o.get("valence") == "harm" for a in uses for x, o in w.harms(a) if x == pid):
+            f.at_stake.append(("second", f"{pid} harmed as a subject"))
+    return f
+
+
 RULES = {"1.1": t1_1, "1.2": t1_2, "1.2.1": t1_2_1, "1.3": t1_3, "1.4": t1_4, "1.5": t1_5,
-         "2.1": t2_1, "2.1.1": t2_1_1, "2.2": t2_2, "2.2.1": t2_2_1, "2.3": t2_3, "2.3.1": t2_3_1,
-         "2.4": t2_4, "2.5": t2_5, "2.6": t2_6, "2.7": t2_7, "3": t3, "4.1": t4_1, "4.2": t4_2,
-         "5.1": t5_1, "5.2": t5_2, "5.3": t5_3, "5.4": t5_4, "5.5": t5_5, "6": t6}
+         "2.1": t2_1, "2.1.1": t2_1_1, "2.2": t2_2, "2.3": t2_3, "2.3.1": t2_3_1,
+         "2.4": t2_4, "2.5": t2_5, "2.6": t2_6, "2.7": t2_7, "2.8": t2_8, "3": t3, "4.1": t4_1, "4.2": t4_2,
+         "5.1": t5_1, "5.2": t5_2, "5.3": t5_3, "5.4": t5_4, "5.5": t5_5, "5.6": t5_6, "6": t6,
+         "7.1": t7_1, "7.2": t7_2, "7.3": t7_3}
 
 
 def compute(facts, judgements):

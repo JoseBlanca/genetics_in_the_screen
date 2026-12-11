@@ -1,0 +1,88 @@
+{
+  "imdb_id": "tt0708806",
+  "title": "Star Trek: The Next Generation, \"The Masterpiece Society\" (1992)",
+  "analyst": "T1",
+  "tensions": [
+    {
+      "tension": "1.3",
+      "name": "the designed order against the given order",
+      "centrality": "central",
+      "poles": [
+        {"pole": "first", "as_staged": "a 'perfect society' designed by genetic engineering and selective breeding, in balance with its biosphere", "bearers": ["Aaron Conor", "Martin Benbeck", "The Founders"], "evidence": ["the colony was founded 200 years prior by humans from Earth who sought to create a \"perfect society\" through genetic engineering and selective breeding", "To preserve the balance and purity of the genetically engineered society"]},
+        {"pole": "second", "as_staged": "the unplanned life: uncertainty, self-discovery, innovation", "bearers": ["Jean-Luc Picard", "Hannah Bates", "Geordi La Forge"], "evidence": ["Picard explicitly states that breeding out uncertainty and self-discovery removes the qualities that make life worth living", "she has realized the colony has stagnated technologically and culturally"]}
+      ],
+      "at_stake": "the designed society has stagnated; its members leave and it breaks",
+      "mode": "opposition",
+      "answer": "pole",
+      "answer_pole": "second",
+      "answer_evidence": ["The episode presents genetic engineering for social perfection as a \"dubious scientific endeavor\"", "the \"perfect\" society is broken by the desire for freedom"]
+    },
+    {
+      "tension": "1.4",
+      "name": "perfection against acceptance",
+      "centrality": "central",
+      "poles": [
+        {"pole": "first", "as_staged": "the founders bred out disabilities such as blindness", "bearers": ["The Founders", "Aaron Conor"], "evidence": ["They wished for no one to suffer a life of disabilities", "This included eliminating physical disabilities, such as blindness, which is why La Forge would not have been allowed to exist in their society"]},
+        {"pole": "second", "as_staged": "the blind engineer, who would not have been born there, saves the colony", "bearers": ["Geordi La Forge"], "evidence": ["La Forge notes the irony that his blindness, a trait eliminated in the colony, provides the solution", "La Forge questions their right to terminate potential lives like his"]}
+      ],
+      "at_stake": "a life the colony would not have chosen proves its worth",
+      "mode": "opposition",
+      "answer": "pole",
+      "answer_pole": "second",
+      "answer_evidence": ["The episode suggests that imperfection is necessary for growth and humanity"]
+    },
+    {
+      "tension": "2.3",
+      "name": "the obligations of a relation against freedom",
+      "centrality": "central",
+      "poles": [
+        {"pole": "first", "as_staged": "the colonists owe their community its balance; leaving destroys it", "bearers": ["Aaron Conor", "Martin Benbeck"], "evidence": ["Conor argues that allowing them to leave will destroy the colony's balance and asks Picard to refuse them passage", "He attempts to dissuade colonists from leaving by asking them to wait six months"]},
+        {"pole": "second", "as_staged": "the individual's right to leave", "bearers": ["Hannah Bates", "the 22 colonists", "Jean-Luc Picard"], "evidence": ["Picard refuses, stating that denying their request would violate their fundamental human right to free will"]}
+      ],
+      "at_stake": "the colony's survival as a society against the will of 23 members",
+      "mode": "opposition",
+      "answer": "pole",
+      "answer_pole": "second",
+      "answer_evidence": ["Conor reluctantly agrees, allowing Bates and 22 other colonists to leave with the Enterprise"]
+    },
+    {
+      "tension": "new",
+      "name": "non-interference against rescue (preserving another culture against saving its people)",
+      "centrality": "secondary",
+      "poles": [
+        {"pole": "first", "as_staged": "leave a culture untouched (the Prime Directive)", "bearers": ["Martin Benbeck", "Jean-Luc Picard (in retrospect)"], "evidence": ["strongly opposes the Enterprise's presence, fearing cultural contamination and imbalance", "their intervention, while necessary to save lives, may have been more destructive to the colony's culture than the stellar fragment ever could have been, highlighting the necessity of the Prime Directive"]},
+        {"pole": "second", "as_staged": "intervene to save lives", "bearers": ["Jean-Luc Picard", "Geordi La Forge"], "evidence": ["Captain Jean-Luc Picard attempts to arrange an evacuation"]}
+      ],
+      "at_stake": "the rescue saves the colonists and destroys the colony's way of life",
+      "mode": "dilemma",
+      "answer": "open",
+      "answer_pole": "not_applicable",
+      "answer_evidence": ["Picard reflects to Riker that their intervention, while necessary to save lives, may have been more destructive"]
+    },
+    {
+      "tension": "4.2",
+      "name": "humans against nature",
+      "centrality": "secondary",
+      "poles": [
+        {"pole": "first", "as_staged": "a natural threat: a stellar core fragment on collision course", "bearers": ["the stellar fragment"], "evidence": ["the fragment is on a collision course with Moab IV"]},
+        {"pole": "second", "as_staged": "the joint engineering effort to deflect it", "bearers": ["Geordi La Forge", "Hannah Bates"], "evidence": ["The Enterprise successfully deflects the fragment"]}
+      ],
+      "at_stake": "the colony's physical survival; the threat is natural",
+      "mode": "opposition",
+      "answer": "overcome",
+      "answer_pole": "not_applicable",
+      "answer_evidence": ["The operation succeeds, and the fragment passes safely"]
+    }
+  ],
+  "considered_absent": [
+    {"tension": "1.5", "why": "Benbeck guards the 'purity' of the colony against contamination, but it is cultural purity of a designed society, read under 1.3, not a boundary between kinds"},
+    {"tension": "3", "why": "the colony is a highly structured community, but its rival is not a freer society chosen by the collective; the sheet says a traditional or designed order belongs to 1.3 and individuals leaving to 2.3"},
+    {"tension": "2.5", "why": "Bates falsifies data to force evacuation; it is a lie for her own freedom, not a protective one"},
+    {"tension": "5.5", "why": "the colonists are bred for their places, but the dossier does not show anyone contesting a role assigned at birth"}
+  ],
+  "confidence": "high",
+  "doubts": [
+    {"where": "2.3 against 2.3.1", "why": "Conor's argument is the good of the group against the individual (2.3.1), but nobody is sacrificed; it is about the claim of a community on its members, so I chose 2.3"},
+    {"where": "4.2", "why": "the stellar fragment is not genetic, but it frames the whole genetic story and is how La Forge's blindness matters; it may be outside the 'genetic thread' rule"}
+  ]
+}

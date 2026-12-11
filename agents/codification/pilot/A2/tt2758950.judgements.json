@@ -1,0 +1,306 @@
+{
+ "imdb_id": "tt2758950",
+ "analyst": "A2",
+ "central_conflict": "Public-health scientists sent to contain an outbreak at an Arctic station discover that the company running it engineered the viruses and staged the outbreak to turn one of them into an immortal, and must fight a secretive corporation of immortals who want to use the virus to control the world.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "Proscribed engineering of lethal and transforming viruses to control the world.",
+   "evidence": [
+    "action 1 defies ban, purpose control",
+    "actions 4, 5, 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "A virus made to activate his daughter's genes without her knowledge.",
+   "evidence": [
+    "action 2",
+    "action 8 consent unaware"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "The CDC team deceived into working for Ilaria; most are later butchered.",
+   "evidence": [
+    "action 3 consent deceived",
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "The virus turns people into violent vectors.",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "The fatal virus kills the infected.",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "The protagonist's quarantine to contain the outbreak, resisted by mutiny.",
+   "evidence": [
+    "action 6 purpose contain"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "contested",
+   "cues": "A cure that helps some infected but was made by deception for Ilaria's ends.",
+   "evidence": [
+    "action 7 instigator IL"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "cues": "Julia made an unwitting test subject to give her immortality.",
+   "evidence": [
+    "action 8 consent unaware",
+    "It is revealed that the outbreak was a cover story to recruit Dr. Julia Walker as an unwitting test subject."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "unmarked",
+   "cues": "Hatake tells Julia he is her father.",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "condemned",
+   "cues": "Sutton's mercenaries butcher the staff.",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "cues": "Julia abducted.",
+   "evidence": [
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "condemned",
+   "cues": "A massive global outbreak.",
+   "evidence": [
+    "action 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "judgement": "condemned",
+   "cues": "Julia joins the board of the immortals who seek world control.",
+   "evidence": [
+    "action 13"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "judgement": "contested",
+   "cues": "Alan hunts and kills immortals to rescue Julia; the CDC discredits him.",
+   "evidence": [
+    "action 14",
+    "action 15"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 15,
+   "judgement": "unmarked",
+   "cues": "The CDC discredits Alan.",
+   "evidence": [
+    "action 15"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AF",
+   "judgement": "endorsed",
+   "cues": "Protagonist who fights the company.",
+   "evidence": [
+    "actions 6, 14"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JW",
+   "judgement": "endorsed",
+   "cues": "Protagonist, an unwitting victim of Ilaria (starting value; see judgement_changes).",
+   "evidence": [
+    "actions 8, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HH",
+   "judgement": "contested",
+   "cues": "Father figure who cures Julia, and the maker of the virus used on her without her knowledge.",
+   "evidence": [
+    "actions 2, 8, 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "IL",
+   "judgement": "condemned",
+   "cues": "Secret corporation of immortals: proscribed research, deception, massacre.",
+   "evidence": [
+    "actions 1, 3, 10, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CS",
+   "judgement": "condemned",
+   "cues": "Butchers the staff and abducts Julia.",
+   "evidence": [
+    "actions 10, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PF",
+   "judgement": "condemned",
+   "cues": "Betrays his brother by working for Ilaria in secret.",
+   "evidence": [
+    "relation PF works_under IL, secret_to_one"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "IP",
+   "action": 5,
+   "fate_earned": "no",
+   "cues": "Infected by a virus made by others."
+  },
+  {
+   "participant": "ST",
+   "action": 10,
+   "fate_earned": "no",
+   "cues": "Butchered to protect the company's secret."
+  },
+  {
+   "participant": "CD",
+   "action": 10,
+   "fate_earned": "no",
+   "cues": "Deceived and butchered."
+  },
+  {
+   "participant": "JW",
+   "action": 11,
+   "fate_earned": "no",
+   "cues": "Abducted after being made a test subject."
+  },
+  {
+   "participant": "AF",
+   "action": 15,
+   "fate_earned": "yes",
+   "cues": "Discredited for his killing of immortals (action 14)."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HH",
+   "ethics": "indifferent",
+   "cues": "Uses his daughter as an unwitting test subject (action 8).",
+   "changes": []
+  },
+  {
+   "participant": "AF",
+   "ethics": "scrupulous",
+   "cues": "Quarantines and seeks a cure (actions 6, 7); later kills immortals for Julia.",
+   "changes": [
+    {
+     "value": "conflicted",
+     "after": 13,
+     "because_of": [
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "participant": "PF",
+   "ethics": "unmarked",
+   "cues": "Season 2 only; not shown.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "JW",
+   "value": "contested",
+   "after": 13,
+   "because_of": [
+    11,
+    13
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 1 create viruses, +1, condemned → −1; 2 create Vector, +1, condemned → −1; 4 modify by the virus (a product acting), 0; 7 create cure, +1, contested → 0; 8 modify Julia, +1, condemned → −1; 11 abduction by_heredity, +1, condemned → −1; 13 accept by_heredity into the immortals' board, +1, condemned → −1; 14 killing immortals by_heredity, −1, contested → 0. Sum −5: negative. No ideas. Overall: negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "coding basis",
+   "chosen": "judged as a thin coding",
+   "alternative": "—",
+   "why": "Season 2 has no resolution; fate_earned for most participants cannot be inferred."
+  },
+  {
+   "where": "scientist_ethics change format",
+   "chosen": "changes as objects with value, after, because_of",
+   "alternative": "—",
+   "why": "§3.4 gives the format for changes; format.md shows an empty list only."
+  }
+ ]
+}

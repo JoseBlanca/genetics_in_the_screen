@@ -1,0 +1,218 @@
+{
+ "imdb_id": "tt0751116",
+ "analyst": "B1",
+ "central_conflict": "Two agents trace the murders of two fathers to cloned girls made from a secret supersoldier programme, whose escaped clone-maker hoped to raise them free of their inherited madness but is killed by them.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "A secret government supersoldier programme that produced homicidal, suicidal clones.",
+   "evidence": [
+    "action 1 purpose weapon, outcomes mind:harm, life:harm",
+    "Presented as a sinister, unethical government project that produced dangerous, unstable individuals"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "Institutionalisation of the dangerous Eves after cancellation.",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "Kendrick's cloning, done with patients' ova behind their backs, produces killers despite her aim.",
+   "evidence": [
+    "action 3 consent deceived, expression as_predicted, success failed",
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "Two eight-year-olds murder their fathers.",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "Exposition.",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "contested",
+   "cues": "A kidnapping (criminal), but meant to raise and medicate the girls; the sources conflict on her benevolence.",
+   "evidence": [
+    "action 6 purpose reform, heal",
+    "The episode itself leaves her motivation ambiguous"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "The girls poison the woman who made them.",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "The protagonists stop the poisoners and confine them.",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MU",
+   "judgement": "endorsed",
+   "cues": "Protagonist; saves Scully and captures the girls.",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SC",
+   "judgement": "endorsed",
+   "cues": "Protagonist.",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SK",
+   "judgement": "contested",
+   "cues": "Clone-maker and kidnapper who meant to cure; killed by her clones.",
+   "evidence": [
+    "actions 3, 6, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TS",
+   "judgement": "condemned",
+   "cues": "Kills her father and her maker; tries to poison the agents.",
+   "evidence": [
+    "actions 4, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "judgement": "condemned",
+   "cues": "As Teena.",
+   "evidence": [
+    "actions 4, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LE",
+   "judgement": "condemned",
+   "cues": "Sinister secret programme.",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "cues": "The girls kill before any upbringing can act, Kendrick's plan to raise them well fails, and the cycle continues (Eve 8).",
+   "evidence": [
+    "ID borne_out yes",
+    "actions 3, 4, 7, 8"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JS",
+   "action": 4,
+   "fate_earned": "no",
+   "cues": "Murdered by the child he raised, who did not know her origin."
+  },
+  {
+   "participant": "DR",
+   "action": 4,
+   "fate_earned": "no",
+   "cues": "As Joel Simmons."
+  },
+  {
+   "participant": "SK",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "Killed by the clones she made."
+  },
+  {
+   "participant": "TS",
+   "action": 8,
+   "fate_earned": "yes",
+   "cues": "Confined after her murders."
+  },
+  {
+   "participant": "CR",
+   "action": 8,
+   "fate_earned": "yes",
+   "cues": "As Teena."
+  },
+  {
+   "participant": "E6",
+   "action": 2,
+   "fate_earned": "no",
+   "cues": "Confined for what she was made to be."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "SK",
+   "ethics": "unmarked",
+   "cues": "Deceives IVF patients but aims to cure the Eves' violence; the dossier gives no struggle or indifference.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 1 create (+1, condemned) −1; 3 create (+1, condemned) −1; 6 confine by_heredity (+1? it reproduces the programme's aim of raising them: contested) 0; 8 confine by_heredity, containing the products (−1, endorsed) −1; 2 (unmarked) 0; 5 reveal (unmarked) 0. Sum −3 → negative. ID (mind, asserts) endorsed → hereditarian. Overall negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "heredity_stance",
+   "chosen": "hereditarian",
+   "alternative": "unmarked",
+   "why": "The idea is about engineered genes producing madness, not about natural human heredity; the rule counts it as hereditarian prejudice all the same."
+  }
+ ]
+}

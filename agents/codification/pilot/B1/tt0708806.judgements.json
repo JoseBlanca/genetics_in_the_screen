@@ -1,0 +1,203 @@
+{
+ "imdb_id": "tt0708806",
+ "analyst": "B1",
+ "central_conflict": "A colony bred for perfection must accept outsiders' help to survive a disaster, and the contact makes its people want to leave, so that saving their lives destroys the closed society they were made for.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The founders' breeding programme is called dubious; its result is stagnation, and the 'perfect' people leave.",
+   "evidence": [
+    "action 1 expression partly",
+    "action 7",
+    "Picard calls their endeavor \"dubious\" and states their time has passed"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "La Forge, whose blindness saves the colony, would not have been allowed to exist; he questions their right to end such lives.",
+   "evidence": [
+    "action 2",
+    "action 4",
+    "La Forge questions their right to terminate potential lives like his"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "Conor refuses rescue for dogma; the colony would have died without outside help.",
+   "evidence": [
+    "actions 3, 4",
+    "He is portrayed as a leader who loves his people but is blinded by dogma."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The rescue, made possible by La Forge's 'imperfection'.",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "The plea to keep people from leaving is refused as against free will.",
+   "evidence": [
+    "actions 5, 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "The protagonist's argument, which the episode follows.",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The protagonist upholds the colonists' free will, though the episode notes the cost to the colony.",
+   "evidence": [
+    "action 7",
+    "Picard refuses, stating that denying their request would violate their fundamental human right to free will"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "cues": "Conor stays to rebuild, lamenting but unrepentant.",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PI",
+   "judgement": "endorsed",
+   "cues": "The protagonist whose view the episode backs, with a closing doubt about the Prime Directive.",
+   "evidence": [
+    "actions 6, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AC",
+   "judgement": "contested",
+   "cues": "Loves his people, blinded by dogma; loses the colony.",
+   "evidence": [
+    "actions 3, 5, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "FD",
+   "judgement": "condemned",
+   "cues": "Their endeavour is called dubious; their time has passed.",
+   "evidence": [
+    "actions 1, 2"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "HB",
+   "judgement": "endorsed",
+   "cues": "Saves the colony, then chooses freedom.",
+   "evidence": [
+    "actions 4, 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "LF",
+   "judgement": "endorsed",
+   "cues": "His blindness supplies the solution.",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "CP",
+   "judgement": "unmarked",
+   "cues": "The bred people as such.",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "Borne out no: the perfect society stagnates and is saved by a blind man's technology.",
+   "evidence": [
+    "ID borne_out no",
+    "actions 4, 7"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "DP",
+   "action": 7,
+   "fate_earned": "yes",
+   "cues": "They leave by their own choice."
+  },
+  {
+   "participant": "AC",
+   "action": 8,
+   "fate_earned": "yes",
+   "cues": "His colony breaks apart after his dogmatic resistance; a natural consequence."
+  },
+  {
+   "participant": "CP",
+   "action": 7,
+   "fate_earned": "unmarked",
+   "cues": "The colony loses members; no clear link."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HB",
+   "ethics": "unmarked",
+   "cues": "Her work is physics, not genetics.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 1 create (+1, condemned) −1; 2 prevent of the disabled, part of the programme (+1, condemned) −1; 3 refusal of evacuation by_heredity, preserving the genetic society (+1, condemned) −1. Sum −3 → negative. ID (group, asserts) condemned → anti_determinist. Overall follows science: negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 2 direction",
+   "chosen": "+1 (the prevent advances the eugenic programme)",
+   "alternative": "−1 (§4 lists prevent of a product as −1)",
+   "why": "§4 gives −1 to 'prevent of a product'; here the prevent is the eugenic selection itself, which advances genetic intervention. The direction table needs a clause for eugenic prevention."
+  },
+  {
+   "where": "action 3 direction",
+   "chosen": "+1",
+   "alternative": "0",
+   "why": "Declining an outside rescue to keep a genetic society intact is not listed among the directions."
+  }
+ ]
+}

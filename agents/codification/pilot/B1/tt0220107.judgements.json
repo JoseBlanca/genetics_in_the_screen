@@ -1,0 +1,182 @@
+{
+ "imdb_id": "tt0220107",
+ "analyst": "B1",
+ "central_conflict": "A healthy young woman who wants to marry and have children fights a state that orders her sterilized for belonging to a family it deems unfit, and is saved only when she turns out not to be of their blood.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The sterilization order is the threat to the protagonist; the state is the antagonist; consent is coerced through welfare.",
+   "evidence": [
+    "actions 1, 2",
+    "This goal is threatened when her parents are forced to undergo permanent birth control surgery"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "Coerced sterilization under threat of losing welfare.",
+   "evidence": [
+    "action 2 consent coerced"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "The healthy heroine is ordered sterilized for her family's 'corrupt bloodline'.",
+   "evidence": [
+    "action 3",
+    "Despite her own health, Alice is told she must also undergo surgery"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The protagonist's flight from the order; the story follows her.",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "The procedure on the protagonist, against her will, which the allies race to stop.",
+   "evidence": [
+    "action 5 consent overridden, success stopped"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "The fiancé's case for her; the allies are the sympathetic side.",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The doctor's testimony against the order; he finally saves her.",
+   "evidence": [
+    "actions 7, 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "The priest's plea is on the protagonist's side and leads to the reveal.",
+   "evidence": [
+    "actions 8, 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "unmarked",
+   "cues": "A drunken, accidental disclosure that happens to save Alice.",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "The rescue ends the story happily for the protagonist.",
+   "evidence": [
+    "action 10",
+    "Dr. Brooks is ultimately able to stop the procedure in time"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AM",
+   "judgement": "endorsed",
+   "cues": "The protagonist, healthy, wronged, saved.",
+   "evidence": [
+    "actions 3, 4, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ST",
+   "judgement": "condemned",
+   "cues": "The antagonist imposing sterilization by coercion.",
+   "evidence": [
+    "actions 1, 3",
+    "Antagonistic forces enforcing eugenic policies; the film is critical of these policies"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DB",
+   "judgement": "endorsed",
+   "cues": "Her defender and rescuer.",
+   "evidence": [
+    "actions 7, 10"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "contested",
+   "cues": "The work condemns the policy that follows from the idea (actions 1, 3, 5 condemned), but its plot bears the hereditary claim out: the bloodline is alcoholic, disabled or criminal, and the only healthy child is not of their blood, so heredity rescues her.",
+   "evidence": [
+    "ID borne_out yes",
+    "action 9",
+    "The resolution hinges on the revelation that Alice is a foundling and not of their blood, thus exempting her from the eugenic classification"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "AM",
+   "action": 10,
+   "fate_earned": "no",
+   "cues": "Saved because she happens to be a foundling: luck, not her own acts."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "DB",
+   "ethics": "scrupulous",
+   "cues": "Testifies for Alice and stops the procedure.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "working": "Tier 1 (genetic actions): 1 rule imposing a genetic order (+1, condemned) −1; 2 prevent (+1, condemned) −1; 3 rule (+1, condemned) −1; 5 prevent (+1, condemned) −1; 10 care stopping the sterilization, by_heredity, resisting (−1, endorsed) −1; 9 reveal exposing (−1, unmarked) 0. Sum −5, one sign → negative. ID contested → heredity_stance unmarked. Overall follows science: negative."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "ID",
+   "chosen": "contested",
+   "alternative": "condemned",
+   "why": "The framing section says the film criticises eugenics, but the plot never refutes the hereditary claim; its happy ending depends on it. This divergence is lost in a single judgement."
+  },
+  {
+   "where": "derived overall",
+   "chosen": "negative",
+   "alternative": "positive (anti-eugenic film)",
+   "why": "The rule counts an anti-eugenic film as negative toward genetics because the genetic acts are condemned. Whether 'negative' is what the rubric means for an attack on eugenics is a question for the curator."
+  }
+ ]
+}

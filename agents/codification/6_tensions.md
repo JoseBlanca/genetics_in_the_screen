@@ -1,4 +1,4 @@
-# Coding genetics stories, 6: elemental tensions (draft 8, 2026-12-10)
+# Coding genetics stories, 6: elemental tensions (draft 9, 2026-12-11; revised after the pilot)
 
 ## What an elemental tension is (curator, 2026-12-10)
 
@@ -47,12 +47,20 @@ good is visibly at stake**: harmed, argued for, or defied. The greedy villain co
 are harmed); ambition that harms no one, or science that is plainly good, does not stage 2.1 or
 1.1: the coding must be able to say that a tension is absent.
 
+**Visibly at stake** (pilot, 2026-12-11) means in the story: the other pole's good is carried, argued
+or harmed in a character or a group the story names and shows. The viewer can stand for the unstaged
+pole of an implicit tension, but not for the harm: a villain stages 2.1 only if someone the story
+shows is harmed. A critic's reading of the work, or a fact about its production (a scene changed to
+keep sympathy), never carries a pole.
+
 The mode is not coded: it is computed, because the three say different things (a dilemma makes the
 viewer feel the pull, an opposition argues it, an implicit tension takes the answer for granted).
 **dilemma:** one agent with acts or motives on both poles, a change of motive, a `doubting` or
 `regretful` attitude, a `conflicted` ethics, or a `defies: refusal` of its own; **opposition:** the
-poles carried by two agents, each with acts or `argue` for its pole; **implicit:** one pole carried
-by an agent, the other only harmed.
+poles carried by two agents, each with acts or `argue` for its pole; a harmed character who resists,
+flees, fights back or argues carries its pole, so a villain and a victim who resists stage an
+opposition (pilot, 2026-12-11: the analysts read most tensions this way); **implicit:** one pole
+carried by an agent, the other only harmed, with no character acting or speaking for it.
 
 ## The work's answer
 
@@ -67,24 +75,32 @@ toward genetics, `3_judgements.md` §4), and the answer is derived:
 | **open** | the work presents both and does not settle it (`contested`) |
 | **tragic** | the bearers of both poles are destroyed (Hegel's tragedy: both goods affirmed, the one-sided bearers ruined), read from the fates |
 
-Class 5 is answered by the account of us that the story bears out (`borne_out`), and class 6 by
-the treatment of the other that the work endorses.
+Some classes have their own answers (pilot, 2026-12-11: every class now has one):
+- **class 4** (4.1 and 4.2): by the outcome of the struggle: `overcome` · `survived_at_cost` ·
+  `lost` (for 4.1: the risk taken and the growth achieved; achieved at a cost; refused or failed);
+- **class 5:** by the account of us that the **story world** bears out (`borne_out`): what happens,
+  not where the work's sympathy lies, which the judgements record (in *Code 46* destiny is borne out
+  and freedom is mourned: the answer is destiny). `pole` (the account borne out) · `compromise`
+  (both, in part) · `open`;
+- **class 6:** by the treatment of the other that the work endorses (§6);
+- **classes 1, 2, 3 and 7:** by the table above.
 
-## The six classes
+## The seven classes
 
 | Class | What it is about | Tensions |
 |---|---|---|
 | **1. The sacred order against human power** | the limits of an order not of human making (God's, nature's, tradition's) against human design | knowledge and power; mortality (ending one's own suffering); designed against given order; perfection against acceptance; purity against mixture |
-| **2. Conflicts between moral values** | what we should do: values that cannot be reconciled as a general rule | one's own life against duty to others (using another for one's own ends); authority against rebellion (lay persistence against expert caution); the obligations of a relation against freedom (the one against the many); maker and made; the right to know against protection; merit against endowment; punishment against forgiveness |
+| **2. Conflicts between moral values** | what we should do: values that cannot be reconciled as a general rule | one's own life against duty to others (using another for one's own ends); authority against rebellion; the obligations of a relation against freedom or another duty (the one against the many); maker and made; the right to know against protection; merit against endowment; punishment against forgiveness; integrity against belonging |
 | **3. Social order against freedom** | which kind of society is better, at the level of the collective | the structured community against the unstructured one |
 | **4. Strife** | the struggle to overcome, against ourselves or against nature | growth (security against risk); humans against nature |
-| **5. Contested accounts of human nature** | what we are, not what we should do | destiny against freedom; nature against nurture; original against copy; belonging; the assigned role against the chosen one |
+| **5. Contested accounts of human nature** | what we are, not what we should do | destiny against freedom; nature against nurture; original against copy; belonging; the assigned role against the chosen one; what makes a person |
 | **6. Us against them** | how we treat the other, since we apply our values differently inside and outside the group | universal care against loyalty to one's own |
+| **7. How science is done** (curator, 2026-12-11) | the goods of inquiry itself: the first tensions about science, not about its uses | rigour against intuition; caution against urgency; detachment against care |
 
 Schwartz's circumplex of values, whose opposite values conflict and are both goods by construction,
 gives two axes that run through classes 1 to 4: **self-enhancement against self-transcendence**
 (2.1) and **openness to change against conservation** (1.3, 3, 4.1, and the tradition pole of
-class 1).
+class 1). Class 7 is the exception: its goods are those of inquiry.
 
 ---
 
@@ -101,16 +117,14 @@ as a general rule.
   wield such power without harm) · curiosity and beneficence (humans can use knowledge to heal,
   improve and free).
 - **The act of creation (curator):** the clear defiance is the act of creating a being itself, not
-  the being: what is born can be monstrous or not, and so can what is made. Whether the creation
-  taints the creature depends on whether the act defines him: the creature defined by its making
-  (lesser, monstrous, owned) · a being in its own right, whatever its origin.
+  the being: what is born can be monstrous or not, and so can what is made. Whether the making
+  defines the creature is a different question, with answers that can differ from this one (a work
+  can condemn the maker and affirm the creature): it is its own tension, 5.6 (pilot, 2026-12-11).
 - **Examples:** *Jurassic Park*, *The Fly*, *Deep Blue Sea*; *Lorenzo's Oil*, *Extraordinary
-  Measures*. The taint: *Species* (accepted); *Blade Runner*, *Never Let Me Go* (refused).
+  Measures*.
 - **In the coding:** humility: `defies` (warning, ban) on the act, `argue` against before it, an
   endorsed `natural_order` idea, the maker's `fate_earned`. Curiosity and beneficence: genetic acts
-  with purpose `know`, `mastery` or `heal`, and their benefits. The taint: the judgement on the
-  `create` read against the judgement on the creature: sympathy for the product is the `create`
-condemned or contested while the product is endorsed or its harms are `fate_earned: no`.
+  with purpose `know`, `mastery` or `heal`, and their benefits.
 - **Answer:** `science_valence` measures much of it; the tension adds the mode and whether both poles
   are given their due.
 
@@ -218,31 +232,30 @@ pole, in others the other, and in most a compromise.
   disputed, and seldom do all characters agree; and a legitimate authority can be wrong in a case
   (the whistleblower: obedience against conscience). The tension between obedience and individual
   freedom is covered in 2.3 and 3.
-- **The paterfamilias** is a case of authority; so is the maker as the creature's god or father.
-- **Examples:** *Rise of the Planet of the Apes*, *The Island of Dr. Moreau* (against the maker);
-  *GATTACA*, *Divergent* (against the order); *The Boys from Brazil* (obedience to an evil
-  authority); *GATTACA*'s Lamar (the rules against his sympathy for Vincent).
+- **The paterfamilias** is a case of authority. **A maker is not** (pilot, 2026-12-11): a
+  creature's obedience to or revolt against its maker is 2.4, and 2.2 is kept for authorities that
+  did not make the being (a state, an employer, a commander, a law).
+- **Examples:** *GATTACA*, *Divergent* (against the order); *The Boys from Brazil* (obedience to an
+  evil authority); *GATTACA*'s Lamar (the rules against his sympathy for Vincent); the
+  whistleblower.
 - **In the coding:** `works_under` (any participant acting on another's orders, products made to
   serve included), `member_of`, `rearing_parent_of`, maker and product; orders
   (`instigator`, motive `orders`); the subordinate's `free`, `damage`, `reject`, `defies` against
   the authority; the judgements on the authority and on the rebel (characters disagreeing shows in
   `argue` with opposite stances).
 - **Off the genetic thread:** `defies` is coded on every intentional act (curator, 2026-12-10).
-
-#### 2.2.1 Lay persistence against expert caution
-- **A case of 2.2 (curator):** the authority is expertise. The poles: trusting those who know, and
-  the slow, safe method · the outsider's persistence, urgency, the refusal to wait (a child is
-  dying now). Foundations: authority against care and liberty.
-- **Examples:** *Lorenzo's Oil* ("Scientists dismiss this as requiring years of clinical trials,
-  but the Odones persist"); *Extraordinary Measures*; parents and patients who go around medicine.
-- **In the coding:** agents with `expertise` lay (or an expert outside the institution) acting on a
-  genetic thread; experts' `argue` against, or their `reject` of the lay agent; the lay acts with
-  `defies` (warning, ban) and their `success`; the `borne_out` of the ideas at stake; the judgements
-  on the lay agents and on the experts.
+- **Formerly 2.2.1**, lay persistence against expert caution: moved to 7.2 and widened to experts
+  (pilot, 2026-12-11: the persisters were mostly scientists).
 
 ### 2.3 The obligations of a relation against freedom
-- **Poles:** the obligations a relation imposes · the individual's freedom. Foundations: loyalty
-  against liberty.
+- **Poles:** the obligations a relation imposes · the individual's freedom, **or another duty** that
+  pulls against the relation (pilot, 2026-12-11: the analysts filed such cases as new tensions
+  because the competing good was a duty, not freedom). Foundations: loyalty against liberty, or
+  loyalty against care.
+- **Cases** (curator, 2026-12-11): **forbidden kinship**, the taboo a kin relation imposes against
+  love (*Code 46*: a lover who is a clone of his mother; *Womb*: the mother who raises her lover's
+  clone); **loyalty to a partner** against an urgent duty to others (*Extraordinary Measures*: the
+  father who sidelines the scientist who started it all, to save his children sooner).
 - **The relations:** parent and child, siblings; social class; the community (a small western town
   will do: the individual facing the group, unlike class 3); loyalty, and whether to keep secrets.
 - **The individual against the community** has its own case, 2.3.1, which includes bodily autonomy
@@ -268,7 +281,10 @@ pole, in others the other, and in most a compromise.
     (bodily autonomy against public health is here: quarantine, compulsory treatment, forced
     sterilisation);
   - **the rescue:** a member of the group is trapped by the antagonist or in peril, and the group
-    must choose between helping him, at a risk to the group, and leaving him, to save the group.
+    must choose between helping him, at a risk to the group, and leaving him, to save the group;
+    and **non-interference against rescue** (curator, 2026-12-11): a rule that protects a group (a
+    culture's integrity, the Prime Directive) against saving the lives of its members ("The
+    Masterpiece Society"). When the agent weighs its own interest against the rescue, it is 2.1.
 - **Examples:** self-sacrifice: *I Am Legend* (Neville dies so the cure reaches the survivors),
   *Contagion* (Hextall tests the vaccine on herself); sacrificing another: *Never Let Me Go* (the
   clones' organs for a whole society), *The Girl with All the Gifts* (a child's body for a cure),
@@ -292,12 +308,17 @@ pole, in others the other, and in most a compromise.
   member behind is found only when the story shows the decision.
 
 ### 2.4 Maker and made
-- **Poles:** the maker owes its creature (care, recognition) · the maker owns it (use, sale,
-  disposal); and on the creature's side, obedience · freedom.
+- **Poles** (one coherent pair, pilot, 2026-12-11): **the creature is owed**: its maker's care and
+  recognition, and its own freedom · **the creature is owned**: its maker's use, sale or disposal,
+  and its obedience. `answer_pole` names the first when the work sides with the creature's claim.
+- **Takes precedence** over 2.2 (a creature's revolt is 2.4) and over 2.1.1 (a maker using its
+  creature is 2.4; it is 2.1.1 as well only when the creature is used for gain outside the
+  relation, sold or harvested for others).
 - **Like father and son, with one difference (curator):** the maker chose and worked to create, in a
   clearly volitional way, so the obligation is self-incurred. A named case of 2.2 and 2.3, kept
   apart because it is the central relation of this corpus.
-- **Examples:** *Frankenstein*, *Blade Runner*, *Splice*, *Lilo & Stitch*.
+- **Examples:** *Frankenstein*, *Blade Runner*, *Splice*, *Lilo & Stitch*, *Rise of the Planet of
+  the Apes*, *The Island of Dr. Moreau* (the revolt against the maker).
 - **In the coding:** the `create` with agency `intentional`; the maker's later acts on its product:
   `care`, `raise`, `accept` (owing) against `use`, `confine`, `reject`, `damage`, `halt` (owning);
   the product's `mind`; the product's obedience (motive `orders`, `works_under` its maker) against
@@ -307,7 +328,11 @@ pole, in others the other, and in most a compromise.
 ### 2.5 The right to know against protection
 - **Poles:** the truth must be told; everyone has the right to know who they are, where they come
   from, what they carry · protecting someone from a truth that can harm (the kind lie, the kept
-  secret, not testing). Foundations: fairness and liberty against care.
+  secret, not testing), the one who would learn or the keeper's legitimate privacy (a promised
+  anonymity: *Starbuck*). Foundations: fairness and liberty against care.
+- **Not a cover-up** (pilot, 2026-12-11): a secret kept to hide the keeper's own wrongdoing (a
+  company hiding its programme, a doctor hiding his experiment) is not this tension but 2.1 or
+  2.1.1; the protecting pole needs a good that the secret serves.
 - **Examples:** *Still Alice*, *Starbuck*, *Switched at Birth*, *Like Father, Like Son*, *The Bad
   Seed* (Christine's origin), *Orphan Black*.
 - **In the coding:** `conceal` with purpose `protect` against `reveal` with purpose `inform`;
@@ -342,11 +367,34 @@ pole, in others the other, and in most a compromise.
 - **Gaps:** forgiving oneself, and guilt in participants other than scientists (no trait outside
   `attitude_to_own_work`), are left to the tension analysis.
 
+### 2.8 Integrity against belonging (curator, 2026-12-11)
+- **Poles:** keeping one's values and oneself, at the price of rejection or exclusion · belonging and
+  being accepted, at the price of conforming or of complicity. Foundations: liberty, fairness or
+  care against loyalty.
+- **Two sides of one tension:** **the outcast** (rejected by society or a peer group: be oneself, or
+  change to be accepted) and **the insider** (in a bad group: stay and become complicit,
+  corrupted, or keep one's integrity and leave or be cast out).
+- **Told apart:** from 5.4 (which group I belong to) and from 6 (how the group treats the other):
+  here the price of belonging is paid in one's own self or values.
+- **Examples:** a mutant who takes the cure to be accepted (*X-Men: The Last Stand*); the company
+  scientist who stays silent to keep her place, or turns whistleblower.
+- **In the coding:** `member_of` that begins or ends, with its `because_of`; a `reject` of the
+  participant by its group; a `modify`, `conceal` or `substitute` on oneself to be accepted; a
+  `reveal` or `defies` against one's own organisation; changes of `scientist_ethics` and of the
+  judgement on the participant (`3_judgements.md` §3.4).
+- **Gaps:** rejection by peers that is not an act (being looked down on) is not coded; left to the
+  tension analysis.
+
 ## 3. Social order against freedom
 
 Which kind of society is better: a conflict at the level of the collective, not of the individual
 facing it (that is 2.3). Independent of 1.3: a designed order and a traditional one can both be
 highly structured.
+
+**Told apart** (pilot, 2026-12-11): a quarantine, a compulsory treatment or a forced sterilisation
+set against one person's body is 2.3.1; a designed society set against a given one is 1.3; class 3
+is staged only when the story weighs a structured society against an unstructured one as such
+(law and security against liberty and self-reliance), usually by showing both.
 
 - **Poles:** security and law (a structured community) · liberty and self-reliance (an unstructured
   one: the western's frontier). Schwartz: conservation and security against openness and
@@ -370,7 +418,8 @@ The struggle with ourselves to grow (Schwartz: openness to change against conser
 
 - **Poles:** security, comfort, immobility · leaving to face a risk, to overcome and to grow.
 - **Examples:** *GATTACA* (Vincent's effort); the self-experimenter.
-- **Answer:** the effort made or refused, and its outcome.
+- **Answer:** `overcome` (the risk taken, the growth achieved) · `survived_at_cost` · `lost` (the
+  effort refused or failed).
 - **In the coding:** the agent as patient of its own act; `foreseen` harm to self; `defies`;
   `success`; the protagonist's fate.
 - **Gaps:** the largest. The hero's journey is mostly told outside the genetic thread (S1), and the
@@ -400,8 +449,9 @@ The struggle with ourselves to grow (Schwartz: openness to change against conser
 ## 5. Contested accounts of human nature
 
 What we are, not what we should do. These are not tensions between two goods but disputed answers
-to "what am I?"; the work's answer is the account the story bears out: the tested idea and its
-`borne_out` (`2_facts.md` §1.2). (Lévi-Strauss's nature against culture is their old name.)
+to "what am I?"; the work's answer is the account the story world bears out: the tested idea and its
+`borne_out` (`2_facts.md` §1.2), not where the work's sympathy lies. (Lévi-Strauss's nature against
+culture is their old name.)
 
 ### 5.1 Destiny against freedom
 - **Accounts:** our endowment is our destiny (what is inherited will out; the sins of the father
@@ -413,7 +463,10 @@ to "what am I?"; the work's answer is the account the story bears out: the teste
 - **In the coding:** a genetic prediction or classification (`discover`, `rule`, `reject` with
   `by_heredity`) and the participant's acts against it (`conceal`, `substitute`, `defies: ban` when
   the classification is a rule; `defies` has no value for a mere prediction); `decided_by: will`;
-  `expression: contrary`; `heritable: yes` → `transmit` → the child's story; `borne_out`.
+  `expression: contrary`; a `transmit` → the child's story; `borne_out`.
+- **Staged only** (pilot, 2026-12-11) when someone tries to make themselves otherwise than their
+  endowment predicts, or a prediction or classification is set against a will. When heredity
+  simply wins and no one tries to be otherwise (the bad seed shows), it is 5.2, not 5.1.
 
 ### 5.2 Nature against nurture
 - **Accounts:** I am my biological endowment · I am what my environment made me (upbringing,
@@ -422,7 +475,8 @@ to "what am I?"; the work's answer is the account the story bears out: the teste
 - **In the coding:** the tested idea in asserting form ("heredity decides X"), `borne_out`; `raise`,
   `substitute` and swaps with `by_heredity: yes`; `expression`; `shares_genome_with` raised apart.
 - **Told apart from 5.1** by `decided_by`: `upbringing` or `circumstances` (5.2, *Trading
-  Places*) against `will` (5.1, *GATTACA*).
+  Places*) against `will` (5.1, *GATTACA*); a made being's nature that resurfaces against its
+  training (animal nature will out) is 5.2 as well as 1.5.
 
 ### 5.3 Original against copy
 - **Accounts:** each of us is unique, and a copy defies our identity · a copy is (or can be) the
@@ -454,6 +508,24 @@ to "what am I?"; the work's answer is the account the story bears out: the teste
 - **Gaps:** a social expectation that is not a law or a warning (a man should not be pregnant) is
   not a value of `defies` (warning · ban · refusal); a value `norm` (a custom or social
   expectation) would record it: for the curator.
+- **A product's refusal of the role it was made for** is 2.4 when the role is its maker's use of
+  it; it is also 5.5 only when the story argues about the role itself (what the being is for, what
+  it may become).
+
+### 5.6 What makes a person (curator, 2026-12-11)
+- **Accounts:** a made being is defined by its making (a product, lesser, owned, whatever it feels)
+  · a being is a person in its own right, by its mind, memories and acts, whatever its origin. With
+  5.3 it forms the identity accounts: 5.3 asks whether a copy is the person copied, 5.6 whether a
+  made being is a person at all.
+- **Taken out of 1.1** (pilot, 2026-12-11): both tension analysts found that the question of the
+  creature's standing gets answers that differ from the maker's (the work condemns the maker and
+  affirms the creature).
+- **Examples:** *Blade Runner* (even the hunter may be made), *Pokémon: The First Movie* ("beings are
+  not judged by their origin"), *Never Let Me Go*, *Species* (refused: the hybrid stays a predator).
+- **In the coding:** products with `mind: person`; `accept` of a product as a person, `reject`,
+  `use` or a `rule` on products by origin (`by_heredity`); `knows_origin`; `kind` or `origin`
+  `contested`; ideas of claim `identity`; `identity_stance` (`3_judgements.md` §4).
+- **Answer:** the account the story world bears out, as for the rest of class 5.
 
 ## 6. Us against them
 
@@ -472,15 +544,57 @@ is not one more conflict between values.
   `by_heredity` against the group elsewhere in the work). As a brother: `care` or `accept` across
   that boundary without a change of membership; included: a `member_of` that begins; attacked:
   `damage`, `confine`, `reject`, or a `rule` with `by_heredity: yes` on the group.
+- **A work that condemns an exclusion or an attack without showing another treatment** answers
+  **as a brother** (it asks that the other be treated as one). A work that befriends some of the
+  others and attacks the rest answers with the treatment it endorses, read from the judgements.
 - **Gaps:** tolerance is mostly the absence of an attack, and absences are not coded.
+
+## 7. How science is done (curator, 2026-12-11)
+
+The first tensions about science itself: two goods of inquiry that pull apart, whoever carries them
+(lay or expert). Found by both tension analysts in the pilot (*Life Story*), and gathered with
+2.2.1, which moves here.
+
+### 7.1 Rigour against intuition
+- **Poles:** patient, methodical work: no claim before the evidence · the intuitive leap: believing
+  before the evidence, reasoning from a hunch, a model or a function.
+- **Examples:** *Life Story* (Franklin against Watson and Crick).
+- **In the coding:** scientists' `method` (`rigorous` · `intuitive`, `2_facts.md` §1.1), two of them
+  on one `discover` race (`rival_of`); `argue` about how to proceed; the `success` of each; the
+  judgements on them.
+
+### 7.2 Caution against urgency (formerly 2.2.1)
+- **Poles:** trusting the slow, safe method and those who know it · persistence, urgency, the refusal
+  to wait (a child is dying now), whether by an outsider or by an expert who breaks the rules.
+  Foundations: authority against care and liberty.
+- **Examples:** *Lorenzo's Oil* ("Scientists dismiss this as requiring years of clinical trials,
+  but the Odones persist"); *Extraordinary Measures* (a father); *Junior*, *Contagion* (scientists
+  who will not wait for approval).
+- **In the coding:** a review board's, an institution's or experts' `argue` against, `reject` or
+  `rule` against an act; acts with `defies` (warning, ban) and purpose `heal` or `know`; their
+  `success`; the `borne_out` of the ideas at stake; the judgements on both sides.
+
+### 7.3 Detachment against care
+- **Poles:** the scientist's detachment, the subject as a case and the protocol first · care and
+  attachment to the subject as a being.
+- **Examples:** *Junior* (the protocol says terminate at three months; the scientist carrying the
+  fetus comes to want the child); *Pokémon: The First Movie* (the clone treated as a mere
+  experiment).
+- **In the coding:** a scientist's `use` of a subject (purpose `know`) and that scientist's or
+  another's `care` or `accept` of it; a change of `attitude_to_own_work` or of `warmth`; a `halt`
+  or a protocol defied for the subject's sake; the judgements.
 
 ---
 
 ## How tensions can be found
 
-The method is in `4_analysis.md` §3: tensions computed from the coding, tensions found directly by
-tension analysts, and both compared with each other and with the coders' `central_conflict`
-sentences (no curator gold set: the curator judges the results). As references, each tension is a pair of pole indicators over the coding (the "In the coding" lines),
+The method is in `4_analysis.md` §3. Since the pilot (curator, 2026-12-11), **the measurement is
+the direct analysis**: two tension analysts read each work independently, and their disagreements
+are adjudicated (the analysts agreed at α 0.85 on presence; the computed rules reached a precision
+of about 0.4). The tensions **computed** from the coding are a check: they tie each tension the
+analysts find to coded facts, and they flag tensions the analysts may have missed. Both are
+compared with the coders' `central_conflict` sentences (no curator gold set: the curator judges
+the results). As references, each tension is a pair of pole indicators over the coding (the "In the coding" lines),
 with its mode (dilemma, opposition, implicit) and its answer derived from pole-tagged judgements.
 
 For tensions to **come out** of the analysis rather than be imposed, two tracks (reviewer, to be
@@ -523,7 +637,9 @@ decided in `4_analysis.md`):
 | desires, aspirations and the hero's choices off the thread | 4.1, 5.1 |
 | tolerance, as the absence of an attack | 6 |
 | judgements on pole-carrying elements outside the minimum set (`not_judged` tells them apart) | all |
-| a social norm defied (`defies: norm`, proposed) | 5.5, 2.2 |
+| a social norm defied (`defies: norm`, proposed) | 5.5, 2.2, 2.8 |
+| how a scientist does science (`method`, new: probably often `not_stated`) | 7.1 |
+| rejection by peers that is not an act | 2.8 |
 | forgiving oneself; guilt outside scientists | 2.7 |
 | a credit, payment or recognition never given (not a change, so not an outcome) | 2.6 |
 | ordinary family relations not coded (`rearing_parent_of` only when at issue) | 2.3 |

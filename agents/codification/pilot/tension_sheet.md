@@ -1,7 +1,8 @@
-# Elemental tensions: the tension analysts' sheet (pilot, 2026-12-10)
+# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after the pilot)
 
-For the tension analysts (T1, T2). It is `6_tensions.md` without the
-coding indicators and without any example taken from the 20 pilot works.
+For the tension analysts. It is `6_tensions.md` (draft 9) without the coding indicators and
+**without any example taken from the validation set** (the 24 works listed in `1_foundations.md`),
+on which it will be tested. The examples now include the 20 pilot works.
 
 ## What you are looking for
 
@@ -9,13 +10,20 @@ Stories are composed of **elemental tensions**, as compounds are of elements. An
 is a tension between two goods that reflects a fundamental, inescapable human tension: anyone would
 like to have it both ways, so there is no solution, only compromise. (Do I go to the cinema alone,
 as I fancy, or visit my mother, who will be happier?) Most are conflicts between two moral
-foundations (care, fairness, loyalty, authority, sanctity, liberty). Classes 4 and 5 are
-different: a struggle against a force, and contested accounts of what we are.
+foundations (care, fairness, loyalty, authority, sanctity, liberty). Classes 4, 5 and 7 are
+different: a struggle against a force, contested accounts of what we are, and the goods of inquiry.
 
 **A tension is present** only when one pole is carried in the story **and the other pole's good is
 visibly at stake**: harmed, argued for, or defied. A greedy villain who harms people stages 2.1;
 ambition that harms no one does not. Science that is plainly good, with nothing at stake against
-it, does not stage 1.1. Saying that a work stages few tensions, or none, is a valid result.
+it, does not stage 1.1 (*Extraordinary Measures*). Saying that a work stages few tensions, or none,
+is a valid result.
+
+**Visibly at stake** means in the story: the other pole's good is carried, argued or harmed in a
+character or a group the story names and shows. The viewer can stand for the unstaged pole of an
+implicit tension, but not for the harm: a villain stages 2.1 only if someone the story shows is
+harmed. A critic's reading of the work, or a fact about its production (a scene changed to keep
+the audience's sympathy), never carries a pole.
 
 Read only what concerns the story's genetic thread and what grows from it; a subplot unrelated to
 genetics is not read.
@@ -25,8 +33,8 @@ genetics is not read.
 | Mode | What the story shows | Example |
 |---|---|---|
 | **dilemma** | one character torn between the two poles | a guard between his duty to the rules and his sympathy for the man he should report |
-| **opposition** | each pole carried by a different character, and the story gives both their due | the entrepreneur's dream against the scientist's warning |
-| **implicit** | one pole carried by a character; the other is the viewer's, who recognises the problem at once. The story has already chosen | the corporate villain who sacrifices the public for profit |
+| **opposition** | each pole carried by a different character, and the story gives both their due. A harmed character who resists, flees, fights back or argues carries its pole: a villain and a victim who resists are an opposition | the entrepreneur's dream against the scientist's warning |
+| **implicit** | one pole carried by a character; the other only harmed, with no character acting or speaking for it: it is the viewer's, who recognises the problem at once. The story has already chosen | the corporate villain who sacrifices an unseen public for profit |
 
 ## The work's answer
 
@@ -37,8 +45,14 @@ genetics is not read.
 | **open** | the work presents both and does not settle it |
 | **tragic** | the bearers of both poles are destroyed; both goods affirmed, the one-sided bearers ruined |
 
-Class 4 is answered by the outcome of the struggle, class 5 by the account of us the story bears
-out, class 6 by the treatment of the other that the work endorses (not the treatments it shows).
+Every class has an answer:
+- **classes 1, 2, 3 and 7:** the table above;
+- **class 4** (4.1 and 4.2): the outcome of the struggle: **overcome** · **survived_at_cost** ·
+  **lost** (for 4.1: the risk taken and the growth achieved; achieved at a cost; refused or failed);
+- **class 5:** the account of us that the **story world** bears out (what happens, not where the
+  work's sympathy lies): **pole** (the account borne out) · **compromise** (both, in part) · **open**;
+- **class 6:** the treatment of the other that the work endorses (not the treatments it shows):
+  **brother** · **included** · **tolerated** · **attacked**.
 
 ---
 
@@ -49,22 +63,24 @@ Nature and tradition are akin: both are given, both sacred.
 
 - **1.1 Knowledge and power.** Humility before the order; only God or nature can wield such power
   without harm · curiosity and beneficence: humans can use knowledge to heal, improve and free.
-  The clear defiance is the act of creating a being itself; whether it taints the creature depends
-  on whether the act defines him (defined by its making: lesser, monstrous, owned · a being in its
-  own right, whatever its origin). *Jurassic Park*, *The Fly*, *Lorenzo's Oil*, *Never Let Me Go*.
+  The clear defiance is the act of creating a being itself. (Whether the making defines the
+  creature is another question: 5.6.) *Jurassic Park*, *Deep Blue Sea*, *Alraune*.
 - **1.2 Mortality.** Accepting our finitude and letting the dead go · going on living, and bringing
-  back those we love. *Replicas*, *The 6th Day*. Choosing one's own death stages the tension of its
-  motive: to end suffering, 1.2.1; as a sacrifice for others, 2.3.1; out of guilt, 2.7.
+  back those we love. *Godsend*, *Womb*, *The 6th Day*; *Blade Runner* (the demand for more life).
+  Choosing one's own death stages the tension of its motive: to end suffering, 1.2.1; as a
+  sacrifice for others, 2.3.1; out of guilt, 2.7.
   - **1.2.1 Ending one's own suffering.** The person's will over their own death, against the
-    sanctity of life and the claim of those who want them alive. *Still Alice*.
+    sanctity of life and the claim of those who want them alive. *Million Dollar Baby*.
 - **1.3 The designed order against the given order.** An order designed by science, promising
   happiness, health and peace · a given order: custom, the family, natural birth, faith, the
   unplanned. (Not the same as class 3: a traditional order can be highly structured.) *Brave New
-  World*.
+  World*, "The Masterpiece Society".
 - **1.4 Perfection against acceptance.** Removing disease, disability and imperfection · accepting
-  the given, valuing the lives that would not be chosen. *The Black Stork*, *GATTACA*.
+  the given, valuing the lives that would not be chosen. "The Masterpiece Society", *Tomorrow's
+  Children*.
 - **1.5 Purity against mixture.** The boundaries of kinds kept pure (human and animal, species,
-  lineages) · mixture and crossing, as enrichment or a new kind of life. *Splice*, *Okja*.
+  lineages) · mixture and crossing, as enrichment or a new kind of life. *The Island of Dr. Moreau*,
+  *Species*.
 
 ## 2. Conflicts between moral values
 
@@ -72,78 +88,122 @@ What we should do; no general rule settles them.
 
 - **2.1 One's own life against duty to others.** One's own life, desires and interests (money,
   power, pleasure, credit and recognition), and those of one's own (my child before others) · the
-  welfare of others. Greed is only its extreme. *Jurassic Park* (profit), *Lorenzo's Oil*.
+  welfare of others. Greed is only its extreme. *Jurassic Park* (profit), *Multiplicity*.
   - **2.1.1 Using another for one's own ends.** Not failing to help, but harming someone, using
-    them as a means, for one's own benefit · the other's inviolability. *The Island*, *Coma*.
+    them as a means, for one's own benefit · the other's inviolability. *Coma*, *The Third Twin*.
 - **2.2 Authority against rebellion.** Obedience and respect to an authority · rebellion against
   it. Whether the authority is legitimate is itself disputed; a legitimate authority can be wrong
-  in a case (the whistleblower). The maker can be the creature's authority. *Rise of the Planet of
-  the Apes*, *The Boys from Brazil*.
-  - **2.2.1 Lay persistence against expert caution.** Trusting those who know and the slow, safe
-    method · the outsider's persistence, urgency, the refusal to wait. *Lorenzo's Oil*.
-- **2.3 The obligations of a relation against freedom.** What a relation (parent and child,
-  siblings, class, community, loyalty, a secret kept) demands · the individual's freedom. *My
-  Sister's Keeper*, *Like Father, Like Son*.
+  in a case (the whistleblower). **A maker is not such an authority:** a creature's obedience to or
+  revolt against its maker is 2.4. *Divergent*, *Code 46*.
+- **2.3 The obligations of a relation against freedom or another duty.** What a relation (parent
+  and child, siblings, partners, class, community, loyalty, a secret kept) demands · the
+  individual's freedom, or another duty that pulls against the relation. *Starbuck*, *Switched at
+  Birth*. Cases: **forbidden kinship**, the taboo of a kin relation against love (*Code 46*,
+  *Womb*); **loyalty to a partner** against an urgent duty to others (*Extraordinary Measures*).
   - **2.3.1 The one against the many.** The good of one person against the good of the group:
     self-sacrifice for the group; sacrificing or not helping another for the group (bodily autonomy
     against public health: quarantine, compulsory treatment, forced sterilisation); the rescue (help
-    a member in peril at a risk to the group, or leave them). *I Am Legend*, *Never Let Me Go*,
-    *Outbreak*.
-- **2.4 Maker and made.** The maker owes its creature (care, recognition) · the maker owns it (use,
-  sale, disposal); and on the creature's side, obedience · freedom. Like parent and child, but the
-  maker chose and worked to create, so the obligation is self-incurred. *Frankenstein*, *Splice*,
-  *Lilo & Stitch*.
+    a member in peril at a risk to the group, or leave them), including **non-interference against
+    rescue** (a rule that protects a group's integrity against saving its members' lives). When the
+    agent weighs its own interest against the rescue, it is 2.1. *I Am Legend*, *Outbreak*,
+    *Tomorrow's Children*, "The Masterpiece Society".
+- **2.4 Maker and made.** One pair of poles: **the creature is owed** (its maker's care and
+  recognition, and its own freedom) · **the creature is owned** (its maker's use, sale or disposal,
+  and its obedience). `answer_pole: first` when the work sides with the creature's claim. Like
+  parent and child, but the maker chose and worked to create, so the obligation is self-incurred.
+  It takes precedence over 2.2 (a creature's revolt is 2.4) and over 2.1.1 (a maker using its
+  creature is 2.4, and 2.1.1 as well only when the creature is used for gain outside the relation:
+  sold or harvested for others). *Frankenstein*, *Blade Runner*, *The Island of Dr. Moreau*,
+  *Pokémon: The First Movie*.
 - **2.5 The right to know against protection.** The truth must be told (who one is, where one
   comes from, what one carries) · protecting someone from a truth that can harm (the kind lie, the
-  kept secret, not testing). *Switched at Birth*, *Orphan Black*. (Declining to know something
-  about oneself stages the tension of its reason: 5.1 if the knowledge must not define the person,
-  1.1 if the knowledge is dangerous.)
+  kept secret, not testing): the one who would learn, or the keeper's legitimate privacy (a promised
+  anonymity). *Switched at Birth*, *Starbuck*, *The Bad Seed*. **A cover-up is not 2.5:** a secret
+  kept to hide the keeper's own wrongdoing is 2.1 or 2.1.1. (Declining to know something about
+  oneself stages the tension of its reason: 5.1 if the knowledge must not define the person, 1.1 if
+  the knowledge is dangerous.)
 - **2.6 Merit against endowment.** What one earns by effort · what one is given at birth (genes,
-  class, lineage). *GATTACA*.
+  class, lineage, sex). *Life Story* (a woman's careful work against men's advantages); works where
+  enhancement can be bought.
 - **2.7 Punishment against forgiveness.** Guilt, perceived worthlessness and punishment deserved,
   of oneself or another · acceptance and forgiveness of past deeds. Self-harm out of guilt; the
-  maker who cannot forgive itself; the creature deciding whether to forgive its maker.
-  *Frankenstein*, *Deep Blue Sea*.
+  maker who cannot forgive itself; the creature deciding whether to forgive its maker. Revenge
+  alone, with no forgiveness or guilt at stake, does not stage it. *Frankenstein*, *Deep Blue Sea*,
+  *Pokémon: The First Movie*.
+- **2.8 Integrity against belonging.** Keeping one's values and oneself, at the price of rejection
+  or exclusion · belonging and being accepted, at the price of conforming or of complicity. Two
+  sides: **the outcast** (rejected by society or a peer group: be oneself, or change to be
+  accepted) and **the insider** (in a bad group: stay and become complicit, or keep one's integrity
+  and leave or be cast out). Not 5.4 (which group I belong to) nor 6 (how the group treats the
+  other): here the price of belonging is paid in one's own self or values. *X-Men: The Last Stand*
+  (a mutant takes the cure to be accepted); the company scientist who stays silent to keep her
+  place, or turns whistleblower.
 
 ## 3. Social order against freedom
 
 Which kind of society is better: security and law (a structured community) · liberty and
 self-reliance (an unstructured one: the western's frontier). The collective, not one person facing
-it (that is 2.3). *Divergent*, *28 Days Later*.
+it (that is 2.3). Told apart: a quarantine or forced treatment set against one person is 2.3.1; a
+designed society set against a given one is 1.3; class 3 only when the story weighs a structured
+society against an unstructured one as such, usually by showing both. *Divergent*, *Code 46* (the
+city against the *afuera*).
 
 ## 4. Strife
 
 The struggle to overcome; the opponent is a weakness or a force, not a value.
 
 - **4.1 Growth.** Security, comfort, immobility · leaving to face a risk, to overcome and grow.
-  *GATTACA* (Vincent's effort).
+  *Starbuck* (an immature man grows into a father).
 - **4.2 Humans against nature.** People must survive a natural force: a catastrophe, an epidemic,
   a predator, a hostile environment. Say where the threat comes from: natural, or made and released
-  by humans (then it is often 1.1 as well). Answer: overcome · survived at a cost · lost.
-  *Outbreak*, *The Andromeda Strain*.
+  by humans (then it is often 1.1 as well). *Outbreak*, *Contagion*, *The Andromeda Strain*.
 
 ## 5. Contested accounts of human nature
 
-What we are; answered by the account the story bears out.
+What we are; answered by the account the story world bears out.
 
 - **5.1 Destiny against freedom.** Our endowment is our destiny · we are free to make ourselves. A
-  designed person loses part of the authorship of their own life (Habermas). *GATTACA*, *The Bad
-  Seed*.
+  designed person loses part of the authorship of their own life (Habermas). Staged only when
+  someone tries to make themselves otherwise than their endowment predicts, or a prediction or
+  classification is set against a will. *Alraune*, *Code 46*.
 - **5.2 Nature against nurture.** I am my biological endowment · I am what my upbringing and
-  circumstances made me. *The Bad Seed*, *Trading Places*, *Twins*.
+  circumstances made me. When heredity simply wins and no one tries to be otherwise, it is 5.2,
+  not 5.1; a made being's nature resurfacing against its training is 5.2 (and 1.5). *The Bad
+  Seed*, *Trading Places*, "Eve".
 - **5.3 Original against copy.** Each of us is unique, and a copy defies our identity · a copy is,
-  or can be, the same person. *Moon*, *The 6th Day*.
+  or can be, the same person. *Moon*, *The 6th Day*, *Multiplicity*, *Womb*.
 - **5.4 Belonging.** I belong to the group I was born or made into · I belong where I choose, or
   where I am accepted. Blood against bond is a case of it. *X-Men*, *Switched at Birth*.
 - **5.5 The assigned role against the chosen one.** I am the role the community assigns me (by
-  sex, by birth, by what I was made for) · I am what I choose to be. Gender roles are its main case.
+  sex, by birth, by what I was made for) · I am what I choose to be. Gender roles are its main
+  case. A product refusing the use its maker made it for is 2.4; it is also 5.5 only when the story
+  argues about the role itself. *Junior*.
+- **5.6 What makes a person.** A made being is defined by its making (a product, lesser, owned,
+  whatever it feels) · a being is a person in its own right, by its mind, memories and acts,
+  whatever its origin. (5.3 asks whether a copy is the person copied; 5.6 whether a made being is a
+  person at all.) *Blade Runner*, *Pokémon: The First Movie*.
 
 ## 6. Us against them
 
 How we treat the other: universal care (treat the other as your brother, even if not one of your
 group) · loyalty to one's own, protecting the group against the other (at the extreme,
-ultranationalism). The boundary must be one the story marks. Answers: **as a brother** · **included**
-(brought into the group) · **tolerated** · **attacked**. *X-Men*, *District 9*.
+ultranationalism). The boundary must be one the story marks. Answers: **brother** · **included**
+(brought into the group) · **tolerated** · **attacked**: the treatment the work endorses. A work
+that condemns an exclusion or an attack without showing another treatment answers **brother**.
+*X-Men*, *District 9*, *Species*.
+
+## 7. How science is done
+
+The goods of inquiry itself, whoever carries them (lay or expert).
+
+- **7.1 Rigour against intuition.** Patient, methodical work, no claim before the evidence · the
+  intuitive leap, believing before the evidence, reasoning from a hunch or a model. *Life Story*.
+- **7.2 Caution against urgency.** Trusting the slow, safe method and those who know it ·
+  persistence, urgency, the refusal to wait (a child is dying now), by an outsider or by an expert
+  who breaks the rules. *Extraordinary Measures*, *Junior*, *Contagion*.
+- **7.3 Detachment against care.** The scientist's detachment, the subject as a case and the
+  protocol first · care and attachment to the subject as a being. *Junior*, *Pokémon: The First
+  Movie* (the clone treated as a mere experiment).
 
 ## Not on this list
 
