@@ -6,17 +6,21 @@ the codebook after the pilot) and `../pilot/results.md` (what the pilot found). 
 curator decides methodology (ask before changing the codebook, the rulings or the rubric); never
 read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs/web_jblanca`.
 
-## Status (2026-12-11, evening): stage 1 run and reviewed; documents revised
+## Status (2026-12-11, night): stages 1 and 1b run; stage 2 restarts from scratch, not launched
 
-- **Stage 1 ran** on the 22 validation works (A1–A3, B1–B3, T1, T2, J1). Results:
-  `stage1/results.md` (pilot figures beside each), tables `stage1/comparison_tables.md` (made by
-  `compare.py`, which now takes folders as arguments), the frozen rules' output `stage1/computed/`.
-- **The curator revised the documents after it** (listed in `stage1/results.md` §12 and in
-  `pilot/rulings.md`, "After stage 1"): `2_facts.md` draft 10, `3_judgements.md` draft 7 (portrayal
-  rules; the makers' perspective), `6_tensions.md` draft 10 and the tension sheet and format.
-- **Consequence:** the stage 1 codings follow the old rules, and the validation works have now been
-  used to revise the documents (they are no longer out of sample). How to proceed before stage 2 is
-  open (see the session's proposal to the curator).
+- **Stage 1** ran on the 22 validation works; **stage 1b** re-tested the revised rules on the 10
+  works then marked `double_coded` (`stage1/results.md`, `stage1b/results.md`). The curator revised
+  the documents after each (`pilot/rulings.md`, "After stage 1" and "After stage 1b"). Committed.
+- **Decision (curator, 2026-12-11): restart.** Every coding so far follows an earlier draft, and
+  every round was used to revise the documents. Stage 2 recodes everything with the current
+  documents, frozen for the whole run: `2_facts.md` draft 11, `3_judgements.md` draft 8,
+  `6_tensions.md` draft 11, `pilot/tension_sheet.md` and `pilot/tension_format.md` as committed.
+  The computed rules (`pilot/compute_tensions.py`) stay frozen at the pilot version: a recall
+  check only; the adjudicated tensions are the measurement.
+- **Problems found during the run go on a list for after it**; the documents are not changed
+  mid-run. Only a serious problem stops the run: then fix it and recode the works it affects.
+- **The plan is `stage2/plan.md`** (made by `plan_stage2.py`, seed 20261212); see "Stage 2" below.
+  It waits for the curator's review of the list.
 
 ## What the curator decided (2026-12-11)
 
@@ -127,25 +131,37 @@ message, so save it yourself. Note that `.gitignore` ignores any folder named `r
    the sheet or the rules without the curator's decision. Stage 2 starts only after the curator
    has seen stage 1.
 
-## Stage 2 (after the curator's go-ahead)
+## Stage 2 (restart; after the curator's go-ahead)
 
-- **Works:** the 77 in `works.json` (`new`) plus the 20 pilot works (`development`): 97 works.
-- **Coders:** about 10 works per agent, so A1–A10 in `study/stage2/`. Spread the series across
-  batches. The 10 works marked `double_coded` also go to one or two B agents.
-- **Tension analysts:** T1 and T2 on all 97 works, in batches of about 20 (e.g. T1-b1 … T1-b5 and
-  T2-b1 … T2-b5, each batch its own folder). An adjudicator then takes each batch once both of its
-  analysts have finished.
-- **Computed rules:** run them on all codings, and compare with the adjudicated tensions.
-- **Cost:** in the pilot, about 26k output tokens per coded work and 11k per tension analysis.
-  Stage 2 is roughly 97 codings + 10 double + 194 analyses + adjudication: about 5M tokens.
-  Stage 1 is about 1.2M.
-- **Pace:** launch in waves of about six agents, as in the pilot, rather than all at once.
+- **Works (119):** the 77 new works of `works.json` (the 10 of stage 1b included), the 20 pilot
+  works and the 22 validation works, each coded once by an A agent (A1–A12, about 10 each).
+- **Reliability:** a new random draw of 10 new works that no round has used and no document names
+  (the old `double_coded` works were used up by stage 1b). They are coded a second time by B1 and
+  B2 (5 each). This is the reliability reported for the final documents. `works.json` keeps its
+  `double_coded` field as the record of the stage 1b draw.
+- **Stage 1b works:** their single A coding is compared with their stage 1b codings (A and B),
+  which tests the post-1b changes at no extra cost (`compare.py` with the old folders as `--b`).
+- **Named works (33):** works named as examples in a document the agents read are marked `ex` in
+  the plan. Their codings are part of the dataset but are not out of sample.
+- **Tension analysts:** six batches of about 20 works (`T1-b1` … `T1-b6`, `T2-b1` … `T2-b6`), each
+  adjudicated by `J-b1` … `J-b6` once both of its analysts have finished.
+- **Folders:** `stage2/<agent>/`. Prompts unchanged, with `{STAGE}` = `stage2`, the works from
+  `stage2/plan.json`, and for the adjudicators `{TA1}`/`{TA2}` = `T1-bN`/`T2-bN`.
+- **Order and pace:** waves of about six agents. The coders and the analysts are independent, so
+  waves can mix them; each adjudicator follows its batch's two analysts.
+- **Afterwards:** validate; run `pilot/compute_tensions.py` on every coding; run `compare.py` on the
+  reliability works (A agents' folders against B1, B2) and on all tensions (T1-bN, T2-bN against
+  J-bN); write `stage2/results.md` beside stage 1b; collect the agents' feedback into one ranked
+  list for the curator.
+- **Cost:** 129 codings (26k output tokens each in the pilot) + 238 analyses (11k) + 6
+  adjudications: about 6M tokens.
 
 ## Files
 
 | File | What it is |
 |---|---|
 | `select_works.py` | the stratified draw (seeded, reproducible) |
+| `plan_stage2.py` | the stage 2 restart: reliability draw and batches → `stage2/plan.json`, `plan.md` |
 | `works.json`, `works.md` | the validation, development and new works; the proposed sample for the curator |
 | `prompts/coder.md` | fact coder and judgement analyst (copy of the pilot prompt with study paths) |
 | `prompts/tension_analyst.md` | tension analyst (copy of the pilot prompt with study paths) |
