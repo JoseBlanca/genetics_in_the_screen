@@ -1,0 +1,17 @@
+    Wikidata search busy; retrying in 20 s
+    Wikidata search busy; retrying in 40 s
+    Wikidata search busy; retrying in 60 s
+    Wikidata search busy; retrying in 80 s
+    Wikidata search busy; retrying in 100 s
+    Wikidata search busy; retrying in 120 s
+    Wikidata search busy; retrying in 140 s
+    Wikidata search busy; retrying in 160 s
+Traceback (most recent call last):
+  File "/Users/jose/analyses/film_and_genetics/scripts/fetch_sources.py", line 157, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/jose/analyses/film_and_genetics/scripts/fetch_sources.py", line 147, in main
+    wd = wikidata({e["imdb_id"] for e in entries if e["imdb_id"].startswith("tt")})
+  File "/Users/jose/analyses/film_and_genetics/scripts/fetch_posters.py", line 108, in wikidata
+    raise RuntimeError(f"Wikidata search failed: {json.dumps(search)[:300]}")
+RuntimeError: Wikidata search failed: {"error": {"code": "cirrussearch-too-busy-error", "info": "Search is currently too busy. Please try again later.", "docref": "See https://www.wikidata.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-an

@@ -1,0 +1,16 @@
+<!-- dossier: tt0119279; model: claude-opus; sources: https://en.wikipedia.org/wiki/Bleeders_%28film%29 -->
+# Hemoglobin (Bleeders) (1997)
+
+Canadian horror film directed by Peter Svatek, based on H. P. Lovecraft's story "The Lurking Fear", from a script by Dan O'Bannon; also known as *Bleeders*. It stars Roy Dupuis, Kristin Lehman and Rutger Hauer [https://en.wikipedia.org/wiki/Bleeders_%28film%29].
+
+## Synopsis
+John and Kathleen Strauss come to Grand Manan Island, New Brunswick, seeking the secret of John's rare blood disease, and meet Dr. Marlowe, who is intrigued by the case. The island is home to the Van Dam family, mutant-like creatures, deformed and bloodthirsty from centuries of inbreeding that began with Eva Van Dam's incestuous relationship with her twin brother; they live on human flesh. John discovers that he is a Van Dam, born normal-looking and raised in normal society, and that his disease can only be suppressed with human flesh and sex with his siblings [https://en.wikipedia.org/wiki/Bleeders_%28film%29]. The film ends with the narrator saying that John "was reunited with the Van Daam family" and found that he too had a twin [dialogue].
+
+## Genetic content
+The film is built on a hereditary disease caused by inbreeding. The opening narration says the King of Holland forbade intermarriage in aristocratic families in 1652 when his doctors discovered "the anemia, hemophilia, and the other genetic weaknesses his nobleman were building into their bloodlines", and that Eva Van Daam took her family to the New World to continue [dialogue]. John's illness is "a degenerative congenital blood disease"; a local says the late Dr. Peterson "was into genetic research" and found evidence of inbreeding, which "can cause mutations, genetic changes", such as John's mismatched eye colour [dialogue]. Dr. Marlowe's analysis finds that John's blood resembles an embryo's sample, "suggesting syndrome congenital, possibly inherited", and that it is identical to an autopsy specimen; the creatures in the tunnels are "Mutations-- deformed people, what's left of the Van Daams" [dialogue]. Inheritance explains John's identity and the monsters; no genetic technology is involved.
+
+## Dialogue
+- Narrator: "In 1652, the King of Holland forbade intermarriage inside aristocratic families when his doctors discovered the anemia, hemophilia, and the other genetic weaknesses his nobleman were building into their bloodlines." [dialogue]
+- Kathleen: "Do you think that what John has is hereditary?" ... "I studied Dr. Peterson's files. He was into genetic research. He found some evidence of inbreeding. Inbreeding can cause mutations, genetic changes. One of them, which you may probably know is dissimilar eye coloring, not unlike your husband" ... "You think John might be a Van Daam?" / "Could be." [dialogue]
+- Marlowe, recording: "Blood shows preponderance of acanthocytes indicative of severe hemolysis. It also shows marked similarities to the sample taken from the embryo, suggesting syndrome congenital, possibly inherited." [dialogue]
+- Marlowe: "Mutations-- deformed people, what's left of the Van Daams. They survived the fire." / "They eat human flesh?" / "Embalmed flesh." [dialogue]
