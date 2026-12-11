@@ -1,0 +1,187 @@
+{
+ "imdb_id": "tt2331143",
+ "analyst": "A7",
+ "central_conflict": "Two families who learn their sons were switched at birth must choose between the child of their blood and the child they raised, and a distant father must learn what makes him a father.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a baby switch out of envy; no genetic intervention",
+   "cues": "spite",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a DNA test used only to identify kin",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an exchange of children because of genetic kinship: an act of kinship",
+   "cues": "both boys 'shut down emotionally'; the film favours 'bonds built over time'",
+   "evidence": [
+    "action 6",
+    "The film ... reflects opposing conceptions of family: blood lineage continuity versus bonds built over time [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a father brings his blood son back; kinship",
+   "cues": "",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "contested",
+   "direction": 0,
+   "direction_reason": "anger at the nurse; no view of genetics",
+   "cues": "his berating is answered by her stepson's defence",
+   "evidence": [
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "bonding with the blood son",
+   "cues": "",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "reconciliation with the raised son",
+   "cues": "the resolution: 'after Ryōta realizes the value of the bond he formed with Keita'",
+   "evidence": [
+    "action 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RY",
+   "judgement": "contested",
+   "direction": 0,
+   "direction_reason": "protagonist; not a practitioner",
+   "cues": "'transforms from a work-focused neglectful father to one who acknowledges his emotional bond'",
+   "evidence": [
+    "How the work presents them [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an identity idea; to identity_stance",
+   "cues": "borne out no: the raised bond wins",
+   "evidence": [
+    "participant ID1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "SA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the other parents",
+   "cues": "'have a better understanding of the importance of child and parent bonds'",
+   "evidence": [
+    "[wikipedia_en]"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "KE",
+   "action": 12,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "his father returns to him"
+  },
+  {
+   "participant": "RY",
+   "action": 12,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "his change of heart earns the reconciliation"
+  },
+  {
+   "participant": "NU",
+   "action": 5,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "escapes charges by the statute of limitations"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [
+  {
+   "participant": "RY",
+   "value": "endorsed",
+   "after": 12,
+   "because_of": [
+    11,
+    12,
+    "development"
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "person_defines",
+  "working": "no tier has a non-zero contribution"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "Genetics is a DNA test that sets up a drama about whether blood or rearing makes a family; nothing in it judges genetic science."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "identity_stance",
+   "chosen": "person_defines",
+   "alternative": "unmarked",
+   "why": "The work denies that blood decides who is one's son; 'person_defines' is defined for made beings and copies, and this is the nearest value for kinship."
+  },
+  {
+   "where": "action 6, judgement",
+   "chosen": "condemned",
+   "alternative": "contested",
+   "why": "The exchange is shown as painful and partly undone, but the ending is ambiguous about custody."
+  }
+ ]
+}

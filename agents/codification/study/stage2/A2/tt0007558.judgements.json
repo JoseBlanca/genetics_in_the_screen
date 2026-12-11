@@ -1,0 +1,134 @@
+{
+ "imdb_id": "tt0007558",
+ "analyst": "A2",
+ "central_conflict": "A district attorney who prosecutes a doctor for advocating birth control discovers that his own wife has for years secretly aborted the children he longed for, and their marriage is left childless and grieving.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "Homer argues for birth control, which the film's didactic frame ties to eugenics ('good or bad breeding'): it advances deciding which children are born",
+   "cues": "Homer is 'presented as making a \"strong case\"' [wikipedia_en] and 'the film presents an argument for birth control through his character'; the framing confirms ('The film presents an argument for birth control')",
+   "evidence": [
+    "action 1",
+    "The film is noted for presenting an argument for birth control through his character [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "a statement by the work for good breeding advances eugenic selection (C3: the work's own statement is endorsed)",
+   "cues": "C3: an argue by the_work is endorsed; it is didactic narration",
+   "evidence": [
+    "action 1 (the_work)",
+    "It shows examples of \"desirable or undesirable children,\" defined as the results of \"good or bad breeding\" [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "prosecuting the birth-control advocate limits the practice the film links to eugenics",
+   "cues": "the verdict is not stated; the protagonist prosecutes the man the film agrees with, but nothing shows the prosecution judged within the genetic thread",
+   "evidence": [
+    "action 2",
+    "The outcome of his trial is not stated in the sources."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RW",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a prosecutor, not a practitioner of genetics",
+   "cues": "protagonist who 'discovers the truth' and voices the film's moral cry",
+   "evidence": [
+    "He is the protagonist who discovers the truth [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HO",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the practitioner who advocates eugenic family planning",
+   "cues": "his case is called strong and carries the film's argument",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "birth control as eugenic family planning advances selection of who is born",
+   "cues": "the framing: 'The film presents an argument for birth control but takes a firm stance against abortion'",
+   "evidence": [
+    "Framing and tone [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a hereditarian claim: goes to heredity_stance, not the portrayal",
+   "cues": "stated by the work itself (C3), not contradicted by anything in the story",
+   "evidence": [
+    "action 1 (the_work)"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "HO",
+   "action": 2,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "cues": "He is prosecuted for his own act (distributing the literature), but the film presents his case as strong; the outcome of the trial is not stated, so the fate is only the prosecution."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HO",
+   "ethics": "scrupulous",
+   "cues": "He argues from the suffering of his patients' children (abuse, poverty, a suicide) and acts openly at legal risk.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions with a direction) decides: 1:+1, 1:+1, 2:+0; +2 / -0; smaller side 0/2 (other tiers, not used: tier 2: PR:+1, ID:+0; tier 3: HO:+1) heredity_stance: ID (claim group, asserts) endorsed."
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "From its makers' 1916 perspective the film presents eugenic family planning and 'good breeding' as wise; its condemnation falls on abortion, which is not on the genetic thread."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "directions of actions 1 and PR",
+   "chosen": "+1 (birth control as eugenics)",
+   "alternative": "0 (non-genetic contraception)",
+   "why": "The dossier never says Homer's reason is heredity; the +1 rests on the film's didactic pairing of family planning with 'good or bad breeding'. With 0, only the_work's argue (+1) would decide: still positive."
+  },
+  {
+   "where": "minimum set",
+   "chosen": "only the genetic thread (C16, coding_basis minor)",
+   "alternative": "Edith, Lillian, Malfit and the ending",
+   "why": "The main plot (abortions, a fatal operation, a childless couple) is off the thread by the stage 1 ruling, so its strong condemnation of abortion never reaches the judgements."
+  }
+ ]
+}

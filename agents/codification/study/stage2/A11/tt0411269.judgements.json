@@ -1,0 +1,213 @@
+{
+ "imdb_id": "tt0411269",
+ "analyst": "A11",
+ "central_conflict": "Patients of a hospital who open a buried vial of a military DNA-reshaping virus turn into the living dead, and those still human must survive while the government that made it hides it and destroys everyone exposed.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the making of a DNA-reshaping virus (the world's frame: the plague comes from a lab)",
+   "cues": "its release brings the living dead",
+   "evidence": [
+    "action 1",
+    "actions 7, 12"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the military's secret study of an infected man",
+   "cues": "the programme kills everyone to keep its secret",
+   "evidence": [
+    "action 2",
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the programme destroys everyone exposed to keep it secret: carries the programme on",
+   "cues": "a massacre of a hospital",
+   "evidence": [
+    "action 3",
+    "'anyone exposed to this is immediately searched and destroyed by the government'"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an accidental release",
+   "cues": "patients open a found thermos",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the pathogen",
+   "cues": "the patients' skin dies; they become the living dead",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "acts of the infected",
+   "cues": "the man who explains is killed",
+   "evidence": [
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a quarantine",
+   "cues": "fails",
+   "evidence": [
+    "action 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "acts of the infected",
+   "cues": "staff and police killed",
+   "evidence": [
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "acts of the infected",
+   "cues": "the plague reaches the city",
+   "evidence": [
+    "action 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PT",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "victims as such",
+   "cues": "victims turned zombies; no judgement inferable",
+   "evidence": [
+    "actions 5, 7, 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the holder and student of the virus",
+   "cues": "secret, kills its witnesses",
+   "evidence": [
+    "actions 2, 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "VR",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "the source of the horror",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an identity idea",
+   "cues": "background lecture, not tested",
+   "evidence": [
+    "action 13"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "RU",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "an infected man shot to keep the secret"
+  },
+  {
+   "participant": "HS",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "everyone in the building shot"
+  },
+  {
+   "participant": "FR",
+   "action": 9,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "killed while explaining the virus to the patients"
+  },
+  {
+   "participant": "SP",
+   "action": 11,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "staff and police killed by the infected"
+  },
+  {
+   "participant": "PT",
+   "action": 12,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "transformed by an accidental release; they escape into the city as zombies"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions) decides: 1: +1 x condemned = -1; 2: +1 x condemned = -1; 3: +1 x condemned = -1. Positive 0, negative 3 -> negative. heredity_stance: the heredity idea (ID1) is identity, not tested. identity_stance: the infected's identity is not judged in the dossier."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "a secret military DNA-reshaping virus, kept by killing its witnesses, turns patients into the living dead and escapes into the city."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": []
+}

@@ -1,0 +1,199 @@
+{
+ "imdb_id": "tt0694233",
+ "analyst": "A2",
+ "central_conflict": "Time agents learn that a well-meaning 1930 scientist, whose engineered vaccine would save millions, must die in a fire on a fixed date, because his carelessness would otherwise release a lethal strain that ends life on Earth.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "engineering microbes for a vaccine is genetic intervention",
+   "cues": "benevolent aim ('It will save thousands of lives'), but its careless outcome would end life on Earth and history requires his death; the story sides with Steel",
+   "evidence": [
+    "action 1",
+    "\"He will cause the extinction of life on this planet by his carelessness.\" [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a supernatural force, not a human practitioner",
+   "cues": "the antagonist force that would doom mankind",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "uncovering the danger of a secret project, to stop it",
+   "cues": "the protagonists' finding, the turn of the episode",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "Steel argues the work is premature and dangerous",
+   "cues": "the protagonist's warning, borne out by the fated catastrophe",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "McDee argues for his engineering",
+   "cues": "his dismissal of the danger is answered by the story: he must die so the strain does not escape",
+   "evidence": [
+    "action 4 (MC)",
+    "\"The only real danger is to the millions who may die without my vaccine.\" [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "states a date of death, information only",
+   "cues": "neutral telling of the fixed fate",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the maker's death ends the work",
+   "cues": "presented as necessary: 'history requires his death' to save humanity",
+   "evidence": [
+    "action 6",
+    "that is why history requires his death [dialogue; siskoid]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "destroying the lethal strain undoes the work",
+   "cues": "the fire saves humanity",
+   "evidence": [
+    "action 6 (halt)"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "the maker",
+   "cues": "a benevolent, sympathetic scientist whose carelessness would end life: both sides shown",
+   "evidence": [
+    "action 1",
+    "action 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "SA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "investigator",
+   "cues": "protagonist",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ST",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "investigator",
+   "cues": "protagonist, proved right",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TI",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "not a practitioner",
+   "cues": "antagonist force",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "genetic engineering as a practice",
+   "cues": "condemned now ('premature, careless') but Steel says others will later control and use it",
+   "evidence": [
+    "\"Others will come later, they will find a means to control and use genetic engineering.\" [dialogue]"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MC",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "His death follows from his own work (the strain he made); the story presents it as a necessity, not as a punishment he deserved."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MC",
+   "ethics": "unmarked",
+   "cues": "He weighs the millions his vaccine would save, but dismisses the risk; the dossier calls this carelessness, not indifference or struggle.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions with a direction) decides: 1:-1, 3:-1, 4:-1, 4:-1, 6:-1, 6:-1; +0 / -6; smaller side 0/6 (other tiers, not used: tier 2: PR:+0; tier 3: MC:+0)"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "A benevolent genetic project nearly ends life on Earth and its maker must die; only Steel's line about future careful use softens it."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1, condemned vs contested",
+   "chosen": "condemned",
+   "alternative": "contested",
+   "why": "Aim praised, consequence apocalyptic; the story settles it by requiring his death, so I read the act as condemned and the man as contested."
+  }
+ ]
+}

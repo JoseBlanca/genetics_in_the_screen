@@ -18,6 +18,20 @@ pilot/compute_tensions.py: one subfolder per coder folder, named as the coder fo
 is optional (the pilot had none); --titles is optional (the site's portrayal values, read only by
 the main session, after the coding).
 
+Stage 2 (one A coder per work, B1/B2 on the reliability works, six tension batches):
+    uv run agents/codification/study/compare.py --plan agents/codification/study/stage2/plan.json \
+        --a agents/codification/study/stage2/A{1..12} --b agents/codification/study/stage2/B{1,2} \
+        --analysts T1=<T1-b1>,<T1-b2>,... T2=<T2-b1>,... --reference J=<J-b1>,... \
+        --computed agents/codification/study/stage2/computed --titles data/titles --out ...
+A folder argument may be a group, LABEL=dir1,dir2,...: its files are pooled under LABEL. With
+--plan, each coder folder is expected to hold the works the plan gives it, and A and B are paired by
+work (not by folder position). --analysts and --computed are optional (without them the tension
+sections are skipped: e.g. stage 2 A codings against stage 1b's A or B codings).
+
+Stage 2 measures added: `direction` agreement on matched judged elements (overall and by kind);
+`analyst_reading` against the derived `overall_portrayal` (per agent, with the works that differ);
+series coded in units: judgements matched by unit, and the derived values compared per unit.
+
 Krippendorff's alpha is nominal, two coders, pairable units only. A multi-valued slot is compared
 as a set (alpha on the set as one value; mean Jaccard is also given).
 """
@@ -36,6 +50,8 @@ NAMES = {}             # folder -> short label (its basename)
 REFERENCE = None       # adjudicator folder or None
 COMPUTED = None        # folder of compute_tensions.py output
 CODEBOOK = Path("agents/codification")
+GROUPS = {}            # label Path -> list of folders pooled under it
+PLAN = None            # stage 2 plan.json, or None
 PERSON_TRAITS = ["manner", "practical_sense", "warmth", "fixation", "mental_state"]
 EVIDENCE_SLOTS = PERSON_TRAITS + ["method", "attitude_to_own_work", "life_outside_work"]
 ISSUES = {"presence", "number", "mode", "answer", "centrality", "missed"}
@@ -107,6 +123,35 @@ def fmt(x, nd=2):
     return "–" if x is None else f"{x:.{nd}f}"
 
 
+def gfile(ag, name):
+    """The file `name` in a folder or group (the first folder that has it)."""
+    dirs = GROUPS.get(ag, [ag])
+    for d in dirs:
+        if (d / name).exists():
+            return d / name
+    return dirs[0] / name
+
+
+def gglob(ag, pattern):
+    return sorted(p for d in GROUPS.get(ag, [ag]) for p in d.glob(pattern))
+
+
+def parse_group(arg):
+    """'LABEL=d1,d2' -> (Path(LABEL), [Path(d1), Path(d2)]); a plain folder is a group of itself."""
+    if "=" in arg:
+        label, dirs = arg.split("=", 1)
+        return Path(label), [Path(d) for d in dirs.split(",") if d]
+    return Path(arg), [Path(arg)]
+
+
+def unit_key(u):
+    return " ".join(re.findall(r"[a-z0-9]+", str(u).lower())) if u is not None else None
+
+
+def reading_value(r):
+    return r.get("value") if isinstance(r, dict) else r
+
+
 def norm_name(s):
     s = s.lower()
     s = re.sub(r"\b(dr|mr|mrs|ms|prof|professor|the|of|a|an|and|captain|detective|agent)\b\.?", " ", s)
@@ -158,10 +203,15 @@ def expected_works(works):
     """folder -> expected work ids. A coder pair (i-th A, i-th B) is expected to code the union of
     the works either of them coded; the analysts and the reference, every work (--works or all)."""
     expected = {}
-    for fa, fb in zip(CODERS["A"], CODERS["B"]):
-        ids = sorted({p.name.split(".")[0] for d in (fa, fb) for p in d.glob("*.json")})
-        expected[fa], expected[fb] = ids, ids
-    all_ids = sorted(works) if works else sorted({w for ws in expected.values() for w in ws})
+    if PLAN:
+        for d in CODERS["A"] + CODERS["B"]:
+            expected[d] = sorted(PLAN["coders"].get(NAMES[d], []))
+        all_ids = sorted(works) if works else sorted({w for ws in PLAN["coders"].values() for w in ws})
+    else:
+        for fa, fb in zip(CODERS["A"], CODERS["B"]):
+            ids = sorted({p.name.split(".")[0] for d in (fa, fb) for p in d.glob("*.json")})
+            expected[fa], expected[fb] = ids, ids
+        all_ids = sorted(works) if works else sorted({w for ws in expected.values() for w in ws})
     for t in ANALYSTS + ([REFERENCE] if REFERENCE else []):
         expected[t] = all_ids
     return expected, all_ids
@@ -170,19 +220,20 @@ def expected_works(works):
 def validate(works):
     vocab = vocabulary()
     report = {"parse_errors": [], "unknown_terms": Counter(), "nulls": [], "missing_files": [],
-              "minimum_set_gaps": [], "counts": {}, "coverage": {}, "adjudication": {}}
+              "minimum_set_gaps": [], "counts": {}, "coverage": {}, "adjudication": {}, "format_gaps": []}
     expected, all_ids = expected_works(works)
     for side in ("A", "B"):
         covered = {p.name.split(".")[0] for d in CODERS[side] for p in d.glob("*.facts.json")}
-        report["coverage"][side] = {"works": len(covered), "missing": sorted(set(all_ids) - covered),
-                                    "extra": sorted(covered - set(all_ids))}
+        want = set(all_ids) if side == "A" or not PLAN else {w for d in CODERS["B"] for w in expected[d]}
+        report["coverage"][side] = {"works": len(covered), "missing": sorted(want - covered),
+                                    "extra": sorted(covered - want)}
     tension_dirs = set(ANALYSTS) | ({REFERENCE} if REFERENCE else set())
     for ag, ids in expected.items():
         suffixes = [".tensions.json"] if ag in tension_dirs else [".facts.json", ".judgements.json"]
         n_ok = 0
         for wid in ids:
             for suf in suffixes:
-                fp = ag / f"{wid}{suf}"
+                fp = gfile(ag, f"{wid}{suf}")
                 rel = f"{NAMES[ag]}/{fp.name}"
                 if not fp.exists():
                     report["missing_files"].append(rel)
@@ -208,8 +259,9 @@ def validate(works):
                             if x.get("issue") not in ISSUES:
                                 report["adjudication"].setdefault("bad_issue", []).append(f"{wid}:{x.get('issue')}")
         report["counts"][NAMES[ag]] = n_ok
-        if not (ag / "feedback.md").exists():
-            report["missing_files"].append(f"{NAMES[ag]}/feedback.md")
+        for d in GROUPS.get(ag, [ag]):
+            if not (d / "feedback.md").exists():
+                report["missing_files"].append(f"{d.name}/feedback.md")
     # minimum set
     for ag in [a for a in expected if a not in tension_dirs]:
         for wid in expected[ag]:
@@ -223,6 +275,13 @@ def validate(works):
             judged = {(x.get("element"), str(x.get("ref"))) for x in j.get("judgements", [])
                       if x.get("judgement") != "not_judged"}
             ag_name = NAMES[ag]
+            for x in j.get("judgements", []):
+                if x.get("direction") not in (1, -1, 0) or not x.get("direction_reason"):
+                    report["format_gaps"].append(f"{ag_name}/{wid}: {x.get('element')} {x.get('ref')}: direction {x.get('direction')!r}, reason {'yes' if x.get('direction_reason') else 'no'}")
+            if not reading_value(j.get("analyst_reading")):
+                report["format_gaps"].append(f"{ag_name}/{wid}: no analyst_reading")
+            if not isinstance(j.get("derived_by_unit"), dict):
+                report["format_gaps"].append(f"{ag_name}/{wid}: derived_by_unit missing or not an object")
             if not j.get("central_conflict"):
                 report["minimum_set_gaps"].append(f"{ag_name}/{wid}: no central_conflict")
             if "derived" not in j:
@@ -292,6 +351,35 @@ def site_portrayal(titles):
     return {"rows": rows, "summary": summary}
 
 
+# ---------------------------------------------------------------- the analyst's reading
+def reading_vs_derived():
+    """analyst_reading against the derived overall_portrayal, per agent (and per unit in a series
+    coded in units). Lists the works where they differ."""
+    out = {}
+    for side in ("A", "B"):
+        for w, d in load_coder(side).items():
+            j = d["jud"]
+            r = out.setdefault(d["agent"], {"n": 0, "differ": 0, "units_n": 0, "units_differ": 0, "works": []})
+            der, rd = j.get("derived", {}).get("overall_portrayal"), reading_value(j.get("analyst_reading"))
+            if rd is None:
+                continue
+            r["n"] += 1
+            if der != rd:
+                r["differ"] += 1
+                why = j.get("analyst_reading", {}).get("reason") if isinstance(j.get("analyst_reading"), dict) else ""
+                r["works"].append({"work": w, "title": d["facts"].get("title"), "derived": der, "reading": rd, "reason": why})
+            for u, v in (j.get("derived_by_unit") or {}).items():
+                ud, ur = v.get("overall_portrayal"), reading_value(v.get("analyst_reading"))
+                if ur is None:
+                    continue
+                r["units_n"] += 1
+                if ud != ur:
+                    r["units_differ"] += 1
+                    r["works"].append({"work": f"{w} [{u}]", "title": d["facts"].get("title"), "derived": ud, "reading": ur,
+                                       "reason": v.get("analyst_reading", {}).get("reason") if isinstance(v.get("analyst_reading"), dict) else ""})
+    return out
+
+
 # ---------------------------------------------------------------- matching
 def match_participants(fa, fb):
     """Greedy match of participants by name tokens (and kind: concrete or abstract)."""
@@ -354,6 +442,9 @@ def coder_agreement():
     jac = defaultdict(list)
     units = Counter()
     jud_pairs, jud_by_kind = [], defaultdict(list)
+    dir_pairs, dir_by_kind = [], defaultdict(list)
+    unit_derived = {k: [] for k in DERIVED}
+    unit_rows = []
     fate_pairs, ethics_pairs = [], []
     derived = {k: [] for k in DERIVED}
     rel_f1 = []
@@ -447,7 +538,9 @@ def coder_agreement():
         pairs["coding_basis"].append((canon(fa.get("coding_basis")), canon(fb.get("coding_basis"))))
         # judgements
         ja, jb = A[w]["jud"], B[w]["jud"]
-        ea = {(x.get("element"), str(x.get("ref"))): x.get("judgement") for x in ja.get("judgements", [])}
+        # judgements keyed by (unit, element, ref): in a series coded in units a participant can be
+        # judged once per unit; elsewhere unit is None
+        ea = {(unit_key(x.get("unit")), x.get("element"), str(x.get("ref"))): x for x in ja.get("judgements", [])}
         eb = {}
         for x in jb.get("judgements", []):
             el, ref = x.get("element"), str(x.get("ref"))
@@ -455,14 +548,28 @@ def coder_agreement():
                 ref = amap.get(ref, f"B:{ref}")
             elif el == "participant":
                 ref = mapb(ref, inv)
-            eb[(el, ref)] = x.get("judgement")
+            eb[(unit_key(x.get("unit")), el, ref)] = x
         both = set(ea) & set(eb)
         units["judged_A"] += len(ea)
         units["judged_B"] += len(eb)
         units["judged_both"] += len(both)
         for k in both:
-            jud_pairs.append((ea[k], eb[k]))
-            jud_by_kind[k[0]].append((ea[k], eb[k]))
+            jud_pairs.append((ea[k].get("judgement"), eb[k].get("judgement")))
+            jud_by_kind[k[1]].append((ea[k].get("judgement"), eb[k].get("judgement")))
+            if ea[k].get("direction") is not None and eb[k].get("direction") is not None:
+                da_, db_ = str(ea[k].get("direction")), str(eb[k].get("direction"))
+                dir_pairs.append((da_, db_))
+                dir_by_kind[k[1]].append((da_, db_))
+        # series coded in units: the units each coder made, and the derived values per matched unit
+        ua = {unit_key(u): v for u, v in (ja.get("derived_by_unit") or {}).items()}
+        ub = {unit_key(u): v for u, v in (jb.get("derived_by_unit") or {}).items()}
+        if ua or ub:
+            unit_rows.append({"work": w, "title": fa.get("title"), "A": sorted(ua), "B": sorted(ub),
+                              "matched": sorted(set(ua) & set(ub)),
+                              "derived": {u: {k: (ua[u].get(k), ub[u].get(k)) for k in DERIVED} for u in sorted(set(ua) & set(ub))}})
+            for u in set(ua) & set(ub):
+                for k in DERIVED:
+                    unit_derived[k].append((canon(ua[u].get(k)), canon(ub[u].get(k))))
         fa_ = {(x.get("participant")): x.get("fate_earned") for x in ja.get("fate_earned", [])}
         fb_ = {mapb(x.get("participant"), inv): x.get("fate_earned") for x in jb.get("fate_earned", [])}
         for k in set(fa_) & set(fb_):
@@ -492,6 +599,14 @@ def coder_agreement():
                       "agree": sum(a == b for a, b in jud_pairs) / len(jud_pairs) if jud_pairs else None,
                       "by_kind": {k: {"n": len(v), "alpha": alpha_nominal(v)} for k, v in jud_by_kind.items()},
                       "confusion": Counter(f"{a}|{b}" for a, b in jud_pairs)},
+        "direction": {"n": len(dir_pairs), "alpha": alpha_nominal(dir_pairs),
+                      "agree": sum(a == b for a, b in dir_pairs) / len(dir_pairs) if dir_pairs else None,
+                      "by_kind": {k: {"n": len(v), "alpha": alpha_nominal(v),
+                                      "agree": sum(a == b for a, b in v) / len(v) if v else None} for k, v in dir_by_kind.items()},
+                      "confusion": Counter(f"{a}|{b}" for a, b in dir_pairs if a != b)},
+        "unit_coding": {"works": unit_rows,
+                  "derived": {k: {"n": len(v), "alpha": alpha_nominal(v), "agree": sum(a == b for a, b in v) / len(v) if v else None}
+                              for k, v in unit_derived.items()}},
         "fate_earned": {"n": len(fate_pairs), "alpha": alpha_nominal(fate_pairs)},
         "scientist_ethics": {"n": len(ethics_pairs), "alpha": alpha_nominal(ethics_pairs)},
         "derived": {k: {"n": len(v), "alpha": alpha_nominal(v), "agree": sum(a == b for a, b in v) / len(v) if v else None}
@@ -511,7 +626,7 @@ def renumber(t):
 
 def load_direct(folder):
     out = {}
-    for fp in sorted(folder.glob("*.tensions.json")):
+    for fp in gglob(folder, "*.tensions.json"):
         d = load(fp)
         w = d.get("imdb_id", fp.name.split(".")[0])
         out[w] = {renumber(t["tension"]): t for t in d.get("tensions", []) if t.get("tension") != "new"}
@@ -625,7 +740,7 @@ def tensions():
     for side in ("A", "B"):
         C[side] = {}
         for d in CODERS[side]:
-            if (COMPUTED / NAMES[d]).exists():
+            if COMPUTED and (COMPUTED / NAMES[d]).exists():
                 C[side].update(load_computed(d))
     res["computed_count"] = {k: sum(len(v) for v in C[k].values()) for k in C}
     res["computed_works"] = {k: len(C[k]) for k in C}
@@ -638,10 +753,12 @@ def tensions():
         if ref:
             g[ref] = sets_of(T[ref], level)
         golds[level] = list(g)
+        # each computed side is scored only on the works its coders coded (in stage 2, B coded 10)
+        cw = {k: [w for w in works if w in C[k]] for k in C}
         for k in C:
             for gname, gold in g.items():
-                res[f"computed_{k}_vs_{gname}_{level}"] = prf(sc[k], gold, works, uni)
-        a, per = presence_agreement(sc["A"], sc["B"], works, uni)
+                res[f"computed_{k}_vs_{gname}_{level}"] = prf(sc[k], gold, cw[k], uni)
+        a, per = presence_agreement(sc["A"], sc["B"], [w for w in works if w in C["A"] and w in C["B"]], uni)
         res[f"computed_A_B_{level}"] = {"alpha": a, "per": per}
     res["golds"] = golds
     for k in C:
@@ -666,10 +783,14 @@ def tensions():
     res["central"] = {"gold": gname, "n": len(central)}
     for k in C:
         sc = sets_of(C[k], "leaf")
-        hit = {(w, t) for w, t in central if t in sc.get(w, set())}
+        mine = {(w, t) for w, t in central if w in C[k]}
+        hit = {(w, t) for w, t in mine if t in sc.get(w, set())}
         res["central"][k] = len(hit)
-        res["central"][f"missed_{k}"] = sorted(central - hit)
-    res["central"]["missed_both"] = sorted(set(res["central"]["missed_A"]) & set(res["central"]["missed_B"]))
+        res["central"][f"n_{k}"] = len(mine)
+        res["central"][f"missed_{k}"] = sorted(mine - hit)
+    # missed by every coding of the work (A alone where B did not code it)
+    res["central"]["missed_both"] = sorted(x for x in res["central"]["missed_A"]
+                                           if x[0] not in C["B"] or x in set(res["central"]["missed_B"]))
     over = Counter()
     over_rejected = 0
     for side in C:
@@ -692,9 +813,9 @@ def table(rows, header):
     return "\n".join(out)
 
 
-def report(val, agr, ten, ev, site, title):
-    t1, t2 = ten["analysts"]
-    ref = ten["reference"]
+def report(val, agr, ten, ev, site, title, rvd=None):
+    t1, t2 = ten["analysts"] if ten else (None, None)
+    ref = ten["reference"] if ten else None
     L = [f"# {title}: computed comparison tables", "", "Generated by `study/compare.py`; interpreted in `results.md`.", ""]
     L += ["## 1. Validation", ""]
     L += [f"- Files parsed per agent: {val['counts']}"]
@@ -707,6 +828,8 @@ def report(val, agr, ten, ev, site, title):
     L += [f"- Terms not found in the documents ({sum(val['unknown_terms'].values())} uses, {len(val['unknown_terms'])} distinct):"]
     for (k, v), n in val["unknown_terms"].most_common(60):
         L.append(f"  - `{k}` = `{v}` ×{n}")
+    L += [f"- Format gaps (direction, direction_reason, analyst_reading, derived_by_unit; {len(val['format_gaps'])}):"]
+    L += [f"  - {g}" for g in val["format_gaps"][:80]]
     L += [f"- Minimum-set gaps (approximate check; {len(val['minimum_set_gaps'])}):"]
     L += [f"  - {g}" for g in val["minimum_set_gaps"][:80]]
     L += ["", "## 2. Coder A against coder B (facts)", ""]
@@ -734,6 +857,11 @@ def report(val, agr, ten, ev, site, title):
     for k, v in j["by_kind"].items():
         L.append(f"  - {k}: n = {v['n']}, α = {fmt(v['alpha'])}")
     L += [f"- Disagreements (A|B): " + ", ".join(f"{k} ×{n}" for k, n in j["confusion"].most_common() if k.split("|")[0] != k.split("|")[1])]
+    dr = agr["direction"]
+    L += [f"- Direction on elements judged by both: n = {dr['n']}, α = {fmt(dr['alpha'])}, identical = {fmt(dr['agree'])}"]
+    for k, v in dr["by_kind"].items():
+        L.append(f"  - {k}: n = {v['n']}, α = {fmt(v['alpha'])}, identical = {fmt(v['agree'])}")
+    L += [f"  - Disagreements (A|B): " + (", ".join(f"{k} ×{n}" for k, n in dr["confusion"].most_common()) or "none")]
     L += [f"- fate_earned: n = {agr['fate_earned']['n']}, α = {fmt(agr['fate_earned']['alpha'])}"]
     L += [f"- scientist_ethics: n = {agr['scientist_ethics']['n']}, α = {fmt(agr['scientist_ethics']['alpha'])}"]
     for k, v in agr["derived"].items():
@@ -741,12 +869,34 @@ def report(val, agr, ten, ev, site, title):
     L += ["", table([[w, d["title"], d["participants"], d["actions"]] + [f"{a} / {b}" for a, b in d["derived"].values()]
                      for w, d in agr["per_work"].items()],
                     ["work", "title", "participants A/B/matched", "actions A/B/aligned"] + [f"{k} A / B" for k in DERIVED])]
+    if agr["unit_coding"]["works"]:
+        L += ["", "### Series coded in units", ""]
+        for r in agr["unit_coding"]["works"]:
+            L.append(f"- {r['work']} {r['title']}: A units {r['A']}; B units {r['B']}; matched {r['matched']}")
+            for u, dv in r["derived"].items():
+                L.append(f"  - [{u}] " + "; ".join(f"{k} {a} / {b}" for k, (a, b) in dv.items()))
+        for k, v in agr["unit_coding"]["derived"].items():
+            L.append(f"- per unit, {k}: n = {v['n']}, α = {fmt(v['alpha'])}, identical = {fmt(v['agree'])}")
+    if rvd:
+        L += ["", "### analyst_reading against the derived overall_portrayal (every coding)", ""]
+        L += [table([[a, r["n"], r["differ"], r["units_n"], r["units_differ"]] for a, r in sorted(rvd.items(), key=lambda kv: (kv[0][0], int(re.sub(r"\D", "", kv[0]) or 0)))],
+                    ["agent", "works", "reading ≠ derived", "units", "units: reading ≠ derived"])]
+        tot, dif = sum(r["n"] for r in rvd.values()), sum(r["differ"] for r in rvd.values())
+        L += ["", f"Overall: {dif} of {tot} works differ.", ""]
+        L += [table([[a, x["work"], x["title"], x["derived"], x["reading"], x["reason"]] for a, r in rvd.items() for x in r["works"]],
+                    ["agent", "work", "title", "derived", "reading", "reason"])]
     if site:
         L += ["", "### Derived overall_portrayal against the site (data/titles, read after the coding)", ""]
         L += [f"- A matches the site in {site['summary']['A']['match']} of {site['summary']['A']['n']}; "
               f"B in {site['summary']['B']['match']} of {site['summary']['B']['n']} (works with a site value)."]
         L += ["", table([[w, r["title"], r["site"], r.get("A"), r.get("B")] for w, r in sorted(site["rows"].items())],
                         ["work", "title", "site", "A", "B"])]
+    if not ten:
+        L += ["", "## 7. central_conflict sentences", ""]
+        for w, d in agr["per_work"].items():
+            a, b = d["central_conflict"]
+            L += [f"- **{w} {d['title']}**", f"  - A: {a}", f"  - B: {b}"]
+        return "\n".join(L) + "\n"
     L += ["", f"## 4. {t1} against {t2}", ""]
     for level in ("leaf", "parent"):
         r = ten[f"analysts_{level}"]
@@ -791,8 +941,8 @@ def report(val, agr, ten, ev, site, title):
                 L.append(f"- Computed {k} against {a}, {key}: n = {r['n']}, identical = {fmt(r['agree'])}; "
                          + ", ".join(f"{x} ×{n}" for x, n in r["confusion"].most_common(5)))
     c = ten["central"]
-    L += [f"- Central tensions ({c['gold']}): {c['n']}; recalled by computed A {c.get('A')}, B {c.get('B')}; "
-          f"missed with both codings: {', '.join(f'{w} {t}' for w, t in c['missed_both']) or 'none'}"]
+    L += [f"- Central tensions ({c['gold']}): {c['n']}; recalled by computed A {c.get('A')} of {c.get('n_A')}, B {c.get('B')} of {c.get('n_B')} (each over the works it coded); "
+          f"missed by every coding of the work: {', '.join(f'{w} {t}' for w, t in c['missed_both']) or 'none'}"]
     o = ten["over_firing"]
     L += [f"- Over-firing (computed where {o['gold']} has no such tension, summed over coder folders): {o['total']}, "
           f"of which an analyst weighed and rejected {o['considered_absent']}; by tension: "
@@ -823,36 +973,48 @@ def report(val, agr, ten, ev, site, title):
 
 
 def main():
-    global ANALYSTS, REFERENCE, COMPUTED, CODEBOOK
+    global ANALYSTS, REFERENCE, COMPUTED, CODEBOOK, PLAN
     ap = argparse.ArgumentParser()
     ap.add_argument("--a", nargs="+", required=True, help="coder A folders")
     ap.add_argument("--b", nargs="+", required=True, help="coder B folders, in the same order as --a")
-    ap.add_argument("--analysts", nargs=2, required=True, help="the two tension analysts' folders")
-    ap.add_argument("--reference", default=None, help="the adjudicator's folder (the measurement)")
-    ap.add_argument("--computed", required=True, help="compute_tensions.py output folder")
+    ap.add_argument("--analysts", nargs=2, default=None, help="the two tension analysts' folders (or LABEL=d1,d2 groups)")
+    ap.add_argument("--reference", default=None, help="the adjudicator's folder or group (the measurement)")
+    ap.add_argument("--computed", default=None, help="compute_tensions.py output folder")
+    ap.add_argument("--plan", default=None, help="stage 2 plan.json: the works expected of each coder folder")
     ap.add_argument("--codebook", default="agents/codification", help="where the coding documents are")
     ap.add_argument("--titles", default=None, help="data/titles, for the site's portrayal values")
     ap.add_argument("--works", nargs="*", default=None, help="expected work ids (default: all coded)")
     ap.add_argument("--title", default="Study stage 1")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
-    if len(args.a) != len(args.b):
-        ap.error("--a and --b need the same number of folders")
+    PLAN = json.loads(Path(args.plan).read_text()) if args.plan else None
+    if len(args.a) != len(args.b) and not PLAN:
+        ap.error("--a and --b need the same number of folders (or give --plan)")
+    if bool(args.analysts) != bool(args.computed):
+        ap.error("--analysts and --computed go together")
     CODERS["A"], CODERS["B"] = [Path(p) for p in args.a], [Path(p) for p in args.b]
-    ANALYSTS = [Path(p) for p in args.analysts]
-    REFERENCE = Path(args.reference) if args.reference else None
-    COMPUTED, CODEBOOK = Path(args.computed), Path(args.codebook)
+    ANALYSTS = []
+    for g in args.analysts or []:
+        label, dirs = parse_group(g)
+        ANALYSTS.append(label)
+        GROUPS[label] = dirs
+    REFERENCE = None
+    if args.reference:
+        REFERENCE, dirs = parse_group(args.reference)
+        GROUPS[REFERENCE] = dirs
+    COMPUTED, CODEBOOK = (Path(args.computed) if args.computed else None), Path(args.codebook)
     for p in CODERS["A"] + CODERS["B"] + ANALYSTS + ([REFERENCE] if REFERENCE else []):
         NAMES[p] = p.name
     val = validate(args.works)
     agr = coder_agreement()
     ev = evidence_fill()
     site = site_portrayal(Path(args.titles)) if args.titles else None
-    ten = tensions()
+    ten = tensions() if ANALYSTS else None
+    rvd = reading_vs_derived()
     out = Path(args.out)
-    out.write_text(report(val, agr, ten, ev, site, args.title))
+    out.write_text(report(val, agr, ten, ev, site, args.title, rvd))
     js = json.loads(json.dumps({"validation": {**val, "unknown_terms": {f"{k}={v}": n for (k, v), n in val["unknown_terms"].items()}},
-                                "coders": agr, "evidence": ev, "site": site, "tensions": ten}, default=str))
+                                "coders": agr, "evidence": ev, "site": site, "tensions": ten, "reading_vs_derived": rvd}, default=str))
     out.with_suffix(".json").write_text(json.dumps(js, indent=1, ensure_ascii=False))
     print(f"wrote {out} and {out.with_suffix('.json')}")
 

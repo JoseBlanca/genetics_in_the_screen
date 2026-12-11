@@ -1,0 +1,151 @@
+{
+ "imdb_id": "tt1376282",
+ "analyst": "A8",
+ "central_conflict": "Prosecutors trying a boy for the killing of another child in care face a defence that his violence is in his genes and so not his responsibility.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a killing, nothing about genetics",
+   "cues": "a 13-year-old kicked to death",
+   "evidence": [
+    "action 1"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an arrest",
+   "cues": "the outcome of the case is not stated",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "argues a hereditarian claim, not a practice; goes to heredity_stance",
+   "cues": "the episode presents it as a 'bizarre and audacious line of defence' by the protagonists' opponent, one that 'could upset the whole British legal system'",
+   "evidence": [
+    "action 3",
+    "McArdle attempts a \"bizarre and audacious line of defence\" [web_9]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "argues against a hereditarian claim",
+   "cues": "the protagonists' side, but the result is not stated",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ST",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a protagonist prosecutor",
+   "cues": "'a dedicated prosecutor'",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AP",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a protagonist prosecutor",
+   "cues": "series lead",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist detectives",
+   "cues": "series leads; the case 'emotionally affects' them",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a barrister, not a practitioner",
+   "cues": "'a formidable opponent'; the dossier gives no judgement of her beyond her strategy",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a heredity claim (mind)",
+   "cues": "the dossier does not report whether the trial bears it out or how the story answers it",
+   "evidence": [
+    "idea ID borne_out not_stated"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "DJ",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "a child in care killed"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:+0, 2:+0, 3:+0, 4:+0; tier 2 (abstract participants): ID:+0; tier 3 (makers and sponsors): none -> nothing non-zero in any tier: neutral"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "a courtroom argument about genetic predisposition to violence, with no genetic science shown; the dossier gives no verdict to read the episode's answer from."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 3 vs idea ID",
+   "chosen": "the defence condemned, the idea unmarked",
+   "alternative": "both condemned (heredity_stance anti_determinist)",
+   "why": "the episode's description frames the defence as outlandish and dangerous to the law, which is a judgement of using the claim in court, not clearly of the claim; without the verdict the idea cannot be judged"
+  },
+  {
+   "where": "coding",
+   "chosen": "thin",
+   "alternative": "",
+   "why": "the episode's answer is the whole point and the dossier lacks it"
+  }
+ ]
+}

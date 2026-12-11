@@ -1,0 +1,239 @@
+{
+ "imdb_id": "tt5361182",
+ "analyst": "A3",
+ "central_conflict": "No conflict over genetics: a murder investigation in which a genetics company and its glowing engineered dog are a false lead, and the killer is an heir after the family fortune.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "making GM crops and hens",
+   "cues": "mentioned as harmless products",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "making a transgenic dog",
+   "cues": "harmless and innocent of the crime; an experiment toward cancer resistance",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "an attempt to engineer weapon dogs",
+   "cues": "failed; 'It was too much'",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "argues against genetic engineering",
+   "cues": "the protagonist mocks it: 'Producers of such horrors as drought-resistant rice and improved-yield cotton'; the activist is a red herring",
+   "evidence": [
+    "action 4",
+    "dossier: Holmes: ... Producers of such horrors [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a murder for money; nothing genetic",
+   "cues": "the solved crime",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "argues for genetic engineering",
+   "cues": "the investigation confirms nothing genetic was involved",
+   "evidence": [
+    "action 6",
+    "dossier: None of it turns out to be connected to the murder"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "admission of a failure",
+   "cues": "",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a forensic test (identifies only)",
+   "cues": "Sherlock confronts Hawes",
+   "evidence": [
+    "action 8",
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a friend's concern",
+   "cues": "",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "identifying a relative; forensics",
+   "cues": "the resolution",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SH",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "actions 9, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JW",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "YW",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "antagonist; not a practitioner",
+   "cues": "a murderer",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BS",
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "the makers of GMOs",
+   "cues": "their claims are not contradicted",
+   "evidence": [
+    "actions 1, 2, 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PG",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic engineering of organisms",
+   "cues": "exonerated; its critic mocked",
+   "evidence": [
+    "actions 4, 6"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CB",
+   "action": 5,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "murdered by an heir"
+  },
+  {
+   "participant": "YW",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "exposed by a trap"
+  },
+  {
+   "participant": "WD",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "stillborn or nonviable"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "BS",
+   "ethics": "unmarked",
+   "cues": "",
+   "changes": []
+  },
+  {
+   "participant": "EH",
+   "ethics": "unmarked",
+   "cues": "his lapse is not genetic work",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "actions: 1:+0, 2:+0, 3:+0, 4:+1, 6:+1 (+2/-0); decided by tier 'actions': positive | heredity_stance: no idea about heredity | identity_stance: "
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "genetic engineering is a false lead that the investigation clears, and the protagonist mocks its critic; mildly positive, close to neutral"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "analyst_reading",
+   "chosen": "positive",
+   "alternative": "neutral",
+   "why": "the genetics is a red herring; positive rests on one sarcastic line and the exoneration"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "imdb_id": "tt5376432",
+ "analyst": "A4",
+ "central_conflict": "A team of geniuses races to stop a smuggler shipping an ethnically targeted bioweapon to a dictatorship, while an old friend of their leader betrays them to sell it himself.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "engineering an ethnically targeted pathogen",
+   "cues": "'They're smuggling a genocide bomb'; destroyed by the CDC",
+   "evidence": [
+    "action 1",
+    "action 8",
+    "Toby: \"They're smuggling a genocide bomb.\""
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "trafficking the engineered weapon toward its use",
+   "cues": "the smuggler is the villain; his men are arrested",
+   "evidence": [
+    "action 2",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a tip about a crime",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "identifying the weapon in order to stop it",
+   "cues": "",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "stealing the weapon to sell it carries it toward use",
+   "cues": "betrayal by Mick; he is arrested",
+   "evidence": [
+    "action 5",
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "arresting a thief",
+   "cues": "Cabe wins",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "arresting smugglers",
+   "cues": "",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "destroying the engineered weapon",
+   "cues": "the resolution",
+   "evidence": [
+    "action 8",
+    "\"The CDC is destroying the bioweapon.\""
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TS",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not makers",
+   "cues": "protagonists",
+   "evidence": [
+    "actions 4, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CB",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "protagonist",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "protagonist",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "GR",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a trafficker, not a maker",
+   "cues": "antagonist",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a thief, not a maker",
+   "cues": "antagonist after his betrayal",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CH",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "maker of the weapon",
+   "cues": "'in the wind', a loose threat",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "buyer and intended user of the weapon",
+   "cues": "a dictatorial regime targeting a minority",
+   "evidence": [
+    "action 1",
+    "action 2"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MI",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "arrested after stealing the weapon to sell it (action 5)"
+  },
+  {
+   "participant": "GR",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "his men arrested after the smuggling (action 2)"
+  },
+  {
+   "participant": "BW",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "destroyed because of what it was made to do"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "CH",
+   "ethics": "indifferent",
+   "cues": "made a genocide weapon for pay (action 1)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "MI",
+   "value": "condemned",
+   "after": 4,
+   "because_of": [
+    5
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:-1, 2:-1, 5:-1, 8:-1; tier 1 decides: +0 / -4, smaller side 0/4 -> negative"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "Genetic engineering appears only as a racially targeted genocide weapon that the heroes must keep from use, though it is mainly a McGuffin."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "actions 2 and 5 direction",
+   "chosen": "+1",
+   "alternative": "0",
+   "why": "trafficking a weapon advances its use, but neither trafficker practises genetics"
+  },
+  {
+   "where": "MI starting judgement",
+   "chosen": "endorsed implicitly (tip), changed to condemned",
+   "alternative": "condemned throughout",
+   "why": "he starts as the team's informant"
+  }
+ ]
+}

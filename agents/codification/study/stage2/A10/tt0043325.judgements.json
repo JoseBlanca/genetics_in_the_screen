@@ -1,0 +1,232 @@
+{
+ "imdb_id": "tt0043325",
+ "analyst": "A10",
+ "central_conflict": "A professor barred from marrying the dean's daughter because his father was a criminal sets out to prove, by raising a chimpanzee as a child, that upbringing and not blood makes character.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "forbidding a marriage because of 'tainted' blood is a selection of who may breed by heredity (eugenics without technology)",
+   "cues": "the antagonist acts on a belief the story disproves; he later reverses himself and blesses the other marriage",
+   "evidence": [
+    "action 11",
+    "action 3 success failed",
+    "ID1 borne_out no"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a hereditarian claim (character inherited): goes to heredity_stance",
+   "cues": "the story's test (action 5) refutes it and the speaker concedes",
+   "evidence": [
+    "ID1 borne_out no",
+    "He bestows his blessing ... accepting Peter's proof that nurture outweighs nature [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "argues nurture against heredity: goes to heredity_stance",
+   "cues": "the protagonist's claim is borne out and rewarded",
+   "evidence": [
+    "action 5 success achieved",
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "an upbringing experiment built to defeat a hereditary classification of a person",
+   "cues": "the protagonist's experiment succeeds and wins him the marriage; the story follows him",
+   "evidence": [
+    "action 5 success achieved",
+    "With the experiment judged a success [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a lover's quarrel, nothing about heredity",
+   "cues": "a farce misunderstanding; no cue either way",
+   "evidence": [
+    "action 6 motive jealousy"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a sale for (non-genetic) medical research",
+   "cues": "Jane's sympathetic rescue answers it and the Dean renounces it at the end",
+   "evidence": [
+    "action 8",
+    "Dean Tillinghast decides not to sell Bonzo [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "saving the chimpanzee from a sale; no view of genetics",
+   "cues": "done out of compassion and love by the romantic lead, and it leads to the experiment's proof",
+   "evidence": [
+    "action 8 motive compassion, love",
+    "action 10"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the Dean renounces his hereditary bar to Peter's marriage",
+   "cues": "the happy ending of the farce: the couple marries with his blessing",
+   "evidence": [
+    "action 11",
+    "He bestows his blessing [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PB",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a psychologist, not a geneticist; his role is to refute a hereditary prejudice",
+   "cues": "protagonist, proved right, rewarded with marriage",
+   "evidence": [
+    "action 5",
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DT",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an academic dean holding a folk belief in tainted blood, not a practitioner of genetics",
+   "cues": "antagonist whose belief the story refutes; he redeems himself by conceding",
+   "evidence": [
+    "action 2",
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "hereditarian claim (mind, asserts): heredity_stance",
+   "cues": "built to test, borne out no; the film's resolution is the triumph of nurture",
+   "evidence": [
+    "ID1 borne_out no",
+    "The story resolves with the triumph of nurture over nature [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BZ",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the experimental animal as such",
+   "cues": "sympathetic comic centre; spared at the end",
+   "evidence": [
+    "action 7 success stopped"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "PB",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "his own experiment wins the Dean's blessing and his marriage (reward)"
+  },
+  {
+   "participant": "JL",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "her rescue of Bonzo and her teaching lead to the proof and to her marriage"
+  },
+  {
+   "participant": "VT",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "she loses Peter through her own misreading; the work does not dwell on it"
+  },
+  {
+   "participant": "BZ",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "he is spared the sale because he behaved as he was taught (action 10)"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "PB",
+   "ethics": "unmarked",
+   "cues": "he buys and experiments on a chimpanzee, but raises it lovingly; the dossier does not show him weighing it",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "DT",
+   "value": "endorsed",
+   "after": 10,
+   "because_of": [
+    10,
+    "development"
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "anti_determinist",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1 (actions with non-zero direction): action 2 (+1, condemned) = -1; action 5 (-1, endorsed) = -1; action 11 (-1, endorsed) = -1; sum -3, no positive side: negative. heredity_stance: ID1 (mind, asserts) condemned and built to test: anti_determinist. identity_stance: no made beings or identity ideas: unmarked."
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "The film contains no genetic science or practitioner: it mocks a folk belief in 'tainted blood' through a nurture experiment, so its message is anti-hereditarian (heredity_stance) rather than a view of genetics; the derived negative comes from counting a dean's prejudice as a genetic practice."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "directions of actions 2, 5, 11",
+   "chosen": "+1, -1, -1 (hereditary exclusion as eugenic selection, and its defeat)",
+   "alternative": "0 for all three (nature-versus-nurture only, which goes to heredity_stance)",
+   "why": "§4 says classifying by heredity is +1 and defeating a genetic classification is -1, but also that heredity-against-upbringing ideas point 0; a hereditary bar to marriage with no science is both; the choice flips the derived value from neutral to negative"
+  },
+  {
+   "where": "DT judgement change",
+   "chosen": "condemned, then endorsed after 10",
+   "alternative": "condemned throughout",
+   "why": "he concedes gracefully and blesses the marriage; the comedy forgives him"
+  }
+ ]
+}

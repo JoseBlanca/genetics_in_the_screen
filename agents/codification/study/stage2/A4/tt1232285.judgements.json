@@ -1,0 +1,157 @@
+{
+ "imdb_id": "tt1232285",
+ "analyst": "A4",
+ "central_conflict": "A sheriff sealed in a secret biosphere must find and cure a missing researcher whose DNA is turning him into a snake, a mutation caused by a jealous colleague's sabotage.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a jealous sabotage whose mutation was an accident; not the practice of genetics",
+   "cues": "the culprit's confession",
+   "evidence": [
+    "action 1",
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "quarantine",
+   "cues": "",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "a genetic diagnosis",
+   "cues": "it leads to the cure",
+   "evidence": [
+    "action 3",
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a confession",
+   "cues": "",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "making a gene-reversal cure",
+   "cues": "the scientists save Bob",
+   "evidence": [
+    "action 5",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "gene therapy that reverses the transformation",
+   "cues": "the hero's shot cures Bob",
+   "evidence": [
+    "action 6",
+    "a DNA-coated bullet that reverses Bob's transformation"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "protagonist",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "TM",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the scientists who make the cure",
+   "cues": "",
+   "evidence": [
+    "actions 3, 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "JR",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "his act was sabotage, not genetic science",
+   "cues": "",
+   "evidence": [
+    "action 1"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "BO",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "transformed by another's jealousy and cured by others: misfortune, then rescue"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "JR",
+   "ethics": "indifferent",
+   "cues": "tried to make a colleague sick out of jealousy (action 1)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 3:+1, 5:+1, 6:+1; tier 1 decides: +3 / -0, smaller side 0/3 -> positive"
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "A comic accident turns a man into a snake and the town's scientists reverse it with gene therapy."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1 direction",
+   "chosen": "0",
+   "alternative": "+1",
+   "why": "an accidental mutation by a scientist inside a research lab; I read it as sabotage, not science"
+  },
+  {
+   "where": "minimum set",
+   "chosen": "only action 6 and CA",
+   "alternative": "",
+   "why": "no antagonist; JR is a culprit revealed late"
+  }
+ ]
+}

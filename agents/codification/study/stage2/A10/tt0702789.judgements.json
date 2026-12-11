@@ -1,0 +1,174 @@
+{
+ "imdb_id": "tt0702789",
+ "analyst": "A10",
+ "central_conflict": "Mistaken for her dead astronaut double, Maggie is caught between a conspiracy leader, warped by the government's alien-DNA vaccines, who wants her body as proof of a cover-up, and the double's father, who cannot accept that she is not his daughter.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "a vaccine engineered from alien DNA",
+   "cues": "told only by the antagonist as his grievance; the episode, as the dossier gives it, does not settle it",
+   "evidence": [
+    "action 1",
+    "The Leader: \"In the early 1960s, the government began using Reticulan DNA to develop powerful vaccines\" [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "an unintended genetic alteration of children by a state programme",
+   "cues": "the harm (outcasts, freaks) is real in the Leader's account, but he is the antagonist and the government's man calls him a psychotic; no resolution given",
+   "evidence": [
+    "action 2 outcomes",
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "growing an astronaut in vats by gene-splicing",
+   "cues": "a failed scheme of the antagonist's conspiracy",
+   "evidence": [
+    "action 3 success failed",
+    "\"we could never get it quite right\" [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a DNA test used only to identify a person",
+   "cues": "a plot device for the mistaken identity",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a kidnapping for a conspiracy theory; nothing about genetics",
+   "cues": "the antagonist plans to kill the protagonist for her body; she is rescued",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a rescue",
+   "cues": "a father's rescue of the protagonist",
+   "evidence": [
+    "action 6 motive love"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "exposing a secret government genetic programme",
+   "cues": "voiced by the antagonist; not confirmed or refuted in the dossier",
+   "evidence": [
+    "action 10"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "LD",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product of the alteration, as such",
+   "cues": "antagonist who kidnaps the protagonist and plans to kill her",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SS",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the group that attempted the gene-splicing",
+   "cues": "antagonist conspiracy",
+   "evidence": [
+    "actions 3, 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MB",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist, not a practitioner",
+   "cues": "the series heroine",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "GV",
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "the sponsor of the alien-DNA vaccines",
+   "cues": "it rescues Maggie but hid the vaccine programme; thin evidence",
+   "evidence": [
+    "actions 1, 2, 6, 7"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MB",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "she is rescued by her double's father; luck, not her own act"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 3 (+1, condemned) = -1; actions 1, 2 (+1, unmarked) and 10 (-1, unmarked) = 0; sum -1: negative. ID1 not tested: heredity_stance unmarked. No identity idea judged: identity_stance unmarked."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "The genetic background is a secret government programme whose alien-DNA vaccines turned children into outcasts, and a conspiracy's failed gene-splicing; genetics appears as a hidden source of harm, though thinly."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "whole analysis",
+   "chosen": "based on a thin dossier",
+   "alternative": "unmarked for everything",
+   "why": "the dossier gives premise and dialogue but no resolution; the derived value rests on one action by the antagonist"
+  },
+  {
+   "where": "actions 1-2 judgement",
+   "chosen": "unmarked",
+   "alternative": "condemned",
+   "why": "the harm is told by the antagonist; rule 2 of §1 counts a character's view only as far as the story backs it, and the dossier does not say"
+  }
+ ]
+}

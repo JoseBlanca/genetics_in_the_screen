@@ -1,0 +1,231 @@
+{
+ "imdb_id": "tt0117716",
+ "analyst": "A11",
+ "central_conflict": "A government agent must stop a lethal lab-made bioweapon spilled near a presidential summit while the officials who built it in secret try to cover it up and silence him.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "urges a covert bio-warfare programme",
+   "cues": "the adviser's pitch begins the programme the film targets",
+   "evidence": [
+    "action 1",
+    "'the film's target is the secret government bioweapons programme and its cover-up'"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the making of a lab bioweapon virus",
+   "cues": "its first act kills the lab staff; its scientist calls them 'worse than war criminals'",
+   "evidence": [
+    "action 2 outcomes",
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "exposing a secret programme",
+   "cues": "the sole survivor, who wants the project stopped",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "urges the programme be stopped",
+   "cues": "borne out by the spill",
+   "evidence": [
+    "action 4",
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a theft for money that spills the pathogen: no view of the science",
+   "cues": "campers fall ill",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "containment of exposed people",
+   "cues": "no cue",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "destroying the released product to end its threat",
+   "cues": "no cue",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "covering up the programme protects it",
+   "cues": "the film's target is the cover-up",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the hero stops the made pathogen's threat",
+   "cues": "he saves the summit",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "urges silence that would protect the programme",
+   "cues": "the hero sets off to confront Black instead",
+   "evidence": [
+    "action 10"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "FA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the hero; not a practitioner",
+   "cues": "protagonist who protects and defies the cover-up",
+   "evidence": [
+    "actions 9, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BL",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "sponsor of the programme",
+   "cues": "the antagonist the hero goes after",
+   "evidence": [
+    "action 1",
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ML",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the maker",
+   "cues": "secret, lethal, lying to its own scientist, covering up",
+   "evidence": [
+    "actions 2, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BU",
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "a maker who repents and exposes the work",
+   "cues": "the whistleblower",
+   "evidence": [
+    "actions 3, 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "instigator of the programme",
+   "cues": "wants silence to protect his treaty",
+   "evidence": [
+    "actions 2, 10"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PG",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the covert programme",
+   "cues": "see actions 2, 4, 8",
+   "evidence": [
+    "actions 2, 4, 8"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "LS",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "the lab staff die in the accident; they were working on the programme (orders)"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "BU",
+   "ethics": "conflicted",
+   "cues": "worked on the project, was lied to, then calls for it to be stopped",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions) decides: 1: +1 x condemned = -1; 2: +1 x condemned = -1; 3: -1 x endorsed = -1; 4: -1 x endorsed = -1; 7: -1 x unmarked = +0; 8: +1 x condemned = -1; 9: -1 x endorsed = -1; 10: +1 x condemned = -1. Positive 0, negative 7 -> negative. heredity_stance: no idea of heredity. identity_stance: no being's identity at issue."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "a secret government bioweapon kills its own makers, spills on civilians and is covered up; the hero and the repentant scientist stand against it."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "minimum set",
+   "chosen": "no S9 actions",
+   "alternative": "",
+   "why": "the dossier states no ending or fates"
+  }
+ ]
+}

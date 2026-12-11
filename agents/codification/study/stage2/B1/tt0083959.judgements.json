@@ -1,0 +1,240 @@
+{
+ "imdb_id": "tt0083959",
+ "analyst": "B1",
+ "central_conflict": "A troubleshooter sent to a remote lab wants to destroy the lifeform the researchers engineered and are hiding, while they resist and keep its secret, and the creature kills the crew until it is destroyed.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "making a lifeform from synthetic DNA is genetic intervention",
+   "cues": "framed as horror: the creature mutates uncontrollably and kills the crew; its human DNA is hidden",
+   "evidence": [
+    "action 1 expression contrary",
+    "actions 2, 6",
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "hiding the design protects the project from being stopped",
+   "cues": "the protagonist opposes the secrecy; the deaths continue while it lasts",
+   "evidence": [
+    "action 3",
+    "action 6",
+    "He is the protagonist who opposes the secrecy of the researchers"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "destroying a being whose threat comes from its making renounces the work",
+   "cues": "the protagonist's decision, borne out by the killings that follow its obstruction",
+   "evidence": [
+    "action 4",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "urging that the product be kept alive carries the project on",
+   "cues": "the staff who resist are the ones killed; the creature kills as they resist",
+   "evidence": [
+    "action 5",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the product",
+   "cues": "the first sign of the danger",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the product, not of a practitioner",
+   "cues": "the killings are the horror of the film",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the creature's own act; its end comes by chance (a cancerous liver), not by an act for or against the science",
+   "cues": "the menace ends and the protagonist survives",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker; his stance enters through action 4",
+   "cues": "protagonist, proved right, survives",
+   "evidence": [
+    "actions 4, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "head of the research that made the creature",
+   "cues": "antagonist; hides the human DNA and resists ending the threat",
+   "evidence": [
+    "actions 1, 3, 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RT",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the makers of Subject 20",
+   "cues": "most are killed by their creation after resisting its termination",
+   "evidence": [
+    "actions 1, 5, 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "S20",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "antagonist; kills the crew",
+   "evidence": [
+    "actions 2, 6, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PJ",
+   "abstract": true,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the practice of making lifeforms from synthetic DNA",
+   "cues": "it produces the creature and is ended with it",
+   "evidence": [
+    "actions 1, 5, 8",
+    "practice_at_end S20 abolished"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JS",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "a lab technician killed first while cleaning the lab; no act of his leads to it"
+  },
+  {
+   "participant": "CR",
+   "action": 6,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "the group mixes the staff who hid the design and resisted (implied killed) with others; no clear link for the group"
+  },
+  {
+   "participant": "CT",
+   "action": 8,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "his illness, not his acts, makes him the means of the creature's death"
+  },
+  {
+   "participant": "S20",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "destroyed by its own nature (it eats and its genetic design self-destructs); the menace's end is the resolution"
+  },
+  {
+   "participant": "CO",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "the one who wanted to end the threat survives"
+  },
+  {
+   "participant": "TB",
+   "action": 8,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "survives; no act of hers is reported"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HA",
+   "ethics": "indifferent",
+   "cues": "hides the human DNA and resists terminating the creature while it kills (actions 3, 5); no struggle shown",
+   "changes": []
+  },
+  {
+   "participant": "BG",
+   "ethics": "indifferent",
+   "cues": "joins the resistance and the secrecy (actions 3, 5)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier actions: contributions [(1, -1), (3, -1), (4, -1), (5, -1)]; +0 / -4; smaller side 0/4 -> negative. No idea is coded; the creature is not treated as a person."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "a sci-fi horror in which a secret engineered lifeform kills the scientists who made and protected it, and the officer who wanted it destroyed is proved right"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 8, direction",
+   "chosen": "0",
+   "alternative": "−1 (the menace is ended)",
+   "why": "the ending is no one's act against the work; the readings give −1 to ending a threat from the being's making, but here the agent is the creature itself"
+  },
+  {
+   "where": "action 3, direction",
+   "chosen": "+1",
+   "alternative": "0",
+   "why": "a cover-up that protects the project carries the practice on; the readings name only 'hiding a result' against a regime as −1"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "imdb_id": "tt0059914",
+ "analyst": "A2",
+ "central_conflict": "A space commander, obstructed by his own superiors, must expose and stop a scientist who abducts and shrinks people for a secret eugenics programme and means to use the commander's girlfriend to make a perfect, immortal race.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the scientist's abductions serve his secret bio-engineering programme",
+   "cues": "the antagonist's illegal acts, the object of the hero's investigation",
+   "evidence": [
+    "action 1",
+    "Halstead becomes suspicious of Nurmi's illegal activities [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "exposing a secret programme resists it",
+   "cues": "the protagonist's investigation, borne out",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "argues against the programme",
+   "cues": "the protagonist's objection; he is proved right",
+   "evidence": [
+    "action 3",
+    "He disapproves of Nurmi's experiments [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the superiors stop the investigation without knowing the programme",
+   "cues": "the hero is freed by his allies; the confinement obstructs the plot's good side",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "using Gomez to make a genetically perfect, immortal race advances eugenics",
+   "cues": "deceit (seduction), the villain's aim, stopped by the hero",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "rescuing the subject from the eugenic experiment stops it",
+   "cues": "the resolution: the hero rescues his girlfriend",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "NU",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the scientist who practises the eugenics programme",
+   "cues": "antagonist; 'mad scientist', 'slimy' [web_1]; abducts and deceives",
+   "evidence": [
+    "action 1",
+    "action 5",
+    "described as a \"mad scientist\" [web_1]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the investigator; no genetics of his own",
+   "cues": "protagonist, rescuer",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the eugenics programme itself",
+   "cues": "the villain's secret, illegal aim",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "CG",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a victim as such",
+   "cues": "victim of seduction, rescued",
+   "evidence": [
+    "action 6"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CG",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "Rescued by Halstead: luck and his love, not her own acts; the film presents it as the right ending."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "NU",
+   "ethics": "indifferent",
+   "cues": "Abducts and shrinks people, deceives Gomez to use her body (actions 1, 5).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions with a direction) decides: 1:-1, 2:-1, 3:-1, 5:-1, 6:-1; +0 / -5; smaller side 0/5 (other tiers, not used: tier 2: PR:-1; tier 3: NU:-1)"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "The only geneticist is a villain abducting people for a eugenic master race, stopped by the hero."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "Nurmi's fate",
+   "chosen": "no fate coded",
+   "alternative": "",
+   "why": "The dossier does not state what becomes of him; the villain's fate, a key Celluloid-Closet cue, is missing."
+  }
+ ]
+}

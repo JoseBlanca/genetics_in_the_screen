@@ -1,0 +1,190 @@
+{
+ "imdb_id": "tt0093815",
+ "analyst": "A10",
+ "central_conflict": "Rival teams race to find the structure of DNA, and the brash intuitive pair at Cambridge, helped by a male-dominated world, beat the patient, methodical Rosalind Franklin to it.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "research into the structure of DNA advances genetic knowledge",
+   "cues": "Franklin's 'patient, dedicated laboratory work' is the film's counterweight and she is shown wronged by a male-built society",
+   "evidence": [
+    "action 1",
+    "action 3",
+    "She is presented as a victim of sexism [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "contested",
+   "direction": 0,
+   "direction_reason": "an idea about scientific method, not about genetic intervention",
+   "cues": "intuition wins the race, but the film sets it against Franklin's rigour and shows that the winners had an unfair advantage",
+   "evidence": [
+    "action 4",
+    "The story dramatizes the tension between the patient, dedicated laboratory work of Rosalind Franklin and the sometimes uninformed intuitive leaps of Watson and Crick [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "sexism in the scientific community, not a view of genetic intervention",
+   "cues": "the film 'highlights social injustices' and shows the male-built society favouring the Cambridge team",
+   "evidence": [
+    "The film highlights social injustices, specifically exemplifying a gender binary system that supports male norming [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "the discovery of the double helix founds molecular biology",
+   "cues": "the discovery is the triumphant resolution and establishes a field, but the film shows it won partly through a male-built society and uninformed leaps",
+   "evidence": [
+    "action 4 caused_by 3",
+    "The film ends with the establishment of the field of molecular biology through their work [wikipedia_en]",
+    "due to a male-built society, Watson and Crick were able to pull ahead [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "K1",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic knowledge gained",
+   "cues": "the structure is the prize of the race and the birth of molecular biology",
+   "evidence": [
+    "action 4 success achieved"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "JW",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "a geneticist and discoverer",
+   "cues": "protagonist and winner, but portrayed with 'uninformed intuitive leaps' and as benefiting from sexism",
+   "evidence": [
+    "action 2",
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "FC",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "a geneticist and discoverer",
+   "cues": "winner with Watson; the dossier gives him no traits of his own",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RF",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "a geneticist doing patient research",
+   "cues": "protagonist whose rigour the film values and whose defeat it presents as an injustice",
+   "evidence": [
+    "action 1",
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CT",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "the winning team of geneticists",
+   "cues": "as for Watson and Crick",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JW",
+   "action": 4,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "their own reasoning wins the race, but the film says a male-built society helped"
+  },
+  {
+   "participant": "FC",
+   "action": 4,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "as for Watson"
+  },
+  {
+   "participant": "RF",
+   "action": 4,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "overtaken partly because of sexism, not through any fault of her work"
+  },
+  {
+   "participant": "LP",
+   "action": 1,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "overtaken; nothing more is said"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "JW",
+   "ethics": "unmarked",
+   "cues": "no weighing of people against the work is shown; the dossier gives method, not ethics",
+   "changes": []
+  },
+  {
+   "participant": "RF",
+   "ethics": "unmarked",
+   "cues": "idem",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 (+1, endorsed) = +1; action 4 (+1, contested) = 0; sum +1: positive. heredity_stance and identity_stance: no ideas of heredity or identity: unmarked."
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "Science is shown as a gripping, competitive human adventure that founds molecular biology; the film criticises the sexism of the scientific world, not genetics."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 4 judgement",
+   "chosen": "contested",
+   "alternative": "endorsed",
+   "why": "the discovery is celebrated as the founding of a field, but the dossier's synopsis stresses the injustice of how it was won; no plot event decides it"
+  },
+  {
+   "where": "participants as scientists, direction +1",
+   "chosen": "+1 for each scientist",
+   "alternative": "0",
+   "why": "'makers and sponsors as participants: usually +1'; discoverers of knowledge are not makers of beings, but they are the practitioners the portrayal is about"
+  }
+ ]
+}

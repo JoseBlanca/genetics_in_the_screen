@@ -1,0 +1,149 @@
+{
+  "imdb_id": "tt0790746",
+  "analyst": "A1",
+  "central_conflict": "A team sent to a hostile planet fights to survive giant bears and a collapsing world while the company's owner, hiding the real goal, sacrifices them to keep a profitable regeneration serum.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a premise line: the plant is never made; a plot device",
+      "cues": "no cue",
+      "evidence": [
+        "action 1"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "agentless genetic change",
+      "cues": "the bears are a natural danger",
+      "evidence": [
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "DNA teleporting is a plot device to reach the planet, not an act of genetic science on anyone",
+      "cues": "a death is shrugged off ('every experiment has its downside') by a company that hid earlier deaths",
+      "evidence": [
+        "action 3"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a deduction explaining the monsters: plot device",
+      "cues": "",
+      "evidence": [
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "escape by the teleporter: plot device",
+      "cues": "the survivors return home",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "RC",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist",
+      "cues": "survives",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "AL",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist",
+      "cues": "survives, inherits the company",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "BE",
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "natural beings",
+      "cues": "a natural danger",
+      "evidence": [
+        "action 2"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "CC",
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "sponsor of a device, not of genetic science",
+      "cues": "its owner hid deaths and sabotaged the escape for a serum",
+      "evidence": [
+        "Synopsis"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "RC",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "survive by their own efforts"
+    },
+    {
+      "participant": "AL",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "survives and inherits the company"
+    }
+  ],
+  "scientist_ethics": [],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "neutral",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "neutral",
+    "identity_stance": "unmarked",
+    "working": "tier 1 (actions with a direction): none; tier 2 (abstract participants): none; tier 3 (makers and sponsors): none; nothing in any tier -> neutral"
+  },
+  "analyst_reading": {
+    "value": "neutral",
+    "reason": "Genetics is techno-babble for a teleporter and monster bears; the villainy is corporate greed for a non-genetic serum."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "plot devices",
+      "chosen": "direction 0 on every genetic element",
+      "alternative": "+1 for the DNA teleport",
+      "why": "Counting the teleport as genetic technology would make an endorsed escape decide a positive portrayal for a monster film; the device rule (3_judgements §4) prevents it."
+    }
+  ]
+}

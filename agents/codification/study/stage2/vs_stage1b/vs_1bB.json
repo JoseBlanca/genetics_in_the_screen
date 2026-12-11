@@ -1,0 +1,1285 @@
+{
+ "validation": {
+  "parse_errors": [],
+  "unknown_terms": {
+   "value=human, animal": 1
+  },
+  "nulls": [],
+  "missing_files": [
+   "B1/tt0040585.facts.json",
+   "B1/tt0040585.judgements.json",
+   "B1/tt0083959.facts.json",
+   "B1/tt0083959.judgements.json",
+   "B1/tt0388629.facts.json",
+   "B1/tt0388629.judgements.json",
+   "B1/tt0629615.facts.json",
+   "B1/tt0629615.judgements.json",
+   "B1/tt1706680.facts.json",
+   "B1/tt1706680.judgements.json",
+   "B2/tt13654226.facts.json",
+   "B2/tt13654226.judgements.json",
+   "B2/tt13721828.facts.json",
+   "B2/tt13721828.judgements.json",
+   "B2/tt23062732.facts.json",
+   "B2/tt23062732.judgements.json",
+   "B2/tt4981310.facts.json",
+   "B2/tt4981310.judgements.json",
+   "B2/tt9686194.facts.json",
+   "B2/tt9686194.judgements.json"
+  ],
+  "minimum_set_gaps": [
+   "A4/tt0598217: action 5 (ends a story (life harm))",
+   "A5/tt1017460: action 8 (ends a story (life harm))",
+   "A5/tt1017460: action 11 (protagonist/antagonist harms another)",
+   "A7/tt0076210: action 18 (ends a story (life harm))",
+   "A8/tt0090293: action 3 (ends a story (life harm))",
+   "A8/tt0090293: action 7 (ends a story (life harm))",
+   "A8/tt8589698: action 15 (ends a story (life harm))",
+   "A9/tt0076590: action 4 (ends a story (life harm))",
+   "A11/tt14979052: action 5 (ends a story (life harm))",
+   "A11/tt14979052: action 9 (ends a story (life harm))",
+   "A12/tt0500236: action 3 (ends a story (life harm))"
+  ],
+  "counts": {
+   "A1": 20,
+   "A2": 20,
+   "A3": 20,
+   "A4": 20,
+   "A5": 20,
+   "A6": 20,
+   "A7": 20,
+   "A8": 20,
+   "A9": 20,
+   "A10": 20,
+   "A11": 20,
+   "A12": 18,
+   "B1": 0,
+   "B2": 0
+  },
+  "coverage": {
+   "A": {
+    "works": 119,
+    "missing": [],
+    "extra": []
+   },
+   "B": {
+    "works": 10,
+    "missing": [
+     "tt0040585",
+     "tt0083959",
+     "tt0388629",
+     "tt0629615",
+     "tt13654226",
+     "tt13721828",
+     "tt1706680",
+     "tt23062732",
+     "tt4981310",
+     "tt9686194"
+    ],
+    "extra": [
+     "tt0008273",
+     "tt0059914",
+     "tt0071508",
+     "tt0076390",
+     "tt0112634",
+     "tt0394905",
+     "tt0562850",
+     "tt0660911",
+     "tt0909690",
+     "tt1630029"
+    ]
+   }
+  },
+  "adjudication": {},
+  "format_gaps": []
+ },
+ "coders": {
+  "works": [
+   "tt0008273",
+   "tt0059914",
+   "tt0071508",
+   "tt0076390",
+   "tt0112634",
+   "tt0394905",
+   "tt0562850",
+   "tt0660911",
+   "tt0909690",
+   "tt1630029"
+  ],
+  "units": {
+   "participants_A": 92,
+   "participants_B": 96,
+   "participants_matched": 83,
+   "ideas_A": 30,
+   "ideas_B": 24,
+   "ideas_matched": 19,
+   "actions_A": 107,
+   "actions_B": 112,
+   "actions_aligned": 92,
+   "actions_same_act": 82,
+   "relations_A": 67,
+   "relations_B": 69,
+   "relations_matched": 46,
+   "judged_A": 154,
+   "judged_B": 147,
+   "judged_both": 124
+  },
+  "slots": {
+   "participant.kind": {
+    "n": 83,
+    "alpha": 0.9768486039006594,
+    "agree": 0.9879518072289156,
+    "jaccard": 0.9939759036144579
+   },
+   "participant.hybrid": {
+    "n": 83,
+    "alpha": 0.9283543204515848,
+    "agree": 0.9879518072289156,
+    "jaccard": 0.9879518072289156
+   },
+   "participant.collectivity": {
+    "n": 83,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.origin": {
+    "n": 83,
+    "alpha": 0.5280320366132722,
+    "agree": 0.8795180722891566,
+    "jaccard": 0.8795180722891566
+   },
+   "participant.genetic_status": {
+    "n": 83,
+    "alpha": 0.8489356832227054,
+    "agree": 0.9518072289156626,
+    "jaccard": 0.9518072289156626
+   },
+   "participant.variant_origin": {
+    "n": 83,
+    "alpha": 0.8214285714285714,
+    "agree": 0.9518072289156626,
+    "jaccard": 0.9518072289156626
+   },
+   "participant.knows_origin": {
+    "n": 83,
+    "alpha": 0.7240802675585285,
+    "agree": 0.927710843373494,
+    "jaccard": 0.927710843373494
+   },
+   "participant.mind": {
+    "n": 83,
+    "alpha": 0.5521172638436482,
+    "agree": 0.8795180722891566,
+    "jaccard": 0.8795180722891566
+   },
+   "participant.life_stage": {
+    "n": 83,
+    "alpha": 0.7778675282714055,
+    "agree": 0.8795180722891566,
+    "jaccard": 0.8795180722891566
+   },
+   "participant.sex": {
+    "n": 83,
+    "alpha": 0.8296686280582224,
+    "agree": 0.8795180722891566,
+    "jaccard": 0.8795180722891566
+   },
+   "participant.gender": {
+    "n": 83,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.expertise": {
+    "n": 83,
+    "alpha": 0.7188797785113406,
+    "agree": 0.8072289156626506,
+    "jaccard": 0.8373493975903614
+   },
+   "participant.affiliation": {
+    "n": 83,
+    "alpha": 0.8713235294117647,
+    "agree": 0.9156626506024096,
+    "jaccard": 0.9156626506024096
+   },
+   "participant.real_person": {
+    "n": 83,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.narrative_role": {
+    "n": 83,
+    "alpha": 0.6081132433973019,
+    "agree": 0.6987951807228916,
+    "jaccard": 0.6987951807228916
+   },
+   "participant.attitude_to_own_work": {
+    "n": 83,
+    "alpha": 0.7114543864762459,
+    "agree": 0.927710843373494,
+    "jaccard": 0.927710843373494
+   },
+   "participant.method": {
+    "n": 83,
+    "alpha": 0.8494983277591973,
+    "agree": 0.963855421686747,
+    "jaccard": 0.963855421686747
+   },
+   "participant.life_outside_work": {
+    "n": 83,
+    "alpha": 0.8513959771840288,
+    "agree": 0.963855421686747,
+    "jaccard": 0.963855421686747
+   },
+   "participant.manner": {
+    "n": 83,
+    "alpha": 0.9481132075471698,
+    "agree": 0.9759036144578314,
+    "jaccard": 0.9759036144578314
+   },
+   "participant.practical_sense": {
+    "n": 83,
+    "alpha": 0.9481132075471698,
+    "agree": 0.9759036144578314,
+    "jaccard": 0.9759036144578314
+   },
+   "participant.warmth": {
+    "n": 83,
+    "alpha": 0.9257759784075573,
+    "agree": 0.963855421686747,
+    "jaccard": 0.963855421686747
+   },
+   "participant.fixation": {
+    "n": 83,
+    "alpha": 0.9278951201747997,
+    "agree": 0.963855421686747,
+    "jaccard": 0.963855421686747
+   },
+   "participant.mental_state": {
+    "n": 83,
+    "alpha": 0.9024822695035462,
+    "agree": 0.9518072289156626,
+    "jaccard": 0.9518072289156626
+   },
+   "participant.abstract": {
+    "n": 19,
+    "alpha": 0.9125295508274232,
+    "agree": 0.9473684210526315,
+    "jaccard": 0.9473684210526315
+   },
+   "participant.claim": {
+    "n": 19,
+    "alpha": 0.8195121951219513,
+    "agree": 0.9473684210526315,
+    "jaccard": 0.9473684210526315
+   },
+   "participant.polarity": {
+    "n": 19,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.borne_out": {
+    "n": 19,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.built_to_test": {
+    "n": 19,
+    "alpha": 0.8159203980099503,
+    "agree": 0.9473684210526315,
+    "jaccard": 0.9473684210526315
+   },
+   "action.act": {
+    "n": 92,
+    "alpha": 0.879112168053904,
+    "agree": 0.8913043478260869,
+    "jaccard": 0.8913043478260869
+   },
+   "action.agency": {
+    "n": 92,
+    "alpha": 0.9298581832119586,
+    "agree": 0.9891304347826086,
+    "jaccard": 0.9891304347826086
+   },
+   "action.stance": {
+    "n": 92,
+    "alpha": 0.5266425245732023,
+    "agree": 0.9456521739130435,
+    "jaccard": 0.9456521739130435
+   },
+   "action.technique": {
+    "n": 92,
+    "alpha": 0.5051267605633802,
+    "agree": 0.7391304347826086,
+    "jaccard": 0.7445652173913043
+   },
+   "action.trait": {
+    "n": 92,
+    "alpha": 0.7077299829642248,
+    "agree": 0.8369565217391305,
+    "jaccard": 0.8768115942028986
+   },
+   "action.by_heredity": {
+    "n": 92,
+    "alpha": 0.5536585365853659,
+    "agree": 0.9130434782608695,
+    "jaccard": 0.9130434782608695
+   },
+   "action.by_omission": {
+    "n": 92,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "action.defies": {
+    "n": 92,
+    "alpha": 0.4365151240717262,
+    "agree": 0.8152173913043478,
+    "jaccard": 0.8152173913043478
+   },
+   "action.expression": {
+    "n": 92,
+    "alpha": 0.8038059501474135,
+    "agree": 0.9565217391304348,
+    "jaccard": 0.9565217391304348
+   },
+   "action.purpose": {
+    "n": 92,
+    "alpha": 0.5433196826209368,
+    "agree": 0.5760869565217391,
+    "jaccard": 0.6413043478260869
+   },
+   "action.motive": {
+    "n": 92,
+    "alpha": 0.5802131123279561,
+    "agree": 0.6630434782608695,
+    "jaccard": 0.6793478260869565
+   },
+   "action.success": {
+    "n": 92,
+    "alpha": 0.6175338246617534,
+    "agree": 0.7934782608695652,
+    "jaccard": 0.7934782608695652
+   },
+   "action.backstory": {
+    "n": 92,
+    "alpha": 0.8218111002921129,
+    "agree": 0.9565217391304348,
+    "jaccard": 0.9565217391304348
+   },
+   "action.revealed_late": {
+    "n": 92,
+    "alpha": 0.6629834254143647,
+    "agree": 0.9891304347826086,
+    "jaccard": 0.9891304347826086
+   },
+   "action.technique(sentinels merged)": {
+    "n": 92,
+    "alpha": 0.43879999999999997,
+    "agree": 0.75,
+    "jaccard": null
+   },
+   "action.by_omission(yes/not)": {
+    "n": 92,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "action.agents": {
+    "n": 92,
+    "alpha": 0.7769516728624535,
+    "agree": 0.782608695652174,
+    "jaccard": 0.8043478260869565
+   },
+   "action.instigator": {
+    "n": 92,
+    "alpha": 0.5543831168831168,
+    "agree": 0.9347826086956522,
+    "jaccard": 0.9347826086956522
+   },
+   "action.beneficiary": {
+    "n": 92,
+    "alpha": 0.5416895730254718,
+    "agree": 0.5543478260869565,
+    "jaccard": 0.6289984472049689
+   },
+   "action.patients": {
+    "n": 92,
+    "alpha": 0.506797628316464,
+    "agree": 0.5108695652173914,
+    "jaccard": 0.6333592132505176
+   },
+   "patient.role": {
+    "n": 108,
+    "alpha": 0.9206642066420664,
+    "agree": 0.9537037037037037,
+    "jaccard": null
+   },
+   "patient.consent": {
+    "n": 108,
+    "alpha": 0.7831484211343006,
+    "agree": 0.8796296296296297,
+    "jaccard": null
+   },
+   "patient.outcomes(domain,valence)": {
+    "n": 108,
+    "alpha": 0.7401681857092502,
+    "agree": 0.7777777777777778,
+    "jaccard": 0.8302469135802469
+   },
+   "patient.outcome_valences": {
+    "n": 108,
+    "alpha": 0.8621441395229545,
+    "agree": 0.9074074074074074,
+    "jaccard": null
+   },
+   "relation.known_at_start": {
+    "n": 46,
+    "alpha": 0.4678362573099415,
+    "agree": 0.8913043478260869,
+    "jaccard": null
+   },
+   "relation.revealed_late": {
+    "n": 46,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "context.prominence": {
+    "n": 10,
+    "alpha": 0.7912087912087912,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "context.based_on_real_events": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.time": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.regime": {
+    "n": 10,
+    "alpha": 0.8376068376068376,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "context.access": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.realism": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.register": {
+    "n": 10,
+    "alpha": 0.7710843373493976,
+    "agree": 0.9,
+    "jaccard": 0.95
+   },
+   "context.audience": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.social_axis": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.practice_at_end": {
+    "n": 10,
+    "alpha": 0.09042553191489355,
+    "agree": 0.1,
+    "jaccard": 0.1
+   },
+   "context.practice_at_end(ids mapped)": {
+    "n": 10,
+    "alpha": 0.7888888888888889,
+    "agree": 0.8,
+    "jaccard": null
+   },
+   "context.practice_at_end(values)": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "coding_basis": {
+    "n": 10,
+    "alpha": 0.0,
+    "agree": 0.9,
+    "jaccard": null
+   }
+  },
+  "relations_f1_mean": 0.6452783473836106,
+  "judgement": {
+   "n": 124,
+   "alpha": 0.7426815293259714,
+   "agree": 0.8387096774193549,
+   "by_kind": {
+    "participant": {
+     "n": 42,
+     "alpha": 0.8282462493533368
+    },
+    "action": {
+     "n": 82,
+     "alpha": 0.7024529378208786
+    }
+   },
+   "confusion": {
+    "endorsed|endorsed": 39,
+    "contested|contested": 1,
+    "unmarked|unmarked": 11,
+    "condemned|condemned": 53,
+    "endorsed|condemned": 2,
+    "unmarked|endorsed": 3,
+    "endorsed|unmarked": 2,
+    "unmarked|condemned": 4,
+    "condemned|unmarked": 2,
+    "condemned|endorsed": 2,
+    "contested|condemned": 1,
+    "endorsed|contested": 2,
+    "contested|endorsed": 2
+   }
+  },
+  "direction": {
+   "n": 46,
+   "alpha": 0.7606163096580233,
+   "agree": 0.8478260869565217,
+   "by_kind": {
+    "action": {
+     "n": 40,
+     "alpha": 0.7319437712069802,
+     "agree": 0.825
+    },
+    "participant": {
+     "n": 6,
+     "alpha": 1.0,
+     "agree": 1.0
+    }
+   },
+   "confusion": {
+    "1|0": 3,
+    "-1|0": 2,
+    "0|1": 1,
+    "0|-1": 1
+   }
+  },
+  "unit_coding": {
+   "works": [],
+   "derived": {
+    "science_valence": {
+     "n": 0,
+     "alpha": null,
+     "agree": null
+    },
+    "heredity_stance": {
+     "n": 0,
+     "alpha": null,
+     "agree": null
+    },
+    "overall_portrayal": {
+     "n": 0,
+     "alpha": null,
+     "agree": null
+    },
+    "identity_stance": {
+     "n": 0,
+     "alpha": null,
+     "agree": null
+    }
+   }
+  },
+  "fate_earned": {
+   "n": 37,
+   "alpha": 0.9013513513513514
+  },
+  "scientist_ethics": {
+   "n": 9,
+   "alpha": 0.8380952380952381
+  },
+  "derived": {
+   "science_valence": {
+    "n": 10,
+    "alpha": 0.5308641975308641,
+    "agree": 0.8
+   },
+   "heredity_stance": {
+    "n": 10,
+    "alpha": 0.4328358208955223,
+    "agree": 0.8
+   },
+   "overall_portrayal": {
+    "n": 10,
+    "alpha": 0.5308641975308641,
+    "agree": 0.8
+   },
+   "identity_stance": {
+    "n": 10,
+    "alpha": 0.7466666666666666,
+    "agree": 0.9
+   }
+  },
+  "per_work": {
+   "tt0008273": {
+    "title": "Married in Name Only",
+    "participants": "4/5/4",
+    "actions": "6/5/5",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "neutral"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "neutral"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A bride who learns her groom's family carries insanity must choose between a childless, sexless marriage that spares her shame and the family life she wants, until it turns out he was adopted.",
+     "A bride who learns that madness runs in her fiance's family must choose between marrying him in a childless, loveless union to avoid public shame and her wish for a real marriage and children, until his adoption frees them from the inherited taint."
+    ]
+   },
+   "tt0059914": {
+    "title": "The Wild, Wild Planet (1965)",
+    "participants": "7/8/7",
+    "actions": "6/6/6",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A space commander, obstructed by his own superiors, must expose and stop a scientist who abducts and shrinks people for a secret eugenics programme and means to use the commander's girlfriend to make a perfect, immortal race.",
+     "A space commander, obstructed by his own superiors, must expose and stop a scientist who abducts and shrinks people for an alien planet and wants to fuse himself with the commander's girlfriend to found a perfect immortal race."
+    ]
+   },
+   "tt0071508": {
+    "title": "Flesh for Frankenstein (1973)",
+    "participants": "9/9/9",
+    "actions": "12/14/10",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "A baron who assembles obedient bodies from corpses to found a new race kills a man for his head and treats his creations as objects of command and lust, until the creature recovers its former self and turns on him.",
+     "A baron who kills and dismembers people to build an obedient master race of sexually perfect creatures is destroyed by his own creature, in whom the murdered man's memory and will return."
+    ]
+   },
+   "tt0076390": {
+    "title": "My Daughter Hildegart",
+    "participants": "8/8/8",
+    "actions": "10/9/9",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "A mother who conceived and drilled her daughter to be a perfect model woman cannot bear the daughter growing into a person with her own desires, and kills her rather than lose her creation.",
+     "A mother who bred and drilled her daughter to be a perfect woman for a cause cannot bear the daughter becoming her own person and falling in love, and kills her rather than lose her creation."
+    ]
+   },
+   "tt0112634": {
+    "title": "Carnosaur 2",
+    "participants": "11/14/9",
+    "actions": "12/15/12",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A repair crew sent into a secret military waste site must survive the lab-made dinosaurs hatched there and destroy them, while the officer leading them hides the truth and wants the animals kept for research.",
+     "Civilian technicians trapped in a secret nuclear waste site must survive dinosaurs that the government kept for research and hid from them, while their military leader tries to keep the secret and the creatures alive."
+    ]
+   },
+   "tt0394905": {
+    "title": "Miri",
+    "participants": "14/12/11",
+    "actions": "14/12/11",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A landing party infected by the plague left by an old life-extension experiment must win the trust of the hostile ageless children who hold what they need, and find a cure before the disease kills them all.",
+     "A starship crew, infected by the plague a failed life-extension experiment left on a planet of ageless children, must win the trust of the hostile children and find a cure before the disease kills them all."
+    ]
+   },
+   "tt0562850": {
+    "title": "Doctor Who: Genesis of the Daleks (1975)",
+    "participants": "12/11/10",
+    "actions": "15/15/11",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "Sent to stop a scientist from creating a race of merciless war creatures, the Doctor holds the means to destroy them at their birth and must decide whether he has the right to wipe out a whole species before it has done its evil.",
+     "Sent to stop the creation of the Daleks, the Doctor must decide whether he has the right to destroy a race at its birth, while their creator Davros eliminates everyone who opposes his project and is finally killed by his own creations."
+    ]
+   },
+   "tt0660911": {
+    "title": "NightMan: Constant Craving (1998)",
+    "participants": "5/5/5",
+    "actions": "9/11/9",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A vampire countess who wants to become human again must take the blood she needs from innocent men while escaping the vampire lover who controls her, and the hero must stop the killings without destroying the woman who seeks to be freed.",
+     "A vampire countess who wants to become human again needs a man's blood to finish her cure and must escape the vampire lover who controls her, while the hero has to protect his father and keep his secret identity."
+    ]
+   },
+   "tt0909690": {
+    "title": "The Take No Prisoners Syndrome (Men in Black: The Series)",
+    "participants": "7/8/7",
+    "actions": "8/11/7",
+    "derived": {
+     "science_valence": [
+      "neutral",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "neutral",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "Trapped agents must stop a prison break run by an inmate's clone, whom they try to turn against the original by warning that a copy is disposable.",
+     "Trapped agents must stop a prison break run by an imprisoned villain's clone, whom the agents try to turn by warning that his original will discard him once he is free."
+    ]
+   },
+   "tt1630029": {
+    "title": "Avatar: The Way of Water (2022)",
+    "participants": "15/16/13",
+    "actions": "15/14/12",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "A former human turned Na'vi chief flees with his family to a sea clan to protect them from a colonel brought back in a Na'vi body to hunt him, and must choose between running to keep his children safe and standing to fight.",
+     "A family fleeing a colonial corporation that has resurrected their old enemy in a new body must find acceptance among a people who mock their mixed traits, and decide between running to protect their children and standing to fight."
+    ]
+   }
+  }
+ },
+ "evidence": {
+  "A": {
+   "slots": {
+    "manner": {
+     "filled": 6,
+     "n": 1109
+    },
+    "practical_sense": {
+     "filled": 3,
+     "n": 1109
+    },
+    "warmth": {
+     "filled": 20,
+     "n": 1109
+    },
+    "fixation": {
+     "filled": 7,
+     "n": 1109
+    },
+    "mental_state": {
+     "filled": 17,
+     "n": 1109
+    },
+    "method": {
+     "filled": 4,
+     "n": 1109
+    },
+    "attitude_to_own_work": {
+     "filled": 92,
+     "n": 1109
+    },
+    "life_outside_work": {
+     "filled": 3,
+     "n": 1109
+    }
+   },
+   "traits_filled": 53,
+   "traits_n": 5545,
+   "actions": {
+    "actions": 1484,
+    "argue": 190,
+    "motive_not_stated": 593,
+    "purpose_not_stated": 237
+   }
+  },
+  "B": {
+   "slots": {
+    "manner": {
+     "filled": 0,
+     "n": 80
+    },
+    "practical_sense": {
+     "filled": 0,
+     "n": 80
+    },
+    "warmth": {
+     "filled": 2,
+     "n": 80
+    },
+    "fixation": {
+     "filled": 2,
+     "n": 80
+    },
+    "mental_state": {
+     "filled": 1,
+     "n": 80
+    },
+    "method": {
+     "filled": 0,
+     "n": 80
+    },
+    "attitude_to_own_work": {
+     "filled": 8,
+     "n": 80
+    },
+    "life_outside_work": {
+     "filled": 1,
+     "n": 80
+    }
+   },
+   "traits_filled": 5,
+   "traits_n": 400,
+   "actions": {
+    "actions": 112,
+    "argue": 10,
+    "motive_not_stated": 52,
+    "purpose_not_stated": 22
+   }
+  }
+ },
+ "site": null,
+ "tensions": null,
+ "reading_vs_derived": {
+  "A1": {
+   "n": 10,
+   "differ": 1,
+   "units_n": 11,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0275847",
+     "title": "Lilo & Stitch (2002)",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "The illegal making of a weapon is condemned, but the creature and its 'mad' maker are both redeemed and welcomed into the family: the science's product is loved."
+    }
+   ]
+  },
+  "A2": {
+   "n": 10,
+   "differ": 1,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0289043",
+     "title": "28 Days Later (2002)",
+     "derived": "mixed",
+     "reading": "negative",
+     "reason": "A virus from a laboratory's experiments wrecks Britain; the activists' release is blamed, but the science is the source of the catastrophe."
+    }
+   ]
+  },
+  "A3": {
+   "n": 10,
+   "differ": 2,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0008273",
+     "title": "Married in Name Only",
+     "derived": "positive",
+     "reading": "mixed",
+     "reason": "the film accepts the eugenic premise and its duty, but its emotional weight is the suffering that duty causes; the happy end dodges the question by a twist"
+    },
+    {
+     "work": "tt0993807",
+     "title": "Boston Legal, S4E18 \"Indecent Proposals\"",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "the lawyers attack cloned meat and the industry's secrecy, but in a comic register where the safety case stands and the judge settles nothing"
+    }
+   ]
+  },
+  "A4": {
+   "n": 10,
+   "differ": 1,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0708767",
+     "title": "Star Trek: The Next Generation, \"Rightful Heir\" (1993)",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "Cloning is the means of a pious fraud, but the episode cares about faith and what makes a person, not about the science; it neither blames nor praises it."
+    }
+   ]
+  },
+  "A5": {
+   "n": 10,
+   "differ": 2,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt1756750",
+     "title": "Starbuck (2011)",
+     "derived": "negative",
+     "reading": "positive",
+     "reason": "A warm comedy in which the donation gives a feckless man 533 children and a family; the clinic is the only negative note."
+    },
+    {
+     "work": "tt6078822",
+     "title": "The Escape (2016)",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "An action short with cloning as premise; the clone is a person to protect and her maker turns out a mother, but genetics itself is barely judged."
+    }
+   ]
+  },
+  "A6": {
+   "n": 10,
+   "differ": 3,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0660911",
+     "title": "NightMan: Constant Craving (1998)",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "the genetics is a pseudo-scientific gloss on a vampire's cure in an action episode; it works and frees a sympathetic woman, but the episode says nothing about genetic science as such"
+    },
+    {
+     "work": "tt1078588",
+     "title": "My Sister's Keeper (2009)",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "the film does not condemn the selection that gave Anna life, which it frames as love; it condemns using her body without her say, a medical rather than a genetic act"
+    },
+    {
+     "work": "tt9005184",
+     "title": "Dual (2022)",
+     "derived": "mixed",
+     "reading": "negative",
+     "reason": "a satire in which cloning to escape death leads to a duel law, a murder and a copy trapped in the same unhappy life: the technology solves nothing"
+    }
+   ]
+  },
+  "A7": {
+   "n": 10,
+   "differ": 4,
+   "units_n": 6,
+   "units_differ": 1,
+   "works": [
+    {
+     "work": "tt0088960",
+     "title": "Creator",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "A warm comedy about grief: the cloning is a fixation the lovable scientist outgrows for love, not a warning about genetics; the villain is the careerist who attacks his science."
+    },
+    {
+     "work": "tt0374455",
+     "title": "Stargate Atlantis",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "The heroes' genetic medicine is a routine and useful part of their world (ATA therapy, cures), but their wartime genetic projects keep going wrong and breed the series' worst villain, a geneticist."
+    },
+    {
+     "work": "tt0374455 [The Gift]",
+     "title": "Stargate Atlantis",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "A genetic test explains Teyla's gift; the old Wraith experiment is told, not judged."
+    },
+    {
+     "work": "tt0708912",
+     "title": "Star Trek: Voyager, \"In the Flesh\"",
+     "derived": "mixed",
+     "reading": "neutral",
+     "reason": "Genetics is the mechanism of a disguise in a parable about mutual fear; neither the alteration nor the DNA tests are judged, and the ending is a friendly exchange."
+    },
+    {
+     "work": "tt1329675",
+     "title": "Family Guy, \"Family Gay\"",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "The gene is a comic device for an argument about accepting homosexuality; the episode says nothing for or against genetic science, beyond using it to show orientation is inborn."
+    }
+   ]
+  },
+  "A8": {
+   "n": 10,
+   "differ": 1,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt8589698",
+     "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "the mutagen gave life to the heroes and a reversing agent saves the city, while the corporation that exploits mutation is the villain; I read the science as double-edged, not condemned."
+    }
+   ]
+  },
+  "A9": {
+   "n": 10,
+   "differ": 2,
+   "units_n": 2,
+   "units_differ": 1,
+   "works": [
+    {
+     "work": "tt0040585",
+     "title": "Michurin (Life in Bloom)",
+     "derived": "positive",
+     "reading": "mixed",
+     "reason": "The film celebrates planned intervention in heredity but presents 'genetics' by name (Mendelism, genes and chromosomal mutations) as a reactionary pseudo-science; the derived value counts the Lysenkoist breeding as genetics and misses that the work is against the science the site's portrayal is about."
+    },
+    {
+     "work": "tt0388629 [Egghead]",
+     "title": "One Piece",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "The arc contrasts a good scientist who wants science to bring peace with a cruel one who experiments on people; the science is weaponised by the state, but its best practitioner is the hero's ally and its martyr."
+    },
+    {
+     "work": "tt6806448",
+     "title": "Fast & Furious Presents: Hobbs & Shaw",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "The virus is a MacGuffin in a buddy action film; its maker is sympathetic and meant it for vaccines, but nothing in the film is a view of genetic science."
+    }
+   ]
+  },
+  "A10": {
+   "n": 10,
+   "differ": 1,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0043325",
+     "title": "Bedtime for Bonzo",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "The film contains no genetic science or practitioner: it mocks a folk belief in 'tainted blood' through a nurture experiment, so its message is anti-hereditarian (heredity_stance) rather than a view of genetics; the derived negative comes from counting a dean's prejudice as a genetic practice."
+    }
+   ]
+  },
+  "A11": {
+   "n": 10,
+   "differ": 2,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0080933",
+     "title": "Island Claws",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "a creature feature where lab tinkering is only one suggested cause beside a nuclear spill; the film never settles it or judges the scientists, so it says little about genetics."
+    },
+    {
+     "work": "tt1244659",
+     "title": "Extraordinary Measures",
+     "derived": "neutral",
+     "reading": "positive",
+     "reason": "biomedical research, a difficult scientist and even the drug company end up saving two children with a genetic disease; the work celebrates research for genetic disease, although the therapy is not genetic."
+    }
+   ]
+  },
+  "A12": {
+   "n": 9,
+   "differ": 2,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt0500236",
+     "title": "Blake's 7: Children of Auron (1980)",
+     "derived": "mixed",
+     "reading": "positive",
+     "reason": "Auron's cloning and its scientists are sympathetic and the practice is saved at the end; what the episode condemns is Servalan's plague, murders and selfish wish to copy herself, i.e. a villain abusing a good science."
+    },
+    {
+     "work": "tt20562862",
+     "title": "Bigfoot vs Krampus (2021)",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "Cloning is a matter-of-fact background of a comic space saga; Kali's refusal to re-clone her lover is about loving one person, not a verdict on cloning, which stays available in Jekyll's lab."
+    }
+   ]
+  },
+  "B1": {
+   "n": 0,
+   "differ": 0,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": []
+  },
+  "B2": {
+   "n": 0,
+   "differ": 0,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": []
+  }
+ }
+}

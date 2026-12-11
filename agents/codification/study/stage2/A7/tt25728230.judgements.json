@@ -1,0 +1,134 @@
+{
+ "imdb_id": "tt25728230",
+ "analyst": "A7",
+ "central_conflict": "Doctors race to diagnose a boy whose unexplained seizures already killed his brother, among other hospital cases with no conflict tied to genetics.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "natural inheritance",
+   "cues": "",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic sequencing and a database search diagnose a disease",
+   "cues": "the case is solved by it",
+   "evidence": [
+    "action 2",
+    "\"If Jason's genetic mutation has been documented even once, we'll find it.\" [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a drug therapy; no gene altered or selected",
+   "cues": "saves the boy",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist clinician; not a maker",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "clinician-scientist; not a maker",
+   "cues": "",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic diagnosis",
+   "cues": "",
+   "evidence": [
+    "action 2"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JR",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "saved by diagnosis and treatment"
+  },
+  {
+   "participant": "AX",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "died undiagnosed years before"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HA",
+   "ethics": "scrupulous",
+   "cues": "rules out other causes, orders the test, treats (actions 2, 3)",
+   "changes": []
+  },
+  {
+   "participant": "SO",
+   "ethics": "unmarked",
+   "cues": "",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "tier 1 decides: contributions [(2, 1)]; +1 / -0; smaller side 0/1"
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "Genetic sequencing solves a deadly case and saves a child."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "minimum set",
+   "chosen": "HA and action 3",
+   "alternative": "",
+   "why": "No protagonist or antagonist act harms another participant."
+  },
+  {
+   "where": "fate AX via action 1",
+   "chosen": "the transmit as the act that ends his story",
+   "alternative": "no action",
+   "why": "His death is an outcome of the transmit (2.8)."
+  }
+ ]
+}

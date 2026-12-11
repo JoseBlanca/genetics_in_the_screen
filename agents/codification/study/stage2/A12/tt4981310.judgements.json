@@ -1,0 +1,191 @@
+{
+ "imdb_id": "tt4981310",
+ "analyst": "A12",
+ "central_conflict": "A drug-enhanced consultant chafing under FBI restrictions breaks the rules to prove that a biolab owner is killing men who carry an inherited marker with a targeted virus, to stop a general's vote against weapons funding.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "engineering a virus that targets an inherited marker",
+   "cues": "a murder weapon made for an army client",
+   "evidence": [
+    "Amos runs a biolab, Eukaryote, whose only client is the army [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "deploying the genetically targeted virus",
+   "cues": "murder to keep weapons funding; the culprit is arrested",
+   "evidence": [
+    "he released the virus to kill a general whose swing vote threatened funding for biological-weapons research [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "the acts of a pathogen",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "exposing a secret genetic weapon",
+   "cues": "the protagonist's insight drives the case",
+   "evidence": [
+    "Together they unravel a plot to target an army general with a genetically engineered virus [https://limitlesscbs.fandom.com/wiki/Badge!_Gun!]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "exposing the weapon to the FBI",
+   "cues": "the protagonist explains the science",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "lying to protect the weapon programme",
+   "cues": "the antagonist's denial is disproved",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "an insider exposes the lab's work",
+   "cues": "leads to the arrest",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "arresting the maker ends his use of the weapon",
+   "cues": "the case is closed",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MA",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "maker of the targeted virus",
+   "cues": "antagonist, arrested",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "EU",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the lab whose only client is the army",
+   "cues": "",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BF",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "investigator",
+   "cues": "protagonist",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RH",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "investigator",
+   "cues": "protagonist",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MA",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "arrested for the killings"
+  },
+  {
+   "participant": "VC",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "killed for carrying an inherited marker"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MA",
+   "ethics": "indifferent",
+   "cues": "kills by a weapon he made, for funding",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1: 1, 2, 6 (+1, condemned) −1 each; 4, 5, 7, 8 (−1, endorsed) −1 each. Sum −7: negative."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "Genetics appears as a targeted bioweapon made by a lab working for the army and used for murder; the hero's understanding of the science is admired, but the science's only use shown is to kill."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "actions 4, 5, 8, direction",
+   "chosen": "−1 (exposing and stopping a secret genetic weapon)",
+   "alternative": "0 (a police procedural: solving a crime shows nothing about genetics)",
+   "why": "under the worked reading every investigative step is −1 and endorsed, so a procedural piles up negative weight from its genre alone"
+  }
+ ]
+}

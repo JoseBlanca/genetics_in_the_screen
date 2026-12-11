@@ -1,0 +1,213 @@
+{
+ "imdb_id": "tt1706680",
+ "analyst": "A4",
+ "central_conflict": "A palaeobotanist must stop a runaway plant, grown from ancient seeds her colleague modified to absorb toxins, before it covers the planet, while an obstructive official stands in the way.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "genetic modification of ancient seeds",
+   "cues": "the modified plant threatens to cover the planet and destroy all life",
+   "evidence": [
+    "action 1",
+    "action 4",
+    "the consequence is that they will grow to cover the entire planet, destroying all life in their path"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an illicit sale; not the practice",
+   "cues": "",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a shooting in a criminal deal",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the product",
+   "cues": "the menace",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "identifying the modification serves to stop it, not to advance genetic work",
+   "cues": "the scientist hero's insight",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "obstruction, not about genetics",
+   "cues": "the formulaic obstructive official",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "an act of the product",
+   "cues": "the obstructive official is devoured",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "destroying a product whose threat comes from its modification",
+   "cues": "the resolution",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JS",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker; a palaeobotanist who fights the product",
+   "cues": "protagonist",
+   "evidence": [
+    "actions 5, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "OF",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "antagonist devoured by the menace",
+   "evidence": [
+    "actions 6, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PL",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "the menace",
+   "evidence": [
+    "actions 4, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JF",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the scientist who modified the seeds",
+   "cues": "his work is the cause of the disaster",
+   "evidence": [
+    "action 1"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "SE",
+   "action": 3,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "shot during his illicit deal (action 2)"
+  },
+  {
+   "participant": "OF",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "devoured by the menace after obstructing the right action (action 6)"
+  },
+  {
+   "participant": "PL",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "destroyed because of the runaway nature its modification gave it"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "JF",
+   "ethics": "unmarked",
+   "cues": "aimed at toxin-absorbing plants; nothing on his weighing (action 1)",
+   "changes": []
+  },
+  {
+   "participant": "JS",
+   "ethics": "unmarked",
+   "cues": "acts to save the world; no weighing shown",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:-1, 8:-1; tier 1 decides: +0 / -2, smaller side 0/2 -> negative"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "A well-meant genetic modification of ancient seeds becomes a world-ending runaway plant that must be destroyed."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 5 direction",
+   "chosen": "0",
+   "alternative": "+1",
+   "why": "a scientist's knowledge of the modification could count as knowledge gained by genetics; I read it as part of resisting the product. With +1 the tier would be mixed at exactly one third"
+  },
+  {
+   "where": "action 1 judgement",
+   "chosen": "condemned",
+   "alternative": "contested",
+   "why": "the aim (absorbing toxins) is benign; only the consequence is condemned"
+  }
+ ]
+}

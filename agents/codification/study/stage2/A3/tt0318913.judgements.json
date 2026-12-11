@@ -1,0 +1,250 @@
+{
+ "imdb_id": "tt0318913",
+ "analyst": "A3",
+ "central_conflict": "Four mutant turtles and their mutant rat master fight criminals and a black-ops agent who experiments on mutants and alien DNA to build super-soldiers, whose leaked experiments set off a mutant outbreak.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "accidental alien mutagen, no human agent",
+   "cues": "the premise of the heroes",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "experiments on mutants for a super-soldier scheme",
+   "cues": "Bishop is the antagonist",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "extracting mutant DNA from a captive",
+   "cues": "idem",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "making genetically modified alien clones",
+   "cues": "they cause the outbreak",
+   "evidence": [
+    "action 4",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "release of made beings in a staged hoax",
+   "cues": "Bishop: 'I've unleashed this plague?'",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "spread of a made pathogen",
+   "cues": "",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "the scientist explains",
+   "cues": "",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "contain the outbreak to protect his programme from exposure",
+   "cues": "he wants it neutralised 'before anyone ... tracks it back to my work'",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "cloning bodies for a super-soldier race",
+   "cues": "villains' project",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "self-cloning",
+   "cues": "the body deteriorates",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "asking a villain for a cure",
+   "cues": "outcome not given",
+   "evidence": [
+    "action 11"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "TU",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonists, mutated beings",
+   "cues": "heroes",
+   "evidence": [
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SP",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BI",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "instigator and practitioner of the genetic programme",
+   "cues": "recurring antagonist",
+   "evidence": [
+    "actions 2-5, 8, 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ST",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the genetic scientist",
+   "cues": "'the mad scientist Baxter Stockman'",
+   "evidence": [
+    "actions 4, 7, 9, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PS",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the super-soldier programme",
+   "cues": "",
+   "evidence": [
+    "actions 2, 3, 9"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "ST",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "his own clone body deteriorates"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "BI",
+   "ethics": "indifferent",
+   "cues": "experiments on captives, fears exposure more than harm",
+   "changes": []
+  },
+  {
+   "participant": "ST",
+   "ethics": "indifferent",
+   "cues": "no weighing of harm shown",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "person_defines",
+  "working": "actions: 2:-1, 3:-1, 4:-1, 5:-1, 8:-1, 9:-1, 10:-1 (+0/-7); decided by tier 'actions': negative | heredity_stance: no idea about heredity | identity_stance: the mutated beings are the heroes and the experiments on them as specimens are condemned; no idea states it"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "the genetic scientists are the villains and their work unleashes a plague; mutation itself is only the heroes' premise"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "identity_stance",
+   "chosen": "person_defines",
+   "alternative": "unmarked",
+   "why": "inferred from the made beings' roles, with no identity idea in the dossier"
+  }
+ ]
+}

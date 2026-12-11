@@ -6,6 +6,13 @@ the codebook after the pilot) and `../pilot/results.md` (what the pilot found). 
 curator decides methodology (ask before changing the codebook, the rulings or the rubric); never
 read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs/web_jblanca`.
 
+## Stage 2 has run (2026-12-11, evening)
+
+All 32 agents finished. The results, the ranked feedback and the points for the curator are in
+`stage2/results.md`; the launch log is `stage2/launch.md`. The next step is the curator's decisions on
+`stage2/results.md` §6. Nothing is running. The section below is kept as the record of how the run
+was launched.
+
 ## Start here: launch stage 2 (state on 2026-12-11, end of day)
 
 Everything is decided, written and committed; nothing is running. The next session launches stage

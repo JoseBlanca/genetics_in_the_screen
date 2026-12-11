@@ -1,0 +1,227 @@
+{
+ "imdb_id": "tt0040585",
+ "analyst": "A9",
+ "central_conflict": "A self-taught plant breeder fights the indifference of the tsarist state, the church and academic Mendelian scientists, who say heredity cannot be steered, to prove he can plan and create inherited changes, and the Soviet state vindicates him.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "creating new heritable varieties by crossing advances intervention in heredity",
+   "cues": "the protagonist's planned hybrids show the new qualities he predicted; the story follows and vindicates him",
+   "evidence": [
+    "action 1 expression as_predicted",
+    "\"These new qualities, gentlemen, break Mendel Law.\""
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "steering heredity by mentor grafts advances intervention in heredity",
+   "cues": "presented as Michurin's method, borne out and adopted by the state",
+   "evidence": [
+    "action 2",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "turning down a foreign job says nothing about genetics itself",
+   "cues": "the protagonist stays to serve his country; the story follows him",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "the state's refusal to acknowledge him holds back the practice",
+   "cues": "the tsarist government is grouped with the church and 'idealistic science' as obstacles; the revolution reverses it",
+   "evidence": [
+    "action 5",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "the priest asserts heredity cannot be changed: the practice cannot work",
+   "cues": "the speaker is an antagonist; events (the lilies, state adoption) prove him wrong",
+   "evidence": [
+    "action 6 (PR) stance for ID",
+    "ID borne_out no"
+   ],
+   "agent": "PR"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "the academics assert changes are random and not inheritable: the practice cannot work",
+   "cues": "antagonists refuted by the story",
+   "evidence": [
+    "action 6 (AC)",
+    "ID borne_out no"
+   ],
+   "agent": "AC"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "argues against the claim that heredity cannot be steered: stance against × idea −1 = +1",
+   "cues": "the protagonist's argument is borne out",
+   "evidence": [
+    "action 6 (MI) stance against ID"
+   ],
+   "agent": "MI"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the state takes up and extends the practice",
+   "cues": "the ending: Lenin's support, the work extended to collective farms, laboratories full of breeders",
+   "evidence": [
+    "action 7",
+    "The film ends with Lenin's support, Michurin's work extended to collective farms and the far North"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the maker and practitioner of the breeding",
+   "cues": "protagonist, vindicated and rewarded",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "an opponent of the practice",
+   "cues": "antagonist whose faith-based doctrine the story refutes",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AC",
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "opponents of the practice",
+   "cues": "antagonists; 'idealistic science' refuted",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "the idea holds that intervention in heredity cannot work",
+   "cues": "borne_out no; voiced by antagonists",
+   "evidence": [
+    "ID borne_out no"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PRAC",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the practice of planned breeding",
+   "cues": "it ends continuing and spreading openly, under state support",
+   "evidence": [
+    "practice_at_end continues_open"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "MI",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "his reward (state nursery, Lenin's support) follows from his work and the film presents it as merited"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MI",
+   "ethics": "unmarked",
+   "cues": "no people are weighed against the work; only plants",
+   "changes": []
+  },
+  {
+   "participant": "AC",
+   "ethics": "unmarked",
+   "cues": "they only argue",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "Tier 1 (actions with non-zero direction): a1 +1×endorsed=+1, a2 +1, a5 −1×condemned=+1, a6 PR −1×condemned=+1, a6 AC +1, a6 MI +1×endorsed=+1, a7 +1. All +7, none negative: positive. heredity_stance: the only idea is natural_order, which does not enter it: unmarked."
+ },
+ "analyst_reading": {
+  "value": "mixed",
+  "reason": "The film celebrates planned intervention in heredity but presents 'genetics' by name (Mendelism, genes and chromosomal mutations) as a reactionary pseudo-science; the derived value counts the Lysenkoist breeding as genetics and misses that the work is against the science the site's portrayal is about."
+ },
+ "derived_by_unit": {},
+ "proposals": [
+  {
+   "slot": "heredity_stance",
+   "term": "environmentalist (Lamarckian)",
+   "definition": "the work endorses that heredity is shaped by the environment or upbringing of the organism itself (inheritance of acquired traits)",
+   "why": "Michurin's thesis ('created by me under the conditions of new environment') is anti-determinist in a sense the natural_order idea hides from heredity_stance"
+  }
+ ],
+ "doubts": [
+  {
+   "where": "directions of the Mendelian side",
+   "chosen": "−1 (holds that intervention in heredity cannot work)",
+   "alternative": "+1 (Mendelian genetics is genetic science)",
+   "why": "§4 asks whether an element advances 'genetic intervention'; here the work's 'genetics' is the passive doctrine and the breeder is the interventionist. The question has two readings and they give opposite portrayals"
+  },
+  {
+   "where": "heredity_stance",
+   "chosen": "unmarked",
+   "alternative": "anti_determinist",
+   "why": "the work's thesis is that the environment changes heredity; coded as natural_order (meddling can master heredity), which §4 excludes from heredity_stance"
+  },
+  {
+   "where": "makers' perspective",
+   "chosen": "judged as the Lysenko-era makers present it",
+   "alternative": "",
+   "why": "rule 5: the film is propaganda for Michurinist biology; its makers present it as true science"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+  "imdb_id": "tt0254814",
+  "analyst": "A1",
+  "central_conflict": "Mercenaries are sent to stop a professor who abducts village girls for experiments meant to breed a master race, and the man who hired them turns out to be that professor.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "genetic alteration of people to breed a master race",
+      "cues": "the villain's illegal experiments on abducted girls; the heroes are sent to stop them",
+      "evidence": [
+        "action 1",
+        "The film portrays genetic engineering as a tool for creating a \"master race\""
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "detects an illegal genetic programme, leading to its stopping",
+      "cues": "the scientific organisations are the heroes' backers",
+      "evidence": [
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a plot hole: hiding his role says nothing about the science",
+      "cues": "the director called it nonsensical",
+      "evidence": [
+        "action 3"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "the mission to halt the genetic experiments",
+      "cues": "the protagonist's mission",
+      "evidence": [
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a reveal of who is behind it",
+      "cues": "no cue",
+      "evidence": [
+        "action 5"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "LA",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "maker of the experiments",
+      "cues": "villain, leader of the antagonists",
+      "evidence": [
+        "Villain. He is the leader of the antagonists' organization"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "OG",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "sponsor of the experiments",
+      "cues": "the antagonists' organisation",
+      "evidence": [
+        "action 1"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "LM",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist, not a practitioner",
+      "cues": "the hero",
+      "evidence": [
+        "action 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "PR",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "a genetic practice",
+      "cues": "the villain's master-race programme",
+      "evidence": [
+        "action 1"
+      ]
+    }
+  ],
+  "fate_earned": [],
+  "scientist_ethics": [
+    {
+      "participant": "LA",
+      "ethics": "indifferent",
+      "cues": "experiments on abducted girls to breed a master race",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "tier 1 (actions with a direction): act 1: -1, act 2: -1, act 4: -1; decided in tier 1 (actions with a direction): +0 / -3 -> negative"
+  },
+  "analyst_reading": {
+    "value": "negative",
+    "reason": "A villain's illegal master-race experiments on abducted girls, which heroes are sent to stop."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "fate_earned",
+      "chosen": "none recorded",
+      "alternative": "",
+      "why": "The dossier states no fate for anyone; the minimum set has no S9 actions."
+    }
+  ]
+}

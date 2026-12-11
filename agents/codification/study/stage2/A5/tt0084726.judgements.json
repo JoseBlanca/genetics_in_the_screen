@@ -1,0 +1,164 @@
+{
+ "imdb_id": "tt0084726",
+ "analyst": "A5",
+ "central_conflict": "An exiled engineered superman, blaming Kirk for his wife's death, seizes a world-making device to take revenge, and an ageing Kirk must stop him, saved only by his friend's sacrifice.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "the engineering of the supermen advances genetic intervention",
+   "cues": "backstory only; the dossier says the work presents the enhancement as source of superiority and tyranny but also as a burden, which pulls both ways",
+   "evidence": [
+    "action 1",
+    "Khan's genetic enhancement is presented as a source of his superiority and tyranny, but also as a burden (his exile and suffering) [dossier]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the product's act",
+   "cues": "tyranny",
+   "evidence": [
+    "action 2",
+    "Genetically engineered tyrant"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "confining an engineered tyrant ends a threat that comes from his making",
+   "cues": "Khan blames Kirk for what followed; the work neither endorses nor condemns the exile",
+   "evidence": [
+    "action 4",
+    "leading Khan to blame Kirk for their deaths [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "agentless",
+   "cues": "a catastrophe",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "revenge for his wife; no view of the science",
+   "cues": "massacre, mind control, against Joachim's advice (defies warning)",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the hero defeats the villain in battle; the making plays no part",
+   "cues": "Kirk is the hero; Khan's inexperience is outwitted",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the villain's last act of revenge",
+   "cues": "dies quoting Ahab, the obsessed avenger",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KH",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the product as such",
+   "cues": "villain with 'Captain Ahab undertones'",
+   "evidence": [
+    "Villain. [dossier]",
+    "Meyer described Khan as having \"Captain Ahab undertones\" [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KI",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "hero",
+   "evidence": [
+    "Hero; struggles with age and relevance. [dossier]"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "KH",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "dies by his own revenge (actions 5, 7), defeated by the hero"
+  },
+  {
+   "participant": "AU",
+   "action": 4,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "killed by a planet's explosion; Khan blames Kirk, the work does not"
+  },
+  {
+   "participant": "KW",
+   "action": 4,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "as AU"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions with a non-zero direction): action 1: +0, action 3: +0 -> +0/-0; tier 2 (abstract participants): none -> +0/-0; tier 3 (makers and sponsors): none -> +0/-0; no tier has a non-zero contribution: neutral Heredity: no heredity idea coded. Identity: no identity idea coded."
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "Khan's engineering is the villain's background; the film's themes are revenge, age and sacrifice, and it says little about genetics."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "minimum set",
+   "chosen": "the genetic thread only (C16)",
+   "alternative": "-",
+   "why": "coding_basis minor"
+  }
+ ]
+}

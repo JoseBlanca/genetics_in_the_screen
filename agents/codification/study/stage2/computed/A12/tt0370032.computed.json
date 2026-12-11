@@ -1,0 +1,446 @@
+{
+  "imdb_id": "tt0370032",
+  "coder": "A12",
+  "tensions": [
+    {
+      "tension": "1.1",
+      "first": [],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 1,
+          "note": "intentional genetic act of making, knowing or healing"
+        },
+        {
+          "kind": "action",
+          "ref": 6,
+          "note": "intentional genetic act of making, knowing or healing"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "action 1 defies ['ban']"
+        },
+        {
+          "pole": "first",
+          "note": "harm to others in action 2, by what action 1 made"
+        },
+        {
+          "pole": "first",
+          "note": "harm to others in action 6 itself"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "pole",
+      "answer_pole": "first",
+      "support": {
+        "first": 2,
+        "second": 0
+      },
+      "notes": []
+    },
+    {
+      "tension": "1.2",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 9,
+          "note": "the attempt declined or stopped"
+        }
+      ],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 9,
+          "note": "refusing death: copying, resurrecting, prolonging"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "harms follow in action 12"
+        }
+      ],
+      "mode": "dilemma",
+      "answer": "compromise",
+      "answer_pole": "not_applicable",
+      "support": {
+        "first": 1,
+        "second": 1
+      },
+      "notes": []
+    },
+    {
+      "tension": "2.1",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 2,
+          "note": "for one's own or one's own people (['power'])"
+        },
+        {
+          "kind": "action",
+          "ref": 6,
+          "note": "for one's own or one's own people (['power'])"
+        },
+        {
+          "kind": "action",
+          "ref": 16,
+          "note": "for one's own or one's own people (['power'])"
+        }
+      ],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 10,
+          "note": "for the welfare of others"
+        },
+        {
+          "kind": "action",
+          "ref": 13,
+          "note": "for the welfare of others"
+        },
+        {
+          "kind": "action",
+          "ref": 21,
+          "note": "for the welfare of others"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "others harmed in action 2"
+        },
+        {
+          "pole": "second",
+          "note": "others harmed in action 6"
+        },
+        {
+          "pole": "second",
+          "note": "others harmed in action 16"
+        }
+      ],
+      "mode": "opposition",
+      "answer": "tragic",
+      "answer_pole": "not_applicable",
+      "support": {
+        "first": 0,
+        "second": 6
+      },
+      "notes": []
+    },
+    {
+      "tension": "2.1.1",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 7,
+          "note": "uses or harms SX for its own ends"
+        },
+        {
+          "kind": "action",
+          "ref": 16,
+          "note": "uses or harms VI for its own ends"
+        }
+      ],
+      "second": [],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "SX used as a means"
+        },
+        {
+          "pole": "second",
+          "note": "VI used as a means"
+        }
+      ],
+      "mode": "opposition",
+      "answer": "pole",
+      "answer_pole": "second",
+      "support": {
+        "first": 0,
+        "second": 1
+      },
+      "notes": []
+    },
+    {
+      "tension": "2.2",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 7,
+          "note": "VI obeys orders"
+        }
+      ],
+      "second": [],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "obeying harms others: conscience at stake"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "pole",
+      "answer_pole": "second",
+      "support": {
+        "first": 0,
+        "second": 0,
+        "fallback": "fates"
+      },
+      "notes": []
+    },
+    {
+      "tension": "2.3.1",
+      "first": [],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 12,
+          "note": "SX sacrificed for ['HP']"
+        },
+        {
+          "kind": "action",
+          "ref": 19,
+          "note": "DX sacrificed for ['HP', 'HU']"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "SX's good"
+        },
+        {
+          "pole": "first",
+          "note": "DX's good"
+        }
+      ],
+      "mode": "opposition",
+      "answer": "compromise",
+      "answer_pole": "not_applicable",
+      "support": {
+        "first": 1,
+        "second": 1
+      },
+      "notes": []
+    },
+    {
+      "tension": "2.4",
+      "first": [],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 18,
+          "note": "the maker treats SX as owned"
+        },
+        {
+          "kind": "action",
+          "ref": 18,
+          "note": "the maker treats CL as owned"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "what is owed to SX"
+        },
+        {
+          "pole": "first",
+          "note": "what is owed to CL"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "pole",
+      "answer_pole": "first",
+      "support": {
+        "first": 2,
+        "second": 0
+      },
+      "notes": []
+    },
+    {
+      "tension": "4.2",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 3,
+          "note": "a natural force harms people"
+        }
+      ],
+      "second": [],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "people's lives"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "lost",
+      "answer_pole": "not_applicable",
+      "support": {
+        "practice_at_end": "continues_open"
+      },
+      "notes": [
+        "origin of the threat: ['engineered']"
+      ]
+    },
+    {
+      "tension": "5.3",
+      "first": [
+        {
+          "kind": "participant",
+          "ref": "DX",
+          "note": "DX and SX share a genome"
+        }
+      ],
+      "second": [],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "the copy's identity"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "pole",
+      "answer_pole": "second",
+      "support": {
+        "first": 0,
+        "second": 1
+      },
+      "notes": []
+    },
+    {
+      "tension": "5.4",
+      "first": [],
+      "second": [
+        {
+          "kind": "participant",
+          "ref": "VI",
+          "note": "VI joins or leaves HR"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "the group one was born or made into"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "pole",
+      "answer_pole": "second",
+      "support": {
+        "first": 0,
+        "second": 1
+      },
+      "notes": []
+    },
+    {
+      "tension": "5.6",
+      "first": [
+        {
+          "kind": "action",
+          "ref": 7,
+          "note": "['SX'] treated as defined by its making"
+        },
+        {
+          "kind": "action",
+          "ref": 9,
+          "note": "['SX'] treated as defined by its making"
+        },
+        {
+          "kind": "action",
+          "ref": 12,
+          "note": "['SX'] treated as defined by its making"
+        },
+        {
+          "kind": "action",
+          "ref": 18,
+          "note": "['CL', 'SX'] treated as defined by its making"
+        }
+      ],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 10,
+          "note": "['SX'] accepted or treated as a person"
+        },
+        {
+          "kind": "action",
+          "ref": 21,
+          "note": "['SX'] accepted or treated as a person"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "second",
+          "note": "a made being with a person's mind"
+        },
+        {
+          "pole": "second",
+          "note": "a made being with a person's mind"
+        },
+        {
+          "pole": "second",
+          "note": "a made being with a person's mind"
+        },
+        {
+          "pole": "second",
+          "note": "a made being with a person's mind"
+        }
+      ],
+      "mode": "dilemma",
+      "answer": "tragic",
+      "answer_pole": "not_applicable",
+      "support": {
+        "first": 0,
+        "second": 5
+      },
+      "notes": []
+    },
+    {
+      "tension": "6",
+      "first": [],
+      "second": [
+        {
+          "kind": "action",
+          "ref": 4,
+          "note": "the other attacked"
+        },
+        {
+          "kind": "action",
+          "ref": 9,
+          "note": "the other attacked"
+        }
+      ],
+      "at_stake": [
+        {
+          "pole": "first",
+          "note": "the other"
+        },
+        {
+          "pole": "second",
+          "note": "the group"
+        }
+      ],
+      "mode": "implicit",
+      "answer": "brother",
+      "answer_pole": "not_applicable",
+      "support": {
+        "treatments": [
+          "attacked"
+        ]
+      },
+      "notes": []
+    }
+  ],
+  "brushed_absent": [
+    {
+      "tension": "1.3",
+      "why": "the other pole's good is not visibly at stake"
+    },
+    {
+      "tension": "3",
+      "why": "the other pole's good is not visibly at stake"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+ "imdb_id": "tt0598217",
+ "analyst": "A4",
+ "central_conflict": "A scientist who made a doomsday germ for the army turns against germ warfare and threatens to kill an island with it to shock the world, while the police race to find the hidden vial.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "a laboratory creation of a new pathogen",
+   "cues": "an accident in pursuit of a vaccine, called genius by Benjamin; regretted by Kline",
+   "evidence": [
+    "action 1",
+    "\"with a touch of genius and the benefit of a freak accident\""
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "turning the strain into a mass weapon advances the bioweapon practice",
+   "cues": "the protagonist answers 'You people frighten me'; its maker repents of it",
+   "evidence": [
+    "action 2",
+    "action 8",
+    "\"And look what I end up creating. Devastation far exceeding that even of a nuclear bomb.\""
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "sabotaging the weapon project resists it",
+   "cues": "presented as part of a breakdown, neither praised nor blamed",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the maker takes his product to deploy it",
+   "cues": "it leads to the threat against 750,000 people",
+   "evidence": [
+    "action 4",
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "argues for germ warfare",
+   "cues": "McGarrett, the protagonist, is frightened by it; Kline's turn shows the cost",
+   "evidence": [
+    "action 7",
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "argues against germ warfare",
+   "cues": "the protagonist's line, backed by the story's horror at the weapon",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a personal warning, nothing about genetics",
+   "cues": "he spares Wanda",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "stopping the maker who threatens to deploy his product",
+   "cues": "the police hero's capture",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the maker deploying his pathogen",
+   "cues": "threat of mass death; foiled",
+   "evidence": [
+    "action 11",
+    "action 14"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "keeps the threat going; counted in action 11",
+   "cues": "he refuses to reveal the vial",
+   "evidence": [
+    "action 12"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the maker contains and undoes his own product",
+   "cues": "his death redeems the threat",
+   "evidence": [
+    "action 14",
+    "Kline dies containing it"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KL",
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "the scientist who made the pathogen",
+   "cues": "his cause (ending germ warfare) is shown with sympathy, his means (killing an island) as horror; he dies redeeming it",
+   "evidence": [
+    "actions 4, 11, 14",
+    "\"Only this war concerns the survival of mankind.\""
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MG",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker; his acts are counted",
+   "cues": "protagonist",
+   "evidence": [
+    "actions 8, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "sponsor of the bioweapon programme",
+   "cues": "'You people frighten me'",
+   "evidence": [
+    "action 2",
+    "action 8"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "germ warfare is the practice of making pathogens as weapons",
+   "cues": "condemned by the protagonist and by its own maker",
+   "evidence": [
+    "actions 7, 8"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "QS",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "a menace, not judged as a being",
+   "evidence": [
+    "action 14"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "KL",
+   "action": 14,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "he dies containing the pathogen he made and hid: a sacrifice that atones for his own acts (actions 4, 11)"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "KL",
+   "ethics": "conflicted",
+   "cues": "regrets his creation, sabotages the project, breaks down, then threatens mass death for a cause, and dies containing it (actions 3, 4, 11, 14)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:+0, 2:-1, 3:+0, 4:-1, 7:-1, 8:-1, 10:-1, 11:-1, 14:-1; tier 1 decides: +0 / -7, smaller side 0/7 -> negative"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "The lab-made pathogen is a doomsday weapon; its military sponsors frighten the hero and its maker breaks down and must die to contain it."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "KL judgement",
+   "chosen": "contested",
+   "alternative": "condemned",
+   "why": "his cause is the episode's own (against germ warfare) but his means are mass murder"
+  },
+  {
+   "where": "action 1 judgement",
+   "chosen": "unmarked",
+   "alternative": "condemned",
+   "why": "an accident in pursuit of a vaccine; only its later use is blamed"
+  },
+  {
+   "where": "action 14 fate_just",
+   "chosen": "yes",
+   "alternative": "unmarked",
+   "why": "the work presents the death as redemption rather than punishment"
+  }
+ ]
+}

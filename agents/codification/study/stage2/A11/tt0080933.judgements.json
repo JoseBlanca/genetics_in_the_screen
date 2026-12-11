@@ -1,0 +1,178 @@
+{
+ "imdb_id": "tt0080933",
+ "analyst": "A11",
+ "central_conflict": "A seaside community attacked by giant killer crabs must survive and destroy them, while suspicion falls between a nuclear plant's spill and a marine lab's experiments, and a bar owner hides an old grudge against the plant's owner.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the crabs' change, with lab 'genetic tinkering' as one of two candidate causes",
+   "cues": "it produces the killer crabs; the film does not settle whether the lab or the spill did it",
+   "evidence": [
+    "action 1 agents contested",
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "acts of the product",
+   "cues": "people killed",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "blaming a group of immigrants; nothing about genetics",
+   "cues": "the blame is wrong: the crabs' cause is the spill or the lab",
+   "evidence": [
+    "action 3",
+    "action 1"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the protagonists destroy a creature whose threat comes from its (mutated) making",
+   "cues": "the giant crab's death ends the film",
+   "evidence": [
+    "action 5",
+    "The film ends with the death of the giant crab via this injection [web_1]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a lab assistant whose part in the tinkering is never shown; he acts as a hero",
+   "cues": "fights and kills the crab",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JA",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a journalist; no act on the thread",
+   "cues": "no cue",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "products as such",
+   "cues": "they kill people",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "GC",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "attacks; killed at the end",
+   "evidence": [
+    "actions 4-5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "the lab's head, a possible maker",
+   "cues": "nothing stated about him",
+   "evidence": [
+    "dossier: 'How the work presents them: Not stated'"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "GT",
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "the practice suspected",
+   "cues": "never confirmed as the cause",
+   "evidence": [
+    "action 1"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "GC",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "killed after attacking and killing people (actions 2, 4)"
+  },
+  {
+   "participant": "LO",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "people of the area killed by the crabs"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MC",
+   "ethics": "unmarked",
+   "cues": "nothing stated",
+   "changes": []
+  },
+  {
+   "participant": "PA",
+   "ethics": "unmarked",
+   "cues": "nothing stated about his lab work",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions) decides: 1: +1 x condemned = -1; 5: -1 x endorsed = -1. Positive 0, negative 2 -> negative. heredity_stance: no idea of heredity. identity_stance: no being's identity at issue."
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "a creature feature where lab tinkering is only one suggested cause beside a nuclear spill; the film never settles it or judges the scientists, so it says little about genetics."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1 judgement and direction",
+   "chosen": "condemned, +1",
+   "alternative": "unmarked or direction 0 (a plot device)",
+   "why": "with the agent contested, the condemnation falls on 'science' generally; the rule for plot devices ('no act of the practice shown') may apply, since no tinkering is shown"
+  }
+ ]
+}

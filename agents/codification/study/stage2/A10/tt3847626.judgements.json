@@ -1,0 +1,178 @@
+{
+ "imdb_id": "tt3847626",
+ "analyst": "A10",
+ "central_conflict": "A detective hunting the killer of two schoolgirls turns to a scientist's new DNA fingerprinting, and the scientist's absorption in his lab strains his family while the method finally unmasks the murderer.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "murders; the crime the science solves",
+   "cues": "two schoolgirls murdered",
+   "evidence": [
+    "action 1"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "a scientist invents a genetic technique",
+   "cues": "the 'remarkable method' that leads to the first DNA manhunt and catches the killer",
+   "evidence": [
+    "action 2",
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "genetic tests used only to identify a person (forensics)",
+   "cues": "the manhunt succeeds; the dossier mentions no objection",
+   "evidence": [
+    "action 3 success achieved"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "identification of the killer by DNA (forensics)",
+   "cues": "the resolution of the investigation",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "an arrest",
+   "cues": "the killer is caught",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "K1",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic knowledge gained",
+   "cues": "the method that solves the murders; the drama 'balanced tragedy with optimism'",
+   "evidence": [
+    "action 2",
+    "action 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PF",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the practice of DNA fingerprinting in investigation",
+   "cues": "its first use catches a double murderer",
+   "evidence": [
+    "actions 3-5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "AJ",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the scientist who invents the technique",
+   "cues": "protagonist whose discovery solves the case, though shown as absorbed in his lab at his family's cost",
+   "evidence": [
+    "action 2",
+    "AJ life_outside_work sacrificed"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DB",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the detective who uses the science",
+   "cues": "protagonist who brings the science to the case",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CP",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a murderer",
+   "cues": "antagonist caught at the end",
+   "evidence": [
+    "actions 1, 5"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CP",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "caught by the test of his own DNA after his murders"
+  },
+  {
+   "participant": "LM",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "murdered"
+  },
+  {
+   "participant": "DA",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "murdered"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "AJ",
+   "ethics": "unmarked",
+   "cues": "no weighing of people against the work is shown; only his family life suffers",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 2 (+1, endorsed) = +1; the forensic tests (3, 4) have direction 0; sum +1: positive. No ideas of heredity or identity: unmarked."
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "Genetic science, through an absorbed but brilliant scientist, gives the police the tool that catches a child murderer."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "actions 3-4 direction",
+   "chosen": "0 (forensic identification)",
+   "alternative": "+1",
+   "why": "the worked reading says a test used only to identify a person points 0, yet here the whole work is about the birth of that test and the science is the rescuer; only the invention (action 2) carries the portrayal"
+  }
+ ]
+}

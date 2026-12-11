@@ -1,0 +1,211 @@
+{
+ "imdb_id": "tt0660911",
+ "analyst": "A6",
+ "central_conflict": "A vampire countess who wants to become human again must take the blood she needs from innocent men while escaping the vampire lover who controls her, and the hero must stop the killings without destroying the woman who seeks to be freed.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "taking a man's blood for its DNA sequence to complete her genetic transformation",
+   "cues": "Keith is found drained, and the hero investigates the killings; yet the episode ends with Erica freed and human, with no reckoning for it",
+   "evidence": [
+    "action 1",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 1,
+   "direction_reason": "luring Frank to take his DNA for the same project",
+   "cues": "a step of the plan, interrupted by Volkov",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "Volkov seizes Frank to stop the genetic cure that would free Erica from him",
+   "cues": "the villain's kidnapping of the hero's father; 'His blood will put you beyond my power'",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "leaving a controlling lover",
+   "cues": "her defiance is the turn toward her liberation",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "destroying a vampire villain: nothing about genetics",
+   "cues": "the hero's victory at dawn",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "her DNA manipulation succeeds and makes her human",
+   "cues": "her long-sought liberation; she rewards the hero by keeping his secret",
+   "evidence": [
+    "action 7",
+    "action 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a genetic inference used only to identify kin",
+   "cues": "a twist that reveals the hero's identity",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "keeping the hero's secret",
+   "cues": "she promises to protect NightMan",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ER",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the practitioner of the DNA manipulation",
+   "cues": "she ends human and an ally of the hero; the dossier calls her 'a sympathetic figure who wants to free herself from Volkov'",
+   "evidence": [
+    "actions 5, 7, 9"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "JO",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the hero",
+   "cues": "protagonist who destroys the villain",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "VK",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the villain, a vampire who controls Erica",
+   "cues": "destroyed",
+   "evidence": [
+    "actions 3, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PV",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "Erica's DNA manipulation to become human",
+   "cues": "it works and frees her",
+   "evidence": [
+    "action 7"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "VK",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "the controlling vampire is destroyed after kidnapping Frank"
+  },
+  {
+   "participant": "ER",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "her years of work and her defiance of Volkov make her human again"
+  },
+  {
+   "participant": "KE",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "a musician drained of blood for his DNA"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "ER",
+   "ethics": "indifferent",
+   "cues": "she takes men's blood for her transformation; Keith is found drained (action 1)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions with a non-zero direction) decides: 1:+0, 2:+0, 3:+1, 7:+1; +2 / -0 -> positive; heredity_stance: no idea about heredity is coded; identity_stance: no idea of identity; Erica's wish to be human is not argued as a thesis"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "the genetics is a pseudo-scientific gloss on a vampire's cure in an action episode; it works and frees a sympathetic woman, but the episode says nothing about genetic science as such"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "analyst_reading vs derived",
+   "chosen": "neutral (reading) against positive (derived)",
+   "alternative": "positive",
+   "why": "the derived value rests on two acts (the cure, and the villain's attempt to stop it); the gloss is a device, but an act of the practice is shown, so it is not direction 0 by rule."
+  },
+  {
+   "where": "action 3, direction",
+   "chosen": "-1 (an act to stop the genetic cure)",
+   "alternative": "0",
+   "why": "Volkov's motive is to keep Erica in his power; stopping her cure is the means."
+  },
+  {
+   "where": "action 1, judgement",
+   "chosen": "contested",
+   "alternative": "condemned",
+   "why": "the episode treats the drained men as crimes to solve, but forgives Erica at the end."
+  }
+ ]
+}

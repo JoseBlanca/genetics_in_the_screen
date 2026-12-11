@@ -1,0 +1,197 @@
+{
+  "imdb_id": "tt0651211",
+  "analyst": "A1",
+  "central_conflict": "An alien elder tries to replace an absent woman with copies made from her hair to cheer her lonely friend, and each copy goes worse than the last until he admits a person cannot be remade.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "urges the making of a copy of a person",
+      "cues": "an innocent request out of love; the episode's lesson falls on the making, not the asking",
+      "evidence": [
+        "action 1"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "cloning a person advances genetic intervention",
+      "cues": "each copy 'worse than the last', 'cheap imitations'; the maker draws the lesson that humans aren't toys",
+      "evidence": [
+        "action 2",
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "switching off copies whose threat comes from their defective making ends the work's products",
+      "cues": "Mork 'must deactivate the defective Mindys before they cause trouble'",
+      "evidence": [
+        "action 3"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "the idea holds that tinkering with humans should not be done",
+      "cues": "the moral of the episode, spoken by the maker after failing",
+      "evidence": [
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "the maker keeps his products for study",
+      "cues": "told without comment",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "an identity idea: to identity_stance",
+      "cues": "Mork's closing report states the episode's moral",
+      "evidence": [
+        "action 6"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "MO",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist, not a practitioner",
+      "cues": "the sympathetic lead",
+      "evidence": [
+        "action 6"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "EL",
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "the maker",
+      "cues": "well-meaning, fails, learns his lesson",
+      "evidence": [
+        "actions 2, 4"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "CP",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "the practice of cloning a person",
+      "cues": "it produces only 'cheap imitations'",
+      "evidence": [
+        "actions 2, 4"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID1",
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "identity idea: to identity_stance",
+      "cues": "'each person has his own designer genes': a copy is not the person",
+      "evidence": [
+        "action 6"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID2",
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "holds that genetic tinkering with people should stop",
+      "cues": "the maker's lesson, borne out",
+      "evidence": [
+        "action 4"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "C1",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "taken away for study because of the defects of their making; the comedy gives no sign of injustice"
+    },
+    {
+      "participant": "C2",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "taken away for study because of the defects of their making; the comedy gives no sign of injustice"
+    },
+    {
+      "participant": "C3",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "taken away for study because of the defects of their making; the comedy gives no sign of injustice"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "EL",
+      "ethics": "unmarked",
+      "cues": "no weighing shown before the cloning",
+      "changes": [
+        {
+          "value": "conflicted",
+          "after": 3,
+          "because_of": [
+            4,
+            "development"
+          ]
+        }
+      ]
+    }
+  ],
+  "judgement_changes": [
+    {
+      "participant": "EL",
+      "value": "endorsed",
+      "after": 3,
+      "because_of": [
+        4,
+        "development"
+      ]
+    }
+  ],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "person_defines",
+    "working": "tier 1 (actions with a direction): act 1: +0, act 2: -1, act 3: -1, act 4: -1, act 5: +0; decided in tier 1 (actions with a direction): +0 / -3 -> negative"
+  },
+  "analyst_reading": {
+    "value": "negative",
+    "reason": "A gentle comedy whose moral is that a person cannot be copied and humans are not toys to tinker with."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": []
+}

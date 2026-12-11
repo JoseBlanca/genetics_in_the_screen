@@ -1,0 +1,151 @@
+{
+ "imdb_id": "tt0029957",
+ "analyst": "A8",
+ "central_conflict": "A railwayman who has inherited a compulsion to kill the women he desires struggles against it, and is drawn by his lover into a murder plot that ends with him killing her and then himself.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "natural inheritance with no human agent says nothing about genetic science",
+   "cues": "the tainted blood is presented as a fate, not as anyone's act",
+   "evidence": [
+    "action 1",
+    "Lantier is presented as a tragic figure subject to \"tainted blood\" and \"homicidal mania\" [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the inherited condition, no genetic practice",
+   "cues": "the near-strangling is a horror he fights against; Flore forgives him",
+   "evidence": [
+    "action 2",
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "forgiveness of a kinsman-like friend; kinship acts point 0",
+   "cues": "Flore forgives him knowing his condition; the story presents her forgiveness sympathetically",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a murder plot, not genetic",
+   "cues": "Séverine's urging leads to her own death; Lantier is at first unable to act",
+   "evidence": [
+    "action 4",
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the act of an inherited condition; no genetic practice",
+   "cues": "the killing of his lover in a seizure is the tragedy's catastrophe; he cannot live with the grief",
+   "evidence": [
+    "action 5",
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a suicide, nothing about genetics",
+   "cues": "the work frames it as a release ('looks more peaceful than he had for a long time'), but neither approves nor condemns it clearly",
+   "evidence": [
+    "action 8",
+    "Pecqueaux remarks that Lantier now looks more peaceful than he had for a long time [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LA",
+   "judgement": "contested",
+   "direction": 0,
+   "direction_reason": "a carrier of a natural hereditary condition: a victim as such",
+   "cues": "sympathetic sufferer of his blood ('a tragic figure') and a killer; the work does not settle him",
+   "evidence": [
+    "actions 2, 5, 8",
+    "Lantier is presented as a tragic figure [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a claim of heredity (mind), not a practice; goes to heredity_stance",
+   "cues": "borne out: his inherited mania kills Séverine; nothing in the story argues against it",
+   "evidence": [
+    "idea ID borne_out yes",
+    "action 5",
+    "The film presents a deterministic view of human behavior, where Lantier is a victim of his \"tainted blood\" [wikipedia_en]"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "LA",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "cues": "his death follows from his own act (the killing) and his nature; the work shows it as tragedy, not as a deserved punishment"
+  },
+  {
+   "participant": "SE",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "she is killed while plotting with Lantier to kill her husband (action 4), but by his seizure, not by any justice"
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:+0, 2:+0, 3:+0, 4:+0, 5:+0, 8:+0; tier 2 (abstract participants): ID:+0; tier 3 (makers and sponsors): none -> nothing non-zero in any tier: neutral. heredity_stance: the idea that homicidal mania is inherited (claim mind, asserts) is endorsed"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "there is no genetic science or practitioner in the film; heredity is a tragic fate, which shows only in heredity_stance."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 8",
+   "chosen": "unmarked",
+   "alternative": "endorsed",
+   "why": "Pecqueaux's line frames death as peace, which could be read as the work approving the release"
+  },
+  {
+   "where": "LA judgement",
+   "chosen": "contested",
+   "alternative": "unmarked",
+   "why": "a tragic hero is both sympathetic and condemned; 'contested' requires both sides clearly presented, which here holds only through a dossier label"
+  }
+ ]
+}

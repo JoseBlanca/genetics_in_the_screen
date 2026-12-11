@@ -1,0 +1,192 @@
+{
+ "imdb_id": "tt1706680",
+ "analyst": "B1",
+ "central_conflict": "A palaeobotanist and a government agency race to stop plants grown from genetically modified ancient seeds that are spreading over the planet, while an obstructive official keeps the right things from being done.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "genetic modification of the seeds",
+   "cues": "it brings plants that will destroy all life in their path; the work's whole menace",
+   "evidence": [
+    "action 1",
+    "action 3",
+    "The modification allows the plants to absorb toxins, but the consequence is that they will grow to cover the entire planet"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the product's spread, no agent",
+   "cues": "the disaster of the film",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "identifies where the threat came from; says nothing for or against genetic intervention",
+   "cues": "the protagonist's finding that leads to the plan",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "blocking the rescue plan is about the official, not about genetics",
+   "cues": "the formula's obstructive official, later devoured",
+   "evidence": [
+    "action 5",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the product's act on a person; its making plays no part in the meaning",
+   "cues": "the obstructive official's comeuppance",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "destroying a product whose threat comes from its modification renounces it",
+   "cues": "the resolution: the heroes save the world",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JS",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a palaeobotanist, not the maker; her role enters through actions 4 and 7",
+   "cues": "protagonist and hero figure",
+   "evidence": [
+    "actions 4, 7",
+    "She is presented as a key scientific advisor and a hero figure"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "OF",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an official, not a maker or sponsor",
+   "cues": "antagonist; devoured",
+   "evidence": [
+    "actions 5, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PL",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "the menace, destroyed",
+   "evidence": [
+    "actions 3, 6, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JF",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the maker of the modified seeds",
+   "cues": "the source of the disaster; his aim was to absorb toxins",
+   "evidence": [
+    "action 1"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "OF",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "he kept the right things from being done and is devoured by the menace; the formula's punishment"
+  },
+  {
+   "participant": "PL",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "destroyed because of what the modification made it; its defeat is the happy ending"
+  },
+  {
+   "participant": "SE",
+   "action": 2,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "shot during the illicit sale he made"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "JF",
+   "ethics": "unmarked",
+   "cues": "his aim (plants that absorb toxins) is benign; the dossier shows no weighing of risks and does not say what becomes of him",
+   "changes": []
+  },
+  {
+   "participant": "JS",
+   "ethics": "unmarked",
+   "cues": "only her role in the rescue is reported",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier actions: contributions [(1, -1), (7, -1)]; +0 / -2; smaller side 0/2 -> negative. No idea coded."
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "a formula disaster film in which well-meant genetic modification of ancient seeds threatens all life and must be destroyed"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 4, direction",
+   "chosen": "0",
+   "alternative": "+1 (knowledge gained by testing the product)",
+   "why": "with +1 the top tier is one +1 against two −1, exactly a third, which the rule turns into mixed; the act only identifies where the menace came from, like a forensic test, so 0. The third-threshold makes a single minor act decisive in small works"
+  },
+  {
+   "where": "JS, direction",
+   "chosen": "0",
+   "alternative": "+1",
+   "why": "a scientist hero who is not a geneticist: the slot asks about genetics and its practitioners"
+  }
+ ]
+}

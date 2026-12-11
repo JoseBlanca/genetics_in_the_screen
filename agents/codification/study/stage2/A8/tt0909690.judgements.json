@@ -1,0 +1,202 @@
+{
+ "imdb_id": "tt0909690",
+ "analyst": "A8",
+ "central_conflict": "Trapped agents must stop a prison break run by an inmate's clone, whom they try to turn against the original by warning that a copy is disposable.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a plot device: the cloning is never shown or explained and nobody treats it as science",
+   "cues": "a villain's tool for a prison break",
+   "evidence": [
+    "action 1",
+    "The cloning itself is never shown or explained; it is a plot device in a comic caper [dossier]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the clone as the villain's agent; nothing about the science",
+   "cues": "the clone takes Zed and Kay prisoner",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an identity idea points 0",
+   "cues": "Zed's warning fails; it is never tested",
+   "evidence": [
+    "action 3",
+    "idea ID borne_out not_tested"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an identity idea points 0",
+   "cues": "the clone's answer is a joke line",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a rescue",
+   "cues": "the hero frees his colleagues",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "defeating a villain's agent; the cloning is a device, so ending its threat says nothing of the science",
+   "cues": "Zed beats the clone ('Gotta give you an A for effort, clone')",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "recapturing convicts",
+   "cues": "the break-out fails",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a villain's escape",
+   "cues": "a series hook; neither rewarded nor punished",
+   "evidence": [
+    "action 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JA",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the hero",
+   "cues": "stops the break-out",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LU",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the maker, but of a device (no tier contribution)",
+   "cues": "the mastermind of the break-out",
+   "evidence": [
+    "actions 1, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LC",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "runs the break-out; beaten",
+   "evidence": [
+    "actions 2, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "identity idea",
+   "cues": "voiced in jest, never tested",
+   "evidence": [
+    "actions 3, 4"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "LC",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "beaten after running the break-out"
+  },
+  {
+   "participant": "IN",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "recaptured convicts"
+  },
+  {
+   "participant": "LU",
+   "action": 8,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "the villain escapes, as a series villain does"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "LU",
+   "ethics": "unmarked",
+   "cues": "makes a clone of himself as a tool; his weighing of people is not shown",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:+0, 2:+0, 3:+0, 4:+0, 5:+0, 6:+0, 7:+0, 8:+0; tier 2 (abstract participants): ID:+0; tier 3 (makers and sponsors): LU:+0 -> nothing non-zero in any tier: neutral. with the device rule (3_judgements.md §4) the cloning and its maker point 0; without it, action 1 (+1, condemned) and action 6 (-1, endorsed) would give negative"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "the clone is a comic plot device; the episode says nothing about cloning as science."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1 and LU, direction",
+   "chosen": "0 (plot device)",
+   "alternative": "+1 (creating a clone; maker)",
+   "why": "the dossier says the cloning is never shown and is a plot device; but Zed acts on the clone as a clone (warns it that a copy is disposable), which the device rule says excludes it ('nobody acting on it as a product of science'). I read Zed's lines as acting on it as a copy, not as a product of science"
+  }
+ ]
+}

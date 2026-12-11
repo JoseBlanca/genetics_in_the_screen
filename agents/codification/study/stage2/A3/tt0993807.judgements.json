@@ -1,0 +1,217 @@
+{
+ "imdb_id": "tt0993807",
+ "analyst": "A3",
+ "central_conflict": "A rancher sues the regulator to keep cloned meat out of the food supply against an industry and an agency that call it safe, and a confused judge leaves the dispute unsettled.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "contested",
+   "direction": 1,
+   "direction_reason": "cloning livestock",
+   "cues": "Sunny's welfare and health claims are met by a witness's safety case, and the case is left unresolved",
+   "evidence": [
+    "action 1",
+    "action 5",
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "cloned meat put on the market",
+   "cues": "done under a moratorium, with industry-funded studies",
+   "evidence": [
+    "action 2",
+    "action 4 evidence"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "hiding cloning to sell it",
+   "cues": "the 'yuck factor' admission is a point scored against the industry",
+   "evidence": [
+    "action 3",
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "argues to stop the practice",
+   "cues": "the protagonists take her case; the companies are 'presented as profit-driven' and the FDA as captured",
+   "evidence": [
+    "action 4",
+    "dossier: The cloning companies are presented as profit-driven and protected by an FDA the lawyers portray as captured by industry [dialogue]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "argue for the practice",
+   "cues": "the opposing side; but the judge rejects abuse",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "an admission that exposes the industry's concealment",
+   "cues": "made under cross-examination",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a ruling that decides nothing",
+   "cues": "comic confusion",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "CS",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DC",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist",
+   "cues": "",
+   "evidence": [
+    "action 4 evidence"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "FDA",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "regulator, not a maker",
+   "cues": "portrayed as captured by industry",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "FO",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "regulator's official",
+   "cues": "",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "WI",
+   "judgement": "contested",
+   "direction": 0,
+   "direction_reason": "industry witness",
+   "cues": "a reasonable safety case, then the damaging admission",
+   "evidence": [
+    "actions 5, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CC",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the cloning companies (makers)",
+   "cues": "profit-driven, unlabelled products",
+   "evidence": [
+    "actions 1-3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SF",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the plaintiff",
+   "cues": "sympathetic; Denny falls in love",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "cloning livestock for food",
+   "cues": "the episode's framing leans against it, though the court settles nothing",
+   "evidence": [
+    "actions 2-7"
+   ]
+  }
+ ],
+ "fate_earned": [],
+ "scientist_ethics": [
+  {
+   "participant": "WI",
+   "ethics": "unmarked",
+   "cues": "",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "actions: 1:+0, 2:-1, 3:-1, 4:-1, 5:-1, 6:+0 (+0/-4); decided by tier 'actions': negative | heredity_stance: no idea about heredity | identity_stance: "
+ },
+ "analyst_reading": {
+  "value": "mixed",
+  "reason": "the lawyers attack cloned meat and the industry's secrecy, but in a comic register where the safety case stands and the judge settles nothing"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "judgements on actions 2-5",
+   "chosen": "condemned/endorsed by which side the protagonists take",
+   "alternative": "contested throughout",
+   "why": "a legal comedy gives both sides their say; the protagonist cue decides most values"
+  }
+ ]
+}

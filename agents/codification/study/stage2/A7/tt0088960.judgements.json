@@ -1,0 +1,209 @@
+{
+ "imdb_id": "tt0088960",
+ "analyst": "A7",
+ "central_conflict": "An ageing scientist devoted to cloning the wife he lost thirty years ago must choose between bringing back the dead and loving the living woman who helps him.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "a death in childbirth; no human agent",
+   "cues": "the grief behind the project",
+   "evidence": [
+    "action 1"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "cloning the dead wife advances human cloning",
+   "cues": "framed as an obsession the hero outgrows: 'ultimately choosing human connection over scientific obsession'; the resolution abandons it",
+   "evidence": [
+    "action 2 success stopped",
+    "Message [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the scientist's moral hesitation over his cloning",
+   "cues": "his doubts lead to love and the happy ending",
+   "evidence": [
+    "action 3",
+    "who begins to question his ethics and his vision of true love [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": -1,
+   "direction_reason": "the rival acts against the scientist and his cloning work",
+   "cues": "a 'ploy' to take Harry's lab for himself; it 'backfires'",
+   "evidence": [
+    "action 4",
+    "His plans are described as a ploy [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the scientist renounces his cloning project",
+   "cues": "the climactic choice; followed by marriage and everyone following him",
+   "evidence": [
+    "action 5",
+    "The story resolves with Harry abandoning his cloning project to marry Meli [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a marriage; no view of genetics",
+   "cues": "the happy ending",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HW",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the maker (would-be cloner)",
+   "cues": "a lovable eccentric genius who wins the grant and whom 'everyone chooses to follow'",
+   "evidence": [
+    "Everyone chooses to follow him to Northfield [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SK",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the antagonist; an opponent of the work, not a maker",
+   "cues": "'his plans are described as a ploy'",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the cloning project",
+   "cues": "abandoned, cells poured into the sea",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "an identity idea; never tested",
+   "cues": "no clone is made",
+   "evidence": [
+    "participant ID borne_out not_tested"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "HW",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "renounces the past and is rewarded with love, a grant and loyal friends"
+  },
+  {
+   "participant": "ME",
+   "action": 6,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "her devotion is returned"
+  },
+  {
+   "participant": "SK",
+   "action": 4,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "his ploy backfires on him"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "HW",
+   "ethics": "conflicted",
+   "cues": "questions his ethics and gives up the cloning (actions 3, 5)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "HW",
+   "value": "endorsed",
+   "after": 5,
+   "because_of": [
+    3,
+    5,
+    "development"
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 decides: contributions [(2, -1), (3, -1), (4, 1), (5, -1)]; +1 / -3; smaller side 1/4"
+ },
+ "analyst_reading": {
+  "value": "neutral",
+  "reason": "A warm comedy about grief: the cloning is a fixation the lovable scientist outgrows for love, not a warning about genetics; the villain is the careerist who attacks his science."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 2, judgement",
+   "chosen": "condemned",
+   "alternative": "unmarked / contested",
+   "why": "The film does not condemn cloning as such; it prefers the living to the dead. I took the abandonment as the work's judgement on the act."
+  },
+  {
+   "where": "action 4, direction",
+   "chosen": "-1",
+   "alternative": "0",
+   "why": "Kuhlenbeck hinders the cloning to take Harry's lab, not to stop cloning; the act is against the work, so -1 by the question in §4; condemned gives +1, the only positive contribution."
+  },
+  {
+   "where": "derived vs reading",
+   "chosen": "negative (derived)",
+   "alternative": "neutral (reading)",
+   "why": "Three small acts of renunciation decide a work whose view of the science is benign; the rule counts renouncing a personal project as renouncing genetics."
+  },
+  {
+   "where": "judgement_changes HW",
+   "chosen": "endorsed throughout, recorded after 5",
+   "alternative": "contested then endorsed",
+   "why": "The hero is sympathetic from the start; the change is in his project, not in the work's view of him."
+  }
+ ]
+}

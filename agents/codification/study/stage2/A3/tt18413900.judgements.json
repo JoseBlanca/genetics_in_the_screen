@@ -1,0 +1,226 @@
+{
+ "imdb_id": "tt18413900",
+ "analyst": "A3",
+ "central_conflict": "An undercover agent captured and turned into a combat mutant by a corporation's illegal experiments escapes with her new powers and must fight off the mutants and teams sent to take her back.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "illegal genetic experiments to make combat mutants",
+   "cues": "a 'sinister corporation' [web_1] doing 'illegal experiments'",
+   "evidence": [
+    "action 1",
+    "dossier: Presented as a \"sinister corporation\" [web_1]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the maker uses its products for combat",
+   "cues": "idem",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "investigating the secret programme",
+   "cues": "the protagonist's mission",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the company seizes the investigator to protect its programme",
+   "cues": "antagonist",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "forced genetic transformation",
+   "cues": "done against her will by the antagonist",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "direction": -1,
+   "direction_reason": "a rescue against the programme",
+   "cues": "it fails",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the company sets its products on the rescuers",
+   "cues": "slaughter of the team",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "the product escapes its maker",
+   "cues": "the protagonist escapes with her powers",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "shelter",
+   "cues": "",
+   "evidence": [
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the head of the company hunts its escaped product",
+   "cues": "",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "WQ",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "protagonist, an altered being",
+   "cues": "",
+   "evidence": [
+    "actions 5, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the sponsor of the experiments",
+   "cues": "'sinister corporation'",
+   "evidence": [
+    "actions 1, 2, 4, 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LY",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "head of the sponsor",
+   "cues": "",
+   "evidence": [
+    "action 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MS",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the experimenters",
+   "cues": "",
+   "evidence": [
+    "actions 1, 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "making combat mutants",
+   "cues": "",
+   "evidence": [
+    "actions 1, 2"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "RT",
+   "action": 7,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "slaughtered on a rescue mission"
+  },
+  {
+   "participant": "WQ",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "escapes by her own act; the end is not given"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "MS",
+   "ethics": "indifferent",
+   "cues": "inject a captive",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "actions: 1:-1, 2:-1, 3:-1, 4:-1, 5:-1, 6:+0, 7:-1, 8:-1, 10:-1 (+0/-8); decided by tier 'actions': negative | heredity_stance: no idea about heredity | identity_stance: "
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "genetic experiments are the crimes of a sinister corporation; the heroine's powers are a by-product she turns against it"
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "all",
+   "chosen": "thin dossier",
+   "alternative": "",
+   "why": "one review, no ending"
+  }
+ ]
+}

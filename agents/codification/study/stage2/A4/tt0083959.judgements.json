@@ -1,0 +1,240 @@
+{
+ "imdb_id": "tt0083959",
+ "analyst": "A4",
+ "central_conflict": "An officer sent to a remote genetics station wants to destroy the lifeform it made, while the researchers hide its nature and resist, until the creature kills almost everyone.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the making of a synthetic lifeform",
+   "cues": "the product kills nearly everyone; its makers hide what is in it",
+   "evidence": [
+    "action 1",
+    "actions 7, 9",
+    "Subject 20 mutates rapidly and uncontrollably"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "spontaneous change of the product, no human agent",
+   "cues": "",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the product",
+   "cues": "the first sign of the menace",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "hiding the human DNA keeps the project going",
+   "cues": "the protagonist opposes the secrecy; deaths follow",
+   "evidence": [
+    "action 4",
+    "He is the protagonist who opposes the secrecy of the researchers"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": -1,
+   "direction_reason": "urges ending the project's product",
+   "cues": "borne out by the killings",
+   "evidence": [
+    "action 5",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "defends the project",
+   "cues": "the resistance leads to the deaths",
+   "evidence": [
+    "action 6",
+    "action 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "an act of the product",
+   "cues": "horror deaths of the crew",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "unmarked",
+   "direction": 0,
+   "direction_reason": "the reveal only explains the secret",
+   "cues": "",
+   "evidence": [
+    "action 8"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "the product destroys itself; no one acts to end it",
+   "cues": "the creature's end resolves the story",
+   "evidence": [
+    "action 9",
+    "The creature is destroyed by eating cancerous tissue, and two survivors remain"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "GH",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "head of the research that made the creature",
+   "cues": "antagonist; secrecy and resistance to the officer",
+   "evidence": [
+    "actions 4, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RT",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the makers",
+   "cues": "",
+   "evidence": [
+    "actions 1, 4, 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "S20",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a product as such",
+   "cues": "the monster of the film",
+   "evidence": [
+    "actions 3, 7, 9"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MC",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "not a maker",
+   "cues": "protagonist and survivor",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PJ",
+   "judgement": "condemned",
+   "direction": 1,
+   "direction_reason": "the genetic project",
+   "cues": "",
+   "evidence": [
+    "actions 1, 4, 6"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JS",
+   "action": 7,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "killed while cleaning the lab: misfortune"
+  },
+  {
+   "participant": "CR",
+   "action": 7,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "most of the crew are killed; some resisted the officer (action 6), but nothing links each death to an act"
+  },
+  {
+   "participant": "CT",
+   "action": 9,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "eaten; his illness 'inadvertently' destroys the creature"
+  },
+  {
+   "participant": "S20",
+   "action": 9,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "its own predatory nature makes it eat the cancer that destroys it"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "GH",
+   "ethics": "indifferent",
+   "cues": "keeps the secret and resists the termination while the creature kills (actions 4, 6)",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "tier 1 (actions): 1:-1, 4:-1, 5:-1, 6:-1; tier 1 decides: +0 / -4, smaller side 0/4 -> negative"
+ },
+ "analyst_reading": {
+  "value": "negative",
+  "reason": "A genetic project made in secret produces an uncontrollable killer, and its scientists' secrecy costs nearly every life."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 9 judgement",
+   "chosen": "endorsed",
+   "alternative": "unmarked",
+   "why": "the creature's end is the resolution, but Cal's death is part of the same action"
+  },
+  {
+   "where": "GH fate",
+   "chosen": "no fate coded",
+   "alternative": "",
+   "why": "the dossier does not state Hauser's fate"
+  }
+ ]
+}
