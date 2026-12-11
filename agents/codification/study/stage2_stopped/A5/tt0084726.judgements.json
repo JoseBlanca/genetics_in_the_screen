@@ -1,0 +1,127 @@
+{
+ "imdb_id": "tt0084726",
+ "analyst": "A5",
+ "central_conflict": "An engineered superman, exiled and bereaved, sacrifices everything to avenge himself on the admiral he blames, while the ageing admiral must face death and loss, and his friend gives his life to save the crew.",
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "KH",
+   "judgement": "condemned",
+   "cues": "The engineered tyrant pursues revenge at the cost of his followers and dies in the attempt; Joachim's plea to abandon it is ignored.",
+   "evidence": [
+    "actions 2, 5",
+    "How the work presents them: Villain.",
+    "Khan's lieutenant, Joachim, suggests abandoning his quest for revenge, but Khan insists on killing Kirk [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KI",
+   "judgement": "endorsed",
+   "cues": "The hero who defeats Khan and saves the crew.",
+   "evidence": [
+    "action 4",
+    "How the work presents them: Hero; struggles with age and relevance."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "The engineering is backstory; the film neither discusses nor judges it.",
+   "evidence": [
+    "Khan is described as a \"genetically engineered tyrant\" and a \"product of late 20th century genetic engineering\" [wikipedia_en]."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "Khan's rule of Earth is that of a 'tyrant'.",
+   "evidence": [
+    "a genetically engineered tyrant [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "Kirk's exile of Khan is the cause of the revenge; the film does not present it as wrong or right.",
+   "evidence": [
+    "leading Khan to blame Kirk for their deaths [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The hero outwits the villain and ends the threat.",
+   "evidence": [
+    "Spock notes that Khan's tactics indicate inexperience in three-dimensional combat, which Kirk exploits to disable the Reliant [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "A dying villain's attempt to destroy the Enterprise out of revenge.",
+   "evidence": [
+    "Mortally wounded, Khan activates the Genesis Device, quoting Captain Ahab as he dies."
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "AU",
+   "judgement": "unmarked",
+   "cues": "Khan's followers appear only as his band and as victims of the planet's catastrophe.",
+   "evidence": [
+    "The catastrophe killed many of Khan's followers, including his wife [wikipedia_en]"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "KH",
+   "action": 4,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "He dies in the battle he forced out of revenge (actions 5, 4)."
+  },
+  {
+   "participant": "AU",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Many die when Ceti Alpha VI explodes after their exile: a natural catastrophe, not their act."
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "[actions] 1 create (backstory, unjudged): dir +1 x unmarked = +0; 2 product's act: dir +0 x condemned = +0; 3 exile of the engineered tyrant (end a made threat): dir -1 x unmarked = +0; 4 damage to a product who threatens as any person can (revenge): dir +0 x endorsed = +0; 5 product's act: dir +0 x condemned = +0 -> no contribution | [abstract participants]  -> no contribution | [makers and sponsors]  -> no contribution => neutral"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 4 direction",
+   "chosen": "0 (Khan is a threat as any person can be: revenge)",
+   "alternative": "-1 (the heroes destroying an engineered superman)",
+   "why": "§4 (stage 1b) gives -1 only when the threat comes from the making; Khan's superiority comes from it, but the threat in the film is his revenge, and Kirk wins because Khan is inexperienced."
+  },
+  {
+   "where": "science_valence neutral",
+   "chosen": "neutral",
+   "alternative": "negative",
+   "why": "Genetics is a backstory trait of the villain; the Framing section reads it as 'a source of his superiority and tyranny', but no act in the film judges the engineering itself."
+  }
+ ]
+}

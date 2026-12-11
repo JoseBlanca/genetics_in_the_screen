@@ -1,0 +1,150 @@
+{
+ "imdb_id": "tt0790746",
+ "analyst": "A1",
+ "central_conflict": "A team sent to scout a new home for a dying Earth is torn apart by giant bears and by the company owner who hid the real, deadly purpose of the mission so he could profit from a regeneration serum.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "The teleporter that kills Stotzer is shrugged off ('every experiment has its downside'); the line marks the corporation's callousness, but the dossier gives no judgement of the device.",
+   "evidence": [
+    "action 2 SZ life:harm",
+    "\"But every experiment has its downside.\""
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "Animal predators of a hostile planet; a threat, not a moral agent.",
+   "evidence": [
+    "action 3 agency instinctive"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "not_judged",
+   "cues": "",
+   "evidence": [],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The protagonists' survival and return.",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "JC",
+   "judgement": "condemned",
+   "cues": "He hid the first team's death and the real goal, and 'risked all their lives to become richer'.",
+   "evidence": [
+    "Carlson sabotages the escape to keep the serum and is confronted by Allison, who tells him he risked all their lives to become richer [dialogue]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RC",
+   "judgement": "endorsed",
+   "cues": "Protagonist; survives and is the serum's first successful subject.",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AL",
+   "judgement": "endorsed",
+   "cues": "Protagonist; confronts Carlson and ends as heir presenting the serum.",
+   "evidence": [
+    "action 5",
+    "Allison, as \"sole inheritor of the Calron Corporation\", presents Vida Sera"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "BE",
+   "judgement": "unmarked",
+   "cues": "Monsters of the plot, 'genetically mutated', not judged.",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "SZ",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Killed by a teleporter malfunction."
+  },
+  {
+   "participant": "TM",
+   "action": 3,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Killed by the bears on a mission whose danger was hidden from them."
+  },
+  {
+   "participant": "RC",
+   "action": 5,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "Survives; no link to his acts is drawn."
+  },
+  {
+   "participant": "AL",
+   "action": 5,
+   "fate_earned": "unmarked",
+   "fate_just": "unmarked",
+   "cues": "Survives and inherits; no link to her acts is drawn in the coded facts."
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: the teleportation (actions 2, 5) is given direction 0 as a plot device (genetics is only its technobabble: 'copies our DNA to a disc'); the bears' mutation (action 1) has no human agent: 0; the bears' attacks are acts of animals: 0. No non-zero contribution; no ideas; Carlson is not a maker of anything genetic. Neutral."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "actions 2 and 5, direction",
+   "chosen": "0 (plot device)",
+   "alternative": "+1 (use of DNA by a corporation's technology)",
+   "why": "The rule's plot-device clause speaks of a genetic element with no act of the practice shown; here the teleporter is shown working, but its genetics is only an explanation. With +1, action 5 (endorsed) would make the work positive on the strength of a transport device."
+  },
+  {
+   "where": "action 4",
+   "chosen": "not_judged",
+   "alternative": "unmarked",
+   "why": "Outside the minimum set; carries no judgement."
+  },
+  {
+   "where": "minimum set: Carlson",
+   "chosen": "judged as antagonist although no coded action is his",
+   "alternative": "",
+   "why": "Under S11 his acts (concealment, sabotage) are not on the genetic thread, yet he is the film's antagonist and the minimum set requires him."
+  }
+ ]
+}

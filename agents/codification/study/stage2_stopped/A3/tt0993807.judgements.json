@@ -1,0 +1,171 @@
+{
+  "imdb_id": "tt0993807",
+  "analyst": "A3",
+  "central_conflict": "A small rancher sues the regulator to keep cloned meat off the market and unlabelled food off people's plates, against an industry that says it is safe and better, and a confused court leaves the matter unresolved.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "contested",
+      "cues": "Both sides are heard: the rancher's welfare and health objections, the industry witness's six years of safety data; the court cannot decide.",
+      "evidence": [
+        "action 1",
+        "actions 5, 6, 7",
+        "The comic judge leaves the case unresolved [dialogue]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "unmarked",
+      "cues": "The moratorium is background.",
+      "evidence": [
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "cues": "Cloned piglets slipped into the food supply under a moratorium, raised as an outrage by the protagonist.",
+      "evidence": [
+        "action 3",
+        "\"And some of their piglets have already made it into the food supply, by the way.\" [dialogue]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "cues": "The industry's witness admits labels are opposed because people would refuse the food; the lawyers present the industry as profit-driven and the FDA as captured.",
+      "evidence": [
+        "action 4",
+        "The cloning companies are presented as profit-driven and protected by an FDA the lawyers portray as captured by industry [dialogue]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "contested",
+      "cues": "The protagonists' case is sympathetic but its factual claims are countered and never settled.",
+      "evidence": [
+        "action 5",
+        "action 6",
+        "action 7"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "contested",
+      "cues": "Unrefuted safety testimony that also admits the 'yuck' factor.",
+      "evidence": [
+        "action 6"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "unmarked",
+      "cues": "A comic, confused ruling that decides nothing.",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "SF",
+      "judgement": "endorsed",
+      "cues": "Sympathetic client; Denny falls in love with her.",
+      "evidence": [
+        "action 5",
+        "Denny falls in love with her after one day and proposes marriage"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "CS",
+      "judgement": "endorsed",
+      "cues": "Protagonist lawyer attacking the FDA's record.",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "FD",
+      "judgement": "condemned",
+      "cues": "Presented as captured by industry; its record of withdrawn drugs attacked.",
+      "evidence": [
+        "actions 2, 5",
+        "Carl attacks the FDA's record with drugs later withdrawn"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "CI",
+      "judgement": "condemned",
+      "cues": "Profit-driven, opposes labelling.",
+      "evidence": [
+        "actions 3, 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "contested",
+      "cues": "Argued for and against; the court leaves it open.",
+      "evidence": [
+        "actions 5, 6, 7; ID borne_out open"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "CL",
+      "judgement": "contested",
+      "cues": "As action 1.",
+      "evidence": [
+        "action 1"
+      ]
+    }
+  ],
+  "fate_earned": [],
+  "scientist_ethics": [
+    {
+      "participant": "WI",
+      "ethics": "unmarked",
+      "cues": "Defends safety with data; admits the labelling strategy (action 6).",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "Tier 1: action 3 (cloned animals put into food under a moratorium) +1 × condemned = −1; action 4 (concealing which food is cloned, to advance the practice) +1 × condemned = −1; action 1 create +1 × contested = 0; action 2 moratorium −1 × unmarked = 0; action 5 argue for ID (an idea that cloning should be stopped, direction −1): −1 × contested = 0; action 6 argue against ID: +1 × contested = 0. Two −1: negative."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "science_valence",
+      "chosen": "negative",
+      "alternative": "mixed or neutral",
+      "why": "The cloning itself is contested; the negative result comes from the industry's conduct (food supply, labelling), which is a judgement on corporate practice more than on cloning. The derived value follows the rule but may overstate the episode's view of the technology."
+    },
+    {
+      "where": "fates",
+      "chosen": "none coded",
+      "alternative": "SF (rule)",
+      "why": "Nobody's story ends with a significant outcome; the case is unresolved."
+    }
+  ]
+}

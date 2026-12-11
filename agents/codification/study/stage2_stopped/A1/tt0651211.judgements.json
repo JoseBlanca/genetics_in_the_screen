@@ -1,0 +1,180 @@
+{
+ "imdb_id": "tt0651211",
+ "analyst": "A1",
+ "central_conflict": "An alien elder tries to give a lonely Mork a copy of the absent Mindy, but every copy is a caricature that has to be switched off, and the real woman proves irreplaceable.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "Each copy is 'worse than the last', they must be switched off 'before they cause trouble', and the maker concludes he could only make 'cheap imitations' and that 'humans aren't toys to tinker with'.",
+   "evidence": [
+    "action 2 success failed, expression partly",
+    "action 4",
+    "Elder: \"all I could make were cheap imitations\""
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "Deactivating the copies is presented as the necessary fix ('Mork must deactivate the defective Mindys before they cause trouble').",
+   "evidence": [
+    "action 3 purpose protect",
+    "Mork must deactivate the defective Mindys before they cause trouble"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The Elder's lesson is the episode's moral, echoed by Mork's report.",
+   "evidence": [
+    "action 4",
+    "action 6",
+    "The episode's moral, in the Elder's lesson and in Mork's report"
+   ],
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "The copies are taken to Ork for study, a comic tidying-up.",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "The closing report states the moral: personality, not genes, makes a person unique.",
+   "evidence": [
+    "action 6",
+    "In his closing report to Orson, Mork says that what makes each person unique is personality, not genes"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "Mork's lonely request is sympathetic and comic.",
+   "evidence": [
+    "action 1"
+   ],
+   "direction": 1
+  },
+  {
+   "element": "participant",
+   "ref": "MO",
+   "judgement": "endorsed",
+   "cues": "Protagonist; speaks the moral.",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "judgement": "endorsed",
+   "cues": "The real Mindy proves irreplaceable; her return resolves the episode.",
+   "evidence": [
+    "The real Mindy returns"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "EL",
+   "judgement": "endorsed",
+   "cues": "A well-meaning elder who learns his lesson; the episode treats him kindly.",
+   "evidence": [
+    "action 4",
+    "EL attitude_to_own_work regretful"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "judgement": "unmarked",
+   "cues": "Comic caricatures (intellectual, athlete, seductress), neither pitied nor feared.",
+   "evidence": [
+    "the first is an over-intellectual Mindy, the second a ferocious athlete, the third a predatory seductress"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "condemned",
+   "cues": "Borne out no; refuted by the moral.",
+   "evidence": [
+    "ID1 borne_out no",
+    "action 6 stance against"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "endorsed",
+   "cues": "The Elder's lesson, borne out by the failed copies.",
+   "evidence": [
+    "action 4",
+    "ID2 borne_out yes"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CL",
+   "action": 5,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Switched off and taken away for study because of how they were made, not for anything they did."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "EL",
+   "ethics": "conflicted",
+   "cues": "He makes the copies without asking Mindy, then regrets it ('Humans aren't toys to tinker with').",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "mixed",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "mixed",
+  "identity_stance": "person_defines",
+  "working": "Tier 1: action 2 (create, +1) condemned: -1; action 3 (damage of the product by its co-maker Mork, +1) endorsed: +1; action 4 (argue for ID2, which says meddling is wrong: -1 x for) endorsed: -1; actions 1 and 5 (+1) unmarked: 0; action 6 (identity idea) 0. Sum: +1 against -2; the smaller side is exactly a third: mixed by the threshold rule. My own reading of the episode is negative about cloning people; the +1 comes only from the maker-damages-product rule applied to Mork cleaning up the failed copies. identity_stance: ID1 (a clone is the same person) condemned: person_defines."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "derived science_valence",
+   "chosen": "mixed (by the rule)",
+   "alternative": "negative (my reading)",
+   "why": "The rule counts the maker's switching off of failed copies as an act of the practice (+1) and the work endorses it, so cleaning up after a failed experiment counts in favour of genetics. If Mork is treated as one of the 'others' ending a threat from the making, the direction is -1 and the result is negative."
+  },
+  {
+   "where": "action 3, Mork as maker",
+   "chosen": "maker (co-agent of action 2)",
+   "alternative": "others",
+   "why": "He asked for the copy and handed the Elder the clamp; the rule names 'its maker, or the maker's institution or sponsor'."
+  },
+  {
+   "where": "EL judgement",
+   "chosen": "endorsed",
+   "alternative": "contested",
+   "why": "His act is condemned but he is shown as a kindly figure who learns; the judgement on the scientist and on the science part."
+  }
+ ]
+}

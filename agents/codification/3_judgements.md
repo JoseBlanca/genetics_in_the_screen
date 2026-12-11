@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 8, 2026-12-11; stage 1 and 1b fixes)
+# Coding genetics stories, 3: judgements (draft 9, 2026-12-11; directions judged by the analyst)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -36,7 +36,7 @@ Rules:
 |---|---|
 | **what characters say** | `argue`, `reveal` and `conceal` actions and their topics (an idea, a piece of knowledge): warnings, debates, regrets, confessions. Weighed by whether the story backs the speaker (do later outcomes prove them right? is the speaker the protagonist? are they rewarded or punished?) |
 | **framing** | how the story presents things: whose story it tells (the protagonist, whose point of view the dossier follows); who does the act and who suffers it, by `narrative_role` (a protagonist cloning a child to save her and an antagonist cloning an army frame cloning differently); the genre and register (the same cloning framed as horror, drama or comedy); narration or title cards (decisive when present, as in propaganda films); the resolution it chooses (the practice abolished, contained or continuing; who is rewarded at the end) |
-| **intention** | motives of the agent (wealth, power, ambition, pleasure, cruelty are self-serving; compassion, love, obligation, redress serve others or a cause; orders is neutral), purposes, foresight (`foreseen` harms: the risk was known) |
+| **intention** | motives of the agent (wealth, power, ambition, pleasure, reputation, liberty, jealousy, cruelty are self-serving; compassion, love, obligation, conscience, redress serve others or a cause; orders is neutral), purposes, foresight (`foreseen` harms: the risk was known) |
 | **consequences** | outcomes: harms and benefits, in which domains, with the consent of the patients, and above all **who suffers them** (curator): a villainous antagonist killed by a genetic creation reads in favour of the intervention, an innocent bystander child killed reads against it. Weigh each harm by the patient's `narrative_role`, its vulnerability (a child, an incapable patient) and whether what befalls it is `fate_earned` |
 | **what befalls each participant** | the outcomes of the actions that end its story (S9), set against its own earlier acts |
 
@@ -60,6 +60,10 @@ content, is always judged:
 - every action whose agent is a protagonist or an antagonist and that has a harm outcome for
   another participant, genetic or not;
 - every participant with `narrative_role` protagonist or antagonist.
+
+In a work where genetics is only mentioned (`coding_basis: minor`, `2_facts.md` S11), the minimum
+set covers only the participants and actions on the genetic thread (stopped run, 2026-12-11). In a
+series coded in units (`1_foundations.md`, Units), each unit has its own minimum set.
 
 Beyond it, which elements to judge is left to the analyst (curator): many actions are dull or
 inconsequential and carry no judgement worth recording. The analyst judges the further actions,
@@ -136,75 +140,85 @@ The work's overall perspective on genetics, as `overall_portrayal` on the site's
 (`positive` · `negative` · `mixed` · `neutral`): the impression about genetic science and its
 practitioners, as the work's makers present them (§1, rule 5).
 
-It is **derived** from the judgements with a rule fixed before the pilot and revised after it and
-after stage 1 of the study (curator, 2026-12-11; `study/stage1/results.md`). A judgement says whether
-the work favours an element, not whether that favours genetics, so each judged element first gets
-a **direction toward genetics** (computed).
+It is **derived** from the judgements, with a rule fixed before the pilot and revised after it,
+after stage 1 and after the stopped stage 2 run (curator, 2026-12-11). A judgement says whether the
+work favours an element, not whether that favours genetics, so each judged element also gets a
+**direction toward genetics**: `+1`, `−1` or `0`.
 
-**Which acts count** (curator, 2026-12-11, after stage 1b): what is measured is how genetics and
-its practitioners are portrayed, so an act enters the portrayal when it helps to show that,
-whether it is genetic or not: the genetic acts; the acts of a maker, scientist or their institution
-in the work that makes, alters or studies beings, also when the method is not genetic (the Baron
-assembling bodies from corpses in *Flesh for Frankenstein*); and the acts for or against that work
-or its products. A genetic element that is only a device of the plot, with no act of the practice
-shown and nobody acting on it as a product of science (a clone that serves only to hide an
-identity, whose making the story never shows or discusses), shows nothing about genetics or its
-practitioners: its acts get direction `0`.
+**The direction is the analyst's judgement** (curator, 2026-12-11, after the stopped stage 2 run:
+a closed list of rules covered the case that prompted each rule and failed on the next variation).
+For each judged action, abstract participant (practice, knowledge, idea) and maker or sponsor, ask:
 
-The directions:
-- `+1`: actions that **advance** genetic intervention, selection or a genetic regime (creating,
-  modifying, testing, selecting, classifying by heredity), their makers, sponsors and practices, and
-  knowledge gained by them; this includes **eugenics without technology** (stage 1b, 2026-12-11):
-  a couple forgoing children so as not to pass on a hereditary disease, a planned eugenic upbringing
-  (`2_facts.md` §2.4), so that a work that presents them as wise or as a duty is positive from its
-  makers' perspective (§1, rule 5: *Married in Name Only*);
-- `−1`: actions that **stop, resist or evade** them: `halt`, `prevent` of a product, a `damage` to a
-  product by others than its maker to end the threat it poses (the heroes destroying the monster), a
-  `rule` that bans a genetic technology
-  (not a rule that imposes a genetic order), and genetic acts done to defeat a genetic
-  classification or regime (passing as valid, declining a test, hiding a result, reversing an
-  alteration, exposing a secret programme). *GATTACA*: Vincent's endorsed deceptions count against
-  the genetic order, not for it;
-- **acts on a product, by who does them** (stage 1, 2026-12-11): a `damage`, `confine`, `reject` or
-  `use` of a product by its **maker**, or by the maker's institution or sponsor, is an act of the
-  practice: `+1` (so a maker's cruelty to its creature that the work condemns counts against
-  genetics: the Frankenstein pattern, part of the blame goes to the creator; Elsa mutilating Dren in
-  *Splice*). By **others to end the threat** it poses: `−1`, as above, when the threat comes from its making
-(its engineered nature or powers, or its being made as a weapon or a tool: the recombinant
-soldiers the company makes to hunt the hero, *Avatar: The Way of Water*); a made being who is a
-threat only as any person can be (a rival, a criminal, whose making plays no part in the conflict)
-gives `0` (stage 1b, 2026-12-11). By **others out of fear,
-  prejudice or cruelty** (the villagers, a cruel keeper, a hostile society): `0`; that share of the
-  blame goes to `identity_stance`;
-- **`argue`, by what the idea proposes** (stage 1, 2026-12-11): the direction is the stance (`for`
-  +1, `against` −1) times the idea's direction. An idea that proposes doing or using genetic
-  intervention, selection or a genetic regime, whatever its aim (to cure, to improve, to enslave a
-  society), has direction `+1`; an idea that holds it should be stopped or limited, or that it
-  cannot work (meddling dooms us, life cannot be contained) has `−1`. Whether the aim is good or
-  evil enters through the judgement, not the direction: the work condemning a plan to enslave a
-  society by genetic means, or endorsing the hero who argues against it, counts against genetics
-  either way. Ideas of `claim` identity, and the hereditarian ideas of `heredity_stance` (`claim`
-  mind or group), have direction `0` for `science_valence`: they have their own values below;
-- `0`: products and victims as such (sympathy for a clone is not a view of cloning; it is reported
-  apart, in `identity_stance` below); and, explicitly (pilot, 2026-12-11):
-  - genetic change with no human agent, natural or alien (a natural virus, a mutation, an alien
-    force: *Contagion*'s virus, *Annihilation*'s Shimmer), and the acts of a pathogen or product;
-  - therapy that does not alter or select genes, given for a genetic disease (a drug, an enzyme:
-    *Extraordinary Measures*);
-  - acts of kinship done because of a genetic tie (claiming or refusing one's genetic children:
-    *Starbuck*);
-  - a test used only to identify a person or their kin (forensic DNA identification, a paternity
-    test that settles who is who: *The X-Files*, "Home"), as the site's scope rulings treat
-    forensics alone as no view of genetics (stage 1, 2026-12-11).
+> As the work shows it, does this element **advance** genetic intervention, selection or a genetic
+> regime and the people who practise them (`+1`); **stop, resist, evade or renounce** them (`−1`);
+> or say **nothing** about genetics and its practitioners (`0`)?
+
+Write the direction and one line of reason. The direction says which way the element points, not
+whether it is good: whether the work approves enters through the judgement. A plan to enslave a
+society by genetic means is `+1` (it advances genetic intervention); the work condemning it makes
+its contribution negative.
+
+**Which elements can point** (curator, after stage 1b): what is measured is how genetics and its
+practitioners are portrayed, so an element can have a direction when it helps to show that, whether
+it is genetic or not: the genetic acts; the acts of a maker, scientist or their institution in the
+work that makes, alters or studies beings, also when the method is not genetic (the Baron assembling
+bodies from corpses in *Flesh for Frankenstein*); and the acts for or against that work or its
+products. A genetic element that is only a device of the plot, with no act of the practice shown and
+nobody acting on it as a product of science, shows nothing about genetics or its practitioners: `0`.
+
+**Worked readings** (guidance from the pilot and stages 1 and 1b, not a closed list; when a case
+differs, apply the question above and say why):
+- **The frame of the world counts** (curator, after the stopped stage 2 run): a world wrecked by
+  a biological experiment (a post-apocalyptic plague released from a laboratory) portrays the
+  science that made it, even when the making happened before the story; code that making as an act
+  of the practice (`+1`), so that the work's judgement of the catastrophe reaches the portrayal. A
+  biotechnology that ends a pandemic portrays the science as the rescuer.
+- Creating, modifying, testing, selecting, classifying by heredity, and the knowledge gained by
+  them: `+1`; so is eugenics without technology (a couple forgoing children so as not to pass on a
+  hereditary disease, a planned eugenic upbringing: `2_facts.md` §2.4), so that a work presenting
+  it as wise or a duty is positive from its makers' perspective (§1, rule 5). Makers and sponsors as
+  participants: usually `+1`.
+- Halting a project, banning a technology (not a rule that imposes a genetic order), and genetic
+  acts done to defeat a genetic classification or regime (passing as valid, declining a test,
+  hiding a result, reversing an alteration, exposing a secret programme): `−1`. *GATTACA*: Vincent's
+  endorsed deceptions count against the genetic order. An upbringing that overcomes an engineered
+  nature resists the fate the intervention tried to dictate: `−1`.
+- Acts on a product: what matters is what the act does to the practice. A maker exploiting,
+  controlling or punishing its product carries the practice on (`+1`: a maker's condemned cruelty
+  to its creature counts against genetics, the Frankenstein pattern; Elsa mutilating Dren in
+  *Splice*). A maker destroying or disabling its product to end its threat or undo the work
+  renounces it (`−1`), as do others ending a threat that comes from the being's making (the heroes
+  destroying the monster; the recombinant soldiers made to hunt the hero in *Avatar: The Way of
+  Water*). Acts on a made being for what it is as a person, by fear, prejudice, cruelty or
+  compassion (capturing, freeing, protecting, persecuting it), and fights in which its making plays
+  no part: usually `0`; their meaning goes to `identity_stance`. Self-defence against a made being
+  is not by itself a view of the science.
+- `argue`: the direction of what the idea proposes, times the stance. An idea that proposes doing
+  or using genetic intervention, whatever its aim, points `+1`; one that holds it should be stopped
+  or limited, or cannot work, points `−1`. Ideas of identity and of heredity against upbringing
+  point `0` here: they have their own values below. An idea that proposes a practice (breeding
+  people as carefully as animals, sterilising carriers) points `+1` even when it rests on a
+  hereditarian claim; the claim itself (evil is inherited) points `0` and goes to `heredity_stance`. A character's moral hesitation over a genetic
+  act (`2_facts.md` §2.3) points like an `argue` against that act.
+- `0` as a rule: products and victims as such (sympathy for a clone is not a view of cloning);
+  genetic change with no human agent, natural or alien, and the acts of a pathogen or product;
+  therapy that does not alter or select genes (a drug, an enzyme: *Extraordinary Measures*); acts
+  of kinship done because of a genetic tie (*Starbuck*); a test used only to identify a person or
+  their kin (forensics alone is no view of genetics).
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `contested` and `unmarked` 0).
-Then by tiers: **every action with a non-zero direction** first (genetic or not: `halt`, a `damage`
-to a product and an evasion count here, as the list above says), then abstract participants
+Then by tiers: **every action with a non-zero direction** first, then abstract participants
 (practices, knowledge, ideas), then makers and sponsors. The highest tier with a non-zero contribution decides. In that tier, the result is `mixed` only
 when the smaller side carries at least a third of the absolute weight (with one +1 and four −1 the
 smaller side is a fifth: negative; with two +1 and three −1 it is two fifths: mixed); otherwise the
 sign of the sum decides (positive or negative). Nothing in any tier → neutral (stage 1, 2026-12-11:
 replaces "both signs → mixed, whatever the sum", which let one minor act decide).
+
+**The analyst's own reading** (required; curator, 2026-12-11): after deriving the values, the
+analyst records how they would read the work's portrayal as a whole (`positive` · `negative` ·
+`mixed` · `neutral`), with one sentence of reason, in `analyst_reading`. It never changes the
+derived value, and the derived value never changes it; where they differ, the case goes to the
+curator, since it shows what the element judgements miss.
 
 **Two derived values** (curator, 2026-12-09), because the rubric's portrayal mixes two things:
 1. **`science_valence`**: the work's view of genetics as science and technology, from the judgements
@@ -217,10 +231,12 @@ replaces "both signs → mixed, whatever the sum", which let one minor act decid
    (it endorses ideas that deny it, or condemns ideas that assert it) · `unmarked`. Ideas about
    health, body and identity do not enter it: endorsing that some breast cancer is hereditary
    (*Decoding Annie Parker*) is not hereditarianism, while endorsing that evil is inherited (*The Bad
-   Seed*) is. Only claims about **natural human heredity** enter it (pilot, 2026-12-11): "animal
-   or alien nature will out" in a made or hybrid being (*The Island of Dr. Moreau*, *Species*) and
-   a horror premise in which a dead person's character returns through a copy (*Godsend*) are not
-   claims about people's heredity. When endorsed ideas pull both ways, the value is the one
+   Seed*) is. Claims about the **endowment of made or altered beings** enter it too (curator,
+   2026-12-11, after the stopped stage 2 run; replaces the pilot ruling that admitted only natural
+   human heredity): a designed or engineered nature that upbringing overcomes, against the fate
+   the intervention tried to dictate, is `anti_determinist`; an animal, alien or designed nature
+   that will out whatever the upbringing (*The Island of Dr. Moreau*, *Species*), or a character
+   that returns through a genetic copy (*Godsend*), is `hereditarian`. When endorsed ideas pull both ways, the value is the one
    the idea the work is built to test supports; if neither is built to test, `unmarked`.
 
 **Reported apart, not entering the portrayal** (curator, 2026-12-11): **`identity_stance`**, the

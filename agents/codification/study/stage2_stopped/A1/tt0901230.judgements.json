@@ -1,0 +1,123 @@
+{
+ "imdb_id": "tt0901230",
+ "analyst": "A1",
+ "central_conflict": "A girl will not court Dobie because she fears his father's meanness will pass to her children, and Dobie's attempt to make his father look kind fails, so the romance ends over a belief nobody tests.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "unmarked",
+   "cues": "Poppy's refusal is played for laughs ('dirty old jeans'); the episode neither approves nor mocks her outright and 'never settles the question'.",
+   "evidence": [
+    "action 7",
+    "The episode plays the belief for laughs and never settles the question"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "A comic scheme of the sympathetic hero that backfires; the comedy punishes it (legal trouble, the chase) without condemning it.",
+   "evidence": [
+    "action 5 success failed, HE standing:harm unforeseen"
+   ],
+   "minimum_set": "yes",
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "The teacher's lesson is the premise of the joke; the story neither confirms nor refutes it.",
+   "evidence": [
+    "action 1",
+    "ID1 borne_out open"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "Poppy applies the lesson 'literally'; comic, not judged.",
+   "evidence": [
+    "action 3"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "unmarked",
+   "cues": "Dobie's counter-example is answered by 'it can skip a generation'; the episode leaves it there.",
+   "evidence": [
+    "action 4 success failed"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "DO",
+   "judgement": "endorsed",
+   "cues": "The protagonist, whose 'sweet nature' is the comic counter-example to the theory.",
+   "evidence": [
+    "Dobie's own sweet nature is the comic counter-example"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "PO",
+   "judgement": "unmarked",
+   "cues": "A literal-minded love interest; the joke is on her belief but she is not punished.",
+   "evidence": [
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "contested",
+   "cues": "Both sides are put (Dobie is not cruel; it can skip a generation) and the episode 'never settles the question'.",
+   "evidence": [
+    "ID1 borne_out open",
+    "actions 3, 4"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "DO",
+   "action": 7,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "He loses Poppy after his own botched scheme fails to show a gentle father (and because of his father's temper); the comedy presents the loss lightly."
+  }
+ ],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 7 (eugenics without technology, forgoing a partner's children because of heredity: +1) unmarked: 0; action 5 (counters a hereditary classification: -1) unmarked: 0; argues on ID1 (claim mind, hereditarian): direction 0; action 6 not judged. No non-zero contribution. Tier 2: ID1 is hereditarian (direction 0 for science). Tier 3: no makers. Neutral. heredity_stance: ID1 contested: unmarked."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 6 (Poppy observes Herbert)",
+   "chosen": "not_judged",
+   "alternative": "unmarked",
+   "why": "Not in the minimum set; carries no judgement."
+  },
+  {
+   "where": "fate DO, fate_earned",
+   "chosen": "yes",
+   "alternative": "no",
+   "why": "Poppy rejects him for his father's genes (not his acts), but the episode stages the loss as the result of his failed scheme."
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+  "imdb_id": "tt5361182",
+  "analyst": "A3",
+  "central_conflict": "No real conflict over genetics: a murder investigation in which the genetic-engineering company, its glowing dog and the anti-GMO threats are false leads, and the killer turns out to be a hidden heir after the family fortune.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "endorsed",
+      "cues": "The lab's GMOs are presented as harmless and useful; Holmes mocks the 'horrors' of drought-resistant rice; none is linked to the murder.",
+      "evidence": [
+        "action 1",
+        "action 6",
+        "Holmes: \"Producers of such horrors as drought-resistant rice and improved-yield cotton.\" [dialogue]",
+        "None of it turns out to be connected to the murder"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "endorsed",
+      "cues": "Cornwall is healthy, harmless, and a step towards genes for cancer resistance.",
+      "evidence": [
+        "action 2",
+        "\"If he stays healthy, that means we can introduce genetic code for resisting cancer\" [dialogue]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "cues": "Engineering killer dogs for the army failed ('It was too much').",
+      "evidence": [
+        "action 3",
+        "\"It was too much.\" [dialogue]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "cues": "The anti-GMO threats are a false lead and their author is mocked.",
+      "evidence": [
+        "action 4",
+        "The anti-GMO man who sent the threats could never have chased Charles"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "condemned",
+      "cues": "Murder for an inheritance.",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "endorsed",
+      "cues": "The lab's account is borne out: the hound was not theirs.",
+      "evidence": [
+        "action 6",
+        "action 8"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "condemned",
+      "cues": "Holmes confronts the examiner who contaminated the sample.",
+      "evidence": [
+        "action 7",
+        "Sherlock confronts him about his self-medication"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "endorsed",
+      "cues": "The detectives find the truth.",
+      "evidence": [
+        "action 8"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "endorsed",
+      "cues": "The killer is exposed.",
+      "evidence": [
+        "action 9"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "HO",
+      "judgement": "endorsed",
+      "cues": "Protagonist.",
+      "evidence": [
+        "actions 8, 9"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "WA",
+      "judgement": "endorsed",
+      "cues": "Protagonist.",
+      "evidence": [
+        "actions 8, 9"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "YW",
+      "judgement": "condemned",
+      "cues": "The murderer.",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "BS",
+      "judgement": "endorsed",
+      "cues": "Their work is harmless and promising.",
+      "evidence": [
+        "actions 1, 2, 6"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "condemned",
+      "cues": "The fear of GMOs is a false lead: nothing engineered was involved.",
+      "evidence": [
+        "ID borne_out no",
+        "action 8"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "CB",
+      "action": 5,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "Killed for his money by a hidden relative; his GMO work had nothing to do with it."
+    },
+    {
+      "participant": "YW",
+      "action": 9,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "Exposed for her crime."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "BS",
+      "ethics": "unmarked",
+      "cues": "Present their work as harmless; no weighing shown.",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "positive",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "positive",
+    "identity_stance": "unmarked",
+    "working": "Tier 1: actions 1 and 2 (create) +1 × endorsed = +1 each; action 3 (create, war dogs) +1 × condemned = −1; action 4 argue for ID (direction −1: an idea that GMOs should be stopped) × condemned = +1; action 6 argue against ID = +1 × endorsed = +1; action 7 forensic DNA: 0. Four +1, one −1: smaller side 1/5 < 1/3 → positive."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "whole work",
+      "chosen": "positive",
+      "alternative": "neutral",
+      "why": "Genetics is a false lead (`A genetic element that is only a device of the plot ... direction 0`); but here the practice is shown (the lab, Cornwall as an experiment, the scientists' defence), so its acts count."
+    },
+    {
+      "where": "action 1, judgement",
+      "chosen": "endorsed",
+      "alternative": "unmarked",
+      "why": "The endorsement rests on the scientists' own words, Holmes's sarcasm (irony read as support) and the false-lead structure."
+    }
+  ]
+}

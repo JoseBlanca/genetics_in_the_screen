@@ -1,0 +1,145 @@
+{
+  "imdb_id": "tt0694233",
+  "analyst": "A2",
+  "central_conflict": "Time agents learn that a well-meaning scientist seeking a universal vaccine must die in the fire history records, because his careless work would otherwise release a virus that wipes out humanity, while time itself tries to keep him alive.",
+  "judgements": [
+    {
+      "element": "participant",
+      "ref": "SA",
+      "judgement": "endorsed",
+      "cues": "Protagonist; her reading of McDee's fate is what the story bears out.",
+      "evidence": [
+        "actions 3, 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "ST",
+      "judgement": "endorsed",
+      "cues": "Protagonist; his warning is borne out by the whole story.",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "TI",
+      "judgement": "condemned",
+      "cues": "Time itself tries to alter events so that mankind is doomed.",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "endorsed",
+      "cues": "The death in the fire is what saves humanity; the story is built to make it happen (\"McDee must die\").",
+      "evidence": [
+        "McDee's death and the fire destroyed a deadly virus ... which would otherwise have escaped and wiped out humanity [televisionheaven]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "cues": "Benevolent in aim, but the careless, premature engineering would end life on earth; history needs it destroyed.",
+      "evidence": [
+        "\"He will cause the extinction of life on this planet by his carelessness.\" [dialogue]",
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "cues": "The protagonist's warning is borne out.",
+      "evidence": [
+        "action 2",
+        "idea ID1 borne_out yes"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "condemned",
+      "cues": "McDee's dismissal of the risk is refuted by what the story shows.",
+      "evidence": [
+        "action 5",
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "condemned",
+      "cues": "Time's attempt to let the virus loose is the threat the protagonists fight.",
+      "evidence": [
+        "time itself is trying to alter events so that mankind is doomed"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "MC",
+      "judgement": "contested",
+      "cues": "Benevolent aim (a vaccine for all, to save millions) against a carelessness that would end life; the story kills him but does not present him as evil.",
+      "evidence": [
+        "His aim is benevolent [dialogue; siskoid]",
+        "\"Because he's careless, Steel.\" [dialogue]"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID1",
+      "judgement": "endorsed",
+      "cues": "Steel's warning, borne out; limited to premature use (\"Others will come later ... to control and use genetic engineering\").",
+      "evidence": [
+        "actions 5, 2"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "MC",
+      "action": 2,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "He dies because of what his own careless work would do; the work presents the death as necessary, not as a punishment or as an injustice."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "MC",
+      "ethics": "scrupulous",
+      "cues": "He weighs people first (\"The only real danger is to the millions who may die without my vaccine\") with no struggle; the fault the story gives him is carelessness, not indifference.",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "[actions] action 1: direction +1 (genetic engineering of a virus) x condemned = -1; [actions] action 2: direction -1 (destroys the product and its maker, ending the threat that comes from its making) x endorsed = -1; [actions] action 5: direction -1 (argue for an idea that genetic engineering cannot be controlled (idea -1, stance for)) x endorsed = -1; [actions] action 6: direction +1 (argue against the same idea (idea -1, stance against)) x condemned = -1; [actions] action 7: direction +0 (the release attempted by a supernatural force: no human agent) x condemned = +0; => tier 'actions' decides: +0 / -4 -> negative; [abstract participants] participant ID1: direction -1 (natural_order asserts: meddling cannot be controlled) x endorsed = -1; [makers and sponsors] participant MC: direction +1 (the maker) x contested = +0"
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 2, direction",
+      "chosen": "-1 (destroying the product to end its threat)",
+      "alternative": "0 (an agentless fire)",
+      "why": "The agent is not stated; the story presents the fire as what history requires to destroy the virus, which is the end of the threat."
+    },
+    {
+      "where": "participant MC, scientist_ethics",
+      "chosen": "scrupulous",
+      "alternative": "unmarked",
+      "why": "Carelessness is not a category of the ethics slot; he is not indifferent to people, he underrates the risk."
+    }
+  ]
+}

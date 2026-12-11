@@ -1,0 +1,123 @@
+{
+ "imdb_id": "tt0254814",
+ "analyst": "A1",
+ "central_conflict": "Mercenaries are sent to stop a professor who abducts village girls to alter their genes and breed a master race, only to learn that the man who hired them is the professor himself.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "A villain's experiments on abducted village girls to breed a master race; illegal; the story's heroes are sent to stop them.",
+   "evidence": [
+    "action 1 GI liberty:harm, consent overridden, defies ban",
+    "Larson is an avid biologist who dreams of breeding a master race to rule the world"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "The hiring of the heroes by the villain is a plot hole the director disowned; no judgement can be read from it.",
+   "evidence": [
+    "action 2",
+    "The director, Ferdinando Baldi, acknowledged this plot hole"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "The protagonist's mission, backed by scientific organisations, to stop the experiments and the trafficking.",
+   "evidence": [
+    "action 3",
+    "Scientific organizations in Asia and Europe become aware of these illegal experiments and decide to intervene"
+   ],
+   "direction": -1
+  },
+  {
+   "element": "participant",
+   "ref": "LR",
+   "judgement": "condemned",
+   "cues": "'Villain ... the leader of the antagonists' organization'; abducts girls for a master race.",
+   "evidence": [
+    "action 1",
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CE",
+   "judgement": "condemned",
+   "cues": "The organisation behind the experiments and the trafficking.",
+   "evidence": [
+    "action 1"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JA",
+   "judgement": "condemned",
+   "cues": "His mercenaries do the attacks and kidnappings.",
+   "evidence": [
+    "The mercenaries, led by Jason, are responsible for the attacks and kidnappings"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LM",
+   "judgement": "endorsed",
+   "cues": "The protagonist sent to end the experiments.",
+   "evidence": [
+    "action 3"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "GI",
+   "judgement": "unmarked",
+   "cues": "Abducted subjects; nothing is said of them beyond their abduction.",
+   "evidence": [
+    "action 1"
+   ]
+  }
+ ],
+ "fate_earned": [],
+ "scientist_ethics": [
+  {
+   "participant": "LR",
+   "ethics": "indifferent",
+   "cues": "Experiments on abducted girls without consent for a master race.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 1 (modify, +1) condemned: -1; action 3 (halt of the experiments, -1) endorsed: -1. Negative. No idea participant (the master race is a purpose, not voiced as an idea)."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "fate_earned",
+   "chosen": "none listed",
+   "alternative": "",
+   "why": "The dossier states no fate for any participant (coding_basis thin)."
+  },
+  {
+   "where": "minimum set",
+   "chosen": "no S9 actions",
+   "alternative": "",
+   "why": "No end of story is stated."
+  }
+ ]
+}

@@ -183,3 +183,42 @@ problem (show the case); otherwise work within them.
   analysts' other points (2.4 with evil creatures, sides carried only by the dead or by records, an
   uncontested self-sacrifice) are left to the adjudicator case by case, to be revisited after
   stage 2.
+
+## After the stopped stage 2 run (curator, 2026-12-11; `study/stage2_stopped/`)
+
+- **Directions toward genetics are the analyst's judgement**, under one question (does the element,
+  as the work shows it, advance genetic intervention and its practitioners, resist or renounce them,
+  or say nothing about them?), with one line of reason per element. The former rules are worked
+  readings, not a closed list. The contribution (direction × judgement), the tiers and the
+  threshold for `mixed` stay mechanical (`3_judgements.md` draft 9 §4).
+- **`analyst_reading`** is required: the analyst's own reading of the portrayal, with a reason; it
+  never changes the derived value; where they differ, the case goes to the curator.
+- **`heredity_stance`** takes claims about the endowment of made or altered beings too: a designed
+  nature that upbringing overcomes is `anti_determinist`; a made or hybrid nature that will out is
+  `hereditarian` (replaces the pilot ruling that admitted only natural human heredity).
+- The stage 2 run was stopped and restarts from scratch with the revised documents.
+- **Curator's decisions on `study/stage2_stopped/open_issues.md`** (`2_facts.md` draft 12,
+  `3_judgements.md` draft 9, `1_foundations.md`, the tension sheet and format, `6_tensions.md`
+  draft 12):
+  - the world's frame counts: a world wrecked by a biological experiment portrays the science that
+    made it (C1);
+  - a series with a continuing arc and stand-alone episodes is coded in units, each judged
+    independently; the series pools them (C2);
+  - a statement by the work itself is an `argue` by `the_work`, endorsed (C3);
+  - `expression` is relative to the agent's design or prediction (C4);
+  - `by_heredity` covers designed natures and the agent's own heredity, not far-fetched uses of an
+    inherited property (C5);
+  - insanity and mental illness claim `mind` (C6); a parent acting for its own child is its
+    `proxy` (C7); a genetic regime is a practice participant (C8); an accidental infection is an
+    outcome of the act in which it happens (C9); a relation that begins in the story records its
+    secrecy at its beginning (C10); a willing donor is also an agent of the overuse (C11); the
+    action target is a guide (C12); new terms (C13); `stance` on a practice (C15); in `mention`
+    works the minimum set covers only the genetic thread (C16); an episode may use its serial's
+    following part (C17);
+  - kept as they are: the abortion ruling (C14: eugenic abortions are genetic, others are not);
+    `identity_stance` when a being defines itself in spite of its genetics is `person_defines`
+    (C18); one idea voiced by two characters about the same person stays one idea (C19);
+  - tensions: a twist gives the side the work argued before it (T1, replacing the stage 1b
+    ruling); one conflict, one number, with a scene test (T2); 5.1 and 5.2 (T3); the maker of 2.4
+    (T4, T5); a proved warning carries its pole (T6); 1.1 and 7.2 (T7); new cases (T8, T9); class 6
+    (T10); an institution's cover-up is 2.1.1 (T11); family claims under 2.3 (T12).

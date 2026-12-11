@@ -1,4 +1,4 @@
-# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stages 1 and 1b)
+# Elemental tensions: the tension analysts' sheet (revised 2026-12-11, after stages 1 and 1b and the stopped stage 2 run)
 
 For the tension analysts. It is `6_tensions.md` (draft 10) without the coding indicators. It was
 first written without examples from the validation set, on which it was tested in stage 1 of the
@@ -30,13 +30,19 @@ argues or acts for them (the couple who forgo children so as not to pass on a he
 disease carry the good of the children who would be born with it).
 
 **Argued for** means that a character argues or acts for the pole in a scene. A single warning
-with no follow-up, a line about someone's fate, or a side effect does not carry a pole.
+with no follow-up, a line about someone's fate, or a side effect does not carry a pole. A
+catastrophe that proves a warning right is its follow-up: the warning then carries its pole
+(stopped run, 2026-12-11).
 
 **One conflict, one number.** One scene can stage two tensions, but record a second number for the
-same conflict only if the dossier gives it its own bearer or its own scene; otherwise record the
-more specific number and note the other in `doubts`. Tie-breakers: 7.2 rather than 7.1 when the
+same conflict only when a scene shows a character arguing or acting for a good that is not one of
+the first number's poles; another victim, another beat of the same struggle, or another reading of
+the same premise is not enough (stopped run, 2026-12-11). Otherwise record the more specific number
+and note the other in `doubts`. Tie-breakers: 7.2 rather than 7.1 when the
 objection is to wait for trials or approval; 2.4 rather than 5.5 or 5.6 unless someone argues
-about the role or the personhood itself.
+about the role or the personhood itself; 7.2 rather than 1.1 when someone warns against a dangerous
+organism but would accept the work done later and more safely, 1.1 when the making itself is
+held wrong.
 
 **Central** means that the main plot or the resolution turns on the tension. Several can be
 central. A conflict that arises only in the last scene is secondary. Centrality is judged within the genetic thread, not the whole work: in a work whose
@@ -74,8 +80,9 @@ genetics is not read.
 Every class has an answer:
 - **classes 1, 2, 3 and 7:** the table above, read as **the side the work endorses**, not who wins
   or what happens: villains who escape at the end do not make the answer open, and a partial
-  rescue is not by itself a compromise. When a twist dissolves the conflict and both goods survive (the feared inheritance
-  turns out false), the answer is **open**: the work has not chosen (stage 1b, 2026-12-11). **Tragic** only when the bearers of both poles are ruined,
+  rescue is not by itself a compromise. When a twist dissolves the conflict (the feared inheritance turns out false), the
+  answer is the side the work argued before the twist, if it argued one; **open** only if it
+  never chose (stopped run, 2026-12-11; replaces the stage 1b ruling that a twist makes it open). **Tragic** only when the bearers of both poles are ruined,
   not when one side survives or profits;
 - **class 4** (4.1 and 4.2): the outcome of the struggle: **overcome** · **survived_at_cost** ·
   **lost** (for 4.1: the risk taken and the growth achieved; achieved at a cost; refused or failed);
@@ -101,8 +108,10 @@ Nature and tradition are akin: both are given, both sacred.
   back those we love. *Godsend*, *Womb*, *The 6th Day*; *Blade Runner* (the demand for more life).
   Choosing one's own death stages the tension of its motive: to end suffering, 1.2.1; as a
   sacrifice for others, 2.3.1; out of guilt, 2.7.
-  - **1.2.1 Ending one's own suffering.** The person's will over their own death, against the
-    sanctity of life and the claim of those who want them alive. *Million Dollar Baby*.
+  - **1.2.1 Ending suffering.** The person's will over their own death, against the sanctity of
+    life and the claim of those who want them alive. *Million Dollar Baby*. Ending another's
+    suffering by killing them, decided by someone else (a mercy killing of a person who cannot
+    ask), is a case (stopped run, 2026-12-11).
 - **1.3 The designed order against the given order.** An order designed by science, promising
   happiness, health and peace · a given order: custom, the family, natural birth, faith, the
   unplanned. (Not the same as class 3: a traditional order can be highly structured.) *Brave New
@@ -111,11 +120,14 @@ Nature and tradition are akin: both are given, both sacred.
   the given, valuing the lives that would not be chosen. Letting a disabled newborn die, to spare it
   or others a life of suffering, is a case (*The Black Stork*). Forgoing children so as not to pass on a hereditary disease is a case: the duty to
   the children who would be born with it (first pole) against the parents' wish for children, the
-  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11). "The Masterpiece Society",
+  given (second pole) (*Married in Name Only*; stage 1b, 2026-12-11). Preventing the births of
+  children expected to be born unfit (eugenic birth control, sterilisation) is a case. "The
+  Masterpiece Society",
   *Tomorrow's Children*.
 - **1.5 Purity against mixture.** The boundaries of kinds kept pure (human and animal, species,
-  lineages) · mixture and crossing, as enrichment or a new kind of life. *The Island of Dr. Moreau*,
-  *Species*.
+  lineages) · mixture and crossing, as enrichment or a new kind of life. Mixing caused by an alien
+  or natural force (a being changed by an alien presence, keeping oneself against dissolving into
+  the other) is a case. *The Island of Dr. Moreau*, *Species*.
 
 ## 2. Conflicts between moral values
 
@@ -127,7 +139,9 @@ What we should do; no general rule settles them.
   claim against one's own life comes from one's own child, spouse or parent (a career against the
   family), it is 2.3; 2.1 is one's own interests against people outside the relation.
   - **2.1.1 Using another for one's own ends.** Not failing to help, but harming someone, using
-    them as a means, for one's own benefit · the other's inviolability. *Coma*, *The Third Twin*.
+    them as a means, for one's own benefit · the other's inviolability. An animal loved as a
+    companion against the same animal raised as food is a case, when no maker relation stages it
+    (stopped run, 2026-12-11). *Coma*, *The Third Twin*.
 - **2.2 Authority against rebellion.** Obedience and respect to an authority · rebellion against
   it. Whether the authority is legitimate is itself disputed; a legitimate authority can be wrong
   in a case (the whistleblower). **A maker is not such an authority:** a creature's obedience to or
@@ -135,7 +149,8 @@ What we should do; no general rule settles them.
 - **2.3 The obligations of a relation against freedom or another duty.** What a relation (parent
   and child, siblings, partners, class, community, loyalty, a secret kept) demands · the
   individual's freedom, or another duty that pulls against the relation. *Starbuck*, *Switched at
-  Birth*. Cases: **forbidden kinship**, the taboo of a kin relation (first pole: the relation's
+  Birth*. A claim from one's own child, spouse or parent against one's own interests (a career
+  against the family) is 2.3, not 2.1. Cases: **forbidden kinship**, the taboo of a kin relation (first pole: the relation's
   obligation) against love (second pole: freedom) (*Code 46*, *Womb*); **loyalty to a partner**
   against an urgent duty to others (*Extraordinary Measures*); **a woman's choice over her
   pregnancy** against the father's claim on the child (*The Fly*).
@@ -155,16 +170,19 @@ What we should do; no general rule settles them.
   and its obedience). `answer_pole: first` when the work sides with the creature's claim. Like
   parent and child, but the maker chose and worked to create, so the obligation is self-incurred.
   It takes precedence over 2.2 (a creature's revolt is 2.4) and over 2.1.1 (a maker using its
-  creature is 2.4, and 2.1.1 as well only when the creature is used for gain outside the relation:
-  sold or harvested for others). **The maker** is whoever chose to bring the being into existence
-  for a purpose: a scientist, a company or institution that breeds its products, a society that
-  breeds clones, parents who conceive a child to be a donor. *Frankenstein*, *Blade Runner*, *The
+  creature, also by breeding and selling it, is 2.4; 2.1.1 only when the selling or harvesting is
+  argued in a scene of its own). **The maker** is whoever made or transformed the being, by
+  choice or by accident, and is answerable for it: a scientist, a company or institution that
+  breeds its products, a society that breeds clones, parents who conceive a child to be a donor,
+  the scientist whose drug or experiment changed a person or created a being he never meant to
+  make (stopped run, 2026-12-11). *Frankenstein*, *Blade Runner*, *The
   Island of Dr. Moreau*, *Pokémon: The First Movie*.
 - **2.5 The right to know against protection.** The truth must be told (who one is, where one
   comes from, what one carries) · protecting someone from a truth that can harm (the kind lie, the
   kept secret, not testing): the one who would learn, or the keeper's legitimate privacy (a promised
   anonymity). *Switched at Birth*, *Starbuck*, *The Bad Seed*. **A cover-up is not 2.5:** a secret
-  kept to hide the keeper's own wrongdoing is 2.1 or 2.1.1. **The right not to know** is a case:
+  kept to hide the keeper's own wrongdoing is 2.1 or 2.1.1; an institution covering up its own
+  wrongdoing at others' expense is 2.1.1 (stopped run, 2026-12-11). **The right not to know** is a case:
   declining to know something about oneself (a genetic test for one's own risk) against knowing,
   with or without a stated reason. The act shows the answer: the work sides with not knowing unless
   it shows the refusal as wrong (*Still Alice*: the youngest daughter declines the test her siblings
@@ -219,10 +237,15 @@ What we are; answered by the account the story world bears out.
 - **5.1 Destiny against freedom.** Our endowment is our destiny · we are free to make ourselves. A
   designed person loses part of the authorship of their own life (Habermas). Staged only when
   someone tries to make themselves otherwise than their endowment predicts, or a prediction or
-  classification is set against a will. *Alraune*, *Code 46*.
+  classification is set against a will. When others try to change a person by upbringing or
+  therapy, it is 5.2; 5.1 is the person's own will against their endowment or a prediction about
+  them (stopped run, 2026-12-11). Blaming one's genes to escape responsibility (genes as an excuse)
+  is a case. *Alraune*, *Code 46*.
 - **5.2 Nature against nurture.** I am my biological endowment · I am what my upbringing and
   circumstances made me. When heredity simply wins and no one tries to be otherwise, it is 5.2,
-  not 5.1; a made being's nature resurfacing against its training is 5.2 (and 1.5). *The Bad
+  not 5.1; a made being's nature resurfacing against its training is 5.2 (and 1.5); others
+  changing a person by upbringing or therapy (a conversion camp, a creature taught to be good) is
+  5.2. *The Bad
   Seed*, *Trading Places*, "Eve".
 - **5.3 Original against copy.** Each of us is unique, and a copy defies our identity · a copy is,
   or can be, the same person. *Moon*, *The 6th Day*, *Multiplicity*, *Womb*.
@@ -244,6 +267,8 @@ group) · loyalty to one's own, protecting the group against the other (at the e
 ultranationalism). The boundary must be one the story marks. Answers: **brother** · **included**
 (brought into the group) · **tolerated** · **attacked**: the treatment the work endorses. A work
 that condemns an exclusion or an attack without showing another treatment answers **brother**.
+Two groups that fear or attack each other stage one entry, not two; a truce between them answers
+**tolerated** (stopped run, 2026-12-11).
 *X-Men*, *District 9*, *Species*.
 
 ## 7. How science is done

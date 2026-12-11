@@ -1,0 +1,252 @@
+{
+  "imdb_id": "tt0394905",
+  "analyst": "A3",
+  "central_conflict": "A landing party infected by the plague left by an old life-extension experiment races to find a cure while the planet's distrustful, centuries-old children, who fear and fight all adults, hold the means they need.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "cues": "The experiment wiped out every adult and left the children alone for three centuries; Spock calls it a 'miscalculation', and it is the source of the plague that threatens everyone.",
+      "evidence": [
+        "action 1: AD life:harm, ON bonds:harm",
+        "Their work is presented as a cautionary tale; a \"miscalculation\" led to the annihilation of the adult population [fandom_2]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "endorsed",
+      "cues": "Spock's reading of the records leads to the cure.",
+      "evidence": [
+        "action 3",
+        "action 8 caused_by 3"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "cues": "The theft blocks the cure and endangers the children themselves; Kirk's appeal frames it as hurting others like the grups did.",
+      "evidence": [
+        "action 4",
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "cues": "Telling Miri the truth wins her help.",
+      "evidence": [
+        "action 5",
+        "Miri leads Kirk to where Rand is held."
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "condemned",
+      "cues": "Kirk, bleeding, tells the children they are 'hurting others just like the \"grups\" did'; they are convinced.",
+      "evidence": [
+        "action 6",
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "cues": "The appeal works: Jahn returns the communicators.",
+      "evidence": [
+        "action 7: success achieved"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "endorsed",
+      "cues": "The vaccine saves everyone.",
+      "evidence": [
+        "action 8",
+        "action 10"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "endorsed",
+      "cues": "The risky self-test confirms the cure; Spock's 'a beaker full of death' marks the courage.",
+      "evidence": [
+        "action 9",
+        "He is portrayed as desperate and heroic; Spock notes he injected himself with \"a beaker full of death\" [fandom_2]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "judgement": "endorsed",
+      "cues": "The cure ends the threat.",
+      "evidence": [
+        "action 10"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 11,
+      "judgement": "endorsed",
+      "cues": "The ending provides care and teachers for the children.",
+      "evidence": [
+        "action 11",
+        "A leader who prioritizes the welfare of the \"Onlies\""
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "KI",
+      "judgement": "endorsed",
+      "cues": "Protagonist whose appeal resolves the conflict and who secures the children's future.",
+      "evidence": [
+        "actions 5, 7, 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "ON",
+      "judgement": "contested",
+      "cues": "Their hostility is condemned (actions 4, 6), but they are shown as orphans of the experiment, are persuaded and are cured and cared for at the end.",
+      "evidence": [
+        "actions 1, 4, 6, 10, 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "JA",
+      "judgement": "contested",
+      "cues": "Steals the communicators, then returns them when convinced.",
+      "evidence": [
+        "action 4",
+        "action 7: Convinced, Jahn returns the communicators"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "SC",
+      "judgement": "condemned",
+      "cues": "Their experiment annihilated their own world.",
+      "evidence": [
+        "action 1"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "MC",
+      "judgement": "endorsed",
+      "cues": "He makes the cure and risks his life to confirm it.",
+      "evidence": [
+        "actions 8, 9"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "endorsed",
+      "cues": "Borne out by the extinction of the adults; the episode's premise.",
+      "evidence": [
+        "action 1",
+        "Message: The episode explores the dangers of genetic manipulation and the pursuit of immortality at the cost of natural life cycles [wikipedia_fr]"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "LE",
+      "judgement": "condemned",
+      "cues": "As action 1.",
+      "evidence": [
+        "action 1"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "SC",
+      "action": 1,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "The scientists die of their own experiment; the work calls it a miscalculation but states no verdict."
+    },
+    {
+      "participant": "AD",
+      "action": 1,
+      "fate_earned": "unmarked",
+      "fate_just": "no",
+      "cues": "Whether the adults took part is not stated; their death is shown as a catastrophe."
+    },
+    {
+      "participant": "ON",
+      "action": 11,
+      "fate_earned": "no",
+      "fate_just": "yes",
+      "cues": "Cure and care come to them from outsiders (grace), presented as their due."
+    },
+    {
+      "participant": "LP",
+      "action": 10,
+      "fate_earned": "no",
+      "fate_just": "yes",
+      "cues": "The landing party is saved by McCoy's vaccine."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "MC",
+      "ethics": "scrupulous",
+      "cues": "Tests the unverified vaccine on himself rather than on others (action 9, consent agreed).",
+      "changes": []
+    },
+    {
+      "participant": "SC",
+      "ethics": "unmarked",
+      "cues": "Their consent practices and foresight are not stated (action 1: consent not_stated, foresight unforeseen).",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "Tier 1: action 1 (modify, +1) × condemned = −1. Vaccine, self-test and vaccination (8-10) are therapy that alters no genes: 0. Spock's reading of the records (3) is knowledge about the intervention, not gained by it: 0. Kirk's reveal (5) is a diagnosis: 0. Tier 1 = −1 alone: negative. (Tier 2 agrees: ID, natural_order asserts, endorsed.)"
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 3, direction",
+      "chosen": "0",
+      "alternative": "+1 (testing)",
+      "why": "'+1 ... knowledge gained by them' is ambiguous: knowledge about a past intervention that exposes its harm is not knowledge gained by doing genetics. With +1, tier 1 would be one +1 and one −1, i.e. mixed by the one-third rule, which misreads the episode."
+    },
+    {
+      "where": "action 8, direction",
+      "chosen": "0",
+      "alternative": "−1 (reversing an alteration)",
+      "why": "The vaccine counters the plague the experiment produced, but it does not reverse the alteration (the slowed ageing)."
+    },
+    {
+      "where": "ON, judgement",
+      "chosen": "contested",
+      "alternative": "endorsed",
+      "why": "Antagonist children who are victims of the experiment; the work condemns their acts and pities them."
+    }
+  ]
+}

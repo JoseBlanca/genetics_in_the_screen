@@ -1,0 +1,168 @@
+{
+  "imdb_id": "tt0008273",
+  "analyst": "A3",
+  "central_conflict": "A bride must choose between the marriage and children she wants and the duty not to pass on the madness said to run in her husband's family, and lives in a childless sham marriage until the duty is dissolved by the discovery that he was adopted.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "cues": "Mrs. Worthing's report starts the conflict; the work neither blames nor praises her ('The source does not explicitly describe her character traits or moral alignment').",
+      "evidence": [
+        "action 1",
+        "How the work presents them: The source does not explicitly describe her character traits or moral alignment"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "endorsed",
+      "cues": "Madeline's reasoning is never contradicted; the couple acts on it and the only release is that the risk vanishes, which confirms the reasoning was right on the facts then known.",
+      "evidence": [
+        "action 2",
+        "action 4",
+        "action 7",
+        "The narrative is explicitly based on the concept of eugenics"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "unmarked",
+      "cues": "Marrying to avoid shame is reported without a clear verdict.",
+      "evidence": [
+        "action 3"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "endorsed",
+      "cues": "Forgoing children to avoid passing on madness is presented as a painful duty: the despair is its cost, but nobody argues against it, and the happy ending comes from removing the hereditary risk, not from rejecting the duty. Read from the makers' perspective (3_judgements §1 rule 5; the codebook itself cites this film as presenting forgoing children as wise or a duty).",
+      "evidence": [
+        "action 4: purpose shape_heredity, success achieved",
+        "action 7 caused_by 6",
+        "Despite the biological risks identified ... The film concludes with the removal of the eugenic barrier"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "endorsed",
+      "cues": "The revelation brings joy.",
+      "evidence": [
+        "action 6",
+        "\"joy returns\""
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "cues": "The full marriage is the happy ending.",
+      "evidence": [
+        "action 7",
+        "joy returns",
+        "procreate without fear"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "MF",
+      "judgement": "endorsed",
+      "cues": "Protagonist whose suffering and joy the work follows with sympathy.",
+      "evidence": [
+        "actions 3, 4, 7",
+        "She finds joy and the ability to procreate without fear"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "RW",
+      "judgement": "endorsed",
+      "cues": "Protagonist who keeps the duty (treats her as a sister) and is rewarded.",
+      "evidence": [
+        "actions 4, 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "MW",
+      "judgement": "unmarked",
+      "cues": "No cue.",
+      "evidence": [
+        "action 1"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID",
+      "judgement": "endorsed",
+      "cues": "The premise is never questioned; the twist works only because madness is inherited by blood and Robert is not of that blood.",
+      "evidence": [
+        "action 2",
+        "action 5-7",
+        "the insanity reported in their lineage is not part of his genetic makeup"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "EU",
+      "judgement": "endorsed",
+      "cues": "As action 4.",
+      "evidence": [
+        "action 4"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "MF",
+      "action": 7,
+      "fate_earned": "no",
+      "fate_just": "yes",
+      "cues": "Her happiness comes from a revelation she did not bring about (luck), and the work presents it as the deserved end of her suffering ('joy returns')."
+    },
+    {
+      "participant": "RW",
+      "action": 7,
+      "fate_earned": "no",
+      "fate_just": "yes",
+      "cues": "Learning he is adopted is luck; the ending is presented as deserved."
+    }
+  ],
+  "scientist_ethics": [],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "positive",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "positive",
+    "identity_stance": "unmarked",
+    "working": "Tier 1 (actions with a non-zero direction): action 4, prevent by_heredity (eugenics without technology) +1 × endorsed = +1; action 1, reveal of hereditary family history, +1 (classifying by heredity) × unmarked = 0; action 2, argue for ID: ID claims health and proposes no intervention, direction 0; action 7, a bond resumed because the risk is gone: kinship act, 0. Tier 1 sum +1, no negative side: positive. heredity_stance: the only idea is claim `health`, which does not enter (hereditary insanity was coded health; coded `mind`, the work would be hereditarian)."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 4",
+      "chosen": "endorsed",
+      "alternative": "contested",
+      "why": "The dossier stresses her despair and suicidal thoughts ('severe personal cost'), which could be read as criticism of the eugenic restriction; but the resolution dissolves the risk rather than the duty, and no character argues against the duty."
+    },
+    {
+      "where": "heredity_stance",
+      "chosen": "unmarked",
+      "alternative": "hereditarian",
+      "why": "Depends entirely on coding hereditary insanity as `health` (fact coding) rather than `mind`. A 1917 eugenic melodrama about inherited madness reads as hereditarian; the rule as written excludes it."
+    },
+    {
+      "where": "action 7, direction",
+      "chosen": "0 (bond)",
+      "alternative": "+1 (selection by heredity)",
+      "why": "The full marriage follows a genetic all-clear: it is both a kinship act and a reproductive decision made on hereditary grounds."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "imdb_id": "tt0007558",
+  "analyst": "A2",
+  "central_conflict": "A district attorney who prosecutes a doctor for advocating birth control discovers that his own wife has for years secretly aborted the children he longed for, and their marriage is left childless and remorseful.",
+  "judgements": [
+    {
+      "element": "participant",
+      "ref": "RW",
+      "judgement": "endorsed",
+      "cues": "Protagonist; the film follows him to the truth and gives him its final cry (\"where are my children?\") and its sympathy.",
+      "evidence": [
+        "He is the protagonist who discovers the truth",
+        "He banishes the guests, declaring, \"I should bring you to trial for manslaughter!\""
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "unmarked",
+      "cues": "The protagonist prosecutes the doctor whose argument the film presents favourably; the outcome of the trial is not given and no cue settles whether the prosecution is right.",
+      "evidence": [
+        "action 1 (endorsed)",
+        "The outcome of his trial is not stated in the sources."
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "endorsed",
+      "cues": "The film gives Homer a strong case built on cases of suffering; its framing is said to present an argument for birth control.",
+      "evidence": [
+        "The film presents an argument for birth control [wikipedia_en]",
+        "he is presented as making a \"strong case\" for his views [wikipedia_en]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "endorsed",
+      "cues": "The work's own didactic voice presents desirable and undesirable children as the result of good or bad breeding.",
+      "evidence": [
+        "It shows examples of \"desirable or undesirable children,\" defined as the results of \"good or bad breeding\" [wikipedia_en]"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "HO",
+      "judgement": "endorsed",
+      "cues": "His argument is the film's argument for birth control; he is not labelled a villain.",
+      "evidence": [
+        "action 1",
+        "The film is noted for presenting an argument for birth control through his character [wikipedia_en]"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ID1",
+      "judgement": "endorsed",
+      "cues": "Stated by the work itself, not tested and not contradicted.",
+      "evidence": [
+        "action 3"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "PR_BC",
+      "judgement": "endorsed",
+      "cues": "The film presents an argument for birth control.",
+      "evidence": [
+        "action 1"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "HO",
+      "action": 2,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "Arrested and tried for distributing birth control literature, his own act; the verdict is not given and the film backs his argument, so whether the work presents the prosecution as deserved is unclear."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "HO",
+      "ethics": "scrupulous",
+      "cues": "He argues for birth control to prevent the suffering of families he treated (abuse, poverty, a suicide); nothing shows a struggle.",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "neutral",
+    "heredity_stance": "hereditarian",
+    "overall_portrayal": "neutral",
+    "identity_stance": "unmarked",
+    "working": "[actions] action 1: direction +0 (argue whose topic is birth control, not a genetic practice) x endorsed = +0; [actions] action 2: direction +0 (prosecution for birth-control literature, not genetic) x unmarked = +0; [actions] action 3: direction +0 (argue for an idea of claim group: hereditarian ideas have direction 0 for science_valence) x endorsed = +0; [abstract participants] participant ID1: direction +0 (claim group idea: 0) x endorsed = +0; => no tier has a non-zero contribution: neutral | heredity_stance: ID1 (claim group, asserts) endorsed -> hereditarian; identity_stance: no identity idea, no made being"
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "derived, action 3 direction",
+      "chosen": "0 (claim group idea)",
+      "alternative": "+1 (an idea proposing selection)",
+      "why": "§4 gives +1 to an argue for an idea that proposes \"doing or using genetic intervention, selection\" and 0 to the hereditarian ideas of claim mind or group. A didactic case for eugenic breeding is both; the asserting form \"good breeding makes desirable children\" claims what heredity decides rather than proposing an act, so 0. With +1 the film would be positive, which matches its eugenic framing from its makers' perspective (rule 5) better than neutral."
+    },
+    {
+      "where": "judgements, the abortion plot",
+      "chosen": "not judged",
+      "alternative": "judge Edith and the abortions",
+      "why": "They are off the thread (facts doubt); the film's firm stance against abortion, which is its main judgement, does not reach the coding."
+    },
+    {
+      "where": "action 2",
+      "chosen": "unmarked",
+      "alternative": "condemned",
+      "why": "The protagonist is the prosecutor; condemning the prosecution would condemn the protagonist's duty, which the film does not do."
+    }
+  ]
+}

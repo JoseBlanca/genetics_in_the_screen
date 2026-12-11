@@ -1,0 +1,131 @@
+{
+ "imdb_id": "tt1645774",
+ "analyst": "A1",
+ "central_conflict": "A woman desperate for a child accepts a cloned son, and a secret project's attempt to bring back Christ from the Shroud's DNA yields instead a soulless child who brings disaster on the world.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "The attempt to clone Christ yields a soulless child who is the Antichrist; framed as theological horror ('the consequences of using science (cloning) to attempt a religious event').",
+   "evidence": [
+    "action 1 expression contrary, success failed",
+    "action 4",
+    "the child was born without a soul and is, instead, the Antichrist"
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "The 'long-buried secret' is only the device of the reveal.",
+   "evidence": [
+    "action 2"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "Her desperation to have a child is noted, without praise or blame in the dossier.",
+   "evidence": [
+    "action 3",
+    "The sources do not explicitly categorize her as a hero, villain, or sympathetic figure"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "Disasters that plague the earth.",
+   "evidence": [
+    "action 4 EA life:harm"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "unmarked",
+   "cues": "The revelation explains the horror; the dossier does not show it judged.",
+   "evidence": [
+    "action 5"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "KG",
+   "judgement": "unmarked",
+   "cues": "'The sources do not explicitly categorize her'; desperate to conceive.",
+   "evidence": [
+    "KG fixation obsessive (label)"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DV",
+   "judgement": "condemned",
+   "cues": "The Antichrist, from whom the disasters come.",
+   "evidence": [
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CP",
+   "judgement": "condemned",
+   "cues": "The secret project whose attempt produced the Antichrist.",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "condemned",
+   "cues": "The clone of Christ is not Christ but his opposite.",
+   "evidence": [
+    "ID1 borne_out no",
+    "action 1 expression contrary"
+   ]
+  }
+ ],
+ "fate_earned": [],
+ "scientist_ethics": [],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "origin_defines",
+  "working": "Tier 1: action 1 (create, +1) condemned: -1; the other actions have direction 0 (product act, kinship, a reveal and a concealment judged unmarked). Negative. identity_stance: the clone made from Christ's DNA is soulless and evil because of how it was made: origin_defines (although ID1, 'the copy is the person', is condemned, which would read as person_defines)."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "identity_stance",
+   "chosen": "origin_defines",
+   "alternative": "person_defines",
+   "why": "The work denies that the copy is the person copied (person_defines by the letter of the rule), but it does so by making the copy a soulless, evil being because it is a copy (origin_defines in spirit). The two halves of the definition point opposite ways here."
+  },
+  {
+   "where": "fate_earned",
+   "chosen": "none listed",
+   "alternative": "",
+   "why": "The dossier states no fate for any participant."
+  },
+  {
+   "where": "minimum set, S9",
+   "chosen": "no end-of-story actions",
+   "alternative": "",
+   "why": "No ending is given (thin)."
+  }
+ ]
+}

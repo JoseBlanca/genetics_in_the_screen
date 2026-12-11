@@ -1,4 +1,5 @@
-"""Plan stage 2 of the codification study, restarted after stage 1b (curator, 2026-12-11).
+"""Plan stage 2 of the codification study, restarted after stage 1b and again after the stopped run
+(curator, 2026-12-11).
 
 Every work coded so far (pilot, validation, stage 1b) was coded under earlier drafts, and each
 round was used to revise the documents. Stage 2 therefore recodes all of them with the current
@@ -6,8 +7,9 @@ documents, frozen for the whole run, together with the new works:
 
 - the 77 new works of `works.json` (the 10 of stage 1b included), the 20 pilot works
   (development) and the 22 validation works: 119 works, each coded once by an A agent;
-- a new reliability subset: 10 works drawn at random from the new works that no round has used
-  and that no coding document names, coded a second time by B agents;
+- a new reliability subset: 10 works drawn at random from the new works not coded in stage 1b, not
+  named in any coding document, and not cited in `stage2_stopped/open_issues.md` (the works whose
+  codings informed the revisions), coded a second time by B agents;
 - the stage 1b works are coded again once, so that their new codings can be compared with their
   stage 1b codings (no extra cost);
 - tension analysts T1 and T2 on all 119 works, in batches, and one adjudicator per batch.
@@ -25,7 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 COD = ROOT / "agents" / "codification"
-SEED = 20261212
+SEED = 20261213
 N_RELIABILITY = 10
 CODER_BATCH = 10      # works per A agent, about
 TENSION_BATCH = 20    # works per analyst batch, about
@@ -89,7 +91,19 @@ def main():
               **{i: "development" for i in W["development"]}, **{i: "validation" for i in W["validation"]}}
     named = {i: named_in_docs(i) for i in allw}
 
-    pool = sorted(i for i in new if i not in stage1b and not named[i])
+    # works whose codings informed the revisions after the stopped run (cited in its open_issues.md)
+    # are not out of sample (curator, 2026-12-11: the wider pool)
+    cited_text = re.sub(r"\s+", " ", (HERE / "stage2_stopped" / "open_issues.md").read_text())
+    short = {"tt0318913": ["TMNT"], "tt1318514": ["Rise"]}   # short names used in open_issues.md
+    def cited(i):
+        t = title_rec(i)
+        keys = {v for v in t["title"].values() if isinstance(v, str) and len(v) > 2}
+        ep = t.get("episode")
+        if isinstance(ep, dict) and ep.get("series_title"):   # an episode cited by its series
+            keys.add(re.sub(r"\s*\(\d{4}\)$", "", ep["series_title"]))
+        keys.update(short.get(i, []))
+        return any(re.search(r'[*"]' + re.escape(k) + r'[*",;:) ]', cited_text, re.I) for k in keys)
+    pool = sorted(i for i in new if i not in stage1b and not named[i] and not cited(i))
     rng = random.Random(SEED)
     reliability = sorted(rng.sample(pool, N_RELIABILITY), key=lambda i: (title_rec(i)["year"], i))
 

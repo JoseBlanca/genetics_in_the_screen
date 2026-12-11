@@ -1,0 +1,177 @@
+{
+ "imdb_id": "tt0003890",
+ "analyst": "A1",
+ "central_conflict": "Two sisters and a brother try to escape the degradation of a brutal, drink-ridden family, and the film asks whether what ruins them comes from their stock or from how they are treated, with a doctor offering the way out.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "cues": "The work's own voice: the prologue frames the whole film; nothing in the story contradicts it, and the ending rewards the healthy match (doctor and May).",
+   "evidence": [
+    "action 1 agent the_work",
+    "The film opens with a prologue dedicated to the subject of eugenics."
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "The corrupting father is presented negatively; his son's cruelty is a harm the story then has to undo.",
+   "evidence": [
+    "action 2 outcome LA mind:harm",
+    "Jim is depicted as an abusive father who actively corrupts his son"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "The doctor's surgery restores Larry's 'original sensitivity'; he is 'the agent of positive change' and is rewarded with marriage.",
+   "evidence": [
+    "action 4 success achieved",
+    "action 5",
+    "which successfully restores his original sensitivity"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The happy ending the story chooses: May leaves the senator and marries the doctor.",
+   "evidence": [
+    "action 5",
+    "She agrees to marry Dr. Von Eiden, bringing the narrative to a close."
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "participant",
+   "ref": "LA",
+   "judgement": "endorsed",
+   "cues": "A naturally sensitive son corrupted by his father and restored; the story's sympathy is with him.",
+   "evidence": [
+    "LA warmth warm -> cold -> warm",
+    "action 4"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MA",
+   "judgement": "endorsed",
+   "cues": "She escapes the family on the doctor's advice, refuses to marry the senator and ends married to the doctor.",
+   "evidence": [
+    "action 5",
+    "May refuses to marry the senator."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JJ",
+   "judgement": "condemned",
+   "cues": "The abusive father whose influence ruins his son.",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "VE",
+   "judgement": "endorsed",
+   "cues": "The healer and the reward of the heroine.",
+   "evidence": [
+    "action 4",
+    "action 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "Stated by the work itself in its prologue and never questioned.",
+   "evidence": [
+    "action 1 stance for, agent the_work"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "unmarked",
+   "cues": "Larry's inborn sensitivity is his true self, restored at the end, but the story shows upbringing overriding it; the work does not settle which matters more.",
+   "evidence": [
+    "ID2 borne_out mixed",
+    "action 2",
+    "action 4"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "LA",
+   "action": 4,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "Restored by the doctor's surgery, not by his own deed (he only seeks treatment); the work presents his restoration as a good."
+  },
+  {
+   "participant": "MA",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Her marriage to the doctor follows her own choices (leaving the family, refusing the senator) and is the film's happy end."
+  },
+  {
+   "participant": "VE",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Marriage to May follows his healing and his advice to her; a reward."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "VE",
+   "ethics": "scrupulous",
+   "cues": "Treats Larry, advises May to escape the toxic home; no struggle shown.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "Tier 1 (actions with a non-zero direction): only action 1, the_work arguing for ID1 (human breeding should be regulated: an idea proposing a genetic regime, +1; stance for, +1) endorsed: +1. Actions 2, 4, 5 have direction 0 (not genetic; non-genetic therapy; kinship). Positive. heredity_stance: ID1 (claim group, asserts) endorsed; ID2 unmarked: hereditarian. No identity ideas."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "derived, overall",
+   "chosen": "positive (from one endorsed argue by the_work)",
+   "alternative": "neutral",
+   "why": "The whole portrayal rests on the prologue; the story itself shows no genetic act. The makers' perspective rule (eugenics presented as wise is positive) supports positive, but the dossier says the sources 'do not explicitly state whether the film advocates for or critiques eugenics'."
+  },
+  {
+   "where": "fate LA, fate_earned",
+   "chosen": "no",
+   "alternative": "unmarked",
+   "why": "He sought treatment himself, but the restoration is the doctor's act."
+  },
+  {
+   "where": "action 1, judgement",
+   "chosen": "endorsed",
+   "alternative": "unmarked",
+   "why": "An argue by the_work is the work's own statement; the rules do not say whether it can be anything but endorsed."
+  }
+ ]
+}

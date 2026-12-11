@@ -1,0 +1,274 @@
+{
+ "imdb_id": "tt2094766",
+ "analyst": "A1",
+ "central_conflict": "A corporation that wants to rid humanity of its violent, rebellious impulses mines a condemned man's inherited memories to find an artifact of control, and he chooses the rebel heritage in his blood over the scientist who studies him.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "The DNA match that finds Cal is a plot step.",
+   "evidence": [
+    "action 1"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "A faked execution, captivity and the use of his genetic memory by the Templars' company.",
+   "evidence": [
+    "action 2 CL liberty:harm, consent overridden",
+    "Abstergo fakes his execution and takes him to its Madrid facility"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "Sofia's claim that heredity causes crime is half borne out (Cal's Assassin blood) but serves a project the story defeats.",
+   "evidence": [
+    "action 3",
+    "ID1 borne_out yes",
+    "action 9"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "Joseph's warning that the Templars will use the Apple's 'genetic code for free will' to destroy them is borne out by Rikkin's announcement and answered by Cal.",
+   "evidence": [
+    "action 4",
+    "action 8",
+    "action 9"
+   ],
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "'It's in your blood': Cal ends by accepting his heritage.",
+   "evidence": [
+    "action 5",
+    "action 7"
+   ],
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "The purge kills Joseph and most prisoners.",
+   "evidence": [
+    "action 6 JO, PR life:harm intended"
+   ],
+   "minimum_set": "yes",
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The protagonist's acceptance of his Assassin heritage is the turn of the film.",
+   "evidence": [
+    "action 7",
+    "Cal embraces his Assassin heritage"
+   ],
+   "minimum_set": "yes",
+   "direction": 0
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "condemned",
+   "cues": "Rikkin's plan to crush 'any impulse towards independence ... resistance or rebellion' through the genetic roadmap.",
+   "evidence": [
+    "action 8"
+   ],
+   "direction": 1
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "endorsed",
+   "cues": "The hero takes the Apple from the Templars.",
+   "evidence": [
+    "action 9 AB wealth:harm"
+   ],
+   "minimum_set": "yes",
+   "direction": -1
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "The hero kills the Templar leader who killed his father; the climax.",
+   "evidence": [
+    "action 10",
+    "action 6"
+   ],
+   "minimum_set": "yes",
+   "direction": -1
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "judgement": "endorsed",
+   "cues": "Protagonist who embraces his heritage and defeats the Templars.",
+   "evidence": [
+    "actions 7, 9, 10"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AR",
+   "judgement": "condemned",
+   "cues": "Templar CEO behind the abduction, the purge and the plan to eradicate rebellion.",
+   "evidence": [
+    "actions 2, 6, 8"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "AB",
+   "judgement": "condemned",
+   "cues": "The Templars' company 'dedicated to the perfection of humankind'.",
+   "evidence": [
+    "actions 2, 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SO",
+   "judgement": "contested",
+   "cues": "A scientist who wants to cure violence, works for the Templars on a captive, and ends vowing revenge.",
+   "evidence": [
+    "action 3",
+    "action 2",
+    "Sofia's character is \"determined to use science to eradicate humanity's violent impulses\""
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "JO",
+   "judgement": "endorsed",
+   "cues": "The Assassin father whose warning proves right.",
+   "evidence": [
+    "actions 4, 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "Cal's inherited Assassin nature decides his course ('It's in your blood'; he embraces his heritage).",
+   "evidence": [
+    "ID1 borne_out yes",
+    "action 7"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "condemned",
+   "cues": "The Templars' plan of genetic control of free will is the villains' plan, defeated.",
+   "evidence": [
+    "action 8",
+    "action 9"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "JO",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "Killed in the purge as an Assassin prisoner."
+  },
+  {
+   "participant": "PR",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "Killed in the purge."
+  },
+  {
+   "participant": "AR",
+   "action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Killed by the son of the man his company killed, after announcing the plan to crush free will."
+  },
+  {
+   "participant": "CL",
+   "action": 9,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "His embrace of his heritage leads to his escape and victory."
+  },
+  {
+   "participant": "SO",
+   "action": 10,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Loses her father to Cal's act; she vows revenge."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "SO",
+   "ethics": "unmarked",
+   "cues": "She uses a captive in the Animus for a goal she believes good; the dossier shows no struggle and no indifference.",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "SO",
+   "value": "condemned",
+   "after": 10,
+   "because_of": [
+    10
+   ]
+  }
+ ],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 2 (use of a captive's genetic memory by the institution, +1) condemned: -1; action 4 (argue against ID2, which proposes genetic control: -1) endorsed: -1; action 6 (the institution killing its research subjects, +1) condemned: -1; action 8 (argue for ID2, +1) condemned: -1; action 9 (taking the Apple from the genetic regime, -1) endorsed: -1; action 10 (killing the sponsor of the programme, -1) endorsed: -1. Six negative, none positive: negative. heredity_stance: ID1 (claim mind, asserts) endorsed and built to test: hereditarian. No identity idea judged."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "heredity_stance",
+   "chosen": "hereditarian",
+   "alternative": "unmarked",
+   "why": "The villain scientist's 'heredity and crime' and the hero's 'it's in your blood' are one asserting idea; the work rejects the villain's use of it but endorses the inherited Assassin identity. One idea slot cannot separate 'violence is inherited' (Sofia) from 'a calling is inherited' (Joseph)."
+  },
+  {
+   "where": "action 10, direction",
+   "chosen": "-1 (against the sponsor of the genetic programme)",
+   "alternative": "0 (a revenge killing)",
+   "why": "The rule counts 'acts for or against that work'; killing its sponsor ends the programme only by implication."
+  },
+  {
+   "where": "action 3, judgement",
+   "chosen": "unmarked",
+   "alternative": "condemned",
+   "why": "Sofia's claim is partly borne out by the story but voiced to justify captivity."
+  }
+ ]
+}

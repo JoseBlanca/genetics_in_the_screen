@@ -6,21 +6,69 @@ the codebook after the pilot) and `../pilot/results.md` (what the pilot found). 
 curator decides methodology (ask before changing the codebook, the rulings or the rubric); never
 read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs/web_jblanca`.
 
-## Status (2026-12-11, night): stages 1 and 1b run; stage 2 restarts from scratch, not launched
+## Start here: launch stage 2 (state on 2026-12-11, end of day)
 
-- **Stage 1** ran on the 22 validation works; **stage 1b** re-tested the revised rules on the 10
-  works then marked `double_coded` (`stage1/results.md`, `stage1b/results.md`). The curator revised
-  the documents after each (`pilot/rulings.md`, "After stage 1" and "After stage 1b"). Committed.
-- **Decision (curator, 2026-12-11): restart.** Every coding so far follows an earlier draft, and
-  every round was used to revise the documents. Stage 2 recodes everything with the current
-  documents, frozen for the whole run: `2_facts.md` draft 11, `3_judgements.md` draft 8,
-  `6_tensions.md` draft 11, `pilot/tension_sheet.md` and `pilot/tension_format.md` as committed.
-  The computed rules (`pilot/compute_tensions.py`) stay frozen at the pilot version: a recall
-  check only; the adjudicated tensions are the measurement.
-- **Problems found during the run go on a list for after it**; the documents are not changed
-  mid-run. Only a serious problem stops the run: then fix it and recode the works it affects.
-- **The plan is `stage2/plan.md`** (made by `plan_stage2.py`, seed 20261212); see "Stage 2" below.
-  It waits for the curator's review of the list.
+Everything is decided, written and committed; nothing is running. The next session launches stage
+2, monitors it, analyses it and reports to the curator. **Do not change the coding documents, the
+tension sheet or the rules during the run**: problems go on a list for afterwards (only a problem
+that makes the coding impossible stops the run; ask the curator first).
+
+**How we got here** (details in the files named):
+- Stage 1 (22 validation works) and stage 1b (10 new works) ran: `stage1/results.md`,
+  `stage1b/results.md`. The curator revised the documents after each.
+- A first stage 2 launch was **stopped** after 4 coders and 2 tension batches had finished
+  (`stage2_stopped/`, kept as evidence; not data). Its problems and the curator's decisions on each
+  are in `stage2_stopped/open_issues.md` and `../pilot/rulings.md`, "After the stopped stage 2 run".
+  The main change: **the direction of each judged element toward genetics is the analyst's
+  judgement** (one question, one line of reason), no longer a closed list of rules; the score
+  stays mechanical. Also new: a required `analyst_reading`, series coded in units, and the other
+  fixes listed there.
+
+**The frozen documents for the run:** `1_foundations.md`, `2_facts.md` draft 12, `3_judgements.md`
+draft 9, `6_tensions.md` draft 12, `pilot/tension_sheet.md`, `pilot/tension_format.md`,
+`pilot/format.md`, `pilot/rulings.md`, as committed. The computed tension rules
+(`pilot/compute_tensions.py`) stay frozen at the pilot version: a recall check only.
+
+**The plan:** `stage2/plan.md` and `plan.json` (made by `plan_stage2.py`, seed 20261213). 119
+works; coders A1–A12 (about 10 works each); B1 and B2 code the 10 reliability works a second time;
+tension batches b1–b6 (about 20 works each), each read by `T1-bN` and `T2-bN` and then adjudicated
+by `J-bN`.
+
+**Steps:**
+1. Render the prompts: `uv run agents/codification/study/render_prompts.py --scratch <this
+   session's scratchpad> --out <scratchpad>/prompts`. Each file is one agent's full prompt.
+2. Create `stage2/<agent>/` for each agent before launching it, and keep a launch log in
+   `stage2/launch.md` (agent, wave, result).
+3. Launch `general-purpose` agents with `run_in_background: true`, the file's text as the prompt,
+   about six at a time. As each finishes, check its files parse, log it, and launch the next. Launch
+   `J-bN` as soon as both `T1-bN` and `T2-bN` are done. Suggested order: A1–A4 with T1-b1 and T2-b1
+   first, then alternate coders and analyst pairs so the adjudicators can start early.
+4. **Lessons from the stopped run:**
+   - A coder's response may be cut off by a safety classifier on works about bioweapons or
+     eugenic killing (it happened to A4). Resume the **same** agent (SendMessage) with: keep the
+     `central_conflict` sentences unchanged, code at plot level with no technical detail, and
+     skip a work only if it still cannot be done, saying so in `feedback.md`. The prompt already
+     asks for plot-level coding.
+   - Agents wrote helper scripts into the shared scratchpad; the prompts now give each agent its
+     own `<scratchpad>/<agent>/`.
+   - Relay each agent's summary to the curator briefly as it finishes (derived portrayals, main
+     problems), and keep a running list of the problems for the results.
+5. **Before the analysis, extend `compare.py`** for the new fields:
+   - `direction` on each judgement: agreement between A and B on matched elements (α and %
+     identical), overall and by element kind;
+   - `analyst_reading` against the derived `overall_portrayal`: how often they differ, per coder,
+     with the works listed (these go to the curator);
+   - series coded in units (`unit` on actions and judgements, `derived_by_unit`): match by unit;
+   - the stage 1b works: compare their stage 2 A coding with the stage 1b A and B codings.
+6. **After the run:** validate every file (no nulls; terms in the documents); check blindness from
+   the agents' tool calls as in stages 1 and 1b; run `compute_tensions.py` on every coding; run
+   `compare.py` on the reliability works (A agents against B1, B2) and on the tensions (T1-bN,
+   T2-bN against J-bN); compare the derived portrayal with the site's (`data/titles/`, excluding
+   `pending` and `not_evaluated`); write `stage2/results.md` with each figure beside stage 1b's;
+   collect the agents' feedback into one ranked list. **Report to the curator and stop.**
+
+**Cost:** about 129 codings (about 26k output tokens each) + 238 tension analyses (11k) + 6
+adjudications: about 6M tokens.
 
 ## What the curator decided (2026-12-11)
 
@@ -131,30 +179,13 @@ message, so save it yourself. Note that `.gitignore` ignores any folder named `r
    the sheet or the rules without the curator's decision. Stage 2 starts only after the curator
    has seen stage 1.
 
-## Stage 2 (restart; after the curator's go-ahead)
+## Stage 2 (restart)
 
-- **Works (119):** the 77 new works of `works.json` (the 10 of stage 1b included), the 20 pilot
-  works and the 22 validation works, each coded once by an A agent (A1–A12, about 10 each).
-- **Reliability:** a new random draw of 10 new works that no round has used and no document names
-  (the old `double_coded` works were used up by stage 1b). They are coded a second time by B1 and
-  B2 (5 each). This is the reliability reported for the final documents. `works.json` keeps its
-  `double_coded` field as the record of the stage 1b draw.
-- **Stage 1b works:** their single A coding is compared with their stage 1b codings (A and B),
-  which tests the post-1b changes at no extra cost (`compare.py` with the old folders as `--b`).
-- **Named works (33):** works named as examples in a document the agents read are marked `ex` in
-  the plan. Their codings are part of the dataset but are not out of sample.
-- **Tension analysts:** six batches of about 20 works (`T1-b1` … `T1-b6`, `T2-b1` … `T2-b6`), each
-  adjudicated by `J-b1` … `J-b6` once both of its analysts have finished.
-- **Folders:** `stage2/<agent>/`. Prompts unchanged, with `{STAGE}` = `stage2`, the works from
-  `stage2/plan.json`, and for the adjudicators `{TA1}`/`{TA2}` = `T1-bN`/`T2-bN`.
-- **Order and pace:** waves of about six agents. The coders and the analysts are independent, so
-  waves can mix them; each adjudicator follows its batch's two analysts.
-- **Afterwards:** validate; run `pilot/compute_tensions.py` on every coding; run `compare.py` on the
-  reliability works (A agents' folders against B1, B2) and on all tensions (T1-bN, T2-bN against
-  J-bN); write `stage2/results.md` beside stage 1b; collect the agents' feedback into one ranked
-  list for the curator.
-- **Cost:** 129 codings (26k output tokens each in the pilot) + 238 analyses (11k) + 6
-  adjudications: about 6M tokens.
+See "Start here" above. Reliability: 10 new works drawn at random from those not coded in stage
+1b, not named in any coding document and not cited in `stage2_stopped/open_issues.md` (the wider
+pool, curator 2026-12-11). Works named as examples in a document the agents read are marked `ex` in
+the plan: their codings are data, but not out of sample. `works.json` keeps its `double_coded` field
+as the record of the stage 1b draw.
 
 ## Files
 
@@ -162,6 +193,8 @@ message, so save it yourself. Note that `.gitignore` ignores any folder named `r
 |---|---|
 | `select_works.py` | the stratified draw (seeded, reproducible) |
 | `plan_stage2.py` | the stage 2 restart: reliability draw and batches → `stage2/plan.json`, `plan.md` |
+| `render_prompts.py` | the stage 2 prompts, one file per agent, from the plan and `prompts/` |
+| `stage2_stopped/` | the stopped first launch of stage 2 and `open_issues.md` (the curator's decisions) |
 | `works.json`, `works.md` | the validation, development and new works; the proposed sample for the curator |
 | `prompts/coder.md` | fact coder and judgement analyst (copy of the pilot prompt with study paths) |
 | `prompts/tension_analyst.md` | tension analyst (copy of the pilot prompt with study paths) |

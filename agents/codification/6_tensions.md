@@ -1,4 +1,4 @@
-# Coding genetics stories, 6: elemental tensions (draft 11, 2026-12-11; revised after stage 1 and 1b)
+# Coding genetics stories, 6: elemental tensions (draft 12, 2026-12-11; revised after stage 1, 1b and the stopped run)
 
 ## What an elemental tension is (curator, 2026-12-10)
 
@@ -72,10 +72,26 @@ disease carry the good of the children who would be born with it).
   hesitates over whether to struggle. (The computed rules, frozen, still read a change of motive as
   a dilemma.)
 - **Answer:** for classes 1, 2, 3 and 7, the side the work endorses, not who wins or what happens;
-  `tragic` only when the bearers of both poles are ruined; `open` when a twist dissolves the
-  conflict and both goods survive (stage 1b).
+  `tragic` only when the bearers of both poles are ruined; when a twist dissolves the conflict,
+  the side the work argued before it, and `open` only if it never chose (stopped run, replacing
+  the stage 1b ruling).
 - **Repeats** (stage 1b): the same number may be recorded twice in one work for two distinct
   conflicts, each with its own bearers and answer.
+
+**After the stopped stage 2 run** (curator, 2026-12-11; `study/stage2_stopped/open_issues.md`,
+mirrored in `pilot/tension_sheet.md`):
+- a second number for one conflict only when a scene argues or acts for a good outside the first
+  number's poles; 7.2 rather than 1.1 for a warning by someone who would accept the work done later
+  and more safely;
+- a catastrophe that proves a warning right is its follow-up;
+- 2.4's maker is whoever made or transformed the being, by choice or by accident; a maker breeding
+  and selling its creatures is 2.4, not also 2.1.1;
+- 5.2 when others change a person by upbringing or therapy, 5.1 for the person's own will against
+  their endowment; genes as an excuse is a case of 5.1;
+- new cases: eugenic prevention of births (1.4); mixing by an alien or natural force (1.5); a mercy
+  killing decided by someone else (1.2.1); the companion animal against the food animal (2.1.1);
+- an institution covering up its own wrongdoing is 2.1.1; family claims are 2.3 (repeated there);
+- class 6 running both ways is one entry; a truce answers `tolerated`.
 
 The mode is not coded: it is computed, because the three say different things (a dilemma makes the
 viewer feel the pull, an opposition argues it, an implicit tension takes the answer for granted).

@@ -2,7 +2,7 @@
 
 Placeholders: `{AJ}` the adjudicator (J1, J2 ...), `{STAGE}`, `{TA1}` and `{TA2}` the two
 analysts' folders (e.g. T1, T2), `{N}`, `{WORKS}`. Run it only after both analysts have finished
-these works. Pass only the text below the `---` line.
+these works. `{SCRATCH}` is the session's scratchpad folder. Pass only the text below the `---` line.
 
 ---
 
@@ -32,6 +32,7 @@ Write agents/codification/study/{STAGE}/{AJ}/<imdb_id>.tensions.json in the form
 ```
 
 `issue` is one of `presence`, `number`, `mode`, `answer`, `centrality`, `missed`. Agreements are not listed. Then write agents/codification/study/{STAGE}/{AJ}/feedback.md: the disagreements that recur, what in the sheet causes them, and the sheet changes that would prevent them (under 600 words). If the harness refuses to let you write it, put its full text in your final message instead. Validate that every JSON file parses.
+- If you write any helper script, put it in {SCRATCH}/{AJ}/ and nowhere else.
 
 Rules:
 - Read nothing else in agents/codification/ (not the coders' folders, not 6_tensions.md, 5_prototypes.md, pilot/tension_rules.md, pilot/compute_tensions.py, round2/), not data/titles/, nothing in source_data/ (copyrighted).

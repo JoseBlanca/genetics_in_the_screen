@@ -204,8 +204,8 @@ Notes:
   "analyst": "A1",
   "central_conflict": "one sentence, written on first reading the dossier, before the fact coding, never changed (3_judgements.md §3.5)",
   "judgements": [
-    {"element": "action", "ref": 1, "judgement": "condemned", "cues": "facts and cues that support it", "evidence": ["action 6", "dossier sentence"]},
-    {"element": "participant", "ref": "ID", "judgement": "endorsed", "cues": "...", "evidence": ["..."]}
+    {"element": "action", "ref": 1, "judgement": "condemned", "direction": 1, "direction_reason": "the cloning advances genetic intervention", "cues": "facts and cues that support it", "evidence": ["action 6", "dossier sentence"]},
+    {"element": "participant", "ref": "ID", "judgement": "endorsed", "direction": -1, "direction_reason": "the idea holds the practice should be stopped", "cues": "...", "evidence": ["..."]}
   ],
   "fate_earned": [
     {"participant": "NE", "action": 6, "fate_earned": "yes", "fate_just": "yes", "cues": "..."}
@@ -223,6 +223,8 @@ Notes:
     "identity_stance": "unmarked",
     "working": "the elements, directions and tier that decided it"
   },
+  "analyst_reading": {"value": "negative", "reason": "one sentence: how you read the work's portrayal as a whole"},
+  "derived_by_unit": {},
   "proposals": [],
   "doubts": []
 }
@@ -234,8 +236,15 @@ another participant, and every protagonist and antagonist. Elements not listed a
 `unmarked` means the element was examined and no clear judgement could be inferred. Add
 `"minimum_set": "yes"` to each judgement that belongs to the minimum set.
 
-The derived values are computed by the analyst with the rule in `3_judgements.md` §4 and its
-working shown, so that the rule itself is tested. The analyst must not look up the work's existing
+Every judgement carries a `direction` (`1`, `-1` or `0`, the analyst's judgement under
+`3_judgements.md` §4) and a one-line `direction_reason` (brief also for `0`). The derived values are
+computed by the analyst with the rule in `3_judgements.md` §4 and its working shown, so that the rule
+itself is tested. `analyst_reading` is required: the analyst's own reading of the portrayal, recorded
+after the derivation and never used to change it. In a series coded in units (`1_foundations.md`, Units),
+every action and every judgement carries `"unit": "arc"` or `"unit": "<episode title>"`, and
+`derived_by_unit` holds, for each unit, its own `science_valence`, `heredity_stance`,
+`overall_portrayal`, `identity_stance`, `working` and `analyst_reading`; `derived` then pools all
+the units. In every other work `derived_by_unit` is `{}` and no `unit` is written. The analyst must not look up the work's existing
 `overall_portrayal` in `data/titles/`.
 
 ## `feedback.md` (one per agent)

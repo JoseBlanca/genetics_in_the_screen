@@ -1,7 +1,7 @@
 # Prompt for the fact coders and judgement analysts (study, both stages)
 
 Placeholders: `{AG}` the agent (e.g. A1, B3), `{STAGE}` `stage1` or `stage2`, `{N}` the number of
-works, `{WORKS}` the agent's IMDb ids, space-separated. Pass only the text below the `---` line.
+works, `{WORKS}` the agent's IMDb ids, space-separated. `{SCRATCH}` is the session's scratchpad folder. Pass only the text below the `---` line.
 
 ---
 
@@ -23,12 +23,14 @@ Procedure:
 - Then do the value judgement analysis of all of them, from your fact codings and the dossiers, completing each <imdb_id>.judgements.json (always including the minimum set, 3_judgements.md §3.1).
 - Finally write agents/codification/study/{STAGE}/{AG}/feedback.md as format.md specifies. If the harness refuses to let you write it, put its full text in your final message instead.
 - Validate that every JSON file parses (e.g. `uv run python -c "import json,sys; [json.load(open(f)) for f in sys.argv[1:]]" agents/codification/study/{STAGE}/{AG}/*.json`).
+- If you write any helper script, put it in {SCRATCH}/{AG}/ and nowhere else.
 
 Rules:
 - Use only vocabulary terms from the documents; a missing term goes in `proposals`, never in a slot. Record every place where the rules did not decide a value in `doubts`.
 - Work independently: read no folder in agents/codification/study/ besides your own, nothing in agents/codification/pilot/ except rulings.md and format.md, and nothing in agents/codification/round2/, prototype_test/, or older codings (proposal_*, codification_draft3.md).
 - Do not read agents/codification/5_prototypes.md, 6_tensions.md, atom_ideas.md, 4_analysis.md, pilot/tension_sheet.md, pilot/tension_rules.md, pilot/tension_format.md or pilot/compute_tensions.py: the coding must be blind to the tensions.
 - Do not look at data/titles/ (it contains the existing portrayal values you must not see), and do not read anything in source_data/ (copyrighted).
+- Code at plot level: vocabulary terms and short dossier quotes about who did what to whom and why. Never write technical detail on how a pathogen, weapon or procedure is made or works; "a bioweapon virus made in a lab" is enough.
 - Do not download anything. Do not edit any file outside your folder. Do not commit.
 
 Your final message: a short summary (under 300 words) of the main problems you found in the codebook, ranked, and confirmation of which files you wrote.

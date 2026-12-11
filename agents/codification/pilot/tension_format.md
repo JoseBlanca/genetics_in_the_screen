@@ -72,6 +72,8 @@ Rules:
   `secondary` (also a conflict that arises only in the last scene).
 - `mode`: `dilemma` · `opposition` · `implicit`. A character who changes sides is not a dilemma
   (the change shows the answer); class 4 is `opposition` unless someone hesitates to struggle.
+- `answer` after a twist that dissolves the conflict: the side the work argued before the twist;
+  `open` only if it never chose.
 - `answer`: `pole` · `compromise` · `open` · `tragic` (classes 1, 2, 3, 7); for class 4 (4.1 and
   4.2) `overcome` · `survived_at_cost` · `lost`; for class 5 `pole` (the account the story world
   bears out) · `compromise` (both, in part) · `open`; for 6 `brother` · `included` · `tolerated` ·

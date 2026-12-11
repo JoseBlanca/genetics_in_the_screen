@@ -1,0 +1,223 @@
+{
+  "imdb_id": "tt0318913",
+  "analyst": "A3",
+  "central_conflict": "Four turtles mutated into heroes fight criminals and a black-ops chief who experiments on them to build super-soldiers, and whose own genetic schemes release a mutating plague that the turtles then have to face, ending up needing him for a cure.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "cues": "The mutation is the origin of the heroes; no verdict on it.",
+      "evidence": [
+        "action 1"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "cues": "Experiments on the heroes by the villain, for a super-soldier army.",
+      "evidence": [
+        "action 2",
+        "The genetic scientists, Bishop and Stockman, are villains."
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "cues": "The villain captures the heroes' master to extract his DNA.",
+      "evidence": [
+        "action 3"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "cues": "Engineered clones for a staged invasion.",
+      "evidence": [
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "condemned",
+      "cues": "A fake invasion of New York by the villain.",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "condemned",
+      "cues": "The release of the genetic residue causes the outbreak; Bishop calls it a plague he has unleashed.",
+      "evidence": [
+        "action 6",
+        "Bishop: \"Then now you're telling me that I've unleashed this-- this plague?\" [dialogue]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "unmarked",
+      "cues": "Stockman's clone body deteriorates: a failure, no clear verdict.",
+      "evidence": [
+        "action 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "condemned",
+      "cues": "The villain's clone bodies serve a super-soldier race.",
+      "evidence": [
+        "action 9"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "judgement": "condemned",
+      "cues": "Bishop's first concern is that the outbreak not be traced to him.",
+      "evidence": [
+        "action 10: purpose preserve, motive self_preservation"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 12,
+      "judgement": "endorsed",
+      "cues": "The hero identifies the source.",
+      "evidence": [
+        "action 12"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 13,
+      "judgement": "unmarked",
+      "cues": "The heroes must go to the villain for a cure; the outcome is not stated.",
+      "evidence": [
+        "action 13"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "TU",
+      "judgement": "endorsed",
+      "cues": "The heroes.",
+      "evidence": [
+        "actions 1, 13"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "DO",
+      "judgement": "endorsed",
+      "cues": "Hero who finds the outbreak's source.",
+      "evidence": [
+        "actions 11, 12"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "JB",
+      "judgement": "condemned",
+      "cues": "Villain who experiments on the heroes and unleashes the outbreak.",
+      "evidence": [
+        "actions 2, 3, 5, 6, 10",
+        "The genetic scientists, Bishop and Stockman, are villains."
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "BS",
+      "judgement": "condemned",
+      "cues": "Villain; 'mad scientist'.",
+      "evidence": [
+        "actions 4, 6, 8, 9",
+        "the mad scientist Baxter Stockman"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "EP",
+      "judgement": "condemned",
+      "cues": "Bishop's force.",
+      "evidence": [
+        "actions 2-6"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "AC",
+      "action": 5,
+      "fate_earned": "no",
+      "fate_just": "unmarked",
+      "cues": "The clones are destroyed in the staged invasion they were made for."
+    },
+    {
+      "participant": "BS",
+      "action": 8,
+      "fate_earned": "yes",
+      "fate_just": "unmarked",
+      "cues": "His own clone body deteriorates."
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "JB",
+      "ethics": "indifferent",
+      "cues": "Experiments on captives without consent (actions 2, 3: overridden), fears exposure more than harm (action 10).",
+      "changes": []
+    },
+    {
+      "participant": "BS",
+      "ethics": "indifferent",
+      "cues": "Makes clones and an accelerant whose risks he underrated (actions 4, 6); works for Bishop.",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "Tier 1: actions 2, 3 (use of mutants for experiments) +1 × condemned; action 4 create +1 × condemned; action 5 the maker using its products +1 × condemned; action 6 the makers' release +1 × condemned; action 9 create +1 × condemned: six × −1. Action 8 +1 × unmarked = 0. Action 1 is agentless/alien: 0. Action 12, a diagnosis of the outbreak: 0. All −1: negative."
+  },
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "coding basis",
+      "chosen": "thin",
+      "alternative": "complete",
+      "why": "No resolution stated; fates largely unknown, so few fate_earned values."
+    },
+    {
+      "where": "action 12, direction",
+      "chosen": "0",
+      "alternative": "+1 (testing)",
+      "why": "Donatello identifies the outbreak's source to fight it; I treated it as a diagnosis rather than as advancing genetics."
+    },
+    {
+      "where": "action 1, judgement",
+      "chosen": "unmarked",
+      "alternative": "endorsed",
+      "why": "The mutation that made the heroes is the series' premise; the work celebrates its results but no act or agent is judged."
+    }
+  ]
+}

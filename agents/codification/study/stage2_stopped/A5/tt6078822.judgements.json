@@ -1,0 +1,204 @@
+{
+ "imdb_id": "tt6078822",
+ "analyst": "A5",
+ "central_conflict": "A hired driver carrying a cloned young woman sold as a specimen must choose between completing the job and protecting her from the mercenary who treats her as an object.",
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "DV",
+   "judgement": "endorsed",
+   "cues": "The driver who turns against the mercenary's inhuman treatment of the clone and protects her.",
+   "evidence": [
+    "actions 5, 7",
+    "he acts against the mercenary's inhuman treatment [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "HO",
+   "judgement": "condemned",
+   "cues": "A ruthless mercenary who treats the clone as an object; he ends arrested.",
+   "evidence": [
+    "actions 3, 4, 6, 8",
+    "Described as \"ruthless\" and treating Lily as an object rather than a human being [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "unmarked",
+   "cues": "The illegal cloning is backstory; the film states no view of it.",
+   "evidence": [
+    "Message: Not stated in the sources [wikipedia_en]."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "unmarked",
+   "cues": "The raid starts the chase; no judgement is given.",
+   "evidence": [
+    "action 2"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "condemned",
+   "cues": "The clone is held and transported as a purchased specimen by the antagonist.",
+   "evidence": [
+    "Holt treats Lily as an object rather than a human being [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "Violent and inhuman treatment of the clone; it turns the hero against him.",
+   "evidence": [
+    "This behavior causes the Driver to develop a strong dislike for Holt [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The hero intervenes to protect the clone.",
+   "evidence": [
+    "The tension culminates when the Driver decides to intervene [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "condemned",
+   "cues": "The mercenary's attack on the hero.",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "The hero defeats the mercenary's comrades.",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "The antagonist is arrested.",
+   "evidence": [
+    "Ultimately, the Driver leaves Holt stranded in the middle of the road, where he is arrested by the FBI [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "unmarked",
+   "cues": "The delivery to the buyer completes the job; the dossier gives no view of it.",
+   "evidence": [
+    "The Driver continues to the extraction point to deliver Lily [wikipedia_en]."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "judgement": "unmarked",
+   "cues": "The creator takes maternal custody; Lily is surprised; the film's view is not stated.",
+   "evidence": [
+    "The film concludes with Dr. Phillips taking maternal custody of Lily [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "LI",
+   "judgement": "endorsed",
+   "cues": "The clone is shown as a person mistreated as an object; the hero protects her.",
+   "evidence": [
+    "actions 4, 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "NP",
+   "judgement": "unmarked",
+   "cues": "The dossier gives no presentation of the creator.",
+   "evidence": [
+    "The sources do not explicitly state how the work presents her character in terms of hero/villain"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "HO",
+   "action": 8,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "Arrested after his cruelty and his attack on the driver (actions 4, 6)."
+  },
+  {
+   "participant": "LI",
+   "action": 12,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "Delivered to her creator's custody by others' acts."
+  },
+  {
+   "participant": "KP",
+   "action": 2,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "cues": "Arrested for the company's illegal cloning."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "NP",
+   "ethics": "unmarked",
+   "cues": "She made four clones illegally and buys one back as a mother; no weighing is shown (actions 1, 3, 12).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "person_defines",
+  "working": "[actions] 1 create: dir +1 x unmarked = +0; 2 halt: dir -1 x unmarked = +0; 3 use by a hired mercenary (cruelty): dir +0 x condemned = +0; 4 damage out of cruelty by others: dir +0 x condemned = +0; 5, 6, 7, 8 acts not on the practice: dir +0 x endorsed = +0; 11 delivery to the maker: dir +1 x unmarked = +0; 12 maker's custody: dir +1 x unmarked = +0 -> no contribution | [abstract participants]  -> no contribution | [makers and sponsors] NP: dir +1 x unmarked = +0 -> no contribution => neutral"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 3 direction",
+   "chosen": "0 (others' cruelty)",
+   "alternative": "+1 (a use ordered by the maker, revealed late as the buyer): negative",
+   "why": "Holt is hired to deliver Lily to the buyer, who turns out to be her maker; his cruelty is his own. With +1 a single condemned act makes the work negative."
+  },
+  {
+   "where": "plot device",
+   "chosen": "the clone is more than a device (people act on her as a specimen)",
+   "alternative": "a plot device: every act direction 0",
+   "why": "§4's plot-device clause fits a clone whose making the story never shows; here the making is backstory, but she is bought and transported as a 'specimen'."
+  },
+  {
+   "where": "identity_stance",
+   "chosen": "person_defines",
+   "alternative": "unmarked",
+   "why": "The work condemns treating the clone 'as an object rather than a human being' through the hero's turn (actions 4, 5)."
+  }
+ ]
+}

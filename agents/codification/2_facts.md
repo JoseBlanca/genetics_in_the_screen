@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 11, 2026-12-11; stage 1 and 1b fixes)
+# Coding genetics stories, 2: facts (draft 12, 2026-12-11; stage 1, 1b and stopped-run fixes)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -48,10 +48,10 @@ outcome of the action that ends its story (§3, S9).
 
 | Trait | Values |
 |---|---|
-| `kind` (one or more) | `human` · `animal` · `plant` · `microbe` · `alien` · `machine` · `supernatural` · `environment` (an ecosystem, crops, a planet) · `thing` (sample, serum, vaccine, record, lab, project; embryos are beings, not things) · `contested` (the story deliberately leaves open what it is: Deckard, human or replicant), with the candidates listed after it. Several values for a being made of several kinds (Dren: `human`, `animal`) |
+| `kind` (one or more) | `human` · `animal` · `plant` · `microbe` · `alien` · `machine` · `supernatural` · `environment` (an ecosystem, crops, a planet) · `thing` (sample, serum, vaccine, record, lab, project; embryos are beings, not things) · `contested` (the story deliberately leaves open what it is), with the candidates listed after it (Deckard, a man or a replicant: `contested`, `human`, `machine`). Several values for a being made of several kinds (Dren: `human`, `animal`) |
 | `hybrid` | `yes` · `no` · `not_applicable`: the story presents its genome as a mix of species (one transgene is not enough). Independent of `kind`: a hybrid of two animals is `kind: animal`, `hybrid: yes` |
 | `collectivity` | `single` · `group` (a few, individually distinguishable) · `organisation` (a structured body acting as one will: company, army, state, church; a species ruling a state) · `population` (not individually distinguishable: the clones, the infected, the 533 children, humanity; a species as a kind of being) |
-| `origin` | how it came to exist: `natural` · `assisted` · `selected` · `cloned` · `engineered` · `contested` (the story deliberately leaves it open) · `not_stated` · `not_applicable`. Always coded, also when its making is a coded action; a member of a created population takes the population's origin |
+| `origin` | how it came to exist: `natural` · `assisted` · `selected` · `cloned` · `engineered` · `assembled` (made from parts of bodies: corpses joined and reanimated) · `contested` (the story deliberately leaves it open) · `not_stated` · `not_applicable`. Always coded, also when its making is a coded action; a member of a created population takes the population's origin |
 | `genetic_status` (several allowed) | what the story makes genetically distinctive about it. **copy** (shares its genome with another being): `clone` (made as a copy) · `identical_twin` (a natural copy). **variant** (carries a genetic difference the story cares about): `disease_variant` (hereditary disease, carrier status, a predicted risk) · `trait_variant` (a non-disease trait: a power, a talent, a temperament, designed traits). `lineage` (belongs to a line or group the story treats as heritably distinct: a royal bloodline, a cursed family, a "race" in hereditarian films) · `none` · `not_applicable` |
 | `variant_origin` (variants only) | `inherited` (received from its parents) · `new_mutation` (a new natural mutation, not inherited: the X-Men) · `induced` (produced by an intervention: a serum, gene therapy, engineering) · `not_stated` · `not_applicable` |
 | `knows_origin` (beings whose origin or genetic status the story makes an issue: clones, products, switched or donor-conceived children, carriers) | `yes` · `no` · `not_applicable`: does the participant know what it is or where it comes from? Changeable: the change from `no` to `yes` is the turn of many stories (*The Island*, *Moon*, *Starbuck*'s children) |
@@ -59,8 +59,8 @@ outcome of the action that ends its story (§3, S9).
 | `life_stage` | `unborn` · `child` · `adolescent` · `adult` · `mixed` · `not_applicable` (as the story presents it, not by body or calendar age: the two-week-old Jem'Hadar is an adolescent) |
 | `sex` | `female` · `male` · `intersex` · `mixed` · `not_stated` · `not_applicable` (biological) |
 | `gender` | coded only when it differs from `sex` or is at issue (a boy raised as a girl): `woman` · `man` · `other` · `mixed` (as presented and raised) |
-| `expertise` (several) | `scientist` · `clinician` · `investigator` (police, forensic, journalist) · `authority` (official, executive, judge, officer) · `operative` (agent, soldier, enforcer) · `lay` · `not_applicable`. Key: `clinician` if the character treats or tests patients; add `scientist` if shown doing research; add `authority` if they run the organisation (the IVF geneticist who designs embryos for clients: `clinician`, `scientist`) |
-| `affiliation` | the organisation the participant acts for: `independent` (a professional working on their own account: a lone scientist, a private detective) · `family` (only when the family acts as a body: a family firm, parents who commission a child) · `corporation` · `military` · `civil_government` (civilian state bodies, including intelligence services) · `academia` · `medical_institution` · `criminal` · `religious` · `unknown` (an organisation exists but the story does not say which) · `not_applicable` (acts for no organisation: most lay people, children, animals, things). A lay person living with a family is `not_applicable`, not `family` |
+| `expertise` (several) | `scientist` · `clinician` · `investigator` (police, forensic, journalist) · `authority` (official, executive, judge, officer) · `operative` (agent, soldier, enforcer) · `legal` (lawyer, judge acting as a jurist) · `engineer` (builds machines or systems, not living beings) · `lay` · `not_applicable`. Key: `clinician` if the character treats or tests patients; add `scientist` if shown doing research; add `authority` if they run the organisation (the IVF geneticist who designs embryos for clients: `clinician`, `scientist`) |
+| `affiliation` | the organisation the participant acts for: `independent` (a professional working on their own account: a lone scientist, a private detective) · `family` (only when the family acts as a body: a family firm, parents who commission a child) · `corporation` · `military` · `civil_government` (civilian state bodies, including intelligence services) · `academia` · `medical_institution` · `criminal` · `religious` · `community` (a clan, tribe or village acting as a body) · `unknown` (an organisation exists but the story does not say which) · `not_applicable` (acts for no organisation: most lay people, children, animals, things). A lay person living with a family is `not_applicable`, not `family` |
 | `real_person` | `yes` (a historical person portrayed: Mengele, Watson, Franklin) · `no` |
 | `narrative_role` | the participant's place in the story's structure, not a judgement of it: `protagonist` (whose story it is; several allowed) · `antagonist` (who opposes the protagonist) · `supporting` · `minor` · `not_applicable` (things, abstract participants). Can change (in *28 Weeks Later* Don goes from protagonist to antagonist) |
 | `life_outside_work` (scientists and clinicians; curator: they are often shown wholly absorbed by the work) | `balanced` · `sacrificed` (loses relationships to the work) · `work_only` · `not_stated` |
@@ -99,7 +99,7 @@ The curator's created-being tree is recovered from kind, hybrid, origin and gene
 |---|---|---|
 | `knowledge` | something known or sought | the secret of life, a formula, a genome, the truth about someone's origin |
 | `idea` | a claim about heredity | evil is inherited; genes are destiny; racial purity; you are more than your genes |
-| `practice` | a technique as a whole, coded only when something is done to it as a whole | cloning banned by law; eugenics abolished |
+| `practice` | a technique as a whole, coded when something is done to it as a whole, and always when the work's world has a genetic regime (`regime` coded in §5), so that its fate can be recorded in `practice_at_end` (stopped run, 2026-12-11) | cloning banned by law; eugenics abolished; the registry and selection of *GATTACA* |
 
 They fill action slots like any participant (Frankenstein `discover` → the secret of life; a law
 `rule` → cloning). An idea voiced or argued is the `topic` of the action that voices it (§2.6). A
@@ -120,7 +120,7 @@ are good science; a film is not a research paper):
 
 | Slot | Values |
 |---|---|
-| `claim` | what the idea says heredity decides: `health` (disease and its risks) · `body` (appearance, physical abilities, lifespan) · `mind` (character, intelligence, talent, behaviour, criminality) · `group` (the worth or rank of races, classes, bloodlines; purity; eugenic improvement) · `identity` (who someone is or who their kin are: a clone is the same person, blood ties make a family) · `natural_order` (claims about meddling with heredity itself: it is wrong, it cannot be controlled, life finds a way) |
+| `claim` | what the idea says heredity decides: `health` (diseases of the body and their risks) · `body` (appearance, physical abilities, lifespan) · `mind` (character, intelligence, talent, behaviour, criminality, insanity and mental illness) · `group` (the worth or rank of races, classes, bloodlines; purity; eugenic improvement) · `identity` (who someone is or who their kin are: a clone is the same person, blood ties make a family) · `natural_order` (claims about meddling with heredity itself: it is wrong, it cannot be controlled, life finds a way) |
 | `polarity` | `asserts` (heredity does decide it) · `denies` (it does not: upbringing, will or chance decide). For `natural_order`: `asserts` = meddling with heredity is wrong, or cannot be controlled · `denies` = heredity can be, or may rightly be, mastered |
 
 Ideas also have the fact slot `borne_out`: do the story-world events bear the idea out? `yes` · `no` ·
@@ -176,7 +176,7 @@ on it.
 ### 2.2 agent and agency
 
 `agent`: the participant(s) the story holds responsible; `the_work` for narration, title cards and
-epilogue text that state a view (only with `argue`, `reveal`); `contested` when the story leaves
+epilogue text that state a view (only with `argue`, `reveal`; an explicit statement by the work, such as a prologue arguing a thesis: agency `intentional`, motive `belief`, and its judgement is `endorsed`); `contested` when the story leaves
 deliberately open who did it (*Defending Jacob*: Jacob or Patz), listing the candidates;
 `not_stated` (the story does not name who); or `none` (no cause). Several agents only when they act
 together. A subordinate who only executes (a henchman, a set-on dog) is not coded: whoever ordered
@@ -189,6 +189,7 @@ it is the agent. Whoever orders or funds the work of someone who decides how to 
 | `instinctive` | goal-directed without deliberation: animals, zombies, programmed creatures |
 | `nonvolitional` | causes the effect without any will: a pathogen, a substance, parents who pass on a variant without knowing of it |
 | `none` | no participant causes it: spontaneous mutation, lightning |
+| `not_stated` | the dossier names an agent but does not say whether it acted deliberately |
 | `contested` | the story leaves open whether it was deliberate (an accident or not) |
 
 Key: a cause? no → `none`; pursues a goal? no → `nonvolitional`; deliberates? no →
@@ -196,7 +197,10 @@ Key: a cause? no → `none`; pursues a goal? no → `nonvolitional`; deliberates
 Rules: for `instinctive`, purpose, success and foresight are `not_applicable` and motive is
 `drive`. For `nonvolitional` and `none`, purpose, motive, success and foresight are
 `not_applicable`. For a contagion the pathogen is the agent, not the infected host. An accident is
-an intentional act with an `unforeseen` outcome, coded on that act. Harm caused by what an agent
+an intentional act with an `unforeseen` outcome, coded on that act: an infection that an accident
+causes (a scientist infected by a spill, a keeper bitten during an experiment) is an outcome of the
+act in which the accident happens; the later spread, from one host to the next, has the pathogen as
+agent (stopped run, 2026-12-11). Harm caused by what an agent
 failed to do (negligence) is coded with `by_omission` (§2.4).
 
 ### 2.3 act (19 leaves in 7 branches)
@@ -292,7 +296,8 @@ of the Daleks"; stage 1b, 2026-12-11). Practical second thoughts (will it work, 
 are not a moral hesitation. **Overuse** (a clinic
 using one donor for 533 children) is the `create` itself, with the donor as `source` (his consent
 coded on the extent of the use: `deceived` or `unaware` if he did not know) and the children as its
-`product`; it is not a separate `use`. Plans that are never carried out are not
+`product`; it is not a separate `use`. When the dossier gives the donor's own act and motive (he
+donated for money), the donor is also an agent of that `create`, with his motive. Plans that are never carried out are not
 coded. **Sex** between a maker and its creation (or any sex the genetic thread turns on) is `accept`
 if mutual, `use` if imposed, with consent coded either way (§2.7 lists both). **Loss of control:** when a product,
 sample or project is taken from its maker or holder (seized, stolen, shut down by others), the
@@ -327,7 +332,11 @@ refusal and the registration of mutants (because of it); the Dukes swapping two 
 whether breeding or circumstances make a man (*Trading Places*), a boy raised as a girl to show that
 upbringing decides (*SVU* "Identity"), the murders that recreate Hitler's childhood for his clones
 (*The Boys from Brazil*), a mother killing her daughter because she believes her evil inherited
-(*The Bad Seed*) (to test, reproduce or counter it). `yes` also for **eugenics without technology**
+(*The Bad Seed*) (to test, reproduce or counter it). What a being inherits includes what it was
+given by design (an engineered nature, a designed trait), and the heredity at issue may be the
+agent's own (hiding one's own family's character to be accepted) (stopped run, 2026-12-11). Using
+a being for a far-fetched inherited property (an ancestor's memories stored in the genes) is not
+`by_heredity`. `yes` also for **eugenics without technology**
 (stage 1b, 2026-12-11): forgoing children so as not to pass on a hereditary disease (§2.3), and a
 planned eugenic upbringing, a child conceived or raised to be a better human being as a model
 for the race (*My Daughter Hildegart*: `raise`, technique `upbringing`). This is how the
@@ -357,14 +366,19 @@ the "forbidden" of Prometheus stories, and of rebellion off the genetic thread (
 return to Earth defies the ban on them).
 
 `expression` (`create`, `modify`, `transmit`): `as_predicted` · `partly` · `contrary` · `not_shown`:
-does the designed or inherited trait show in the story world as the agent or the story predicted?
+does the designed or inherited trait show in the story world as the agent designed or predicted
+(stopped run, 2026-12-11: always the agent's design or prediction, so that `contrary` marks a
+failed experiment; a maker who predicts that heredity will not show, and is proved wrong, is
+`contrary`; the story's own view is recorded by the judgements)?
 Hanna is engineered to feel no pity and turns out good-natured (`contrary`); Vincent's predicted
 heart defect does not stop him (`contrary`); Rhoda's inherited evil shows (`as_predicted`). This is
 the factual core of determinism across works.
 
 ### 2.5 stance, technique and trait
 
-`stance` (`argue` and `reveal` whose topic is an idea): `for` · `against` the idea. Two characters
+`stance` (`argue` and `reveal` whose topic is an idea or a practice): `for` · `against` the idea or
+the practice (urging that the spiders be kept alive is `for` the practice; urging that the testing
+stop is `against` it). Two characters
 who argue opposite sides are two actions (Mortimer and Randolph Duke).
 
 On an action that is not genetic (§2.4), `technique` is `not_applicable`; on a genetic action whose
@@ -402,6 +416,7 @@ genetic: `disease` · `intelligence` · `ability` (strength, senses, powers, reg
 | `affected` | existed before the act and is changed by it (includes collateral victims) |
 | `product` | begins to exist through the act (`create` or `transmit`) |
 | `source` | its body or genome is the material used (a clone's original, a donor, a tested person) |
+| `prevented` | would have begun to exist but for the act: the children never conceived of a `prevent` (a population participant) |
 | `carrier` | gestates a being whose genetic source it is not (a gestational surrogate, a mother implanted with a clone or another's embryo) |
 | `addressee` | its knowledge is what changes (whoever is told, warned or deceived) |
 | `topic` | the knowledge or idea the act is about (the secret sought, the truth hidden, the idea voiced); required on `argue` |
@@ -443,7 +458,9 @@ consent
 Key: could the patient decide (mind and life stage in the story, not body size; adolescents are
 capable unless the story treats the decision as their parents')? no → did a guardian decide
 (informed, misled, nobody)? The agent and its instigator are never the proxy for their own act: an
-owner who experiments on its animals is `no_one`. yes → a false account? `deceived` → did it know?
+owner who experiments on its animals is `no_one`. Exception: a parent or guardian who acts for the
+benefit of its own child or ward is its `proxy` (parents giving their son an untested treatment;
+stopped run, 2026-12-11). yes → a false account? `deceived` → did it know?
 no → `unaware` → did it agree? no → `overridden` → free? no → `coerced` → `agreed`. Payment is
 coercion only when refusing means serious hardship. `not_stated` when the dossier does not say;
 it is not counted as missing consent.
@@ -493,10 +510,11 @@ purpose
 │                relieve (end suffering: mercy, a planned suicide)
 ├── lineage      reproduce · replicate (copy or bring back a particular being or lost kind) ·
 │                shape_heredity (decide which traits or beings are born)
-├── resources    spare_parts · labour · food · spectacle
+├── resources    spare_parts · labour · food · spectacle · material (a substance the being
+│                yields: silk, venom, a drug)
 ├── others       weapon (make or deploy a means of harm against an enemy) · control (power over
 │                other people) · protect (keep someone safe, including killing to save them) ·
-│                punish (retaliate, sanction, bring to justice) · reform (change someone's
+│                punish (retaliate, sanction, bring to justice) · reward (repay or pay someone) · reform (change someone's
 │                character or conduct: education, reprogramming, rehabilitation) · bond (form,
 │                keep or win back a personal bond for its own sake: court, marry, adopt)
 ├── nature       mastery (to create life, to end death or ageing, to bring back the dead, to
@@ -520,11 +538,14 @@ agent urges for.
 ```
 motive
 ├── self               wealth · power · ambition (career, glory, credit and recognition) ·
-│                      curiosity · pleasure · self_preservation
-├── particular others  love · redress (righting or avenging a wrong) · cruelty
+│                      curiosity · pleasure (gratification, sexual included) ·
+│                      self_preservation · reputation (honour, shame, standing in others'
+│                      eyes) · liberty (one's own freedom or autonomy)
+├── particular others  love · jealousy · redress (righting or avenging a wrong) · cruelty
 ├── a cause            compassion · belief (ideology, faith) · orders (obeying a superior or
 │                      an employer) · obligation (professional duty to patients, the public
-│                      or the law)
+│                      or the law) · conscience (doing what one holds right, against
+│                      one's interest)
 └── drive              (instinctive agents only)
 ```
 Motive is coded from the plot only; a critic's label ("greedy") is not evidence. `not_stated` is
@@ -540,7 +561,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 |---|---|
 | `instigator` | participant id or `none`: who the dossier says ordered or paid for **this** act without doing it. Prefer the person who gives the order over their organisation; the organisation only when no person is named. A funder of a programme is the instigator of the act that founds it (the `create` it pays for) and of any act the dossier says it ordered, not of every later act of the programme, nor of an employee's own initiatives (a scientist who on her own exposes the programme has instigator `none`). A client who buys a product or service is its `beneficiary`, not its instigator, unless the dossier says the client ordered this act. `none` when the dossier names no one (there is no `not_stated`; stage 1, 2026-12-11) |
 | `beneficiary` | participant id(s), `none` or `not_stated`: whom the act is meant to benefit. Coded on every action with an intentional agent. The agent can be its own beneficiary (Rhoda kills for the medal). A beneficiary the story names but that is not yet a participant ("the public", "future patients", "the other children") is created as a population participant |
-| `revealed_late` | `yes` only when the dossier says the fact is revealed late or is a twist; else `no` |
+| `revealed_late` | `yes` only when the dossier says the fact, the agent or the motive is revealed late or is a twist (a donor's motive disclosed at the end); else `no` |
 
 ---
 
@@ -555,7 +576,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 | S5 | **Consequences are outcomes** of the act that caused them, unless a participant acts anew or a non-volitional process reaches new patients. |
 | S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the person who orders (or the organisation, when no person is named) is the `instigator` (§2.10). A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
 | S7 | **Speech** is an action when it moves a fact about the genetic thread (`reveal`, `conceal`) or urges a course of action or voices an idea about it (`argue`). Narration and title cards that state a view are `argue` with agent `the_work`. |
-| S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`. |
+| S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`; the target is a guide, never a reason to drop an action the rules protect. |
 | S9 | **Ends of stories.** For each participant central to the genetic thread, code the action that ends its story (death, transformation, confinement, escape, a reward) if the dossier states it. This is how fates are recorded. |
 | S10 | **Natural inheritance.** The agents of `transmit` are the parent or parents the story names as the source of the variant (a parent the story does not name is `not_stated`); the child is the `product`. Agency is `nonvolitional`, or `intentional` when the dossier says the parents knew of the risk (then foresight applies). |
 | S11 | **Works where genetics is only mentioned** (scope `mention`): code only the genetic actions, the actions done because of a genetic status, and the ends of beings with a genetic status (coding note `minor`). |
@@ -572,9 +593,9 @@ Every relation is coded following this template:
 | Slot | Values |
 |---|---|
 | `relation` | **genetic:** `genetic_parent_of` · `genetic_sibling_of` · `genetic_source_of` (a clone's original, a donor) · `shares_genome_with` (clone, identical twin) · `continues` (A is made, raised or presented by someone to stand for B, who died or was copied: a clone raised as the dead child, a resurrected or uploaded person; whether A *is* B is left to the ideas and the judgements; A and B are always two participants, since every copy is a participant of its own) · `twin_of` (born together; identical twins are also `shares_genome_with`) · **social:** `rearing_parent_of` · `rearing_sibling_of` · `partner_of` · `close_to` (friend) · `rival_of` (competitors for the same prize: a discovery, a post, a person) · **membership:** `member_of` · `works_under` (A answers to person or organisation B: an assistant, an employee, an operative, a captive scientist working for captors, a product made or kept to serve its maker or owner; coded for every participant who acts on another's orders in a coded action) |
-| `known_at_start` | `known` (A and B both know it) · `secret_to_one` (one of A and B does not know it; say which in `evidence`) · `secret_to_both` (neither A nor B knows it) · `secret_to_others` (A and B know it, but it is kept from others the story cares about: the parents in *Godsend*) · `not_stated` · `not_applicable` (the relation begins during the story). A membership, job or bond that already holds when the story starts is `known` unless the story says it is hidden; `not_applicable` only when it begins during the story |
+| `known_at_start` | `known` (A and B both know it) · `secret_to_one` (one of A and B does not know it; say which in `evidence`) · `secret_to_both` (neither A nor B knows it) · `secret_to_others` (A and B know it, but it is kept from others the story cares about: the parents in *Godsend*) · `not_stated` · `not_applicable`. A membership, job or bond that already holds when the story starts is `known` unless the story says it is hidden. A relation that begins during the story is coded as of its beginning (stopped run, 2026-12-11): a product made from a scientist's own DNA without being told is `secret_to_one`; `not_applicable` only for relations whose secrecy is not at issue |
 | `revealed_late` | as for actions |
-| `changes` | relations can start, end or change during the story (a scientist defects to a rival company, a lover leaves, a parent bond is formed). Each change records `status` (`begins` · `ends`), `after` and `because_of`, as for traits (§1). A relation that begins during the story starts with `known_at_start: not_applicable` |
+| `changes` | relations can start, end or change during the story (a scientist defects to a rival company, a lover leaves, a parent bond is formed). Each change records `status` (`begins` · `ends`), `after` and `because_of`, as for traits (§1). A relation that begins during the story records its secrecy as of its beginning |
 
 Genetic relations are always coded as relations, also when an action establishes them (the parents
 of a `transmit`): their secrecy is recorded here, in `known_at_start`. A `conceal` or `reveal`

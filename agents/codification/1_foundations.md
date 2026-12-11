@@ -98,6 +98,14 @@ Nothing changes in the project data until a pilot has been run.
 - A series entry whose genetics is one continuing story is coded as one arc. A series entry with
   no continuing genetic story (a procedural or anthology series such as CSI) gets the coding note
   `anthology` and only its context.
+- A series entry with **a continuing genetic arc and stand-alone genetic episodes** (curator,
+  2026-12-11, after the stopped stage 2 run) is coded in **units**: the arc, and each stand-alone
+  episode the dossier describes. Every action records its `unit`. The arc and each episode are
+  judged independently: each has its own minimum set, its own derived values and its own
+  `analyst_reading`. The series entry's own values pool the contributions of all its units.
+- **An episode that is one part of a serial** (Part I of a two-part story) may take into account
+  what happens in the following part (curator, 2026-12-11): if the dossier of that part exists in
+  `data/dossiers/`, the coder may read it for the resolution, quoting it with its id in `evidence`.
 - **Work sets.** Works that are not independent of each other are grouped in work sets (curator), so
   that the analyses can avoid counting one story world many times, and can compare attitudes within
   a set (a franchise that changes its view of genetics over its sequels). Kinds:

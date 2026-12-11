@@ -1,0 +1,169 @@
+{
+ "imdb_id": "tt0330175",
+ "analyst": "A5",
+ "central_conflict": "A pregnant young woman back on her father's sheep farm discovers that a corporation's experimental engineered corn is deforming and maddening the livestock and may be killing babies, and tries to stop it against the company, her employers and her father, who profits from it, while few will listen.",
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "EM",
+   "judgement": "endorsed",
+   "cues": "The protagonist who uncovers the danger and tries to stop it against everyone.",
+   "evidence": [
+    "actions 3, 5, 6",
+    "She is presented as someone trying to do the right thing but facing significant social and professional hurdles."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CO",
+   "judgement": "condemned",
+   "cues": "The corporation testing a crop that maims and maddens animals and may kill a baby; Emily must stand up to it.",
+   "evidence": [
+    "action 2",
+    "Villainous/Obstacle. Emily must stand up to them [wikipedia_en]."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "Made to feed the starving, but it produces a weed that harms animals; the film follows the harm, not the aim.",
+   "evidence": [
+    "action 2",
+    "a field worker later divulges to Emily that the corn was supposed to resist certain herbicides, not produce its own weed [web_1]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "condemned",
+   "cues": "The field test maims and maddens the sheep and is linked to a baby's death.",
+   "evidence": [
+    "Emily witnesses a lamb being born with only two legs [wikipedia_en]",
+    "Emily hears about the death of the newborn baby of a friend who regularly ate lamb [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "Her investigation reveals the experiment.",
+   "evidence": [
+    "She learns that the crop is an experiment in genetic engineering [wikipedia_en]."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "An insider tells the truth about the corn.",
+   "evidence": [
+    "action 4"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "cues": "The protagonist stands up to the corporation and her father to stop the test.",
+   "evidence": [
+    "Realizing the potential danger, Emily decides she must stop the testing of this corn [wikipedia_en]."
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "Her warning is right, though few listen.",
+   "evidence": [
+    "Few people listen to her entreaties, partly because she is visibly pregnant [web_1]."
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "SC",
+   "judgement": "contested",
+   "cues": "They mean to feed the planet and grow concerned when things go wrong.",
+   "evidence": [
+    "Ambivalent. They are initially presented as working to \"feed the planet\" [web_1], but they become concerned when things go wrong [web_1]."
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "FA",
+   "judgement": "unmarked",
+   "cues": "He profits from the wool and resists Emily's warnings; the dossier does not show how the film judges him.",
+   "evidence": [
+    "Ambivalent/Complicit."
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "endorsed",
+   "cues": "The danger Emily warns of is shown in the sheep and the baby.",
+   "evidence": [
+    "action 2"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PX",
+   "judgement": "condemned",
+   "cues": "The field test is what the protagonist tries to stop.",
+   "evidence": [
+    "action 5"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "BB",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "A newborn's death linked to the contaminated lamb: an innocent victim."
+  },
+  {
+   "participant": "SH",
+   "action": 2,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "Maimed, addicted, garrotting themselves: victims of the test."
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "SC",
+   "ethics": "conflicted",
+   "cues": "They aim to feed the starving and 'become concerned over the developments' (action 1; trait change to doubting).",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "negative",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "[actions] 1 create: dir +1 x condemned = -1; 2 release for field test: dir +1 x condemned = -1; 3 discover (not secret, not a programme exposed): dir +0 x endorsed = +0; 4 reveal: dir +0 x endorsed = +0; 5 argue to stop the practice: dir -1 x endorsed = -1; 6 argue for ID (meddling cannot be controlled: idea -1): dir -1 x endorsed = -1 -> +0/-4: negative => decided by actions"
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "thin evidence",
+   "chosen": "judged from the plot of the first acts",
+   "alternative": "unmarked",
+   "why": "The dossier states no resolution; the judgement rests on the harms and on the protagonist's cause."
+  },
+  {
+   "where": "action 5 direction",
+   "chosen": "-1 (argue to stop a practice)",
+   "alternative": "stance not_applicable, direction 0",
+   "why": "stance is defined only for ideas; an argue whose topic is a practice has no stance, so its direction must be read from the purpose (stop the testing)."
+  }
+ ]
+}
