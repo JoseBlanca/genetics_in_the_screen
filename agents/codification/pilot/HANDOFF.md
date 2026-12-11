@@ -21,7 +21,11 @@
     the analysts, 7.0 tensions per coding);
   - `compare.py` has the new slots and numbering.
 
-## Next: the validation run (not yet prepared)
+## Next: the validation run
+
+**Prepared on 2026-12-11 as stage 1 of the 100-work study: see `../study/HANDOFF.md`, which
+supersedes the steps below.**
+
 
 1. List the 24 validation works with their IMDb ids (from `1_foundations.md`). Check that each has
    a dossier, and note thin ones. CSI tests the anthology rule.
