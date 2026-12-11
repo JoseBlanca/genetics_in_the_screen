@@ -78,7 +78,9 @@ Nothing changes in the project data until a pilot has been run.
   It never quotes a reading or a label: a critic's or reviewer's interpretation, the work's reception,
   or a characterisation with no source in the story ("sinister", "obsessive", "a sympathetic rebel")
   that the dossier's writer or a critic gives. Such labels are evidence for the value judgement
-  analysis only, which also cites a plot sentence for each value.
+  analysis, which also cites a plot sentence for each value. One exception: the five portrayal
+  traits of a character (`manner` to `mental_state`, `2_facts.md` §1) may be coded from a label that
+  characterises how the work presents the character, marked as such (curator, 2026-12-11).
 - For works based on real events, only sentences that describe the work count; a dossier sentence
   about the real person (a biography, a blog) is not evidence about the film.
 - **Fact coding:** each action and each relation quotes the dossier sentence it is coded from. A

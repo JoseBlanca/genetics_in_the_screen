@@ -1,0 +1,188 @@
+{
+ "imdb_id": "tt0160056",
+ "analyst": "A1",
+ "central_conflict": "A doctor lets a malformed newborn die against the outrage of his profession, and the mother must choose between her child's life and the doctor's claim, confirmed by a vision, that saving it would only spread suffering to future generations.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "cues": "the work endorses the unconsented-at-first killing: the doctor's words claim divine will, the vision confirms the child's future, the mother agrees, and the film ends with Jesus receiving the soul; the profession's protest is overruled",
+   "evidence": [
+    "action 3",
+    "actions 4, 6, 7",
+    "The film ends with Jesus receiving the infant's soul as the doctor looks on.",
+    "It presents the refusal of care as a \"victory\" for the doctor."
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "endorsed",
+   "cues": "the work's own opening statement, which the plot then illustrates",
+   "evidence": [
+    "action 1 agent the_work"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "cues": "the doctor's claim that 'God does not want this child to live' is borne out by the vision and the ending",
+   "evidence": [
+    "actions 6, 7"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "condemned",
+   "cues": "the medical profession's outrage is set aside: the mother's vision proves the doctor right",
+   "evidence": [
+    "action 5 success failed",
+    "action 6"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "endorsed",
+   "cues": "the vision is shown as true and decides the mother",
+   "evidence": [
+    "action 6",
+    "action 3 consent proxy"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "endorsed",
+   "cues": "the film's final image frames the death as divine acceptance",
+   "evidence": [
+    "action 7"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DR",
+   "judgement": "endorsed",
+   "cues": "protagonist; the film 'presents him as a figure acting on divine will' and as a hero of eugenics; he is rewarded by the ending",
+   "evidence": [
+    "actions 3, 4, 7",
+    "The film presents him as a figure acting on divine will (\"God does not want this child to live\") and as a hero of eugenics"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MO",
+   "judgement": "endorsed",
+   "cues": "protagonist; she is convinced by the vision and her agreement completes the film's argument",
+   "evidence": [
+    "action 3 consent",
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "MP",
+   "judgement": "condemned",
+   "cues": "its protest is overruled by the vision",
+   "evidence": [
+    "action 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "BA",
+   "judgement": "unmarked",
+   "cues": "the child is shown as the case, disabled and, in the vision, unhappy and violent; no blame or sympathy is stated",
+   "evidence": [
+    "actions 2, 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID1",
+   "judgement": "endorsed",
+   "cues": "the work states it as its opening warning",
+   "evidence": [
+    "action 1"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID2",
+   "judgement": "endorsed",
+   "cues": "the vision shows it as the child's true future, and it decides the story",
+   "evidence": [
+    "action 6"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "judgement": "endorsed",
+   "cues": "the film 'promotes the idea that ... eugenic infanticide is a moral and divine duty'",
+   "evidence": [
+    "actions 3, 7",
+    "The film promotes the idea that social problems are caused by careless human breeding and that eugenic infanticide is a moral and divine duty."
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "BA",
+   "action": 3,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "the film links the death to the child's own nature (his inherited defects and predicted violence) and presents it as God's will, the soul received by Jesus"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "DR",
+   "ethics": "scrupulous",
+   "cues": "the work presents his refusal of care as a weighing of the child's and descendants' suffering, done on divine will and without visible struggle (actions 3, 4); this is the work's presentation, not the analyst's view",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "hereditarian",
+  "overall_portrayal": "negative",
+  "identity_stance": "unmarked",
+  "working": "Tier 1: action 3 (a killing by heredity to select who lives: +1, endorsed: +1); action 1 (the work argues for eugenic breeding: +1, endorsed: +1); action 4 (argue for the practice: +1, endorsed: +1); action 5 (argue against: -1, condemned: +1). Tier 1 sum +4, all positive -> science_valence positive. ID1 (claim group, asserts) and ID2 (claim mind, asserts) endorsed -> heredity_stance hereditarian -> overall_portrayal negative by rule. identity_stance unmarked: no made beings or identity ideas."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "science_valence",
+   "chosen": "positive",
+   "alternative": "not_applicable",
+   "why": "the 'science' of this work is eugenic infanticide; the rule calls endorsing it a positive view of genetics, which is right for the derivation but shows that science_valence alone would misread propaganda"
+  },
+  {
+   "where": "DR ethics",
+   "chosen": "scrupulous (as the work presents him)",
+   "alternative": "indifferent",
+   "why": "the scale asks for the work's presentation; the work shows no struggle and claims care for the child"
+  },
+  {
+   "where": "BA fate_earned",
+   "chosen": "yes (linked to its nature)",
+   "alternative": "no",
+   "why": "fate_earned counts 'nature' as the participant's own; a newborn's malformation then 'earns' its death; the definition was not built for this"
+  },
+  {
+   "where": "evidence",
+   "chosen": "film plot only",
+   "alternative": "real-life case",
+   "why": "Haiselden's real statements ('the greatest victory of my career') are about the real case, not the film; used only through the dossier's framing line on the film"
+  }
+ ]
+}

@@ -55,11 +55,13 @@ slot.
       "warmth": "not_stated",
       "fixation": "not_stated",
       "mental_state": "not_stated",
+      "trait_basis": {},
       "changes": [
         {"trait": "mental_state", "value": "unstable", "after": 5, "because_of": [3, "development"]}
       ],
       "evidence": ["dossier sentence for any trait not obvious from the action quotes"]
     },
+
     {
       "id": "ID",
       "name": "life cannot be contained",
@@ -176,6 +178,9 @@ Notes:
 - The five portrayal traits, `life_outside_work`, `attitude_to_own_work` and `method` apply only as the documents say (otherwise
   `not_applicable`). Abstract participants carry only `id`, `name`, `abstract` (`knowledge` ·
   `idea` · `practice`), and for ideas `claim`, `polarity`, `borne_out`, `decided_by`, `built_to_test`.
+- A filled portrayal trait (`manner` to `mental_state`) records its basis in `trait_basis`, e.g.
+  `{"manner": "label", "mental_state": "plot"}`; a label is quoted in `evidence` with its source tag
+  ("a brilliant but eccentric scientist [wikipedia_en]"). `trait_basis` is `{}` when none is filled.
 - An outcome that happens later than its act adds `"after": <order>`.
 - `beneficiary` and `defies` are coded on every action with an intentional agent, genetic or not
   (`2_facts.md` §2.4, §2.10). The second action above is not genetic and still has both.

@@ -6,6 +6,18 @@ the codebook after the pilot) and `../pilot/results.md` (what the pilot found). 
 curator decides methodology (ask before changing the codebook, the rulings or the rubric); never
 read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs/web_jblanca`.
 
+## Status (2026-12-11, evening): stage 1 run and reviewed; documents revised
+
+- **Stage 1 ran** on the 22 validation works (A1–A3, B1–B3, T1, T2, J1). Results:
+  `stage1/results.md` (pilot figures beside each), tables `stage1/comparison_tables.md` (made by
+  `compare.py`, which now takes folders as arguments), the frozen rules' output `stage1/computed/`.
+- **The curator revised the documents after it** (listed in `stage1/results.md` §12 and in
+  `pilot/rulings.md`, "After stage 1"): `2_facts.md` draft 10, `3_judgements.md` draft 7 (portrayal
+  rules; the makers' perspective), `6_tensions.md` draft 10 and the tension sheet and format.
+- **Consequence:** the stage 1 codings follow the old rules, and the validation works have now been
+  used to revise the documents (they are no longer out of sample). How to proceed before stage 2 is
+  open (see the session's proposal to the curator).
+
 ## What the curator decided (2026-12-11)
 
 - **Expand the coding to about 120 works, in two stages**, so that the analysis steps after the

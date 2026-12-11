@@ -1,4 +1,4 @@
-# Coding genetics stories, 6: elemental tensions (draft 9, 2026-12-11; revised after the pilot)
+# Coding genetics stories, 6: elemental tensions (draft 10, 2026-12-11; revised after stage 1)
 
 ## What an elemental tension is (curator, 2026-12-10)
 
@@ -38,7 +38,7 @@ Rules:
 
 | Mode | What the story shows | Example |
 |---|---|---|
-| **dilemma** | one character torn between the two poles | Lamar, between his duty to the rules and his sympathy for Vincent |
+| **dilemma** | one character holds both poles, torn or undecided between them | Lamar, between his duty to the rules and his sympathy for Vincent |
 | **opposition** | each pole carried by a different character, and the story gives both their due | Hammond's dream against Malcolm's warning |
 | **implicit** | one pole carried by a character; the other is the viewer's, who recognises the problem at once. The story has already chosen a pole (curator: a greedy villain stages self-interest against duty to others, and the story chose duty) | the corporate villain who sacrifices the public for profit |
 
@@ -52,6 +52,23 @@ or harmed in a character or a group the story names and shows. The viewer can st
 pole of an implicit tension, but not for the harm: a villain stages 2.1 only if someone the story
 shows is harmed. A critic's reading of the work, or a fact about its production (a scene changed to
 keep sympathy), never carries a pole.
+
+**After stage 1** (curator, 2026-12-11; `study/stage1/results.md`, the adjudicator's feedback):
+- **Argued for** means that a character argues or acts for the pole in a scene; a single warning
+  with no follow-up, a line about a fate or a side effect does not carry a pole.
+- **One conflict, one number:** a second number for the same conflict only with its own bearer or
+  its own scene; otherwise the more specific number. Tie-breakers: 7.2 over 7.1 when the objection
+  is to wait for trials or approval; 2.4 over 5.5 and 5.6 unless the role or the personhood itself
+  is argued.
+- **Central:** the main plot or the resolution turns on it; several can be; a conflict that arises
+  only in the last scene is secondary.
+- **Mode:** a character who holds both poles, torn or undecided, makes a dilemma. A character who
+  changes sides is not a dilemma: the change shows the work's answer (the former position shown as
+  wrong), and the mode is set by who carries the poles. Class 4 is an opposition unless someone
+  hesitates over whether to struggle. (The computed rules, frozen, still read a change of motive as
+  a dilemma.)
+- **Answer:** for classes 1, 2, 3 and 7, the side the work endorses, not who wins or what happens;
+  `tragic` only when the bearers of both poles are ruined.
 
 The mode is not coded: it is computed, because the three say different things (a dilemma makes the
 viewer feel the pull, an opposition argues it, an implicit tension takes the answer for granted).
@@ -83,7 +100,8 @@ Some classes have their own answers (pilot, 2026-12-11: every class now has one)
   and freedom is mourned: the answer is destiny). `pole` (the account borne out) · `compromise`
   (both, in part) · `open`;
 - **class 6:** by the treatment of the other that the work endorses (§6);
-- **classes 1, 2, 3 and 7:** by the table above.
+- **classes 1, 2, 3 and 7:** by the table above: the side the work endorses, not the outcome
+  (stage 1, 2026-12-11); a character who changes sides shows it.
 
 ## The seven classes
 
@@ -168,7 +186,8 @@ as a general rule.
 - **Poles:** removing disease, disability and imperfection (care) · accepting the given, and valuing
   the lives that would not be chosen (Sandel's "giftedness", openness to the unbidden).
 - **Examples:** *The Black Stork*, *Where Are My Children?*, *GATTACA* (embryo selection), works on
-  screening and selection.
+  screening and selection. Letting a disabled newborn die, to spare it or others a life of
+  suffering, is a case (*The Black Stork*; stage 1: one analyst recorded it as new).
 - **In the coding:** `prevent` and `create{selection}` with purpose `heal`, `enhance` or
   `shape_heredity`; `rule` by heredity; ideas of claim `health` or `body`; the lives of carriers
   (`genetic_status: disease_variant`) and the judgement on them.
@@ -197,6 +216,9 @@ pole, in others the other, and in most a compromise.
 - **Poles:** one's own life, desires and interests, and those of one's own (my child before others)
   · the welfare of others. Foundations: liberty against care; Schwartz: self-enhancement against
   self-transcendence.
+- **Not 2.3** (stage 1, 2026-12-11): when the claim against one's own life comes from one's own
+  child, spouse or parent (a career against the family: *Like Father, Like Son*, *Still Alice*), it
+  is 2.3; 2.1 is one's own interests against people outside the relation.
 - **Examples:** *Jurassic Park* (profit, implicit); *Contagion* (public service); *Lorenzo's Oil*,
   *Godsend* (my child before the rules or the others); *Deep Blue Sea* (Susan's atonement).
 - **In the coding:** own life: self motives (`wealth`, `power`, `ambition` (credit and recognition
@@ -255,7 +277,10 @@ pole, in others the other, and in most a compromise.
 - **Cases** (curator, 2026-12-11): **forbidden kinship**, the taboo a kin relation imposes against
   love (*Code 46*: a lover who is a clone of his mother; *Womb*: the mother who raises her lover's
   clone); **loyalty to a partner** against an urgent duty to others (*Extraordinary Measures*: the
-  father who sidelines the scientist who started it all, to save his children sooner).
+  father who sidelines the scientist who started it all, to save his children sooner); **a woman's
+  choice over her pregnancy** against the father's claim on the child (*The Fly*; stage 1). In
+  forbidden kinship the taboo is the relation's obligation (first pole) and love the freedom
+  (second).
 - **The relations:** parent and child, siblings; social class; the community (a small western town
   will do: the individual facing the group, unlike class 3); loyalty, and whether to keep secrets.
 - **The individual against the community** has its own case, 2.3.1, which includes bodily autonomy
@@ -284,7 +309,13 @@ pole, in others the other, and in most a compromise.
     must choose between helping him, at a risk to the group, and leaving him, to save the group;
     and **non-interference against rescue** (curator, 2026-12-11): a rule that protects a group (a
     culture's integrity, the Prime Directive) against saving the lives of its members ("The
-    Masterpiece Society"). When the agent weighs its own interest against the rescue, it is 2.1.
+    Masterpiece Society"); and **protecting one at the cost of exposing others** (stage 1,
+    2026-12-11), whoever the one is, a member, an outsider or an animal (*28 Days Later*: activists
+    free infected laboratory chimpanzees out of compassion, and the people pay). When the agent
+    weighs its own interest against the rescue, it is 2.1.
+- **Against 2.1.1** (stage 1, 2026-12-11): when the one sacrificed belongs to the group that
+  benefits, it is 2.3.1; when outsiders are made or kept to serve the group (bred, harvested), it is
+  2.1.1.
 - **Examples:** self-sacrifice: *I Am Legend* (Neville dies so the cure reaches the survivors),
   *Contagion* (Hextall tests the vaccine on herself); sacrificing another: *Never Let Me Go* (the
   clones' organs for a whole society), *The Girl with All the Gifts* (a child's body for a cure),
@@ -314,6 +345,9 @@ pole, in others the other, and in most a compromise.
 - **Takes precedence** over 2.2 (a creature's revolt is 2.4) and over 2.1.1 (a maker using its
   creature is 2.4; it is 2.1.1 as well only when the creature is used for gain outside the
   relation, sold or harvested for others).
+- **The maker** (curator, 2026-12-11): whoever chose to bring the being into existence for a purpose:
+  a scientist, a company or institution that breeds its products, a society that breeds clones,
+  parents who conceive a child to be a donor (*My Sister's Keeper*).
 - **Like father and son, with one difference (curator):** the maker chose and worked to create, in a
   clearly volitional way, so the obligation is self-incurred. A named case of 2.2 and 2.3, kept
   apart because it is the central relation of this corpus.
@@ -338,11 +372,13 @@ pole, in others the other, and in most a compromise.
 - **In the coding:** `conceal` with purpose `protect` against `reveal` with purpose `inform`;
   `discover` and declined tests; `known_at_start`, `revealed_late`, `knows_origin`; the `mind` and
   `bonds` outcomes of a `reveal` (the harm of knowing).
-- **Choosing not to know oneself** (declining a test about oneself) is not this tension (curator): it
-  stages the tension of its reason. If the knowledge must not define the person, it is identity (5.1,
-  destiny against freedom); if the knowledge is dangerous, it is 1.1, the pole of declining a
-  dangerous power. The reason is read from the purpose and the `argue` around the declined
-  `discover`.
+- **The right not to know** (curator, 2026-12-11, after stage 1; replaces the earlier ruling that
+  declining to know oneself stages only the tension of its reason): declining to know something
+  about oneself (a test for one's own genetic risk) against knowing is a case of 2.5, with or without
+  a stated reason. The act shows the answer: the work sides with not knowing unless it shows the
+  refusal as wrong (*Still Alice*: the youngest daughter declines the test). When the reason is
+  identity (the knowledge must not define the person) or danger, it also stages 5.1 or 1.1, read
+  from the purpose and the `argue` around the declined `discover`.
 
 ### 2.6 Merit against endowment
 - **Poles:** what one earns by effort · what one is given at birth (genes, class, lineage).
@@ -555,10 +591,13 @@ The first tensions about science itself: two goods of inquiry that pull apart, w
 (lay or expert). Found by both tension analysts in the pilot (*Life Story*), and gathered with
 2.2.1, which moves here.
 
-### 7.1 Rigour against intuition
-- **Poles:** patient, methodical work: no claim before the evidence · the intuitive leap: believing
-  before the evidence, reasoning from a hunch, a model or a function.
-- **Examples:** *Life Story* (Franklin against Watson and Crick).
+### 7.1 Rigour against intuition (and faith)
+- **Poles:** patient, methodical work, proof and evidence: no claim before the evidence · the
+  intuitive leap, belief before or beyond the evidence: a hunch, a model, a function, or faith
+  (curator, 2026-12-11: faith against proof is a case, not a new tension).
+- **Examples:** *Life Story* (Franklin against Watson and Crick); *Star Trek: TNG*, "Rightful Heir"
+  (a cloned messiah proved a copy by a DNA test, and a "leap of faith" that he can still carry what
+  the original stood for).
 - **In the coding:** scientists' `method` (`rigorous` · `intuitive`, `2_facts.md` §1.1), two of them
   on one `discover` race (`rival_of`); `argue` about how to proceed; the `success` of each; the
   judgements on them.

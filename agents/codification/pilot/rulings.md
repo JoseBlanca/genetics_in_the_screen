@@ -59,8 +59,9 @@ problem (show the case); otherwise work within them.
 ## Value judgements
 - One scale: endorsed, condemned, contested, unmarked. `fate_earned`: yes, no, unmarked.
 - Portrayal is derived through a direction toward genetics, in two values: `science_valence` and
-  `heredity_stance`; a hereditarian stance makes `overall_portrayal` negative. Acts that resist or
-  evade genetic intervention or a genetic regime have direction −1.
+  `heredity_stance`; `overall_portrayal` follows `science_valence` (since stage 1: a hereditarian
+  stance no longer makes it negative). Acts that resist or evade genetic intervention or a genetic
+  regime have direction −1.
 
 - Context (§5 of `2_facts.md`) was accepted by the curator on 2026-12-09.
 - `central_conflict` (2026-12-10): one sentence per work, written on first reading the dossier,
@@ -100,6 +101,48 @@ problem (show the case); otherwise work within them.
   detachment against care); answers for every class.
 - **Method:** the tension analysts' direct reading, two analysts and an adjudicator, is the
   measurement; the computed rules are a check (`4_analysis.md` §3).
+
+## After stage 1 of the study (curator, 2026-12-11; `study/stage1/results.md`)
+- **The makers' perspective** (`3_judgements.md` §1, rule 5): a work is judged as its creators
+  present it, never by today's view or the analyst's; a work presenting eugenics as wise has
+  `science_valence` positive.
+- **Portrayal** (`3_judgements.md` §4, draft 7):
+  - acts on a product by who does them: by its maker, institution or sponsor +1 (the Frankenstein
+    pattern: a condemned cruelty of the maker counts against genetics); by others to end a threat
+    −1; by others from fear, prejudice or cruelty 0 (to `identity_stance`);
+  - `argue`: stance × what the idea proposes (doing or using genetic intervention, whatever its aim,
+    +1; stopping or limiting it −1; identity and hereditarian ideas 0);
+  - a test used only to identify a person or kin: direction 0;
+  - `mixed` only when the smaller side carries at least a third of the weight in the deciding tier;
+    otherwise the sign of the sum;
+  - `overall_portrayal` follows `science_valence`; `heredity_stance` (nature or nurture) is
+    reported apart and is neither positive nor negative.
+- **Facts** (`2_facts.md` draft 10):
+  - a decision not to treat or help is the help declined (`care`, success `stopped`), not a killing
+    and not `by_omission`; `by_omission` is `no` on every other action (no `not_applicable`);
+  - a `prevent` is genetic only by a genetic technique, on a genetic product, or `by_heredity`;
+    an abortion for other reasons is not genetic;
+  - `technique`: `not_applicable` on non-genetic actions, `not_stated` only on genetic ones;
+  - `instigator`: the person who ordered or paid for this act (the organisation only when no
+    person is named); a funder instigates the founding act; a client is a beneficiary; no
+    `not_stated`;
+  - `regime`: definitions and a test (secret or illegal → `clandestine`; confined to one project
+    → `exceptional`; else `normalised`; `natural_only` with no human intervention);
+  - `practice_at_end`: value definitions; list only the central practice and released products.
+- **Portrayal traits** (`manner` to `mental_state`): may be coded from a dossier label on how the
+  work presents the character, with `trait_basis` `label` (or `plot`) and the label quoted.
+
+- **Tensions** (`6_tensions.md` draft 10, `tension_sheet.md`, `tension_format.md`): "argued for"
+  means argued or acted for in a scene; one conflict gets a second number only with its own bearer
+  or scene (tie-breakers 7.2 over 7.1, 2.4 over 5.5 and 5.6); central = the plot or the resolution
+  turns on it; a character who changes sides shows the answer, not a dilemma; class 4 is an
+  opposition unless someone hesitates; the answer is the side the work endorses, `tragic` only when
+  both bearers are ruined; 2.1 against 2.3 (family claims are 2.3) and 2.1.1 against 2.3.1
+  (members 2.3.1, outsiders made or kept 2.1.1); new cases: the pregnancy (2.3), the newborn let
+  die (1.4), protecting one at the cost of exposing others, animals included (2.3.1), the right not
+  to know (2.5, the act shows the answer), faith against proof (7.1); the maker of 2.4 is whoever
+  chose to bring the being into existence for a purpose; in forbidden kinship the taboo is the first
+  pole.
 
 ## Still open (you may propose)
 - Anything the pilot shows to be unclear, missing or useless.

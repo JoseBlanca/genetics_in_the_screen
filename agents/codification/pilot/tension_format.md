@@ -58,14 +58,18 @@ from the fact coding, so that their analysis is independent of the computed one.
 
 Rules:
 - `tension`: a number from the sheet (the most specific that fits: `2.3.1` rather than `2.3`), or
-  `new`. A work can stage several tensions, and one scene can stage two. List every tension that
-  is present by the sheet's rule (one pole carried, the other pole's good visibly at stake).
+  `new`. A work can stage several tensions, and one scene can stage two, but one conflict gets
+  a second number only with its own bearer or scene (the sheet's "One conflict, one number"). List
+  every tension that is present by the sheet's rule (one pole carried, the other pole's good
+  visibly at stake).
 - `poles`: always two, `first` and `second` in the order the sheet gives them; `as_staged` says
   how this story stages the pole; `bearers` are the characters (or groups) who carry it, by the
   names the dossier uses, or `["the viewer"]` for the unstaged pole of an implicit tension (the
   harm must still fall on someone the story shows: list them in `at_stake`).
-- `centrality`: `central` (the story turns on it) · `secondary`.
-- `mode`: `dilemma` · `opposition` · `implicit`.
+- `centrality`: `central` (the main plot or the resolution turns on it; several can be) ·
+  `secondary` (also a conflict that arises only in the last scene).
+- `mode`: `dilemma` · `opposition` · `implicit`. A character who changes sides is not a dilemma
+  (the change shows the answer); class 4 is `opposition` unless someone hesitates to struggle.
 - `answer`: `pole` · `compromise` · `open` · `tragic` (classes 1, 2, 3, 7); for class 4 (4.1 and
   4.2) `overcome` · `survived_at_cost` · `lost`; for class 5 `pole` (the account the story world
   bears out) · `compromise` (both, in part) · `open`; for 6 `brother` · `included` · `tolerated` ·

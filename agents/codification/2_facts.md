@@ -1,4 +1,4 @@
-# Coding genetics stories, 2: facts (draft 9, 2026-12-11; pilot fixes)
+# Coding genetics stories, 2: facts (draft 10, 2026-12-11; stage 1 fixes)
 
 Fact coding. What happens in the work, with no judgement of it. Read `1_foundations.md` first
 (principles, evidence rules, glossary). A work is coded in five parts:
@@ -74,9 +74,15 @@ outcome of the action that ends its story (§3, S9).
 
 The five portrayal traits (`manner` to `mental_state`; curator, 2026-11-27) describe how a character
 is shown, not whether the work approves of it: a cold scientist can be the hero, an eccentric one the
-villain. They are coded only when the plot as told in the dossier states or clearly shows them, and
-they can change (Brundle goes from `sound` to `unstable`). `not_stated` is expected often; the pilot
-measures how often they can be filled. Stereotypes such as the mad scientist or the stupid virtuoso
+villain. They are coded when the plot as told in the dossier states or clearly shows them, **or**
+when the dossier characterises how the work presents the character ("Seth Brundle, a brilliant but
+eccentric scientist"; "described as brilliant, but mentally unstable"; "she is cold and
+transactional"), and they can change (Brundle goes from `sound` to `unstable`). Each filled trait
+records its basis in `trait_basis`: `plot` (an event or a line shows it) or `label` (a
+characterisation in the dossier, with its source tag quoted in `evidence`). A label is the only
+reading allowed in the fact coding, and only for these five slots (curator, 2026-12-11, after stage 1:
+the dossiers describe characters mostly by labels, and the traits were almost always empty).
+`not_stated` when the dossier gives neither. Stereotypes such as the mad scientist or the stupid virtuoso
 are not coded: whether they appear is a result of the analysis. Arrogance and hubris are judgements
 (hubris is computed from `foreseen` harms); courage shows in the actions.
 
@@ -267,7 +273,10 @@ Decision key (the first yes wins):
 **Declining** a test or an intervention that then never happens is the act declined, with the
 decliner as agent and success `stopped`. **Leaving someone in peril** whom the agent could help
 (a member left behind, a rescue refused) is the same: the help declined (`care` or `free`, success
-`stopped`), not `reject` (which breaks a bond) and not `by_omission` (which is negligence). A refusal later reversed is not coded: it is the consent of
+`stopped`), not `reject` (which breaks a bond) and not `by_omission` (which is negligence). This
+holds for a doctor who decides not to treat or operate (*The Black Stork*): the treatment declined
+(`care`, success `stopped`), with the patient's death as its outcome; it is not a killing, which is
+always an act that kills (step 3), and not `by_omission` (stage 1, 2026-12-11). A refusal later reversed is not coded: it is the consent of
 the act that does happen (`agreed` if persuaded, `coerced` if threatened). **Overuse** (a clinic
 using one donor for 533 children) is the `create` itself, with the donor as `source` (his consent
 coded on the extent of the use: `deceived` or `unaware` if he did not know) and the children as its
@@ -289,9 +298,12 @@ the pathogen only sickens or kills.
 
 ### 2.4 genetic, by_heredity, by_omission, defies, expression
 
-An action is **genetic** (computed) if its act is `create`, `transmit`, `prevent` or `modify`; or
-`discover`, `reveal` or `conceal` of a genetic fact (its `trait` is not `none`); or any act with
-`by_heredity: yes`.
+An action is **genetic** (computed) if its act is `create`, `transmit` or `modify`; or a `prevent`
+done by a genetic technique (selection, sterilising carriers), on a genetic product (stopping a
+made being's reproduction), or with `by_heredity: yes`; or `discover`, `reveal` or `conceal` of a
+genetic fact (its `trait` is not `none`); or any act with `by_heredity: yes`. An abortion or a
+contraception for other reasons (social, personal) is a `prevent` that is not genetic (stage 1,
+2026-12-11: *Where Are My Children?* keeps its eugenic acts on the thread, not every abortion).
 
 `by_heredity` (`yes` · `no`), codable on any act: the act is done **because of** what the patient
 inherits (its genotype, origin, lineage or genetic status), or **to test, reproduce or counter**
@@ -306,9 +318,11 @@ enter the genetic thread.
 `by_omission` (`yes` · `no`), coded on every action with an intentional agent: the agent is
 responsible for the outcomes by **failing to do** something it should have done (the company that
 skimps on containment, the guard who leaves the door open, the scientist who skips a safety check,
-the doctor who withholds treatment). The act is named by its effect, and foresight still applies
+the doctor who forgets to order a test). The act is named by its effect, and foresight still applies
 (`foreseen` when the agent had been warned). Use it only when the dossier makes the failure the
-cause of the outcome; when no one is to blame, the agent is `none`.
+cause of the outcome; when no one is to blame, the agent is `none`. A deliberate decision not to help
+is not an omission: it is the help declined (§2.3). Code `no` on every other action, also when the
+agent is not intentional; `by_omission` has no `not_applicable` (stage 1, 2026-12-11).
 
 `defies` (several allowed), on every action with an intentional agent (curator, 2026-12-10; first
 on genetic actions only): what the act was done against, as stated anywhere
@@ -332,6 +346,9 @@ the factual core of determinism across works.
 
 `stance` (`argue` and `reveal` whose topic is an idea): `for` · `against` the idea. Two characters
 who argue opposite sides are two actions (Mortimer and Randolph Duke).
+
+On an action that is not genetic (§2.4), `technique` is `not_applicable`; on a genetic action whose
+method the dossier does not give, `not_stated` (stage 1, 2026-12-11).
 
 ```
 technique (genetic actions; several allowed)
@@ -497,7 +514,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 
 | Slot | Values |
 |---|---|
-| `instigator` | participant id, `none` or `not_stated`: who ordered or funded **this** act without doing it. An employer or organisation is the instigator only of the acts it ordered or funded (the programme it runs), not of an employee's own initiatives (a scientist who on her own exposes the programme has instigator `none`). `none` when no one else ordered it |
+| `instigator` | participant id or `none`: who the dossier says ordered or paid for **this** act without doing it. Prefer the person who gives the order over their organisation; the organisation only when no person is named. A funder of a programme is the instigator of the act that founds it (the `create` it pays for) and of any act the dossier says it ordered, not of every later act of the programme, nor of an employee's own initiatives (a scientist who on her own exposes the programme has instigator `none`). A client who buys a product or service is its `beneficiary`, not its instigator, unless the dossier says the client ordered this act. `none` when the dossier names no one (there is no `not_stated`; stage 1, 2026-12-11) |
 | `beneficiary` | participant id(s), `none` or `not_stated`: whom the act is meant to benefit. Coded on every action with an intentional agent. The agent can be its own beneficiary (Rhoda kills for the medal). A beneficiary the story names but that is not yet a participant ("the public", "future patients", "the other children") is created as a population participant |
 | `revealed_late` | `yes` only when the dossier says the fact is revealed late or is a twist; else `no` |
 
@@ -512,7 +529,7 @@ against the purpose, never the outcomes: Hammond's dinosaurs are `achieved`.
 | S3 | **One tuple per action.** A new action starts when the agent, the act or the purpose changes. The same act on several patients at once is one action. Repeated identical acts are one action whose patient is the group or population. Two agents on opposite sides are two actions. |
 | S4 | **Preparation merges** into the act it prepares. |
 | S5 | **Consequences are outcomes** of the act that caused them, unless a participant acts anew or a non-volitional process reaches new patients. |
-| S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the organisation (or the person who orders) is the `instigator`. A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
+| S6 | **Groups.** One participant when the story treats it as one will. Every named scientist or clinician who performs a genetic act is a participant of their own, a `member_of` their organisation; the person who orders (or the organisation, when no person is named) is the `instigator` (§2.10). A named assistant or subordinate who takes part in a genetic act is a co-agent, and `works_under` the person or organisation they answer to (§4); they are not dropped. A member or leader who acts for its group (leads its escape, frees it, changes it) is coded with the group as co-agent; individual products are `member_of` their population (Caesar and the apes; the fugitive replicants and the replicants). |
 | S7 | **Speech** is an action when it moves a fact about the genetic thread (`reveal`, `conceal`) or urges a course of action or voices an idea about it (`argue`). Narration and title cards that state a view are `argue` with agent `the_work`. |
 | S8 | **Length** (a target, not a cap; curator, 2026-12-11). Aim at about 15 actions per film, 10 per episode, 15 for a serial, so that minor steps are merged (S4, S5) rather than listed. Never drop, to meet the target: ends of stories (S9), the acts that test an idea the work is built to test, the maker's acts against its product and the product's against its maker (§2.3), and the `discover` or `reveal` of a central being's origin. When the target is exceeded, say so in `doubts`. |
 | S9 | **Ends of stories.** For each participant central to the genetic thread, code the action that ends its story (death, transformation, confinement, escape, a reward) if the dossier states it. This is how fates are recorded. |
@@ -554,14 +571,14 @@ context but is **joined from the data, not coded**.
 | `prominence` | `plot_theme` · `subplot` · `mention`: how central genetics is, re-checked from the dossier against the site's scope |
 | `based_on_real_events` | `fiction` · `dramatised_real` (a real story dramatised: *Lorenzo's Oil*, *Decoding Annie Parker*) · `real_setting` (fiction in a real historical frame: the eugenics era, Nazi science) |
 | `time` | `past` · `contemporary` · `near_future` · `far_future` · `other_world` (relative to the production year) |
-| `regime` | the status of genetic intervention in the story world: `natural_only` · `clandestine` · `exceptional` · `normalised` |
+| `regime` | the status in the story world of the genetic intervention the story turns on (genetic tests included): `natural_only` (no human genetic intervention exists; only nature: inheritance, natural disease, natural mutation) · `clandestine` (it is done in secret or against the law, the employer or the rules: hidden from the public or the authorities) · `exceptional` (it is done openly and legally, but only in one laboratory, programme, company or project, not in ordinary life) · `normalised` (ordinary people can get it or meet it through ordinary institutions: clinics, markets, schools, the state). Test in that order: secret or illegal → `clandestine`; else confined to one project → `exceptional`; else → `normalised` (stage 1, 2026-12-11) |
 | `access` | who can get the technology: `universal` · `unequal` (some can buy it or are chosen: *GATTACA*) · `imposed` · `not_applicable` |
 | (several societies) | when the story contrasts societies (*Brave New World*: the World State and the reservation; *Code 46*: the city and the *afuera*), `regime` and `access` take one value per society, each tagged with the participant that stands for it |
 | `realism` | the central genetic act judged by today's science: `real` · `extrapolated` · `impossible` · `supernatural`. A fact for the analysis (how science is shown per decade); it never enters the value judgements: what matters in *Jurassic Park* is what the dinosaurs do, not whether ancient DNA can be cloned (curator) |
 | `register` (several) | `dramatic` · `comic` · `satirical` · `didactic` |
 | `audience` | `children` · `family` · `adult` |
 | `social_axis` (several) | which social distinction the story ties to heredity: `race_ethnicity` · `class` · `sex_gender` · `disability_health` · `minority_allegory` (made or mutant beings shown as a social group set apart, however they are treated) · `none` |
-| `practice_at_end` | the genetic practice when the story ends, or the released product or pathogen: `abolished` (gone, destroyed, eradicated) · `contained` · `continues_covert` · `continues_open` (spreads or survives openly) · `not_addressed`. Always a list of `{"of": <participant id>, "value": ...}`, one entry for each genetic practice, product or pathogen whose fate the story shows (usually one or two), even when there is only one |
+| `practice_at_end` | the genetic practice when the story ends, or the released product or pathogen: `abolished` (the story shows it gone for good: destroyed, eradicated, banned and stopped) · `contained` (it still exists but under control: locked up, limited, under watch) · `continues_covert` (it goes on in secret) · `continues_open` (it goes on, spreads or survives openly) · `not_addressed`. List only the practice the central genetic act belongs to, and any product or pathogen released or escaped; not every practice mentioned (stage 1, 2026-12-11). Always a list of `{"of": <participant id>, "value": ...}`, one entry for each genetic practice, product or pathogen whose fate the story shows (usually one or two), even when there is only one |
 
 ## 6. Coding notes
 

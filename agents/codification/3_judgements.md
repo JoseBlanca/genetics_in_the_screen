@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 6, 2026-12-11; pilot fixes)
+# Coding genetics stories, 3: judgements (draft 7, 2026-12-11; stage 1 fixes)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -24,6 +24,11 @@ Rules:
 3. **Only when it can be clearly inferred** (curator); otherwise `unmarked`.
 4. **Evidence.** Every value cites what it rests on: action numbers and their slots, a relation,
    or a dossier sentence (never a critic's).
+5. **The makers' perspective, not ours** (curator, 2026-12-11). The analysis records what the
+   work's creators present as good or bad, for the audience of their time. It never corrects a work's
+   view with today's, or with the analyst's own. A work that presents eugenics as wise endorses its
+   eugenic acts and its eugenicists, and its `science_valence` is positive, however repellent
+   eugenics is to us (*The Black Stork* endorses the doctor who lets the child die).
 
 ## 2. The cues
 
@@ -125,25 +130,42 @@ must decide whether to keep a farm that is ruining them or leave the land their 
 worked"; "Two friends compete for the same job, and their friendship does not survive it";
 "A village must survive a winter flood".
 
-## 4. Portrayal (to be tested on the pilot)
+## 4. Portrayal (revised after the pilot and after stage 1)
 
 The work's overall perspective on genetics, as `overall_portrayal` on the site's statistics page
-(`positive` · `negative` · `mixed` · `neutral`), with the rubric's definition: the impression about
-genetic science, its practitioners and hereditarian ideas.
+(`positive` · `negative` · `mixed` · `neutral`): the impression about genetic science and its
+practitioners, as the work's makers present them (§1, rule 5).
 
-It is **derived** from the judgements with a rule fixed before the pilot and revised after it
-(curator, 2026-12-11). A judgement says whether
+It is **derived** from the judgements with a rule fixed before the pilot and revised after it and
+after stage 1 of the study (curator, 2026-12-11; `study/stage1/results.md`). A judgement says whether
 the work favours an element, not whether that favours genetics, so each judged element first gets
 a **direction toward genetics** (computed):
 - `+1`: actions that **advance** genetic intervention, selection or a genetic regime (creating,
   modifying, testing, selecting, classifying by heredity), their makers, sponsors and practices, and
   knowledge gained by them;
 - `−1`: actions that **stop, resist or evade** them: `halt`, `prevent` of a product, a `damage` to a
-  product to end the threat, `argue` with stance against, a `rule` that bans a genetic technology
+  product by others than its maker to end the threat it poses (the heroes destroying the monster), a
+  `rule` that bans a genetic technology
   (not a rule that imposes a genetic order), and genetic acts done to defeat a genetic
   classification or regime (passing as valid, declining a test, hiding a result, reversing an
   alteration, exposing a secret programme). *GATTACA*: Vincent's endorsed deceptions count against
   the genetic order, not for it;
+- **acts on a product, by who does them** (stage 1, 2026-12-11): a `damage`, `confine`, `reject` or
+  `use` of a product by its **maker**, or by the maker's institution or sponsor, is an act of the
+  practice: `+1` (so a maker's cruelty to its creature that the work condemns counts against
+  genetics: the Frankenstein pattern, part of the blame goes to the creator; Elsa mutilating Dren in
+  *Splice*). By **others to end the threat** it poses: `−1`, as above. By **others out of fear,
+  prejudice or cruelty** (the villagers, a cruel keeper, a hostile society): `0`; that share of the
+  blame goes to `identity_stance`;
+- **`argue`, by what the idea proposes** (stage 1, 2026-12-11): the direction is the stance (`for`
+  +1, `against` −1) times the idea's direction. An idea that proposes doing or using genetic
+  intervention, selection or a genetic regime, whatever its aim (to cure, to improve, to enslave a
+  society), has direction `+1`; an idea that holds it should be stopped or limited, or that it
+  cannot work (meddling dooms us, life cannot be contained) has `−1`. Whether the aim is good or
+  evil enters through the judgement, not the direction: the work condemning a plan to enslave a
+  society by genetic means, or endorsing the hero who argues against it, counts against genetics
+  either way. Ideas of `claim` identity, and the hereditarian ideas of `heredity_stance` (`claim`
+  mind or group), have direction `0` for `science_valence`: they have their own values below;
 - `0`: products and victims as such (sympathy for a clone is not a view of cloning; it is reported
   apart, in `identity_stance` below); and, explicitly (pilot, 2026-12-11):
   - genetic change with no human agent, natural or alien (a natural virus, a mutation, an alien
@@ -151,19 +173,26 @@ a **direction toward genetics** (computed):
   - therapy that does not alter or select genes, given for a genetic disease (a drug, an enzyme:
     *Extraordinary Measures*);
   - acts of kinship done because of a genetic tie (claiming or refusing one's genetic children:
-    *Starbuck*).
+    *Starbuck*);
+  - a test used only to identify a person or their kin (forensic DNA identification, a paternity
+    test that settles who is who: *The X-Files*, "Home"), as the site's scope rulings treat
+    forensics alone as no view of genetics (stage 1, 2026-12-11).
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `contested` and `unmarked` 0).
 Then by tiers: **every action with a non-zero direction** first (genetic or not: `halt`, a `damage`
 to a product and an evasion count here, as the list above says), then abstract participants
-(practices, knowledge, ideas), then makers and sponsors. The highest tier with a non-zero contribution decides: a positive sum → positive, a negative sum
-→ negative; contributions of both signs in that tier (whatever their sum) → mixed; nothing → neutral.
+(practices, knowledge, ideas), then makers and sponsors. The highest tier with a non-zero contribution decides. In that tier, the result is `mixed` only
+when the smaller side carries at least a third of the absolute weight (with one +1 and four −1 the
+smaller side is a fifth: negative; with two +1 and three −1 it is two fifths: mixed); otherwise the
+sign of the sum decides (positive or negative). Nothing in any tier → neutral (stage 1, 2026-12-11:
+replaces "both signs → mixed, whatever the sum", which let one minor act decide).
 
 **Two derived values** (curator, 2026-12-09), because the rubric's portrayal mixes two things:
 1. **`science_valence`**: the work's view of genetics as science and technology, from the judgements
    on genetic actions, their makers and sponsors, practices and knowledge, with the directions and
    tiers above.
-2. **`heredity_stance`**: the work's view of hereditarian ideas, from the judgements on idea
+2. **`heredity_stance`**: the work's position on heredity against upbringing (nature or nurture),
+   reported apart, from the judgements on idea
    participants (§1.2 of `2_facts.md`): `hereditarian` (it endorses ideas that assert heredity decides
    a person's mind or a group's worth, `claim` mind or group, `polarity` asserts) · `anti_determinist`
    (it endorses ideas that deny it, or condemns ideas that assert it) · `unmarked`. Ideas about
@@ -172,7 +201,7 @@ to a product and an evasion count here, as the list above says), then abstract p
    Seed*) is. Only claims about **natural human heredity** enter it (pilot, 2026-12-11): "animal
    or alien nature will out" in a made or hybrid being (*The Island of Dr. Moreau*, *Species*) and
    a horror premise in which a dead person's character returns through a copy (*Godsend*) are not
-   hereditarian prejudice about people. When endorsed ideas pull both ways, the value is the one
+   claims about people's heredity. When endorsed ideas pull both ways, the value is the one
    the idea the work is built to test supports; if neither is built to test, `unmarked`.
 
 **Reported apart, not entering the portrayal** (curator, 2026-12-11): **`identity_stance`**, the
@@ -185,16 +214,20 @@ records the sympathy for the product and the theses on copies and personhood, a 
 corpus, without making them a view of genetic science.
 
 Ideas are judged from the work's own point of view, never by whether they are good science (curator:
-a film is not a research paper). `overall_portrayal` is then derived from both with a rule fixed
-before the pilot: a `hereditarian` stance makes it negative, as the rubric counts hereditarian
-prejudice; otherwise it follows `science_valence`. On the pilot the result is compared with the
-existing values.
+a film is not a research paper). **`overall_portrayal` follows `science_valence`.** `heredity_stance`
+is neither positive nor negative: it records whether the work favours nature or nurture, and does
+not enter the portrayal (curator, 2026-12-11, after stage 1; until then a `hereditarian` stance made
+the portrayal negative, which read the works against their makers' view).
 
 On the pilot the derived value matched the site's existing value in 17 of 18 works for one coder
-and 16 of 18 for the other (`pilot/results.md`); the revisions above fix the gaps the coders
-found, and the validation set tests them again. If they agree,
-portrayal stays derived. If not, the disagreements show what the element judgements miss
-(perhaps genre, or a thesis carried by the whole story), and the rule or the context is revised.
+and 16 of 18 for the other (`pilot/results.md`). On the validation set (stage 1) it matched in only
+10 and 11 of 20, and the coders' own readings sided with the site in several works; the revisions
+of stage 1 above (acts on a product by who does them, `argue` by what the idea proposes, forensic
+tests, the threshold for `mixed`, and the portrayal following `science_valence` only) fix the rules
+those works showed to be wrong (curator, 2026-12-11). The site's values are themselves unreviewed,
+so a disagreement can be the site's error. Portrayal stays derived; where it disagrees, the
+disagreement shows what the element judgements miss (perhaps genre, or a thesis carried by the
+whole story), and the rule or the context is revised.
 
 ## 5. Examples
 
@@ -215,8 +248,9 @@ portrayal stays derived. If not, the disagreements show what the element judgeme
 - RH Rhoda: `condemned`; CH Christine: `endorsed`; RB's concealment (action 2): `contested`.
 - fate_earned: RH, killed by lightning after her murders: `yes` (the ending imposed by the
   Production Code).
-- portrayal derived: negative (the hereditarian idea is endorsed; the rubric counts hereditarian
-  prejudice as negative).
+- heredity_stance: `hereditarian` (the idea that evil is inherited is endorsed). `science_valence`:
+  neutral (no genetic action), so the portrayal derived is neutral: the work favours nature, which is
+  not a view of genetic science.
 
 ## 6. Makers' intent (postponed)
 

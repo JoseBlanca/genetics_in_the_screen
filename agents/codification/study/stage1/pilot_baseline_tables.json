@@ -1,0 +1,6488 @@
+{
+ "validation": {
+  "parse_errors": [],
+  "unknown_terms": {},
+  "nulls": [],
+  "missing_files": [],
+  "minimum_set_gaps": [],
+  "counts": {
+   "A1": 20,
+   "B1": 20,
+   "A2": 20,
+   "B2": 20,
+   "T1": 20,
+   "T2": 20
+  },
+  "coverage": {
+   "A": {
+    "works": 20,
+    "missing": [],
+    "extra": []
+   },
+   "B": {
+    "works": 20,
+    "missing": [],
+    "extra": []
+   }
+  },
+  "adjudication": {}
+ },
+ "coders": {
+  "works": [
+   "tt0017621",
+   "tt0076210",
+   "tt0083658",
+   "tt0093815",
+   "tt0110216",
+   "tt0114508",
+   "tt0117108",
+   "tt0130423",
+   "tt0190641",
+   "tt0220107",
+   "tt0335121",
+   "tt0345061",
+   "tt0708806",
+   "tt0751116",
+   "tt1216520",
+   "tt1244659",
+   "tt1598778",
+   "tt1756750",
+   "tt2758950",
+   "tt2798920"
+  ],
+  "units": {
+   "participants_A": 219,
+   "participants_B": 214,
+   "participants_matched": 187,
+   "ideas_A": 51,
+   "ideas_B": 40,
+   "ideas_matched": 28,
+   "actions_A": 236,
+   "actions_B": 224,
+   "actions_aligned": 200,
+   "actions_same_act": 178,
+   "relations_A": 178,
+   "relations_B": 191,
+   "relations_matched": 131,
+   "judged_A": 342,
+   "judged_B": 315,
+   "judged_both": 275
+  },
+  "slots": {
+   "participant.kind": {
+    "n": 187,
+    "alpha": 0.9034928848641656,
+    "agree": 0.9732620320855615,
+    "jaccard": 0.9812834224598931
+   },
+   "participant.hybrid": {
+    "n": 187,
+    "alpha": 0.617099281419563,
+    "agree": 0.9625668449197861,
+    "jaccard": 0.9625668449197861
+   },
+   "participant.collectivity": {
+    "n": 187,
+    "alpha": 0.926553116077582,
+    "agree": 0.9679144385026738,
+    "jaccard": 0.9679144385026738
+   },
+   "participant.origin": {
+    "n": 187,
+    "alpha": 0.9064664765069116,
+    "agree": 0.9572192513368984,
+    "jaccard": 0.9572192513368984
+   },
+   "participant.genetic_status": {
+    "n": 187,
+    "alpha": 0.8729311568488289,
+    "agree": 0.9358288770053476,
+    "jaccard": 0.9411764705882353
+   },
+   "participant.variant_origin": {
+    "n": 187,
+    "alpha": 0.9217799773518434,
+    "agree": 0.9732620320855615,
+    "jaccard": 0.9732620320855615
+   },
+   "participant.knows_origin": {
+    "n": 187,
+    "alpha": 0.8474562407982987,
+    "agree": 0.946524064171123,
+    "jaccard": 0.946524064171123
+   },
+   "participant.mind": {
+    "n": 187,
+    "alpha": 0.8213212559334582,
+    "agree": 0.9411764705882353,
+    "jaccard": 0.9411764705882353
+   },
+   "participant.life_stage": {
+    "n": 187,
+    "alpha": 0.8746218487394958,
+    "agree": 0.946524064171123,
+    "jaccard": 0.946524064171123
+   },
+   "participant.sex": {
+    "n": 187,
+    "alpha": 0.9097744360902256,
+    "agree": 0.9358288770053476,
+    "jaccard": 0.9358288770053476
+   },
+   "participant.gender": {
+    "n": 187,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.expertise": {
+    "n": 187,
+    "alpha": 0.7965718737826256,
+    "agree": 0.8502673796791443,
+    "jaccard": 0.8689839572192514
+   },
+   "participant.affiliation": {
+    "n": 187,
+    "alpha": 0.55834032266022,
+    "agree": 0.6149732620320856,
+    "jaccard": 0.6149732620320856
+   },
+   "participant.real_person": {
+    "n": 187,
+    "alpha": 0.7615597698700192,
+    "agree": 0.983957219251337,
+    "jaccard": 0.983957219251337
+   },
+   "participant.narrative_role": {
+    "n": 187,
+    "alpha": 0.820102247516157,
+    "agree": 0.8663101604278075,
+    "jaccard": 0.8663101604278075
+   },
+   "participant.attitude_to_own_work": {
+    "n": 187,
+    "alpha": 0.8621989064578099,
+    "agree": 0.946524064171123,
+    "jaccard": 0.946524064171123
+   },
+   "participant.method": {
+    "n": 187,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.life_outside_work": {
+    "n": 187,
+    "alpha": 0.911681136543015,
+    "agree": 0.9679144385026738,
+    "jaccard": 0.9679144385026738
+   },
+   "participant.manner": {
+    "n": 187,
+    "alpha": 0.8946360754527478,
+    "agree": 0.9518716577540107,
+    "jaccard": 0.9518716577540107
+   },
+   "participant.practical_sense": {
+    "n": 187,
+    "alpha": 0.9167702655318606,
+    "agree": 0.9625668449197861,
+    "jaccard": 0.9625668449197861
+   },
+   "participant.warmth": {
+    "n": 187,
+    "alpha": 0.8992103761971958,
+    "agree": 0.9518716577540107,
+    "jaccard": 0.9518716577540107
+   },
+   "participant.fixation": {
+    "n": 187,
+    "alpha": 0.8929903413981065,
+    "agree": 0.9518716577540107,
+    "jaccard": 0.9518716577540107
+   },
+   "participant.mental_state": {
+    "n": 187,
+    "alpha": 0.8750304580896686,
+    "agree": 0.9411764705882353,
+    "jaccard": 0.9411764705882353
+   },
+   "participant.abstract": {
+    "n": 28,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.claim": {
+    "n": 28,
+    "alpha": 0.9459193706981318,
+    "agree": 0.9642857142857143,
+    "jaccard": 0.9642857142857143
+   },
+   "participant.polarity": {
+    "n": 28,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.borne_out": {
+    "n": 28,
+    "alpha": 0.9443882709807887,
+    "agree": 0.9642857142857143,
+    "jaccard": 0.9642857142857143
+   },
+   "participant.built_to_test": {
+    "n": 28,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "action.act": {
+    "n": 200,
+    "alpha": 0.8797006907137376,
+    "agree": 0.89,
+    "jaccard": 0.89
+   },
+   "action.agency": {
+    "n": 200,
+    "alpha": 0.7883850437549722,
+    "agree": 0.97,
+    "jaccard": 0.97
+   },
+   "action.stance": {
+    "n": 200,
+    "alpha": 0.1344902386117136,
+    "agree": 0.945,
+    "jaccard": 0.945
+   },
+   "action.technique": {
+    "n": 200,
+    "alpha": 0.8075916230366492,
+    "agree": 0.895,
+    "jaccard": 0.8983333333333333
+   },
+   "action.trait": {
+    "n": 200,
+    "alpha": 0.6624879459980714,
+    "agree": 0.75,
+    "jaccard": 0.795
+   },
+   "action.by_heredity": {
+    "n": 200,
+    "alpha": 0.7972560975609756,
+    "agree": 0.94,
+    "jaccard": 0.94
+   },
+   "action.by_omission": {
+    "n": 200,
+    "alpha": 0.7843243243243243,
+    "agree": 0.97,
+    "jaccard": 0.97
+   },
+   "action.defies": {
+    "n": 200,
+    "alpha": 0.6279399067518563,
+    "agree": 0.865,
+    "jaccard": 0.865
+   },
+   "action.expression": {
+    "n": 200,
+    "alpha": 0.8054972251387431,
+    "agree": 0.935,
+    "jaccard": 0.935
+   },
+   "action.purpose": {
+    "n": 200,
+    "alpha": 0.6544257751602287,
+    "agree": 0.675,
+    "jaccard": 0.7358333333333333
+   },
+   "action.motive": {
+    "n": 200,
+    "alpha": 0.6478586707753062,
+    "agree": 0.705,
+    "jaccard": 0.7175
+   },
+   "action.success": {
+    "n": 200,
+    "alpha": 0.6642379212676,
+    "agree": 0.795,
+    "jaccard": 0.795
+   },
+   "action.backstory": {
+    "n": 200,
+    "alpha": 0.9369169960474308,
+    "agree": 0.985,
+    "jaccard": 0.985
+   },
+   "action.revealed_late": {
+    "n": 200,
+    "alpha": 0.8346456692913387,
+    "agree": 0.985,
+    "jaccard": 0.985
+   },
+   "action.technique(sentinels merged)": {
+    "n": 200,
+    "alpha": 0.8081218274111676,
+    "agree": 0.91,
+    "jaccard": null
+   },
+   "action.by_omission(yes/not)": {
+    "n": 200,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "action.agents": {
+    "n": 200,
+    "alpha": 0.7876664597138984,
+    "agree": 0.79,
+    "jaccard": 0.8091666666666667
+   },
+   "action.instigator": {
+    "n": 200,
+    "alpha": 0.6080144777662875,
+    "agree": 0.905,
+    "jaccard": 0.9125
+   },
+   "action.beneficiary": {
+    "n": 200,
+    "alpha": 0.6545856267927745,
+    "agree": 0.665,
+    "jaccard": 0.7158333333333333
+   },
+   "action.patients": {
+    "n": 200,
+    "alpha": 0.523267513520312,
+    "agree": 0.525,
+    "jaccard": 0.6824166666666666
+   },
+   "patient.role": {
+    "n": 268,
+    "alpha": 0.9657541553758509,
+    "agree": 0.9776119402985075,
+    "jaccard": null
+   },
+   "patient.consent": {
+    "n": 268,
+    "alpha": 0.7604723395920194,
+    "agree": 0.8805970149253731,
+    "jaccard": null
+   },
+   "patient.outcomes(domain,valence)": {
+    "n": 268,
+    "alpha": 0.7541279585070413,
+    "agree": 0.7910447761194029,
+    "jaccard": 0.8187189054726368
+   },
+   "patient.outcome_valences": {
+    "n": 268,
+    "alpha": 0.7919014611280107,
+    "agree": 0.8544776119402985,
+    "jaccard": null
+   },
+   "relation.known_at_start": {
+    "n": 131,
+    "alpha": 0.5893947806774014,
+    "agree": 0.7404580152671756,
+    "jaccard": null
+   },
+   "relation.revealed_late": {
+    "n": 131,
+    "alpha": 0.7347560975609757,
+    "agree": 0.9694656488549618,
+    "jaccard": null
+   },
+   "context.prominence": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.based_on_real_events": {
+    "n": 20,
+    "alpha": 0.7821229050279329,
+    "agree": 0.95,
+    "jaccard": 0.95
+   },
+   "context.time": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.regime": {
+    "n": 20,
+    "alpha": 0.7078651685393258,
+    "agree": 0.8,
+    "jaccard": 0.8
+   },
+   "context.access": {
+    "n": 20,
+    "alpha": 0.7352941176470589,
+    "agree": 0.85,
+    "jaccard": 0.85
+   },
+   "context.realism": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.register": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.audience": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.social_axis": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.practice_at_end": {
+    "n": 20,
+    "alpha": 0.5869894099848714,
+    "agree": 0.65,
+    "jaccard": 0.65
+   },
+   "coding_basis": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "context.practice_at_end(ids mapped)": {
+    "n": 3,
+    "alpha": 0.2857142857142858,
+    "agree": 0.3333333333333333,
+    "jaccard": null
+   },
+   "context.practice_at_end(values)": {
+    "n": 3,
+    "alpha": 0.2857142857142858,
+    "agree": 0.3333333333333333,
+    "jaccard": null
+   }
+  },
+  "relations_f1_mean": 0.6737777818772337,
+  "judgement": {
+   "n": 275,
+   "alpha": 0.7223975354189882,
+   "agree": 0.8036363636363636,
+   "by_kind": {
+    "action": {
+     "n": 179,
+     "alpha": 0.6701352986470135
+    },
+    "participant": {
+     "n": 96,
+     "alpha": 0.8171082030003192
+    }
+   },
+   "confusion": {
+    "condemned|condemned": 75,
+    "endorsed|endorsed": 93,
+    "contested|contested": 26,
+    "unmarked|unmarked": 27,
+    "contested|unmarked": 7,
+    "unmarked|endorsed": 4,
+    "endorsed|unmarked": 9,
+    "endorsed|condemned": 4,
+    "endorsed|contested": 2,
+    "contested|condemned": 7,
+    "unmarked|condemned": 6,
+    "condemned|unmarked": 4,
+    "unmarked|contested": 3,
+    "condemned|endorsed": 3,
+    "contested|endorsed": 4,
+    "condemned|contested": 1
+   }
+  },
+  "fate_earned": {
+   "n": 79,
+   "alpha": 0.718961769594681
+  },
+  "scientist_ethics": {
+   "n": 27,
+   "alpha": 0.824696802646086
+  },
+  "derived": {
+   "science_valence": {
+    "n": 20,
+    "alpha": 0.7,
+    "agree": 0.85
+   },
+   "heredity_stance": {
+    "n": 20,
+    "alpha": 0.8308026030368764,
+    "agree": 0.9
+   },
+   "overall_portrayal": {
+    "n": 20,
+    "alpha": 0.7863013698630137,
+    "agree": 0.9
+   },
+   "identity_stance": {
+    "n": 20,
+    "alpha": 1.0,
+    "agree": 1.0
+   }
+  },
+  "per_work": {
+   "tt0017621": {
+    "title": "Alraune (1928)",
+    "participants": "7/6/6",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/10",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "hereditarian"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A geneticist breeds a girl from a murderer and a prostitute to prove that heredity does not matter, raises her as his daughter, falls obsessively for her and is ruined when she learns of her origin and turns against him.",
+     "A scientist breeds a child from a murderer and a prostitute to prove heredity does not matter, raises her as his daughter, and is destroyed by his possessive obsession with her while she struggles against the nature he gave her."
+    ]
+   },
+   "tt0076210": {
+    "title": "The Island of Dr. Moreau (1977)",
+    "participants": "10/10/10",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/14/12",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "hereditarian"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A shipwrecked engineer resists an island scientist who forces human genetic material and cruel laws on animals, and who then tries to turn the engineer himself into a beast, until the made creatures revolt and destroy their maker.",
+     "A shipwrecked man resists a scientist who rules by pain over the animals he is turning into men, and who turns the man himself into an animal, until the beasts rise against their maker."
+    ]
+   },
+   "tt0083658": {
+    "title": "Blade Runner (1982)",
+    "participants": "12/14/11",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/15/14",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Engineered slave beings with built-in four-year lives return to Earth to demand more life from the corporation that made them, while a policeman hired to kill them comes to doubt that they are less human than he is.",
+     "A policeman hunts engineered slaves who have come back to Earth to force their maker to give them more than four years of life, and is spared by the one he hunts, while falling in love with another of them."
+    ]
+   },
+   "tt0093815": {
+    "title": "Life Story (1987)",
+    "participants": "5/5/5",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/4/2",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Rival scientists race to find the structure of DNA, and two intuitive, well-placed men beat a careful woman researcher held back by institutional rivalry and sexism.",
+     "Rival scientists race to find the structure of DNA, and the brash intuitive pair at Cambridge beat the patient, careful woman at King's College in a world that favours men."
+    ]
+   },
+   "tt0110216": {
+    "title": "Junior (1994)",
+    "participants": "7/6/6",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/6/4",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Two researchers denied permission for a human trial secretly test their pregnancy drug on one of them, and the man, carrying a stolen egg, must hide the pregnancy from his boss while he grows attached to the child and to the egg's owner.",
+     "A scientist who makes himself pregnant to test a banned drug comes to want the child, and must hide his pregnancy from a superior who wants the credit while winning over the woman whose egg he used."
+    ]
+   },
+   "tt0114508": {
+    "title": "Species (1995)",
+    "participants": "16/15/12",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/13",
+    "derived": {
+     "science_valence": [
+      "mixed",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Government scientists who spliced alien DNA into a human girl try to kill her when she turns dangerous, and must hunt her down before she mates and breeds offspring that could replace humanity.",
+     "Government scientists make a human-alien hybrid from instructions sent from space, try to kill her when she proves dangerous, and must hunt her down before she can mate and breed a species that would replace humanity."
+    ]
+   },
+   "tt0117108": {
+    "title": "Multiplicity (1996)",
+    "participants": "8/8/7",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/10",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "An overworked man clones himself to be in two places at once, and the copies, each a lopsided version of him, wreck his job and his marriage until he takes back his own life.",
+     "An overworked man has himself cloned so the copies can do his job and chores while he enjoys his family, and the copies' blunders nearly cost him his job and his wife, until he learns to run his own life."
+    ]
+   },
+   "tt0130423": {
+    "title": "The Third Twin",
+    "participants": "15/14/14",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/12/10",
+    "derived": {
+     "science_valence": [
+      "mixed",
+      "mixed"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "mixed",
+      "mixed"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A scientist hunting for a 'criminal gene' in twins threatens to expose the company that secretly implanted cloned would-be soldiers in unknowing mothers, and its executives try to silence her to save a lucrative sale, while one of the clones must clear himself of his violent double's crime.",
+     "A scientist hunting for a criminal gene stumbles on a company's secret cloning of soldiers, and its executives try to silence her before the truth can wreck their sale of the company."
+    ]
+   },
+   "tt0190641": {
+    "title": "Pokémon: The First Movie",
+    "participants": "16/16/16",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/14/13",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A cloned creature, made as a weapon and treated as an experiment, turns on its makers and on the world to prove that a clone is superior to its original, until a boy's self-sacrifice convinces him that beings are not to be judged by their origin.",
+     "A cloned creature made as a weapon rages against his makers and against the originals he was copied from, until he learns that a being's worth lies in its choices, not in how it was born."
+    ]
+   },
+   "tt0220107": {
+    "title": "Tomorrow's Children (1934)",
+    "participants": "8/8/7",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/8",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A healthy young woman who wants to marry and have children fights a state court that orders her sterilized because of her family's supposedly corrupt bloodline, and is saved only when it emerges she is not of that blood.",
+     "A healthy young woman who wants to marry and have children fights a state that orders her sterilized for belonging to a family it deems unfit, and is saved only when she turns out not to be of their blood."
+    ]
+   },
+   "tt0335121": {
+    "title": "Godsend",
+    "participants": "10/8/7",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/9/9",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "hereditarian"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Grieving parents accept an illegal cloning of their dead son, and the scientist who offered it has secretly used the clone to bring back his own murderous dead son, so the parents must fight the dead boy's personality for possession of their child.",
+     "Grieving parents who accept an illegal cloning to get their dead son back find that the doctor secretly used the child to bring back his own violent son, and must fight to keep their boy from becoming that other child."
+    ]
+   },
+   "tt0345061": {
+    "title": "Code 46",
+    "participants": "11/10/6",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/14/12",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "An investigator falls in love with the woman he should report, and their love collides with a genetic law that forbids their union because she turns out to be a clone of his mother, a law the regime enforces by aborting, conditioning and erasing memories.",
+     "Two lovers whose love is forbidden by a law that polices genetic relatedness try to stay together, and the state wins: it erases his memory and exiles her."
+    ]
+   },
+   "tt0708806": {
+    "title": "Star Trek: The Next Generation, \"The Masterpiece Society\" (1992)",
+    "participants": "9/9/8",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/8/7",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A starship crew must save a genetically engineered colony that wants to stay sealed off and perfect, and in saving it lets its people discover what they lack and choose to leave, breaking the society apart.",
+     "A colony bred for perfection must accept outsiders' help to survive a disaster, and the contact makes its people want to leave, so that saving their lives destroys the closed society they were made for."
+    ]
+   },
+   "tt0751116": {
+    "title": "The X-Files, \"Eve\" (1993)",
+    "participants": "12/13/11",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/8/8",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "hereditarian"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "FBI agents trace two identical murdering girls to a secret government cloning programme, and a cloned woman's attempt to raise better copies of herself fails when the girls' engineered violence asserts itself and they kill her.",
+     "Two agents trace the murders of two fathers to cloned girls made from a secret supersoldier programme, whose escaped clone-maker hoped to raise them free of their inherited madness but is killed by them."
+    ]
+   },
+   "tt1216520": {
+    "title": "Womb",
+    "participants": "10/11/9",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/13/12",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "hereditarian",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A woman who cannot accept her lover's death bears and raises his clone as her son, and the boy, growing into the man she loved without knowing what he is, comes to demand the truth, so that the love she sought to recover can only return as a violation.",
+     "A woman who cannot let go of her dead lover bears and raises his clone as her son, and the son, growing into the man she lost, breaks the boundary between mother and lover and leaves her."
+    ]
+   },
+   "tt1244659": {
+    "title": "Extraordinary Measures",
+    "participants": "9/7/6",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10d50>/12/11",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A father racing to save his two children from a fatal inherited disease must keep an abrasive scientist's research alive against investors and a pharmaceutical company whose profit-driven trial plan would leave his children out.",
+     "A father racing to get a treatment for his children's fatal inherited disease clashes with a brilliant but difficult scientist and with a drug company whose business needs threaten to leave his children out."
+    ]
+   },
+   "tt1598778": {
+    "title": "Contagion",
+    "participants": "16/16/13",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/10/10",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A new natural virus spreads around the world faster than public-health scientists can identify it and make a vaccine, while fear, disinformation and self-interest threaten social order and the fair sharing of the cure.",
+     "As a new virus kills millions and society frays into panic, public-health scientists race to trace it and make a vaccine against the spread of the disease, of fear and of lies."
+    ]
+   },
+   "tt1756750": {
+    "title": "Starbuck",
+    "participants": "10/10/7",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/12/11",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "An immature man learns that his anonymous sperm donations fathered 533 children who are suing to learn his identity, and must choose between hiding behind anonymity and the money it brings him, or claiming his fatherhood of them and of the child his girlfriend is expecting.",
+     "An irresponsible man who learns he fathered hundreds of children as an anonymous sperm donor must choose between hiding to protect himself and stepping forward as their father, and he grows up by choosing to be one."
+    ]
+   },
+   "tt2758950": {
+    "title": "Helix",
+    "participants": "16/16/14",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/14/13",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "Public-health scientists sent to contain an outbreak at an Arctic station discover that the company running it engineered the viruses and staged the outbreak to turn one of them into an immortal, and must fight a secretive corporation of immortals who want to use the virus to control the world.",
+     "Outbreak investigators trapped in an Arctic lab discover that the epidemic is a cover for a secret corporation of immortals that engineers viruses to remake and rule the world, and they lose the fight to stop it."
+    ]
+   },
+   "tt2798920": {
+    "title": "Annihilation",
+    "participants": "12/12/12",
+    "actions": "<function coder_agreement.<locals>.<lambda> at 0x10ab10ca0>/13/11",
+    "derived": {
+     "science_valence": [
+      "neutral",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "neutral",
+      "negative"
+     ],
+     "identity_stance": [
+      null,
+      null
+     ]
+    },
+    "central_conflict": [
+     "A biologist enters an expanding alien zone that rewrites the DNA of everything in it to save her husband, and must face whether she and he can remain themselves against a force that copies and dissolves identity, while her own guilt and the team's self-destructive impulses pull them apart.",
+     "A biologist enters an alien zone that rewrites the DNA of everything in it, to learn what happened to her husband, and must face whether she and he are still themselves after being changed by it."
+    ]
+   }
+  }
+ },
+ "evidence": {
+  "A": {
+   "slots": {
+    "manner": {
+     "filled": 1,
+     "n": 177
+    },
+    "practical_sense": {
+     "filled": 1,
+     "n": 177
+    },
+    "warmth": {
+     "filled": 5,
+     "n": 177
+    },
+    "fixation": {
+     "filled": 2,
+     "n": 177
+    },
+    "mental_state": {
+     "filled": 2,
+     "n": 177
+    },
+    "method": {
+     "filled": 0,
+     "n": 177
+    },
+    "attitude_to_own_work": {
+     "filled": 18,
+     "n": 177
+    },
+    "life_outside_work": {
+     "filled": 1,
+     "n": 177
+    }
+   },
+   "traits_filled": 11,
+   "traits_n": 885,
+   "actions": {
+    "actions": 236,
+    "argue": 16,
+    "motive_not_stated": 104,
+    "purpose_not_stated": 52
+   }
+  },
+  "B": {
+   "slots": {
+    "manner": {
+     "filled": 3,
+     "n": 169
+    },
+    "practical_sense": {
+     "filled": 1,
+     "n": 169
+    },
+    "warmth": {
+     "filled": 5,
+     "n": 169
+    },
+    "fixation": {
+     "filled": 0,
+     "n": 169
+    },
+    "mental_state": {
+     "filled": 6,
+     "n": 169
+    },
+    "method": {
+     "filled": 0,
+     "n": 169
+    },
+    "attitude_to_own_work": {
+     "filled": 20,
+     "n": 169
+    },
+    "life_outside_work": {
+     "filled": 1,
+     "n": 169
+    }
+   },
+   "traits_filled": 15,
+   "traits_n": 845,
+   "actions": {
+    "actions": 224,
+    "argue": 13,
+    "motive_not_stated": 90,
+    "purpose_not_stated": 46
+   }
+  }
+ },
+ "site": {
+  "rows": {
+   "tt0017621": {
+    "title": "Alraune (1928)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0076210": {
+    "title": "The Island of Dr. Moreau (1977)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0083658": {
+    "title": "Blade Runner (1982)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0093815": {
+    "title": "Life Story (1987)",
+    "site": "positive",
+    "A": "positive",
+    "B": "positive"
+   },
+   "tt0110216": {
+    "title": "Junior (1994)",
+    "site": "not_evaluated",
+    "A": "positive",
+    "B": "positive"
+   },
+   "tt0114508": {
+    "title": "Species (1995)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0117108": {
+    "title": "Multiplicity (1996)",
+    "site": "mixed",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0220107": {
+    "title": "Tomorrow's Children (1934)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0708806": {
+    "title": "Star Trek: The Next Generation, \"The Masterpiece Society\" (1992)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0751116": {
+    "title": "The X-Files, \"Eve\" (1993)",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0130423": {
+    "title": "The Third Twin",
+    "site": "mixed",
+    "A": "mixed",
+    "B": "mixed"
+   },
+   "tt0190641": {
+    "title": "Pokémon: The First Movie",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0335121": {
+    "title": "Godsend",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0345061": {
+    "title": "Code 46",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt1216520": {
+    "title": "Womb",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt1244659": {
+    "title": "Extraordinary Measures",
+    "site": "positive",
+    "A": "positive",
+    "B": "positive"
+   },
+   "tt1598778": {
+    "title": "Contagion",
+    "site": "positive",
+    "A": "positive",
+    "B": "positive"
+   },
+   "tt1756750": {
+    "title": "Starbuck",
+    "site": "not_evaluated",
+    "A": "positive",
+    "B": "negative"
+   },
+   "tt2758950": {
+    "title": "Helix",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt2798920": {
+    "title": "Annihilation",
+    "site": "negative",
+    "A": "neutral",
+    "B": "negative"
+   }
+  },
+  "summary": {
+   "A": {
+    "n": 18,
+    "match": 16
+   },
+   "B": {
+    "n": 18,
+    "match": 17
+   }
+  }
+ },
+ "tensions": {
+  "works": [
+   "tt0017621",
+   "tt0076210",
+   "tt0083658",
+   "tt0093815",
+   "tt0110216",
+   "tt0114508",
+   "tt0117108",
+   "tt0130423",
+   "tt0190641",
+   "tt0220107",
+   "tt0335121",
+   "tt0345061",
+   "tt0708806",
+   "tt0751116",
+   "tt1216520",
+   "tt1244659",
+   "tt1598778",
+   "tt1756750",
+   "tt2758950",
+   "tt2798920"
+  ],
+  "analysts": [
+   "T1",
+   "T2"
+  ],
+  "reference": null,
+  "analysts_leaf": {
+   "alpha": 0.8515720048664916,
+   "per": {
+    "1.1": {
+     "a": 7,
+     "b": 10,
+     "both": 7,
+     "alpha": 0.70076726342711
+    },
+    "1.2": {
+     "a": 5,
+     "b": 5,
+     "both": 5,
+     "alpha": 1.0
+    },
+    "1.2.1": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.4": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "1.5": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "2.1": {
+     "a": 6,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.8888888888888888
+    },
+    "2.1.1": {
+     "a": 7,
+     "b": 9,
+     "both": 7,
+     "alpha": 0.796875
+    },
+    "2.2": {
+     "a": 7,
+     "b": 4,
+     "both": 4,
+     "alpha": 0.6332288401253918
+    },
+    "2.3": {
+     "a": 3,
+     "b": 2,
+     "both": 2,
+     "alpha": 0.7771428571428571
+    },
+    "2.3.1": {
+     "a": 5,
+     "b": 5,
+     "both": 4,
+     "alpha": 0.74
+    },
+    "2.4": {
+     "a": 7,
+     "b": 7,
+     "both": 7,
+     "alpha": 1.0
+    },
+    "2.5": {
+     "a": 4,
+     "b": 5,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "2.6": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "2.7": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "2.8": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "4.1": {
+     "a": 2,
+     "b": 3,
+     "both": 2,
+     "alpha": 0.7771428571428571
+    },
+    "4.2": {
+     "a": 6,
+     "b": 6,
+     "both": 6,
+     "alpha": 1.0
+    },
+    "5.1": {
+     "a": 3,
+     "b": 3,
+     "both": 2,
+     "alpha": 0.6176470588235294
+    },
+    "5.2": {
+     "a": 5,
+     "b": 7,
+     "both": 5,
+     "alpha": 0.7678571428571428
+    },
+    "5.3": {
+     "a": 5,
+     "b": 4,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "5.4": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.5": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "6": {
+     "a": 7,
+     "b": 6,
+     "both": 6,
+     "alpha": 0.8888888888888888
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 1,
+     "b": 3,
+     "both": 1,
+     "alpha": 0.45833333333333337
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   },
+   "count_a": 94,
+   "count_b": 100,
+   "count_both": 85
+  },
+  "analysts_parent": {
+   "alpha": 0.8443212466287084,
+   "per": {
+    "1.1": {
+     "a": 7,
+     "b": 10,
+     "both": 7,
+     "alpha": 0.70076726342711
+    },
+    "1.2": {
+     "a": 6,
+     "b": 6,
+     "both": 6,
+     "alpha": 1.0
+    },
+    "1.3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.4": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "1.5": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "2.1": {
+     "a": 10,
+     "b": 13,
+     "both": 10,
+     "alpha": 0.70076726342711
+    },
+    "2.2": {
+     "a": 7,
+     "b": 4,
+     "both": 4,
+     "alpha": 0.6332288401253918
+    },
+    "2.3": {
+     "a": 8,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.688
+    },
+    "2.4": {
+     "a": 7,
+     "b": 7,
+     "both": 7,
+     "alpha": 1.0
+    },
+    "2.5": {
+     "a": 4,
+     "b": 5,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "2.6": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "2.7": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "2.8": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "4.1": {
+     "a": 2,
+     "b": 3,
+     "both": 2,
+     "alpha": 0.7771428571428571
+    },
+    "4.2": {
+     "a": 6,
+     "b": 6,
+     "both": 6,
+     "alpha": 1.0
+    },
+    "5.1": {
+     "a": 3,
+     "b": 3,
+     "both": 2,
+     "alpha": 0.6176470588235294
+    },
+    "5.2": {
+     "a": 5,
+     "b": 7,
+     "both": 5,
+     "alpha": 0.7678571428571428
+    },
+    "5.3": {
+     "a": 5,
+     "b": 4,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "5.4": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.5": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "6": {
+     "a": 7,
+     "b": 6,
+     "both": 6,
+     "alpha": 0.8888888888888888
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 1,
+     "b": 3,
+     "both": 1,
+     "alpha": 0.45833333333333337
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   },
+   "count_a": 91,
+   "count_b": 97,
+   "count_both": 82
+  },
+  "analysts_mode": {
+   "n": 85,
+   "agree": 0.8470588235294118,
+   "alpha": 0.702182458994171,
+   "confusion": {
+    "opposition|implicit": 4,
+    "dilemma|opposition": 2,
+    "implicit|opposition": 6,
+    "opposition|dilemma": 1
+   }
+  },
+  "analysts_answer": {
+   "n": 85,
+   "agree": 0.8941176470588236,
+   "alpha": 0.8625767979761474,
+   "confusion": {
+    "included:not_applicable|tolerated:not_applicable": 1,
+    "pole:first|tragic:not_applicable": 1,
+    "pole:first|open:not_applicable": 1,
+    "pole:first|compromise:not_applicable": 1,
+    "pole:second|open:not_applicable": 1,
+    "tragic:not_applicable|pole:second": 1,
+    "tolerated:not_applicable|brother:not_applicable": 1,
+    "pole:second|overcome:not_applicable": 2
+   }
+  },
+  "analysts_centrality": {
+   "n": 85,
+   "agree": 0.8235294117647058,
+   "alpha": 0.647377938517179,
+   "confusion": {
+    "secondary|central": 8,
+    "central|secondary": 7
+   }
+  },
+  "new": {
+   "T1": {
+    "tt0083658": [
+     [
+      "what makes a person: human birth against lived experience and empathy",
+      "central",
+      [
+       "personhood belongs to the born human; implanted memories are fakes and the made being is a product",
+       "memories, feeling and empathy make a person, whatever the origin; even Deckard may be made"
+      ]
+     ]
+    ],
+    "tt0093815": [
+     [
+      "patient rigour against bold intuition",
+      "central",
+      [
+       "patient, dedicated laboratory work: no claim before the evidence",
+       "intuitive leaps, believing before there is evidence"
+      ]
+     ]
+    ],
+    "tt0345061": [
+     [
+      "love against the incest taboo",
+      "central",
+      [
+       "the taboo on union between close kin, now defined by genetic identity",
+       "the lovers' bond, consummated against the taboo and her own conditioned fear"
+      ]
+     ]
+    ],
+    "tt0708806": [
+     [
+      "non-interference against rescue (preserving another culture against saving its people)",
+      "secondary",
+      [
+       "leave a culture untouched (the Prime Directive)",
+       "intervene to save lives"
+      ]
+     ]
+    ],
+    "tt1244659": [
+     [
+      "loyalty to a partner against the urgent goal",
+      "secondary",
+      [
+       "loyalty to Stonehill, the scientist who brought the idea",
+       "whatever gets the drug fastest: sell the company, exclude the difficult partner"
+      ]
+     ]
+    ],
+    "tt2798920": [
+     [
+      "self-destruction against self-preservation",
+      "secondary",
+      [
+       "the instinct to destabilise oneself: a dying leader, a team of the damaged, a suicide, a surrender",
+       "the will to survive and return"
+      ]
+     ]
+    ]
+   },
+   "T2": {
+    "tt0093815": [
+     [
+      "bold intuition against patient rigour (how science should be done)",
+      "central",
+      [
+       "the intuitive leap, believing before the evidence, reasoning from function to structure",
+       "patient, dedicated laboratory work; no claim beyond the data"
+      ]
+     ]
+    ],
+    "tt0110216": [
+     [
+      "the experimental protocol against attachment to the subject (the scientist's detachment against the parent's love)",
+      "secondary",
+      [
+       "the plan to terminate at three months, as the experiment requires",
+       "Alex bonds with the fetus and carries it to term"
+      ]
+     ]
+    ],
+    "tt0345061": [
+     [
+      "the incest taboo (genetic kinship) against love",
+      "central",
+      [
+       "reproduction between people of shared genes is forbidden; Maria is a clone of William's mother",
+       "the lovers who do not share a family, only genes, and choose each other knowing it"
+      ]
+     ]
+    ],
+    "tt0708806": [
+     [
+      "non-interference against rescue (respect for another culture's integrity against saving its lives)",
+      "secondary",
+      [
+       "leaving a closed culture untouched (the Prime Directive)",
+       "intervening to save the colonists' lives"
+      ]
+     ]
+    ],
+    "tt1244659": [
+     [
+      "loyalty to a partner against the urgency of results",
+      "secondary",
+      [
+       "the partnership with the difficult scientist who started it all",
+       "the children's time running out; John sidelines Stonehill"
+      ]
+     ]
+    ]
+   }
+  },
+  "computed_count": {
+   "A": 159,
+   "B": 150
+  },
+  "computed_works": {
+   "A": 20,
+   "B": 20
+  },
+  "computed_A_vs_T1_leaf": {
+   "precision": 0.3836477987421384,
+   "recall": 0.648936170212766,
+   "tp": 61,
+   "fp": 98,
+   "fn": 33,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 3,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "2.1.1": {
+     "tp": 5,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.45454545454545453,
+     "recall": 0.7142857142857143
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.5,
+     "recall": 0.5714285714285714
+    },
+    "2.3": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.14285714285714285,
+     "recall": 0.3333333333333333
+    },
+    "2.3.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.6
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 7,
+     "fn": 1,
+     "precision": 0.3,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.2,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.5555555555555556,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.3333333333333333,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_T2_leaf": {
+   "precision": 0.4088050314465409,
+   "recall": 0.65,
+   "tp": 65,
+   "fp": 94,
+   "fn": 35,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 3,
+     "precision": 0.3333333333333333,
+     "recall": 0.5714285714285714
+    },
+    "2.1.1": {
+     "tp": 7,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.6363636363636364,
+     "recall": 0.7777777777777778
+    },
+    "2.2": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.375,
+     "recall": 0.75
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.3.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.6
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.4,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 3,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.75,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.4444444444444444,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∩_leaf": {
+   "precision": 0.33962264150943394,
+   "recall": 0.6352941176470588,
+   "tp": 54,
+   "fp": 105,
+   "fn": 31,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 3,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "2.1.1": {
+     "tp": 5,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.45454545454545453,
+     "recall": 0.7142857142857143
+    },
+    "2.2": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.375,
+     "recall": 0.75
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.3.1": {
+     "tp": 2,
+     "fp": 10,
+     "fn": 2,
+     "precision": 0.16666666666666666,
+     "recall": 0.5
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 7,
+     "fn": 1,
+     "precision": 0.3,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.4444444444444444,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.3333333333333333,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∪_leaf": {
+   "precision": 0.4528301886792453,
+   "recall": 0.6605504587155964,
+   "tp": 72,
+   "fp": 87,
+   "fn": 37,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 3,
+     "precision": 0.3333333333333333,
+     "recall": 0.5714285714285714
+    },
+    "2.1.1": {
+     "tp": 7,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.6363636363636364,
+     "recall": 0.7777777777777778
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.5,
+     "recall": 0.5714285714285714
+    },
+    "2.3": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.14285714285714285,
+     "recall": 0.3333333333333333
+    },
+    "2.3.1": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.4,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.2,
+     "recall": 0.25
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.75,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.5555555555555556,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T1_leaf": {
+   "precision": 0.38666666666666666,
+   "recall": 0.6170212765957447,
+   "tp": 58,
+   "fp": 92,
+   "fn": 36,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.42857142857142855,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 3,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "2.1.1": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.5714285714285714
+    },
+    "2.2": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.625,
+     "recall": 0.7142857142857143
+    },
+    "2.3": {
+     "tp": 2,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.2857142857142857,
+     "recall": 0.6666666666666666
+    },
+    "2.3.1": {
+     "tp": 1,
+     "fp": 5,
+     "fn": 4,
+     "precision": 0.16666666666666666,
+     "recall": 0.2
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.4
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.4166666666666667,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T2_leaf": {
+   "precision": 0.41333333333333333,
+   "recall": 0.62,
+   "tp": 62,
+   "fp": 88,
+   "fn": 38,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.42857142857142855,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 4,
+     "precision": 0.25,
+     "recall": 0.42857142857142855
+    },
+    "2.1.1": {
+     "tp": 6,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.6,
+     "recall": 0.6666666666666666
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "2.3": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.14285714285714285,
+     "recall": 0.5
+    },
+    "2.3.1": {
+     "tp": 1,
+     "fp": 5,
+     "fn": 4,
+     "precision": 0.16666666666666666,
+     "recall": 0.2
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.4444444444444444,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.3333333333333333
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.6,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∩_leaf": {
+   "precision": 0.34,
+   "recall": 0.6,
+   "tp": 51,
+   "fp": 99,
+   "fn": 34,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.42857142857142855,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 3,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "2.1.1": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.5714285714285714
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "2.3": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.14285714285714285,
+     "recall": 0.5
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 4,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.4
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∪_leaf": {
+   "precision": 0.46,
+   "recall": 0.6330275229357798,
+   "tp": 69,
+   "fp": 81,
+   "fn": 40,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.42857142857142855,
+     "recall": 0.6
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 4,
+     "precision": 0.25,
+     "recall": 0.42857142857142855
+    },
+    "2.1.1": {
+     "tp": 6,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.6,
+     "recall": 0.6666666666666666
+    },
+    "2.2": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.625,
+     "recall": 0.7142857142857143
+    },
+    "2.3": {
+     "tp": 2,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.2857142857142857,
+     "recall": 0.6666666666666666
+    },
+    "2.3.1": {
+     "tp": 2,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.3333333333333333,
+     "recall": 0.3333333333333333
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.4444444444444444,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.3333333333333333
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.6,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.4166666666666667,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_B_leaf": {
+   "alpha": 0.8104761578801258,
+   "per": {
+    "1.1": {
+     "a": 14,
+     "b": 14,
+     "both": 13,
+     "alpha": 0.7678571428571428
+    },
+    "1.2": {
+     "a": 6,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.8888888888888888
+    },
+    "1.2.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.3": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "1.4": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.5": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "2.1": {
+     "a": 12,
+     "b": 12,
+     "both": 11,
+     "alpha": 0.796875
+    },
+    "2.1.1": {
+     "a": 11,
+     "b": 10,
+     "both": 10,
+     "alpha": 0.9022556390977443
+    },
+    "2.2": {
+     "a": 8,
+     "b": 8,
+     "both": 6,
+     "alpha": 0.59375
+    },
+    "2.3": {
+     "a": 7,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.7857142857142857
+    },
+    "2.3.1": {
+     "a": 12,
+     "b": 6,
+     "both": 6,
+     "alpha": 0.40909090909090906
+    },
+    "2.4": {
+     "a": 8,
+     "b": 8,
+     "both": 8,
+     "alpha": 1.0
+    },
+    "2.5": {
+     "a": 10,
+     "b": 9,
+     "both": 9,
+     "alpha": 0.9022556390977443
+    },
+    "2.6": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "2.7": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "2.8": {
+     "a": 6,
+     "b": 6,
+     "both": 5,
+     "alpha": 0.7678571428571428
+    },
+    "3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "4.1": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "4.2": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "5.1": {
+     "a": 5,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.5806451612903226
+    },
+    "5.2": {
+     "a": 4,
+     "b": 5,
+     "both": 3,
+     "alpha": 0.5806451612903226
+    },
+    "5.3": {
+     "a": 8,
+     "b": 8,
+     "both": 8,
+     "alpha": 1.0
+    },
+    "5.4": {
+     "a": 4,
+     "b": 5,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "5.5": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.6": {
+     "a": 9,
+     "b": 8,
+     "both": 8,
+     "alpha": 0.9002557544757033
+    },
+    "6": {
+     "a": 9,
+     "b": 12,
+     "both": 8,
+     "alpha": 0.5112781954887218
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 3,
+     "b": 4,
+     "both": 2,
+     "alpha": 0.49350649350649356
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   }
+  },
+  "computed_A_vs_T1_parent": {
+   "precision": 0.4236111111111111,
+   "recall": 0.6703296703296703,
+   "tp": 61,
+   "fp": 83,
+   "fn": 30,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 6,
+     "fp": 7,
+     "fn": 4,
+     "precision": 0.46153846153846156,
+     "recall": 0.6
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.5,
+     "recall": 0.5714285714285714
+    },
+    "2.3": {
+     "tp": 5,
+     "fp": 9,
+     "fn": 3,
+     "precision": 0.35714285714285715,
+     "recall": 0.625
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 7,
+     "fn": 1,
+     "precision": 0.3,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.2,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.5555555555555556,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.3333333333333333,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_T2_parent": {
+   "precision": 0.4513888888888889,
+   "recall": 0.6701030927835051,
+   "tp": 65,
+   "fp": 79,
+   "fn": 32,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.6923076923076923,
+     "recall": 0.6923076923076923
+    },
+    "2.2": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.375,
+     "recall": 0.75
+    },
+    "2.3": {
+     "tp": 4,
+     "fp": 10,
+     "fn": 3,
+     "precision": 0.2857142857142857,
+     "recall": 0.5714285714285714
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.4,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 3,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.75,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.4444444444444444,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∩_parent": {
+   "precision": 0.375,
+   "recall": 0.6585365853658537,
+   "tp": 54,
+   "fp": 90,
+   "fn": 28,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 6,
+     "fp": 7,
+     "fn": 4,
+     "precision": 0.46153846153846156,
+     "recall": 0.6
+    },
+    "2.2": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.375,
+     "recall": 0.75
+    },
+    "2.3": {
+     "tp": 3,
+     "fp": 11,
+     "fn": 3,
+     "precision": 0.21428571428571427,
+     "recall": 0.5
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 7,
+     "fn": 1,
+     "precision": 0.3,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.4444444444444444,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.3333333333333333,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∪_parent": {
+   "precision": 0.5,
+   "recall": 0.6792452830188679,
+   "tp": 72,
+   "fp": 72,
+   "fn": 34,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.6923076923076923,
+     "recall": 0.6923076923076923
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.5,
+     "recall": 0.5714285714285714
+    },
+    "2.3": {
+     "tp": 6,
+     "fp": 8,
+     "fn": 3,
+     "precision": 0.42857142857142855,
+     "recall": 0.6666666666666666
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.4,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.75,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 3,
+     "precision": 0.2,
+     "recall": 0.25
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.75,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.25,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.5555555555555556,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T1_parent": {
+   "precision": 0.42857142857142855,
+   "recall": 0.6593406593406593,
+   "tp": 60,
+   "fp": 80,
+   "fn": 31,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5714285714285714,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 7,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.5384615384615384,
+     "recall": 0.7
+    },
+    "2.2": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.625,
+     "recall": 0.7142857142857143
+    },
+    "2.3": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 4,
+     "precision": 0.3333333333333333,
+     "recall": 0.5
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.4
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.4166666666666667,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T2_parent": {
+   "precision": 0.45714285714285713,
+   "recall": 0.6597938144329897,
+   "tp": 64,
+   "fp": 76,
+   "fn": 33,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5714285714285714,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.6923076923076923,
+     "recall": 0.6923076923076923
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "2.3": {
+     "tp": 3,
+     "fp": 9,
+     "fn": 4,
+     "precision": 0.25,
+     "recall": 0.42857142857142855
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.4444444444444444,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.3333333333333333
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.3333333333333333
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.6,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∩_parent": {
+   "precision": 0.37857142857142856,
+   "recall": 0.6463414634146342,
+   "tp": 53,
+   "fp": 87,
+   "fn": 29,
+   "per": {
+    "1.1": {
+     "tp": 7,
+     "fp": 7,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5714285714285714,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 7,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.5384615384615384,
+     "recall": 0.7
+    },
+    "2.2": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "2.3": {
+     "tp": 2,
+     "fp": 10,
+     "fn": 4,
+     "precision": 0.16666666666666666,
+     "recall": 0.3333333333333333
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 3,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.75
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.5
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.2": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 3,
+     "precision": 0.4,
+     "recall": 0.4
+    },
+    "5.3": {
+     "tp": 4,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 4,
+     "fp": 8,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∪_parent": {
+   "precision": 0.5071428571428571,
+   "recall": 0.6698113207547169,
+   "tp": 71,
+   "fp": 69,
+   "fn": 35,
+   "per": {
+    "1.1": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.7142857142857143,
+     "recall": 1.0
+    },
+    "1.2": {
+     "tp": 4,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.5714285714285714,
+     "recall": 0.6666666666666666
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "1.4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "1.5": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "2.1": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.6923076923076923,
+     "recall": 0.6923076923076923
+    },
+    "2.2": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.625,
+     "recall": 0.7142857142857143
+    },
+    "2.3": {
+     "tp": 5,
+     "fp": 7,
+     "fn": 4,
+     "precision": 0.4166666666666667,
+     "recall": 0.5555555555555556
+    },
+    "2.4": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.75,
+     "recall": 0.8571428571428571
+    },
+    "2.5": {
+     "tp": 4,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.4444444444444444,
+     "recall": 0.8
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 6,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "3": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "4.1": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.3333333333333333,
+     "recall": 0.3333333333333333
+    },
+    "4.2": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.1": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "5.2": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.6,
+     "recall": 0.42857142857142855
+    },
+    "5.3": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.625,
+     "recall": 1.0
+    },
+    "5.4": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.5
+    },
+    "5.5": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null
+    },
+    "6": {
+     "tp": 5,
+     "fp": 7,
+     "fn": 2,
+     "precision": 0.4166666666666667,
+     "recall": 0.7142857142857143
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.6666666666666666
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_B_parent": {
+   "alpha": 0.8161096206870855,
+   "per": {
+    "1.1": {
+     "a": 14,
+     "b": 14,
+     "both": 13,
+     "alpha": 0.7678571428571428
+    },
+    "1.2": {
+     "a": 6,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.8888888888888888
+    },
+    "1.3": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "1.4": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.5": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "2.1": {
+     "a": 13,
+     "b": 13,
+     "both": 12,
+     "alpha": 0.7857142857142857
+    },
+    "2.2": {
+     "a": 8,
+     "b": 8,
+     "both": 6,
+     "alpha": 0.59375
+    },
+    "2.3": {
+     "a": 14,
+     "b": 12,
+     "both": 11,
+     "alpha": 0.5714285714285714
+    },
+    "2.4": {
+     "a": 8,
+     "b": 8,
+     "both": 8,
+     "alpha": 1.0
+    },
+    "2.5": {
+     "a": 10,
+     "b": 9,
+     "both": 9,
+     "alpha": 0.9022556390977443
+    },
+    "2.6": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "2.7": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "2.8": {
+     "a": 6,
+     "b": 6,
+     "both": 5,
+     "alpha": 0.7678571428571428
+    },
+    "3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "4.1": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "4.2": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8311688311688312
+    },
+    "5.1": {
+     "a": 5,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.5806451612903226
+    },
+    "5.2": {
+     "a": 4,
+     "b": 5,
+     "both": 3,
+     "alpha": 0.5806451612903226
+    },
+    "5.3": {
+     "a": 8,
+     "b": 8,
+     "both": 8,
+     "alpha": 1.0
+    },
+    "5.4": {
+     "a": 4,
+     "b": 5,
+     "both": 4,
+     "alpha": 0.8602150537634409
+    },
+    "5.5": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6486486486486487
+    },
+    "5.6": {
+     "a": 9,
+     "b": 8,
+     "both": 8,
+     "alpha": 0.9002557544757033
+    },
+    "6": {
+     "a": 9,
+     "b": 12,
+     "both": 8,
+     "alpha": 0.5112781954887218
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 3,
+     "b": 4,
+     "both": 2,
+     "alpha": 0.49350649350649356
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   }
+  },
+  "golds": {
+   "leaf": [
+    "T1",
+    "T2",
+    "∩",
+    "∪"
+   ],
+   "parent": [
+    "T1",
+    "T2",
+    "∩",
+    "∪"
+   ]
+  },
+  "computed_A_vs_T1_mode": {
+   "n": 61,
+   "agree": 0.5245901639344263,
+   "alpha": 0.19351873132613195,
+   "confusion": {
+    "opposition|implicit": 5,
+    "dilemma|opposition": 4,
+    "implicit|dilemma": 4,
+    "implicit|opposition": 14,
+    "dilemma|implicit": 2
+   }
+  },
+  "computed_A_vs_T1_answer": {
+   "n": 61,
+   "agree": 0.5737704918032787,
+   "alpha": 0.4544823998612797,
+   "confusion": {
+    "open:not_applicable|pole:second": 2,
+    "open:not_applicable|tragic:not_applicable": 1,
+    "compromise:not_applicable|pole:second": 2,
+    "brother:not_applicable|included:not_applicable": 2,
+    "tragic:not_applicable|pole:first": 3,
+    "open:not_applicable|brother:not_applicable": 1,
+    "compromise:not_applicable|pole:first": 2,
+    "pole:first|compromise:not_applicable": 1,
+    "open:not_applicable|pole:first": 3,
+    "pole:second|tragic:not_applicable": 1,
+    "brother:not_applicable|tolerated:not_applicable": 1,
+    "open:not_applicable|compromise:not_applicable": 1,
+    "pole:second|compromise:not_applicable": 2,
+    "lost:not_applicable|survived_at_cost:not_applicable": 1,
+    "overcome:not_applicable|pole:second": 1,
+    "pole:first|open:not_applicable": 2
+   }
+  },
+  "computed_A_vs_T2_mode": {
+   "n": 65,
+   "agree": 0.47692307692307695,
+   "alpha": 0.1198073449729079,
+   "confusion": {
+    "opposition|implicit": 7,
+    "dilemma|opposition": 5,
+    "implicit|dilemma": 4,
+    "implicit|opposition": 15,
+    "opposition|dilemma": 2,
+    "dilemma|implicit": 1
+   }
+  },
+  "computed_A_vs_T2_answer": {
+   "n": 65,
+   "agree": 0.6307692307692307,
+   "alpha": 0.5328907664453832,
+   "confusion": {
+    "open:not_applicable|pole:first": 3,
+    "open:not_applicable|pole:second": 2,
+    "compromise:not_applicable|pole:second": 1,
+    "brother:not_applicable|tolerated:not_applicable": 1,
+    "tragic:not_applicable|pole:first": 2,
+    "open:not_applicable|brother:not_applicable": 1,
+    "pole:first|open:not_applicable": 4,
+    "compromise:not_applicable|pole:first": 3,
+    "pole:first|compromise:not_applicable": 1,
+    "pole:second|compromise:not_applicable": 2,
+    "pole:first|pole:second": 1,
+    "compromise:not_applicable|open:not_applicable": 1,
+    "open:not_applicable|compromise:not_applicable": 1,
+    "lost:not_applicable|survived_at_cost:not_applicable": 1
+   }
+  },
+  "computed_B_vs_T1_mode": {
+   "n": 58,
+   "agree": 0.5172413793103449,
+   "alpha": 0.20316753278891364,
+   "confusion": {
+    "opposition|implicit": 6,
+    "dilemma|opposition": 4,
+    "implicit|opposition": 13,
+    "implicit|dilemma": 2,
+    "opposition|dilemma": 1,
+    "dilemma|implicit": 2
+   }
+  },
+  "computed_B_vs_T1_answer": {
+   "n": 58,
+   "agree": 0.6724137931034483,
+   "alpha": 0.5826967150496563,
+   "confusion": {
+    "open:not_applicable|pole:second": 2,
+    "compromise:not_applicable|pole:second": 2,
+    "brother:not_applicable|included:not_applicable": 2,
+    "tragic:not_applicable|pole:first": 2,
+    "compromise:not_applicable|pole:first": 1,
+    "open:not_applicable|pole:first": 2,
+    "pole:second|tragic:not_applicable": 1,
+    "brother:not_applicable|tolerated:not_applicable": 1,
+    "pole:second|open:not_applicable": 1,
+    "open:not_applicable|compromise:not_applicable": 2,
+    "open:not_applicable|survived_at_cost:not_applicable": 1,
+    "overcome:not_applicable|pole:second": 1,
+    "pole:first|open:not_applicable": 1
+   }
+  },
+  "computed_B_vs_T2_mode": {
+   "n": 62,
+   "agree": 0.46774193548387094,
+   "alpha": 0.12540400775694893,
+   "confusion": {
+    "opposition|implicit": 9,
+    "dilemma|opposition": 5,
+    "implicit|opposition": 15,
+    "implicit|dilemma": 3,
+    "dilemma|implicit": 1
+   }
+  },
+  "computed_B_vs_T2_answer": {
+   "n": 62,
+   "agree": 0.7419354838709677,
+   "alpha": 0.665590484282073,
+   "confusion": {
+    "open:not_applicable|pole:first": 2,
+    "open:not_applicable|pole:second": 2,
+    "compromise:not_applicable|pole:second": 1,
+    "brother:not_applicable|tolerated:not_applicable": 1,
+    "pole:first|open:not_applicable": 3,
+    "tragic:not_applicable|pole:first": 1,
+    "compromise:not_applicable|pole:first": 1,
+    "pole:first|pole:second": 1,
+    "compromise:not_applicable|open:not_applicable": 1,
+    "pole:second|open:not_applicable": 1,
+    "open:not_applicable|survived_at_cost:not_applicable": 1,
+    "open:not_applicable|compromise:not_applicable": 1
+   }
+  },
+  "computed_A_B_mode": {
+   "n": 133,
+   "agree": 0.8045112781954887,
+   "alpha": 0.6848268606193678,
+   "confusion": {
+    "opposition|dilemma": 2,
+    "opposition|implicit": 10,
+    "implicit|opposition": 9,
+    "dilemma|implicit": 2,
+    "implicit|dilemma": 2,
+    "dilemma|opposition": 1
+   }
+  },
+  "computed_A_B_answer": {
+   "n": 133,
+   "agree": 0.7819548872180451,
+   "alpha": 0.7183330889898842,
+   "confusion": {
+    "open:not_applicable|tragic:not_applicable": 1,
+    "tragic:not_applicable|pole:first": 1,
+    "open:not_applicable|pole:second": 2,
+    "compromise:not_applicable|tragic:not_applicable": 1,
+    "pole:second|compromise:not_applicable": 2,
+    "open:not_applicable|brother:not_applicable": 1,
+    "compromise:not_applicable|pole:second": 2,
+    "pole:second|tragic:not_applicable": 2,
+    "pole:first|pole:second": 1,
+    "compromise:not_applicable|pole:first": 4,
+    "pole:first|compromise:not_applicable": 3,
+    "pole:second|pole:first": 1,
+    "pole:first|open:not_applicable": 2,
+    "open:not_applicable|pole:first": 1,
+    "lost:not_applicable|open:not_applicable": 1,
+    "pole:second|open:not_applicable": 4
+   }
+  },
+  "computed_mode_dist": {
+   "A": {
+    "dilemma": 22,
+    "opposition": 68,
+    "implicit": 69
+   },
+   "B": {
+    "dilemma": 23,
+    "opposition": 56,
+    "implicit": 71
+   }
+  },
+  "computed_answer_dist": {
+   "A": {
+    "pole": 97,
+    "open": 24,
+    "tragic": 6,
+    "compromise": 17,
+    "overcome": 5,
+    "brother": 7,
+    "lost": 2,
+    "survived_at_cost": 1
+   },
+   "B": {
+    "pole": 92,
+    "open": 24,
+    "tragic": 7,
+    "compromise": 12,
+    "brother": 10,
+    "overcome": 3,
+    "survived_at_cost": 1,
+    "lost": 1
+   }
+  },
+  "direct_mode_dist": {
+   "T1": {
+    "opposition": 58,
+    "dilemma": 14,
+    "implicit": 22
+   },
+   "T2": {
+    "opposition": 61,
+    "implicit": 25,
+    "dilemma": 14
+   }
+  },
+  "central": {
+   "gold": "∪",
+   "n": 32,
+   "A": 24,
+   "missed_A": [
+    [
+     "tt0076210",
+     "2.4"
+    ],
+    [
+     "tt0083658",
+     "1.2"
+    ],
+    [
+     "tt0114508",
+     "4.2"
+    ],
+    [
+     "tt0708806",
+     "1.3"
+    ],
+    [
+     "tt0708806",
+     "1.4"
+    ],
+    [
+     "tt0708806",
+     "2.3"
+    ],
+    [
+     "tt0751116",
+     "5.2"
+    ],
+    [
+     "tt2798920",
+     "4.2"
+    ]
+   ],
+   "B": 21,
+   "missed_B": [
+    [
+     "tt0076210",
+     "2.4"
+    ],
+    [
+     "tt0083658",
+     "1.2"
+    ],
+    [
+     "tt0114508",
+     "4.2"
+    ],
+    [
+     "tt0220107",
+     "2.3.1"
+    ],
+    [
+     "tt0335121",
+     "2.1.1"
+    ],
+    [
+     "tt0708806",
+     "1.3"
+    ],
+    [
+     "tt0708806",
+     "1.4"
+    ],
+    [
+     "tt0708806",
+     "2.3"
+    ],
+    [
+     "tt0751116",
+     "5.2"
+    ],
+    [
+     "tt1244659",
+     "7.2"
+    ],
+    [
+     "tt2798920",
+     "4.2"
+    ]
+   ],
+   "missed_both": [
+    [
+     "tt0076210",
+     "2.4"
+    ],
+    [
+     "tt0083658",
+     "1.2"
+    ],
+    [
+     "tt0114508",
+     "4.2"
+    ],
+    [
+     "tt0708806",
+     "1.3"
+    ],
+    [
+     "tt0708806",
+     "1.4"
+    ],
+    [
+     "tt0708806",
+     "2.3"
+    ],
+    [
+     "tt0751116",
+     "5.2"
+    ],
+    [
+     "tt2798920",
+     "4.2"
+    ]
+   ]
+  },
+  "over_firing": {
+   "gold": "∪",
+   "by_tension": {
+    "2.1": 17,
+    "2.2": 7,
+    "2.8": 12,
+    "5.6": 17,
+    "1.2": 7,
+    "2.3": 11,
+    "2.3.1": 12,
+    "2.6": 7,
+    "4.2": 1,
+    "5.1": 6,
+    "1.3": 3,
+    "5.5": 1,
+    "1.1": 8,
+    "2.4": 4,
+    "2.5": 11,
+    "2.1.1": 8,
+    "2.7": 3,
+    "6": 11,
+    "5.2": 3,
+    "5.4": 7,
+    "5.3": 6,
+    "4.1": 4,
+    "7.2": 2
+   },
+   "total": 168,
+   "considered_absent": 38
+  },
+  "per_work": {
+   "tt0017621": {
+    "T1": [
+     "1.1",
+     "2.1.1",
+     "2.4",
+     "5.1",
+     "5.2"
+    ],
+    "T2": [
+     "1.1",
+     "2.1.1",
+     "2.4",
+     "2.5",
+     "5.1",
+     "5.2"
+    ],
+    "CA": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.4",
+     "2.5",
+     "2.8",
+     "5.2",
+     "5.6"
+    ],
+    "CB": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.4",
+     "2.5",
+     "2.8",
+     "5.2",
+     "5.6",
+     "6"
+    ]
+   },
+   "tt0076210": {
+    "T1": [
+     "1.1",
+     "1.2.1",
+     "1.5",
+     "2.1.1",
+     "2.2",
+     "2.4",
+     "6"
+    ],
+    "T2": [
+     "1.1",
+     "1.2.1",
+     "1.5",
+     "2.1.1",
+     "2.4",
+     "5.2",
+     "6"
+    ],
+    "CA": [
+     "1.1",
+     "1.2",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3",
+     "2.3.1",
+     "2.6",
+     "2.8",
+     "4.2",
+     "5.1",
+     "6"
+    ],
+    "CB": [
+     "1.1",
+     "1.2",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3.1",
+     "2.8",
+     "5.2",
+     "6"
+    ]
+   },
+   "tt0083658": {
+    "T1": [
+     "1.1",
+     "1.2",
+     "2.2",
+     "2.4",
+     "2.5",
+     "6"
+    ],
+    "T2": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "2.2",
+     "2.4",
+     "2.5",
+     "6"
+    ],
+    "CA": [
+     "1.1",
+     "1.3",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "2.6",
+     "5.1",
+     "5.5",
+     "5.6",
+     "6"
+    ],
+    "CB": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3",
+     "2.4",
+     "2.5",
+     "2.6",
+     "5.1",
+     "5.2",
+     "5.6",
+     "6"
+    ]
+   },
+   "tt0093815": {
+    "T1": [
+     "2.6"
+    ],
+    "T2": [
+     "2.6",
+     "5.5"
+    ],
+    "CA": [
+     "1.1",
+     "2.1"
+    ],
+    "CB": [
+     "1.1",
+     "2.1"
+    ]
+   },
+   "tt0110216": {
+    "T1": [
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "5.5"
+    ],
+    "T2": [
+     "2.1",
+     "2.1.1",
+     "5.5",
+     "7.2"
+    ],
+    "CA": [
+     "1.1",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "5.5",
+     "7.2"
+    ],
+    "CB": [
+     "1.1",
+     "2.4",
+     "2.5",
+     "5.5",
+     "6",
+     "7.2"
+    ]
+   },
+   "tt0114508": {
+    "T1": [
+     "1.1",
+     "1.5",
+     "2.4",
+     "4.2",
+     "6"
+    ],
+    "T2": [
+     "1.1",
+     "1.5",
+     "2.4",
+     "4.2",
+     "6"
+    ],
+    "CA": [
+     "1.1",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "2.8",
+     "5.6"
+    ],
+    "CB": [
+     "1.1",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "5.6"
+    ]
+   },
+   "tt0117108": {
+    "T1": [
+     "2.3",
+     "2.4",
+     "5.3"
+    ],
+    "T2": [
+     "2.1",
+     "2.4",
+     "4.1",
+     "5.3"
+    ],
+    "CA": [
+     "1.1",
+     "2.1",
+     "2.3",
+     "2.4",
+     "2.5",
+     "2.7",
+     "4.1",
+     "5.3",
+     "5.6"
+    ],
+    "CB": [
+     "1.1",
+     "2.3",
+     "2.4",
+     "2.7",
+     "5.3",
+     "5.6"
+    ]
+   },
+   "tt0130423": {
+    "T1": [
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "5.2",
+     "5.3"
+    ],
+    "T2": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "5.2",
+     "5.3"
+    ],
+    "CA": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3.1",
+     "2.8",
+     "5.2",
+     "5.3"
+    ],
+    "CB": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3.1",
+     "2.8",
+     "5.2",
+     "5.3"
+    ]
+   },
+   "tt0190641": {
+    "T1": [
+     "1.2",
+     "2.4",
+     "2.7",
+     "5.1",
+     "6"
+    ],
+    "T2": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "2.3.1",
+     "2.4",
+     "2.7",
+     "6"
+    ],
+    "CA": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "2.8",
+     "5.1",
+     "5.3",
+     "5.4",
+     "5.6",
+     "6"
+    ],
+    "CB": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "2.4",
+     "2.5",
+     "2.8",
+     "5.1",
+     "5.3",
+     "5.4",
+     "6"
+    ]
+   },
+   "tt0220107": {
+    "T1": [
+     "1.4",
+     "2.2",
+     "2.3.1"
+    ],
+    "T2": [
+     "1.4",
+     "2.2",
+     "2.3.1",
+     "5.2"
+    ],
+    "CA": [
+     "1.4",
+     "2.3.1",
+     "2.6",
+     "5.1",
+     "6"
+    ],
+    "CB": [
+     "1.4",
+     "2.2",
+     "2.6",
+     "5.1",
+     "6"
+    ]
+   },
+   "tt0335121": {
+    "T1": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "5.2",
+     "5.3"
+    ],
+    "T2": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "5.2"
+    ],
+    "CA": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.1.1",
+     "2.3",
+     "2.5",
+     "5.2",
+     "5.3"
+    ],
+    "CB": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.3",
+     "2.5",
+     "5.3"
+    ]
+   },
+   "tt0345061": {
+    "T1": [
+     "2.2",
+     "2.3.1",
+     "3",
+     "5.1",
+     "6"
+    ],
+    "T2": [
+     "2.2",
+     "2.3.1",
+     "3",
+     "5.1"
+    ],
+    "CA": [
+     "1.3",
+     "2.2",
+     "2.3",
+     "2.3.1",
+     "2.5",
+     "2.6",
+     "2.7",
+     "3",
+     "4.1",
+     "5.3",
+     "5.6",
+     "6"
+    ],
+    "CB": [
+     "1.3",
+     "2.2",
+     "2.3",
+     "2.5",
+     "2.6",
+     "3",
+     "4.1",
+     "5.3",
+     "5.4",
+     "5.6",
+     "6"
+    ]
+   },
+   "tt0708806": {
+    "T1": [
+     "1.3",
+     "1.4",
+     "2.3",
+     "4.2"
+    ],
+    "T2": [
+     "1.3",
+     "1.4",
+     "2.3",
+     "4.2",
+     "5.1"
+    ],
+    "CA": [
+     "2.2",
+     "2.3.1",
+     "5.2",
+     "5.4"
+    ],
+    "CB": [
+     "1.1",
+     "5.1",
+     "5.2",
+     "5.4",
+     "6"
+    ]
+   },
+   "tt0751116": {
+    "T1": [
+     "1.1",
+     "2.1.1",
+     "5.2",
+     "5.4"
+    ],
+    "T2": [
+     "1.1",
+     "2.1.1",
+     "5.2"
+    ],
+    "CA": [
+     "1.1",
+     "1.2",
+     "2.3",
+     "2.3.1",
+     "2.4",
+     "5.3",
+     "5.4",
+     "5.6"
+    ],
+    "CB": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.3",
+     "2.4",
+     "5.3",
+     "5.4",
+     "5.6",
+     "6",
+     "7.2"
+    ]
+   },
+   "tt1216520": {
+    "T1": [
+     "1.2",
+     "2.4",
+     "2.5",
+     "5.2",
+     "5.3",
+     "6"
+    ],
+    "T2": [
+     "1.1",
+     "1.2",
+     "2.4",
+     "2.5",
+     "5.2",
+     "5.3",
+     "6"
+    ],
+    "CA": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "2.4",
+     "2.5",
+     "4.1",
+     "5.1",
+     "5.3",
+     "5.6",
+     "6"
+    ],
+    "CB": [
+     "1.1",
+     "1.2",
+     "2.1.1",
+     "2.4",
+     "2.5",
+     "4.1",
+     "5.3",
+     "5.6",
+     "6"
+    ]
+   },
+   "tt1244659": {
+    "T1": [
+     "2.1",
+     "2.3.1",
+     "4.1",
+     "4.2",
+     "7.2"
+    ],
+    "T2": [
+     "2.1",
+     "4.1",
+     "4.2",
+     "7.2"
+    ],
+    "CA": [
+     "1.1",
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3",
+     "2.3.1",
+     "2.8",
+     "4.2",
+     "6",
+     "7.2"
+    ],
+    "CB": [
+     "2.1",
+     "2.1.1",
+     "2.2",
+     "2.3",
+     "2.3.1",
+     "2.8",
+     "4.2",
+     "6"
+    ]
+   },
+   "tt1598778": {
+    "T1": [
+     "2.1",
+     "2.2",
+     "2.3.1",
+     "2.5",
+     "3",
+     "4.2",
+     "6"
+    ],
+    "T2": [
+     "2.1",
+     "2.3.1",
+     "2.5",
+     "3",
+     "4.2",
+     "6",
+     "7.2"
+    ],
+    "CA": [
+     "4.2",
+     "7.2"
+    ],
+    "CB": [
+     "4.2",
+     "7.2"
+    ]
+   },
+   "tt1756750": {
+    "T1": [
+     "2.1",
+     "2.3",
+     "2.5",
+     "4.1",
+     "5.4"
+    ],
+    "T2": [
+     "2.1",
+     "2.3",
+     "2.5",
+     "4.1",
+     "5.4"
+    ],
+    "CA": [
+     "2.5",
+     "4.1",
+     "5.6",
+     "6"
+    ],
+    "CB": [
+     "1.2",
+     "2.2",
+     "2.3",
+     "2.5",
+     "2.8",
+     "4.1",
+     "5.6",
+     "6"
+    ]
+   },
+   "tt2758950": {
+    "T1": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "4.2"
+    ],
+    "T2": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "4.2"
+    ],
+    "CA": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.1.1",
+     "4.2",
+     "5.4",
+     "6"
+    ],
+    "CB": [
+     "1.1",
+     "1.2",
+     "2.1",
+     "2.1.1",
+     "4.2",
+     "5.4",
+     "7.2"
+    ]
+   },
+   "tt2798920": {
+    "T1": [
+     "1.5",
+     "4.2",
+     "5.3"
+    ],
+    "T2": [
+     "1.5",
+     "4.2",
+     "5.3"
+    ],
+    "CA": [
+     "1.2",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "5.3"
+    ],
+    "CB": [
+     "1.2",
+     "1.5",
+     "2.1",
+     "2.1.1",
+     "2.3.1",
+     "5.3"
+    ]
+   }
+  }
+ }
+}

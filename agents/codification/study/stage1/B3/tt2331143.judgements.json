@@ -1,0 +1,218 @@
+{
+ "imdb_id": "tt2331143",
+ "analyst": "B3",
+ "central_conflict": "A driven father who learns that the son he raised was switched at birth must choose between the boy of his blood and the boy he raised, and learns that he failed both as a father.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "cues": "a deliberate switch out of envy and spite; the families sue; the protagonist berates her",
+   "evidence": [
+    "action 1 motive",
+    "action 9"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "unmarked",
+   "cues": "the DNA test only establishes the fact; no one questions it",
+   "evidence": [
+    "action 3"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "condemned",
+   "cues": "the protagonist’s proposal to take both boys offends the Saikis; the story shows his money-minded view of family as his fault",
+   "evidence": [
+    "action 4 outcomes",
+    "Ryōta suggests that he and Midori permanently take both boys, which offends the Saiki couple"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "judgement": "unmarked",
+   "cues": "the payout and the expired charge are reported without framing",
+   "evidence": [
+    "action 6"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "judgement": "condemned",
+   "cues": "the exchange made in the belief that blood will tell leaves all four parents grieving and both boys shut down; the turn of the story undoes Ryōta’s belief",
+   "evidence": [
+    "action 7 outcomes, motive belief",
+    "actions 10, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "judgement": "endorsed",
+   "cues": "Ryūsei runs back to the family who raised him: the story backs the rearing bond",
+   "evidence": [
+    "action 8",
+    "Message: ... blood lineage continuity versus bonds built over time"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "judgement": "contested",
+   "cues": "Ryōta returns the money and berates the nurse, but her stepson defends her and the dossier gives her a sympathetic context",
+   "evidence": [
+    "action 9",
+    "prompting her stepson to intervene to defend her"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "judgement": "endorsed",
+   "cues": "the photos show Keita’s love and turn Ryōta",
+   "evidence": [
+    "action 10",
+    "action 11"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "judgement": "endorsed",
+   "cues": "the ending: father and raised son reconcile and both families enter one home",
+   "evidence": [
+    "action 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "RY",
+   "judgement": "endorsed",
+   "cues": "the protagonist who neglects his family and believes in blood, then learns and apologises (see judgement_changes)",
+   "evidence": [
+    "actions 4, 7, 10, 11"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "SK",
+   "judgement": "endorsed",
+   "cues": "presented in the plot as understanding the parent-child bond; Yūdai advises Ryōta not to neglect family life",
+   "evidence": [
+    "Yūdai advises Ryōta not to neglect family life"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "NU",
+   "judgement": "contested",
+   "cues": "switched the babies out of envy; given a sympathetic context and defended by her stepson",
+   "evidence": [
+    "action 1",
+    "action 9"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "judgement": "condemned",
+   "cues": "built to test; borne out no: the boys long for the parents who raised them and the father turns to the son he raised",
+   "evidence": [
+    "actions 7, 8, 10, 11",
+    "ID borne_out no, decided_by upbringing"
+   ]
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "RY",
+   "action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "reconciles with Keita because he apologises for his failures (action 11), after learning from the photos"
+  },
+  {
+   "participant": "KE",
+   "action": 11,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "cues": "regains his father’s love by Ryōta’s act, not his own; presented as right"
+  },
+  {
+   "participant": "RS",
+   "action": 8,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "his escape back to the Saikis is stopped"
+  },
+  {
+   "participant": "NU",
+   "action": 6,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "cues": "escapes prosecution by the statute of limitations, by chance; not framed"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "NU",
+   "ethics": "indifferent",
+   "cues": "a nurse who switches newborns out of spite (action 1); later sends money as an apology",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [
+  {
+   "participant": "RY",
+   "value": "endorsed",
+   "after": 10,
+   "because_of": [
+    10,
+    11,
+    "development"
+   ],
+   "note": "starting value contested: neglectful, believes in blood (actions 4, 7)"
+  }
+ ],
+ "derived": {
+  "science_valence": "neutral",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "neutral",
+  "identity_stance": "person_defines",
+  "working": "Tier 1: the only genetic acts are the DNA test (action 3, +1, unmarked: 0) and the kinship acts (actions 4, 7: acts of kinship done because of a genetic tie, direction 0 by §4). The switch (1) is not genetic. No non-zero contribution. Tier 2: no practice or knowledge with a non-zero direction (PX is a kinship practice, 0). Tier 3: no maker or sponsor judged non-zero. science_valence neutral. heredity_stance: the idea has claim identity: unmarked. identity_stance: ID (blood makes the son) condemned: person_defines. overall: neutral."
+ },
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "identity_stance",
+   "chosen": "person_defines",
+   "alternative": "unmarked",
+   "why": "the idea is about kinship (who is one’s son), not what a being is; §4 defines identity_stance for makings and copies; I read a condemned \"blood decides\" as the work denying that genome decides who one is to others"
+  },
+  {
+   "where": "heredity_stance",
+   "chosen": "unmarked",
+   "alternative": "anti_determinist",
+   "why": "Ryōta’s belief that his son’s affinities will emerge is a mind claim the story denies; I coded the tested idea as identity (blood makes the family), which keeps it out of heredity_stance. Coding it as mind would give anti_determinist"
+  },
+  {
+   "where": "RY judgement change",
+   "chosen": "final value endorsed; start contested in the change note",
+   "alternative": "contested",
+   "why": "as in Never Let Me Go: one value per element in the list"
+  }
+ ]
+}
