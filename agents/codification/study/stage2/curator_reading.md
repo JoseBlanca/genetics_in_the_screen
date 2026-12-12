@@ -103,3 +103,20 @@ pours his wife's cells into the sea, and marries the young woman.
   - The scientist's moral hesitation and his renunciation still point −1, endorsed.
 - **The question:** the derived value already matches the curator's own value, so this work
   only needs a confirmation.
+
+## The curator's values (2026-12-12)
+
+| Work | Curator | Revised rules |
+|---|---|---|
+| *Bedtime for Bonzo* | negative (anti-determinist). The dean is convinced of the eugenic policy and the protagonist confronts him; whether it is a folk belief does not matter, since it is what the film discusses | negative |
+| *Married in Name Only* | positive. Science spares the social cost of insanity; the happy end comes because genetics does not apply in this case, not because it is wrong. Nobody questions it, from the film's perspective | positive |
+| *Starbuck* | negative: a danger of reproductive technology | negative |
+| *My Sister's Keeper* | negative. It condemns creating a person as an object to be used; the redemption is when the family treats her as free. The dilemma is respecting freedom against healing the dying sister | negative |
+| *Boston Legal*, "Indecent Proposals" | negative: the marketing and concealment are condemned, and the argument against cloned meat is endorsed | negative |
+| *Creator* | negative | negative |
+
+All six agree with the revised rules. Three readings are now worked readings in `3_judgements.md` §4:
+a eugenic belief counts whoever holds it; a twist that exempts one case does not question the
+practice; using a made or selected person as a means carries the practice on. The coders' own
+readings differed in five of the six, so `analyst_reading` often departs from the makers'
+perspective.

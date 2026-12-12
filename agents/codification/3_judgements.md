@@ -200,7 +200,14 @@ differs, apply the question above and say why):
   them: `+1`; so is eugenics without technology (a couple forgoing children so as not to pass on a
   hereditary disease, a planned eugenic upbringing: `2_facts.md` §2.4), so that a work presenting
   it as wise or a duty is positive from its makers' perspective (§1, rule 5). Makers and sponsors as
-  participants: usually `+1`.
+  participants: usually `+1`. A eugenic policy or belief counts whoever holds it, scientist or
+  not: what matters is what the work discusses (the dean barring a marriage for "tainted blood" in
+  *Bedtime for Bonzo*: `+1`, condemned). A twist that only shows the practice does not apply to
+  this case (the groom turns out adopted, *Married in Name Only*) does not question it: the work
+  still endorses it (curator, after stage 2).
+- **Using a selected or made person as a means** carries on the practice that made them (`+1`):
+  *My Sister's Keeper* condemns creating a person as an object to be used, and the family's
+  redemption is to treat her as free (curator, after stage 2).
 - **Acts that touch a programme or its products point by their purpose** (curator, after stage 2;
   replaces fixed `−1` readings for halting, banning, passing, declining a test, hiding a result,
   reversing an alteration, exposing a programme, an upbringing overcoming an engineered nature, a

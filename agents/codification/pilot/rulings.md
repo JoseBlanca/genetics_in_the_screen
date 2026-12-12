@@ -278,4 +278,14 @@ problem (show the case); otherwise work within them.
     precise; enhancement under 1.4; a hereditary disease under 4.2; the *Multiplicity* and
     *Pokémon* examples corrected;
   - the prompts tell agents that temporary files go in their own folder too.
+- **The curator's reading of six works** (`study/stage2/curator_reading.md`, 2026-12-12). The
+  revised rules derive the curator's value in all six: *Bedtime for Bonzo* negative
+  (anti-determinist; a eugenic belief held by a dean counts, scientist or not, because it is what
+  the film discusses); *Married in Name Only* positive (a twist that exempts this case does not
+  question the practice; science spares the social cost of insanity, from the film's perspective);
+  *Starbuck* negative (a danger of reproductive technology); *My Sister's Keeper* negative (it
+  condemns creating a person as an object to be used; the dilemma is freedom against healing the
+  sister, and the redemption is to treat her as free); *Boston Legal* "Indecent Proposals"
+  negative; *Creator* negative. The first, second and fourth are written into `3_judgements.md`
+  §4 as worked readings.
 
