@@ -1,0 +1,17 @@
+<!-- dossier: tt0609491; model: claude-opus; sources: https://thetvdb.com/series/i-spy/episodes/233864, https://ctva.biz/US/Spy/ISpy_RobertCulp_BillCosby_01_(1965-66).htm -->
+# I Spy: "Weight of the World" (S1E11, 1965)
+
+Eleventh episode of the first season of *I Spy*, written by Robert Lewin and directed by Paul Wendkos, first aired on 1 December 1965 [https://ctva.biz/US/Spy/ISpy_RobertCulp_BillCosby_01_(1965-66).htm]. Guest stars include Albert Salmi and Rex Ingram [https://thetvdb.com/series/i-spy/episodes/233864]. Web coverage is thin; the dialogue carries most of this dossier.
+
+## Synopsis
+TheTVDB summarises the episode as "A Tokyo seminar on obesity is threatened with a new form of Chinese plague", and its German summary describes a virus specialist who is developing a deadly poison and wants to test it on humans for the first time at a congress in Tokyo, which agents Scotty and Kelly must prevent [https://thetvdb.com/series/i-spy/episodes/233864]. In the dialogue, Dr. Chulock is received by Chinese communist officials ("Comrade Li Wing") who tell him the virus "is very lethal" in water; since human experiments are "necessary" but "not on our people", he is to conduct them in Japan, posing with his staff as doctors at a convention and bringing laboratory equipment [dialogue]. Kelly Robinson and Alexander Scott attend the diet seminar under cover with Dr. Bingham, an American scientist who agrees to help; a participant, Koyo, dies with plague-like symptoms that kill in hours after the virus is put in his water [dialogue]. The agents try to break into the group's laboratory in room 113 to obtain a sample of the culture so that Washington can develop an antitoxin; at the end a decoded message reports "plague virus countermeasures well underway" and a Medal of Valor awarded posthumously to Dr. Bingham [dialogue].
+
+## Genetic content
+The episode is built around a lab-developed bioweapon: a new, fast-acting plague virus that a communist research team tests on unwitting people abroad [dialogue] [https://thetvdb.com/series/i-spy/episodes/233864]. No genetic engineering is described, but the virus is a laboratory weapon ("They have bombs, many bombs. But we have the virus.") and the agents worry that if the virus is compromised its makers will produce a new one with new mutations [dialogue]. The scientists are villains who experiment on humans; the American scientist Bingham, who analyses a smear of the virus for the countermeasure, dies a hero [dialogue].
+
+## Dialogue
+- Official: "The virus is here. It is very lethal. Put in water, it has a devastating effect." ... "Your request for condemned men has been denied and volunteers will not be permitted." — Chulock: "Experiments on people is necessary, comrade." — "But not on our people. A miscalculation could cause an epidemic. You will conduct these experiments in Japan." [dialogue]
+- "They have bombs, many bombs. But we have the virus. Less expensive, but even more deadly." [dialogue]
+- Bingham: "Symptoms are clear and classic. Like plague. Better known as the bubonic plague. ... Except for one peculiar thing. The time element is way off." — "Well, maybe it's a new strain." [dialogue]
+- "We have to get into that lab and get a sample of that virus. Then send it to Washington so they can come up with an antitoxin." [dialogue]
+- "It says, plague virus countermeasures well underway. Congratulations to all the Medal of Valor being awarded posthumously to Dr. Bingham." [dialogue]
