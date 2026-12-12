@@ -1,10 +1,95 @@
-# The 100-work study: handoff (prepared 2026-12-11)
+# The 100-work study: handoff (prepared 2026-12-11; stage 3 prepared 2026-12-12)
 
 For a fresh session that will run the study. Read this first, then `../pilot/HANDOFF.md` (status of
 the codebook after the pilot) and `../pilot/results.md` (what the pilot found). Project rules are in
 `CLAUDE.md`: run Python with `uv run`; agents never commit; each agent gets its own folder; the
 curator decides methodology (ask before changing the codebook, the rulings or the rubric); never
 read or commit `source_data/` (copyrighted books); never touch `/Users/jose/webs/web_jblanca`.
+
+## Start here: launch stage 3, the check run (prepared 2026-12-12)
+
+Everything is decided, written and committed; nothing is running. The next session launches stage
+3, monitors it, analyses it and reports to the curator. **Do not change the coding documents, the
+tension sheet or the rules during the run**: problems go on a list for afterwards (only a problem
+that makes the coding impossible stops the run; ask the curator first).
+
+**Why:** after stage 2 the curator revised the documents (`stage2/results.md` §6, all points
+decided; `pilot/rulings.md`, "After stage 2"). Stage 3 checks the revisions on a small set before
+they are used on the rest of the corpus. The curator's reading of six stage 2 works already agreed
+with the revised rules in all six (`stage2/curator_reading.md`).
+
+**The frozen documents:** `1_foundations.md` (Units revised), `2_facts.md` draft 13,
+`3_judgements.md` draft 10, `6_tensions.md` draft 13, `pilot/tension_sheet.md`,
+`pilot/tension_format.md`, `pilot/format.md`, `pilot/rulings.md`, as committed.
+`pilot/compute_tensions.py` stays frozen and is not run in stage 3.
+
+**The plan:** `stage3/plan.md` and `plan.json`, made by `plan_stage3.py` (seed 20261214).
+- 23 works, all coded in stage 2, so every coding has a before and after. They are in four groups:
+  - **target (13):** stage 2 went wrong in a way a revision addresses;
+  - **units (3):** *Stargate SG-1*, *Stargate Atlantis*, *One Piece*;
+  - **compliance (3):** works the documents now cite as worked readings;
+  - **control (4):** works where everything agreed and nothing should change.
+- Coders A1 (8 works), A2 (9) and A3 (6) code each work once. B1 and B2 code 10 of them again for
+  reliability: nine out-of-sample target works and *Stargate SG-1*.
+- T1 and T2 read all 23 works; J adjudicates.
+- 8 agents in all.
+
+**Steps:**
+1. Render the prompts: `uv run agents/codification/study/render_prompts.py --stage stage3 --scratch
+   <this session's scratchpad> --out <scratchpad>/prompts3`.
+2. Create `stage3/<agent>/` for each agent before launching it. Keep a launch log in
+   `stage3/launch.md` (agent, task id, result) and `stage3/agents.json` (agent -> task id, for the
+   blindness check).
+3. Launch all seven of A1–A3, B1, B2, T1 and T2 at once: `general-purpose` agents, with
+   `run_in_background: true` and the file's text as the prompt. Launch J when T1 and T2 are both
+   done.
+4. As each agent finishes, run `uv run agents/codification/study/stage3/run_scripts/check_coder.py
+   agents/codification/study/stage3/<A or B agent> agents/codification/study/stage3/plan.json`. It
+   checks:
+   - files, nulls and directions;
+   - action orders are unique (new);
+   - in a series coded in units, that each unit has `kind` and that the units pool as
+     `1_foundations.md` says (new).
+
+   Relay each agent's summary to the curator briefly.
+5. **Lessons from stage 2:**
+   - Six agents hit the usage limit. Resume the **same** agent (SendMessage) from its own files.
+   - A coder cut off by a safety classifier is resumed with: keep the `central_conflict` sentences
+     unchanged, code at plot level, and skip a work only if it still cannot be done.
+   - Agents filled required fields with helper defaults. Ask them to record any default in
+     `doubts`.
+   - Check that temporary files stay in each agent's own scratch folder; the prompts now say so.
+6. **After the run:**
+   - Check blindness: `uv run agents/codification/study/stage3/run_scripts/blindness.py
+     agents/codification/study/stage3`. Stage 3 agents must not read `stage2/`: the same works'
+     old codings are there.
+   - Run the usual measures:
+     `uv run agents/codification/study/compare.py --plan agents/codification/study/stage3/plan.json
+     --a agents/codification/study/stage3/A1 agents/codification/study/stage3/A2
+     agents/codification/study/stage3/A3 --b agents/codification/study/stage3/B1
+     agents/codification/study/stage3/B2 --analysts agents/codification/study/stage3/T1
+     agents/codification/study/stage3/T2 --reference agents/codification/study/stage3/J --titles
+     data/titles --title "Study stage 3" --out agents/codification/study/stage3/comparison_tables.md`.
+     Leave out `--computed`; if compare.py insists on it, extend it rather than running the frozen
+     rules.
+   - Run the before-and-after comparison: `uv run agents/codification/study/compare_check.py --plan
+     agents/codification/study/stage3/plan.json --titles data/titles --out
+     agents/codification/study/stage3/check_tables.md`.
+7. **Write `stage3/results.md`.** For each revision, say whether it worked:
+   - **directions by purpose:** *Dual*, *The Witch: Part 2*, *Limitless*;
+   - **practitioners by their genetic work:** *Hobbs & Shaw*, which the curator says is negative;
+     *Children of Auron*; Egghead in *One Piece*;
+   - **biological agents against drugs:** *Warning Sign*, *NightMan*;
+   - **units and pooling;**
+   - **the tension sheet:** adjudications per work against stage 2's 27 on the same works (12
+     presence, 7 answer, 3 mode, 3 number, 2 centrality), and the use of `no_ending`;
+   - **the controls** are unchanged;
+   - **reliability:** direction α and judgement α beside stage 2's (0.75 and 0.76).
+
+   Collect the agents' feedback into one ranked list. **Report to the curator and stop.**
+
+**Cost:** about 33 codings (about 26k output tokens each) + 46 tension analyses (11k) + 1
+adjudication: about 1.4M tokens.
 
 ## Stage 2 has run (2026-12-11, evening)
 
@@ -15,11 +100,11 @@ All 32 agents finished. The results, the ranked feedback and the points for the 
 point 6 (a MacGuffin counts; register does not weigh). Point 2 (minimum weight) is declined: the tier rule and the `mixed` threshold stay.
 Points 4, 5 and 8–10 are decided too (`2_facts.md` draft 13, `6_tensions.md` draft 13, the tension
 sheet and format, `1_foundations.md` Units, `pilot/format.md`, the prompts). Point 7: the curator
-reads the six works in `stage2/curator_reading.md` and gives the value each should have; that tests
-the revised rules before the next run. Nothing is running. The section below is kept as the record of how the run
+read the six works in `stage2/curator_reading.md`: all six agree with the revised rules (2026-12-12).
+Nothing is running. The section below is kept as the record of how the run
 was launched.
 
-## Start here: launch stage 2 (state on 2026-12-11, end of day)
+## Record: how stage 2 was launched (state on 2026-12-11, end of day)
 
 Everything is decided, written and committed; nothing is running. The next session launches stage
 2, monitors it, analyses it and reports to the curator. **Do not change the coding documents, the

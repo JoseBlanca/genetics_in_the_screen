@@ -247,7 +247,8 @@ itself is tested. `analyst_reading` is required: the analyst's own reading of th
 after the derivation and never used to change it. In a series coded in units (`1_foundations.md`, Units),
 every action and every judgement carries `"unit": "arc"` or `"unit": "<episode title>"`, and
 `derived_by_unit` holds, for each unit, its own `science_valence`, `heredity_stance`,
-`overall_portrayal`, `identity_stance`, `working`, `central_conflict` and `analyst_reading`;
+`overall_portrayal`, `identity_stance`, `working`, `central_conflict` and `analyst_reading`, and
+`"kind": "arc"` or `"kind": "episode"`;
 `derived` then pools the units by the rule in `1_foundations.md` (Units: each arc one vote, all
 stand-alone episodes together one vote). In every other work `derived_by_unit` is `{}` and no `unit` is written. The analyst must not look up the work's existing
 `overall_portrayal` in `data/titles/`.

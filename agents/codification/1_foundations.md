@@ -112,8 +112,9 @@ Nothing changes in the project data until a pilot has been run.
 - **Pooling units** (after stage 2): the series entry's values come from the units' derived values,
   not from adding their contributions, so that many short episodes do not outweigh an arc. Each arc
   counts as one vote, and all the stand-alone episodes together count as one vote (their own pooled
-  value, by the same rule). Neutral votes are set aside; among the rest, the result is `mixed` when
-  the smaller side has at least a third of the votes, else the larger side; all neutral gives
+  value, by the same rule). Neutral and mixed votes are set aside; among the positive and negative
+  votes, the result is `mixed` when the smaller side has at least a third of them, else the larger
+  side. With no positive or negative vote, the result is `mixed` if any vote is mixed, else
   neutral. A series of very many episodes with a one-paragraph dossier is coded as one arc and
   marked thin in `doubts`.
 - **An episode that is one part of a serial** (Part I of a two-part story) may take into account
