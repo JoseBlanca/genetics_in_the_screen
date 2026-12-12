@@ -1,0 +1,219 @@
+{
+  "imdb_id": "tt6078822",
+  "analyst": "A2",
+  "central_conflict": "A hired driver carrying a cloned young woman sold as a specimen must choose between finishing the job and protecting her from the mercenary who treats her as cargo.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "illegal human cloning",
+      "cues": "the cloning is premise; 'Message: Not stated'; the maker ends as a mother",
+      "evidence": [
+        "action 1",
+        "action 11"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "unmarked",
+      "direction": -1,
+      "direction_reason": "halting the illegal cloning",
+      "cues": "the FBI pursues the protagonists; no judgement",
+      "evidence": [
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "delivering a made person sold as a 'specimen' uses her as a means, carrying on the practice",
+      "cues": "she is 'a package'; the Driver turns against the job",
+      "evidence": [
+        "action 3",
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "cruelty to a made being by a mercenary, not by its maker (identity_stance)",
+      "cues": "'treats Lily as an object rather than a human being'",
+      "evidence": [
+        "action 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protecting a made being from cruelty",
+      "cues": "the protagonist's turn",
+      "evidence": [
+        "action 5"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "fight; no genetic content",
+      "cues": "the protagonist defeats the mercenaries",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "arrest of the mercenary",
+      "cues": "ends the antagonist's story",
+      "evidence": [
+        "action 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 11,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "the maker takes her product as a daughter: a kinship act",
+      "cues": "'Lily is surprised by this revelation'",
+      "evidence": [
+        "action 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "LI",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "a product",
+      "cues": "protagonist",
+      "evidence": [
+        "action 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "DR",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "no genetic work",
+      "cues": "protagonist who protects her",
+      "evidence": [
+        "actions 5, 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "HO",
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "not a practitioner",
+      "cues": "'ruthless', treats her as an object",
+      "evidence": [
+        "actions 3, 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "NP",
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "the maker",
+      "cues": "'The sources do not explicitly state how the work presents her character'",
+      "evidence": [
+        "actions 1, 11"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "PC",
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "the illegal cloning practice",
+      "cues": "",
+      "evidence": [
+        "actions 1, 2"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "HO",
+      "action": 8,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "arrested after his cruelty and pursuit"
+    },
+    {
+      "participant": "LI",
+      "action": 11,
+      "fate_earned": "unmarked",
+      "fate_just": "unmarked",
+      "cues": "taken into her maker's 'maternal custody'; the dossier gives only her surprise"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "NP",
+      "ethics": "unmarked",
+      "cues": "nothing in the dossier on how she weighs her clones",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "person_defines",
+    "working": "tier actions: 3:-1; decides: +0 / -1 (smaller side 0/1) -> negative"
+  },
+  "analyst_reading": {
+    "value": "neutral",
+    "reason": "An action chase whose cargo is a clone; the cruelty condemned is a mercenary's, and the maker ends as a mother, so the science itself is not judged."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 3, direction",
+      "chosen": "+1 (using a made person as a means)",
+      "alternative": "0 (a transport job for money)",
+      "why": "the worked reading on using a made person carries on the practice; but the buyer is the maker and the act is a delivery"
+    },
+    {
+      "where": "derived vs reading",
+      "chosen": "negative",
+      "alternative": "neutral",
+      "why": "one condemned act decides the top tier; to the curator"
+    },
+    {
+      "where": "identity_stance",
+      "chosen": "person_defines",
+      "alternative": "unmarked",
+      "why": "the Driver protects her as a person against a man who treats her as an object"
+    }
+  ]
+}

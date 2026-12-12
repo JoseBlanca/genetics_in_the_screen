@@ -1,0 +1,179 @@
+{
+ "imdb_id": "tt3847626",
+ "analyst": "A3",
+ "central_conflict": "A detective hunting the killer of two girls turns to a scientist's untried new method, while the scientist's devotion to his lab strains his family life.",
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "a murder; not about genetics",
+   "cues": "'vicious murders'; the killer is caught",
+   "evidence": [
+    "action 1"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the discovery of a genetic method: knowledge gained by genetic testing",
+   "cues": "called 'remarkable'; it catches the killer; the series is the story of this discovery",
+   "evidence": [
+    "action 2",
+    "action 5",
+    "the series tells the true story of the discovery of DNA fingerprinting [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "urging a DNA test to identify a person: forensics alone is no view of genetics (§4)",
+   "cues": "the detective's bet on the new method pays off",
+   "evidence": [
+    "action 3",
+    "action 5"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a test used only to identify a person",
+   "cues": "the first DNA manhunt catches the killer",
+   "evidence": [
+    "action 4",
+    "The killer, Colin Pitchfork, is caught through the DNA manhunt [wikipedia_en]"
+   ]
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "an arrest",
+   "cues": "the resolution",
+   "evidence": [
+    "action 5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "KF",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "genetic knowledge: a method to read a person's DNA",
+   "cues": "it solves the case",
+   "evidence": [
+    "actions 2, 4, 5"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "PD",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "forensic identification by DNA (§4: a test used only to identify points 0)",
+   "cues": "",
+   "evidence": [
+    "actions 3, 4"
+   ]
+  },
+  {
+   "element": "participant",
+   "ref": "AJ",
+   "judgement": "endorsed",
+   "direction": 1,
+   "direction_reason": "the practitioner whose genetic work the work celebrates",
+   "cues": "his method catches a double murderer; the cost to his family is shown but not blamed on the science",
+   "evidence": [
+    "actions 2, 4",
+    "obligatory scenes where Jeffreys misses a school play ... 'Your dinner's in the dog' [wikipedia_en]"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "DB",
+   "judgement": "endorsed",
+   "direction": 0,
+   "direction_reason": "a protagonist, not a practitioner",
+   "cues": "his conviction and his bet on DNA are vindicated",
+   "evidence": [
+    "actions 3-5"
+   ],
+   "minimum_set": "yes"
+  },
+  {
+   "element": "participant",
+   "ref": "CP",
+   "judgement": "condemned",
+   "direction": 0,
+   "direction_reason": "the murderer; not a practitioner",
+   "cues": "caught",
+   "evidence": [
+    "actions 1, 5"
+   ],
+   "minimum_set": "yes"
+  }
+ ],
+ "fate_earned": [
+  {
+   "participant": "CP",
+   "action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "cues": "caught for his murders through the DNA manhunt"
+  },
+  {
+   "participant": "VI",
+   "action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "cues": "two schoolgirls murdered"
+  }
+ ],
+ "scientist_ethics": [
+  {
+   "participant": "AJ",
+   "ethics": "unmarked",
+   "cues": "his weighing of family against work is shown as neglect, not as a weighing of people against the work's subjects",
+   "changes": []
+  }
+ ],
+ "judgement_changes": [],
+ "derived": {
+  "science_valence": "positive",
+  "heredity_stance": "unmarked",
+  "overall_portrayal": "positive",
+  "identity_stance": "unmarked",
+  "working": "tier actions: 2:+1 (+1/-0); -> tier actions decides: positive; tier abstract: KF:+1 (+1/-0); tier practitioners: AJ:+1 (+1/-0). heredity and identity: no idea coded."
+ },
+ "analyst_reading": {
+  "value": "positive",
+  "reason": "a true story of a genetic discovery that catches a child-killer; the scientist is a stock workaholic, but his science is the hero."
+ },
+ "derived_by_unit": {},
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 2 against actions 3-4",
+   "chosen": "the discovery +1, its forensic use 0",
+   "alternative": "all 0 (forensics) or all +1",
+   "why": "§4 says a test used only to identify points 0, and that 'forensics alone is no view of genetics'; but this work is about the genetic science behind the forensics. Only the discovery act carries the work's view by the rule; a work celebrating DNA fingerprinting rests on one action."
+  },
+  {
+   "where": "scientist_ethics of AJ",
+   "chosen": "unmarked",
+   "alternative": "conflicted",
+   "why": "§3.3 asks about weighing people against the work; the people he neglects are his family, not research subjects. The slot does not cover the work-life cost the dossier stresses."
+  }
+ ]
+}

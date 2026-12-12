@@ -1,0 +1,151 @@
+{
+  "imdb_id": "tt4981310",
+  "analyst": "B2",
+  "central_conflict": "A drug-enhanced consultant, restless under FBI supervision, defies his handlers to expose a biolab owner who used a virus aimed at a genetic marker to murder a general whose vote threatened his weapons-research funding.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "making a genetically targeted virus is a genetic intervention",
+      "cues": "made in a weapons lab and used to murder; its maker is arrested",
+      "evidence": [
+        "action 1 purpose weapon",
+        "action 2",
+        "action 7"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "deploying the genetic weapon, to keep weapons research funded, advances the practice",
+      "cues": "murder for funding; kills three men who were not the target",
+      "evidence": [
+        "action 2 purpose preserve, motive wealth; SF, OV life:harm",
+        "he released the virus to kill a general whose swing vote threatened funding for biological-weapons research"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "an investigation aimed at a crime, not at the practice",
+      "cues": "the protagonist's deduction solves the case, though against orders",
+      "evidence": [
+        "action 3 defies ban"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "an arrest aimed at a crime",
+      "cues": "the case closes with the culprit arrested",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "PB",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "the research practice the murder protects",
+      "cues": "its funding is the motive for murder; the targeted virus is called a breakthrough only by the detective accusing its maker",
+      "evidence": [
+        "action 2 purpose preserve",
+        "\"That virus your lab made, it's a massive breakthrough.\""
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "BF",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "the investigator; no genetic work",
+      "cues": "protagonist; solves the case",
+      "evidence": [
+        "actions 3, 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "MA",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "maker of the genetic weapon",
+      "cues": "antagonist; lies, is exposed by his own employee and arrested",
+      "evidence": [
+        "actions 1, 2, 5, 7"
+      ],
+      "minimum_set": "yes"
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "MA",
+      "action": 7,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "arrested for the murder he committed with his virus"
+    },
+    {
+      "participant": "SF",
+      "action": 2,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "killed by a virus he did not know of"
+    },
+    {
+      "participant": "OV",
+      "action": 2,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "killed as by-standers carrying the marker"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "MA",
+      "ethics": "indifferent",
+      "cues": "kills to protect funding; three bystanders die (action 2)",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "Tier 1: actions 1 and 2, direction +1, condemned: -2; actions 3 and 7 direction 0. Negative. Tiers 2 (PB -1) and 3 (MA -1) agree. No idea participants: heredity and identity unmarked."
+  },
+  "analyst_reading": {
+    "value": "negative",
+    "reason": "A case of the week in which genetic engineering is the murder weapon of a weapons researcher; nothing in the episode shows the science doing good."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 3, direction",
+      "chosen": "0",
+      "alternative": "-1 (exposing a secret programme)",
+      "why": "Brian's inquiry exposes a secret genetic weapon, but it is done to solve a murder; I applied 'a police step aimed at a crime'"
+    },
+    {
+      "where": "PB judgement",
+      "chosen": "condemned",
+      "alternative": "unmarked",
+      "why": "the episode never judges weapons research as such; it is condemned only through the murder done to protect it"
+    }
+  ]
+}

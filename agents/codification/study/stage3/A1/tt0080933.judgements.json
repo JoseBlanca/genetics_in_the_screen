@@ -1,0 +1,178 @@
+{
+  "imdb_id": "tt0080933",
+  "analyst": "A1",
+  "central_conflict": "A small Florida Keys community must survive crabs grown monstrous and murderous, while it argues over whether a nuclear spill, lab tinkering or outsiders are to blame.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "the mutation, by lab tinkering (one of the two candidate causes), is a genetic intervention that the work shows producing the killer crabs",
+      "cues": "its only consequences are the crab attacks and deaths (actions 2, 4); nobody defends it",
+      "evidence": "action 2 outcomes life:harm; 'genetic tinkering ... Consequences: The creation of giant crabs that attack and kill people'"
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "acts of the altered animals themselves",
+      "cues": "deaths of locals",
+      "evidence": [
+        "action 2"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a wrong accusation against immigrants; says nothing about genetics",
+      "cues": "the dossier records the blame but no framing of it from the story",
+      "evidence": [
+        "action 3"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "act of the product",
+      "cues": "the giant crab tears the house apart",
+      "evidence": [
+        "action 4"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "direction": -1,
+      "direction_reason": "the protagonists destroy the monster to end a threat that comes from its mutation",
+      "cues": "the film ends with the crab's death; the cast's struggle is the climax",
+      "evidence": [
+        "action 5",
+        "'The film ends with the death of the giant crab via this injection [web_1]'"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "PA",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist, not a maker",
+      "cues": "he survives and kills the monster",
+      "evidence": [
+        "action 5"
+      ],
+      "tier": "other",
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "JA",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist, no genetic role",
+      "cues": "the reporter lead who survives",
+      "evidence": [
+        "action 4"
+      ],
+      "tier": "other",
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "GC",
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "product as such",
+      "cues": "it attacks and is killed",
+      "evidence": [
+        "actions 4, 5"
+      ],
+      "tier": "other",
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "MC",
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "the scientist implied to do the tinkering",
+      "cues": "'How the work presents them: Not stated in the sources.'",
+      "evidence": [
+        "participant MC"
+      ],
+      "tier": "practitioner"
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "GC",
+      "action": 5,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "killed after its attacks (action 4); the ending the film chooses"
+    },
+    {
+      "participant": "LO",
+      "action": 2,
+      "fate_earned": "no",
+      "fate_just": "unmarked",
+      "cues": "locals killed at random by the crabs"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "MC",
+      "ethics": "unmarked",
+      "cues": "nothing about his work or conduct is stated",
+      "changes": []
+    },
+    {
+      "participant": "PA",
+      "ethics": "unmarked",
+      "cues": "assistant; only his part in the final fight is stated",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "actions: 1:-1, 5:-1; decided by tier 'actions': +0 / -2 -> negative"
+  },
+  "analyst_reading": {
+    "value": "negative",
+    "reason": "A creature feature whose monsters come from radiation or 'genetic tinkering' at a lab: genetics appears only as a possible source of killer mutants, a weak but negative image."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 1, direction",
+      "chosen": "+1",
+      "alternative": "0",
+      "why": "The agent is contested between a nuclear spill (not a genetic intervention) and lab tinkering (one); I read the work as at least suggesting the genetic one. Under the spill reading the act would point 0 and only action 5 would decide (still negative)."
+    },
+    {
+      "where": "action 5, direction",
+      "chosen": "-1",
+      "alternative": "0",
+      "why": "Ending a threat that comes from the being's making points -1; whether a mutation of contested cause counts as 'making' is not settled."
+    },
+    {
+      "where": "evidence",
+      "chosen": "thin dossier from one review",
+      "alternative": "",
+      "why": "The dossier gives almost no framing; most judgements rest on consequences only."
+    }
+  ]
+}

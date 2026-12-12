@@ -1,0 +1,170 @@
+{
+  "imdb_id": "tt4981310",
+  "analyst": "A1",
+  "central_conflict": "A drug-enhanced consultant chafing under FBI control breaks the rules to prove that a string of strokes are murders, committed by a lab owner who would kill a general to keep weapons research funded.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "making a genetically targeted virus",
+      "cues": "a murder weapon made by the episode's culprit for weapons funding",
+      "evidence": [
+        "actions 1, 2",
+        "'the culprit is Miles Amos'"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "deploying a genetic weapon",
+      "cues": "kills three young men; the culprit is arrested",
+      "evidence": [
+        "actions 2, 3, 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "act of a pathogen",
+      "cues": "deaths of innocent men",
+      "evidence": [
+        "action 3"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "forensic inference aimed at a crime",
+      "cues": "the protagonist solves the case, though against orders",
+      "evidence": [
+        "action 4"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "explaining the genetic method of a crime",
+      "cues": "the hero's insight",
+      "evidence": [
+        "action 5"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "a lie to escape justice; it hides the programme only on the way",
+      "cues": "the culprit's denial, disproved",
+      "evidence": [
+        "action 6"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "handing over evidence of a crime",
+      "cues": "leads to the arrest",
+      "evidence": [
+        "action 7"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "arrest for the crime",
+      "cues": "the case's resolution",
+      "evidence": [
+        "action 8"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "MA",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "maker of the genetic weapon",
+      "cues": "the culprit, arrested",
+      "evidence": [
+        "actions 1, 2, 6, 8"
+      ],
+      "tier": "practitioner",
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "BF",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist; no genetic work",
+      "cues": "solves the case",
+      "evidence": [
+        "actions 4, 5"
+      ],
+      "tier": "other",
+      "minimum_set": "yes"
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "MA",
+      "action": 8,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "arrested for the murders he committed with his virus"
+    },
+    {
+      "participant": "VI",
+      "action": 3,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "killed for carrying a common genetic marker"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "MA",
+      "ethics": "indifferent",
+      "cues": "kills marker carriers to save weapons funding (actions 1-3)",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "unmarked",
+    "working": "actions: 1:-1, 2:-1; decided by tier 'actions': +0 / -2 -> negative"
+  },
+  "analyst_reading": {
+    "value": "negative",
+    "reason": "Genetic targeting appears only as a murder weapon made by a biological-weapons researcher; the hero's genetic knowledge solves the crime but praises no practice."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "actions 6 and 7, direction",
+      "chosen": "0",
+      "alternative": "+1 for the lie, -1 for the employee's disclosure",
+      "why": "Both touch the secret weapon, but the dossier presents them as steps of a murder case, not acts for or against the research."
+    }
+  ]
+}

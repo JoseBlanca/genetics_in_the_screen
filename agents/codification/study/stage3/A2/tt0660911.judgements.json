@@ -1,0 +1,197 @@
+{
+  "imdb_id": "tt0660911",
+  "analyst": "A2",
+  "central_conflict": "A vampire countess who wants to become human again needs the blood of the hero's father, and must break free of the vampire who controls her while the hero protects his father and his own secret.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "unmarked",
+      "direction": 1,
+      "direction_reason": "taking a man's blood for his DNA sequence advances her genetic transformation",
+      "cues": "the victim is the hero's friend, but the work never holds Erica to account for it and the dossier hedges who drained him",
+      "evidence": [
+        "action 1"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "Volkov blocks her genetic cure only to keep power over her (another end)",
+      "cues": "antagonist kidnaps the hero's father",
+      "evidence": [
+        "action 5 (purpose control)",
+        "His blood will put you beyond my power. [dialogue]"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "personal liberation",
+      "cues": "she breaks free of a possessive controller and becomes an ally",
+      "evidence": [
+        "action 6"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "destroying a vampire; no genetic content",
+      "cues": "the hero defeats the antagonist",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "a genetic transformation that succeeds",
+      "cues": "she becomes human, is freed, and keeps the hero's secret; 'Erica, the practitioner, is a sympathetic figure'",
+      "evidence": [
+        "action 9",
+        "action 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 11,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "keeping the hero's identity secret",
+      "cues": "she promises to keep NightMan's secret",
+      "evidence": [
+        "action 11"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ER",
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "the practitioner of her own DNA manipulation",
+      "cues": "sympathetic; her aim is to be free; she ends human and allied with the hero",
+      "evidence": [
+        "actions 6, 9, 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "VO",
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "not a practitioner",
+      "cues": "possessive controller, destroyed",
+      "evidence": [
+        "actions 5, 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "JO",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "no genetic work",
+      "cues": "protagonist",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "PD",
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "the practice of DNA manipulation to become human",
+      "cues": "it works and frees her",
+      "evidence": [
+        "action 9"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "VO",
+      "action": 7,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "the controller is destroyed after kidnapping Frank"
+    },
+    {
+      "participant": "ER",
+      "action": 9,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "her years of DNA work make her human"
+    },
+    {
+      "participant": "KE",
+      "action": 1,
+      "fate_earned": "no",
+      "fate_just": "unmarked",
+      "cues": "drained of blood for his DNA; the work does not dwell on it"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "ER",
+      "ethics": "unmarked",
+      "cues": "she may have drained Keith and lures Frank for blood, but the dossier does not show her weighing it",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [
+    {
+      "participant": "ER",
+      "value": "endorsed",
+      "after": 6,
+      "because_of": [
+        6,
+        "development"
+      ],
+      "from": "contested"
+    }
+  ],
+  "derived": {
+    "science_valence": "positive",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "positive",
+    "identity_stance": "unmarked",
+    "working": "tier actions: 9:+1; decides: +1 / -0 (smaller side 0/1) -> positive"
+  },
+  "analyst_reading": {
+    "value": "positive",
+    "reason": "A pseudo-genetic cure lets a sympathetic vampire become human and free; genetics is a benign gloss."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 1, judgement",
+      "chosen": "unmarked",
+      "alternative": "condemned",
+      "why": "a killing for DNA of the hero's friend, but the work rewards the agent and the dossier does not say she did it"
+    },
+    {
+      "where": "judgement change of ER",
+      "chosen": "contested -> endorsed after 6",
+      "alternative": "endorsed throughout",
+      "why": "she lures the hero's father before defying Volkov"
+    }
+  ]
+}

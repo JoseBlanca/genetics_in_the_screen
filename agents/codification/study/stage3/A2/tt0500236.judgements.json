@@ -1,0 +1,272 @@
+{
+  "imdb_id": "tt0500236",
+  "analyst": "A2",
+  "central_conflict": "A tyrant plagues and invades an isolated world to seize its cloning plant so she can reproduce herself, and the world's people must save their own future generations from her.",
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "a biological weapon used to seize a cloning technology: it advances genetic intervention",
+      "cues": "antagonist; self-serving motive; harm to an innocent pilot and a whole population",
+      "evidence": [
+        "action 1 (purpose weapon, acquire)",
+        "action 2"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "withholding non-genetic treatment; says nothing about genetics",
+      "cues": "the antagonist lets patients suffer for leverage",
+      "evidence": [
+        "action 4 (care, success stopped)"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "making a cloned batch from the tyrant's cells advances cloning for her own reproduction",
+      "cues": "instigated by the antagonist for herself ('You simply want to reproduce'); it ends in the death of the batch and of Zelda",
+      "evidence": [
+        "action 5 (instigator SE, purpose reproduce)",
+        "action 11"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "seizing the cloning plant to acquire the technology keeps the practice going in her hands",
+      "cues": "antagonist's conquest; harm to the Aurons",
+      "evidence": [
+        "action 6 (purpose acquire, control)"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "political killing; no genetic content",
+      "cues": "antagonist kills Auron's leaders",
+      "evidence": [
+        "action 7"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "compassion for products as such points 0 (to identity_stance)",
+      "cues": "Zelda dies trying to save even Servalan's children; the work gives her the line",
+      "evidence": [
+        "action 10",
+        "'Even Servalan's children must have a chance, Cally.' [dialogue]"
+      ]
+    },
+    {
+      "element": "action",
+      "ref": 11,
+      "judgement": "condemned",
+      "direction": 0,
+      "direction_reason": "destroying the batch to punish a supposed rival touches the cloning only on the way to another end",
+      "cues": "antagonist's act on false information; kills Zelda and her own children",
+      "evidence": [
+        "action 11 (purpose punish, caused_by 9)"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 12,
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "saving the gene stock to found a new colony keeps Auron's cloning practice going",
+      "cues": "sympathetic scientists and protagonists save 'the planet's future'",
+      "evidence": [
+        "action 12",
+        "The Aurons' 'gene stock' is the planet's future, evacuated to found a new colony"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "action",
+      "ref": 13,
+      "judgement": "unmarked",
+      "direction": 0,
+      "direction_reason": "a personal bond; nothing about genetics",
+      "cues": "Cally chooses the crew; no cue",
+      "evidence": [
+        "action 13"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "SE",
+      "judgement": "condemned",
+      "direction": 1,
+      "direction_reason": "she sponsors and instigates the cloning of herself",
+      "cues": "antagonist; self-serving; ends with her children dead by her own order",
+      "evidence": [
+        "actions 1, 5, 6, 7, 11"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "CA",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonist, no genetic work",
+      "cues": "series protagonist",
+      "evidence": [
+        "action 13"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "LC",
+      "judgement": "endorsed",
+      "direction": 0,
+      "direction_reason": "protagonists, no genetic work",
+      "cues": "series protagonists, help save the brood",
+      "evidence": [
+        "action 12"
+      ],
+      "minimum_set": "yes"
+    },
+    {
+      "element": "participant",
+      "ref": "FR",
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "the scientist who perfected Auron's cloning (practitioner)",
+      "cues": "frees the crew, saves the gene stock; 'The Auron scientists, Franton and Zelda, are sympathetic'",
+      "evidence": [
+        "actions 8, 12"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "ZE",
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "a scientist of the cloning facility (practitioner)",
+      "cues": "sympathetic; dies protecting the clone children",
+      "evidence": [
+        "action 10"
+      ]
+    },
+    {
+      "element": "participant",
+      "ref": "PC",
+      "judgement": "endorsed",
+      "direction": 1,
+      "direction_reason": "Auron's cloning practice itself",
+      "cues": "'Auron's most elegant achievement'; its gene stock is the planet's future and is saved",
+      "evidence": [
+        "action 12",
+        "Their bio-replication plant. Auron's most elegant achievement. [dialogue]"
+      ]
+    }
+  ],
+  "fate_earned": [
+    {
+      "participant": "SE",
+      "action": 11,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "she loses her children by the barrage she ordered for her own revenge"
+    },
+    {
+      "participant": "ZE",
+      "action": 11,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "dies saving children who are not hers; a sacrifice that atones for nothing"
+    },
+    {
+      "participant": "SC",
+      "action": 11,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "the unborn clones die for a lie and their mother's suspicion"
+    },
+    {
+      "participant": "AL",
+      "action": 7,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "cues": "shot by the invader"
+    },
+    {
+      "participant": "FR",
+      "action": 12,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "cues": "the scientist who saved the brood leaves to found a new colony"
+    }
+  ],
+  "scientist_ethics": [
+    {
+      "participant": "FR",
+      "ethics": "unmarked",
+      "cues": "agrees to clone the tyrant after she cures him, then saves the crew and the gene stock; no weighing shown",
+      "changes": []
+    },
+    {
+      "participant": "ZE",
+      "ethics": "scrupulous",
+      "cues": "weighs even Servalan's children first and dies for them (action 10)",
+      "changes": []
+    }
+  ],
+  "judgement_changes": [],
+  "derived": {
+    "science_valence": "negative",
+    "heredity_stance": "unmarked",
+    "overall_portrayal": "negative",
+    "identity_stance": "person_defines",
+    "working": "tier actions: 1:-1, 5:-1, 6:-1, 12:+1; decides: +1 / -3 (smaller side 1/4) -> negative"
+  },
+  "analyst_reading": {
+    "value": "mixed",
+    "reason": "Auron's cloning is admired and saved as the planet's future, while the tyrant's attempt to seize it for her own reproduction is condemned; the derivation counts her acts as genetics' and comes out negative."
+  },
+  "derived_by_unit": {},
+  "proposals": [],
+  "doubts": [
+    {
+      "where": "action 5, judgement",
+      "chosen": "condemned",
+      "alternative": "contested",
+      "why": "sympathetic scientists clone at the villain's request and Zelda defends the resulting children; the act is the villain's scheme"
+    },
+    {
+      "where": "identity_stance",
+      "chosen": "person_defines",
+      "alternative": "unmarked",
+      "why": "'the clone children themselves are presented as people worth saving, Servalan's included' is the dossier writer's reading, backed by Zelda's line"
+    },
+    {
+      "where": "derived vs reading",
+      "chosen": "negative",
+      "alternative": "mixed",
+      "why": "the tier rule lets the villain's three acts toward cloning outweigh the endorsed rescue of the practice; to the curator"
+    }
+  ]
+}

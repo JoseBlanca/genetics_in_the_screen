@@ -1,0 +1,7319 @@
+{
+ "validation": {
+  "parse_errors": [],
+  "unknown_terms": {
+   "kind=arc": 14,
+   "kind=episode": 12
+  },
+  "nulls": [],
+  "missing_files": [],
+  "minimum_set_gaps": [
+   "A2/tt20562862: participant BF (protagonist)",
+   "A2/tt20562862: participant AA (protagonist)",
+   "A2/tt8589698: action 13 (ends a story (life harm))"
+  ],
+  "counts": {
+   "A1": 16,
+   "A2": 18,
+   "A3": 12,
+   "B1": 10,
+   "B2": 10,
+   "T1": 23,
+   "T2": 23,
+   "J": 23
+  },
+  "coverage": {
+   "A": {
+    "works": 23,
+    "missing": [],
+    "extra": []
+   },
+   "B": {
+    "works": 10,
+    "missing": [],
+    "extra": []
+   }
+  },
+  "adjudication": {},
+  "format_gaps": []
+ },
+ "coders": {
+  "works": [
+   "tt0080933",
+   "tt0090293",
+   "tt0118480",
+   "tt0660911",
+   "tt0708912",
+   "tt20562862",
+   "tt2234222",
+   "tt4981310",
+   "tt6078822",
+   "tt8589698"
+  ],
+  "units": {
+   "participants_A": 158,
+   "participants_B": 157,
+   "participants_matched": 146,
+   "ideas_A": 39,
+   "ideas_B": 43,
+   "ideas_matched": 31,
+   "actions_A": 156,
+   "actions_B": 161,
+   "actions_aligned": 140,
+   "actions_same_act": 129,
+   "relations_A": 102,
+   "relations_B": 108,
+   "relations_matched": 72,
+   "judged_A": 218,
+   "judged_B": 230,
+   "judged_both": 177
+  },
+  "slots": {
+   "participant.kind": {
+    "n": 146,
+    "alpha": 0.9112489198393737,
+    "agree": 0.958904109589041,
+    "jaccard": 0.9691780821917808
+   },
+   "participant.hybrid": {
+    "n": 146,
+    "alpha": 0.4965397923875433,
+    "agree": 0.9863013698630136,
+    "jaccard": 0.9863013698630136
+   },
+   "participant.collectivity": {
+    "n": 146,
+    "alpha": 0.9332476946368766,
+    "agree": 0.9657534246575342,
+    "jaccard": 0.9657534246575342
+   },
+   "participant.origin": {
+    "n": 146,
+    "alpha": 0.8318459069020867,
+    "agree": 0.9383561643835616,
+    "jaccard": 0.9383561643835616
+   },
+   "participant.genetic_status": {
+    "n": 146,
+    "alpha": 0.8064070416048309,
+    "agree": 0.910958904109589,
+    "jaccard": 0.9292237442922374
+   },
+   "participant.variant_origin": {
+    "n": 146,
+    "alpha": 0.7658052400965751,
+    "agree": 0.9383561643835616,
+    "jaccard": 0.9383561643835616
+   },
+   "participant.knows_origin": {
+    "n": 146,
+    "alpha": 0.616778991401348,
+    "agree": 0.8835616438356164,
+    "jaccard": 0.8835616438356164
+   },
+   "participant.mind": {
+    "n": 146,
+    "alpha": 0.4889669389936627,
+    "agree": 0.8424657534246576,
+    "jaccard": 0.8424657534246576
+   },
+   "participant.life_stage": {
+    "n": 146,
+    "alpha": 0.737627729913845,
+    "agree": 0.8767123287671232,
+    "jaccard": 0.8767123287671232
+   },
+   "participant.sex": {
+    "n": 146,
+    "alpha": 0.8339725506355193,
+    "agree": 0.8767123287671232,
+    "jaccard": 0.8767123287671232
+   },
+   "participant.gender": {
+    "n": 146,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.expertise": {
+    "n": 146,
+    "alpha": 0.7943644554367989,
+    "agree": 0.8356164383561644,
+    "jaccard": 0.8527397260273972
+   },
+   "participant.affiliation": {
+    "n": 146,
+    "alpha": 0.7984891406987724,
+    "agree": 0.8493150684931506,
+    "jaccard": 0.8493150684931506
+   },
+   "participant.real_person": {
+    "n": 146,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.narrative_role": {
+    "n": 146,
+    "alpha": 0.6971994291830181,
+    "agree": 0.7602739726027398,
+    "jaccard": 0.7602739726027398
+   },
+   "participant.attitude_to_own_work": {
+    "n": 146,
+    "alpha": 0.7022147503837439,
+    "agree": 0.9041095890410958,
+    "jaccard": 0.9041095890410958
+   },
+   "participant.method": {
+    "n": 146,
+    "alpha": 0.8437284234752589,
+    "agree": 0.952054794520548,
+    "jaccard": 0.952054794520548
+   },
+   "participant.life_outside_work": {
+    "n": 146,
+    "alpha": 0.8221407288562915,
+    "agree": 0.9452054794520548,
+    "jaccard": 0.9452054794520548
+   },
+   "participant.manner": {
+    "n": 146,
+    "alpha": 0.9442020996117156,
+    "agree": 0.9726027397260274,
+    "jaccard": 0.9726027397260274
+   },
+   "participant.practical_sense": {
+    "n": 146,
+    "alpha": 0.9578077424967377,
+    "agree": 0.9794520547945206,
+    "jaccard": 0.9794520547945206
+   },
+   "participant.warmth": {
+    "n": 146,
+    "alpha": 0.9584859004232251,
+    "agree": 0.9794520547945206,
+    "jaccard": 0.9794520547945206
+   },
+   "participant.fixation": {
+    "n": 146,
+    "alpha": 0.9578077424967377,
+    "agree": 0.9794520547945206,
+    "jaccard": 0.9794520547945206
+   },
+   "participant.mental_state": {
+    "n": 146,
+    "alpha": 0.9578077424967377,
+    "agree": 0.9794520547945206,
+    "jaccard": 0.9794520547945206
+   },
+   "action.act": {
+    "n": 140,
+    "alpha": 0.9133662667607622,
+    "agree": 0.9214285714285714,
+    "jaccard": 0.9214285714285714
+   },
+   "action.agency": {
+    "n": 140,
+    "alpha": 0.7635259217403588,
+    "agree": 0.9571428571428572,
+    "jaccard": 0.9571428571428572
+   },
+   "action.stance": {
+    "n": 140,
+    "alpha": 0.8771736737838433,
+    "agree": 0.9857142857142858,
+    "jaccard": 0.9857142857142858
+   },
+   "action.technique": {
+    "n": 140,
+    "alpha": 0.7891808346213292,
+    "agree": 0.8428571428571429,
+    "jaccard": 0.8428571428571429
+   },
+   "action.trait": {
+    "n": 140,
+    "alpha": 0.683259942204486,
+    "agree": 0.7642857142857142,
+    "jaccard": 0.8136904761904762
+   },
+   "action.by_heredity": {
+    "n": 140,
+    "alpha": 0.63671875,
+    "agree": 0.9428571428571428,
+    "jaccard": 0.9428571428571428
+   },
+   "action.by_omission": {
+    "n": 140,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "action.defies": {
+    "n": 140,
+    "alpha": 0.7136013686911891,
+    "agree": 0.9142857142857143,
+    "jaccard": 0.9142857142857143
+   },
+   "action.expression": {
+    "n": 140,
+    "alpha": 0.7240551042034616,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "action.purpose": {
+    "n": 140,
+    "alpha": 0.6828601585969851,
+    "agree": 0.7,
+    "jaccard": 0.7428571428571429
+   },
+   "action.motive": {
+    "n": 140,
+    "alpha": 0.6650660264105641,
+    "agree": 0.7214285714285714,
+    "jaccard": 0.738095238095238
+   },
+   "action.success": {
+    "n": 140,
+    "alpha": 0.6208408224102406,
+    "agree": 0.7785714285714286,
+    "jaccard": 0.7785714285714286
+   },
+   "action.backstory": {
+    "n": 140,
+    "alpha": 0.6359286646367985,
+    "agree": 0.9142857142857143,
+    "jaccard": 0.9142857142857143
+   },
+   "action.revealed_late": {
+    "n": 140,
+    "alpha": 0.3912727272727272,
+    "agree": 0.9785714285714285,
+    "jaccard": 0.9785714285714285
+   },
+   "action.technique(sentinels merged)": {
+    "n": 140,
+    "alpha": 0.7682999169533753,
+    "agree": 0.85,
+    "jaccard": null
+   },
+   "action.by_omission(yes/not)": {
+    "n": 140,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": null
+   },
+   "action.agents": {
+    "n": 140,
+    "alpha": 0.7688483844241922,
+    "agree": 0.7714285714285715,
+    "jaccard": 0.7982142857142858
+   },
+   "action.instigator": {
+    "n": 140,
+    "alpha": 0.5058198380566801,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "action.beneficiary": {
+    "n": 140,
+    "alpha": 0.6842396167815971,
+    "agree": 0.6928571428571428,
+    "jaccard": 0.7638095238095238
+   },
+   "action.patients": {
+    "n": 140,
+    "alpha": 0.6482982171799028,
+    "agree": 0.65,
+    "jaccard": 0.7458333333333333
+   },
+   "patient.role": {
+    "n": 166,
+    "alpha": 0.9818754277891855,
+    "agree": 0.9879518072289156,
+    "jaccard": null
+   },
+   "patient.consent": {
+    "n": 166,
+    "alpha": 0.6984447192034879,
+    "agree": 0.8313253012048193,
+    "jaccard": null
+   },
+   "patient.outcomes(domain,valence)": {
+    "n": 166,
+    "alpha": 0.798995679084433,
+    "agree": 0.8433734939759037,
+    "jaccard": 0.8669678714859437
+   },
+   "patient.outcome_valences": {
+    "n": 166,
+    "alpha": 0.8820352550922499,
+    "agree": 0.9216867469879518,
+    "jaccard": null
+   },
+   "relation.known_at_start": {
+    "n": 72,
+    "alpha": 0.4679360910483694,
+    "agree": 0.7638888888888888,
+    "jaccard": null
+   },
+   "relation.revealed_late": {
+    "n": 72,
+    "alpha": 0.7942446043165468,
+    "agree": 0.9861111111111112,
+    "jaccard": null
+   },
+   "context.prominence": {
+    "n": 10,
+    "alpha": 0.47706422018348627,
+    "agree": 0.7,
+    "jaccard": 0.7
+   },
+   "context.based_on_real_events": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.time": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "context.regime": {
+    "n": 10,
+    "alpha": 0.6082474226804124,
+    "agree": 0.8,
+    "jaccard": 0.8
+   },
+   "context.access": {
+    "n": 10,
+    "alpha": 0.0,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "context.realism": {
+    "n": 10,
+    "alpha": 0.8376068376068376,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "context.register": {
+    "n": 10,
+    "alpha": 0.6274509803921569,
+    "agree": 0.9,
+    "jaccard": 0.9
+   },
+   "context.audience": {
+    "n": 10,
+    "alpha": 0.7007874015748031,
+    "agree": 0.8,
+    "jaccard": 0.8
+   },
+   "context.social_axis": {
+    "n": 10,
+    "alpha": 0.7246376811594203,
+    "agree": 0.9,
+    "jaccard": 0.95
+   },
+   "context.practice_at_end": {
+    "n": 10,
+    "alpha": 0.3870967741935485,
+    "agree": 0.4,
+    "jaccard": 0.4
+   },
+   "context.practice_at_end(ids mapped)": {
+    "n": 10,
+    "alpha": 0.3870967741935485,
+    "agree": 0.4,
+    "jaccard": null
+   },
+   "context.practice_at_end(values)": {
+    "n": 10,
+    "alpha": 0.5502958579881656,
+    "agree": 0.6,
+    "jaccard": null
+   },
+   "coding_basis": {
+    "n": 10,
+    "alpha": -0.027027027027027195,
+    "agree": 0.8,
+    "jaccard": null
+   },
+   "participant.abstract": {
+    "n": 31,
+    "alpha": 0.9432558139534883,
+    "agree": 0.967741935483871,
+    "jaccard": 0.967741935483871
+   },
+   "participant.claim": {
+    "n": 31,
+    "alpha": 0.8904847396768402,
+    "agree": 0.967741935483871,
+    "jaccard": 0.967741935483871
+   },
+   "participant.polarity": {
+    "n": 31,
+    "alpha": 1.0,
+    "agree": 1.0,
+    "jaccard": 1.0
+   },
+   "participant.borne_out": {
+    "n": 31,
+    "alpha": 0.778584392014519,
+    "agree": 0.9354838709677419,
+    "jaccard": 0.9354838709677419
+   },
+   "participant.built_to_test": {
+    "n": 31,
+    "alpha": 0.8846880907372401,
+    "agree": 0.967741935483871,
+    "jaccard": 0.967741935483871
+   }
+  },
+  "relations_f1_mean": 0.6715310254408615,
+  "judgement": {
+   "n": 177,
+   "alpha": 0.8613204999140619,
+   "agree": 0.9096045197740112,
+   "by_kind": {
+    "action": {
+     "n": 107,
+     "alpha": 0.8427200107404176
+    },
+    "participant": {
+     "n": 70,
+     "alpha": 0.8884609212004494
+    }
+   },
+   "confusion": {
+    "endorsed|endorsed": 57,
+    "unmarked|unmarked": 23,
+    "condemned|condemned": 75,
+    "unmarked|condemned": 4,
+    "endorsed|unmarked": 1,
+    "condemned|unmarked": 2,
+    "unmarked|endorsed": 7,
+    "contested|contested": 6,
+    "condemned|endorsed": 1,
+    "condemned|contested": 1
+   }
+  },
+  "direction": {
+   "n": 177,
+   "alpha": 0.8984464902186421,
+   "agree": 0.943502824858757,
+   "by_kind": {
+    "action": {
+     "n": 107,
+     "alpha": 0.8884232582503929,
+     "agree": 0.9345794392523364
+    },
+    "participant": {
+     "n": 70,
+     "alpha": 0.9148458239738615,
+     "agree": 0.9571428571428572
+    }
+   },
+   "confusion": {
+    "1|0": 4,
+    "0|1": 4,
+    "-1|0": 1,
+    "0|-1": 1
+   }
+  },
+  "unit_coding": {
+   "works": [
+    {
+     "work": "tt0118480",
+     "title": "Stargate SG-1",
+     "A": [
+      "asgard",
+      "bane",
+      "harcesis",
+      "insiders",
+      "nightwalkers",
+      "nirrti",
+      "ori",
+      "prototype",
+      "resurrection"
+     ],
+     "B": [
+      "asgard",
+      "ba al clones",
+      "bane",
+      "harcesis",
+      "nightwalkers",
+      "nirrti",
+      "ori",
+      "prototype",
+      "resurrection"
+     ],
+     "matched": [
+      "asgard",
+      "bane",
+      "harcesis",
+      "nightwalkers",
+      "nirrti",
+      "ori",
+      "prototype",
+      "resurrection"
+     ],
+     "derived": {
+      "asgard": {
+       "science_valence": [
+        "negative",
+        "mixed"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "mixed"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "bane": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "harcesis": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "nightwalkers": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "nirrti": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "ori": {
+       "science_valence": [
+        "negative",
+        "mixed"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "mixed"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "prototype": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      },
+      "resurrection": {
+       "science_valence": [
+        "negative",
+        "negative"
+       ],
+       "heredity_stance": [
+        "unmarked",
+        "unmarked"
+       ],
+       "overall_portrayal": [
+        "negative",
+        "negative"
+       ],
+       "identity_stance": [
+        "unmarked",
+        "unmarked"
+       ]
+      }
+     }
+    }
+   ],
+   "derived": {
+    "science_valence": {
+     "n": 8,
+     "alpha": -0.0714285714285714,
+     "agree": 0.75
+    },
+    "heredity_stance": {
+     "n": 8,
+     "alpha": 1.0,
+     "agree": 1.0
+    },
+    "overall_portrayal": {
+     "n": 8,
+     "alpha": -0.0714285714285714,
+     "agree": 0.75
+    },
+    "identity_stance": {
+     "n": 8,
+     "alpha": 1.0,
+     "agree": 1.0
+    }
+   }
+  },
+  "fate_earned": {
+   "n": 30,
+   "alpha": 0.7649402390438247
+  },
+  "scientist_ethics": {
+   "n": 22,
+   "alpha": 0.8619582664526485
+  },
+  "derived": {
+   "science_valence": {
+    "n": 10,
+    "alpha": 0.6984126984126984,
+    "agree": 0.8
+   },
+   "heredity_stance": {
+    "n": 10,
+    "alpha": 0.6274509803921569,
+    "agree": 0.9
+   },
+   "overall_portrayal": {
+    "n": 10,
+    "alpha": 0.6984126984126984,
+    "agree": 0.8
+   },
+   "identity_stance": {
+    "n": 10,
+    "alpha": 1.0,
+    "agree": 1.0
+   }
+  },
+  "per_work": {
+   "tt0080933": {
+    "title": "Island Claws",
+    "participants": "10/11/9",
+    "actions": "5/5/5",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A small Florida Keys community must survive crabs grown monstrous and murderous, while it argues over whether a nuclear spill, lab tinkering or outsiders are to blame.",
+     "A small island community must survive crabs grown giant and murderous, whose cause is left between a nuclear plant's spill and the tinkering of the marine lab next door, while old grudges and blame of outsiders divide the islanders."
+    ]
+   },
+   "tt0090293": {
+    "title": "Warning Sign",
+    "participants": "17/19/16",
+    "actions": "24/24/21",
+    "derived": {
+     "science_valence": [
+      "mixed",
+      "mixed"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "mixed",
+      "mixed"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "When a secret bioweapon escapes inside its lab, trapped workers and their rescuers fight to survive and find a cure while the government is ready to let them all die to keep the weapon secret.",
+     "When a secret bioweapon leaks inside its lab, the trapped workers and a sheriff's wife fight to survive and find a cure while the government that made the weapon would rather let them all die than have the secret come out."
+    ]
+   },
+   "tt0118480": {
+    "title": "Stargate SG-1",
+    "participants": "44/43/42",
+    "actions": "34/35/31",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "An Earth military team defends the planet against parasitic false gods and other enemies, while across the series several races and rogue scientists try to master life by cloning and genetic alteration, and pay for it.",
+     "An Earth military team exploring the galaxy keeps meeting alien powers who clone, breed and alter beings for their own ends, and must defend Earth and those beings from them, while its allies the Asgard, who cloned themselves into near-immortality, slowly die of what their cloning did to their genes."
+    ]
+   },
+   "tt0660911": {
+    "title": "Constant Craving (NightMan)",
+    "participants": "6/6/6",
+    "actions": "11/11/8",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "positive"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "positive"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A vampire countess who wants to become human again needs the blood of the hero's father, and must break free of the vampire who controls her while the hero protects his father and his own secret.",
+     "A vampire countess who wants to become human again needs a stranger's blood to complete her cure, and must break free of the possessive vampire who controls her while the hero tries to save his kidnapped father."
+    ]
+   },
+   "tt0708912": {
+    "title": "Star Trek: Voyager, \"In the Flesh\"",
+    "participants": "11/11/10",
+    "actions": "16/14/14",
+    "derived": {
+     "science_valence": [
+      "positive",
+      "mixed"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "positive",
+      "mixed"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "Two enemy powers who each fear the other will invade spy and arm against each other, until a captain chooses trust over a first strike and they make a truce.",
+     "A starship crew discovers that a feared alien enemy has disguised itself as humans to prepare for a war each side expects the other to start, and its captain must choose between striking first and trusting the enemy enough to make peace."
+    ]
+   },
+   "tt20562862": {
+    "title": "Bigfoot vs Krampus",
+    "participants": "8/8/8",
+    "actions": "6/7/5",
+    "derived": {
+     "science_valence": [
+      "neutral",
+      "neutral"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "neutral",
+      "neutral"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "While the last of humanity fights demons, a cloned soldier about to become a father deserts for fear that he can simply be replaced by another copy, and the mother refuses to replace him because she wants the one she knew.",
+     "In a war against Krampus and Lucifer, a cloned soldier who fears he can simply be replaced by another copy of himself deserts the woman carrying his child, who in turn refuses a replacement because she wants him and not a copy."
+    ]
+   },
+   "tt2234222": {
+    "title": "Orphan Black",
+    "participants": "30/28/26",
+    "actions": "22/27/20",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "Women who discover they are patented clones of a secret programme fight to win control of their own lives, bodies and children from the movement that made them, watches them and would use them, while also hunted by zealots who see them as abominations.",
+     "A group of women who discover they are illegally made clones, owned and watched by the movement that made them, fight to win control of their own bodies, children and lives, and a cure for the illness built into them, from makers who treat them as property."
+    ]
+   },
+   "tt4981310": {
+    "title": "Limitless, \"Badge! Gun!\"",
+    "participants": "11/11/10",
+    "actions": "8/7/7",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "unmarked",
+      "unmarked"
+     ]
+    },
+    "central_conflict": [
+     "A drug-enhanced consultant chafing under FBI control breaks the rules to prove that a string of strokes are murders, committed by a lab owner who would kill a general to keep weapons research funded.",
+     "A drug-enhanced consultant, restless under FBI supervision, defies his handlers to expose a biolab owner who used a virus aimed at a genetic marker to murder a general whose vote threatened his weapons-research funding."
+    ]
+   },
+   "tt6078822": {
+    "title": "The Escape",
+    "participants": "8/8/8",
+    "actions": "11/12/11",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "neutral"
+     ],
+     "heredity_stance": [
+      "unmarked",
+      "unmarked"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "neutral"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "A hired driver carrying a cloned young woman sold as a specimen must choose between finishing the job and protecting her from the mercenary who treats her as cargo.",
+     "A hired driver carrying a cloned young woman sold as a 'specimen' must choose between finishing the job alongside a mercenary who treats her as an object and turning on him to protect her as a person."
+    ]
+   },
+   "tt8589698": {
+    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "participants": "13/12/11",
+    "actions": "19/19/18",
+    "derived": {
+     "science_valence": [
+      "negative",
+      "negative"
+     ],
+     "heredity_stance": [
+      "anti_determinist",
+      "anti_determinist"
+     ],
+     "overall_portrayal": [
+      "negative",
+      "negative"
+     ],
+     "identity_stance": [
+      "person_defines",
+      "person_defines"
+     ]
+    },
+    "central_conflict": [
+     "Teenage mutants who long to be accepted by the humans who fear them must stop a fellow mutant who wants to make mutants rule humanity, while a corporation hunts them all for their mutagen.",
+     "Four teenage mutant turtles, hidden by a father who fears humans, long to be accepted by the human world, and must choose between joining a fellow mutant's plan to make mutants rule over humans and stopping him to win humanity's trust."
+    ]
+   }
+  }
+ },
+ "evidence": {
+  "A": {
+   "slots": {
+    "manner": {
+     "filled": 1,
+     "n": 294
+    },
+    "practical_sense": {
+     "filled": 1,
+     "n": 294
+    },
+    "warmth": {
+     "filled": 4,
+     "n": 294
+    },
+    "fixation": {
+     "filled": 2,
+     "n": 294
+    },
+    "mental_state": {
+     "filled": 2,
+     "n": 294
+    },
+    "method": {
+     "filled": 0,
+     "n": 294
+    },
+    "attitude_to_own_work": {
+     "filled": 18,
+     "n": 294
+    },
+    "life_outside_work": {
+     "filled": 2,
+     "n": 294
+    }
+   },
+   "traits_filled": 10,
+   "traits_n": 1470,
+   "actions": {
+    "actions": 396,
+    "argue": 37,
+    "motive_not_stated": 148,
+    "purpose_not_stated": 58
+   }
+  },
+  "B": {
+   "slots": {
+    "manner": {
+     "filled": 1,
+     "n": 121
+    },
+    "practical_sense": {
+     "filled": 0,
+     "n": 121
+    },
+    "warmth": {
+     "filled": 1,
+     "n": 121
+    },
+    "fixation": {
+     "filled": 0,
+     "n": 121
+    },
+    "mental_state": {
+     "filled": 0,
+     "n": 121
+    },
+    "method": {
+     "filled": 0,
+     "n": 121
+    },
+    "attitude_to_own_work": {
+     "filled": 9,
+     "n": 121
+    },
+    "life_outside_work": {
+     "filled": 1,
+     "n": 121
+    }
+   },
+   "traits_filled": 2,
+   "traits_n": 605,
+   "actions": {
+    "actions": 161,
+    "argue": 11,
+    "motive_not_stated": 68,
+    "purpose_not_stated": 37
+   }
+  }
+ },
+ "site": {
+  "rows": {
+   "tt0080933": {
+    "title": "Island Claws",
+    "site": "not_evaluated",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0130423": {
+    "title": "The Third Twin",
+    "site": "mixed",
+    "A": "negative"
+   },
+   "tt0388629": {
+    "title": "One Piece",
+    "site": "mixed",
+    "A": "negative"
+   },
+   "tt0708767": {
+    "title": "Star Trek: The Next Generation, \"Rightful Heir\"",
+    "site": "mixed",
+    "A": "mixed"
+   },
+   "tt1334260": {
+    "title": "Never Let Me Go",
+    "site": "negative",
+    "A": "negative"
+   },
+   "tt4981310": {
+    "title": "Limitless, \"Badge! Gun!\"",
+    "site": "pending",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt6806448": {
+    "title": "Fast & Furious Presents: Hobbs & Shaw",
+    "site": "negative",
+    "A": "negative"
+   },
+   "tt9005184": {
+    "title": "Dual",
+    "site": "negative",
+    "A": "negative"
+   },
+   "tt0275847": {
+    "title": "Lilo & Stitch",
+    "site": "mixed",
+    "A": "negative"
+   },
+   "tt0374455": {
+    "title": "Stargate Atlantis",
+    "site": "pending",
+    "A": "negative"
+   },
+   "tt0500236": {
+    "title": "Children of Auron (Blake's 7)",
+    "site": "pending",
+    "A": "negative"
+   },
+   "tt0660911": {
+    "title": "Constant Craving (NightMan)",
+    "site": "pending",
+    "A": "positive",
+    "B": "positive"
+   },
+   "tt0751137": {
+    "title": "Home (The X-Files)",
+    "site": "neutral",
+    "A": "neutral"
+   },
+   "tt20562862": {
+    "title": "Bigfoot vs Krampus",
+    "site": "not_evaluated",
+    "A": "neutral",
+    "B": "neutral"
+   },
+   "tt2234222": {
+    "title": "Orphan Black",
+    "site": "mixed",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt6078822": {
+    "title": "The Escape",
+    "site": "mixed",
+    "A": "negative",
+    "B": "neutral"
+   },
+   "tt8589698": {
+    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "site": "negative",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0090293": {
+    "title": "Warning Sign",
+    "site": "mixed",
+    "A": "mixed",
+    "B": "mixed"
+   },
+   "tt0118480": {
+    "title": "Stargate SG-1",
+    "site": "pending",
+    "A": "negative",
+    "B": "negative"
+   },
+   "tt0708912": {
+    "title": "Star Trek: Voyager, \"In the Flesh\"",
+    "site": "pending",
+    "A": "positive",
+    "B": "mixed"
+   },
+   "tt13721828": {
+    "title": "The Witch: Part 2. The Other One",
+    "site": "negative",
+    "A": "negative"
+   },
+   "tt3847626": {
+    "title": "Code of a Killer",
+    "site": "positive",
+    "A": "positive"
+   },
+   "tt3967856": {
+    "title": "Okja",
+    "site": "negative",
+    "A": "negative"
+   }
+  },
+  "summary": {
+   "A": {
+    "n": 15,
+    "match": 10
+   },
+   "B": {
+    "n": 4,
+    "match": 2
+   }
+  }
+ },
+ "tensions": {
+  "works": [
+   "tt0080933",
+   "tt0090293",
+   "tt0118480",
+   "tt0130423",
+   "tt0275847",
+   "tt0374455",
+   "tt0388629",
+   "tt0500236",
+   "tt0660911",
+   "tt0708767",
+   "tt0708912",
+   "tt0751137",
+   "tt1334260",
+   "tt13721828",
+   "tt20562862",
+   "tt2234222",
+   "tt3847626",
+   "tt3967856",
+   "tt4981310",
+   "tt6078822",
+   "tt6806448",
+   "tt8589698",
+   "tt9005184"
+  ],
+  "analysts": [
+   "T1",
+   "T2"
+  ],
+  "reference": "J",
+  "analysts_leaf": {
+   "alpha": 0.8307098428633785,
+   "per": {
+    "1.1": {
+     "a": 1,
+     "b": 0,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "1.2": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.2.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.4": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "1.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.1": {
+     "a": 2,
+     "b": 1,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "2.1.1": {
+     "a": 8,
+     "b": 12,
+     "both": 8,
+     "alpha": 0.6538461538461539
+    },
+    "2.2": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "2.3": {
+     "a": 4,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.7039473684210527
+    },
+    "2.3.1": {
+     "a": 4,
+     "b": 3,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "2.4": {
+     "a": 11,
+     "b": 10,
+     "both": 10,
+     "alpha": 0.9142857142857143
+    },
+    "2.5": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "2.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.7": {
+     "a": 0,
+     "b": 1,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "2.8": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "2.9": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.2": {
+     "a": 4,
+     "b": 4,
+     "both": 4,
+     "alpha": 1.0
+    },
+    "5.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.2": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "5.3": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "5.4": {
+     "a": 0,
+     "b": 1,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "5.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.6": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "6": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "7.1": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "7.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   },
+   "count_a": 54,
+   "count_b": 62,
+   "count_both": 49
+  },
+  "analysts_parent": {
+   "alpha": 0.8479818705212225,
+   "per": {
+    "1.1": {
+     "a": 1,
+     "b": 0,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "1.2": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.3": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "1.4": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "1.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.1": {
+     "a": 10,
+     "b": 13,
+     "both": 10,
+     "alpha": 0.7448015122873346
+    },
+    "2.2": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "2.3": {
+     "a": 8,
+     "b": 7,
+     "both": 6,
+     "alpha": 0.7096774193548387
+    },
+    "2.4": {
+     "a": 11,
+     "b": 10,
+     "both": 10,
+     "alpha": 0.9142857142857143
+    },
+    "2.5": {
+     "a": 2,
+     "b": 2,
+     "both": 2,
+     "alpha": 1.0
+    },
+    "2.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.7": {
+     "a": 0,
+     "b": 1,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "2.8": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "2.9": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.2": {
+     "a": 4,
+     "b": 4,
+     "both": 4,
+     "alpha": 1.0
+    },
+    "5.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.2": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "5.3": {
+     "a": 3,
+     "b": 3,
+     "both": 3,
+     "alpha": 1.0
+    },
+    "5.4": {
+     "a": 0,
+     "b": 1,
+     "both": 0,
+     "alpha": 0.0
+    },
+    "5.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.6": {
+     "a": 1,
+     "b": 2,
+     "both": 1,
+     "alpha": 0.6511627906976745
+    },
+    "6": {
+     "a": 3,
+     "b": 4,
+     "both": 3,
+     "alpha": 0.8351648351648352
+    },
+    "7.1": {
+     "a": 1,
+     "b": 1,
+     "both": 1,
+     "alpha": 1.0
+    },
+    "7.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   },
+   "count_a": 54,
+   "count_b": 62,
+   "count_both": 50
+  },
+  "analysts_mode": {
+   "n": 49,
+   "agree": 0.9591836734693877,
+   "alpha": 0.7364130434782609,
+   "confusion": {
+    "opposition|dilemma": 1,
+    "dilemma|opposition": 1
+   }
+  },
+  "analysts_answer": {
+   "n": 49,
+   "agree": 0.8367346938775511,
+   "alpha": 0.7808528664219148,
+   "confusion": {
+    "survived_at_cost:not_applicable|overcome:not_applicable": 1,
+    "pole:first|compromise:not_applicable": 2,
+    "pole:first|tragic:not_applicable": 1,
+    "pole:first|open:not_applicable": 1,
+    "no_ending:not_applicable|pole:first": 1,
+    "survived_at_cost:not_applicable|no_ending:not_applicable": 1,
+    "open:not_applicable|tragic:not_applicable": 1
+   }
+  },
+  "analysts_centrality": {
+   "n": 49,
+   "agree": 0.8979591836734694,
+   "alpha": 0.7892220773576706,
+   "confusion": {
+    "secondary|central": 3,
+    "central|secondary": 2
+   }
+  },
+  "new": {
+   "T1": {},
+   "T2": {},
+   "J": {}
+  },
+  "reference_count": 53,
+  "reference_works": 23,
+  "T1_vs_ref_presence": 0.969628003612043,
+  "T1_vs_ref_prf": {
+   "precision": 0.9629629629629629,
+   "recall": 0.9811320754716981,
+   "tp": 52,
+   "fp": 2,
+   "fn": 1
+  },
+  "T1_vs_ref_mode": {
+   "n": 52,
+   "agree": 0.9807692307692307,
+   "alpha": 0.8820160366552119,
+   "confusion": {
+    "dilemma|opposition": 1
+   }
+  },
+  "T1_vs_ref_answer": {
+   "n": 52,
+   "agree": 0.9038461538461539,
+   "alpha": 0.8679148499615286,
+   "confusion": {
+    "survived_at_cost:not_applicable|overcome:not_applicable": 1,
+    "pole:first|open:not_applicable": 1,
+    "no_ending:not_applicable|pole:first": 1,
+    "pole:first|compromise:not_applicable": 1,
+    "open:not_applicable|pole:second": 1
+   }
+  },
+  "T1_vs_ref_centrality": {
+   "n": 52,
+   "agree": 0.9615384615384616,
+   "alpha": 0.91953125,
+   "confusion": {
+    "secondary|central": 2
+   }
+  },
+  "T2_vs_ref_presence": 0.8578106203815088,
+  "T2_vs_ref_prf": {
+   "precision": 0.8064516129032258,
+   "recall": 0.9433962264150944,
+   "tp": 50,
+   "fp": 12,
+   "fn": 3
+  },
+  "T2_vs_ref_mode": {
+   "n": 50,
+   "agree": 0.98,
+   "alpha": 0.8506787330316742,
+   "confusion": {
+    "dilemma|opposition": 1
+   }
+  },
+  "T2_vs_ref_answer": {
+   "n": 50,
+   "agree": 0.92,
+   "alpha": 0.8925664677156809,
+   "confusion": {
+    "compromise:not_applicable|pole:first": 1,
+    "tragic:not_applicable|pole:first": 1,
+    "no_ending:not_applicable|survived_at_cost:not_applicable": 1,
+    "tragic:not_applicable|open:not_applicable": 1
+   }
+  },
+  "T2_vs_ref_centrality": {
+   "n": 50,
+   "agree": 0.94,
+   "alpha": 0.8751576292559899,
+   "confusion": {
+    "central|secondary": 1,
+    "secondary|central": 2
+   }
+  },
+  "adjudication": {
+   "n": 30,
+   "by_issue": {
+    "answer": 8,
+    "number": 7,
+    "presence": 10,
+    "centrality": 3,
+    "mode": 2
+   },
+   "by_tension": {
+    "4.2": 2,
+    "2.3.1": 3,
+    "2.3.1 (Protocol Two)": 1,
+    "2.1.1 (Nirrti)": 1,
+    "2.4 (Anna)": 1,
+    "5.2": 1,
+    "2.4 (Kuma)": 2,
+    "2.7": 1,
+    "5.4": 1,
+    "2.8": 2,
+    "2.4": 4,
+    "2.1.1": 2,
+    "2.2": 2,
+    "6": 1,
+    "2.1": 2,
+    "2.3": 2,
+    "2.5": 1,
+    "5.6": 1
+   },
+   "items": {
+    "tt0080933": [],
+    "tt0090293": [
+     {
+      "tension": "4.2",
+      "issue": "answer",
+      "T1": "survived_at_cost",
+      "T2": "overcome",
+      "decision": "overcome",
+      "reason": "the dossier says the new antidote is aerosolized, \"eradicating the weapon\", and the protagonists (Joanie, Cal, Fairchild) survive; the sheet gives overcome when the threat is ended"
+     },
+     {
+      "tension": "2.3.1",
+      "issue": "number",
+      "T1": "two conflicts: the leavers against the quarantine (secondary, pole second) and Protocol Two against the rescue (central, pole first)",
+      "T2": "one conflict, quarantine against rescue, central, compromise",
+      "decision": "two conflicts, as T1",
+      "reason": "the two have distinct bearers and outcomes: Tippett's group wants out and turns out infected (\"Unbeknownst to them, they were infected\"), which vindicates the seal, while Cal and Fairchild go in against Protocol Two, which \"leaves all employees to succumb\", and save the workers"
+     },
+     {
+      "tension": "2.3.1 (Protocol Two)",
+      "issue": "answer",
+      "T1": "pole first",
+      "T2": "compromise",
+      "decision": "pole first",
+      "reason": "the resolution defeats the abandonment: Cal and Fairchild \"inoculate infected workers\" and the workers are saved; keeping the seal until the weapon is eradicated is the rescuers' own method, not a concession to Protocol Two"
+     }
+    ],
+    "tt0118480": [
+     {
+      "tension": "2.1.1 (Nirrti)",
+      "issue": "number",
+      "T1": "2.1.1",
+      "T2": "1.4",
+      "decision": "2.1.1",
+      "reason": "Nirrti experiments on Hanka \"for generations\" and on the people of P3X-367 to make \"a perfect host\" for herself, and the victims who \"kill her\" act for their own inviolability, not for the given against enhancement; the good on the second side maps onto 2.1.1's pole, and the \"bettering humans\" precedence settles 1.4 against 1.3 and 1.1, not against a victim's inviolability"
+     },
+     {
+      "tension": "2.4 (Anna)",
+      "issue": "answer",
+      "T1": "pole first",
+      "T2": "tragic",
+      "decision": "pole first",
+      "reason": "the dossier says only that Anna, made \"as a conduit\", \"kills him and herself\"; tragic requires the work to affirm both goods, and nothing in the dossier affirms Keffler's use of her, so the work's side is the creature's revolt"
+     }
+    ],
+    "tt0130423": [],
+    "tt0275847": [],
+    "tt0374455": [
+     {
+      "tension": "5.2",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, opposition, pole first",
+      "decision": "dropped",
+      "reason": "the Wraith \"revert\" when the retrovirus wears off (\"Michael is forced back onto the retrovirus\"): the change and the reversion are both genetic treatment, and no one in the dossier argues that upbringing or the fabricated identity could make a Wraith human, so nurture is not carried"
+     }
+    ],
+    "tt0388629": [
+     {
+      "tension": "2.4 (Kuma)",
+      "issue": "number",
+      "T1": "2.4, secondary (the Government's demand for an obedient weapon against Kuma's will)",
+      "T2": "folded into 2.1.1, central (Saturn's experiments and Kuma's erased will)",
+      "decision": "2.4, kept apart from Saturn's 2.1.1",
+      "reason": "Kuma was converted into the Pacifista \"by Vegapunk for the World Government\" and Saturn, for the owner, \"demanded his free will be erased\": a maker and an owner disposing of the made being is 2.4 by the precedence, whereas Saturn's experiment on Ginny and Bonney, who are not his products, is a separate 2.1.1"
+     },
+     {
+      "tension": "2.4 (Kuma)",
+      "issue": "centrality",
+      "T1": "secondary",
+      "T2": "central (as part of 2.1.1)",
+      "decision": "central",
+      "reason": "Bonney \"arrives to make Vegapunk undo what he did to her father\", the climax turns on Vegapunk's having \"secretly made Bonney the highest authority over the Kuma-based Pacifista\", and the arc resolves with \"Bonney, Kuma ... escape\""
+     },
+     {
+      "tension": "2.7",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "central, dilemma, compromise",
+      "decision": "dropped",
+      "reason": "Reiju \"urges Sanji to flee\" to save himself, not because the family deserves its fate, and Sanji frees them because \"Zeff would be ashamed of him otherwise\" while he \"disowns Judge again\": no guilt, punishment or forgiveness is argued"
+     },
+     {
+      "tension": "5.4",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, opposition, pole second",
+      "decision": "dropped",
+      "reason": "Judge does not claim Sanji by blood (\"he never considered him a son\") but uses him as a marriage pawn, so his good is the owned pole of 2.4, and Sanji's choice of the Straw Hats is the creature's freedom in the same conflict"
+     },
+     {
+      "tension": "2.8",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, dilemma, pole first",
+      "decision": "dropped",
+      "reason": "that Vegapunk \"chose to turn a blind eye\" to keep his funding is the fan wiki's reading; the events are that the Government \"had Vegapunk arrested and recruited him\" and that he \"wept as he erased Kuma's will on Saturn's orders\", which is his hesitation within 2.4, not a price of belonging"
+     }
+    ],
+    "tt0500236": [
+     {
+      "tension": "2.4",
+      "issue": "number",
+      "T1": "2.4 central (Zelda dies saving the clone children Servalan has shelled)",
+      "T2": "6 secondary (Zelda's care for the enemy's children)",
+      "decision": "2.4, central",
+      "reason": "Servalan, who had the batch implanted with her material as her \"bloodline\", orders it shelled when told it is Deral's, and Zelda dies fixing the unit holding the children: a commissioning owner disposing of made beings against a carer acting for them is 2.4 by the precedence; the 6 reading rests on an objection only implied by Zelda's reply to Cally (\"Even Servalan's children must have a chance, Cally\"), which carries no pole"
+     }
+    ],
+    "tt0660911": [
+     {
+      "tension": "2.1.1",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, opposition, open",
+      "decision": "dropped",
+      "reason": "the dossier says only that a sequence \"came from Keith\" and that Keith was \"found drained of blood\", without saying who killed him; no character argues or acts against Erica's use of him (Johnny catches her at a blood bank, where she claims research), so the victim's good is not carried and the harm is not weighed"
+     }
+    ],
+    "tt0708767": [
+     {
+      "tension": "2.2",
+      "issue": "centrality",
+      "T1": "secondary",
+      "T2": "central",
+      "decision": "central",
+      "reason": "the resolution settles it: \"Kahless be appointed as a ceremonial Emperor ... while Gowron retains political power. Gowron accepts this compromise\"; by the sheet's test a conflict the resolution settles is central"
+     }
+    ],
+    "tt0708912": [
+     {
+      "tension": "6",
+      "issue": "mode",
+      "T1": "opposition",
+      "T2": "dilemma",
+      "decision": "opposition",
+      "reason": "the poles are carried by different characters: Boothby \"orders a genetic extraction\" out of fear of an invasion, while Janeway \"stands down her weapons\"; that Janeway \"has Seven prepare nanoprobe warheads, but also seeks a diplomatic solution\" is prudence, and the dossier shows no hesitation between the poles"
+     }
+    ],
+    "tt0751137": [
+     {
+      "tension": "2.1",
+      "issue": "centrality",
+      "T1": "central",
+      "T2": "secondary",
+      "decision": "central",
+      "reason": "the climax is set in it: the brothers kill the sheriff, his wife and Deputy Paster to protect their mother and their breeding, and \"The two youngest sons withstand several gunshots before dying\" in the final assault"
+     },
+     {
+      "tension": "2.3",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "central, implicit (forbidden kinship)",
+      "decision": "dropped",
+      "reason": "no one in the dossier argues or acts for the taboo (the agents pursue the murders and a supposed kidnapping), and the Peacocks' good is the continuation of the line, not love or freedom; the clan's good is already the first pole of 2.1 and the harm to the deformed baby is read in 1.4"
+     }
+    ],
+    "tt1334260": [
+     {
+      "tension": "2.5",
+      "issue": "answer",
+      "T1": "pole first",
+      "T2": "open",
+      "decision": "open",
+      "reason": "Miss Lucy, who \"tells her class that they exist to be organ donors\", is \"fired by the headmistress\", and when Miss Emily finally reveals that \"deferrals are indeed a myth\" the truth brings only Tommy's \"grief and anger\"; the dossier shows neither the telling nor the sheltering endorsed by events"
+     }
+    ],
+    "tt13721828": [
+     {
+      "tension": "2.4",
+      "issue": "answer",
+      "T1": "no_ending",
+      "T2": "pole first",
+      "decision": "pole first, missing ending noted in doubts",
+      "reason": "the hunt is not ended (\"more 'witches' to track Ja-yoon and Ark 1\"), but the work has shown its side in events: Ark 1 escapes, \"kills the remaining gang members and tactical squad members\", and the institute's hunt kills Kyung-hee and Dae-gil, who sheltered her; the sheet asks for the side shown, with the missing ending in doubts"
+     },
+     {
+      "tension": "2.1.1",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, opposition, no_ending",
+      "decision": "dropped",
+      "reason": "the abducted mother appears only in the last shot (\"The camera reveals their mother inside a huge aquarium\"), and Ja-yoon's wish \"to find their mother\" is given only as a \"stronger psychic bond\", not as acting for the mother against her use; a conflict that arises only in the last scene, with no one carrying the victim's good"
+     }
+    ],
+    "tt20562862": [],
+    "tt2234222": [
+     {
+      "tension": "5.6",
+      "issue": "number",
+      "T1": "1.1, secondary, compromise (the Proletheans hold the clones abominations)",
+      "T2": "5.6, secondary, pole second",
+      "decision": "5.6",
+      "reason": "the Proletheans \"believe clones are abominations\" and act on the clones' existence (assassinations), while they themselves \"use her eggs to breed\" and try \"to create a Castor clone\", so what they hold wrong is the made being's standing, not the making: the sheet's 5.6, \"a made being is defined by its making\""
+     },
+     {
+      "tension": "2.8",
+      "issue": "mode",
+      "T1": "dilemma",
+      "T2": "opposition",
+      "decision": "opposition",
+      "reason": "the dossier says only that \"Some monitors defect (Paul, Delphine, Donnie)\" and that Delphine \"falls in love with Cosima and becomes an ally\": a change of sides, which the sheet reads as the answer, with no hesitation shown"
+     },
+     {
+      "tension": "4.2",
+      "issue": "answer",
+      "T1": "survived_at_cost",
+      "T2": "no_ending",
+      "decision": "survived_at_cost",
+      "reason": "the dossier gives the outcome for the people: \"Several clones die from the respiratory illness\" and Cosima \"Survives. She continues her scientific work\"; only the therapy's success for all clones is unstated, which rules out overcome, not survived_at_cost"
+     }
+    ],
+    "tt3847626": [],
+    "tt3967856": [
+     {
+      "tension": "2.3.1",
+      "issue": "answer",
+      "T1": "pole first",
+      "T2": "compromise",
+      "decision": "compromise",
+      "reason": "the work punishes the lie that overrode Mija (\"Jay beats up K and expels him\"), but the plan's good for the many is borne out (\"The ALF shows Okja's mistreatment to the public, who turn against Mirando\") and K returns \"remorseful\": both goods are endorsed"
+     }
+    ],
+    "tt4981310": [
+     {
+      "tension": "2.1",
+      "issue": "number",
+      "T1": "2.1",
+      "T2": "2.1.1",
+      "decision": "2.1",
+      "reason": "Amos \"released the virus to kill a general whose swing vote threatened funding for biological-weapons research\": he removes an obstacle to his interest rather than using anyone as a means, which is the sheet's 2.1 case (\"A greedy villain who harms people stages 2.1\"); the dossier does not say the other dead men were used as test subjects"
+     },
+     {
+      "tension": "2.2",
+      "issue": "presence",
+      "T1": "absent",
+      "T2": "secondary, opposition, pole second",
+      "decision": "dropped",
+      "reason": "Brian \"leaves the facility against orders\" because he is \"stuck behind a desk while they monitor his use of NZT\": the authority conflict is the series' NZT frame, which leads into the genetic case rather than growing from it, and the dossier does not show which side the episode takes"
+     }
+    ],
+    "tt6078822": [
+     {
+      "tension": "2.4",
+      "issue": "number",
+      "T1": "2.4, central (Holt's treatment of the purchased specimen against the Driver's protection and the maker's custody)",
+      "T2": "2.1.1, central (Holt against the Driver) plus 2.4, secondary (the maker against the company)",
+      "decision": "one entry, 2.4, central",
+      "reason": "Holt's \"mission is to escort Lily to an unnamed customer who has purchased her\", and \"the customer ... is Dr. Phillips herself\", who \"created her\": Holt neither sells nor uses Lily for his own ends but delivers the purchase, so by the precedence the conflict is the made being as owned product (2.4); T2's separate 2.4 has no one carrying the owned pole in a scene beyond the word \"specimen\", so it is the same conflict"
+     }
+    ],
+    "tt6806448": [
+     {
+      "tension": "2.3.1",
+      "issue": "presence",
+      "T1": "central, opposition, compromise",
+      "T2": "absent",
+      "decision": "dropped",
+      "reason": "the dossier gives the choice only as a condition (\"Hattie must either be cremated or have the virus removed\") and no character argues or acts for cremating her; her self-injection \"to prevent its theft\" shows no hesitation and sets her against Eteon, not against her own group, so the group's pole against her life is not carried"
+     }
+    ],
+    "tt8589698": [],
+    "tt9005184": [
+     {
+      "tension": "2.4",
+      "issue": "answer",
+      "T1": "open",
+      "T2": "tragic",
+      "decision": "open",
+      "reason": "the creature's side survives and takes the life (\"a judge declares her to be the original Sarah\"), which the sheet excludes from tragic (\"not when one side survives or profits\"), yet she ends \"just as depressed and unfulfilled as the original Sarah\" and \"cries\": the work does not endorse either claim"
+     },
+     {
+      "tension": "2.3",
+      "issue": "presence",
+      "T1": "secondary, implicit, open",
+      "T2": "absent",
+      "decision": "kept, secondary, implicit; answer pole second",
+      "reason": "the mother's \"implicit threat that the truth could be exposed anytime if the new Sarah ceases to bend to her mother's will\" is carried in a scene, and the film ends dwelling on its harm (\"stops in the middle of a roundabout and cries\"): an implicit tension needs no bearer for the harmed pole, only a weighed harm; in implicit mode the story has chosen, so the answer is the harmed freedom (pole second), not open"
+     }
+    ]
+   }
+  },
+  "reference_vs_union": {
+   "kept_from_both": 49,
+   "kept_from_one": 4,
+   "dropped_from_one": 14,
+   "dropped_from_both": 0,
+   "added": 0
+  },
+  "computed_count": {
+   "A": 0,
+   "B": 0
+  },
+  "computed_works": {
+   "A": 0,
+   "B": 0
+  },
+  "computed_A_vs_T1_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_T2_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∩_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∪_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_J_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T1_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T2_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∩_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∪_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_J_leaf": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_B_leaf": {
+   "alpha": null,
+   "per": {
+    "1.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.2.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.1.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.3.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.7": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.8": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.9": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   }
+  },
+  "computed_A_vs_T1_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_T2_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∩_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_∪_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_vs_J_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T1_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_T2_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∩_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_∪_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_B_vs_J_parent": {
+   "precision": null,
+   "recall": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "per": {
+    "1.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "1.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.7": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.8": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "2.9": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "4.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.4": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.5": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "5.6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "6": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.1": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.2": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    },
+    "7.3": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null
+    }
+   }
+  },
+  "computed_A_B_parent": {
+   "alpha": null,
+   "per": {
+    "1.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "1.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.7": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.8": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "2.9": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "4.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.4": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.5": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "5.6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "6": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.1": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.2": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    },
+    "7.3": {
+     "a": 0,
+     "b": 0,
+     "both": 0,
+     "alpha": null
+    }
+   }
+  },
+  "golds": {
+   "leaf": [
+    "T1",
+    "T2",
+    "∩",
+    "∪",
+    "J"
+   ],
+   "parent": [
+    "T1",
+    "T2",
+    "∩",
+    "∪",
+    "J"
+   ]
+  },
+  "computed_A_vs_T1_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_vs_T1_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_vs_T2_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_vs_T2_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_vs_J_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_vs_J_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_T1_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_T1_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_T2_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_T2_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_J_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_B_vs_J_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_B_mode": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_A_B_answer": {
+   "n": 0,
+   "agree": null,
+   "alpha": null,
+   "confusion": {}
+  },
+  "computed_mode_dist": {
+   "A": {},
+   "B": {}
+  },
+  "computed_answer_dist": {
+   "A": {},
+   "B": {}
+  },
+  "direct_mode_dist": {
+   "T1": {
+    "opposition": 49,
+    "implicit": 3,
+    "dilemma": 2
+   },
+   "T2": {
+    "opposition": 55,
+    "implicit": 3,
+    "dilemma": 4
+   },
+   "J": {
+    "opposition": 49,
+    "implicit": 3,
+    "dilemma": 1
+   }
+  },
+  "central": {
+   "gold": "J",
+   "n": 33,
+   "A": 0,
+   "n_A": 0,
+   "missed_A": [],
+   "B": 0,
+   "n_B": 0,
+   "missed_B": [],
+   "missed_both": []
+  },
+  "over_firing": {
+   "gold": "J",
+   "by_tension": {},
+   "total": 0,
+   "considered_absent": 0
+  },
+  "per_work": {
+   "tt0080933": {
+    "T1": [
+     "4.2"
+    ],
+    "T2": [
+     "4.2"
+    ],
+    "J": [
+     "4.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0090293": {
+    "T1": [
+     "2.1.1",
+     "2.3.1",
+     "4.2"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.3.1",
+     "4.2"
+    ],
+    "J": [
+     "2.1.1",
+     "2.3.1",
+     "4.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0118480": {
+    "T1": [
+     "1.2",
+     "2.1.1",
+     "2.4",
+     "4.2"
+    ],
+    "T2": [
+     "1.2",
+     "1.4",
+     "2.1.1",
+     "2.4",
+     "4.2"
+    ],
+    "J": [
+     "1.2",
+     "2.1.1",
+     "2.4",
+     "4.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0130423": {
+    "T1": [
+     "2.1.1",
+     "5.2"
+    ],
+    "T2": [
+     "2.1.1",
+     "5.2"
+    ],
+    "J": [
+     "2.1.1",
+     "5.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0275847": {
+    "T1": [
+     "2.4",
+     "5.2"
+    ],
+    "T2": [
+     "2.4",
+     "5.2"
+    ],
+    "J": [
+     "2.4",
+     "5.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0374455": {
+    "T1": [
+     "2.1.1",
+     "2.4",
+     "6"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.4",
+     "5.2",
+     "6"
+    ],
+    "J": [
+     "2.1.1",
+     "2.4",
+     "6"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0388629": {
+    "T1": [
+     "1.4",
+     "2.1.1",
+     "2.4",
+     "5.2"
+    ],
+    "T2": [
+     "1.4",
+     "2.1.1",
+     "2.4",
+     "2.7",
+     "2.8",
+     "5.2",
+     "5.4"
+    ],
+    "J": [
+     "1.4",
+     "2.1.1",
+     "2.4",
+     "5.2"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0500236": {
+    "T1": [
+     "2.1.1",
+     "2.4"
+    ],
+    "T2": [
+     "2.1.1",
+     "6"
+    ],
+    "J": [
+     "2.1.1",
+     "2.4"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0660911": {
+    "T1": [
+     "2.3"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.3"
+    ],
+    "J": [
+     "2.3"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0708767": {
+    "T1": [
+     "2.2",
+     "2.5",
+     "5.3",
+     "7.1"
+    ],
+    "T2": [
+     "2.2",
+     "2.5",
+     "5.3",
+     "7.1"
+    ],
+    "J": [
+     "2.2",
+     "2.5",
+     "5.3",
+     "7.1"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0708912": {
+    "T1": [
+     "6"
+    ],
+    "T2": [
+     "6"
+    ],
+    "J": [
+     "6"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt0751137": {
+    "T1": [
+     "1.4",
+     "2.1"
+    ],
+    "T2": [
+     "1.4",
+     "2.1",
+     "2.3"
+    ],
+    "J": [
+     "1.4",
+     "2.1"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt1334260": {
+    "T1": [
+     "2.4",
+     "2.5",
+     "5.6"
+    ],
+    "T2": [
+     "2.4",
+     "2.5",
+     "5.6"
+    ],
+    "J": [
+     "2.4",
+     "2.5",
+     "5.6"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt13721828": {
+    "T1": [
+     "2.3.1",
+     "2.4"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.3.1",
+     "2.4"
+    ],
+    "J": [
+     "2.3.1",
+     "2.4"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt20562862": {
+    "T1": [
+     "5.3"
+    ],
+    "T2": [
+     "5.3"
+    ],
+    "J": [
+     "5.3"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt2234222": {
+    "T1": [
+     "1.1",
+     "1.3",
+     "2.1.1",
+     "2.4",
+     "2.8",
+     "4.2"
+    ],
+    "T2": [
+     "1.3",
+     "2.1.1",
+     "2.4",
+     "2.8",
+     "4.2",
+     "5.6"
+    ],
+    "J": [
+     "1.3",
+     "2.1.1",
+     "2.4",
+     "2.8",
+     "4.2",
+     "5.6"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt3847626": {
+    "T1": [
+     "2.3"
+    ],
+    "T2": [
+     "2.3"
+    ],
+    "J": [
+     "2.3"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt3967856": {
+    "T1": [
+     "2.3.1",
+     "2.4"
+    ],
+    "T2": [
+     "2.3.1",
+     "2.4"
+    ],
+    "J": [
+     "2.3.1",
+     "2.4"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt4981310": {
+    "T1": [
+     "2.1"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.2"
+    ],
+    "J": [
+     "2.1"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt6078822": {
+    "T1": [
+     "2.4"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.4"
+    ],
+    "J": [
+     "2.4"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt6806448": {
+    "T1": [
+     "1.4",
+     "2.3.1"
+    ],
+    "T2": [
+     "1.4"
+    ],
+    "J": [
+     "1.4"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt8589698": {
+    "T1": [
+     "2.1.1",
+     "2.3",
+     "6"
+    ],
+    "T2": [
+     "2.1.1",
+     "2.3",
+     "6"
+    ],
+    "J": [
+     "2.1.1",
+     "2.3",
+     "6"
+    ],
+    "CA": [],
+    "CB": []
+   },
+   "tt9005184": {
+    "T1": [
+     "2.3",
+     "2.4",
+     "5.3"
+    ],
+    "T2": [
+     "2.4",
+     "5.3"
+    ],
+    "J": [
+     "2.3",
+     "2.4",
+     "5.3"
+    ],
+    "CA": [],
+    "CB": []
+   }
+  }
+ },
+ "reading_vs_derived": {
+  "A1": {
+   "n": 8,
+   "differ": 0,
+   "units_n": 2,
+   "units_differ": 0,
+   "works": []
+  },
+  "A2": {
+   "n": 9,
+   "differ": 2,
+   "units_n": 6,
+   "units_differ": 2,
+   "works": [
+    {
+     "work": "tt0374455 [Spoils of War]",
+     "title": "Stargate Atlantis",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "A backstory cloning facility of the enemy, found and left: too thin to show a view."
+    },
+    {
+     "work": "tt0374455 [Tao of Rodney]",
+     "title": "Stargate Atlantis",
+     "derived": "neutral",
+     "reading": "mixed",
+     "reason": "An alien device gives powers at the price of death; no human practice is shown."
+    },
+    {
+     "work": "tt0500236",
+     "title": "Children of Auron (Blake's 7)",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "Auron's cloning is admired and saved as the planet's future, while the tyrant's attempt to seize it for her own reproduction is condemned; the derivation counts her acts as genetics' and comes out negative."
+    },
+    {
+     "work": "tt6078822",
+     "title": "The Escape",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "An action chase whose cargo is a clone; the cruelty condemned is a mercenary's, and the maker ends as a mother, so the science itself is not judged."
+    }
+   ]
+  },
+  "A3": {
+   "n": 6,
+   "differ": 2,
+   "units_n": 9,
+   "units_differ": 2,
+   "works": [
+    {
+     "work": "tt0090293",
+     "title": "Warning Sign",
+     "derived": "mixed",
+     "reading": "negative",
+     "reason": "the film is a disaster born of a secret bioweapon lab and its cover-up; the cure is credited to natural biology (pregnancy) as much as to the scientist, and the four positive elements are four steps of one rescue that weigh as much as the whole making-and-hiding chain."
+    },
+    {
+     "work": "tt0118480 [Ori]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "genetic engineering is the enemy's weapon, but a vaccine saves Earth: I read the science as both menace and rescue."
+    },
+    {
+     "work": "tt0118480 [Harcesis]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "inherited memory is alien lore; the enemies' ban on such children is the only stance, and it is not about human genetics."
+    },
+    {
+     "work": "tt0708912",
+     "title": "Star Trek: Voyager, \"In the Flesh\"",
+     "derived": "positive",
+     "reading": "neutral",
+     "reason": "genetics is the device of the aliens' disguise in a Cold War parable about trust; the trade for the techniques and the engineered roses are grace notes, not a view of the science."
+    }
+   ]
+  },
+  "B1": {
+   "n": 5,
+   "differ": 3,
+   "units_n": 9,
+   "units_differ": 5,
+   "works": [
+    {
+     "work": "tt0080933",
+     "title": "Island Claws",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "the film never commits to genetics as the cause (it 'vies with' a nuclear spill and the lab is never shown doing anything), so it says little about genetic science; the derived negative comes almost wholly from the rule that killing a monster made by a practice points -1, plus an act whose agent is contested"
+    },
+    {
+     "work": "tt0090293",
+     "title": "Warning Sign",
+     "derived": "mixed",
+     "reading": "negative",
+     "reason": "the film is about the danger of secret bioweapon research and the government's readiness to sacrifice people to hide it; the cure is real science, but it comes from 'natural biology' (pregnancy) after the lab's own antidote fails, and it only repairs what the programme did"
+    },
+    {
+     "work": "tt0118480 [Asgard]",
+     "title": "Stargate SG-1",
+     "derived": "mixed",
+     "reading": "negative",
+     "reason": "the arc's lesson is Daniel's: self-cloning for long life is a fatal mistake that dooms a benevolent race, though repair and research are shown sympathetically"
+    },
+    {
+     "work": "tt0118480 [Harcesis]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "a villains' hereditary ban; genetics is the premise of a search, little more"
+    },
+    {
+     "work": "tt0118480 [Bane]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "a natural venom altering DNA is a peril, not a view of science; only a rogue agent's line points"
+    },
+    {
+     "work": "tt0118480 [Prototype]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "the dossier gives only the premise"
+    },
+    {
+     "work": "tt0118480 [Ba'al clones]",
+     "title": "Stargate SG-1",
+     "derived": "negative",
+     "reading": "neutral",
+     "reason": "clones as a villain's device; the dossier shows nothing of how the cloning is judged"
+    },
+    {
+     "work": "tt0708912",
+     "title": "Star Trek: Voyager, In the Flesh",
+     "derived": "mixed",
+     "reading": "positive",
+     "reason": "genetic alteration is a neutral tool of a war of mutual fear; when the fear ends, the genetic techniques become a prize and the roses a gift, and the closing line praises engineered life"
+    }
+   ]
+  },
+  "B2": {
+   "n": 5,
+   "differ": 1,
+   "units_n": 0,
+   "units_differ": 0,
+   "works": [
+    {
+     "work": "tt8589698",
+     "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+     "derived": "negative",
+     "reading": "mixed",
+     "reason": "The institutional science (TCRI's super-soldier mutagen) and Superfly's plan are villainous, but mutation also made the beloved heroes and TCRI's retro-mutagen saves the city; the rules give the heroes' mutation 0 because it had no agent."
+    }
+   ]
+  }
+ }
+}

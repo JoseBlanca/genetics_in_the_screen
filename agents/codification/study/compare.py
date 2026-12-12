@@ -990,8 +990,8 @@ def main():
     PLAN = json.loads(Path(args.plan).read_text()) if args.plan else None
     if len(args.a) != len(args.b) and not PLAN:
         ap.error("--a and --b need the same number of folders (or give --plan)")
-    if bool(args.analysts) != bool(args.computed):
-        ap.error("--analysts and --computed go together")
+    if args.computed and not args.analysts:
+        ap.error("--computed needs --analysts")
     CODERS["A"], CODERS["B"] = [Path(p) for p in args.a], [Path(p) for p in args.b]
     ANALYSTS = []
     for g in args.analysts or []:

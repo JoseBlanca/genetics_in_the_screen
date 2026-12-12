@@ -1,0 +1,62 @@
+{
+  "imdb_id": "tt0090293",
+  "title": "Warning Sign",
+  "analyst": "T2",
+  "tensions": [
+    {
+      "tension": "4.2",
+      "name": "humans against nature",
+      "centrality": "central",
+      "poles": [
+        {"pole": "first", "as_staged": "a made bacterial weapon, released by accident, turns workers into homicidal maniacs", "bearers": ["the bacterial weapon"], "evidence": ["a sealed tube is broken during routine work, releasing a virulent bacteria designed as a biological weapon", "Despite having been inoculated, the antidote did not work; the infected workers become homicidal maniacs"]},
+        {"pole": "second", "as_staged": "the survivors find a new antidote in Joanie's pregnant blood and spread it through the building", "bearers": ["Joanie Morse", "Cal Morse", "Dr. Dan Fairchild"], "evidence": ["Fairchild enters a recipe for a new antidote based on Joanie's condition into a computer", "Joanie administers the new antidote through the decontamination system, eradicating the weapon"]}
+      ],
+      "at_stake": "the workers' lives and minds; most workers succumb",
+      "mode": "opposition",
+      "answer": "overcome",
+      "answer_pole": "not_applicable",
+      "answer_evidence": ["Joanie administers the new antidote through the decontamination system, eradicating the weapon and treating workers breathing in the aerosolized antidote"]
+    },
+    {
+      "tension": "2.3.1",
+      "name": "the one against the many",
+      "conflict": "quarantine of the workers against their rescue",
+      "centrality": "central",
+      "poles": [
+        {"pole": "first", "as_staged": "the trapped workers' lives: rescue them from the sealed plant, and some workers' wish to leave", "bearers": ["Cal Morse", "Dr. Dan Fairchild", "Tippett", "Bob", "Schmidt"], "evidence": ["A group of workers, including Bob, Schmidt, and Tippett, believe they are unaffected and wish to leave despite the quarantine", "Cal urges Fairchild to help retrieve the antidote and save Joanie"]},
+        {"pole": "second", "as_staged": "the public outside: seal the plant (Protocol One), then let the workers die and sanitize (Protocol Two)", "bearers": ["Joanie Morse", "Major Connelly", "USACT"], "evidence": ["Joanie Morse ... activates \"Protocol One,\" a procedure that seals all workers inside the facility", "USACT activates \"Protocol Two,\" leaving all employees to succumb to the weapon while the location is sanitized afterwards", "Tippett is killed when he refuses"]}
+      ],
+      "at_stake": "the workers sealed in are left to die under Protocol Two; the workers who want out are infected and would carry the weapon out",
+      "mode": "opposition",
+      "answer": "compromise",
+      "answer_pole": "not_applicable",
+      "answer_evidence": ["Joanie administers the new antidote through the decontamination system ... She deactivates the quarantine", "Cal and Fairchild inoculate infected workers with injection guns"]
+    },
+    {
+      "tension": "2.1.1",
+      "name": "using another for one's own ends",
+      "conflict": "the lab's cover-up",
+      "centrality": "secondary",
+      "poles": [
+        {"pole": "first", "as_staged": "the lab head and the government contain the knowledge of the secret weapon at the workers' and the public's expense", "bearers": ["Dr. Nielsen", "Major Connelly"], "evidence": ["En route, they encounter Nielsen, who wants to contain the knowledge of the incident", "Connelly tells the public a cover story about the contamination of experimental yeast"]},
+        {"pole": "second", "as_staged": "Joanie and Schmidt push through to the antidote against Nielsen", "bearers": ["Joanie Morse", "Schmidt"], "evidence": ["Schmidt convinces her to go to the P4 lab to retrieve the antidote", "they escape the attack"]}
+      ],
+      "at_stake": "the workers' lives, sacrificed to secrecy",
+      "mode": "opposition",
+      "answer": "pole",
+      "answer_pole": "second",
+      "answer_evidence": ["Nielsen, refusing injection, flees back to the lab and commits suicide upon realizing his failure"]
+    }
+  ],
+  "considered_absent": [
+    {"tension": "1.1", "why": "the weapon is made by a secret military lab, but no one in the story argues against making it, and the catastrophe follows from an accident; Fairchild's past at the lab is not given as a refusal"},
+    {"tension": "2.7", "why": "Nielsen's suicide follows his failure; the dossier names no guilt or forgiveness"},
+    {"tension": "7.2", "why": "the new antidote is tested on Fairchild at once, but no one argues for caution"}
+  ],
+  "confidence": "medium",
+  "doubts": [
+    {"where": "2.3.1 answer", "why": "the quarantine holds until the weapon is eradicated and the workers are saved, which keeps both goods (compromise); one could read the work as siding with the rescue (first pole) against Protocol Two, but it also shows the leavers as infected, which supports the seal"},
+    {"where": "2.1.1 against 2.3.1", "why": "Connelly's Protocol Two may be read as public health (2.3.1) rather than cover-up; I put his cover story in 2.1.1 and his Protocol Two in 2.3.1"},
+    {"where": "4.2 answer", "why": "the threat is ended, but most workers die: overcome by the sheet's rule, survived_at_cost by its human toll"}
+  ]
+}
