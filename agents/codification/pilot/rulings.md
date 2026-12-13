@@ -289,3 +289,30 @@ problem (show the case); otherwise work within them.
   negative; *Creator* negative. The first, second and fourth are written into `3_judgements.md`
   §4 as worked readings.
 
+
+## After stage 3 of the study (curator, 2026-12-12; `study/stage3/results.md`)
+
+- **An antagonist's attack on a practice the work endorses points against it** (`3_judgements.md`
+  §4, draft 11). When the work shows the practice as good apart from the antagonist's acts, those
+  acts to seize, corrupt or exploit it point `−1`, so condemning them counts in genetics' favour
+  (*Children of Auron*: positive, not negative). A practice shown only in villains' hands is
+  unchanged (*Hobbs & Shaw* stays negative).
+- **Counting is not nuanced enough** (results §5 point 4, *Warning Sign*). A cure split into four
+  steps balanced the weapon-and-cover-up chain by count, though both coders read the film as
+  negative. The next check run compares two variants on the same works:
+  - **discretion:** the coder weighs the judged elements and decides the portrayal, citing the
+    elements that decide it, with the count shown only as a guide;
+  - **emphasis:** the count, with each element weighted by the work's emphasis.
+  The curator expects discretion to do better. Since under discretion the derived value and the
+  coder's reading nearly coincide, the comparison uses agreement between coders, agreement with
+  the site's values and agreement with the curator's own values on a set of works.
+- **The target of the critique** (results §5 point 5): a work-level field records what the work
+  criticises when that is clear from the work or its sources (the meat industry in *Okja*), and a
+  sentinel otherwise; coders do not infer one. It stays outside the derivation. Not yet in the
+  format.
+- **The tension document** is reviewed as a whole before more patches (`tension_review/`): two
+  reviewers, one from narrative and literary theory, one from moral philosophy and codebook method,
+  propose a structure of distinct tensions, with kinds and subkinds, and then a joint proposal. The
+  precedence gaps and class 6's missing `no_ending` (results §3) wait for it.
+- **Still open:** worked readings that fit the same act (results §5 point 2); series and missing
+  terms (points 7 and 9), mechanical.

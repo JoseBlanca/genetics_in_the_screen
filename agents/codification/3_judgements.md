@@ -1,4 +1,4 @@
-# Coding genetics stories, 3: judgements (draft 10, 2026-12-11; directions judged by the analyst, acts against genetics by their purpose, practitioners by their work)
+# Coding genetics stories, 3: judgements (draft 11, 2026-12-12; directions judged by the analyst, acts against genetics by their purpose, practitioners by their work, antagonists against an endorsed practice)
 
 Value judgement analysis. How the work judges what happens. Read `1_foundations.md` first. The input is the fact
 coding of the work (`2_facts.md`) and its dossier.
@@ -232,6 +232,16 @@ differs, apply the question above and say why):
     (conversion therapy on a man made gay by a gene in "Family Gay").
   When one act could be read both ways (a maker controlling or destroying its product), this
   question decides it, and the reason line says which.
+- **An antagonist's attack on a practice the work endorses points against it** (curator, after
+  stage 3): when the work endorses a genetic practice, an antagonist's acts to seize, corrupt or
+  exploit it point `−1`, so condemning them counts in genetics' favour: the antagonist is trying
+  to destroy something the work holds good. In *Children of Auron* the planet's cloning is its
+  future, its scientists are sympathetic and the ending saves its gene stock. The tyrant who
+  spreads a plague to force the scientists to clone her, seizes the plant and then shells her own
+  batch points `−1` in each of those acts. The endorsement must be shown **apart from the
+  antagonist's acts**: sympathetic practitioners, the practice in good hands, an ending that keeps
+  it. Otherwise the practice appears only in the antagonist's hands, and their acts count as acts
+  of the practice (`+1`; the villains' virus in *Hobbs & Shaw*).
 - Acts on a made being for what it is as a person, by fear, prejudice, cruelty or
   compassion (capturing, freeing, protecting, persecuting it), and fights in which its making plays
   no part: usually `0`; their meaning goes to `identity_stance`. Self-defence against a made being
