@@ -316,3 +316,85 @@ problem (show the case); otherwise work within them.
   precedence gaps and class 6's missing `no_ending` (results §3) wait for it.
 - **Still open:** worked readings that fit the same act (results §5 point 2); series and missing
   terms (points 7 and 9), mechanical.
+
+## The tension review (curator, 2026-12-13; `tension_review/joint/`)
+
+- **Same good, different people.** The definition of an elemental tension (`6_tensions.md`) keeps
+  its wording and gains one sentence: the two goods may be the same good held by different people
+  (mine and another's, my own people and strangers, one person and many). The cinema-or-mother
+  example, the one against the many and partiality all have the same good on both sides.
+- **The goods.** A tension is a conflict between two goods from the ten-good vocabulary of the
+  proposed document (welfare, freedom, inviolability, possession, bond, order, the given, mastery,
+  truth, desert), with Haidt's moral foundations as one source. The foundations lack possession,
+  truth and mastery. In `tension_review/joint/proposed_6_tensions.md`; it reaches `6_tensions.md`
+  when that document is adopted, since the current one has no vocabulary.
+- **Violations as a second narrative drive** (2026-12-13). A tension is good against good; a
+  violation is a good against its violation (greed, cruelty, hubris, a cover-up). Both drive
+  narratives and both are recorded. The document becomes `6_tensions_and_violations.md`, in three
+  parts: the goods, the violations (by good) and the tensions (pairs of goods), all in one
+  vocabulary, with a couple of examples for each kind and trust in the analysts' judgement. The
+  centrality test stays; agreement between analysts shows whether the examples suffice.
+- **Whose view decides.** What counts as a good or a vice depends on who judges: one person's
+  hubris is another's noble pursuit of knowledge. The analysis takes the view of the work's
+  creators, never the analyst's own; a conflict is recorded as the work frames it, noting when the
+  work itself stages the dispute (a work that shows both views stages a tension).
+- **Tragedy and melodrama** (Hegel, Bradley, Heilman) go into the document, read from the creators'
+  view, with the caveat that people disagree over what is which.
+- **Order of work:** the document is rewritten first, with any unsettled point left open in it; the
+  curator and the analysis then review it together; the judgement coding, largely about
+  violations, is reconsidered only after that.
+- **Stories are composed of tensions and violations** (2026-12-13), not of tensions alone: both are
+  the elements of which a story is a compound and a prototype a recurring compound
+  (`6_tensions_and_violations.md` §1).
+- **What a violation is** (2026-12-13): the harm of a good. It is natural (a disease, a hereditary
+  condition, death, an earthquake: uncontested, the purest case) or moral (done by an agent). A
+  moral violation can be contested (one person's hubris is another's curiosity); the analysis takes
+  the creators' view, as seen through the acts and relations the work shows.
+- **The struggle against nature is a natural violation** (2026-12-13): the old 4.2 (draft 14's H1)
+  moves into the violations (§3.2 of the draft), with `source` and its own outcomes; the separate
+  struggle layer goes.
+- **Freedom and inviolability** (2026-12-13): freedom is making one's own choices (harmed when
+  they are blocked or overridden); inviolability is being someone, not something (harmed when one's
+  body or life is made the tool of another's purpose, even in a being with no will). "Bodily
+  autonomy" is dropped from freedom; the test is "stopped from choosing, or used?".
+- **Goods, not virtues** (2026-12-13). The list of goods mixes goods with virtues: honesty is a
+  virtue (the good is knowledge), fairness is a virtue (desert is not a good), mastery is a virtue
+  (the good is power); knowledge and power are goods. The list is to hold goods only; virtues and
+  vices name how agents act on goods (a moral violation is a vice harming a good). Sent to the
+  reviewers (`tension_review/round5_brief.md`).
+- **"The given" is renamed "the received order"** (2026-12-13): what is received, not made, from
+  nature or God (natural) or from the ancestors (traditional). It is told from security: security
+  is rules enforced now; the received order is respected because it was received. The natural
+  violations are renamed violations "by nature".
+- **Authority serves many goods** (2026-12-13), not only security: a state's serves security, a
+  doctor's or parent's welfare, a church's the received order, a maker's possession, a scientific
+  establishment's knowledge. A conflict of obedience and rebellion is fixed by the good the
+  authority serves against the rebel's good; who holds the authority is a facet.
+- **Security is confidence that no harm will come** (2026-12-13), not rules or conformity: customs,
+  norms and taboos belong to the received order (traditional); law and order are means to security.
+  Welfare is harm suffered or spared now; security is protection against harm to come.
+- **A3 Tradition against freedom** (2026-12-13): the received order (customs, norms, taboos) against
+  a person's freedom, a tension of its own; belonging (draft D1c) and the taboo (draft D1d) are its
+  subkinds. Kind A is renamed "The received order".
+- **Legitimate authority** (2026-12-13, after the Mandate of Heaven): an authority is legitimate
+  while it serves those under it and respects the received order. Abuse of power (tyranny) is a
+  violation; rising against a legitimate authority is a violation (of security, or of the received
+  order where hierarchy is framed as given); failing to rise against tyranny is a violation by
+  omission; a legitimate order colliding with the rebel's good is a tension. Legitimacy is judged
+  from the work's view.
+- **Judging legitimacy is a tension; the family is a hierarchy too** (2026-12-13). When the story
+  leaves in doubt whether an authority still serves those under it, obeying or rising is a tension
+  (what obeying protects against what rising protects); when the work settles it, it is a
+  violation. Entries involving an authority record `legitimacy` (granted · denied · disputed). A
+  parent's authority follows the same terms: legitimate while it serves the children.
+- **The goods revised again** (2026-12-13): power is dropped (power over nature is a means to
+  welfare or security; A1's second pole is what the making serves); recognition is renamed
+  **esteem** (one's place in the community: respected and ranked high, or looked down on);
+  bond is renamed **belonging** (love, attachment and membership); possession stays as a good in
+  itself (owning is natural, as a territory is to a cat); knowledge is a good in itself
+  (curiosity). Nine goods.
+- **Integrity, a tenth good; shame and guilt** (2026-12-13): integrity is self-respect, living by
+  one's own standards (harmed by self-betrayal, felt as guilt); esteem is recognition by others
+  (harmed by disgrace, felt as shame); dignity is the worth others owe a person whatever the person
+  feels (harmed by use as a thing). After Honneth's forms of recognition. Integrity enters A3
+  (staying true to oneself) and E3 (guilt and self-forgiveness).

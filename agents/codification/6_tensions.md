@@ -13,7 +13,8 @@ human tension**: anyone would like to have it both ways, so there is no solution
 go to the cinema alone, as I fancy, or visit my mother, who will be happier? Duty to the community
 or freedom for the individual; care for others or living one's own life on one's own terms;
 obedience to an authority or rebellion against it. Because they are inescapable, they interest us
-and they cause conflict.
+and they cause conflict. The two goods may be the same good held by different people (mine and
+another's, my own people and strangers, one person and many; curator, 2026-12-13).
 
 In Haidt's terms, **a tension between two goods is a conflict between two moral foundations**
 (care, fairness, loyalty, authority, sanctity, liberty), not between a foundation and its

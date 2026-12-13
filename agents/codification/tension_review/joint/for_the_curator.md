@@ -83,12 +83,12 @@ Each decision has a recommendation. The reviewers now agree on all of them.
 1. **The principle and the structure.** Adopt the pair-of-goods principle, the three layers, the
    ten goods and the 11 tensions, as in `proposed_6_tensions.md`?
    *Both recommend: yes, after the trial (decision 15).*
-2. **Proposed change 1 to your definition: symmetric tensions.** Add "or between the same good held
-   by different people (oneself and others, one's own and strangers, one person and many)".
-   Without it, B1, B2 and B3 do not meet the definition. *Both recommend: yes.*
-3. **Proposed change 2: the goods.** Name the goods from the ten-good vocabulary, with the moral
-   foundations as one source among several. The foundations lack possession, truth and mastery.
-   *Both recommend: yes.*
+2. **Proposed change 1 to your definition: symmetric tensions. Decided** (2026-12-13): the
+   curator kept the definition's wording and added one sentence, "The two goods may be the same
+   good held by different people (mine and another's, my own people and strangers, one person and
+   many)."
+3. **Proposed change 2: the goods. Decided** (2026-12-13): the goods come from the ten-good
+   vocabulary, with the moral foundations as one source among several.
 4. **Proposed change 3: register.**
    - Add that a tension may be staged as a collision (both goods given their due) or as a contest
      (one pole carried only by its corruption), recorded in `register` (`collision` ·
@@ -106,12 +106,12 @@ Each decision has a recommendation. The reviewers now agree on all of them.
      version is B1 with subkinds.
 
    *Both recommend: yes.*
-6. **Forbidden kinship moves to D1d, a taboo of the order.** Your ruling puts it under 2.3 as the
+6. **Forbidden kinship moves to D1d, a taboo of the order** (now A3b, tradition against freedom, 2026-12-13). Your ruling puts it under 2.3 as the
    relation's obligation against love. A taboo is a norm, not anyone's welfare.
    - The alternative is A1b, if you read the taboo as nature's order (Kass, Douglas).
    - The pole order is kept: the taboo first, love second.
 
-   *Both recommend: D1d.*
+   *Both recommend: D1d (now A3b).*
 7. **The line between using and harming (C1 against B1).**
    - A being used as an instrument (harvested, tested, bred, owned) is C1.
    - A person removed as an obstacle, exposed to a risk or left to their fate is B1. This is Quinn's
@@ -205,3 +205,53 @@ Each decision has a recommendation. The reviewers now agree on all of them.
     can draft them.
 
     *Both recommend: yes, before adoption.*
+
+---
+
+## After your decisions of 2026-12-13: tensions and violations (draft 15)
+
+Drafted by R2, to be reviewed by R1. The new document is `6_tensions_and_violations.md`.
+`proposed_6_tensions.md` is kept for the record.
+
+**What changed:**
+- **The definition** now includes your two decisions: the same good held by different people, and
+  goods taken from the ten.
+- **Violations are a second record.** A violation is one good against its violation, and there are
+  ten kinds, one per good (V-welfare, V-freedom, V-inviolability, V-possession, V-bond, V-order,
+  V-the given, V-mastery, V-truth, V-desert). Each entry records:
+  - the good violated, the violator and the victims;
+  - the good the violator *claims*, which ties the violation to its matching tension (hubris
+    claiming mastery is A1 staged as melodrama);
+  - centrality, by the same test as the tensions;
+  - an outcome: defeated, prevails, redeemed or no_ending.
+- **The `register` field is gone.** "Contest" entries are now violations. The moral remainder is
+  kept as `remainder: yes` on a tension's `pole` answer.
+- **Whose view decides.** The creators' view decides. A work that grants both goods stages a
+  tension; one that shows a side only as a vice stages a violation. `framing_disputed: yes` notes a
+  work that stages the dispute itself.
+- **Tragedy and melodrama.** Hegel's line (good against good, or good against wrong) is the line
+  between tension and violation. Heilman's line (a divided or a whole protagonist) is the mode.
+  Crossing them gives four readings: tragedy, the tragedy of one-sided bearers, temptation and
+  melodrama. They are not a field.
+- **The document is lean:** definitions, and a couple of examples per kind. The "In the coding"
+  lines stay in `proposed_6_tensions.md`, for the analysts' sheet.
+- **The two goods of inquiry are absorbed into the ten.** Rigour is truth as a method, and caution
+  is welfare as safety. F1 is truth against mastery; F2 is welfare against welfare (those put at
+  risk against those dying now).
+- **`mapping.md` §6** says where each old number's entries can go, as a tension or as a violation.
+  It also gives the bounds on how many former entries become violations: at least 15 and at most
+  119 of the 131 for 2.1, 2.1.1, 2.4 and 1.1.
+
+Decisions 5–15 above remain open. They are marked in the new document, one line each, and listed in
+its §7. A1f stays a candidate, as agreed.
+
+**R1's review of draft 15 (2026-12-13).** R1 accepts the draft. R1's additions:
+- violations record `torn` (the violator's hesitation shown), so that §1's table of tragedy and
+  melodrama can be read for violations too;
+- an implicit conflict in which the work grants the carried side nothing is a violation;
+- the line between V-inviolability and V-welfare (using against harming), and short "In the
+  coding" pointers for the violations;
+- the Haidt examples of your definition are restored, restated with the ten goods.
+
+One point is open between the reviewers: whether faith against proof still fits F1 once the
+inquiry goods are folded into the ten.

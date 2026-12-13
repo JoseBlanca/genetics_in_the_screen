@@ -18,26 +18,26 @@ their `as_staged` lines; they are estimates, not recodings.
 
 | Old | Entries | New | How | Notes |
 |---|---|---|---|---|
-| 1.1 knowledge and power | 21 | A1a | mechanical | the given first, as before |
+| 1.1 knowledge and power | 21 | A1a | mechanical | the received order first, as before |
 | 1.2 mortality | 9 | A1e | mechanical | accepting death first, as before |
-| 1.2.1 ending suffering | 5 | A1e | **re-reading** | the old pole order was inconsistent (the will to die was sometimes first, sometimes second); the given (the term of life, the law against killing) goes first |
+| 1.2.1 ending suffering | 5 | A1e | **re-reading** | the old pole order was inconsistent (the will to die was sometimes first, sometimes second); the received order (the term of life, the law against killing) goes first |
 | 1.3 designed against given order | 6 | A1d | mechanical, **poles flipped** | liberty against the design is D1e |
-| 1.4 perfection against acceptance | 14 | A1c | mechanical, **poles flipped** | the given (acceptance) goes first |
-| 1.5 purity against mixture | 3 | A1b, or G2/H1 | **re-reading** | human crossing argued as wrong → A1b; mixing by an alien or natural force → G2 (identity under change) or H1 |
+| 1.4 perfection against acceptance | 14 | A1c | mechanical, **poles flipped** | the received order (acceptance) goes first |
+| 1.5 purity against mixture | 3 | A1b, or G2/H1 | **re-reading** | human crossing argued as wrong → A1b; mixing by an alien or natural force → G2 (identity under change) or a violation by nature (§3.2) |
 | 2.1 own life against others | 22 | B1a; B2a; C1c | **re-reading**; **poles flipped** | estimate: about 18 B1a; 3 B2a (*Home* ×2, Sun Feng in *Contagion*); 1 C1c (*Boston Legal*: animals used) |
 | 2.1.1 using another | 43 | C1 (a or c); B1a | **re-reading**; **poles flipped** (inviolability first) | estimate: about 36 C1 (maker cases to C1a: Michael, Nirrti; others C1c); about 7 B1a, where there is a cover-up or a harm with no use (*Virus*, *Carnosaur 2*, *Warning Sign* ×2, *Ice Spiders*, *Containment*, *Eureka*) |
 | 2.2 authority against rebellion | 4 | D1a | mechanical | Davros ("Genesis of the Daleks", stage 2) was already 2.1 |
-| 2.3 obligations of a relation | 25 | B1b; B2; D1 | **re-reading** | counted by R2 from the 25 entries: 11 B1b (career against family ×5: *Family Gay*, *Like Father, Like Son*, *Still Alice*, *Multiplicity*, *Code of a Killer* ×2; the pregnancy ×2: *Where Are My Children?*, *The Fly*; Kuma in *One Piece*; *Twins*; *Life in Bloom*, country against opportunity abroad); 3 B2 (*Starbuck*'s donor children against his family, B2b; *Extraordinary Measures*, B2b; Cheever in *Contagion*, B2a); 7 D1 (taboo D1d: *Code 46*, *Womb*, *Splice*; protection D1b: *TMNT* ×2; belonging D1c: "The Masterpiece Society"; the bond against the law D1f: Anton in *GATTACA*); 4 to be decided on reading (*Dual* ×2, *NightMan* ×2, the controlling mother and the possessive lover: C1a, D1b or B1b). *Life in Bloom*'s loyalty to one's country could also be D1 |
+| 2.3 obligations of a relation | 25 | B1b; B2; D1 | **re-reading** | counted by R2 from the 25 entries: 11 B1b (career against family ×5: *Family Gay*, *Like Father, Like Son*, *Still Alice*, *Multiplicity*, *Code of a Killer* ×2; the pregnancy ×2: *Where Are My Children?*, *The Fly*; Kuma in *One Piece*; *Twins*; *Life in Bloom*, country against opportunity abroad); 3 B2 (*Starbuck*'s donor children against his family, B2b; *Extraordinary Measures*, B2b; Cheever in *Contagion*, B2a); 7 D1 (taboo A3b: *Code 46*, *Womb*, *Splice*; protection D1b: *TMNT* ×2; belonging A3a: "The Masterpiece Society"; the bond against the law D1f: Anton in *GATTACA*); 4 to be decided on reading (*Dual* ×2, *NightMan* ×2, the controlling mother and the possessive lover: C1a, D1b or B1b). *Life in Bloom*'s loyalty to one's country could also be D1 |
 | 2.3.1 the one against the many | 25 | B3a/b/c; B1a; C1 | **re-reading** | counted by R2 from the 25 entries: 3 B1a (self-sacrifice: Spock, Ash, M'Ling); 7 B3a (*Warning Sign* ×2, *Helix*, *Containment*, *Rabid*, *Hobbs & Shaw*, *Happiness*); 11 B3b (*Warning Sign* ×2, *The Witch: Part 2* ×2, *Carnosaur 2*, *28 Days Later*, *Ice Spiders*, *The Lost World*, "The Masterpiece Society", *Mission: Impossible II*, *Ultraviolet*); 2 B3c (*War of the Worlds*, *Hawaii Five-O*); 2 C1c with `beneficiary: the many` (*Okja*: the ALF use Okja as a spy) |
 | 2.4 maker and made | 45 | C1a | mechanical | first pole (owed) unchanged; `user_claim` to be filled |
 | 2.5 right to know against protection | 8 | E1 | **re-reading** (a check) | check whether the protected good is that of those kept from the truth, a group, or a promised privacy (E1), or the keeper's own interest (B1) |
 | 2.6 merit against endowment | 2 | E2 | mechanical | |
 | 2.7 punishment against forgiveness | 5 | E3 | mechanical | |
-| 2.8 integrity against belonging | 2 | D1c | mechanical, **poles flipped** | the order's claim (belonging) goes first |
+| 2.8 integrity against belonging | 2 | A3a | mechanical, **poles flipped** | the order's claim (belonging) goes first |
 | 2.9 preventing a future evil | 3 | B3c | **re-reading** | the old pole order was inconsistent; the one (the not-yet-guilty) goes first |
 | 3 social order against freedom | 1 | D1e | mechanical | |
 | 4.1 growth | 2 | B1b or D1b | **re-reading** | the number is dropped |
-| 4.2 humans against nature | 34 | H1 | mechanical | `source` and `scale` to be filled |
+| 4.2 humans against nature | 34 | violation by nature (§3.2; draft 14's H1) | mechanical | `source` to be filled; `good` usually welfare |
 | 5.1 destiny against freedom | 8 | G1a, `against: will` | mechanical | |
 | 5.2 nature against nurture | 17 | G1a, `against: upbringing` | mechanical | *Life in Bloom*'s directed heredity too |
 | 5.3 original against copy | 12 | G2 | mechanical, **poles flipped** (agreed by R1 and R2) | "identity follows the body's making" goes first |
@@ -65,7 +65,7 @@ their `as_staged` lines; they are estimates, not recodings.
 agree with the adjudicated files. The 2.3 and 2.3.1 rows above were recounted entry by entry.)*
 - C1 about 87;
 - A1 58;
-- H1 34;
+- violations by nature (old 4.2) 34;
 - B3 about 23;
 - G1 31;
 - B1 about 43;
@@ -145,7 +145,112 @@ After R2's review (2026-12-12; `changes_R2.md`):
    been added.
 3. **G2's pole order:** settled. Flipped, as R1 proposed.
 4. **A2 (the curator's proposal):** settled in R1's final pass. R1 adopts R2's version: test it as
-   A1f (the given against mastery) and promote it to A2 only if the analysts agree on entries whose
+   A1f (the received order against mastery) and promote it to A2 only if the analysts agree on entries whose
    second good is truth about ourselves.
 
 No point remains open between the reviewers.
+
+---
+
+## 6. Draft 15: tensions and violations (R2, 2026-12-13)
+
+Under the curator's decisions of 2026-12-13 (`round4_brief.md`), the tension codes of §1 stand
+(see `6_tensions_and_violations.md` §4), but an old entry now goes **either** to its tension **or**
+to a **violation** kind, depending on whether the work grants both goods (§1 of the new document).
+A former "contest" (one pole carried only by its corruption) is a violation.
+
+### Where each old number's entries can go
+
+| Old | Tension (work grants both goods) | Violation (one side only a vice) | Answered for one pole (pole answers / entries) | Of which `implicit` |
+|---|---|---|---|---|
+| 1.1 | A1a | V-received order (hubris; claimed good: mastery) | 21 / 21 (19 humility, 2 making) | 8 |
+| 1.2, 1.2.1 | A1e | V-received order, rarely | 13 / 14 | 3 |
+| 1.3, 1.4, 1.5 | A1d, A1c, A1b | V-received order (a eugenic programme the work condemns outright); V-freedom (forced sterilisation shown as tyranny) | 22 / 23 | 2 |
+| 2.1 | B1a | **V-welfare** (greed, killing an obstacle, leaving others to die; claimed good: one's own welfare); a cover-up → V-truth | 20 / 22 | 3 |
+| 2.1.1 | C1c | **V-inviolability** (using a person; claimed good: one's own welfare); cover-ups → V-truth or V-welfare | 41 / 43 | 4 |
+| 2.2 | D1a | V-freedom (a tyrannical authority) or V-order (a crime against a just one) | 3 / 4 | 0 |
+| 2.3 | B1b, B2, D1 (as in §1) | V-belonging (betrayal, abandonment); V-freedom (the controlling mother or lover: *Dual*, *NightMan*) | 18 / 25 | 1 |
+| 2.3.1 | B3, B1a, C1 | rarely: V-welfare (a sacrifice the work condemns as callous) | 15 / 25 | 5 |
+| 2.4 | C1a | **V-inviolability** (the maker or owner who uses or disposes; claimed good: possession); **V-belonging** (the maker's abandonment) | 40 / 45 | 0 |
+| 2.5 | E1 | V-truth (a lie the work condemns) | 6 / 8 | 0 |
+| 2.6 | E2 | **V-desert** (genetic discrimination shown only as injustice) | 2 / 2 | 0 |
+| 2.7 | E3 | rarely | 3 / 5 | 0 |
+| 2.8 | A3a | V-belonging, V-order | 2 / 2 | 0 |
+| 2.9 | B3c | rarely | 2 / 3 | 1 |
+| 3 | D1e | – | 0 / 1 | 0 |
+| 6 | B2c | **V-welfare** or **V-freedom** of the other group (persecution); **V-desert** (discrimination) | answered by manner | 2 |
+| 7.1, 7.2 | F1, F2 | V-truth (fraud); V-welfare (recklessness) | 7 / 10 | 0 |
+| 7.3 | C1b | V-inviolability (the inhuman researcher) | 3 / 3 | 0 |
+| 4.2 | – | violation by nature (§3.2), all 34 | – | – |
+| class 5 | G1–G3 | – (accounts, not conflicts between goods) | – | – |
+
+### How many former entries become violations
+
+The counts come from the adjudicated files. The split itself needs each entry read, because the
+old records do not say whether the work granted the losing good.
+- **Upper bound.** Of the 131 entries for 2.1, 2.1.1, 2.4 and 1.1, 119 were answered for one
+  pole. Most are villain-against-victim conflicts, so most will become violations: chiefly
+  V-inviolability (from 2.1.1 and 2.4), V-welfare (2.1) and V-received order (1.1).
+- **Lower bound.** The 15 of those 131 coded `implicit` (no character carries the other good) are
+  violations almost by definition.
+- **Exceptions.** Entries where an uncondemned character argues for the losing side stay tensions.
+  Examples: Hammond's dream in *Jurassic Park*; a maker whose claim the work half grants.
+- **The other numbers.** 1.3, 1.4, 2.3, 2.3.1 and the class 7 numbers are mostly real tensions.
+  Their single-pole answers often follow an argued dispute.
+
+**For the trial:** the analysts record the tension-or-violation framing directly, and the
+adjudicator reports how often the two analysts disagree on it. That figure measures whether the
+"does the work grant both goods?" question is reliable.
+
+## 7. Round 5: goods, not virtues (R1, 2026-12-13)
+
+The goods are renamed, and three tensions change their pair.
+
+**Renamed goods** (mechanical in any record):
+- inviolability → **dignity**;
+- order → **security**.
+
+**Replaced goods** (not mechanical):
+- mastery → **power**, or **knowledge** when the good sought is finding out;
+- truth → **knowledge**;
+- desert → **recognition**.
+
+**Violation kinds:**
+- renamed: V-inviolability → V-dignity; V-order → V-security;
+- V-truth → V-knowledge;
+- V-mastery → V-knowledge (suppressing research) or V-welfare (destroying a cure or a laboratory);
+- V-desert → V-esteem (stolen credit, standing denied), or V-freedom (choices barred by birth).
+
+| Old | Draft 15 | Round 5 | Entries | How |
+|---|---|---|---|---|
+| 1.1 | A1a (the received order · mastery) | A1a (the received order · what the making serves); A2 when the good pursued is knowledge in itself and the looking is recoiled from | 21 | mechanical to A1a, with a check for A2 (expected: few) |
+| A1f (candidate) | A1f | A2a (the received order · knowledge) | 0 | – |
+| 2.5 | E1 (truth · welfare) | E1 (knowledge · welfare) | 8 | mechanical (relabel the good) |
+| 2.6 | E2 (desert · the received order) | no tension: V-esteem or V-freedom when the work condemns sharing by birth; A1c or G1 when the work grants it | 2 | re-reading |
+| 2.7 | E3 (desert · welfare) | E3, what is due against mercy: recognition (the wronged's due) · welfare or bond (the wrongdoer's) | 5 | mechanical (relabel the goods) |
+| 7.1 | F1 (truth · mastery; F1b truth · the received order) | no tension: orthodoxy against dissent → D1a; faith against proof → A2b; the race for credit → B1a, or V-esteem | 3 | re-reading |
+| 7.2 | F2 (welfare · welfare) | B3d, waiting: the one dying now · those a hasty treatment would put at risk; D1a when an institution's procedure is the issue | 7 | mechanical, **poles flipped** (the one first), with a check for D1a |
+| 2.4, 2.1.1, 7.3 | C1 (inviolability · possession, welfare or mastery) | C1 (dignity · possession, welfare, power or knowledge) | – | relabel; `user_claim` mastery → power or knowledge |
+| 2.2, 2.8, 3 | D1 (order · freedom) | D1 (security · freedom) | – | relabel |
+| draft 15's D1b, D1f (from old 2.3: *TMNT* ×2; Anton in *GATTACA*) | D1b, D1f | **D2** Protection against freedom (welfare guarded by another · freedom); **D3** The law against the bond (security · bond) | 3 | relabel (the 2.3 entries are re-read anyway) |
+
+The totals of §2 change slightly:
+- re-reading rises by 5 (the 2.6 and 7.1 entries), to 141;
+- mechanical falls by 5, to 216.
+
+Of the old 1.1 entries, a few may move from A1 to A2 on the check.
+
+After R1's final pass (round 5):
+- D1b and D1f become tensions of their own, D2 and D3, by the pair principle;
+- E3 is held by one pair of goods;
+- F2 merges into B3d.
+
+The mechanical and re-reading totals do not change. The 7.2 entries stay mechanical, with their
+poles flipped.
+
+## 8. Later renames (curator, 2026-12-13)
+
+Read §7 with these renames: power is no longer a good (A1's second pole is what the making serves:
+welfare, security, esteem or possession; C1's user claim loses power; V-power is gone, its cases
+are V-welfare); recognition is **esteem** (V-esteem); bond is **belonging** (V-belonging). No
+entry counts change.

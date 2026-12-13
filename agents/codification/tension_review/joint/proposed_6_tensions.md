@@ -20,29 +20,25 @@ human tension**: anyone would like to have it both ways, so there is no solution
 go to the cinema alone, as I fancy, or visit my mother, who will be happier? Duty to the community
 or freedom for the individual; care for others or living one's own life on one's own terms;
 obedience to an authority or rebellion against it. Because they are inescapable, they interest us
-and they cause conflict.
+and they cause conflict. The two goods may be the same good held by different people (mine and
+another's, my own people and strangers, one person and many; curator, 2026-12-13).
 
-In Haidt's terms, **a tension between two goods is a conflict between two moral foundations**
-(care, fairness, loyalty, authority, sanctity, liberty), not between a foundation and its
-violation: in vitro fertilisation can set care against sanctity, a quarantine care against
+**A tension between two goods is a conflict between two goods from the vocabulary below**
+(§The goods; curator, 2026-12-13). Haidt's moral foundations (care, fairness, loyalty, authority,
+sanctity, liberty) are one of its sources. It is a conflict between two goods, not between a good
+and its violation: in vitro fertilisation can set care against sanctity, a quarantine care against
 liberty, a kept secret loyalty against fairness. Each tension below names the goods its poles
 rest on.
 
 > **Proposed changes to the definition (for the curator's decision; not yet part of the
 > definition above).**
 >
-> 1. **Symmetric tensions (both reviewers).** After "a tension between two goods", add: "*or
->    between the same good held by different people (oneself and others, one's own and
->    strangers, one person and many)*".
->    - Without this clause, B1, B2 and B3 do not meet the definition: there the good on both sides
->      is welfare or a bond.
->    - Yet the old 2.1, 2.3.1 and 6 that they replace are among the most frequent tensions in the
->      runs (64 of 357 adjudicated entries).
->    - The dilemma literature counts them as the purest dilemmas: Marcus 1980 (Sophie's choice);
->      Sinnott-Armstrong 1988.
-> 2. **The goods (both reviewers).** Replace "two moral foundations" with "*two goods from the
->    vocabulary below; the moral foundations are one of its sources*". The foundations lack
->    possession, truth and mastery, which are the goods of the old 2.4, 2.5 and 1.1.
+> 1. **Symmetric tensions: decided** (curator, 2026-12-13). The curator kept the wording and added
+   one sentence, now in the definition above: the two goods may be the same good held by
+   different people. This covers B1, B2 and B3.
+> 2. **The goods: decided** (curator, 2026-12-13). The goods come from the vocabulary below,
+>    with the moral foundations as one source; now in the definition above. The foundations lack
+>    possession, truth and mastery, the goods of the old 2.4, 2.5 and 1.1.
 > 3. **Staging (both reviewers).** Add: "*A work may stage a tension as a **collision**, with both
 >    goods given their due, or as a **contest**, with one pole carried only by its corruption
 >    (greed for one's own life, cruelty for order, hubris for knowledge). Both are the tension.
