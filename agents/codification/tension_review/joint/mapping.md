@@ -254,3 +254,71 @@ Read §7 with these renames: power is no longer a good (A1's second pole is what
 welfare, security, esteem or possession; C1's user claim loses power; V-power is gone, its cases
 are V-welfare); recognition is **esteem** (V-esteem); bond is **belonging** (V-belonging). No
 entry counts change.
+
+Draft 16 moves (curator, 2026-12-13):
+- old **2.8** (integrity against belonging, 2 entries), mapped to A3a above, now goes to **B1c** (a
+  group or community: belonging against freedom or integrity);
+- draft 15's A3b (forbidden kinship) is now **A3a**, under A3 renamed "The received order against
+  freedom";
+- draft 15's A2a (the body opened, the dead handled) goes to **F3** (the flesh faced, candidate)
+  when the work recoils from the flesh, and stays in **A2a** (the dead disturbed) when it recoils
+  from sacrilege;
+- old **4.2** entries whose threat was made or released by someone become **moral violations** by
+  the makers (re-reading), not violations by nature.
+- draft 16's **B2** is merged into **B1** (whom to favour): B2a → B1d, B2b → B1e, B2c → B1f; old
+  B1a, B1b and B1c keep their letters. Old 2.3's entries mapped to B2 are now B1d or B1e, and old
+  class 6 (us and them) is B1f.
+
+**Draft 16 moves (2026-12-14): A2 merged into E1.** E1 becomes "The veiled against the known",
+with the poles in the order what the veil keeps · knowledge (flipped from the old knowledge ·
+welfare, so `answer_pole` on old E1 entries flips). A2a → E1f, A2b → E1g, A2's general case and
+old E1e → E1e; E1a–d keep their letters. Old 1.1 entries checked for A2 go to E1 instead.
+
+**Draft 16 moves (2026-12-14): B1 in four subkinds.** Old B1a and B1c → B1a (with `others`:
+strangers for old a, community for old c); B1b stays; B1d and B1f → B1c (with `others`: strangers
+for old d, community or a group for old f); B1e → B1d. Through the earlier B2 merge: B2a and
+B2c → B1c, B2b → B1d. Old 2.8 (conform or leave) goes to B1a.
+
+**Draft 16 moves (2026-12-14): B3 without subkinds.** B3a–d → B3; old F2 (draft 16's B3d) → B3.
+Fill `at_stake` for each pole when re-coding.
+
+**Draft 16 moves (2026-12-14): E1 becomes A2.** E1 (the veiled against the known) → A2, with
+E1a–g → A2a–g. Codes from draft 15 and early draft 16 that say A2 (the dead disturbed, faith against
+proof) are A2f and A2g. A1 is renamed "The received order against the creation" (same tension).
+
+**Draft 16 moves (2026-12-14): A2 without subkinds.** A2a–g → A2; fill whose on the knowledge
+pole and `at_stake` for each pole (now general to every tension) when re-coding.
+
+**Draft 16 moves (2026-12-14): A1 without subkinds.** A1a–e → A1; fill `at_stake` when re-coding.
+
+**Draft 16 moves (2026-12-14): C1 and F3 without subkinds.** C1a–c → C1 (the user's relation field
+keeps maker or owner · scientist · anyone else); F3a–c → F3 (the second pole's good).
+
+**Draft 16 moves (2026-12-14): A3 narrowed.** A3a → A3 (the forbidden union) when no one in the
+story presses the claim; otherwise → B1b (family) or B1a (community), with the received order on
+the claimant's pole. A3b (a forbidden way of life) → B1a or B1b.
+
+**Draft 16 moves (2026-12-14): A3 becomes B4.** A3 (the forbidden union, and old A3a/A3b when no one
+presses the claim) → B4 "The received order against freedom"; with a claimant → B1a or B1b as above.
+
+**Draft 16 moves (2026-12-14): B2 One against another.** B1d (and through it old B1e and early
+draft 16's B2b) → B2. Early draft 16 codes B2a and B2c stay mapped to B1c.
+
+**Draft 16 moves (2026-12-14): B4 becomes D4.** A3 → B4 → D4 "The received order against freedom";
+the claimant test (B1 when a family or community presses the duty) is unchanged.
+
+**Draft 16 moves (2026-12-14): kinds B and D re-cut.** B1a (others at large: race for credit,
+self-sacrifice) → D1; B1a (community: conform or leave) → D3; B1b → D3; B1c → B1 (My own against
+others). Old D1 (D1a, D1e) → D1; old D3 (the law against the bond) → D1. D2 and D4 unchanged.
+
+**Draft 16 moves (2026-12-14): D3 narrowed.** D3 (my own against me) splits: family claims → D3
+"My family against me"; a community's claim (conform or leave) → D1; a duty resting on tradition
+or the sacred, whoever voices it → D4.
+
+**Draft 16 moves (2026-12-14): F1 restored.** F1 (old 7.1, proof against the leap) is a tension
+again, "Ways of knowing": orthodoxy against the dissenter and faith against proof go back to F1
+when both sides claim to know; the race for credit stays D1 or V-esteem.
+
+**Draft 16 moves (2026-12-14): F3 dissolved.** F3 (knowledge) → A2 with cleanliness on the veil;
+F3 (welfare: the medic) → D1; F3 (belonging: nursing kin) → D3; in each, cleanliness on a pole.
+Kind F is "Ways of knowing" (F1).

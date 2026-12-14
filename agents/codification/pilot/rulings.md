@@ -398,3 +398,202 @@ problem (show the case); otherwise work within them.
   (harmed by disgrace, felt as shame); dignity is the worth others owe a person whatever the person
   feels (harmed by use as a thing). After Honneth's forms of recognition. Integrity enters A3
   (staying true to oneself) and E3 (guilt and self-forgiveness).
+- **Dignity in its everyday sense, not Kant's** (2026-12-13): dignity is being treated as someone,
+  not something: one's own ends count, and one's body or life is not used for another's purpose
+  without a choice one could have refused. Consent from someone who could refuse removes the harm;
+  consent produced by upbringing or force does not. Kant's dignity (grounded in practical reason) is
+  too abstract and diverges from the usual sense: a free choice that harms only oneself is a
+  question of freedom, not dignity, and a being without reason has dignity when the work treats it
+  as someone. Sources: respect for persons and informed consent (Nuremberg Code; Beauchamp and
+  Childress), Kant's "not merely as a means" without its grounding, Macklin 2003.
+- **The framework and the coders' material, apart** (2026-12-13): the tension document serves two
+  purposes, the moral framework (for the curator and reviewers) and the instructions to the coders.
+  So that the agents do not carry the framework in their context, the coders get their own sheet,
+  derived from the framework, which stays the source of truth and repeats only what a coder needs.
+  Until then, the draft keeps the coders' material (principles, the key, the tests, the thresholds,
+  the fields and the coding pointers) in a part of its own (draft 16, Part II).
+- **Cleanliness, an eleventh good; F3 the flesh faced** (2026-12-13): the flesh (blood, gore, the
+  body's inside, filth, rot, the corpse) is nearly a taboo and troubling to most people, and it is
+  us. Keeping it clean and out of sight is a good of its own, **cleanliness**, harmed by exposure
+  or contact and felt as disgust; it is linked to disease and harm, but gore is bad in itself even
+  when nobody is harmed. It is not the received order: a hybrid or a monster between categories
+  defies the received order, it does not soil. Disgust alone is not the test (people feel it at
+  other groups and at hybrids); its object decides. Not named "purity", to avoid confusion with
+  eugenic purity. A candidate tension, F3 the flesh faced (cleanliness · what facing the flesh
+  serves: knowledge, welfare or belonging; *Frankenstein*), takes over draft 15's A2a; A2 keeps
+  the received order · knowledge (the dead disturbed as sacrilege; faith against proof). Both
+  candidates go to the trial.
+- **Freedom is harmed only by someone** (2026-12-13): freedom is harmed when a choice is blocked
+  or overridden by someone; a capacity lost to illness, injury or age is not unfreedom (one with a
+  broken leg still chooses; the healthy cannot choose to fly either). A violation by nature harms
+  welfare (of body or mind) or belonging, never freedom. After Berlin's negative liberty.
+- **A made threat is a moral violation** (2026-12-13): when someone made or released the threat (a
+  virus from a laboratory, a creature bred and let loose), the harm is not a violation by nature
+  but a moral violation by its makers, the threat being their instrument (V-welfare; V-received
+  order as well when the work condemns the making). A violation by nature has no agent behind it,
+  or none the story knows; its `source` is `natural` or `unknown`.
+- **Life as a person is welfare** (2026-12-13): welfare's first item is life as a person, being
+  alive and being oneself. Death and the loss of oneself (a severe dementia, a mind erased, the
+  infected whose body walks on) are its gravest harms, and equal ones (Rachels's biographical life).
+  Not a good of its own: the facts layer already separates `life` and `mind` outcomes, and a
+  separate good would split the tensions that set lives against health. Whether someone is still
+  themselves, when the work leaves it open, is a G2 account (new subkind: the self worn away);
+  others ceasing to treat the patient as someone is V-dignity.
+- **Uniform pole order** (2026-12-13, decision 9): the first pole of every tension is the good
+  that limits or is owed, so that `answer_pole: first` means the same everywhere.
+- **The Promethean problem: two readings** (2026-12-13): the myths of forbidden knowledge (Eden,
+  Prometheus, Faust) give two reasons why some knowledge should stay out of human reach. Because it
+  is not ours (it belongs to the gods or nature; hubris): A2, the received order against knowledge.
+  Because we could not handle it without harm, as a father withholds knowledge from a child until
+  ready: our knowledge against our protection, a new subkind E1e (knowledge we are not ready for).
+  The withholder's legitimacy decides whether taking it is a fall (Eden) or a heroic defiance
+  (Prometheus against Zeus). Coders ask why the knowledge should stay unknown.
+- **A2 adopted** (2026-12-13, decision 14): A2, the veiled against the known (the received order ·
+  knowledge), is a tension of its own, in kind A, no longer a candidate: its pair of goods is not
+  shared by any other tension. F3, the flesh faced, stays a candidate until the trial.
+- **A3 narrowed; conform or leave is B1c** (2026-12-13): conforming to a community or leaving it
+  is belonging (which brings duties) against freedom or integrity, not a conflict with tradition: it
+  becomes B1c (a group or community), and integrity joins B1's second pole. Tradition is a form of
+  the received order, so A1 and A3 both rest on either form (natural or traditional); A1 is making
+  or changing against it, A3 (renamed "The received order against freedom") is living or loving
+  otherwise: a. the forbidden union (the taboo), b. a forbidden way of life. A full merge of A1 and
+  A3 was not made, since freedom is a different good from what a making serves.
+- **B1 and B2 merged: whom to favour; B3 is the rule against the sum** (2026-12-13): B1 and B2 are
+  one tension, whose good comes first across the circles of concern (me, my own, others; after
+  Hierocles): a. me against others at large, b. me against my own, c. me against my group, d. my
+  own against strangers (old B2a), e. one of my own against another (old B2b), f. us and them (old
+  B2c). Whose is relational here: nearer against farther; the border crossed is a subkind, recorded
+  in the facet `circles`. B3, the one against the many, has no circles: it is the clash between a
+  duty that protects each person and the utilitarian sum (Foot's trolley; Williams's Jim).
+- **Happiness and fulfilment are welfare** (2026-12-13): welfare includes happiness (pleasure, joy,
+  contentment) and fulfilment (a life that goes well by one's own aims), after Parfit's three
+  accounts of well-being and Maslow's self-actualisation. Fulfilment needs no one's recognition
+  (not esteem) and its loss is a wasted life, not guilt (not integrity); freedom is choosing,
+  fulfilment is reaching what one chose. Happiness against fulfilment in one person's life is one
+  good with one holder, so not a tension.
+- **A2 merged into E1: the veiled against the known** (2026-12-14): why knowledge should stay
+  unknown (not ours to have, or not good for us) is often mixed and hard to infer, so it does not
+  split tensions. E1 is now "The veiled against the known": what the veil keeps (the received
+  order, welfare, a promised privacy, a people's unity; every good the work gives is recorded) ·
+  knowledge. E1's pole order is flipped so the veil, the good that limits, comes first. Subkinds
+  go by situation, not reason: a. the kept secret, b. not wanting to know, c. a people kept from
+  the truth, d. a promised privacy, e. the forbidden inquiry (A2's general case and old E1e),
+  f. the dead disturbed (old A2a), g. the sacred put to the proof (old A2b). The withholder's
+  legitimacy, not the reason, tells a fall from a heroic defiance. Supersedes decision 14.
+- **B1 in four subkinds; family is its own circle** (2026-12-14): the circles are me, my family
+  (kin, a partner, close friends who act as family) and everyone else; a community stands near or
+  far by whom it is set against. Family keeps a subkind because the cinema treats it apart. B1's
+  subkinds: a. me against others (old B1a and B1c, including conform or leave), b. me against my
+  family (old B1b), c. us and them (old B1d and B1f), d. one of my own against another (old B1e).
+  The facet `circles` is dropped (the subkind gives the border); a new facet `others` (community ·
+  strangers) applies to a and c.
+- **Merge stubs removed** (2026-12-14): the entries for A2, B2 and F2, which only mapped old
+  letters, are removed from the document; the mapping lives in `joint/mapping.md` and these
+  rulings. A2, B2, E2, F1 and F2 are retired and not reused. E2 and F1 stay, since they tell the
+  coder where those cases go.
+- **B3 without subkinds** (2026-12-14): containing, rescue, preventing and waiting overlap and do
+  not change what is weighed (a duty to the one against the sum), and the direction is recorded by
+  the answer. They stay as examples for recognising B3. A free-text field `at_stake` records, for
+  each pole, what is risked. Decision 22 now reads "F2 merged into B3".
+- **Decision 22 settled: F2 merged into B3** (2026-12-14): caution against urgency (waiting for an
+  untested treatment) is B3, one of its situations, not a tension of its own.
+- **The veiled against the known moves into kind A; A1 renamed** (2026-12-14): knowing and making
+  are kin (the knowledge and its use), so they share a kind while keeping their own pairs of goods
+  (knowledge is a good in itself; a making is judged by what it serves). E1 becomes A2 "The veiled
+  against the known", subkinds a–g unchanged; old-draft A2 codes stay valid at the tension level.
+  Kind A is renamed "Limits: what may be made, known or lived"; kind E keeps only E3 and is renamed
+  "Justice". A1 is renamed "The received order against the creation". B2, E1, E2, F1 and F2 are
+  retired.
+- **A2 without subkinds; `at_stake` a general field** (2026-12-14): A2's subkinds are recorded by
+  the poles with whose (the knowledge pole always says whose: one person · oneself · a people ·
+  humankind · science) and kept as unlettered situations. Every tension now records `at_stake`,
+  free text for each pole on what is risked or kept. Decision 11 reads "a promised privacy as a good
+  the veil keeps".
+- **A1 without subkinds** (2026-12-14): what is made or changed (a being, the boundary of kinds, a
+  human body or birth, a society, death) is recorded by `at_stake` and the coded facts; the five
+  stay as unlettered situations. The threshold for the boundary of kinds stays: A1 only when
+  someone argues it.
+- **C1 and F3 without subkinds** (2026-12-14): C1's user's relation is already a field, and F3's
+  subkinds repeated the good on its second pole; both keep their situations as unlettered examples,
+  and `at_stake` carries the concrete matter. Subkinds are split by `at_stake` in general.
+- **A3 narrowed to the forbidden union; duties pressed by one's own are B1** (2026-12-14): a duty
+  to one's family or community and a duty to tradition or the gods are often fused (an arranged
+  marriage is claimed by the family in the name of tradition), so the coder does not decide which
+  it is owed to. The test is whether someone in the story presses the claim: a family or community
+  that does is B1 (a or b), whose farther pole may record belonging and the received order
+  together; with no claimant, a union felt as wrong against the order itself is A3, renamed "The
+  forbidden union", without subkinds. The old A3b (a forbidden way of life) goes to B1a or B1b.
+- **A3 moves to kind B as B4, broadened to a way of living** (2026-12-14): what is owed to the
+  received order (traditional or sacred) is a duty like those owed to one's relations, so it joins
+  kind B, renamed "Duties and whose good"; it stays a tension of its own. B4 "The received order
+  against freedom" covers any way of living or loving otherwise (a forbidden union, a faith left, a
+  custom refused), with no subkinds. The claimant test keeps it apart from B1: a family or
+  community that presses the duty is B1; no claimant is B4. B2 is not reused. Kind A becomes
+  "Limits: what may be made or known" (A1, A2). A3 is retired.
+- **B2 One against another** (2026-12-14): two people's goods at the same distance from the agent
+  (both of my own or both strangers), when neither circles (B1) nor a count (B3) decide the sides.
+  It takes B1d (one of my own against another) and widens it to strangers (two patients for one
+  organ). No subkinds; the first pole is the claim the story raises first. The letter B2 is
+  reused: the old B2b (bond against bond) is this tension; old B2a and B2c are B1c. B1 keeps a–c.
+- **B4 moves to kind D as D4** (2026-12-14): the received order against freedom is parallel to the
+  duties owed to family or community, not one of them; like D1–D3 it sets an order against a person.
+  It becomes D4 "The received order against freedom", unchanged in content. Kind B goes back to
+  "Whose good" (B1, B2, B3). B4 is retired.
+- **C1 renamed "Dignity against use"** (2026-12-14), and its entry rewritten for clarity; the
+  content is unchanged. The title names the first pole by its good (the being's dignity) and the
+  second by the act (the user's use, for whatever good it serves).
+- **Decision 7 settled: favoured or used** (2026-12-14): B1 is about whom to favour; C1 is about
+  using someone to reach a goal. The coder's test: would the goal still be reached if the being were
+  not there? Yes, B1 (or B3, when the sides are a count); no, C1. When one is used for many, record
+  what the work dwells on (the thing-treatment: C1; the count: B3), or both. The same line divides
+  V-welfare from V-dignity. Decision 8 is narrowed to the obligatory `beneficiary` on C1.
+- **Decision 8 settled: whose, not `beneficiary`** (2026-12-14): C1 gets no obligatory
+  `beneficiary`; its second pole always records whose good the use serves, whatever the good (the
+  user · the user's own people · others · the many · science), which also shows when one is used
+  for many. `beneficiary` stays an optional facet elsewhere.
+- **"Me" taken out of B1: kind B is whose good among others, kind D is me against the claims on me**
+  (2026-12-14). Kind B, "Whose good", has the agent choosing between other people: B1 "My own
+  against others" (old B1c, us and them), B2 one against another, B3 one against many. Kind D, "Me
+  against the claims on me", has the agent's own good on a pole: D1 "Others against me" (people at
+  large or the order of a common life: the old D1, the old D3 the law against the bond, and old
+  B1a's race for credit and self-sacrifice), D2 protection against freedom, D3 "My own against me"
+  (a family's or community's claim: old B1a's conform or leave and old B1b), D4 the received order
+  against freedom. The coder's test for B or D: take the agent's own gain or loss out of the
+  picture. D1 or D3: who makes the claim. D3 or D4: is there a claimant. No tension keeps
+  subkinds (D1's old a and e become situations). Decision 12 is settled by the merge into D1;
+  decision 5 now refers to D3.
+- **D3 narrowed to the family; community claims to D1; tradition to D4** (2026-12-14): D3 becomes
+  "My family against me" (career against family, the father's claim, a parent who needs care). A
+  community's claim on me (conform or leave) is D1, others against me. A duty resting on the
+  received order is D4 whoever voices it (a family, a community, or no one); D4's first pole may
+  also record belonging when the claimants' bond is invoked. The test is now what the claim rests
+  on: the received order, D4; the claimants' own good, D3 for a family, D1 for anyone else. When
+  the work gives both, record the one it dwells on, or two entries. This replaces the claimant
+  test.
+- **Decision 18 settled: E2 dissolved** (2026-12-14): earned against given sets two rules for
+  sharing, not two goods; the privilege of birth is no good. When the work condemns sharing by birth,
+  the privilege is a violation against those it shuts out (V-esteem or V-freedom); when it grants
+  birth's claim, A1 or G1. The entry is removed from §4 and becomes a test in §8.
+- **E3 Punishment against mercy: a tension between two duties** (2026-12-14): morality asks two
+  kinds of duty, helping others and punishing those who harm (Adam Smith's beneficence and justice;
+  reciprocal altruism and altruistic punishment). Helping acts on goods; punishing answers
+  violations. E3 is the one tension fixed by duties, not goods: its poles are `punish` · `help`
+  (mercy), and `at_stake` names what each would bring. The facet `position` records the agent's
+  stand: the wronged or one acting for them (punishment as harm, restitution or shame; mercy as
+  forgiveness or pardon) or the wrongdoer (guilt as self-punishment; mercy as self-forgiveness).
+  Desert is not added as a good. Impunity needs no violation of its own: the original violation
+  with `outcome: prevails`. Kind E is renamed "Punishment and mercy". Decision 19 is rewritten.
+- **Decision 20 reversed: F1 Ways of knowing** (2026-12-14): there is one duty, to know, and it
+  does not dictate how; F1 is a tension between two ways of knowing, the second exception to the
+  pair-of-goods rule (after E3, two duties). Each pole records its way (evidence · rigour ·
+  orthodoxy · faith · intuition · heterodoxy); the first is the received way the story's
+  establishment holds. Typical situations: orthodoxy against heterodoxy, faith against evidence,
+  intuition against rigour. The race for credit is not F1 (D1, or V-esteem). §8 tests separate it
+  from A2 (one side refuses to know) and from D1 or V-knowledge (the dissenter silenced). Its kind
+  is still to be decided.
+- **Decision 23 settled: F3 dissolved; cleanliness fills a pole** (2026-12-14): facing the flesh is
+  never pursued for itself, only borne for something else, so it is not a tension of its own. The
+  flesh is the bad and cleanliness the good (§2, unchanged). Cleanliness fills a pole in existing
+  tensions: knowledge against the flesh is A2 (the veil keeps the body's inside out of sight); the
+  medic who must cut to heal is D1 (my cleanliness against others' welfare); nursing a kin's
+  decaying body is D3. F3 is retired; kind F becomes "Ways of knowing" (F1).
