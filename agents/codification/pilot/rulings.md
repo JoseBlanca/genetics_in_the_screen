@@ -597,3 +597,43 @@ problem (show the case); otherwise work within them.
   tensions: knowledge against the flesh is A2 (the veil keeps the body's inside out of sight); the
   medic who must cut to heal is D1 (my cleanliness against others' welfare); nursing a kin's
   decaying body is D3. F3 is retired; kind F becomes "Ways of knowing" (F1).
+- **Accounts recast: a third kind of conflict, and G1 by three forces** (2026-12-15, draft for
+  review): accounts are conflicts between claims about what we are, beside conflicts between goods
+  (A–E) and between ways of knowing (F1); the story world answers them (`borne_out`), as a settled
+  account works like a violation and an open one like a tension. G1's poles are chosen from
+  `nature` · `nurture` · `will` (in that order); typical contests are nature against nurture and
+  nature or nurture against will; `borne_out` is `nature` · `nurture` · `will` · `together` ·
+  `open`. "Will" (being the author of oneself) is kept apart from the good of freedom (not being
+  barred from choosing). The facet `against` goes. G2 (which one am I) and G3 (what kind of being)
+  stay; G2's subkinds become examples, so no account has subkinds. Decision 13 stays open.
+- **G1: responsibility and ideology, a note not a field** (2026-12-15): each force places
+  responsibility differently (nature the blood or no one, nurture the parents or society, the will
+  the person), and ideologies tend to favour the account that places it where they want it, though
+  they switch by topic. Ideology is a reading for the analysts, not coded.
+- **G1: luck as a fourth force, narrowly** (2026-12-15): luck is a chance event that is not
+  inherited, not put in by the world and not chosen (the accident, the chance meeting, the toss).
+  Genes and upbringing stay nature or nurture even when called a lottery, and whatever a chance
+  event writes into the body (a mutation, a spider's bite) is nature; a destiny decreed by the gods
+  or written in the blood is nature. Luck is recorded only when the work asks what made the person
+  and answers "chance". Order nature · nurture · luck · will; `borne_out` gains `luck`; luck
+  against will (chance or merit) is a typical contest; luck blames no one.
+- **Accounts split into two kinds: G what we are, H why we are the way we are** (2026-12-15): G
+  comes first, since only a person can be asked what made it the way it is. G1 Person or thing (old
+  G3, widened): a thing (a product, a body, a shell) · a person; situations made (created beings,
+  uploaded minds) and lost (late dementia, the infected). G2 The same or another (old G2,
+  narrowed): identity follows the body · the continuing mind and history; situations copy and
+  changed. Dementia straddles: "still Alice?" is G2, "anyone still there?" is G1; two entries when
+  the work argues both. H1 What makes us what we are (old G1): nature · nurture · luck · will.
+  Decision 13 stays with G2.
+- **What sets an account apart** (2026-12-15): an account is a claim about what is the case, not
+  about what should win; the coder records what the story world shows true (`borne_out`), not the
+  work's sympathy, which may long for the claim it shows false. With goods it is the reverse: the
+  coder reads the work's ranking, and the outcome can mislead, since the good that loses is still a
+  good. "Open" means, for goods, that the work will not rank them (a true dilemma); for accounts,
+  that the story world does not settle the fact. Written into §5 with a table.
+- **Accounts and tensions alike and different; F1 gains `borne_out`** (2026-12-15): the §5
+  subsection is retitled; accounts and tensions are analogous, and differ in what settles them. H1
+  is the clearest case of fact; G1 and G2 mix fact and value (personhood is partly standing, shown
+  through sympathy), so `borne_out` there is read from both. F1 stands between goods and accounts:
+  it records both the answer (the way the work honours) and `borne_out` (the way the story world
+  shows reaching the truth: a pole · `both` · `neither` · `open`); the two can come apart.

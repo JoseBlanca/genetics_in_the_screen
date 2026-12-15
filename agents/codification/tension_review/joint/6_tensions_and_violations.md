@@ -183,8 +183,8 @@ or overwritten, or an infection that leaves the body walking and the person gone
 *In the Flesh*). Death and the loss of oneself are the gravest harms to welfare, and equal ones.
 They are not a good of their own: the facts layer already tells them apart (outcome domains
 `life` and `mind`), and a separate good would split every tension that sets lives against health.
-Being someone at all is welfare; being treated as someone is dignity; whether someone is still
-themselves, when the work leaves it open, is an account (G2, §5).
+Being someone at all is welfare; being treated as someone is dignity; whether someone is still a
+person (G1) or still themselves (G2), when the work leaves it open, is an account (§5).
 
 **Happiness and fulfilment** (curator, 2026-12-13). Welfare is not only harm spared: it is also a
 life that feels good (happiness) and a life that goes well by one's own aims (fulfilment). The
@@ -356,8 +356,8 @@ own (D1) is not one person's welfare against many people's (B3).
 
 With the pair fixed, two things vary without changing the tension:
 - a **subkind** is the same pair over a different object, event or kind of relation. No tension
-  has subkinds now: the poles, with whose, and `at_stake` tell its situations apart (only the
-  account G2 keeps two, §5);
+  has subkinds now, nor any account: the poles, with whose, and `at_stake` tell its situations
+  apart;
 - a **facet** is everything else: the particular relation between the bearers (mother and son,
   maker and creature), the beneficiary, the scale (a village or a nation).
 
@@ -617,27 +617,154 @@ establishment holds (the received way), the second the challenger's. Typical sit
 - **intuition against rigour:** the maverick's hunch against the careful method (Polanyi on tacit
   knowledge).
 
+Besides the answer (the way the work honours), F1 records `borne_out`: the way the story world shows
+reaching the truth (one of the two poles) · `both` · `neither` · `open`. The two can come apart: the
+hunch proves right and the work still treats it as reckless; rigour fails and the work still
+honours it (§5).
+
 It has no subkinds: `at_stake` says what is to be known. The race for credit is not F1: it is D1,
 or V-esteem when credit is stolen.
 
 ---
 
-## 5. Accounts (not conflicts between goods)
+## 5. Accounts: what we are, and why we are the way we are
 
-Some conflicts on the genetic thread are not between goods but between **accounts of what we
-are**. They are recorded alongside the tensions and violations, never as second numbers for them,
-and they are answered by what the story world bears out, not by where the work's sympathy lies.
-- **G1 What makes us what we are:** origin decides · something else (will, upbringing, the bond,
-  choice, training). Subkinds: character and fate (*The Bad Seed*, *Twins*); kin and group
-  (*Switched at Birth*); role (*Junior*).
-- **G2 Original and copy:** identity follows the body's making · identity lies in the continuing
-  mind and history. Subkinds: **the copy** (a clone or a duplicate: *Moon*, *Dual*); **the self
-  worn away** (dementia, a mind erased or overwritten, the infected: is she still herself? *Still
-  Alice*), where the first pole is the body that lives on. When the work settles that the person is
-  gone, the loss is a harm to welfare (§2), not an account. **[OPEN for the curator: decision 13,
-  this pole order, which flips the old 5.3.]**
-- **G3 Product or person:** a made or changed being is defined by its making · a person in its own
-  right (*Blade Runner*, *Happiness*).
+The tensions of §4 set goods against each other (and, in E3 and F1, duties and ways of knowing). Two
+more kinds of conflict set **accounts** of persons against each other: **what we are** (kind G:
+whether a being is a person, and which person) and **why we are the way we are** (kind H: what
+shaped a person's character, kin or role). What a being is comes first: only once it is a person can
+one ask what made it the way it is. Accounts are recorded alongside the tensions and violations,
+never as second numbers for them. They have no subkinds: `at_stake` tells their situations apart.
+
+### Accounts and tensions: alike and different
+
+Accounts and tensions are analogous: both set two sides against each other, and both may be
+settled or left open. What differs is what settles them. An account is a claim about what is the
+case, not about how goods are ranked. "She is wicked because of
+her blood" and "she is wicked because of how she was raised" cannot both be the whole truth, and
+inside the fiction one of them can turn out to be so: in *The Bad Seed* the child kills whatever her
+loving upbringing, and the story world shows nature deciding. The coder does not ask which side the
+work favours, as with goods, but which claim the story world shows to be true (`borne_out`), or
+whether it leaves the question open.
+
+Sympathy and outcome can come apart. A work can side with the will, wanting the hero to escape his
+genes, and still show nature winning: that is a tragedy, and the account borne out is nature,
+whatever the work's sympathies. In the other direction, a eugenic film does not argue for nature as
+a value; it shows heredity coming true. For accounts, the coder records what happens in the story
+world, not where the work's heart lies.
+
+With goods it is the other way round. The plot can show which good prevails, but prevailing does not
+make it right, and the good that loses is still a good: Antigone dies, and her claim is not refuted.
+Both goods are desired, so no event can prove one of them false; the only answer is a ranking, and
+the work shows it by its sympathy, its framing and what it lets its characters regret (§1, whose
+view decides). So what decides one kind of conflict is the trap in the other:
+
+| | The question | What the coder reads | What can mislead |
+|---|---|---|---|
+| **Goods (tensions)** | how the goods are ranked | the work's preference: its sympathy, its framing | the outcome: the good that loses may be the one the work honours |
+| **Ways of knowing (F1)** | which way reaches the truth, and which the work honours | both: the story world for the first (`borne_out`), the work's preference for the second (the answer) | each for the other: a hunch proved right may still be shown reckless |
+| **What we are (G)** | is this a person; is it the same person | the story world, read partly through the work's sympathy | less sharply: standing is partly a moral claim, and sympathy is part of the evidence |
+| **Why we are the way we are (H)** | which force made us | the story world: what turns out to be the case | sympathy: the work may long for the claim it shows false |
+
+"Open" means something different in each. For goods, the work holds both goods and will not rank
+them: a true dilemma. For accounts, the story world does not settle the fact. A settled account
+works like a violation, one side shown wrong; an account left open works like a tension.
+
+The two account kinds are not equally factual. H1 is the clearest case: whether nature or nurture
+made the child is something the plot can simply show. G1 and G2 mix fact and value. "Is this a
+person?" asks partly about capacities (memory, feeling, a sense of self), which the story world can
+show, and partly about standing (is this being owed what a person is owed?), which is a moral claim
+the work shows largely through sympathy: in *Blade Runner* Roy's last speech is evidence and plea at
+once. "Is she still herself?" is likewise partly observed and partly judged (Parfit 1984). So in G
+the line between what the story world shows and what the work favours is blurred; the coder still
+records `borne_out`, read from both.
+
+F1 stands between goods and accounts. Its two ways of knowing aim at the same good, the truth, and
+the story world can show which way reached it this time: the maverick's hunch proves true, or the
+miracle happens. But the work can rank the ways apart from the outcome: the hunch proved right, and
+the work treats her as reckless and lucky; rigour failed, and the work still honours it. So F1
+records both: `borne_out` for what the story world shows, and the answer for the way the work
+honours.
+
+**G. What we are**
+
+### G1 Person or thing
+
+Is this a person? A thing (a product, a body, a shell) · a person. What makes a being a person, and
+not only a living human body, is the old question of personhood (Locke 1694; Frankfurt 1971;
+Dennett 1976). Two situations:
+- **made**: a made or changed being, which the work may define by its making or grant a person in
+  its own right (*Blade Runner*, *Happiness*; an uploaded mind);
+- **lost**: someone who was a person and may be no longer (late dementia, a mind erased, the
+  infected of *In the Flesh*); the first pole is the body that lives on.
+
+When the work shows the person gone without asking whether they are, the loss is a harm to welfare
+(§2), not an account. G1 comes before C1: once the story world answers "a person", using that being
+for a goal is C1, or V-dignity when the work condemns it.
+
+### G2 The same or another
+
+Which person is this? Identity follows the body's making · identity lies in the continuing mind and
+history (Locke 1694; Parfit 1984). Two situations:
+- **copy**: two beings at once (a clone or a digital copy: *Moon*, *Dual*);
+- **changed**: one being over time, is she still herself? (*Still Alice*; a mind overwritten); the
+  first pole is the body that lives on.
+
+G2 takes G1's answer as given: only a person can be the same person or another. Dementia straddles
+the two, and stories ask both: "is she still Alice?" is G2; "is anyone still there?" is G1, lost.
+They are different claims: a family may grant that she is still a person owed care and still say
+"this is not my mother any more". Record the one the work argues, or two entries when it argues
+both. **[OPEN for the curator: decision 13, this pole order, which flips the old 5.3.]**
+
+**H. Why we are the way we are**
+
+### H1 What makes us what we are
+
+Four forces may make a person what they are:
+- **nature**: what is in the body: the genes, inherited or changed (a mutation, a spider's bite),
+  the blood, the origin;
+- **nurture**: what the world puts in: parents and upbringing, culture, training, any other
+  circumstance;
+- **luck**: a chance event that is not inherited, not put in by the world and not chosen: the
+  accident, the chance meeting, being picked or passed over by the toss;
+- **will**: what the person makes of themselves, whatever nature, nurture and luck gave.
+
+Luck is narrow. Genes and an upbringing are unchosen, and many call them a lottery (Rawls's natural
+lottery; Harden 2021), but they are nature or nurture, even when the work calls them luck; so is
+whatever a chance event writes into the body (the mutation, the bite). A destiny decreed by the gods
+or written in the blood is nature, not luck. A plot accident is not an account by itself: luck is
+recorded only when the work asks what made the person and answers "chance".
+
+The pair nature and nurture is Galton's (1874); the will against both is the old question of free
+will and determinism (Pico's man who makes himself); luck against the will is the question of moral
+luck (Nagel 1979; Williams 1981) and of merit (Sandel 2020), in sociology structure against agency (Giddens
+1984). The will is not the good of freedom (§2): freedom is not being barred from choosing; the will
+is being the author of oneself. A man forbidden to marry loses freedom (D4); a man who escapes his
+genome by his own effort shows the will. One story can have both (*GATTACA*: the genetic caste is
+V-freedom; Vincent's rise is H1 with the will borne out).
+
+Each force places responsibility somewhere else: nature blames the blood; nurture blames the parents
+or the society; luck blames no one; the will blames, or praises, the person. Deciding what made someone is
+deciding who answers for it, which is why these stories reach for H1 so often. Ideologies tend to
+favour the account that places responsibility where they want it: explanations of poverty by effort
+lean right, by society lean left, and a third explanation is luck (Feagin 1972). But they switch by topic: the same respondents may
+favour genes for differences of class or race and not for sexual orientation, or the reverse
+(Suhay and Jayaratne 2013), and eugenics had its progressive champions as Lysenkoism had its
+Marxist ones (Pinker 2002). Ideology is a reading for the analysts, like tragedy and melodrama
+(§1), not a field: the coder records only the account the story world bears out.
+
+The poles record the forces the work sets against each other, in the order nature, nurture, luck,
+will (from the given to the chosen). Three contests are typical:
+- **nature against nurture**: are character, kin or role fixed by birth or by the raising? (*The
+  Bad Seed*, *Twins*; *Switched at Birth*: is my family the genes or the raising?; *Junior*: is a
+  role fixed by the body?). A eugenic film bears out nature.
+- **nature or nurture against will**: the hero who makes himself against everything given
+  (*GATTACA*). When the work sets both nature and nurture against the will, the first pole records
+  both.
+- **luck against will**: was it chance or merit? The winner who earned it, or was dealt it.
+
+`borne_out`: `nature` · `nurture` · `luck` · `will` · `together` (the forces work together and none decides
+alone) · `open`.
 
 Growth (old 4.1) is not recorded: a divided self is the dilemma mode, and the hero's growth is a
 plot shape for the prototypes. **[OPEN for the curator: decision 10.]**
@@ -663,7 +790,7 @@ only what a coder needs to apply it.
 ## 7. The key
 
 For each conflict on the genetic thread:
-1. Is an account of what someone *is* argued or tested? Record it in the accounts (§5) and go on.
+1. Is an account of what someone *is*, or of why they are the way they are, argued or tested? Record it in the accounts (§5) and go on.
    Is a good harmed by a force without a will? Record it as a violation by nature (§3.2) and go on.
 2. Name the goods at stake (the two-loss test: "if ___ wins, ___ loses ___", both ways).
 3. **Does the work grant both?** Yes: a **tension**; find it in §4 by its pair. No, one side is shown
@@ -791,7 +918,7 @@ tension to violation, and back").
   birth is no good. When the work condemns sharing by birth, the privilege is a violation against
   those it shuts out: V-esteem (credit or standing denied) or V-freedom (choices barred by a genetic
   caste: *GATTACA*). When the work grants birth's claim (a 1930s eugenic film), it is A1 or the
-  account G1.
+  account H1.
 - **F1 or A2?** One side refuses to know, keeping the sacred veiled ("do not test it"): A2. Both
   sides claim to know and differ on how: F1.
 - **F1, D1 or V-knowledge?** An orthodoxy that silences or persecutes the dissenter is D1 (freedom
@@ -863,7 +990,8 @@ with its own bearers and outcome (*Warning Sign*: two B3 entries, the seal and t
   not say; for B1, `others` (community · strangers) and `manner` (brother · included · tolerated · attacked); for A2, whose on the knowledge pole
   (one person · oneself · a people · humankind · science); for C1, whose on the second pole (the
   user · the user's own people · others · the many · science); for E3, `position` (wronged · on
-  behalf of the wronged · wrongdoer);
+  behalf of the wronged · wrongdoer); for F1, `borne_out` (the pole shown to reach the truth ·
+  `both` · `neither` · `open`);
 - `at_stake` for each pole: free text, a few words on what is risked or kept ("his parentage" · "the
   dead's rest"; "her freedom (quarantined)" · "the town's lives");
 - the facets: the relation between the bearers, the beneficiary, the scale;
@@ -892,8 +1020,10 @@ with its own bearers and outcome (*Warning Sign*: two B3 entries, the seal and t
   makers, not a violation by nature (§3.2);
 - `outcome`: `overcome` · `survived_at_cost` · `lost` · `no_ending`.
 
-**Accounts** record the account, its subkind, the facet `against` for G1, and the answer from what
-the story world bears out (`borne_out`). The first pole is "origin decides".
+**Accounts** record the account, its two poles with `at_stake`, and the answer the story world
+bears out (`borne_out`). For G1 and G2, `borne_out` names the pole borne out, or `open`. For H1 the poles are
+chosen from `nature` · `nurture` · `luck` · `will`, in that order, and `borne_out` is `nature` ·
+`nurture` · `luck` · `will` · `together` · `open`.
 
 ### In the coding
 
@@ -1000,27 +1130,28 @@ restores a bond after a harm; `fate_earned`; changes of judgement on a participa
 
 **F1:** a `discover` or a test with purpose `know` by the challenger against the received way;
 `argue` between the two sides (claims about method, faith or evidence); the `borne_out` of the
-ideas at stake; the establishment's `reject` of the challenger's work.
+ideas at stake, which fills F1's `borne_out`; the establishment's `reject` of the challenger's work.
 
 **Cleanliness on a pole** (A2, D1, D3): acts that open or handle the flesh: a `discover` that
 opens a body, with purpose `know`; `use` or `create` from remains or body parts; `care` of a
 wounded, decaying or transformed body; `defies` on dissection; `argue` with claim `body`.
 Revulsion itself has no slot yet.
 
-**G1:** the tested idea in asserting form ("heredity decides X") and its `borne_out`; a genetic
-prediction or classification (`discover`, `rule`, `reject` `by_heredity`) and the acts against it
-(`conceal`, `substitute`, `defies: ban`); `decided_by`, which fills `against`; `expression: contrary`;
-swaps and twins raised apart; `genetic_parent_of` against `rearing_parent_of`;
-`member_of`; `knows_origin`; acts on a role (purpose `labour`, `reproduce`).
+**G1:** products with `mind: person`; `accept` of a product as a person, `reject`, `use` or a
+`rule` on products by origin; `kind` or `origin` `contested`; ideas of claim `identity`;
+`identity_stance` (`3_judgements.md` §4); the lost situation: `mind` outcomes (memory, sense of self)
+with harm, and the reactions of kin who treat the patient as still, or no longer, someone.
 
 **G2:** `shares_genome_with` with at least one `clone`; `continues`; `genetic_source_of`;
-`knows_origin`; `substitute`; ideas of claim `identity`; the self worn away: `mind` outcomes
+`knows_origin`; `substitute`; ideas of claim `identity`; the changed situation: `mind` outcomes
 (memory, sense of self) with harm, and the reactions of kin who treat the patient as still, or no
 longer, the same person.
 
-**G3:** products with `mind: person`; `accept` of a product as a person, `reject`, `use` or a
-`rule` on products by origin; `kind` or `origin` `contested`; ideas of claim `identity`;
-`identity_stance` (`3_judgements.md` §4).
+**H1:** the tested idea in asserting form ("heredity decides X") and its `borne_out`; a genetic
+prediction or classification (`discover`, `rule`, `reject` `by_heredity`) and the acts against it
+(`conceal`, `substitute`, `defies: ban`); `decided_by`, which shows the forces at work and the one borne out; `expression: contrary`;
+swaps and twins raised apart; `genetic_parent_of` against `rearing_parent_of`;
+`member_of`; `knows_origin`; acts on a role (purpose `labour`, `reproduce`).
 
 ---
 
@@ -1082,5 +1213,5 @@ harvests or covers up) are now violations, not tensions.
 Aristotle, *Nicomachean Ethics*; Atari et al. 2023; Bok 1978; Finnis 1980 (*Natural Law and Natural Rights*); Foot 1978 (*Virtues and Vices*); Honneth 1992; MacIntyre 1981 (*After Virtue*); Shattuck 1996 (*Forbidden Knowledge*); Bradley 1909 ("Hegel's theory of tragedy"); Brooks 1976; Curry, Mullins
 and Whitehouse 2019; Haidt 2012; Hegel, *Aesthetics* I.iii; Hierocles (in Stobaeus, the circles); Godwin 1793 (*Political Justice*); Sidgwick 1874 (*The Methods of Ethics*); Singer 1981 (*The Expanding Circle*); Foot 1967 ("The problem of abortion and the doctrine of the double effect"); Heilman 1968; Kant 1785; Kidder 1995; Leibniz 1710 (*Theodicy*); Macklin 2003 ("Dignity is a useless concept", *BMJ*); Nuremberg Code 1947;
 Locke 1689; Mencius (1B.8, the Mandate of Heaven); Nagel 1979; Neiman 2002 (*Evil in Modern Thought*); Quinn 1989; Rawls 1971; Sandel 2007; Schwartz 1992, 2012; L. Williams 1998;
-B. Williams 1965, 1973 ("A critique of utilitarianism"), 1981 ("Persons, character and morality"), 1993 (*Shame and Necessity*); Benedict 1946; Tangney and Dearing 2002; Taylor 1991; Kenrick et al. 2010; Maslow 1943; Parfit 1984 (*Reasons and Persons*, appendix I, "What makes someone's life go best"); Locke 1694 (*Essay*, 2nd ed., II.xxvii, "Of identity and diversity"); Rachels 1986 (*The End of Life*); McMahan 2002 (*The Ethics of Killing*); Dworkin 1993 (*Life's Dominion*); Berlin 1958 ("Two Concepts of Liberty"); Smith 1759 (*The Theory of Moral Sentiments*); Clifford 1877 ("The Ethics of Belief"); James 1896 ("The Will to Believe"); Kuhn 1977 (*The Essential Tension*); Polanyi 1966 (*The Tacit Dimension*); Trivers 1971 ("The evolution of reciprocal altruism"); Fehr and Gächter 2002 ("Altruistic punishment in humans"); Braithwaite 1989 (*Crime, Shame and Reintegration*); Rozin, Haidt and McCauley 2000; Goldenberg et al. 2001; Curtis 2013 (*Don't Look, Don't Touch*); Kristeva 1980 (*Powers of Horror*); Douglas 1966 (*Purity and Danger*); Carroll 1990 (*The Philosophy of Horror*). The full grounding is in `joint/proposed_6_tensions.md` and the reviewers'
+B. Williams 1965, 1973 ("A critique of utilitarianism"), 1981 ("Persons, character and morality"), 1993 (*Shame and Necessity*); Benedict 1946; Tangney and Dearing 2002; Taylor 1991; Kenrick et al. 2010; Maslow 1943; Parfit 1984 (*Reasons and Persons*, appendix I, "What makes someone's life go best"); Locke 1694 (*Essay*, 2nd ed., II.xxvii, "Of identity and diversity"); Rachels 1986 (*The End of Life*); McMahan 2002 (*The Ethics of Killing*); Dworkin 1993 (*Life's Dominion*); Berlin 1958 ("Two Concepts of Liberty"); Smith 1759 (*The Theory of Moral Sentiments*); Clifford 1877 ("The Ethics of Belief"); James 1896 ("The Will to Believe"); Kuhn 1977 (*The Essential Tension*); Polanyi 1966 (*The Tacit Dimension*); Trivers 1971 ("The evolution of reciprocal altruism"); Fehr and Gächter 2002 ("Altruistic punishment in humans"); Braithwaite 1989 (*Crime, Shame and Reintegration*); Rozin, Haidt and McCauley 2000; Goldenberg et al. 2001; Curtis 2013 (*Don't Look, Don't Touch*); Kristeva 1980 (*Powers of Horror*); Douglas 1966 (*Purity and Danger*); Carroll 1990 (*The Philosophy of Horror*); Galton 1874 (*English Men of Science: Their Nature and Nurture*); Pico della Mirandola 1486 (*Oration on the Dignity of Man*); Giddens 1984 (*The Constitution of Society*); Feagin 1972 ("Poverty: we still believe that God helps those who help themselves", *Psychology Today*); Suhay and Jayaratne 2013 ("Does biology justify ideology? The politics of genetic attribution", *Public Opinion Quarterly*); Pinker 2002 (*The Blank Slate*); Harden 2021 (*The Genetic Lottery*); Sandel 2020 (*The Tyranny of Merit*); Frankfurt 1971 ("Freedom of the will and the concept of a person"); Dennett 1976 ("Conditions of personhood"). The full grounding is in `joint/proposed_6_tensions.md` and the reviewers'
 proposals (`R1/`, `R2/`).

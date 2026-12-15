@@ -322,3 +322,8 @@ when both sides claim to know; the race for credit stays D1 or V-esteem.
 **Draft 16 moves (2026-12-14): F3 dissolved.** F3 (knowledge) → A2 with cleanliness on the veil;
 F3 (welfare: the medic) → D1; F3 (belonging: nursing kin) → D3; in each, cleanliness on a pole.
 Kind F is "Ways of knowing" (F1).
+
+**Draft 16 moves (2026-12-15): accounts split into kinds G and H.** Old G3 (product or person) →
+G1 Person or thing, widened with the lost situation (late dementia, the infected); old G2 (original
+and copy) → G2 The same or another, the self worn away split between G2 (still herself?) and G1
+(still a person?); old G1 (what makes us) → H1, with four forces (nature · nurture · luck · will).
