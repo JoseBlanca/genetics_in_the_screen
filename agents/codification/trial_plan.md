@@ -92,6 +92,12 @@ works or held-out works: the sheets may cite them.
 Each improved sheet keeps the traceability of `pipeline_spec.md` §3: every rule carries the
 section of the design document it comes from. A rule with no source is a proposed rule change.
 
+**Triage of proposals.** An editor may propose a rule only if the problem appears in at least two
+works, or in both teams' feedback, **and** the rule would change an entry's code or kind.
+Everything else goes to the coder's judgement with a `doubts` line, or at most a clarifying line.
+Dropping an unreliable field the analysis does not need is preferred to writing rules to rescue
+it. Residual disagreement on edge cases is accepted: the target is α 0.8 (§8), not 1.0.
+
 ## 6. One layer at a time
 
 Conflicts are read from the facts, and judgements from the conflicts, so a disagreement could start

@@ -11,11 +11,12 @@ Traces: `[6 §n]` tensions document; `[F …]` foundations; `[S §n]` pipeline s
 | Rule | Trace |
 |---|---|
 | The work's view decides, never yours or today's: which goods it grants, which vices it condemns, whether an authority is legitimate | [6 §8.5] [F creators r5] |
-| Evidence is the dossier and the facts. A scene or a line of dialogue counts from any dossier section, even when a critic's sentence reports it; a reading or label (an interpretation, a maker's statement, the reception, "sinister") carries nothing | [6 §11] [F evidence] |
+| Evidence is the dossier and the facts. A scene or a line of dialogue counts from any dossier section, even when a critic's sentence reports it (quote only the plot part); a reading or label (an interpretation, a maker's statement, the reception, "sinister") carries nothing | [6 §11] [F evidence] |
 | The examples in this sheet show where a boundary lies; for the work you code, its own dossier decides | [F creators r1] |
 | Presence first, then the answer. Presence not clearly inferable → no entry; present but left unsettled by the work → `open`; a field the dossier and facts do not show → its sentinel (§7, ◦), never a guess | [6 §8.3] [F creators r3] [S §3] |
 | `coding_basis: anthology` → `entries: []` and one doubt | [F units] |
 | A series coded in units: run the key per unit; cite only that unit's actions (shared backstory via `caused_by`); `unit` = its label; centrality judged within the unit. Otherwise `unit: not_applicable` | [F units] |
+| Every unit meets the same thresholds: if a unit's dossier text cannot show the harm, who does it and the work's judgement, it gets no entry and one doubt `thin unit: <label>`; the bar is not lowered, and an antagonist's role is not the judgement | [6 §11] |
 | Never coded: tragedy or melodrama, ideology, the hero's growth | [6 §1.3] [6 §6 AC-H1] [6 §7] |
 
 ## 1. The creators' view
@@ -39,8 +40,9 @@ is a good it grants.
 
 | What the view decides | Read | Trace |
 |---|---|---|
-| **tension** | someone the work does not condemn argues or acts for each good, or the work shows the loss of each as a loss | [6 §1.4] |
-| **violation** | one side shown only as a vice; the violator's claim goes in `claimed_good` | [6 §1.4] |
+| **tension** | each good granted: someone the work does not condemn argues or acts for it in a scene of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal line grants nothing | [6 §1.4] |
+| **violation** | one side not granted (above), or shown only as a vice; its good goes in `claimed_good` | [6 §1.4] |
+| **mockery** | a cue like any other: the mocked side is not granted (no tension); a mocked act is MV only when the work weighs a harm it does, else no entry; for accounts it is sympathy, and `borne_out` still follows the story world | [6 §1.4] |
 | **answer** of a tension | the work's ranking (sympathy, framing, regret), not the outcome | [6 §7] |
 | **accounts** | what the story world shows to be true, even against the work's sympathy (H); for G, the world read with the sympathy | [6 §7] |
 | **ways of knowing** | `borne_out` from the story world; the answer from the work's preference | [6 §7] |
@@ -53,14 +55,14 @@ genetic thread, in order:
 
 | # | Question | Yes | No |
 |---|---|---|---|
-| K1 | Is a good (or an account) **visibly** harmed, argued for or defied in someone the story names and shows, on the genetic thread? (thresholds §3) [6 §11] | K2 | no entry |
-| K2 | Is a claim argued, or tested by the plot, about what a being **is** (person or thing; same or another) or **what made it** so (nature, nurture, luck, will)? [6 §9.1] | AC entry (§6.4; appendix WK/AC); then K3 for any other conflict | K3 |
-| K3 | Is a good harmed by a force **without a will** (disease, heredity, epidemic, predator, death, disaster) that nobody the story knows made or released? [6 §3.2] | K3a | K4 |
+| K1 | Is a good (or an account) **visibly** harmed, argued for or defied in someone the story names and shows, on the genetic thread (genetics at stake: §3, first row)? [6 §11] | K2 | no entry |
+| K2 | Is a claim argued, or tested, about what a being **is** (person or thing; same or another) or **what made it** so (nature, nurture, luck, will)? Tested = the plot sets up a situation that puts the claim to the proof and shows the result, stated or not (twins raised apart, a "bad" line's child raised well, a clone raised elsewhere); a mere resemblance is not [6 §9.1] | AC entry (§6.4; appendix WK/AC); then K3 for any other conflict | K3 |
+| K3 | Is a good harmed by a force **without a will** (disease, heredity, epidemic, predator, death, disaster) that nobody the story knows made or released? A person who harms without will (a seizure, a compulsion beyond their control) is such a force unless the work condemns them (§6.2) [6 §3.2] | K3a | K4 |
 | K3a | Does the work present the harm as part of the received order, to be accepted (a natural death)? [6 §3.2] [6 §11] | MT-A1: go to M3 | NV, if the struggle or suffering is shown in scenes of its own [6 §11] |
 | K4 | Two-loss test, both ways: "if X wins, Y loses Z" [6 §9.2]. Do both sides claim to know, differing on **how**? | WK (§6.4) | K5 |
-| K5 | Does the work **grant both** sides: someone it does not condemn argues or acts for each, or it shows the loss of each as a loss? A dispute the work lets stand = yes [6 §1.4] [6 §11] | tension: MT sub-key | K6 |
-| K6 | Does a named, shown agent violate the good (acts, or plans and starts to act), and does the work condemn it or dwell on the harm as a wrong? A made threat counts: its makers violate [6 §11] [6 §3.2] | MV-<good harmed> (appendix violations) | no entry |
-| K7 | Does a bearer act or argue, in a scene, for a **further** good? [6 §9.4] | possibly a second entry | same entry: a new bearer, victim or beat of the same fight |
+| K5 | Does the work **grant both** sides (§1): for each, someone it does not condemn argues or acts for it in a scene of its own, or the work shows its loss as a loss? A premise, a system, an opponent's formal line = no [6 §1.4] | tension: MT sub-key | K6, the ungranted side's good as `claimed_good` |
+| K6 | Does a named, shown agent violate the good (acts, or plans and starts to act), and does the work condemn it or dwell on the harm as a wrong? A made threat counts: its makers violate, even when a means of mass harm is only built or developed and never released [6 §11] [6 §3.2] | MV-<good harmed> (appendix violations) | no entry |
+| K7 | Does a bearer act or argue, in a scene, for a **further** good? Do the same violators' acts serve aims the work stages apart? [6 §9.4] | possibly a second entry; violations: one entry per aim | same entry: a new bearer, victim (of the same aim) or beat of the same fight |
 | K8 | Same code again for a distinct conflict with its own bearers and outcome? [6 §11] | second entry, own `conflict` label | one entry |
 
 **MT sub-key**: place the pair named at K4 (first yes wins for that pair; another pair the work
@@ -69,7 +71,7 @@ weighs is K7); then check §6.3 and the appendix MT [6 §4] [6 §10]:
 | # | Question | Code |
 |---|---|---|
 | M1 | A wrong already done, and a choice between answering it and mercy? (revenge alone: no) | MT-E3 |
-| M2 | Is a being the **means**: would the goal fail without it? (if whether it is a person is itself argued, AC-G1 too) | MT-C1 (user's purpose has weight) / MV-dignity |
+| M2 | Is a being the **means**: would the goal fail without it? (if whether it is a person is itself argued, AC-G1 too) | MT-C1 (user's purpose granted, K5) / MV-dignity |
 | M3 | Someone **makes or changes** something (a being, a body, a birth, kinds, a society, death) against the received order? | MT-A1 (threshold §3) |
 | M4 | Is the finding out, looking, opening, proving or telling itself recoiled from and defended against a veil? | MT-A2 |
 | M5 | Take the agent's own gain or loss out of the picture: does the conflict disappear? | yes: M6 (kind D); no: M7 (kind B) |
@@ -80,6 +82,7 @@ weighs is K7); then check §6.3 and the appendix MT [6 §4] [6 §10]:
 
 | Code | Present only when | Trace |
 |---|---|---|
+| genetic thread | genetics is part of what is at stake: the harm is a genetic change or bears on heredity or genetic kinship; or a pole's good depends on genetics (a cure from a DNA-matched donor, kinship revealed by DNA); or the claim is about heredity. Not: a harm that only sets off a genetic act (a disease leading to DNA tests) or that a genetic tool only solves (DNA in forensics); genetics as only someone's job. The facts' wider thread is context | [6 §11] |
 | all | one pole, or the violation, is carried on the genetic thread, visibly harmed, argued or defied in a named, shown character; a single warning, a line about a fate, a threat never carried out, an objection only implied by a reply carry nothing | [6 §11] |
 | MV | a named, shown violator acts or plans and starts; the work condemns it or dwells on the harm as a wrong; a misdeed in one line or a harm no one weighs is not one; the victim need not resist | [6 §11] |
 | NV | harm shown in a named someone, and the struggle or suffering in scenes of their own; a disease only as background is not one | [6 §11] |
@@ -115,7 +118,7 @@ free choice that harms only oneself is freedom or welfare, not dignity.
 ## 5. The entries [6 §3] [6 §4] [6 §5] [6 §6]
 
 Pole 1 always limits or is owed. Changing the good or whose it is gives another tension; facets
-(relation, beneficiary, scale) never do. No code has subkinds.
+(relation, beneficiary, scale; not recorded) never do. No code has subkinds.
 
 | Code | Pole 1 · Pole 2 |
 |---|---|
@@ -157,10 +160,10 @@ Pole 1 always limits or is owed. Changing the good or whose it is gives another 
 
 | Boundary | Test → result |
 |---|---|
-| tension / violation | claimed good granted → tension; shown only as vice → MV with `claimed_good` (a scientist plays God to cure: aim respected → MT-A1; only hubris → MV-received_order, `claimed_good: welfare`). Pairs: appendix violations [6 §1.2] |
+| tension / violation | claimed good granted (K5: a scene of its own, or its loss shown as a loss) → tension; else → MV with `claimed_good` (a scientist plays God to cure: aim respected → MT-A1; only hubris → MV-received_order, `claimed_good: welfare`). Pairs: appendix violations [6 §1.2] |
 | using / harming | used as instrument (harvested, tested, bred, sold, owned) → MV-dignity; killed as obstacle, exposed to risk, left to die → MV-welfare |
-| MT-C1 / MV-dignity | user's purpose has some weight in the work → MT-C1; none → MV-dignity |
-| NV / MV / MT | epidemic with no maker (*Contagion*) → NV; a made or released threat (a laboratory virus) → MV-welfare by its makers (+ MV-received_order if the making is condemned); a quarantine that confines is done by someone (MT-D1) [6 §3.2] |
+| MT-C1 / MV-dignity | user's purpose granted by K5's test → MT-C1; not granted (only a premise, the system, the user's formal line) → MV-dignity, the user's good as `claimed_good` [6 §10] |
+| NV / MV / MT | epidemic with no maker (*Contagion*) → NV; a made or released threat (a laboratory virus) → MV-welfare by its makers (+ MV-received_order if the making is condemned); a quarantine that confines is done by someone (MT-D1); a person harming without will (a fit, a compulsion) → NV if the work does not condemn them, MV if it holds them responsible despite the inheritance, AC-H1 possibly beside it [6 §3.2] |
 | earned / given | effort against birth is no tension: condemned sharing by birth → MV-esteem (standing) or MV-freedom (genetic caste: *GATTACA*'s in-valids barred from space); birth's claim granted → MT-A1 or AC-H1 |
 | E3 and impunity | revenge with no mercy at stake → not MT-E3; turning in a relative who broke the law → MT-D1; impunity → the original MV with `outcome: prevails` [6 §4 MT-E3] |
 
@@ -177,7 +180,8 @@ Pole 1 always limits or is owed. Changing the good or whose it is gives another 
 | D1 / D3 / D4 | claim rests on received order → D4 (even if family voices it); on claimants' own good → D3 family, D1 anyone else; both grounds → the one dwelt on, or two entries; do not ask blood or custom unless plain [6 §4 MT-D4] |
 | D4 / D1 | a village's reverence for how children come, against a cloned child's life → D4; a rule enforced for safety, out of fear of harm → D1 |
 | D1 neighbours | protection against freedom → D2; received order against a making or knowledge → A1, A2; taboo against a life or love → D4 |
-| B3 waiting | parents' untested cure against risk to others (*Lorenzo's Oil*) → MT-B3; only the patient at risk → prudential, no tension, unless the cautious side argues for others; an institution's procedure against persisters → D1 |
+| B3 waiting | parents' untested cure against risk to others (*Lorenzo's Oil*) → MT-B3; only the patient at risk → prudential, no tension, unless the cautious side argues for others; the cautious side an institution → next row |
+| institution or state (a rule, a procedure, a weapon) | first K5. Its side granted in a scene of its own → by who is at risk: many others → B3; my own people against outsiders → B1; a bare rule against me → D1; a rule protecting the very person it restricts → D2. Not granted → violation (a rule upheld only by a formal line against a dying child → MV-welfare, `vice: neglect`) [6 §10] |
 | favoured / counted / used | goal reached without the being (in the way, left behind) → favour: D1/D3 (own good a side), B1/B2 (not), B3 (a count); goal needs the being → MT-C1; one used for many (clones raised for organs) → C1 if the work dwells on their treatment as things, B3 if on the count, both if both |
 | C1 / B1, D1 | using someone for a goal → C1; whom to favour → B1, D1 [6 §4 MT-C1] |
 
@@ -211,16 +215,12 @@ Pole 1 always limits or is owed. Changing the good or whose it is gives another 
 | `borne_out` | WK: `pole_1` · `pole_2` · `both` · `neither` · `open`; AC-G1, AC-G2: `pole_1` · `pole_2` · `open`; AC-H1: `nature` · `nurture` · `luck` · `will` · `together` (none decides alone) · `open`; else `not_applicable` | [6 §12] |
 | `other.remainder` | answer `pole_1`/`pole_2`: `yes` when the work makes the winning side bear the loss of the other good, shown as a loss; else `no`; other answers [`not_applicable`] | [6 §12] |
 | `violator`, `victims` | MV: violator ids, victim ids; NV: `violator: []`, victims; else `[]` | [6 §12] |
-| `acts` | MV: the violating acts (incl. an omission); NV: the acts by which the force harms (an onset, a `transmit`), `[]` when the facts give it none, counter-acts go in `evidence`; else `[]` | [6 §12] [J §9.1] |
+| `acts` | MV: the violating acts (incl. an omission); NV: the acts by which the force harms (an onset, a `transmit`), `[]` when the facts give it none, then the counter-acts (diagnosis, treatment) in `evidence` with one dossier line for the harm; else `[]` | [6 §12] [J §9.1] |
 | `other.framing_disputed` | `yes` when the work itself stages a dispute over whether the thing is a wrong or a good worth weighing (a character defends the scientist against a mob the work half believes); AC: `no` [`no`] | [6 §11] |
-| `other.authority` ◦ | only when an authority's rule or order is part of the conflict (it forbids, enforces a claim, or is the violator over those under it): `state` · `church` · `parent` · `doctor` · `employer` · `maker` (maker or owner, over what it made or keeps) · `scientific_establishment` [`none`] | [6 §12] [6 §2.1] |
-| `other.legitimacy` ◦ | from the work's view: `granted` (it serves those under it: its order collides with a good the work also grants, or rising against it is condemned) · `denied` (it serves itself: abuse of power) · `disputed` (the story leaves in doubt whether it still serves them; that doubt is the tension) [`not_applicable` when `authority: none`] | [6 §2.1] [6 §12] |
-| `other.facets` ◦ | MT, WK: `relation`, `beneficiary`, `scale`, a few words each [`not_stated`] | [6 §4] [6 §12] |
 | `other.pole_cites` | per pole: `relations` (`"A relation B"`) and `abstract` (idea, practice, knowledge ids) [`[]`]; MV, NV: `other.cites` | [J §9.1] [S §5] |
 
-**`whose`**: required on every MT pole [`not_stated` ◦ when the work does not say]; on MV and NV
-`other.whose` only for the goods welfare, belonging and esteem, else [`not_applicable`]; duties,
-ways and accounts [`not_applicable`] [6 §12] [6 §4]. Say who holds the good, seen from the agent
+**`whose`**: required on every MT pole [`not_stated` ◦ when the work does not say]; not recorded
+on MV and NV; duties, ways and accounts [`not_applicable`] [6 §12] [6 §4]. Say who holds the good, seen from the agent
 who chooses or acts: `own` the agent itself · `kin` relatives by blood or rearing, or a family as
 a whole · `partner` a spouse or lover alone · `group` a group or kind as such (pupils, clones, mutants, a people) ·
 `community` the community the agent lives among (a town) · `strangers` people outside the agent's
@@ -231,8 +231,8 @@ MT-C1 pole 2 `user` · `users_own_people` · `others` · `the_many` · `science`
 
 | Family | Own fields in `other` (sentinel) | Trace |
 |---|---|---|
-| MV | `claimed_good` (good id [`none`]: plain greed or cruelty); `vice` ◦ (§4 [`not_stated`]); `by_omission` `yes` for a failure to act [`no`]; `outcome` `defeated` (stopped or punished) · `prevails` (wins or escapes; also impunity) · `redeemed` (repents or makes amends) · `no_ending`; `torn` `yes` when the violator's hesitation is shown [`no`] | [6 §12] |
-| NV | `source` `natural` · `unknown` (no agent the story knows); `outcome` `overcome` · `survived_at_cost` · `lost` · `no_ending` | [6 §12] |
+| MV | `claimed_good` (good id [`none`]: plain greed or cruelty); `vice` ◦ (§4 [`not_stated`]); `by_omission` `yes` for a failure to act [`no`]; `outcome`, one for all violators when their fates agree: `defeated` (stopped or punished; a confession without regret) · `prevails` (wins or escapes; also impunity) · `redeemed` (regret shown, in words or acts) · `no_ending` (the violation left pending, even after a ruling against the violator that an appeal leaves open) · `mixed` (fates differ in kind, some defeated, some escaping), then `outcomes` maps each violator to its own outcome [`{}`]; `torn` `yes` when the violator's hesitation is shown [`no`] | [6 §12] |
+| NV | `source` `natural` · `unknown` (no agent the story knows); `outcome` `overcome` · `survived_at_cost` · `lost` (the loss happens or is stated as certain) · `no_ending` (incl. a loss only foretold) | [6 §12] |
 | MT-B1 | `others` `community` · `strangers`; `manner` (outsiders a group) `brother` · `included` · `tolerated` · `attacked` [`not_applicable`] | [6 §12] |
 | MT-C1 | `user_relation` ◦ `maker_owner` · `scientist` · `anyone_else` [`not_stated`] | [6 §12] [6 §4 MT-C1] |
 | MT-E3 | `position` `wronged` · `on_behalf` · `wrongdoer` | [6 §12] |
@@ -244,3 +244,4 @@ MT-C1 pole 2 `user` · `users_own_people` · `others` · `the_many` · `science`
 | Every entry cites action `order`s (and relations, ids) in `evidence.actions`; at most one short dossier quote, only where the facts do not show it (a recoil: revulsion has no fact slot) | [F creators r4] [6 §12] |
 | Quote what happens or is said, never a critic's judgement, a reading or the reception; for real-event works only sentences about the work | [F evidence] |
 | `doubts`: one line each: a hesitation between codes, a thin dossier, a fact that seems miscoded | [S §5] |
+| No listed value fits: code the closest one and name the gap in `doubts` | [F principle 4] |

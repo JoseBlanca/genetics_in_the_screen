@@ -1,6 +1,6 @@
 # Coding genetics stories, 6: tensions and violations
 
-Draft 17 (2026-12-15). Draft 16 (draft 15, round 5, by reviewers R2 and R1, after the curator's
+Draft 18 (2026-12-15): draft 17 with the curator's decisions after trial round 1 (`trials/round1/decisions.md`). Draft 17 (2026-12-15). Draft 16 (draft 15, round 5, by reviewers R2 and R1, after the curator's
 decisions on the joint proposal, `tension_review/round4_brief.md`, with the curator's review so
 far), restructured around the four families of conflict: violations, moral tensions, ways of
 knowing and accounts of who we are. It keeps its three parts:
@@ -124,10 +124,18 @@ creators' view". In the conflicts it decides:
 
 - **A tension:** the work shows both views and lets us feel both. Someone the work does not condemn
   argues or acts for each good, or the work shows the loss of each as a loss.
-- **A violation:** the work shows one side only as a vice. The violator's own claim ("for science",
-  "for my family") is recorded as `claimed_good`, but the work does not grant it.
+- **When a side is granted.** A side is granted only if someone the work does not condemn argues or
+  acts for it in a scene of its own, or the work shows its loss as a loss. A premise, a system, or
+  an opponent's formal line does not grant it.
+- **A violation:** the work shows one side only as a vice, or does not grant it by the test above.
+  The violator's own claim ("for science", "for my family") is recorded as `claimed_good`, but the
+  work does not grant it.
 - **Disputed framing:** different parties, inside the story or outside it, may call the same thing
   a tension or a violation. The work's framing decides (§11, "Disputed framing").
+- **Mockery** is a cue of the creators' view like any other: the side the work mocks is presented
+  unfavourably, so it is not granted, and there is no tension. A mocked act is a violation only if
+  the work weighs a harm done by it; otherwise there is no entry. For accounts, mockery is the
+  work's sympathy, and `borne_out` still follows what the story world shows (§7).
 
 For goods, the creators' view shows as a preference: a ranking of the goods, which the outcome
 alone does not give. For accounts, what decides is what the story world shows to be true, which the
@@ -319,7 +327,7 @@ A good harmed by an agent, in a way the work condemns. The code is MV- and the g
 | **MV-freedom** | a person's or a group's freedom | coercion, confinement, control, forced treatment or sterilisation; choices barred by birth (genetic caste), shown as tyranny | *Dual* (the controlling mother); *GATTACA* (the in-valid barred from space, from Vincent's side) |
 | **MV-dignity** | being someone, not something | using a person or a being as a thing: harvesting, experimenting without consent, breeding to use, selling, disposing of | *Coma* (patients harvested); *The Island* (clones as spare parts) |
 | **MV-possession** | what one made or keeps | theft a formula or a discovery; sabotage of a product | *Jurassic Park* (Nedry, bribed by a rival company, steals the embryos) |
-| **MV-belonging** | what kin, a partner, a group or a maker owes | betrayal, abandonment, disloyalty; the maker who abandons what it made | *Frankenstein* (Victor abandons the creature); a partner who sells the other out |
+| **MV-belonging** | what kin, a partner, a group or a maker owes; any bond the work honours, severed by anyone, whoever they are | betrayal, abandonment, disloyalty; the maker who abandons what it made | *Frankenstein* (Victor abandons the creature); a partner who sells the other out |
 | **MV-integrity** | a person's self-respect | making someone betray themselves (forcing an act against their conscience, corrupting them); one's own self-betrayal, shown as guilt | *Frankenstein* (Victor's guilt over William and Justine); a scientist made to work against conscience |
 | **MV-security** | confidence that no harm will come: protection, peace, safety | crime, terror, sabotage, mutiny or lawlessness the work condemns | rare in this corpus, where the order is often the villain: a ban the work upholds, broken (*Splice*: the human splice made against the employers' ban, also MV-received order) |
 | **MV-received order** | what is not of human making | hubris, playing God, desecration of the body or the dead, defilement of kinds | *Deep Blue Sea* (the work condemns the making); *Flesh for Frankenstein* (corpses for a master race) |
@@ -354,8 +362,15 @@ one may choose; a quarantine that confines is done by someone (MT-D1).
 **A made threat is not NV.** When someone made or released the threat (a virus from a laboratory,
 a creature bred and let loose), the harm is a **moral violation** by its makers, and the threat is
 their instrument: MV-welfare, with the vice hubris, recklessness or greed, and MV-received order as
-well when the work condemns the making itself. A violation by nature is one with no agent behind
-it, or none the story knows.
+well when the work condemns the making itself. Building or developing a means of mass harm that
+the work condemns is already a violation by its makers, even if it is never released: making it is
+"plans and starts to act" (§11). A violation by nature is one with no agent behind it, or none the
+story knows.
+
+**A person as the instrument of heredity.** When a person does the harm without will (a seizure, a
+compulsion the work presents as beyond their control) and the work does not condemn them, the harm
+is NV. When the work condemns them, holding them responsible despite the inheritance, it is MV.
+AC-H1 may be coded alongside.
 
 **Examples:** *Lorenzo's Oil* (a hereditary disease fought by the parents); *Contagion* (an
 epidemic).
@@ -457,7 +472,7 @@ Prometheus, Faust) give two reasons why some knowledge should stay out of human 
 
 Myths and genetics fiction fuse the two ("there are things man was not meant to know"; "we are not
 ready for this"), which is why they are one tension. What tells the cases apart is the
-withholder's legitimacy (§2.1, the field `legitimacy`): a god or a father who withholds to protect
+withholder's legitimacy (§2.1): a god or a father who withholds to protect
 acts legitimately, and taking the knowledge is a fall (Eden); one who withholds to keep power is a
 tyrant, and taking it is a heroic defiance (Prometheus against Zeus).
 
@@ -474,8 +489,8 @@ whose: one person · oneself · a people · humankind · science. Typical situat
   knowledge (*Starbuck*).
 - **the forbidden inquiry:** humankind's or a people's finding out barred, warned against or
   recoiled from: forbidden knowledge, things not meant to be known or not yet. An authority (the
-  gods, nature, a council of scientists, a state) may forbid it; `authority` and `legitimacy`
-  apply.
+  gods, nature, a council of scientists, a state) may forbid it, and its legitimacy (§2.1) tells
+  a fall from a defiance.
 - **the dead disturbed:** graves opened or remains taken for knowledge, shown as sacrilege against
   the dead's rest, not as filth (*Frankenstein*'s graveyards, where the novel stresses the
   profanation).
@@ -538,20 +553,21 @@ lives".
 
 ### MT-C1 Dignity against use
 A being that the work treats as someone is used as a thing (made to order, kept, tested on,
-harvested, sold), and the work gives the user's purpose some weight.
+harvested, sold), and the work grants the user's purpose by the test of §1.4: someone it does not
+condemn argues or acts for it in a scene of its own, or its loss is shown as a loss.
 - **The first pole** is the being's **dignity**: being treated as someone, not something (§2.1).
 - **The second pole** is what the use serves for the user: **possession** (a maker's or owner's
   claim over what was made or bought), **welfare** (an organ, a cure), **knowledge** (research) or
   **esteem**.
 
-When the work gives the user's purpose no weight, there is no tension but a violation: MV-dignity.
+When the work does not grant the user's purpose, there is no tension but a violation: MV-dignity,
+with the user's good as `claimed_good`.
 
 It has no subkinds. The user's relation to the being is a field of its own (§12), and `at_stake`
 says what is done to the being and what the use yields. The user may be:
 - **the maker or owner:** *Blade Runner*, *Frankenstein*, *My Sister's Keeper*;
 - **a scientist, with a subject:** *Junior*.
-- **anyone else:** *Never Let Me Go* (clones raised for others' organs), *Boston Legal* (companion
-  or food).
+- **anyone else:** *Boston Legal* (companion or food).
 
 MT-C1 is about using someone to reach a goal; MT-B1 and MT-D1 are about whom to favour (§10,
 "Favoured, counted or used?").
@@ -578,8 +594,7 @@ good against the general good. Typical situations:
   Masterpiece Society"). When I leave my community, it is others against me (MT-D1); when it turns
   on outsiders, it is my own against others (MT-B1).
 
-`authority` and `legitimacy` record when an order enforces the claim, and `at_stake` what each side
-risks. It has no subkinds.
+`at_stake` records what each side risks. It has no subkinds.
 
 ### MT-D2 My protection against my freedom
 One's own welfare, guarded by another (a parent, a doctor, a state, a family), against one's own
@@ -685,7 +700,8 @@ situations apart.
 
 Is this a person? A thing (a product, a body, a shell) · a person. What makes a being a person, and
 not only a living human body, is the old question of personhood (Locke 1694; Frankfurt 1971;
-Dennett 1976). Two situations:
+Dennett 1976). `person` means someone the work treats as someone: an animal may be one. Two
+situations:
 - **made**: a made or changed being, which the work may define by its making or grant a person in
   its own right (*Blade Runner*, *Happiness*; an uploaded mind);
 - **lost**: someone who was a person and may be no longer (late dementia, a mind erased, the
@@ -707,7 +723,7 @@ AC-G2 takes AC-G1's answer as given: only a person can be the same person or ano
 straddles the two, and stories ask both: "is she still Alice?" is AC-G2; "is anyone still there?"
 is AC-G1, lost. They are different claims: a family may grant that she is still a person owed care
 and still say "this is not my mother any more". Record the one the work argues, or two entries when
-it argues both. **[OPEN for the curator: decision 13, this pole order, which flips the old 5.3.]**
+it argues both.
 
 **H. Why we are the way we are**
 
@@ -839,17 +855,24 @@ only what a coder needs to apply it.
 
 ## 9. The key
 
-For each conflict on the genetic thread:
+For each conflict on the genetic thread (genetics is part of what is at stake: §11, Presence):
 1. Is an account of what someone *is*, or of why they are the way they are, argued or tested?
+   An account is tested when the plot sets up a situation that puts the claim to the proof and
+   shows the result, whether or not anyone states the claim (brothers or twins raised apart, a
+   child of a "bad" line raised well, a clone raised elsewhere); a mere resemblance is no test.
    Record it in the accounts (AC, §6) and go on. Is a good harmed by a force without a will?
    Record it as a violation by nature (NV, §3.2) and go on.
 2. Name the goods at stake, or the duties (MT-E3) or the ways of knowing (WK) (the two-loss test: "if ___ wins, ___ loses ___", both ways).
-3. **Does the work grant both?** Yes: a **tension**; find it in §4 by its pair (MT), or, when the
-   two sides are ways of knowing, in §5 (WK). No, one side is shown only as a vice: a
-   **violation**; its kind is the good violated (MV, §3.1).
+3. **Does the work grant both?** Each side is granted only by the test of §1.4 (someone the work
+   does not condemn argues or acts for it in a scene of its own, or its loss is shown as a loss).
+   Yes: a **tension**; find it in §4 by its pair (MT), or, when the two sides are ways of knowing,
+   in §5 (WK). No: a **violation**; its kind is the good violated (MV, §3.1), and the side not
+   granted is its `claimed_good`.
 4. Does any bearer act or argue, in a scene, for a further good? If so, it may be a second entry.
    A new bearer of the same good, another victim or another beat of the same fight stays in the
-   first entry.
+   first entry. Violations are split by aim: when the same violators' acts serve different aims
+   the work stages apart (killing a rival for an inheritance, and killing a witness to hide it),
+   they are two entries; another victim of the same aim stays in the same entry.
 
 ## 10. Telling the entries apart
 
@@ -915,8 +938,11 @@ same act only when the work weighs a second good in its own scene (a cover-up th
 witness: knowledge, and welfare).
 
 **Tension or violation?** The same element is a tension when the work grants the violator's
-claimed good, and a violation when it shows it only as a vice (the pairs are listed in §3.1, "From
-tension to violation, and back").
+claimed good (§1.4: in a scene of its own, or its loss shown as a loss), and a violation when it
+does not (the pairs are listed in §3.1, "From tension to violation, and back").
+
+**A person in a fit.** Harm done without will (a seizure, a compulsion the work presents as beyond
+the person's control) is NV when the work does not condemn the person, and MV when it does (§3.2).
 
 ### Moral tensions
 
@@ -954,19 +980,26 @@ tension to violation, and back").
   knowledge is MT-A1 or MT-A2. A taboo or a custom set against a life or a love is MT-D4, whoever
   voices it.
 - **MT-B3, waiting:** when the only one at risk is the patient himself, it is a prudential choice
-  inside one person, not a tension between goods, unless the cautious side argues for others. An
-  institution's procedure set against the persisters is MT-D1.
+  inside one person, not a tension between goods, unless the cautious side argues for others.
+- **An institution's side (a rule, a procedure, a state's weapon):** first apply the test of §1.4.
+  When the institution's side is granted in a scene of its own, place the conflict by who is at
+  risk: many others → MT-B3; my own people against outsiders → MT-B1; a bare rule set against me →
+  MT-D1; the rule protects the very person it restricts → MT-D2. When it is not granted, it is a
+  violation: an institution's rule defended only by a formal line, against a dying child, is
+  MV-welfare with the vice `neglect`.
 - **Favoured, counted or used? (MT-B1, MT-B2, MT-D1, MT-D3; MT-B3; MT-C1)** Ask whether the goal
   would still be reached if the being were not there.
   - Yes: the being was in the way or not chosen (exposed, left behind, removed as an obstacle). It
     is a question of whom to favour: MT-D1 or MT-D3 when the agent's own good is a side, MT-B1 or
     MT-B2 when not; MT-B3 when the sides are a count, fewer against more.
   - No: the being is the means (harvested, tested on, bred to supply). It is MT-C1, using someone.
-  - When one is used for many (clones raised for others' organs, *Never Let Me Go*), record MT-C1
+  - When one is used for many (clones raised for others' organs), record MT-C1
     if the work dwells on being treated as a thing, MT-B3 if it dwells on the count, both if it
     dwells on both.
-- **MT-C1 or MV-dignity:** MT-C1 only when the work grants the user's claim some weight; otherwise
-  MV-dignity.
+- **MT-C1 or MV-dignity:** MT-C1 only when the work grants the user's claim by the test of §1.4:
+  someone it does not condemn argues or acts for the use in a scene of its own, or the work shows
+  its loss as a loss. A premise, a system that does the using, or the user's formal line does not
+  grant it; otherwise MV-dignity, with the user's good as `claimed_good`.
 - **MT-A2:** a secret that serves the keeper's own interests is not MT-A2: it is MT-D1 or MT-D3 (the
   keeper's good against others'), or MV-knowledge when the work condemns it.
 - **MT-E3:** revenge alone, with no mercy at stake, is not MT-E3.
@@ -1010,16 +1043,32 @@ stake is **visibly** harmed, argued for or defied in someone the story names and
 warning, a line about a fate, a threat never carried out or an objection only implied by a reply
 carries nothing. Readings and labels in the dossier (a critic's or writer's interpretation, a
 maker's statement, the reception) carry nothing; plot facts and dialogue count from any section of
-the dossier (`1_foundations.md`, Evidence).
+the dossier (`1_foundations.md`, Evidence), even when reported inside a critic's sentence: quote
+only the plot part.
+
+**The genetic thread, for conflicts.** A conflict is on the genetic thread when genetics is part of
+what is at stake: the harm is a genetic change or bears on heredity or genetic kinship; or a good on
+a pole depends on genetics (a cure through a DNA-matched donor, a kinship revealed by DNA); or the
+claim at issue is about heredity. A harm that only sets off a genetic act (a disease that leads to
+DNA tests), or that a genetic tool only solves (a crime solved by DNA, DNA as a forensic tool), is
+not on the thread, and neither is a conflict for which genetics is only someone's job. The facts
+keep their broader thread (one step from a genetic act, `2_facts.md` S1) as context; the conflicts
+use this narrower one.
 
 **Moral violations (MV).** Present when someone the story names and shows **violates** the good
 (acts, or plans and starts to act) and the work **condemns** it, or shows the harm as a wrong it
 dwells on. A misdeed mentioned in a line, or a harm no one weighs, is not a violation. A victim need
-not resist (a violation needs no second bearer, unlike an opposition).
+not resist (a violation needs no second bearer, unlike an opposition). Building or developing a
+means of mass harm the work condemns is starting to act, even if it is never released (§3.2).
 
 **Violations by nature (NV).** Present when the story shows the harm in someone it names, and the
 struggle against it or the suffering it causes in scenes of their own. A disease mentioned only as
 background is not one.
+
+**Units.** The thresholds are the same for every unit of a series. A unit whose dossier text cannot
+show the harm, who does it and the work's judgement gets no entry, and the coder writes a `doubts`
+line "thin unit: <label>". There is no lowered bar, and an antagonist's role does not stand in for
+the work's judgement.
 
 **Particular moral tensions.**
 - **MT-A1:** only when someone names the making or changing as wrong in itself, or a catastrophe
@@ -1035,7 +1084,8 @@ background is not one.
 **Disputed framing.** Different parties, inside the story or outside it, may call the same thing a
 tension or a violation. Record it as the work frames it. Note `framing_disputed: yes` when the work
 itself stages the dispute, for example a character who defends the scientist against a mob the work
-also half believes. If the work lets the dispute stand, it is a tension.
+also half believes. If the work lets the dispute stand, it is a tension only when each side is
+granted by the test of §1.4.
 
 **Central or secondary** (all; stage 2 test, kept). Central when it launches the genetic thread's
 main plot and is staged again, or the climax is set in it, or the resolution settles it. Several
@@ -1051,7 +1101,8 @@ tension. A violation is not given a mode: it has a violator and victims, and `to
 
 **Repeats.** One work may have the same tension or violation twice for two distinct conflicts, each
 with its own bearers and outcome (*Warning Sign*: two MT-B3 entries, the seal and the rescue),
-labelled `conflict`.
+labelled `conflict`. For violations, this means acts that serve different aims the work stages
+apart, even by the same violators (§9.4); another victim of the same aim stays in the same entry.
 
 ## 12. What each entry records, and which coded facts show it
 
@@ -1062,16 +1113,16 @@ A series coded in units has its entries per unit; an anthology series gets no en
 
 **Every entry:**
 - `good` for each pole, or for the violation, from §2.1 (for MT-E3, the duty: `punish` · `help`;
-  for WK, the way of knowing). It also says **whose**: the agent's own, its kin, its partner, its
-  group, strangers, one person, many people, future people, a made being. `whose` is required on
-  every pole of a moral tension (MT-E3's duties apart), `not_stated` when the work does not say;
-  for a violation it is given for **welfare**, **belonging** and **esteem**;
+  for WK, the way of knowing). On a moral tension's pole it also says **whose**: the agent's own,
+  its kin, its partner, its group, strangers, one person, many people, future people, a made being.
+  `whose` is required on every pole of a moral tension (MT-E3's duties apart), `not_stated` when
+  the work does not say;
 - `centrality`: central or secondary (§11);
 - `conflict`: a label, when the same tension or violation occurs twice (§11);
-- `framing_disputed`: `yes` when the work stages the dispute (§11), else `no`;
-- when an authority is involved: `authority` (state, church, parent, doctor, employer, maker,
-  scientific establishment) and `legitimacy`: `granted` · `denied` · `disputed` (the tension), read
-  from the work's view.
+- `framing_disputed`: `yes` when the work stages the dispute (§11), else `no`.
+
+An authority's legitimacy (§2.1) decides which violation or tension an entry is; it is not
+recorded as a field.
 
 **Moral violations (MV)** add:
 - the **violator** and the **victims**;
@@ -1080,16 +1131,24 @@ A series coded in units has its entries per unit; an anthology series gets no en
 - `by_omission`: `yes` for a failure to act (failing to rise against tyranny, leaving others to
   die), else `no`;
 - `outcome`: `defeated` (stopped or punished) · `prevails` (the violator wins or escapes) ·
-  `redeemed` (the violator repents or makes amends) · `no_ending`. The work's condemnation is part
-  of what makes it a violation, so it is not recorded again;
+  `redeemed` (the violator shows regret, in words or acts; a confession without regret is
+  `defeated`) · `mixed` · `no_ending` (the story leaves the violation pending, even after a ruling
+  against the violator: found liable, but an appeal follows and the wrong is not shown ending).
+  One outcome when all violators meet the same fate; `mixed` when their fates differ in kind (some
+  defeated, some escaping), and the entry then lists each violator's outcome (`outcomes`: violator
+  → outcome). The work's condemnation is part of what makes it a violation, so it is not recorded
+  again;
 - `torn`: `yes` when the violator's hesitation is shown (the "divided" column of §1.3's table),
   else `no`.
 
 **Violations by nature (NV)** add:
 - the **victims**;
+- the harming **acts**; `[]` when the coded facts have no harming act, with the counter-acts
+  (diagnosis, treatment) and a dossier line as evidence;
 - `source`: `natural` · `unknown`. A threat someone made or released is a moral violation by its
   makers, not NV (§3.2);
-- `outcome`: `overcome` · `survived_at_cost` · `lost` · `no_ending`.
+- `outcome`: `overcome` · `survived_at_cost` · `lost` · `no_ending`. `lost` only when the loss
+  happens or is stated as certain; a loss only foretold is `no_ending`.
 
 **Moral tensions (MT)** add:
 - the tension (§4); for MT-C1, the user's relation, `not_stated` when the dossier does not say; for
@@ -1099,7 +1158,6 @@ A series coded in units has its entries per unit; an anthology series gets no en
   many · science); for MT-E3, `position` (wronged · on behalf of the wronged · wrongdoer);
 - `at_stake` for each pole: free text, a few words on what is risked or kept ("his parentage" · "the
   dead's rest"; "her freedom (quarantined)" · "the town's lives");
-- the facets: the relation between the bearers, the beneficiary, the scale;
 - `mode` (recorded by the coder, §11);
 - the answer: `pole` (the side the work endorses, not who wins) · `compromise` (the work keeps
   both goods) · `open` · `tragic` (both goods affirmed, the bearers of both ruined) · `no_ending`;
@@ -1108,7 +1166,7 @@ A series coded in units has its entries per unit; an anthology series gets no en
   `compromise`, a dispute in every batch of stage 2.
 
 **Ways of knowing (WK)** add what the moral tensions add (the poles, here ways of knowing, with
-`at_stake`; the facets; `mode`; the answer; `remainder`), and `borne_out` (the pole shown to reach
+`at_stake`; `mode`; the answer; `remainder`), and `borne_out` (the pole shown to reach
 the truth · `both` · `neither` · `open`).
 
 **Accounts (AC)** record the account, its two poles with `at_stake`, and the result the story world
@@ -1259,7 +1317,6 @@ The codes in this section are those of draft 16, kept as history; `joint/mapping
 | 5 | Family claims in D3, reversing the stage 1 ruling | yes |
 | 6 | Forbidden kinship as a taboo of the received order (D4) | D4 |
 | 10 | Drop 4.1, 7.3 and class 3 as numbers; add D2 (protection against freedom) and B2 (one against another, formerly B2b, B1e and B1d) | yes |
-| 13 | G2's pole order flipped | yes |
 | 16 | Faith against proof (old F1b) | A2 or F1, by the §10 test |
 | 17 | Goods, not virtues: the eleven goods of §2.1 (knowledge and esteem for truth and desert; mastery and power dropped; bond renamed belonging; integrity and cleanliness added; dignity in its everyday sense; security) | yes |
 | 19 | E3 fixed by two duties, `punish` · `help`, with the facet `position`; impunity needs no violation of its own | yes |
@@ -1272,7 +1329,7 @@ order flipped so that the veil comes first, and E1 then moved into kind A as A2;
 dissolved: a violation when the work condemns sharing by birth, §10); 20 (reversed: F1 is a tension
 between two ways of knowing); 23 (F3 dissolved: cleanliness fills a pole in A2, D1 or D3); 7 (whom to favour against using
 someone for a goal; test in §10); 12 (the law against the bond is part of D1); 8 (no obligatory `beneficiary` on C1: its second pole
-always says whose); 11 (a promised privacy is freedom on the veil).
+always says whose); 11 (a promised privacy is freedom on the veil); 13 (AC-G2: the body first).
 
 No point is open between the reviewers (round 5, R1's final pass).
 

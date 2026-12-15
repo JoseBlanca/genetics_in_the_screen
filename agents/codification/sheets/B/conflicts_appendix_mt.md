@@ -27,12 +27,12 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
 - Situations: the kept secret (origin, parentage, a diagnosis kept to spare: *Switched at Birth*); not
   wanting to know (declined test; *Still Alice*); a people kept from the truth (noble lie; "Rightful
   Heir"); a promised privacy (*Starbuck*: freedom on the veil); the forbidden inquiry
-  (barred, warned against or recoiled from; `authority` and `legitimacy` apply); the dead disturbed
+  (barred, warned against or recoiled from; the forbidder's legitimacy applies, below); the dead disturbed
   for knowledge, shown as sacrilege, not filth; the sacred put to the proof (faith against proof:
   "Rightful Heir").
 - Legitimacy tells the fall from the defiance: a withholder protecting acts legitimately (taking the
-  knowledge is a fall, Eden: `granted`); one withholding to keep power is a tyrant (Prometheus:
-  `denied`) [6 §4 MT-A2].
+  knowledge is a fall, Eden); one withholding to keep power is a tyrant (Prometheus) [6 §4 MT-A2];
+  legitimacy is not a field [6 §12].
 - Facts [6 §12]: `conceal` with purpose `protect` against `reveal` with purpose `inform`; `discover`
   and declined tests; `known_at_start`, `revealed_late`, `knows_origin`; `mind` and `bonds` outcomes
   of a `reveal`; forbidden inquiry: `rule`, `argue` or `defies` (warning, ban) against an inquiry with
@@ -77,7 +77,8 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
   purpose `heal`, their `success`, the `borne_out` of the ideas at stake.
 
 ## MT-C1 Dignity against use [6 §4 MT-C1]
-- Only when the work gives the user's purpose some weight; else MV-dignity.
+- Only when the user's purpose is granted by the sheet's K5 test (argued or acted for, by someone the
+  work does not condemn, in a scene of its own; or its loss shown as a loss); else MV-dignity [6 §10].
 - `user_relation`: `maker_owner` (*Blade Runner*, *Frankenstein*, *My Sister's Keeper*); `scientist`
   with a subject (*Junior*); `anyone_else` (clones raised for strangers' organs; *Boston Legal*:
   companion or food); `not_stated`.
@@ -96,7 +97,7 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
   against others' when both are granted (*Life Story*'s race for credit; self-sacrifice, *I Am
   Legend*; the surgeon's cleanliness); a community's claim on me (conform or leave, "The Masterpiece
   Society"). Leaving my community: D1; the community turning on outsiders: B1.
-- `authority`, `legitimacy` when an order enforces the claim.
+- An order (a state, a law) may enforce the claim.
 - Facts [6 §12]: a `member_of` beginning or ending with its `because_of`; a group's `reject` of a
   member; `modify`, `conceal` or `substitute` on oneself to be accepted; self motives (`wealth`,
   `power`, `ambition`, `pleasure`, `self_preservation`); harm to others `foreseen`/`intended`,

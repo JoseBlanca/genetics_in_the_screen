@@ -717,3 +717,34 @@ problem (show the case); otherwise work within them.
   plot facts and dialogue count from any section; MT-D2 in the kind B or D test; accounts give
   `borne_out`, MT-B1's `manner` is a field; an unsettled present entry is `open`, no inference of
   presence no entry; entries per unit, none for an anthology. Applied to both sheets.
+- **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
+  1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
+     of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal
+     line does not count; otherwise a violation with that side's good as `claimed_good`. *Never Let
+     Me Go* (organ recipients never shown) is a violation, not an MT-C1 example.
+  2. Violation outcome: one value when all violators share a fate; `mixed` (each violator's outcome
+     listed) when fates differ; `redeemed` when regret is shown, in words or acts; `no_ending` when
+     the violation is left pending, even after a ruling.
+  3. Scene test first; a granted institution is placed by who is at risk (MT-B3, MT-B1, MT-D1, or
+     MT-D2 when the rule protects the person it restricts); an ungranted rule or weapon is a
+     violation (*The Good Fight*'s FDA rule and *Hawaii Five-O*'s doomsday germ: MV-welfare).
+  4. Violations are split by aim; another victim of the same aim stays in the entry.
+  5. Mockery is a cue of the creators' view: the mocked side is not granted; a mocked act is a
+     violation only if a harm is weighed; accounts still follow the story world.
+  6. A person who harms without will (a seizure, a compulsion beyond control) and whom the work
+     does not condemn: NV; condemned: MV.
+  7–8. NV with no harming act: `acts: []`, counter-acts as evidence; `lost` only when the loss
+     happens or is stated as certain.
+  13. Building a means of mass harm the work condemns is already a violation, even if never used.
+  14. Thin units of a series get no entry; the fix is a dossier task (`trials/dossier_tasks.md`).
+  15. A conflict is on the genetic thread only when genetics is part of what is at stake; a harm
+     that only sets off a genetic act, or that a genetic tool only solves (DNA as forensics), is not.
+  18. An account is tested when the plot puts the claim to the proof and shows the result, stated
+     or not.
+  21. AC-G2: the body first (decision 13 of the conflicts document closed).
+  Edge cases get no new rules (closest value and a doubt), except: anyone who severs a bond the
+  work honours violates belonging; AC-G1's person is "someone the work treats as someone"; a plot
+  fact inside a critic's sentence is usable. Dropped from the conflicts coding: facets,
+  `authority`, `legitimacy`, `whose` on violations. The trial plan gains a triage rule: an editor
+  proposes a rule only for a problem in at least two works or both teams' feedback that would
+  change an entry's code or kind.

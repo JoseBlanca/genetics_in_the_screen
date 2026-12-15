@@ -10,7 +10,7 @@ Read when the key gives MV or NV. Traces as in the sheet.
 | MV-freedom | a person's or group's freedom | coercion, confinement, control, forced treatment or sterilisation; choices barred by birth (genetic caste) shown as tyranny | *Dual* (controlling mother); *GATTACA* (in-valid barred from space) |
 | MV-dignity | being someone, not something | harvesting, experimenting without consent, breeding to use, selling, disposing of | *Coma*; *The Island* (clones as spare parts) |
 | MV-possession | what one made or keeps | theft of a formula or discovery; sabotage of a product | *Jurassic Park* (Nedry steals the embryos) |
-| MV-belonging | what kin, partner, group or maker owes | betrayal, abandonment, disloyalty; the maker abandoning what it made | *Frankenstein* (Victor abandons the creature) |
+| MV-belonging | what kin, partner, group or maker owes; also any bond the work honours, whoever severs it [6 §3.1] | betrayal, abandonment, disloyalty; the maker abandoning what it made; tearing apart a bond the work honours | *Frankenstein* (Victor abandons the creature) |
 | MV-integrity | a person's self-respect | making someone act against conscience, corrupting them; one's own self-betrayal shown as guilt | *Frankenstein* (Victor's guilt over William and Justine) |
 | MV-security | protection, peace, safety | crime, terror, sabotage, mutiny or lawlessness the work condemns; a ban the work upholds, broken | *Splice* (the splice made against the ban; also MV-received_order) |
 | MV-received_order | what is not of human making | hubris, playing God, desecration of the body or the dead, defilement of kinds | *Deep Blue Sea*; *Flesh for Frankenstein* |
@@ -36,15 +36,16 @@ on the right (work grants the claimed good).
 ## Authority and legitimacy [6 §2.1]
 
 An authority is legitimate while it serves those under it and respects the received order; one that
-serves itself has lost its mandate. Judged from the work's view; field values in the sheet, §7.
+serves itself has lost its mandate. Judged from the work's view; it decides the code and is not
+recorded as a field [6 §12].
 
 | Situation | Code |
 |---|---|
-| abuse of power (ruler, maker, institution serving itself at the cost of those under it) | MV-welfare, MV-freedom or MV-dignity of those under it; `legitimacy: denied` |
-| rising against a legitimate authority | MV-security, or MV-received_order when the work frames the hierarchy as given; `legitimacy: granted` |
+| abuse of power (ruler, maker, institution serving itself at the cost of those under it) | MV-welfare, MV-freedom or MV-dignity of those under it |
+| rising against a legitimate authority | MV-security, or MV-received_order when the work frames the hierarchy as given |
 | failing to rise against tyranny (cowardice, complicity) | MV of the oppressed ones' good, `by_omission: yes` |
 | legitimate authority whose order collides with a good the rebel defends, both granted | tension, fixed by the good the authority serves (sheet §6, obedience) |
-| story leaves in doubt whether the authority still serves those under it | tension: what obeying protects against what rising protects; `legitimacy: disputed`; settled → one of the violations above |
+| story leaves in doubt whether the authority still serves those under it | tension: what obeying protects against what rising protects; settled → one of the violations above |
 | family: abusive or self-serving parent / defying a good parent / a child torn over whether a parent's rule still serves | MV of the child's welfare, freedom or dignity / MV-belonging (the bond) / tension |
 
 ## Violations by nature (NV) [6 §3.2]

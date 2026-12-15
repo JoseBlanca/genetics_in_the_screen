@@ -110,3 +110,16 @@ glossed, thin-dossier fields marked ◦, legitimacy defined from 6 §2.1, exampl
 replaced. Every change and its reason: `trials/round1/editor_B/changes.md`; rule changes proposed
 to the curator: `trials/round1/editor_B/proposals.md`. Point 2 above ("due", "privacy", "unity") was
 settled before round 1 (rulings, "Before trial round 1").
+
+## Curator decisions on round 1 (applied 2026-12-15)
+
+Applied from the curator's decisions on `trials/round1/decisions.md`, each with its `[6 §n]` trace:
+a side is granted only in a scene of its own or by its loss shown as a loss (§1, K5, §6.2, MT-C1),
+replacing "a dispute the work lets stand = yes"; mockery (§1); the genetic thread narrowed for
+conflicts (§3, K1); "tested" defined (K2); a person harming without will (K3, §6.2); a means of mass
+harm built but never released (K6); violations split by aim (K7); an institution's or state's side
+(§6.3); MV `outcome` adds `mixed` with `outcomes`, and defines `redeemed` and `no_ending`; NV `lost`;
+NV `acts: []` with counter-acts and a dossier line; thin units (§0); "no value fits" (§8); MV-belonging
+by anyone, AC-G1 `person` as someone, plot facts inside a critic's sentence (appendices, §0).
+Dropped from the format: `facets`, `authority`, `legitimacy`, and `whose` on MV and NV; the legitimacy
+rules stay in the violations appendix. Decision 13 (AC-G2 pole order, point 11 above) is closed: body first.

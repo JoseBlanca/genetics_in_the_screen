@@ -22,7 +22,7 @@ apart [6 §6].
   Bloom* when the work weighs both); faith against evidence; intuition against rigour (the maverick's
   hunch).
 - Records the answer (way honoured), `borne_out` (`pole_1` · `pole_2` · `both` · `neither` · `open`),
-  `mode`, `remainder`, facets, `at_stake` (what is to be known).
+  `mode`, `remainder`, `at_stake` (what is to be known).
 - Not WK: the race for credit (MT-D1, MV-esteem); refusing to know (MT-A2); silencing a dissenter
   (MT-D1, MV-knowledge) [6 §10].
 - Facts [6 §12]: a `discover` or test with purpose `know` by the challenger against the received way;
@@ -30,7 +30,8 @@ apart [6 §6].
   fills WK's `borne_out`; the establishment's `reject` of the challenger's work.
 
 ## AC-G1 Person or thing [6 §6]
-- `thing` (product, body, shell) · `person`. Situations: **made** (a made or changed being the work may
+- `thing` (product, body, shell) · `person`: any being the work treats as someone, an animal
+  included [6 §6 AC-G1]. Situations: **made** (a made or changed being the work may
   define by its making or grant a person: *Blade Runner*, *Happiness*, an uploaded mind); **lost** (late
   dementia, a mind erased, *In the Flesh*'s infected; pole 1 = the body that lives on).
 - Person shown gone without the question: welfare harm, not AC-G1. AC-G1 comes before MT-C1.
@@ -41,8 +42,8 @@ apart [6 §6].
   longer, someone.
 
 ## AC-G2 The same or another [6 §6]
-- `body` (identity follows the body's making) · `mind` (the continuing mind and history). Use this
-  pole order as written [6 §6, decision 13]. Situations: **copy** (two beings at once: clone or digital copy,
+- `body` (identity follows the body's making) · `mind` (the continuing mind and history). Pole order
+  decided: `body` first [6 §6]. Situations: **copy** (two beings at once: clone or digital copy,
   *Moon*, *Dual*); **changed** (one being over time: *Still Alice*, a mind overwritten; pole 1 = the body
   that lives on). Takes AC-G1's "person" as given. Reading the poles: `body` borne out = the copy is
   the original, or the changed one is still herself, because the body's making is the same; `mind`

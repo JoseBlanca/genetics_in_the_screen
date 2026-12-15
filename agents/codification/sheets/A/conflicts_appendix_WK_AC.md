@@ -26,7 +26,8 @@ AC-H1 is the most factual; for AC-G1 and AC-G2 read `borne_out` from both the st
 recorded: only the account the story world bears out.
 
 ## AC-G1 Person or thing [6 §6 AC-G1]
-Poles `thing` (a product, a body, a shell) · `person`. `situation`: `made` (a made or changed being
+Poles `thing` (a product, a body, a shell) · `person` (someone the work treats as someone: an
+animal may be) [6 §6 AC-G1]. `situation`: `made` (a made or changed being
 the work may define by its making or grant a person: *Blade Runner*, *Happiness*, an uploaded
 mind) · `lost` (someone who was a person and may be no longer: late dementia, a mind erased, *In
 the Flesh*; pole 1 is the body that lives on).

@@ -2,7 +2,7 @@
 
 Read when you code an MT entry. Examples illustrate; the tests in `conflicts.md` §6 decide.
 No tension has subkinds: the poles (with whose) and `at_stake` tell situations apart; a facet
-(relation, beneficiary, scale) never makes another tension. [6 §4] Traces as in `conflicts.md`.
+(relation, beneficiary, scale; not recorded) never makes another tension. [6 §4] Traces as in `conflicts.md`.
 
 ## MT-A1 The received order against the creation [6 §4 MT-A1]
 Pole 2 = the good the making serves (welfare: a cure, IVF, enhancement; security; esteem: fame;
@@ -22,12 +22,12 @@ motive `love` or `self_preservation` (death).
 ## MT-A2 The veiled against the known [6 §4 MT-A2]
 Pole 1 records every good the work gives for the veil, without choosing; pole 2 knowledge, whose
 always given. Honesty is a virtue on the knowing side, not a pole. Legitimacy tells the forbidden
-knowledge apart: withheld to protect, by a legitimate withholder → taking it is a fall
-(`legitimacy: granted`); withheld to keep power → a heroic defiance (`denied`). Situations: the
+knowledge apart: withheld to protect, by a legitimate withholder → taking it is a fall; withheld to
+keep power → a heroic defiance (not recorded as a field) [6 §12]. Situations: the
 kept secret, to spare someone (*Switched at Birth*); not wanting to know, a declined test (*Still
 Alice*); a people kept from the truth, the noble lie ("Rightful Heir"); a promised privacy
 (`freedom`) against others' knowledge (*Starbuck*); the forbidden inquiry (gods, nature, a council,
-a state may forbid; fill `authority`, `legitimacy`); the dead disturbed for knowledge, shown as
+a state may forbid; its legitimacy decides fall or defiance); the dead disturbed for knowledge, shown as
 sacrilege, not filth (*Frankenstein*'s graveyards); the sacred put to the proof, faith against proof
 ("Rightful Heir").
 Facts [6 §12]: `conceal` with purpose `protect` against `reveal` with purpose `inform`; `discover`
@@ -76,7 +76,8 @@ done; the agent's `argue` against its own act; waiting: a board's, institution's
 
 ## MT-C1 Dignity against use [6 §4 MT-C1]
 A being the work treats as someone is used as a thing (made to order, kept, tested on, harvested,
-sold) and the work gives the user's purpose some weight. `user_relation`: `maker_owner`
+sold) and the user's purpose passes C6 (granted in a scene of its own, or its loss shown as a
+loss); otherwise MV-dignity [6 §10]. `user_relation`: `maker_owner`
 (*Blade Runner*, *Frankenstein*, *My Sister's Keeper*) · `scientist` with a subject (*Junior*) ·
 `other` (*Boston Legal*: companion or food; a society that raises clones for others' organs). Pole 2's whose
 shows when one is used for many.
@@ -88,8 +89,8 @@ harvested shows it in the later `use`); the maker's later `care`, `raise`, `acce
 with purpose `know`; a change of `attitude_to_own_work`; `beneficiary`.
 
 ## MT-D1 Others against me [6 §4 MT-D1]
-Others' good (people at large, a community, the order of a common life) against my own; fill
-`authority`, `legitimacy` when an order enforces it. Situations: an order kept for others' safety
+Others' good (people at large, a community, the order of a common life) against my own; an order
+may enforce it. Situations: an order kept for others' safety
 restricts my freedom (quarantine, surveillance, a ban: *Divergent*, the whistleblower; orthodoxy
 against the dissenter: *Life in Bloom*; which society I may live in: *Code 46*); the law against
 my bond (*Antigone*; *GATTACA*'s Anton does not report his brother); my good against others' when

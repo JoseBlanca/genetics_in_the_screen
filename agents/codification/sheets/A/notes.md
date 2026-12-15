@@ -109,3 +109,15 @@ Revised after round 1; see `trials/round1/editor_A/changes.md` (what changed and
 `trials/round1/editor_A/proposals.md` (rule changes for the curator, and clarifications applied
 from the sources). Trial works removed from the examples; near-miss tests grouped by family; field
 meanings in the core, value lists and defaults in the format only.
+
+## Curator decisions of trial round 1 (applied 2026-12-15)
+
+From `trials/round1/decisions.md` as decided: the scene test for a granted side (C6, P7, §6.2);
+mockery (C10); the narrower genetic thread for conflicts (P0, Q1); accounts tested by the plot
+(Q2); the person in a fit (Q3, §6.2); a made means of mass harm never released (P2, §6.2); split
+violations by aim (P9); an institution's side (§6.4); MV `outcome` with `mixed` and `other.outcomes`,
+`redeemed` and `no_ending` defined, NV `lost` (§7); NV with no harming act (E2); thin units (E4);
+MV-belonging by anyone, AC-G1 `person` as someone, a plot fact inside a critic's sentence (appendices,
+P1). Dropped from the format: `facets`, `authority`, `legitimacy`, and `whose` on MV and NV (so
+design choice 6's MV/NV `whose` no longer holds); the legitimacy rules stay in §4. Decision 13
+(AC-G2: body first) is now closed (point 11 above).
