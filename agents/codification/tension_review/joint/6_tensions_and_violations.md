@@ -117,15 +117,10 @@ melodrama as the dominant mode of popular film, not a failed tragedy).
 
 ### 1.4 The creators' view
 
-What we are after is the creators' view of the conflict. It is rarely explicit, but in many cases
-it is reflected in the work: in how the work frames the conflict, how the conflict ends, how the
-sympathetic characters are affected by the conflict and its resolution, and so on. We code it from
-the work, since that is the evidence we have, and never take the analyst's own view
-(`3_judgements.md` §1, rule 5).
-
-What is a good or a vice depends on who judges. What the townspeople, or even the writers, call
-hubris may be, to the scientist, a pure and noble pursuit of knowledge. A 1930s eugenics film may
-present as a virtue what we now see as a vice, and it is coded as it presents it.
+What we are after is the creators' view of the conflict: rarely explicit, but reflected in how the
+work frames the conflict, how the conflict ends and how the sympathetic characters fare. It is
+shared with the judgements and stated once, with its cues and rules, in `1_foundations.md`, "The
+creators' view". In the conflicts it decides:
 
 - **A tension:** the work shows both views and lets us feel both. Someone the work does not condemn
   argues or acts for each good, or the work shows the loss of each as a loss.
@@ -835,7 +830,7 @@ only what a coder needs to apply it.
    facts show each tension, violation and account.
 3. **Presence and answer are coded apart.**
 4. **A tension or violation may motivate a slot, never be one** (`1_foundations.md` principle 7).
-5. **The work's view decides**, never the analyst's own (§1.4; `3_judgements.md` §1, rule 5):
+5. **The work's view decides**, never the analyst's own (§1.4; `1_foundations.md`, "The creators' view"):
    which goods it grants, which vices it condemns, whether an authority is legitimate.
 
 ## 9. The key
@@ -1221,7 +1216,7 @@ ideas at stake, which fills WK's `borne_out`; the establishment's `reject` of th
 
 **AC-G1:** products with `mind: person`; `accept` of a product as a person, `reject`, `use` or a
 `rule` on products by origin; `kind` or `origin` `contested`; ideas of claim `identity`;
-`identity_stance` (`3_judgements.md` §4); the lost situation: `mind` outcomes (memory, sense of
+the lost situation: `mind` outcomes (memory, sense of
 self) with harm, and the reactions of kin who treat the patient as still, or no longer, someone.
 
 **AC-G2:** `shares_genome_with` with at least one `clone`; `continues`; `genetic_source_of`;
@@ -1283,7 +1278,7 @@ harvests or covers up) are now violations, not tensions.
 - **Portrayal.** An MV-received order (hubris) or MV-dignity by a maker is mostly what makes
   `science_valence` negative. The portrayal should not count the same element again through the
   violation; the violation is a description of the narrative, not an extra vote.
-- **The creators' view** is the rule in both (`3_judgements.md` §1, rule 5), so a 1930s film's
+- **The creators' view** is the rule in both (`1_foundations.md`, "The creators' view"), so a 1930s film's
   eugenics is coded as a good in both.
 - **Tensions and judgements.** A tension's answer is derived from pole-tagged judgements; a
   violation needs only the condemnation and the outcome. When the judgements show the work

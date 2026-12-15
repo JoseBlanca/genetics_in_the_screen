@@ -646,6 +646,7 @@ context but is **joined from the data, not coded**.
 | Note | Values |
 |---|---|
 | `coding_basis` | `complete` · `thin` (the dossier states no resolution, or fewer than 3 actions can be coded) · `anthology` (a procedural or anthology series) · `minor` (genetics only mentioned, S11) |
+| `amendments` | a list, possibly empty: where the entry's `plot` or `genetics_summary` is wrong, misleading or missing something important for the genetics, by the dossier, give the field, the problem, the dossier sentence and the replacement text. Reviewed before they are applied; the coder never edits an entry |
 
 ---
 

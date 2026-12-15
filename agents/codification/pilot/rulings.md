@@ -645,3 +645,62 @@ problem (show the case); otherwise work within them.
   (MT-A1 … MT-E3, goods and duties); §5 ways of knowing (WK); §6 accounts of who we are (AC-G1,
   AC-G2, AC-H1); §7 accounts and tensions alike and different. Parts II and III follow, renumbered.
   No rule changed.
+- **Layered order adopted; judgements draft 12** (2026-12-15): the coding runs facts → conflicts →
+  judgements (`layers_design.md`). `3_judgements.md` is rewritten in three parts: element
+  judgements carried over from the conflict entries (a violation's act `condemned`; a tension's
+  endorsed pole `endorsed`, the other pole `contested`, `condemned` only by override; `open`,
+  `compromise`, `tragic` → `contested`; accounts and NV carry nothing), confirmed or overridden
+  with one line of reason, every override listed for the curator; the rest judged from the facts;
+  `science_valence` and the portrayal derived by the unchanged rules; `heredity_stance` from AC-H1,
+  `identity_stance` from AC-G1/AC-G2 (made and copy situations), `scientist_ethics` from the
+  scientist's entries. The shared principle, "The creators' view" (cues and five rules), is stated
+  once in `1_foundations.md`; "makers" is kept only for the postponed stated intent. Open points
+  are listed in `3_judgements.md` §17.
+- **The rubric integrated into the pipeline** (2026-12-15): everything `agents/evaluate_titles.md`
+  (v6) produced is produced by the pipeline. Scope (what counts as genetic, groups, prominence) is
+  copied into `0_scope.md`, pass 0 (provenance of its rulings stays in the rubric). The evaluation
+  fields (practitioners with role, purpose, aim valence, framing and affiliation;
+  `intervention_outcome`; nature against nurture's answer; `confidence`) are derived in
+  `3_judgements.md` §15.4. The portrayal rulings of the rubric become worked readings in
+  `3_judgements.md` §14.4. Blindness to `data/titles/` goes into `1_foundations.md`, Evidence;
+  amendments to the summaries into the facts (`2_facts.md` §6). The rubric itself is unchanged. Open:
+  a sincerely weighed deception (mixed), `purpose_valence` for eugenic aims, will and luck on the
+  site, series from units, which titles are coded in full.
+- **Rubric integration: five points settled** (2026-12-15):
+  1. A `contested` element with a non-zero direction weighs 1 on each side of the portrayal (it is
+     ambivalent, not silent), so a sincerely weighed deception (*Swan Song*) gives `mixed`. This
+     changes the validated rule of contribution; the trial revalidates it.
+  2. `purpose_valence`: no aim is negative by its kind alone; military, revenge and ideological aims
+     follow the work's judgement of the acts, and a eugenic or racial programme the work presents as
+     wise is `positive`, as its creators intended.
+  3. Nature against nurture on the site gains the values `luck` and `will` (a change for the site's
+     session).
+  4. Series: each database entry is a work valued on its own; the entries already follow arcs and
+     themes; a series entry coded in units pools them as `1_foundations.md`, Units, says.
+  5. Full coding (facts, conflicts, judgements) for genetics plot themes, eugenics and nature
+     against nurture; the other titles in scope get scope and tags only (`0_scope.md` §3).
+- **Judgements draft 12: points 3–10 of §17 settled** (2026-12-15): `identity_stance` reads only the
+  made and copy situations, and AC-G2 borne out for the continuing mind gives `person_defines`; a
+  torn violator is `conflicted`, and `scientist_ethics` is kept (derived); `heredity_stance` follows
+  AC-H1 in its whole range (kin and role) and in reading what the story world bears out; a
+  `compromise` carries `contested` to both poles and `no_ending` carries nothing; clashing entries
+  pre-fill nothing and are listed; `fate_just` takes the entries as evidence, not a carry-over; the
+  field `source` is adopted; the portrayal is validated afresh in new trials.
+- **Last two points of judgements §17 settled** (2026-12-15):
+  1. A bearer of both poles of a tension carries `contested` (Hammond: a good aim, a terrible
+     outcome); an override with a reason makes them `endorsed` where the work clearly does
+     (Christine in *The Bad Seed*: to fulfil what she holds her duty she must act against a mother's
+     duty to her daughter, and kills herself for it; the work endorses her and shows the cost).
+  2. `heredity_stance` (`hereditarian` · `anti_determinist`) is retired: nurture is a determinism
+     too and only the will is anti-determinist. It is replaced by `what_makes_us`, AC-H1's
+     `borne_out` as it is (`nature` · `nurture` · `luck` · `will` · `together` · `open` · `none`),
+     which also gives the site's answer to nature against nurture.
+- **Last two points of judgements §17 settled** (2026-12-15):
+  1. A bearer of both poles of a tension carries `contested` (Hammond: a good aim, a terrible
+     outcome); an override with a reason makes them `endorsed` where the work clearly does
+     (Christine in *The Bad Seed*: to fulfil what she holds her duty she must act against a mother's
+     duty to her daughter, and kills herself for it; the work endorses her and shows the cost).
+  2. `heredity_stance` (`hereditarian` · `anti_determinist`) is retired: nurture is a determinism
+     too and only the will is anti-determinist. It is replaced by `what_makes_us`, AC-H1's
+     `borne_out` as it is (`nature` · `nurture` · `luck` · `will` · `together` · `open` · `none`),
+     which also gives the site's answer to nature against nurture.

@@ -67,6 +67,83 @@ Nothing changes in the project data until a pilot has been run.
    tension (no conflict, the other answer) and stories the tensions do not foresee. The fact and
    judgement analysts do not read `5_prototypes.md` or `6_tensions.md`.
 
+## The creators' view
+
+*Shared by the conflicts (`tension_review/joint/6_tensions_and_violations.md`) and the judgements
+(`3_judgements.md`). Both documents point here. Draft of 2026-12-15, for the layered order of
+`layers_design.md`; the rest of this document is not yet revised for it.*
+
+What we are after is the **creators' view**: how the people who made the work present what happens
+in it, as good or bad, for the audience of their time. It is rarely explicit, but in many cases it
+is reflected in the work: in how the work frames the conflict, how the conflict ends, how the
+sympathetic characters are affected by the conflict and its resolution, and so on. We code it from
+the work, since that is the evidence we have. It is an inference from the work, not a report of
+anyone's opinion: what the people who made the work said, outside it, about what they meant is a
+separate question, postponed (`3_judgements.md`, "Stated intent (postponed)").
+
+What is a good or a vice depends on who judges. What the townspeople, or even the writers, call
+hubris may be, to the scientist, a pure and noble pursuit of knowledge. A 1930s eugenics film may
+present as a virtue what we now see as a vice, and it is coded as it presents it.
+
+### The cues
+
+A work seldom states its judgement outright. It shows it in **what its characters say** about what
+happens (Malcolm in *Jurassic Park*: the scientists were so preoccupied with whether they could
+that they didn't stop to think if they should), in its **framing** (whose story it tells, its
+genre, its narration, the ending it chooses), in **intentions** (selfish or not), in
+**consequences** (who suffers what) and in **what befalls each participant** in the light of what
+it did or was. The analyst reads the coded facts with the dossier and weighs these cues:
+
+| Cue | Where it is in the fact coding |
+|---|---|
+| **what characters say** | `argue`, `reveal` and `conceal` actions and their topics (an idea, a piece of knowledge): warnings, debates, regrets, confessions. Weighed by whether the story backs the speaker (do later outcomes prove them right? is the speaker the protagonist? are they rewarded or punished?) |
+| **framing** | how the story presents things: whose story it tells (the protagonist, whose point of view the dossier follows); who does the act and who suffers it, by `narrative_role` (a protagonist cloning a child to save her and an antagonist cloning an army frame cloning differently); the genre and register (the same cloning framed as horror, drama or comedy); narration or title cards (decisive when present, as in propaganda films); the resolution it chooses (the practice abolished, contained or continuing; who is rewarded at the end) |
+| **intention** | motives of the agent (wealth, power, ambition, pleasure, reputation, liberty, jealousy, cruelty are self-serving; compassion, love, obligation, conscience, redress serve others or a cause; orders is neutral), purposes, foresight (`foreseen` harms: the risk was known) |
+| **consequences** | outcomes: harms and benefits, in which domains, with the consent of the patients, and above all **who suffers them**: a villainous antagonist killed by a genetic creation reads in favour of the intervention, an innocent bystander child killed reads against it. Weigh each harm by the patient's `narrative_role`, its vulnerability (a child, an incapable patient) and whether what befalls it is `fate_earned` |
+| **what befalls each participant** | the outcomes of the actions that end its story (`2_facts.md` S9), set against its own earlier acts |
+
+### Five rules
+
+1. **An inference, not a formula.** Most judgements follow from intentions and consequences, but
+   not all: *The Black Stork* shows a harmful, unconsented killing and endorses it. The analyst
+   weighs the cues; the exceptions are what the study must be able to find.
+2. **The work's judgement, not the characters'.** A character condemning cloning is a fact (an
+   `argue` action), and a violator's own claim ("for science", "for my family") is recorded as the
+   good it claims, not as a good the work grants. The work's view is what the story as a whole
+   leads the viewer to think. What characters say counts as far as the story backs them: events
+   prove them right, the story follows them, they are the protagonist (Malcolm's warning is borne
+   out by the disaster).
+3. **Only when it can be clearly inferred**; otherwise the value says so (`unmarked` for a
+   judgement, `open` or no entry for a conflict).
+4. **Evidence.** Every value and every entry cites what it rests on: coded facts (action numbers
+   and their slots, relations), the conflict entries where a layer reads them, or a dossier
+   sentence. Never a critic's sentence or the work's reception (`1_foundations.md`, Evidence).
+5. **Never the analyst's own view, or today's.** The coding records what the work's creators
+   present as good or bad, for the audience of their time. It never corrects a work's view with
+   today's, or with the analyst's own. A work that presents eugenics as wise endorses its eugenic
+   acts and its eugenicists, and its `science_valence` is positive, however repellent eugenics is
+   to us (*The Black Stork* endorses the doctor who lets the child die).
+
+### How each layer reads it
+
+- **In the conflicts**, the creators' view decides whether a conflict is a tension or a violation
+  (`6_tensions_and_violations.md` §1.2, §9):
+  - **a tension:** the work shows both views and lets us feel both. Someone the work does not
+    condemn argues or acts for each good, or the work shows the loss of each as a loss;
+  - **a violation:** the work shows one side only as a vice. The violator's own claim is recorded
+    as `claimed_good`, but the work does not grant it;
+  - **disputed framing:** different parties, inside the story or outside it, may call the same
+    thing a tension or a violation. The work's framing decides (`6_tensions_and_violations.md`
+    §11, "Disputed framing").
+- **For goods**, the creators' view shows as a preference: a ranking of the goods, which the outcome
+  alone does not give (the good that loses may be the one the work honours). **For accounts** of
+  who we are, what decides is what the story world shows to be true, which the work's sympathy can
+  contradict (`6_tensions_and_violations.md` §7).
+- **In the judgements**, it is the work's judgement on each element (an action, a relation, a
+  participant), on each fate, and the portrayal derived from them (`3_judgements.md`).
+- Whether an authority is legitimate, which goods the work grants and which vices it condemns are
+  all read from the creators' view.
+
 ## Evidence
 
 - The evidence is the work's **dossier** (`data/dossiers/<id>.md`), a source-cited summary.
@@ -91,6 +168,8 @@ Nothing changes in the project data until a pilot has been run.
   on (action numbers and their slots, relations) and, when used, a dossier sentence.
 - The quotes let a reviewer check any value without rereading the dossier, and show which values
   rest on nothing.
+- **Blindness to the site's values.** No coder or analyst opens `data/titles/` (the curator's own
+  ratings and notes) or another coder's output for the same work.
 
 ## Units
 
