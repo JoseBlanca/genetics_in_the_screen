@@ -1,0 +1,47 @@
+{
+  "imdb_id": "tt3847626",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Pitchfork murders two schoolgirls, caught by DNA",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["CP"], "victims": ["VI"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 5], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "none", "legitimacy": "not_applicable",
+                "claimed_good": "none", "vice": "cruelty", "by_omission": "no", "outcome": "defeated",
+                "torn": "no", "whose": "strangers",
+                "cites": {"relations": [], "abstract": ["KK", "PD"]}}
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Jeffreys's lab work against his family",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "belonging", "whose": "kin", "at_stake": "his marriage and children (missed school play)",
+         "bearers": ["SJ"], "acts": []},
+        {"value": "welfare", "whose": "own", "at_stake": "his fulfilment in the DNA fingerprinting work",
+         "bearers": ["AJ"], "acts": [2]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [2], "dossier": ["receives a phone call from his wife saying, \"Your dinner's in the dog\""]},
+      "other": {"framing_disputed": "no", "authority": "none", "legitimacy": "not_applicable",
+                "remainder": "not_applicable",
+                "facets": {"relation": "husband and wife", "beneficiary": "Jeffreys", "scale": "one family"},
+                "pole_cites": [{"relations": ["SJ partner_of AJ"], "abstract": []}, {"relations": [], "abstract": ["KF"]}]}
+    }
+  ],
+  "doubts": [
+    "thin dossier: four plot sentences; the mass blood testing of local men (action 4) may stage a freedom/privacy against security conflict, but the dossier shows no objection, so no entry.",
+    "MV-welfare for the murders: on the genetic thread only as what the DNA manhunt solves (one caused_by step); coded central since the investigation launches and the arrest resolves the plot.",
+    "MT-D3 rests on scenes reported inside critics' sentences (missed school play, 'dinner's in the dog'); used as plot facts per rule §0 (plot facts count from any section) but no fact action carries the family pole; answer open because the dossier gives no resolution. A coder could drop it under the K1 threshold."
+  ]
+}

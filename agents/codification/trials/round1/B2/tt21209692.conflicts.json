@@ -1,0 +1,182 @@
+{
+ "imdb_id": "tt21209692",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Dustin's inherited sickle cell disease brings him close to death",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "DU"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     4,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "authority": "none",
+    "legitimacy": "not_applicable",
+    "source": "natural",
+    "outcome": "overcome",
+    "whose": "kin",
+    "cites": {
+     "relations": [
+      "PA genetic_parent_of DU",
+      "RL genetic_sibling_of PA"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the FDA's under-12 rule bars Dustin from the gene-editing trial",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "security",
+     "whose": "many_people",
+     "at_stake": "children kept from an unproven therapy ('the safety of gene therapy for children')",
+     "bearers": [
+      "FDA"
+     ],
+     "acts": [
+      5,
+      7
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "a dying 11-year-old's only possible treatment",
+     "bearers": [
+      "LZ",
+      "DI",
+      "TD",
+      "RL"
+     ],
+     "acts": [
+      6
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "dossier": [
+     "\"This inherited syndrome makes no distinction between young and old... I don't see why our trial should.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "yes",
+    "authority": "state",
+    "legitimacy": "granted",
+    "remainder": "no",
+    "facets": {
+     "relation": "a regulator and one patient",
+     "beneficiary": "Dustin",
+     "scale": "children in clinical trials"
+    },
+    "pole_cites": [
+     {
+      "relations": [
+       "TD works_under FDA"
+      ],
+      "abstract": [
+       "PR"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "PR"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-esteem",
+   "conflict": "the NIH's racist underfunding of sickle cell research; it will not pay for the gene editing",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "NIH"
+   ],
+   "victims": [
+    "BP",
+    "DU"
+   ],
+   "acts": [
+    2,
+    12
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     9,
+     10,
+     11,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "authority": "state",
+    "legitimacy": "denied",
+    "claimed_good": "none",
+    "vice": "discrimination",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "torn": "no",
+    "whose": "group",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "FDA age rule: §6 'B3 waiting' sends an institution's procedure against persisters to MT-D1; pole 1 security (a ban on a dangerous experiment, §6 welfare/security); the work grants the rule only one line of opposing counsel and the trial doctor himself argues against it, so MV-welfare by the FDA is a possible alternative; framing_disputed yes as the hearing stages the dispute",
+  "MT-D1 pole 2 `whose`: one_person (Dustin), though the bearers are his uncle and the lawyers (kin would also fit)",
+  "NIH: MV-esteem (discrimination by an inherited, race-linked disease) rather than MV-welfare (the patients' health harmed by underfunding); the court's finding is the work's condemnation; outcome prevails because the appeal leaves the NIH unpunished for years (defeated, by the ruling, is the alternative); the FDA's refusal to fund (9) is folded in as evidence",
+  "NV outcome overcome: the bone marrow chain saves him (13); the gene therapy is never given",
+  "the original donor backing out (3) not coded: no motive given, not dwelt on as a wrong"
+ ]
+}

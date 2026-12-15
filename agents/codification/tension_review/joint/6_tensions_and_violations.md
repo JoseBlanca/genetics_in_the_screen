@@ -360,9 +360,9 @@ it, or none the story knows.
 **Examples:** *Lorenzo's Oil* (a hereditary disease fought by the parents); *Contagion* (an
 epidemic).
 
-**Not a violation when the work accepts it.** A natural death the work presents as part of the
-received order, to be accepted rather than fought, is part of tension MT-A1 (mastering death
-against accepting it). The work's view decides here too.
+**Not a violation when the work accepts it.** A natural death, or another natural harm, the work
+presents as part of the received order, to be accepted rather than fought, is part of tension MT-A1
+(mastering death against accepting it; threshold in §11). The work's view decides here too.
 
 ---
 
@@ -402,12 +402,12 @@ are written first · second.
 | Kind | Tension | Pair of goods |
 |---|---|---|
 | **A. Limits: what may be made or known** | MT-A1 The received order against the creation | the received order · what the making serves (welfare, security, esteem or possession) |
-| | MT-A2 The veiled against the known | what the veil keeps (the received order, welfare, a promised privacy, a people's unity, cleanliness) · knowledge |
+| | MT-A2 The veiled against the known | what the veil keeps (the received order, welfare, freedom (a promised privacy), belonging (a people's unity), cleanliness) · knowledge |
 | **B. Whose good** | MT-B1 My own against others | the outsiders' welfare, freedom or belonging · my family's or my people's good |
 | | MT-B2 One against another | one person's good · another's, at the same distance from the agent |
-| | MT-B3 The one against the many | welfare, freedom or dignity (one person's) · welfare (many people's) |
+| | MT-B3 The one against the many | welfare, freedom or dignity (one person's, or the fewer's) · welfare (many people's) |
 | **C. Persons and things** | MT-C1 Dignity against use | dignity (the being's) · possession, welfare, knowledge or esteem (the user's) |
-| **D. Me against the claims on me** | MT-D1 Others against me | others' security, welfare, due or belonging (a community's) · my freedom, welfare, esteem, integrity, cleanliness or bond |
+| **D. Me against the claims on me** | MT-D1 Others against me | others' security, welfare, esteem (their due) or belonging (a community's) · my freedom, welfare, esteem, integrity, cleanliness or belonging (a bond of mine) |
 | | MT-D2 Protection against freedom | welfare (one's own, guarded by another) · freedom (one's own) |
 | | MT-D3 My family against me | my family's belonging or welfare · my freedom, welfare, esteem, integrity or cleanliness |
 | | MT-D4 The received order against freedom | the received order (traditional or sacred), with belonging when a family or community voices it · freedom (to live or love otherwise) |
@@ -436,12 +436,12 @@ It has no subkinds: what is made or changed is recorded by `at_stake` and by the
 ### MT-A2 The veiled against the known
 What the veil keeps against **knowledge**: finding out, looking, proving, being told who one is,
 where one comes from, what one carries. The veil may keep the received order (the knowledge is not
-ours; the dead's rest; the sacred), welfare (protection, peace of mind), a promised privacy, a
-people's unity, or cleanliness (the body's inside kept out of sight: dissection, the anatomist,
-*Frankenstein*'s dissecting room and charnel-houses). With knowledge a good of its own, this is a
-pair of its own, not a subkind of MT-A1. Roger Shattuck's *Forbidden Knowledge* (1996) traces it
-from Prometheus and Faust to *Frankenstein*. Honesty is the virtue in play on the knowing side, not
-a pole.
+ours; the dead's rest; the sacred), welfare (protection, peace of mind), freedom (a promised
+privacy), belonging (a people's unity), or cleanliness (the body's inside kept out of sight:
+dissection, the anatomist, *Frankenstein*'s dissecting room and charnel-houses). With knowledge a
+good of its own, this is a pair of its own, not a subkind of MT-A1. Roger Shattuck's *Forbidden
+Knowledge* (1996) traces it from Prometheus and Faust to *Frankenstein*. Honesty is the virtue in
+play on the knowing side, not a pole.
 
 The first pole is a role, like MT-A1's "what the making serves": the entry records **every good the
 work gives for the veil**, without choosing among them. Why the knowledge should stay unknown is
@@ -468,10 +468,10 @@ whose: one person · oneself · a people · humankind · science. Typical situat
   diagnosis), to spare them: *Switched at Birth*.
 - **not wanting to know:** a declined test; one's own peace of mind against one's own knowledge
   (*Still Alice*).
-- **a people kept from the truth:** the noble lie; a people's welfare or unity against their
-  knowledge ("Rightful Heir").
-- **a promised privacy:** the keeper's promised anonymity against others' knowledge (*Starbuck*).
-  **[OPEN for the curator: decision 11.]**
+- **a people kept from the truth:** the noble lie; a people's welfare or belonging (their unity)
+  against their knowledge ("Rightful Heir").
+- **a promised privacy:** the keeper's promised anonymity, freedom on the veil, against others'
+  knowledge (*Starbuck*).
 - **the forbidden inquiry:** humankind's or a people's finding out barred, warned against or
   recoiled from: forbidden knowledge, things not meant to be known or not yet. An authority (the
   gods, nature, a council of scientists, a state) may forbid it; `authority` and `legitimacy`
@@ -502,7 +502,7 @@ one of the sides, the tension is in kind D.
 **The poles.** The first pole is the outsiders' good, which is owed; the second is my own people's
 good. Each pole records both the good and whose it is. The facet `others` records whether the
 outsiders are a `community` (a group the agent lives among) or `strangers`; when they are a group,
-the answer is refined by `manner` (brother · included · tolerated · attacked). It has no subkinds:
+the coder also records `manner` (brother · included · tolerated · attacked). It has no subkinds:
 `at_stake` says what each side risks.
 
 ### MT-B2 One against another
@@ -515,14 +515,15 @@ two claimants before a doctor or a judge. Neither good limits the other, so the 
 claim the story raises first. It has no subkinds: `at_stake` says what each side risks.
 
 ### MT-B3 The one against the many
-One person's welfare, freedom or dignity against the welfare of many people, with no circle
-deciding the sides: the one may be confined, sacrificed or kept waiting for the many, or the many
-put at risk for the one. It is not partiality but the classic clash between **a duty that
-protects each person** (do not sacrifice, use or abandon the one) and **the utilitarian sum** (save
-the most). Philosophy's canonical cases are ours: Foot's trolley (1967), and
-Williams's Jim, offered the chance to shoot one villager so that twenty go free ("A Critique of
-Utilitarianism", 1973), where the agent's integrity is also at stake, made the instrument of the
-calculation.
+One person's welfare, freedom or dignity against the welfare of many people, with no circle deciding
+the sides: the one may be confined, sacrificed or kept waiting for the many, or the many put at risk
+for the one. A count decides it: any smaller number of people against a larger number, two against
+one included; "the one against the many" names the typical case. It is not partiality but the
+classic clash between **a duty that protects each person** (do not sacrifice, use or abandon the
+one) and **the utilitarian sum** (save the most). Philosophy's canonical cases are ours: Foot's
+trolley (1967), and Williams's Jim, offered the chance to shoot one villager so that twenty go free
+("A Critique of Utilitarianism", 1973), where the agent's integrity is also at stake, made the
+instrument of the calculation.
 
 There could be different situations:
 - **containing** the one for the many: *Outbreak*, *Warning Sign* (the seal);
@@ -559,10 +560,10 @@ The second pole always says whose good the use serves, whatever the good: the us
 own people · others · the many · science. It shows when one is used for many.
 
 ### MT-D1 Others against me
-Others' good (people at large, a community, or the order of a common life: their security,
-welfare, due or belonging) against my own good (my freedom, welfare, esteem, integrity,
-cleanliness, or a bond of mine). It is Sidgwick's "dualism of practical reason": my own good
-against the general good. Typical situations:
+Others' good (people at large, a community, or the order of a common life: their security, welfare,
+esteem (their due) or belonging) against my own good (my freedom, welfare, esteem, integrity,
+cleanliness, or belonging: a bond of mine). It is Sidgwick's "dualism of practical reason": my own
+good against the general good. Typical situations:
 - **an order kept for others' safety** restricts my freedom: a quarantine, surveillance, a ban
   (*Divergent*, the whistleblower); orthodoxy against the dissenter (*Life in Bloom*); which society
   I may live in (old class 3: *Code 46*'s city against the *afuera*).
@@ -824,8 +825,11 @@ only what a coder needs to apply it.
 
 ## 8. Principles
 
-1. **Tensions, violations and prototypes are results of the analysis, never coded labels.** The
-   lists in Part I are references: examples to compare with what the analysis finds.
+1. **Conflicts are coded in their own pass; prototypes are results of the analysis.** The coding
+   runs in layers, facts → conflicts → judgements (`layers_design.md`): the conflicts (violations,
+   tensions, ways of knowing, accounts) are coded after the facts, from the facts and the dossier,
+   and are an input to the judgements. The lists in Part I are references: examples to compare
+   with what the work stages. Prototypes stay results of the analysis, never coded labels.
 2. **The coding must record the information from which they can be found.** §12 says which coded
    facts show each tension, violation and account.
 3. **Presence and answer are coded apart.**
@@ -926,15 +930,16 @@ tension to violation, and back").
   record MT-A1; when the looking, opening or proving is itself recoiled from and defended, record
   MT-A2.
 - **Kind B or kind D? Take the agent's own gain or loss out of the picture.** If the conflict
-  disappears, the agent's own good was a pole: kind D (MT-D1 against others or an order, MT-D3
-  against my family, MT-D4 against the received order). If it remains, the agent is choosing
-  between other people: kind B. When an agent saves themselves and their family at strangers'
-  cost, record what the work dwells on.
+  disappears, the agent's own good was a pole: kind D (MT-D1 against others or an order, MT-D2
+  against one who guards my welfare, MT-D3 against my family, MT-D4 against the received order). If
+  it remains, the agent is choosing between other people: kind B. When an agent saves themselves and
+  their family at strangers' cost, record what the work dwells on.
 - **MT-B1, MT-B2 or MT-B3? Ask what decides the sides.**
   - **MT-B1:** the circles decide them: my own against outsiders.
   - **MT-B2:** no circle and no count: one person against another at the same distance.
-  - **MT-B3:** no circle, a count: one person against many people, a duty to each against the sum.
-    Two against one is a count, so MT-B3.
+  - **MT-B3:** no circle, a count: any smaller number of people against a larger number, a duty
+    to each against the sum. One against many is the typical case; two against one is a count
+    too, so MT-B3.
 - **MT-D1, MT-D3 or MT-D4? Ask what the claim rests on.** On the received order (a custom, a faith,
   a taboo, the gods), whoever voices it: MT-D4. On the claimants' own good: MT-D3 when they are my
   family, MT-D1 when they are anyone else (people at large, a community, a state, a law). When the
@@ -955,7 +960,7 @@ tension to violation, and back").
   would still be reached if the being were not there.
   - Yes: the being was in the way or not chosen (exposed, left behind, removed as an obstacle). It
     is a question of whom to favour: MT-D1 or MT-D3 when the agent's own good is a side, MT-B1 or
-    MT-B2 when not; MT-B3 when the sides are a count, one against many.
+    MT-B2 when not; MT-B3 when the sides are a count, fewer against more.
   - No: the being is the means (harvested, tested on, bred to supply). It is MT-C1, using someone.
   - When one is used for many (clones raised for others' organs, *Never Let Me Go*), record MT-C1
     if the work dwells on being treated as a thing, MT-B3 if it dwells on the count, both if it
@@ -1003,7 +1008,9 @@ The tests are in §6; they are repeated here for the coder.
 **Presence** (all). One pole, or the violation, is carried on the genetic thread, and the good at
 stake is **visibly** harmed, argued for or defied in someone the story names and shows. A single
 warning, a line about a fate, a threat never carried out or an objection only implied by a reply
-carries nothing. The dossier's framing lines, critics and makers' statements carry nothing.
+carries nothing. Readings and labels in the dossier (a critic's or writer's interpretation, a
+maker's statement, the reception) carry nothing; plot facts and dialogue count from any section of
+the dossier (`1_foundations.md`, Evidence).
 
 **Moral violations (MV).** Present when someone the story names and shows **violates** the good
 (acts, or plans and starts to act) and the work **condemns** it, or shows the harm as a wrong it
@@ -1016,7 +1023,9 @@ background is not one.
 
 **Particular moral tensions.**
 - **MT-A1:** only when someone names the making or changing as wrong in itself, or a catastrophe
-  follows from the making itself.
+  follows from the making itself; or when a death or another natural harm the work presents as
+  part of the received order, to be accepted, is set against a struggle to master it (mastering
+  death against accepting it, §3.2).
 - **MT-A1, the boundary of kinds:** a hybrid or a crossing of kinds is MT-A1 only when someone
   argues the boundary.
 - **Cleanliness on a pole:** gore as spectacle is not enough: someone must recoil or protect, and
@@ -1034,11 +1043,11 @@ can be central. A premise, a backdrop, a one-scene debate the resolution does no
 the resolution names, a closing vow, or a conflict that arises only in the last scene is secondary.
 A work's minor misdeeds do not weigh like its central violation.
 
-**Mode** (tensions; computed): **dilemma** (one character holds both goods, and the hesitation is
-shown); **opposition** (each good carried by a different character); **implicit** (one good carried,
-the other only harmed, but the work grants it, for example by showing its loss as a loss). An
-implicit conflict in which the work grants the carried side nothing is a violation, not a tension.
-A violation is not given a mode: it has a violator and victims, and `torn`.
+**Mode** (tensions; recorded by the coder): **dilemma** (one character holds both goods, and the
+hesitation is shown); **opposition** (each good carried by a different character); **implicit** (one
+good carried, the other only harmed, but the work grants it, for example by showing its loss as a
+loss). An implicit conflict in which the work grants the carried side nothing is a violation, not a
+tension. A violation is not given a mode: it has a violator and victims, and `torn`.
 
 **Repeats.** One work may have the same tension or violation twice for two distinct conflicts, each
 with its own bearers and outcome (*Warning Sign*: two MT-B3 entries, the seal and the rescue),
@@ -1048,11 +1057,15 @@ labelled `conflict`.
 
 ### Fields
 
+A series coded in units has its entries per unit; an anthology series gets no entries
+(`1_foundations.md`, Units).
+
 **Every entry:**
 - `good` for each pole, or for the violation, from §2.1 (for MT-E3, the duty: `punish` · `help`;
-  for WK, the way of knowing). For **welfare**, **belonging** and **esteem**, it also says
-  **whose**: the agent's own, its kin, its partner, its group, strangers, one person, many people,
-  future people, a made being;
+  for WK, the way of knowing). It also says **whose**: the agent's own, its kin, its partner, its
+  group, strangers, one person, many people, future people, a made being. `whose` is required on
+  every pole of a moral tension (MT-E3's duties apart), `not_stated` when the work does not say;
+  for a violation it is given for **welfare**, **belonging** and **esteem**;
 - `centrality`: central or secondary (§11);
 - `conflict`: a label, when the same tension or violation occurs twice (§11);
 - `framing_disputed`: `yes` when the work stages the dispute (§11), else `no`;
@@ -1087,7 +1100,7 @@ labelled `conflict`.
 - `at_stake` for each pole: free text, a few words on what is risked or kept ("his parentage" · "the
   dead's rest"; "her freedom (quarantined)" · "the town's lives");
 - the facets: the relation between the bearers, the beneficiary, the scale;
-- `mode` (computed, §11);
+- `mode` (recorded by the coder, §11);
 - the answer: `pole` (the side the work endorses, not who wins) · `compromise` (the work keeps
   both goods) · `open` · `tragic` (both goods affirmed, the bearers of both ruined) · `no_ending`;
 - `remainder`: for a `pole` answer, `yes` when the work makes the winning side bear the loss of the
@@ -1098,10 +1111,10 @@ labelled `conflict`.
 `at_stake`; the facets; `mode`; the answer; `remainder`), and `borne_out` (the pole shown to reach
 the truth · `both` · `neither` · `open`).
 
-**Accounts (AC)** record the account, its two poles with `at_stake`, and the answer the story world
-bears out (`borne_out`). For AC-G1 and AC-G2, `borne_out` names the pole borne out, or `open`. For
-AC-H1 the poles are chosen from `nature` · `nurture` · `luck` · `will`, in that order, and
-`borne_out` is `nature` · `nurture` · `luck` · `will` · `together` · `open`.
+**Accounts (AC)** record the account, its two poles with `at_stake`, and the result the story world
+bears out, `borne_out` (an account has no answer). For AC-G1 and AC-G2, `borne_out` names the pole
+borne out, or `open`. For AC-H1 the poles are chosen from `nature` · `nurture` · `luck` · `will`, in
+that order, and `borne_out` is `nature` · `nurture` · `luck` · `will` · `together` · `open`.
 
 ### In the coding
 
@@ -1109,10 +1122,11 @@ AC-H1 the poles are chosen from `nature` · `nurture` · `luck` · `will`, in th
 condemned act with its patients: MV-welfare, `damage` or the help declined with harm `intended` or
 `foreseen`; MV-dignity, `use`, `confine` or `damage` with consent not `agreed`; MV-freedom,
 `confine` with consent `overridden`, or `rule` or `reject` `by_heredity` on jobs and rights;
-MV-knowledge, `conceal` not for `protect`; MV-received order, `defies` and `fate_earned`;
+MV-knowledge, `conceal` not for `protect`; MV-received order, `defies`;
 MV-esteem, credit taken, `access: unequal`; MV-belonging, `reject` within a relation; a made
 threat, the `create`, `modify` or release by its makers, with the harm that follows `foreseen` or
-by recklessness, and the threat's harm to its victims. The judgement shows the condemnation (§14).
+by recklessness, and the threat's harm to its victims. The condemnation is read from the creators'
+view (§1.4).
 
 **Violations by nature (NV):** agents with agency `nonvolitional`, `instinctive` or `none` whose
 harm falls on the victims; the `origin` of the threat, which must not be a making or a release
@@ -1121,8 +1135,8 @@ harm falls on the victims; the `origin` of the threat, which must not be a makin
 
 **MT-A1:**
 - the received order: `defies` (warning, ban) on the act; `argue` against it beforehand; an endorsed
-  `natural_order` idea; the maker's `fate_earned`; a cure or copy declined (success `stopped`); a
-  death without resistance; carriers' lives (`genetic_status: disease_variant`);
+  `natural_order` idea; a cure or copy declined (success `stopped`); a death without resistance;
+  carriers' lives (`genetic_status: disease_variant`);
 - what the making serves: genetic acts with purpose `mastery`, `heal`, `enhance`, `shape_heredity`,
   `replicate` or `relieve`, and their benefits; `create`, `modify`, `prevent`; `hybrid` and `kind`
   with several values; organisations acting on populations with purpose `control` or
@@ -1195,15 +1209,15 @@ relation (`genetic_parent_of`, `rearing_parent_of`, `genetic_sibling_of`): `care
 against `reject` or a purpose `evade`; a `rule`, `argue` or `reject` by kin against the person's
 choice.
 
-**MT-D4:** a union between relatives (`genetic_sibling_of`, `genetic_parent_of`) and the reaction
-to it; a `rule`, `argue` or `reject` by kin or a group with claim `natural_order` (tradition or the
-gods invoked); `defies` (a norm: `defies: norm`, proposed) by the one who lives or loves otherwise; a
-`member_of` (a faith, a kind) that ends; an `argue` with claim `natural_order` against the union
-or the life.
+**MT-D4:** a union between relatives (`genetic_sibling_of`, `genetic_parent_of`) and the reaction to
+it; a `rule`, `argue` or `reject` by kin or a group with claim `natural_order` (tradition or the
+gods invoked); `defies: norm` (a proposed value), when the fact coding has it, by the one who lives
+or loves otherwise; a `member_of` (a faith, a kind) that ends; an `argue` with claim `natural_order`
+against the union or the life.
 
 **MT-E3:** `attitude_to_own_work: regretful`; an act whose agent is also its patient,
 with a harm and purpose `punish`; `damage` with purpose `punish`; forgiveness, an `accept` that
-restores a bond after a harm; `fate_earned`; changes of judgement on a participant.
+restores a bond after a harm.
 
 **Cleanliness on a pole** (MT-A2, MT-D1, MT-D3): acts that open or handle the flesh: a `discover`
 that opens a body, with purpose `know`; `use` or `create` from remains or body parts; `care` of a
@@ -1227,8 +1241,10 @@ longer, the same person.
 **AC-H1:** the tested idea in asserting form ("heredity decides X") and its `borne_out`; a genetic
 prediction or classification (`discover`, `rule`, `reject` `by_heredity`) and the acts against it
 (`conceal`, `substitute`, `defies: ban`); `decided_by`, which shows the forces at work and the one
-borne out; `expression: contrary`; swaps and twins raised apart; `genetic_parent_of` against
-`rearing_parent_of`; `member_of`; `knows_origin`; acts on a role (purpose `labour`, `reproduce`).
+borne out (upbringing and circumstances → `nurture`; will → `will`; chance → `luck`; heredity, the
+genes or the origin → `nature`); `expression: contrary`; swaps and twins raised apart;
+`genetic_parent_of` against `rearing_parent_of`; `member_of`; `knows_origin`; acts on a role
+(purpose `labour`, `reproduce`).
 
 ---
 
@@ -1243,7 +1259,6 @@ The codes in this section are those of draft 16, kept as history; `joint/mapping
 | 5 | Family claims in D3, reversing the stage 1 ruling | yes |
 | 6 | Forbidden kinship as a taboo of the received order (D4) | D4 |
 | 10 | Drop 4.1, 7.3 and class 3 as numbers; add D2 (protection against freedom) and B2 (one against another, formerly B2b, B1e and B1d) | yes |
-| 11 | A promised privacy as a good the veil keeps (A2) | yes |
 | 13 | G2's pole order flipped | yes |
 | 16 | Faith against proof (old F1b) | A2 or F1, by the §10 test |
 | 17 | Goods, not virtues: the eleven goods of §2.1 (knowledge and esteem for truth and desert; mastery and power dropped; bond renamed belonging; integrity and cleanliness added; dignity in its everyday sense; security) | yes |
@@ -1257,7 +1272,7 @@ order flipped so that the veil comes first, and E1 then moved into kind A as A2;
 dissolved: a violation when the work condemns sharing by birth, §10); 20 (reversed: F1 is a tension
 between two ways of knowing); 23 (F3 dissolved: cleanliness fills a pole in A2, D1 or D3); 7 (whom to favour against using
 someone for a goal; test in §10); 12 (the law against the bond is part of D1); 8 (no obligatory `beneficiary` on C1: its second pole
-always says whose).
+always says whose); 11 (a promised privacy is freedom on the veil).
 
 No point is open between the reviewers (round 5, R1's final pass).
 

@@ -1,0 +1,111 @@
+# Notes on sheet A (conflicts)
+
+Sources: `pipeline_spec.md` §1, §3, §5; `trial_plan.md` §5; `6_tensions_and_violations.md` draft 17
+(Part I definitions, Part II rules); `1_foundations.md` (creators' view, evidence, units);
+`2_facts.md` (field names); `3_judgements.md` §9.1, §15.2.
+
+## Design choices
+
+1. **Files.** Core `conflicts.md` (202 lines): creators' view (9 rules), decision key (Q0–Q8),
+   thresholds (P1–P12), goods (one line each, plus non-goods, authority and legitimacy), the table
+   of all entries with pole order, the violation↔tension pairs, every §10 test as a near-miss
+   table row, the fields, evidence and units. Three appendices read on demand:
+   `conflicts_appendix_MV_NV.md` (MV kinds and examples, the `vice` list, NV rules, fact pointers),
+   `conflicts_appendix_MT.md` (each tension's situations, examples and fact pointers),
+   `conflicts_appendix_WK_AC.md` (WK, the accounts, the four forces, fact pointers).
+2. **Key order.** Unit/anthology first, then the presence threshold (it applies to every family,
+   and is the most reliable cut), then §9's steps in the source order (accounts, NV, two-loss test,
+   granted-both, further good). WK and MT-E3 are split off before the goods question, since their
+   sides are not goods.
+3. **Several goods on one pole** (MT-A2's veil "records every good"; MT-D4's received order "with
+   belonging"; *Frankenstein*'s veil "record both goods") are written in `value` joined by `+` in
+   the §2.1 order, so the core field stays one string and comparable. AC-H1's pole "records both"
+   nature and nurture is `nature+nurture`.
+4. **`bearers`** = the participants who act or argue for the pole; `[]` when no one does. This makes
+   `mode` (which §11 calls "computed") readable from the bearers: same id on both poles = dilemma
+   (if hesitation shown), different ids = opposition, one pole empty = implicit.
+5. **`whose`** is a closed list, the union of §12's whose lists (agent's own, kin, partner, group,
+   strangers, one person, many, future people, a made being), MT-A2's knowledge pole list, MT-C1's
+   pole-2 list, and §2.1's holders of the received order (nature, God, tradition), plus
+   `community`. `not_applicable` for MT-E3, WK and AC poles.
+6. **Fields added in `other`** beyond §12's names, needed by the next layer or by the sources:
+   `cited` (relations and abstract participants cited on a pole or the violation: `3_judgements.md`
+   §9.1 carries judgements to them, and the core has no slot); `situation` for AC-G1/AC-G2
+   (`made`/`lost`, `copy`/`changed`: defined in §6, not listed in §12, but `3_judgements.md` §15.2
+   derives `identity_stance` only from made and copy); `whose` for MV and NV (§12 asks whose for
+   welfare, belonging and esteem in every entry; MV/NV have no poles to hold it).
+7. **Value spellings:** `received_order` (code `MV-received_order`); `pole_1`/`pole_2` for §12's
+   `pole` answer (task's core); MT-C1 `user_relation`: `maker_owner` · `scientist` · `other` ·
+   `not_stated` (the three user types of §4 MT-C1); MT-E3 `position`: `wronged` · `on_behalf` ·
+   `wrongdoer`; `vice` values snake-cased, "gratuitous display of gore" as `gore_display`, `cowardice`
+   added from §2.1 (failing to rise against tyranny), `none` as default.
+8. **Mapping of `decided_by` to the forces** in the AC-H1 appendix (`upbringing`, `circumstances`
+   → nurture; `will` → will; `chance` → luck): a reading of the definitions in §6 and `2_facts.md`
+   §1.2, not a new rule; check it.
+9. **Format convention:** every act cited on a pole or as a violation also appears in
+   `evidence.actions`; every `other` key of the family is present with a sentinel.
+10. **Example** in the format is *Jurassic Park*, which the design documents cite as an example
+    (allowed by `trial_plan.md` §4); its ids and orders are invented and marked so.
+
+## Rules of the sources left out, and why
+
+- Part I's reasons, literature, history and grounding (§1.1, §2.1 sources, §2.2 Smith/Trivers,
+  §4 Hierocles, Godwin, trolley, Jim, §7 discussion): no reasons in a sheet (`pipeline_spec.md` §3).
+  The rules they carry are kept (e.g. §7's "outcome can mislead" as C7/C8).
+- §1.3 tragedy and melodrama: "a reading, not a field"; nothing is coded (mode and `torn` cover it).
+- §6 AC-H1 ideology: "a reading for the analysts, not a field"; one line kept (not recorded).
+- §8 principles 1, 2 and 4 ("tensions, violations and prototypes are results of the analysis,
+  never coded labels"; "the coding must record the information from which they can be found"; "may
+  motivate a slot, never be one"): they address the fact and judgement coders of the earlier
+  design. In the layered pipeline this pass codes the entries; see the contradiction below.
+- §13 open decisions and §14 notes for the judgement coding: not coder material.
+- Some examples of §3.1 (*Limitless*), the §4 cinema/mother illustration beyond one line, and the
+  B3 philosophy cases: examples kept only where they mark a boundary.
+- `1_foundations.md` units rules on `narrative_role`, pooling of units and work sets: facts or the
+  derived pass, not the conflicts.
+- Fact-coding evidence rules (one quote per action and slot, label rules for the five traits).
+
+## Unclear or contradictory in the sources
+
+1. **§8 principles 1–2 vs the pipeline.** §8.1 says tensions and violations are "never coded
+   labels", while `pipeline_spec.md` §2 makes them the output of pass 2. I followed the pipeline
+   spec (more specific to this task) and dropped the principles.
+2. **Goods not in §2.1 named in the poles.** MT-A2's veil may keep "a promised privacy" or "a
+   people's unity" (decision 11 still OPEN); MT-D1's first pole names "due"; MT-D1's second pole
+   "bond". I mapped `bond` → `belonging` (§2.1 renamed bond to belonging), `due` → `esteem` (§2.1:
+   fairness gives each their due, esteem's virtue), and privacy/unity → the nearest good
+   (`freedom`, whose definition lists privacy; `belonging`) with a doubt. The privacy and unity
+   mappings are my reading; the curator should rule.
+3. **`whose` scope.** §12 asks whose only for welfare, belonging and esteem; §4 says every MT pole is
+   "a good and whose good it is". I required `whose` on every MT pole (with `not_stated` allowed).
+4. **Judgement-layer fields in the conflicts pointers.** §12 points MV-received_order, MT-A1 and
+   MT-E3 to `fate_earned` and "changes of judgement on a participant", which are judgement outputs
+   (`3_judgements.md` §12–13); in the layered order the conflicts coder does not have them. Kept as
+   written in the appendices; the coder can only infer them from the dossier and the facts.
+5. **`defies: norm`** (MT-D4 pointers) is marked "proposed" and is not in `2_facts.md`'s vocabulary.
+6. **Mode, implicit:** "an implicit conflict in which the work grants the carried side nothing is a
+   violation" reads oddly (one would expect the harmed side); I kept the wording.
+7. **AC `answer`.** §12 says accounts record "the answer the story world bears out (`borne_out`)";
+   the task's core sets AC `answer: not_applicable` and puts it in `borne_out`. Followed the core.
+8. **Bearers of accounts** are not defined in the sources; I used who argues or acts for each
+   account. AC acts carry nothing to the judgements (`3_judgements.md` §9.5), so this is harmless.
+9. **MT-B1 `manner`** applies "when they are a group", but `others` distinguishes `community` from
+   `strangers`, not group from individual; I set `not_applicable` unless the outsiders are a group.
+10. **Earned against given**, when the work grants birth's claim: "MT-A1 or the account AC-H1",
+    with no test to choose; left as written.
+11. **Open decisions followed as written:** 10 (growth not recorded), 11 (promised privacy on the
+    veil), 13 (AC-G2 pole order: body first).
+12. **Rule 3 of the creators' view** says "`open` or no entry" when the view cannot be clearly
+    inferred, without saying which; left to the coder (presence decides: present → `open`).
+    Note: "present → `open`" is my reading of P12 (presence and answer apart), check it.
+13. **Evidence relations.** `pipeline_spec.md` §5 lists relations in `evidence`; the task's core
+    `evidence` has only actions and dossier, so relations go in `other.cited`.
+14. **MT-B3 against "two against one"**: §10 says two against one is a count, so MT-B3, while §4
+    defines MT-B3 as "one against many"; followed §10 (more specific).
+
+## Round 2 edits (editor A)
+
+Revised after round 1; see `trials/round1/editor_A/changes.md` (what changed and why) and
+`trials/round1/editor_A/proposals.md` (rule changes for the curator, and clarifications applied
+from the sources). Trial works removed from the examples; near-miss tests grouped by family; field
+meanings in the core, value lists and defaults in the format only.

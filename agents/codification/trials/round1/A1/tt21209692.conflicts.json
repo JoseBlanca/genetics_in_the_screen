@@ -1,0 +1,49 @@
+{
+  "imdb_id": "tt21209692",
+  "entries": [
+    {
+      "code": "NV", "conflict": "Dustin's sickle cell disease",
+      "unit": "not_applicable", "centrality": "central", "poles": [],
+      "violator": [], "victims": ["DU"], "acts": [1],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 6, 8, 13], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "none", "legitimacy": "not_applicable",
+                "cited": {"violation": ["PA genetic_parent_of DU", "PR"]}, "source": "natural",
+                "outcome": "overcome", "whose": "one_person"}
+    },
+    {
+      "code": "MT-D1", "conflict": "the FDA's age limit on the gene therapy trial",
+      "unit": "not_applicable", "centrality": "central",
+      "poles": [
+        {"value": "security", "whose": "others", "at_stake": "children kept from an untested therapy",
+         "bearers": ["FDA"], "acts": [5, 7]},
+        {"value": "welfare", "whose": "self", "at_stake": "Dustin's life",
+         "bearers": ["LZ", "DI", "TD", "RL"], "acts": [6, 8]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_2", "borne_out": "not_applicable", "mode": "opposition",
+      "evidence": {"actions": [4, 5, 6, 7, 8, 9], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "state", "legitimacy": "disputed",
+                "cited": {"pole_1": ["TD works_under FDA"], "pole_2": ["PR"]},
+                "remainder": "no",
+                "facets": {"relation": "a regulator and a dying child's lawyers", "beneficiary": "Dustin",
+                           "scale": "one patient against a national rule"}}
+    },
+    {
+      "code": "MV-esteem", "conflict": "the NIH's racist underfunding of sickle cell research",
+      "unit": "not_applicable", "centrality": "central", "poles": [],
+      "violator": ["NIH"], "victims": ["BP", "DU"], "acts": [2, 12],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [2, 10, 11, 12], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "state", "legitimacy": "denied",
+                "cited": {"violation": ["KN"]}, "claimed_good": "none", "vice": "discrimination",
+                "by_omission": "no", "torn": "no", "outcome": "no_ending", "whose": "a_people"}
+    }
+  ],
+  "doubts": [
+    "FDA age limit: §6 'Waiting, one patient?' offers MT-B3 (the cautious side argues for other children) or MT-D1 (an institution's procedure against the persisters); I chose MT-D1 by the second clause, but the FDA's argument ('safety of gene therapy for children') is for others, which reads as MT-B3. If the FDA is read as an antagonist granted nothing (the episode as satire), MV-welfare by the FDA.",
+    "The FDA's refusal to fund (9) is cited only as evidence in MT-D1; it has no entry of its own (money, not safety).",
+    "NIH: MV-esteem (discrimination, standing denied) vs MV-welfare (underfunded care harms patients); the court's words are 'racial discrimination', so esteem. Outcome 'no_ending': found liable, but the appeal means nothing is paid within the story.",
+    "The original donor backing out (3) is one line, not weighed: no MV-belonging."
+  ]
+}

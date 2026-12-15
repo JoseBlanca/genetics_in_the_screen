@@ -704,3 +704,16 @@ problem (show the case); otherwise work within them.
      too and only the will is anti-determinist. It is replaced by `what_makes_us`, AC-H1's
      `borne_out` as it is (`nature` · `nurture` · `luck` · `will` · `together` · `open` · `none`),
      which also gives the site's answer to nature against nurture.
+- **Before trial round 1: rulings on the conflicts document** (2026-12-15), from points both sheet
+  writers found unclear: (1) goods on a pole are only the eleven: a due is esteem, a bond or a
+  people's unity belonging, a promised privacy freedom (settles decision 11); (2) `whose` is
+  required on every moral-tension pole (MT-E3's duties apart), `not_stated` allowed; (3) MT-B3 is
+  decided by a count, any fewer against more, two against one included; (4) MT-A1's threshold also
+  admits a natural harm the work presents as to be accepted, against a struggle to master it; (5)
+  AC-H1 reads `decided_by` as upbringing and circumstances → nurture, will → will, chance → luck.
+  Wording fixed with no change of rule: conflicts are coded in their own pass (§8 principle 1);
+  `mode` is recorded; judgement-layer outputs removed from the conflicts' coding pointers;
+  `defies: norm` only when the facts have it; readings and labels in the dossier carry nothing,
+  plot facts and dialogue count from any section; MT-D2 in the kind B or D test; accounts give
+  `borne_out`, MT-B1's `manner` is a field; an unsettled present entry is `open`, no inference of
+  presence no entry; entries per unit, none for an anthology. Applied to both sheets.

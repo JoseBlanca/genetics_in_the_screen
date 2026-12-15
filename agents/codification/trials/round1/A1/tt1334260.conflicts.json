@@ -1,0 +1,64 @@
+{
+  "imdb_id": "tt1334260",
+  "entries": [
+    {
+      "code": "MT-C1", "conflict": "clones raised to be harvested for others' organs",
+      "unit": "not_applicable", "centrality": "central",
+      "poles": [
+        {"value": "dignity", "whose": "made_being", "at_stake": "the clones' lives, given up organ by organ",
+         "bearers": ["KH", "TO", "RU", "ML", "MD", "ME"], "acts": [4, 5, 9, 12]},
+        {"value": "welfare", "whose": "many", "at_stake": "the recipients' lives past a hundred",
+         "bearers": ["SO"], "acts": [1, 7, 14, 15]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1", "borne_out": "not_applicable", "mode": "opposition",
+      "evidence": {"actions": [1, 4, 5, 7, 9, 12, 13, 14, 15, 16], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "state", "legitimacy": "denied",
+                "cited": {"pole_1": ["ID"], "pole_2": ["DP", "CL works_under SO", "PO genetic_source_of CL"]},
+                "remainder": "no", "user_relation": "other",
+                "facets": {"relation": "a society and the clones it breeds", "beneficiary": "the recipients (normal people)",
+                           "scale": "a whole society"}}
+    },
+    {
+      "code": "AC-G1", "conflict": "do the clones have souls",
+      "unit": "not_applicable", "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "the clones as 'all but human' donors",
+         "bearers": ["SO"], "acts": [1, 7]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "the clones' souls, love and art",
+         "bearers": ["MD", "ME", "TO", "KH"], "acts": [4, 10, 12, 16]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable", "borne_out": "pole_2", "mode": "not_applicable",
+      "evidence": {"actions": [1, 4, 7, 10, 12, 13, 16], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "none", "legitimacy": "not_applicable",
+                "cited": {"pole_1": ["ID", "DP"], "pole_2": ["KT", "KH partner_of TO"]},
+                "situation": "made"}
+    },
+    {
+      "code": "MT-A2", "conflict": "the guardians hide the students' fate; Miss Lucy tells it",
+      "unit": "not_applicable", "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "a_people", "at_stake": "the children's untroubled childhood",
+         "bearers": ["ME"], "acts": [3, 6]},
+        {"value": "knowledge", "whose": "a_people", "at_stake": "the students' knowledge of their fate",
+         "bearers": ["ML"], "acts": [5]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_2", "borne_out": "not_applicable", "mode": "opposition",
+      "evidence": {"actions": [2, 3, 5, 6, 13], "dossier": []},
+      "other": {"framing_disputed": "no", "authority": "parent", "legitimacy": "disputed",
+                "cited": {"pole_1": ["HS"], "pole_2": ["KD", "ML works_under ME"]},
+                "remainder": "no",
+                "facets": {"relation": "headmistress and teacher over their pupils",
+                           "beneficiary": "the students", "scale": "one school"}}
+    }
+  ],
+  "doubts": [
+    "MT-C1 vs MV-dignity for the harvesting: the appendix lists Never Let Me Go as MT-C1 (user_relation other); from the dossier alone the recipients' claim gets little weight (a normalised society, sympathetic guardians working within it), so a coder reading §6 'grants none' could code MV-dignity with claimed_good welfare.",
+    "MT-C1 answer pole_1 with remainder no: the work honours the clones' dignity though the harvesting goes on; 'tragic' was rejected because only the clones are ruined.",
+    "MT-A2: whose 'a_people' for the students as a group kept from the truth; authority 'parent' for a school headmistress (no 'school' value); Miss Lucy is presented as perspicacious and fired for honesty, hence pole_2; it could be read as secondary MV-knowledge by Miss Emily if the hiding is taken as condemned.",
+    "AC-G1 pole 1 has no character who argues the clones are things; SO (the system) bears it by its acts.",
+    "Ruth's taking Tommy from Kathy and her later guilt (MV-belonging or MT-E3 wrongdoer) not coded: the seduction is not an action in the fact coding and its harm is not on the genetic thread (Q1)."
+  ]
+}

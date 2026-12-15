@@ -1,0 +1,35 @@
+# Feedback on sheet A (conflicts), coder A1, round 1
+
+12 works, 35 entries. Every file passes my own check: no null; every order and id exists in the fact coding; every act on a pole or violation is also in `evidence.actions`.
+
+## Length and use
+
+- The sheet (about 200 lines) plus three appendices (about 230 lines) felt long on the first work and workable after it. The decision key (§2) and the near-miss tests (§6) did most of the work. I rarely went back to §1 (C1–C9) once I had read it. The appendices helped mostly through their examples, and two of those examples settled codes outright (see 1).
+- §6 has 34 rows. That is too many to keep in mind, and I had to search it by keyword each time. Grouping the rows by family (goods, MT kinds, MT/MV, AC) would make lookup faster.
+- §7 and the format overlap. I wrote every entry from the format and used §7 only for the meaning of `answer`, `remainder` and `mode`.
+
+## Where the sheet was unclear or forced a choice
+
+1. **The appendix examples override the tests.** *Never Let Me Go* is listed as MT-C1 in the MT appendix. From the dossier alone, §6 'MT-C1 or MV-dignity?' (does the work grant the user's claim some weight?) leans towards MV-dignity. *Hawaii Five-O* is listed under MT-B3, where a coder might otherwise code MV-welfare (an antagonist in a 'psychotic breakdown'). I followed the appendix both times. When a work being coded appears as an example, the coder cannot tell whether the example is binding. Either drop trial works from the examples or say that examples bind.
+2. **MT-C1 vs MV-dignity: the bar 'some weight' is undefined** (§6; works tt1334260, tt3967856). In a normalised dystopia the users are not villains, but nothing argues their side. Does a premise count as granting? Okja's Mirando gets nothing, so MV. *Never Let Me Go*'s recipients get a premise and sympathetic guardians working inside the system. One concrete test would help: is anyone the work does not condemn shown arguing or acting for the user's good?
+3. **'Waiting, one patient?' row is self-contradictory** (§6; tt21209692, The Good Fight). The FDA's age limit is both 'the cautious side argues for others' (MT-B3) and 'an institution's procedure against the persisters' (MT-D1). Say which wins when the institution argues for others.
+4. **NV with no harming action** (§7 `acts`; tt30327451 Marching Band). Leukaemia is not an action in the fact coding, so NV `acts` is `[]` and the harm rests on a dossier quote. Should a disease with no transmit or agent get `acts: []`, or not count as NV at all? La Bête Humaine and The Good Fight have a transmit action, so the gap shows only for non-hereditary diseases that launch a genetic thread.
+5. **Q1 'on the genetic thread' for non-genetic harms that start or answer a genetic plot** (tt3847626 murders solved by DNA; tt30327451 leukaemia; tt1232285 a poisoning whose unforeseen outcome is a mutation). I followed the fact coding's inclusion each time, but nothing in §2 Q1 says whether a harm one step away counts. A rule such as 'a harm the genetic act answers, or that causes it, is on the thread' would settle it.
+6. **MV vices are missing for some forms.** Incest (tt0751137, X-Files 'Home') has no fitting received_order vice; I used `desecration`, but the appendix's 'defilement of kinds' form has no matching vice. A corporation taking a girl's animal (tt3967856, MV-belonging) fits neither `betrayal` nor `abandonment`. Also, MV-belonging is defined as what kin, partners or makers *owe*. Harm to a bond by an outsider (tearing a family apart) has no clear MV home: belonging, or freedom?
+7. **MT-B3 `whose` lacks 'the fewer as a community'** (tt0598217). Pole 1 of B3 is 'the fewer's (typically one person's)'. For 750,000 islanders against mankind I used `community`. Similarly, MT-A2's knowledge `whose` list has no value for 'a group of pupils', so I used `a_people` (tt1334260).
+8. **MT-B1 with unborn kin** (tt0901230 Dobie Gillis). Poppy rejects a suitor for the sake of children she does not have yet. The code fits only awkwardly. Kind B vs D ('remove the agent's own gain') is hard when the agent's 'own' are her future children. `others: strangers` is forced for a suitor. An example of mate choice by heredity in the MT appendix would help: is it B1, D3, or MV-esteem when mocked?
+9. **AC-G1 'person' for animals** (tt3967856 Okja). The fact coding gives Okja mind `sentient`. AC-G1 has only `thing`/`person`. I coded `person` read as 'someone'. Say whether AC-G1 applies to animals the work treats as someone.
+10. **AC-G2 when the original is long dead** (tt1645774, Christ cloned from the Shroud). 'copy' assumes two beings at once. The question there is whether the clone *is* Christ, and the answer is that the soul did not follow the DNA. `mind` is the nearest pole, but 'continuing mind and history' does not describe a soul.
+11. **AC-H1 with no one arguing** (tt0029957, tt30327451). Q2 says 'argued or tested'. In both works the fact coder's idea is `built_to_test` by inference, and no character states it. Is the plot itself a test (P1 forbids readings)? Also, AC-H1 has no `situation`; I filled `not_applicable` for safety. The format should say whether the key is absent or sentinel.
+12. **AC pole with no bearer or act.** La Bête Humaine's `nature` pole has no bearer, only acts; its `will` pole has a bearer but no act (his resistance is not a coded action). The format allows `[]`, but E2 (dossier quote only where the facts do not show it) then carries the weight.
+13. **Outcome when violators are split** (tt0751137). Two killers die and one escapes to repeat the cycle. Is that `defeated` or `prevails`? A rule such as 'outcome by what the resolution does to the practice' would make this reproducible.
+14. **NV outcome when death is impending but not shown** (tt30327451: treatment failed, last image 'happy but exhausted'). I chose `no_ending`. `lost` vs `no_ending` needs a line.
+15. **Units: the threshold per unit with one-line summaries** (tt0118480 Stargate, 9 units). P2/P3 ('dwells on', 'scenes of their own') cannot be judged from a one-sentence unit summary. I coded where the harm itself was stated (Nirrti, Nightwalkers, Resurrection, Bane) and skipped where only a making was stated (Prototype, Adria, Colson's clone). Say whether a series summary is to be read generously or strictly.
+16. **Centrality for two-act structures** (Okja's ALF plan; Good Fight's two lawsuits). P8 'the climax is set in it' is ambiguous when a work has several climaxes (the parade exposé and the slaughterhouse in Okja). I marked both central.
+17. **`authority` lacks school or institution** (tt1334260, a headmistress). I used `parent`.
+
+## Three hardest calls
+
+- **Okja**: the ALF's plan to send Okja back as a spy. I weighed MT-B3 against MT-C1 against a violation, and the answer `open`. K's lie came out as MV-knowledge rather than MV-freedom.
+- **Never Let Me Go**: MT-C1 (following the appendix example) vs MV-dignity, by the 'grants some weight' test.
+- **The Good Fight**: the FDA age limit, where the §6 row gives both MT-B3 and MT-D1.

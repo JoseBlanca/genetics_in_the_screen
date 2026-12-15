@@ -1,0 +1,975 @@
+{
+ "seed": 20261215,
+ "docs_checked": [
+  "0_scope.md",
+  "1_foundations.md",
+  "2_facts.md",
+  "3_judgements.md",
+  "layers_design.md",
+  "pipeline_spec.md",
+  "trial_plan.md",
+  "pilot/rulings.md",
+  "tension_review/joint/6_tensions_and_violations.md"
+ ],
+ "anchors": [
+  {
+   "imdb_id": "tt3967856",
+   "work": "Okja",
+   "year": 2017,
+   "type": "film",
+   "groups": [
+    "genetics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage3/A3/tt3967856.facts.json"
+  },
+  {
+   "imdb_id": "tt3847626",
+   "work": "Code of a Killer",
+   "year": 2015,
+   "type": "series",
+   "groups": [
+    "genetics",
+    "forensics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage3/A3/tt3847626.facts.json"
+  },
+  {
+   "imdb_id": "tt0751137",
+   "work": "The X-Files \"Home\"",
+   "year": 1996,
+   "type": "episode",
+   "groups": [
+    "genetics",
+    "forensics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage3/A2/tt0751137.facts.json"
+  },
+  {
+   "imdb_id": "tt1334260",
+   "work": "Never Let Me Go",
+   "year": 2010,
+   "type": "film",
+   "groups": [
+    "genetics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage3/A1/tt1334260.facts.json"
+  }
+ ],
+ "held_out": [
+  {
+   "imdb_id": "tt0003890",
+   "work": "The Escape",
+   "year": 1914,
+   "type": "film",
+   "groups": [
+    "eugenics",
+    "nature_nurture"
+   ],
+   "prominence": "not_applicable",
+   "units": false,
+   "facts": "study/stage2/A1/tt0003890.facts.json"
+  },
+  {
+   "imdb_id": "tt0020549",
+   "work": "The Very Idea",
+   "year": 1929,
+   "type": "film",
+   "groups": [
+    "eugenics"
+   ],
+   "prominence": "not_applicable",
+   "units": false,
+   "facts": "study/stage2/A6/tt0020549.facts.json"
+  },
+  {
+   "imdb_id": "tt0052765",
+   "work": "Picnic on the Grass",
+   "year": 1959,
+   "type": "film",
+   "groups": [
+    "eugenics"
+   ],
+   "prominence": "not_applicable",
+   "units": false,
+   "facts": "study/stage2/A12/tt0052765.facts.json"
+  },
+  {
+   "imdb_id": "tt0076590",
+   "work": "Rabid",
+   "year": 1977,
+   "type": "film",
+   "groups": [
+    "genetics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage2/A9/tt0076590.facts.json"
+  },
+  {
+   "imdb_id": "tt0111301",
+   "work": "Street Fighter",
+   "year": 1994,
+   "type": "film",
+   "groups": [
+    "genetics"
+   ],
+   "prominence": "plot_theme",
+   "units": false,
+   "facts": "study/stage2/A7/tt0111301.facts.json"
+  },
+  {
+   "imdb_id": "tt0374455",
+   "work": "Stargate Atlantis",
+   "year": 2004,
+   "type": "series",
+   "groups": [
+    "genetics"
+   ],
+   "prominence": "plot_theme",
+   "units": true,
+   "facts": "study/stage3/A2/tt0374455.facts.json"
+  }
+ ],
+ "rounds": [
+  [
+   {
+    "imdb_id": "tt1645774",
+    "work": "I'm Not Jesus Mommy",
+    "year": 2010,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A1/tt1645774.facts.json"
+   },
+   {
+    "imdb_id": "tt30327451",
+    "work": "The Marching Band",
+    "year": 2024,
+    "type": "film",
+    "groups": [
+     "nature_nurture",
+     "forensics"
+    ],
+    "prominence": "not_applicable",
+    "units": false,
+    "facts": "study/stage2/A9/tt30327451.facts.json"
+   },
+   {
+    "imdb_id": "tt0901230",
+    "work": "The Many Loves of Dobie Gillis \"It Takes Two\"",
+    "year": 1959,
+    "type": "episode",
+    "groups": [
+     "nature_nurture"
+    ],
+    "prominence": "not_applicable",
+    "units": false,
+    "facts": "study/stage2/A1/tt0901230.facts.json"
+   },
+   {
+    "imdb_id": "tt0598217",
+    "work": "Hawaii Five-O \"Three Dead Cows at Makapuu: Part I\"",
+    "year": 1970,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt0598217.facts.json"
+   },
+   {
+    "imdb_id": "tt0118480",
+    "work": "Stargate SG-1",
+    "year": 1997,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": true,
+    "facts": "study/stage3/A3/tt0118480.facts.json"
+   },
+   {
+    "imdb_id": "tt1232285",
+    "work": "Eureka \"What About Bob?\"",
+    "year": 2008,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt1232285.facts.json"
+   },
+   {
+    "imdb_id": "tt21209692",
+    "work": "The Good Fight \"The End of a Saturday\"",
+    "year": 2022,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt21209692.facts.json"
+   },
+   {
+    "imdb_id": "tt0029957",
+    "work": "La Bête Humaine",
+    "year": 1938,
+    "type": "film",
+    "groups": [
+     "nature_nurture"
+    ],
+    "prominence": "not_applicable",
+    "units": false,
+    "facts": "study/stage2/A8/tt0029957.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt0059914",
+    "work": "Wild, Wild Planet",
+    "year": 1966,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "eugenics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A2/tt0059914.facts.json"
+   },
+   {
+    "imdb_id": "tt0112634",
+    "work": "Carnosaur 2",
+    "year": 1995,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt0112634.facts.json"
+   },
+   {
+    "imdb_id": "tt0275847",
+    "work": "Lilo & Stitch",
+    "year": 2002,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "nature_nurture"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage3/A2/tt0275847.facts.json"
+   },
+   {
+    "imdb_id": "tt18413900",
+    "work": "Mutant Ghost Wargirl",
+    "year": 2022,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A3/tt18413900.facts.json"
+   },
+   {
+    "imdb_id": "tt0394905",
+    "work": "Star Trek: The Original Series \"Miri\"",
+    "year": 1966,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A3/tt0394905.facts.json"
+   },
+   {
+    "imdb_id": "tt0651211",
+    "work": "Mork & Mindy \"Mindy, Mindy, Mindy\"",
+    "year": 1981,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A1/tt0651211.facts.json"
+   },
+   {
+    "imdb_id": "tt5361182",
+    "work": "Elementary \"Hounded\"",
+    "year": 2016,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A3/tt5361182.facts.json"
+   },
+   {
+    "imdb_id": "tt23062732",
+    "work": "Big Mouth \"Twenty Two and You\"",
+    "year": 2022,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A5/tt23062732.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt0220107",
+    "work": "Tomorrow's Children",
+    "year": 1934,
+    "type": "film",
+    "groups": [
+     "eugenics"
+    ],
+    "prominence": "not_applicable",
+    "units": false,
+    "facts": "study/stage2/A7/tt0220107.facts.json"
+   },
+   {
+    "imdb_id": "tt0117716",
+    "work": "Virus",
+    "year": 1996,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A11/tt0117716.facts.json"
+   },
+   {
+    "imdb_id": "tt6078822",
+    "work": "The Escape",
+    "year": 2016,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage3/A2/tt6078822.facts.json"
+   },
+   {
+    "imdb_id": "tt13654226",
+    "work": "The Gorge",
+    "year": 2025,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A10/tt13654226.facts.json"
+   },
+   {
+    "imdb_id": "tt0388629",
+    "work": "One Piece",
+    "year": 1999,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": true,
+    "facts": "study/stage3/A1/tt0388629.facts.json"
+   },
+   {
+    "imdb_id": "tt0318913",
+    "work": "Teenage Mutant Ninja Turtles",
+    "year": 2003,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A3/tt0318913.facts.json"
+   },
+   {
+    "imdb_id": "tt0098107",
+    "work": "Looking for Eternity",
+    "year": 1988,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A12/tt0098107.facts.json"
+   },
+   {
+    "imdb_id": "tt1318514",
+    "work": "Rise of the Planet of the Apes",
+    "year": 2011,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A2/tt1318514.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt0909690",
+    "work": "Men in Black: The Series \"The Take No Prisoners Syndrome\"",
+    "year": 1998,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt0909690.facts.json"
+   },
+   {
+    "imdb_id": "tt4421578",
+    "work": "Containment",
+    "year": 2016,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A2/tt4421578.facts.json"
+   },
+   {
+    "imdb_id": "tt0083959",
+    "work": "Forbidden World",
+    "year": 1982,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt0083959.facts.json"
+   },
+   {
+    "imdb_id": "tt0411269",
+    "work": "Day of the Dead 2: Contagium",
+    "year": 2005,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A11/tt0411269.facts.json"
+   },
+   {
+    "imdb_id": "tt0660911",
+    "work": "NightMan \"Constant Craving\"",
+    "year": 1998,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage3/A2/tt0660911.facts.json"
+   },
+   {
+    "imdb_id": "tt5376432",
+    "work": "Scorpion \"The Fast and the Nerdiest\"",
+    "year": 2016,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt5376432.facts.json"
+   },
+   {
+    "imdb_id": "tt0254814",
+    "work": "Ten Zan: The Ultimate Mission",
+    "year": 1988,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "eugenics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A1/tt0254814.facts.json"
+   },
+   {
+    "imdb_id": "tt2094766",
+    "work": "Assassin's Creed",
+    "year": 2016,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "nature_nurture"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A1/tt2094766.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt0751116",
+    "work": "The X-Files \"Eve\"",
+    "year": 1993,
+    "type": "episode",
+    "groups": [
+     "genetics",
+     "nature_nurture"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A5/tt0751116.facts.json"
+   },
+   {
+    "imdb_id": "tt1532709",
+    "work": "Numb3rs \"Hydra\"",
+    "year": 2009,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A9/tt1532709.facts.json"
+   },
+   {
+    "imdb_id": "tt0130423",
+    "work": "The Third Twin",
+    "year": 1997,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "nature_nurture",
+     "forensics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage3/A1/tt0130423.facts.json"
+   },
+   {
+    "imdb_id": "tt1216520",
+    "work": "Womb",
+    "year": 2010,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "nature_nurture"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A10/tt1216520.facts.json"
+   },
+   {
+    "imdb_id": "tt0694233",
+    "work": "Sapphire & Steel \"Assignment Five: Part 3\"",
+    "year": 1981,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A2/tt0694233.facts.json"
+   },
+   {
+    "imdb_id": "tt1376282",
+    "work": "Law & Order: UK \"Unloved\"",
+    "year": 2009,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt1376282.facts.json"
+   },
+   {
+    "imdb_id": "tt0119567",
+    "work": "The Lost World: Jurassic Park",
+    "year": 1997,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A3/tt0119567.facts.json"
+   },
+   {
+    "imdb_id": "tt1706680",
+    "work": "The Terror Beneath",
+    "year": 2011,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A4/tt1706680.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt9686194",
+    "work": "War of the Worlds",
+    "year": 2019,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A10/tt9686194.facts.json"
+   },
+   {
+    "imdb_id": "tt0084935",
+    "work": "Yor, the Hunter from the Future",
+    "year": 1983,
+    "type": "film",
+    "groups": [
+     "genetics",
+     "eugenics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A6/tt0084935.facts.json"
+   },
+   {
+    "imdb_id": "tt0120755",
+    "work": "Mission: Impossible II",
+    "year": 2000,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A11/tt0120755.facts.json"
+   },
+   {
+    "imdb_id": "tt2758950",
+    "work": "Helix",
+    "year": 2014,
+    "type": "series",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt2758950.facts.json"
+   },
+   {
+    "imdb_id": "tt0084726",
+    "work": "Star Trek II: The Wrath of Khan",
+    "year": 1982,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A5/tt0084726.facts.json"
+   },
+   {
+    "imdb_id": "tt2798920",
+    "work": "Annihilation",
+    "year": 2018,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt2798920.facts.json"
+   },
+   {
+    "imdb_id": "tt0629615",
+    "work": "Law & Order: Special Victims Unit \"Birthright\"",
+    "year": 2004,
+    "type": "episode",
+    "groups": [
+     "nature_nurture",
+     "forensics"
+    ],
+    "prominence": "not_applicable",
+    "units": false,
+    "facts": "study/stage2/A9/tt0629615.facts.json"
+   },
+   {
+    "imdb_id": "tt3469798",
+    "work": "Orbiter 9",
+    "year": 2017,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A6/tt3469798.facts.json"
+   }
+  ],
+  [
+   {
+    "imdb_id": "tt0572179",
+    "work": "Star Trek: Enterprise \"Borderland\"",
+    "year": 2004,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A8/tt0572179.facts.json"
+   },
+   {
+    "imdb_id": "tt0840304",
+    "work": "Ice Spiders",
+    "year": 2007,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A2/tt0840304.facts.json"
+   },
+   {
+    "imdb_id": "tt4272464",
+    "work": "Inspector Gadget \"Dog Show Days Are Over/One Bad Apple\"",
+    "year": 2015,
+    "type": "episode",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A11/tt4272464.facts.json"
+   },
+   {
+    "imdb_id": "tt0330175",
+    "work": "Corn",
+    "year": 2004,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A5/tt0330175.facts.json"
+   },
+   {
+    "imdb_id": "tt0790746",
+    "work": "Savage Planet",
+    "year": 2007,
+    "type": "film",
+    "groups": [
+     "genetics"
+    ],
+    "prominence": "plot_theme",
+    "units": false,
+    "facts": "study/stage2/A1/tt0790746.facts.json"
+   }
+  ]
+ ],
+ "excluded": {
+  "tt0007558": [
+   "named in 0_scope.md, 2_facts.md"
+  ],
+  "tt0008273": [
+   "named in 2_facts.md, 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt0017621": [
+   "named in 2_facts.md"
+  ],
+  "tt0040585": [
+   "named in 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0043325": [
+   "named in 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt0049103": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt0071508": [
+   "named in 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0076210": [
+   "named in 1_foundations.md, 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0076390": [
+   "named in 2_facts.md"
+  ],
+  "tt0077269": [
+   "named in 0_scope.md, 2_facts.md"
+  ],
+  "tt0080933": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt0083658": [
+   "named in 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0088960": [
+   "named in pilot/rulings.md"
+  ],
+  "tt0090293": [
+   "named in pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0091064": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0093815": [
+   "named in 2_facts.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0096320": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0104756": [
+   "named in 2_facts.md, 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0110216": [
+   "not fully coded (0_scope.md §3)",
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0114508": [
+   "named in 3_judgements.md"
+  ],
+  "tt0117108": [
+   "named in pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0119177": [
+   "named in 0_scope.md, 2_facts.md, 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0160056": [
+   "named in 1_foundations.md, 2_facts.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0161081": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt0190641": [
+   "named in 3_judgements.md"
+  ],
+  "tt0289043": [
+   "named in 0_scope.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0335121": [
+   "named in 2_facts.md, 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0345061": [
+   "named in 2_facts.md, 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0370032": [
+   "named in pilot/rulings.md"
+  ],
+  "tt0399201": [
+   "named in 2_facts.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0500236": [
+   "named in 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt0562850": [
+   "named in 2_facts.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0702789": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt0708767": [
+   "named in 1_foundations.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0708806": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0708912": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt0993807": [
+   "named in pilot/rulings.md"
+  ],
+  "tt1017460": [
+   "named in 3_judgements.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt1078588": [
+   "named in 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt1244659": [
+   "named in 2_facts.md, 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt1329675": [
+   "named in 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt13721828": [
+   "named in 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt14979052": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt1598778": [
+   "named in 2_facts.md, 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt1630029": [
+   "named in 3_judgements.md"
+  ],
+  "tt1756750": [
+   "named in 2_facts.md, 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt20562862": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt2234222": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt2331143": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt25728230": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt29232158": [
+   "not fully coded (0_scope.md §3)"
+  ],
+  "tt3316960": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt4981310": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt6806448": [
+   "named in 3_judgements.md, pilot/rulings.md"
+  ],
+  "tt8589698": [
+   "named in tension_review/joint/6_tensions_and_violations.md"
+  ],
+  "tt9005184": [
+   "named in 3_judgements.md, pilot/rulings.md, tension_review/joint/6_tensions_and_violations.md"
+  ]
+ }
+}
