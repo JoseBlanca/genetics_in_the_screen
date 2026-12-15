@@ -637,3 +637,11 @@ problem (show the case); otherwise work within them.
   through sympathy), so `borne_out` there is read from both. F1 stands between goods and accounts:
   it records both the answer (the way the work honours) and `borne_out` (the way the story world
   shows reaching the truth: a pole · `both` · `neither` · `open`); the two can come apart.
+- **Draft 17: the document restructured around four families** (2026-12-15): §1 tensions and
+  violations (the narrative drives; violations, tensions and accounts in three domains, moral,
+  epistemic and being; tragedy and melodrama; the creators' view: rarely explicit but reflected in
+  the work, in how it frames the conflict, how it ends and how the sympathetic characters fare); §2
+  goods, duties and virtues; §3 violations, moral (MV-good) and by nature (NV); §4 moral tensions
+  (MT-A1 … MT-E3, goods and duties); §5 ways of knowing (WK); §6 accounts of who we are (AC-G1,
+  AC-G2, AC-H1); §7 accounts and tensions alike and different. Parts II and III follow, renumbered.
+  No rule changed.

@@ -327,3 +327,19 @@ Kind F is "Ways of knowing" (F1).
 G1 Person or thing, widened with the lost situation (late dementia, the infected); old G2 (original
 and copy) → G2 The same or another, the self worn away split between G2 (still herself?) and G1
 (still a person?); old G1 (what makes us) → H1, with four forces (nature · nurture · luck · will).
+
+**Draft 17 (2026-12-15): restructured around four families, with new codes.** No rule changed.
+
+| Draft 16 | Draft 17 |
+|---|---|
+| V-welfare, V-dignity, … (moral violations) | MV-welfare, MV-dignity, … |
+| violation by nature | NV |
+| A1, A2, B1, B2, B3, C1, D1, D2, D3, D4, E3 | MT-A1, MT-A2, MT-B1, MT-B2, MT-B3, MT-C1, MT-D1, MT-D2, MT-D3, MT-D4, MT-E3 |
+| F1 Ways of knowing | WK |
+| G1 Person or thing, G2 The same or another, H1 What makes us | AC-G1, AC-G2, AC-H1 |
+| §1 Whose view decides | §1.4 The creators' view |
+| §1 Two duties | §2.2 |
+| §2 virtues and vices table | §2.3 |
+| §5 Accounts and tensions: alike and different | §7 |
+| §6–§10 (Part II) | §8–§12 |
+| §11–§12 (Part III) | §13–§14 |
