@@ -1,0 +1,46 @@
+{
+  "imdb_id": "tt0098107",
+  "entries": [
+    {
+      "code": "MT-C1",
+      "conflict": "cloning the dead couple's embryos against the grandfather's wish",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "dignity", "whose": "made_being", "at_stake": "the couple's frozen embryos destroyed, not copied for research", "bearers": ["FA"], "acts": [4]},
+        {"value": "knowledge+welfare", "whose": "science", "at_stake": "understanding how a person grows from one cell; cell banks to rejuvenate and cure", "bearers": ["AN"], "acts": [5, 7]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [3, 4, 5, 6, 7, 9, 10], "dossier": ["I wanted to understand what we are ... I did it, but it's still a mystery."]},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable",
+                "pole_cites": [{"relations": ["PI genetic_parent_of EM", "FA genetic_parent_of PI"], "abstract": ["PE"]}, {"relations": ["EM shares_genome_with CP"], "abstract": ["ID", "PR"]}],
+                "user_relation": "scientist"}
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the grandfather and the ministry told the embryos are destroyed",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["AN", "TG"], "victims": ["FA", "HE"], "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 8, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "deceit", "by_omission": "no", "outcome": "mixed",
+                "outcomes": {"AN": "defeated", "TG": "prevails"},
+                "torn": "no",
+                "cites": {"relations": ["AN works_under TG"], "abstract": ["KE", "KC"]}}
+    }
+  ],
+  "doubts": [
+    "MT-C1 vs MT-A1 vs MV-dignity: the embryos are the means (M2 first); whether the work treats embryos as someone is not argued ('Their children could've lived to 150' is the only hint); the grandfather's reason for destruction is not stated, so pole 1 could equally be received_order (A1, the dead's embryos not copied) or the family's say (freedom); A1's threshold (someone names the making wrong in itself) is not clearly met",
+    "both sides read as granted: the grandfather argues in a scene of his own (4), Antoine is a protagonist who argues his vision (5) and closes the film; Favreau's 'not an indictment' is a maker's statement and carries nothing; answer open because Antoine succeeds but ends 'washed up' while Technogen lists embryo banks and 'no one even blinked'",
+    "MV-knowledge outcome: what Hélène's inquiry finds is not stated; Antoine's loss of control (10) read as defeated, Technogen prevails; claimed_good possession (the second lab, the company's market)",
+    "IVF 'at the risk of patients' lives', unapproved drugs, little information (1): a one-line description with no scene; not coded (MV-welfare would be the code); the advice to eliminate quadruplets (2) also one line"
+  ]
+}

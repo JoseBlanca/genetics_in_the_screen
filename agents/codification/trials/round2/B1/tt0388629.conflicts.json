@@ -1,0 +1,101 @@
+{
+  "imdb_id": "tt0388629",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "Judge modifies his unborn sons into cold soldiers against Sora's will",
+      "unit": "Whole Cake Island",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["JU"], "victims": ["BR", "SA", "RE", "SO"], "acts": [7, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 7, 8, 9, 16, 17, 20], "dossier": ["Ichiji, Niji and Yonji calmly accept death and joke about it, and Judge thinks something is wrong with them"]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["JU partner_of SO", "JU genetic_parent_of BR", "SO genetic_parent_of SA", "JU genetic_parent_of RE"], "abstract": ["IW", "LF", "KM"]}}
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "Judge locks away and disowns Sanji as Germa's failure",
+      "unit": "Whole Cake Island",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["JU"], "victims": ["SA"], "acts": [10, 12],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [10, 11, 12, 14, 18], "dossier": ["Judge tells Sanji he never considered him a son"]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "abandonment", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["JU genetic_parent_of SA", "SA twin_of BR"], "abstract": ["IW"]}}
+    },
+    {
+      "code": "MT-E3",
+      "conflict": "Sanji saves the family that modified, caged and disowned him",
+      "unit": "Whole Cake Island",
+      "centrality": "central",
+      "poles": [
+        {"value": "punish", "whose": "not_applicable", "at_stake": "leaving Judge and the brothers to Big Mom's massacre", "bearers": ["RE"], "acts": [16]},
+        {"value": "help", "whose": "not_applicable", "at_stake": "the family's lives spared", "bearers": ["SA", "LU", "SH"], "acts": [17]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [10, 12, 13, 15, 16, 17, 18, 19], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable",
+                "pole_cites": [{"relations": ["SA genetic_sibling_of RE"], "abstract": ["KM"]}, {"relations": ["ZE rearing_parent_of SA", "SA member_of SH"], "abstract": []}],
+                "position": "wronged"}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Kuma cloned into the Pacifista and his will erased on Saturn's orders",
+      "unit": "Egghead",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["SAT", "VE"], "victims": ["KU", "PA"], "acts": [25, 28],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [25, 26, 27, 28, 35, 36, 38, 40], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "exploitation", "by_omission": "no", "outcome": "mixed",
+                "outcomes": {"SAT": "defeated", "VE": "redeemed"},
+                "torn": "yes",
+                "cites": {"relations": ["KU genetic_source_of PA", "PA works_under WG", "VE works_under WG", "SAT member_of WG", "KU genetic_parent_of BO"], "abstract": ["PW", "PL"]}}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "S-Snake loves Luffy against her programming",
+      "unit": "Egghead",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "affections and skills passed through the Lineage Factor", "bearers": ["VE"], "acts": [33]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "the Seraphim's programmed obedience", "bearers": ["YO"], "acts": [31]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [29, 31, 32, 33], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["WL genetic_source_of SE", "SS member_of SE"], "abstract": ["IS", "LF"]}, {"relations": ["SE works_under VE"], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "units: run per arc as the fact coding does (Whole Cake Island with the MADS backstory, Egghead); action 21 (Wano) sits in Whole Cake Island in the facts",
+    "WCI MV-dignity: Judge's aim is conquest and power, not a listed good; claimed_good esteem (rebuilding his ancestors' empire) is the closest; Sora overridden (freedom) folded in as a victim of the same act (§6.1 two goods: the work dwells on the sons made 'cold killing machines'); outcome defeated (the project fails at the wedding, he loses World Government privileges), though he is never punished for it as such",
+    "WCI AC not coded: Judge's claim IW (5) against Sora (6) is tested at the wedding (emotionless sons accept death, the spared Sanji saves them), but it is a claim about worth (superior warriors), not about what made them; AC-H1 nature would be trivially borne out",
+    "WCI MV-belonging vs MV-freedom: the dungeon and iron mask (10) are freedom, the disowning (12, 'never considered him a son') belonging; one entry on the good the present-day scenes dwell on; brothers' beating (14) left as a beat, not a separate MV",
+    "WCI marriage alliance and threat to Zeff (13): Sanji used as a bargaining piece, but no genetics is at stake in the use (§3); not coded",
+    "WCI MT-E3: Reiju urging Sanji to flee (16) is the closest 'punish' bearer, only leaving the family to its fate; answer compromise because Sanji spares them and disowns Judge again (18)",
+    "Egghead MV-dignity: Vegapunk executes on orders and weeps (torn yes), opposes it (27) and later gives Bonney command of the Pacifista: redeemed; Saturn killed by Imu after the incident read as defeated",
+    "Egghead AC-H1 pole 2: programming is not upbringing; 'nurture' (any circumstance put in by the world) is the closest; York ordering the Seraphim (31) stands for the programming",
+    "Egghead not coded: Seraphim made as child weapons (29, 39) – no harm dwelt on in the dossier; Saturn's experiments on Ginny and Bonney (24) – Devil Fruit/chemical, not genetic; Vegapunk's murder (36) – for the Void Century, off the thread; York's betrayal (31) – a clone turning on its source, too thin",
+    "thin dossier: fan-wiki based, a 1,180-episode series"
+  ]
+}

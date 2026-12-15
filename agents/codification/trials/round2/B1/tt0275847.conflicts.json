@@ -1,0 +1,63 @@
+{
+  "imdb_id": "tt0275847",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "a creature engineered for destruction raised in an ohana",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "626 designed to cause chaos and destruction", "bearers": ["JU", "GC"], "acts": [1, 3]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "Lilo teaching Stitch to be a model citizen; 'ohana", "bearers": ["LI", "ST"], "acts": [7, 9, 16]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 8, 9, 10, 11, 16, 17, 19, 20], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["ST works_under GD"], "abstract": ["IN", "KS"]}, {"relations": ["LI rearing_parent_of ST"], "abstract": ["IO"]}]}
+    },
+    {
+      "code": "MT-B3",
+      "conflict": "the Federation hunts and exiles the dangerous experiment",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "freedom", "whose": "made_being", "at_stake": "Stitch's freedom (exiled, hunted, captured)", "bearers": ["ST", "LI"], "acts": [4, 6, 7]},
+        {"value": "security", "whose": "many_people", "at_stake": "the galaxy safe from a near-indestructible weapon", "bearers": ["GC", "JU", "PL", "GA"], "acts": [3, 5, 13, 14, 15]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [3, 4, 5, 12, 13, 14, 15, 18, 19], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable",
+                "pole_cites": [{"relations": ["LI rearing_parent_of ST"], "abstract": []}, {"relations": ["PL works_under GC", "GA works_under GC", "JU works_under GC"], "abstract": ["KS"]}]}
+    },
+    {
+      "code": "MV-security",
+      "conflict": "Jumba's illegal genetic experiment makes a weapon",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["JU"], "victims": ["NA", "LI"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 8, 10, 13, 16, 17, 20], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "lawlessness", "by_omission": "no", "outcome": "redeemed",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["JU works_under GD", "ST works_under GD"], "abstract": ["PX"]}}
+    }
+  ],
+  "doubts": [
+    "AC-H1 borne_out nurture vs will: Stitch's guilt (11) and his recalling 'ohana (16) could be read as his own will, but the dossier ties the change to what Lilo taught him",
+    "MT-B3 pole 2: §5 gives B3's pole 2 as 'the more's welfare', but §6.1 puts confidence that harm will not come (a ban on a dangerous experiment, containment) under security; security chosen, conflict between §5 and §6.1",
+    "MT-B3 vs MT-D1: the institution's side is granted (the Councilwoman is shown merciful and her ruling ends the film); many others at risk → B3 (§6.3 institution row); answer compromise: exile served on Earth under the family's care",
+    "Gantu capturing Lilo with Stitch (14), condemned by his dismissal (18): folded into the MT-B3 fight as a beat; a separate MV-freedom (defeated) is arguable but the harm to Lilo is not on the genetic thread",
+    "MV-security: making the weapon defies a ban the work upholds (conviction 2); claimed_good none (Jumba's motive is not stated, the aim is chaos); victims are those Stitch's destruction harms on Earth, since the galaxy has no participant; centrality secondary as backstory, though Jumba's redemption is in the resolution",
+    "Nani's custody fight with Cobra Bubbles: off the genetic thread"
+  ]
+}

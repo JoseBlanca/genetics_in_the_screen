@@ -191,7 +191,7 @@ belonging too).
 **Is each a good?** Welfare, freedom, belonging, knowledge, possession, esteem and integrity are goods
 in Aristotle's or Finnis's sense. Four are goods of respect or keeping rather than of having:
 - **dignity** is a standing that can be harmed;
-- **the received order** is a value kept by leaving something whole;
+- **the received order** is a good kept by leaving something whole;
 - **cleanliness** is a state kept by keeping the flesh out of sight and touch;
 - **security** is the good that order secures.
 
@@ -1049,7 +1049,11 @@ only the plot part.
 **The genetic thread, for conflicts.** A conflict is on the genetic thread when genetics is part of
 what is at stake: the harm is a genetic change or bears on heredity or genetic kinship; or a good on
 a pole depends on genetics (a cure through a DNA-matched donor, a kinship revealed by DNA); or the
-claim at issue is about heredity. A harm that only sets off a genetic act (a disease that leads to
+claim at issue is about heredity; or the harm is done to or by a being that exists through a
+genetic act (made, cloned, engineered or genetically changed). Such a being exists because of the
+act, so what it suffers and what it does both stem from its making, as with Frankenstein's
+creature: this holds when the making happened before the story and when the harm is done by
+ordinary means (a capture, a slaughter, a rampage). A harm that only sets off a genetic act (a disease that leads to
 DNA tests), or that a genetic tool only solves (a crime solved by DNA, DNA as a forensic tool), is
 not on the thread, and neither is a conflict for which genetics is only someone's job. The facts
 keep their broader thread (one step from a genetic act, `2_facts.md` S1) as context; the conflicts

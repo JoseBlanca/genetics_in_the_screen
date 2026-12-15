@@ -1,0 +1,67 @@
+{
+  "imdb_id": "tt0275847",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "a creature engineered for destruction raised in an ohana",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "Stitch made to cause chaos and destruction stays so",
+         "bearers": ["JU", "GC"], "acts": [1, 3]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "Lilo's teaching of ohana makes him a family member",
+         "bearers": ["LI", "CB", "ST"], "acts": [7, 9, 16]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 8, 9, 10, 11, 16, 19, 20], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["ST works_under GD"], "abstract": ["IN"]}, {"relations": ["LI rearing_parent_of ST"], "abstract": ["IO"]}]}
+    },
+    {
+      "code": "MT-B3",
+      "conflict": "the Federation's exile and capture of the dangerous experiment",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "freedom+belonging", "whose": "made_being", "at_stake": "Stitch's liberty and his place in Lilo's family",
+         "bearers": ["ST", "LI", "NA"], "acts": [4, 7, 16, 17]},
+        {"value": "welfare", "whose": "many_people", "at_stake": "the galaxy kept safe from a weapon-creature",
+         "bearers": ["GC", "JU", "PL", "GA"], "acts": [3, 5, 13, 14, 15]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [3, 4, 5, 13, 14, 15, 16, 17, 18, 19], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable",
+                "pole_cites": [{"relations": ["LI rearing_parent_of ST"], "abstract": ["IO"]}, {"relations": ["PL works_under GC", "GA works_under GC", "JU works_under GC"], "abstract": ["IN"]}]}
+    },
+    {
+      "code": "MV-security",
+      "conflict": "Jumba's illegal genetic weapon",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["JU"],
+      "victims": ["NA", "LI"],
+      "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 8, 10, 13, 17, 20], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "terror", "by_omission": "no",
+                "outcome": "redeemed", "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["JU works_under GD", "ST works_under GD"], "abstract": ["PX"]}}
+    }
+  ],
+  "doubts": [
+    "AC-H1 borne_out nurture vs together: the fact coding gives decided_by upbringing and will (Stitch's guilt in act 11); the dossier puts the change on 'ohana, the concept of family that Lilo taught him', so I chose nurture; will was not made a third pole because no scene sets his choice against his upbringing",
+    "MT-B3 vs MT-D1 (§6.3 institution row): the Federation's containment is granted (the Councilwoman is not condemned and shows mercy) and its beneficiaries are everyone else, so B3; B3 pole 2 is fixed as welfare in §5 though the good guarded reads as security (§6.1 welfare/security: a ban on a dangerous experiment); answer compromise because Stitch stays but in exile, under protection (practice ST contained)",
+    "MV-security vs MV-welfare for the made weapon (§6.2 made threat; appendix MV-security 'a ban the work upholds, broken'): Jumba's conviction for illegal experimentation is the ban; victims are those Stitch's chaos harms on Earth (Nani's jobs, Lilo pulled underwater), a thin link; outcome redeemed (he helps rescue Lilo and joins the family)",
+    "Gantu's capture of Lilo (act 14), for which he is dismissed 'for endangering Lilo', is treated as part of the MT-B3 containment side, not as an MV-welfare of its own; Bubbles's threat to take Lilo is off the genetic thread"
+  ]
+}

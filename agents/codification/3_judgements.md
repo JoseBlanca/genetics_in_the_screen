@@ -745,7 +745,8 @@ acts are cited in a central conflict entry or belong to the minimum set (§8.3).
 
 **`intervention_outcome`.** From the outcomes of the genetic actions and of the actions on the
 genetic thread that follow from them (`2_facts.md` S1 (c)), including what genetic power leads
-people to do, even when stopped: mainly benefits → `positive`; mainly harms → `negative`;
+people to do, even when stopped, and the harms done to or by the beings genetic acts made (they stem
+from the making, `2_facts.md` S1 (b)): mainly benefits → `positive`; mainly harms → `negative`;
 substantial both, the smaller side at least a third of the weight → `mixed`; none notable →
 `neutral`; no genetic action (genetics only discussed or believed in) → `not_applicable`.
 

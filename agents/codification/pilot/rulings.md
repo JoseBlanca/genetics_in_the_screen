@@ -717,6 +717,15 @@ problem (show the case); otherwise work within them.
   plot facts and dialogue count from any section; MT-D2 in the kind B or D test; accounts give
   `borne_out`, MT-B1's `manner` is a field; an unsettled present entry is `open`, no inference of
   presence no entry; entries per unit, none for an anthology. Applied to both sheets.
+- **Trial round 2** (2026-12-15; `trials/round2/report.md`): a harm done to or by a being that
+  exists through a genetic act (made, cloned, engineered, changed) is on the genetic thread, even
+  when the making came before the story and the harm is by ordinary means: the being exists
+  because of the act, so its suffering and the harm it does both stem from the making
+  (*Frankenstein*, *Jurassic Park*). The work may still value the being while not valuing its
+  making (*Lilo & Stitch*'s Stitch, *Okja*). Applied to the conflicts document §11, both sheets,
+  facts S1 (b) and `intervention_outcome`. Format: `claimed_good` and a violator's entry in
+  `outcomes` may be `not_stated`. Agreement of about 0.8 accepted; the conflicts loop stops and
+  the judgements loop starts.
 - **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
   1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
      of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal

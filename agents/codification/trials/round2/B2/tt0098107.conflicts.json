@@ -1,0 +1,49 @@
+{
+  "imdb_id": "tt0098107",
+  "entries": [
+    {
+      "code": "MT-C1",
+      "conflict": "cloning the dead couple's embryos for cell banks",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "dignity", "whose": "made_being", "at_stake": "the couple's embryos not used after their death (the father asks for their destruction)",
+         "bearers": ["FA"], "acts": [4]},
+        {"value": "knowledge+welfare", "whose": "science", "at_stake": "understanding how a person develops; cells to rejuvenate and cure",
+         "bearers": ["AN"], "acts": [5, 7]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [4, 5, 6, 7, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable", "user_relation": "scientist",
+                "pole_cites": [{"relations": ["PI genetic_parent_of EM", "MA genetic_parent_of EM", "FA genetic_parent_of PI"], "abstract": ["PE"]}, {"relations": ["EM shares_genome_with CP"], "abstract": ["ID", "PR"]}]}
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the father and the ministry told the embryos were destroyed",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["AN", "TG"],
+      "victims": ["FA", "HE"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 6, 8, 9], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "deceit", "by_omission": "no",
+                "outcome": "mixed", "outcomes": {"AN": "defeated", "TG": "prevails"}, "torn": "no",
+                "cites": {"relations": ["AN works_under TG"], "abstract": ["KE", "KC"]}}
+    }
+  ],
+  "doubts": [
+    "MT-C1 vs MT-A1 vs MV: MT-A1 fails §3 (no one names the cloning wrong in itself; the father's reason for wanting the embryos destroyed is not stated, and 'What's next, human embryos?' / 'Why not?' is only a question); both sides are argued in scenes of their own by characters the dossier does not condemn (acts 4, 5), so K5 gives a tension, and M2 (the embryos are the means) gives MT-C1; whether the work treats the embryos as someone (dignity) is not clear, and the father's claim may rather be his family's say over the embryos (freedom or possession)",
+    "MT-C1 answer open: the cloning works, but Antoine ends 'washed up' saying 'it's still a mystery', while Technogen lists embryo banks 'and no one even blinked'; the work's ranking is not clearly inferable (Favreau's 'not an indictment' is a maker's statement and carries nothing)",
+    "MV-knowledge: deceit for Technogen's funding (act 6, instigated by TG) against the father's refusal; outcome mixed (Antoine left 'washed up' after telling what he did, Technogen goes on); Hélène's inquiry results are not stated",
+    "Technogen listing human embryo banks (act 10) not coded as MV-dignity: a single closing line (§3 MV: a misdeed in one line is not one)",
+    "IVF risks to Marie (unapproved drugs, 'at the risk of patients' lives', act 1) and the advice to reduce her quadruplets (act 2) not coded: the dossier describes them only in summary, with no scene weighing them, and the harm is not a genetic change"
+  ]
+}

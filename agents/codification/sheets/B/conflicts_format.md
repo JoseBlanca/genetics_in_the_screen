@@ -40,7 +40,7 @@ relations written `"A relation B"` with the fact coding's ids and relation name.
 | Family | Keys |
 |---|---|
 | all | `framing_disputed` [`no`] |
-| MV | `claimed_good` [`none`], `vice` [`not_stated`], `by_omission` [`no`], `outcome` (incl. `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
+| MV | `claimed_good` [`none` for plain cruelty; `not_stated` when the work does not say], `vice` [`not_stated`], `by_omission` [`no`], `outcome` (incl. `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`; `not_stated` for a violator whose fate is not given) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
 | NV | `source`, `outcome`, `cites` |
 | MT, WK | `remainder` [`not_applicable`], `pole_cites` `[{"relations": [], "abstract": []}, {…}]` |
 | MT-B1 | + `others`, `manner` [`not_applicable`] |

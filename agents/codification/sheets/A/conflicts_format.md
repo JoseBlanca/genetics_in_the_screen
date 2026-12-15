@@ -48,12 +48,12 @@ One file per work: `<imdb_id>.conflicts.json`. No `null` anywhere: use `none`, `
 |---|---|---|
 | `framing_disputed` | all | `yes` (the work stages the dispute) · `no` |
 | `cited` | all | relations (`"A relation B"`) and abstract participant ids (ideas, practices, knowledge) cited: `{"pole_1": [...], "pole_2": [...]}` (MT, WK, AC) or `{"violation": [...]}` (MV, NV); `[]` when none |
-| `claimed_good` | MV | a good, or `none` |
+| `claimed_good` | MV | a good; `none` (plain cruelty, no good claimed); `not_stated` (the work does not say) |
 | `vice` | MV | from `conflicts_appendix_MV_NV.md`, or `none` |
 | `by_omission` | MV | `yes` (a failure to act) · `no` |
 | `torn` | MV | `yes` · `no` |
 | `outcome` | MV | `defeated` · `prevails` · `redeemed` · `mixed` · `no_ending` |
-| `outcomes` | MV | with `outcome: mixed`, each violator's outcome: `{"P1": "defeated", "P2": "prevails"}` (violator ids; values as `outcome`, except `mixed`); `{}` otherwise |
+| `outcomes` | MV | with `outcome: mixed`, each violator's outcome: `{"P1": "defeated", "P2": "prevails"}` (violator ids; values as `outcome`, except `mixed`, or `not_stated` for a violator whose fate the work does not give); `{}` otherwise |
 | `outcome` | NV | `overcome` · `survived_at_cost` · `lost` · `no_ending` |
 | `source` | NV | `natural` · `unknown` (no agent known) |
 | `remainder` | MT, WK | `yes` · `no` (answer `pole_1`/`pole_2`); `not_applicable` otherwise |

@@ -1,0 +1,42 @@
+{
+  "imdb_id": "tt0098107",
+  "entries": [
+    {
+      "code": "MT-C1", "conflict": "the dead couple's embryos cloned for research", "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "dignity", "whose": "kin", "at_stake": "the embryos destroyed as the family asks, not used",
+         "bearers": ["FA"], "acts": [4]},
+        {"value": "knowledge+welfare", "whose": "science", "at_stake": "understanding development; cures and rejuvenation from one's own cells",
+         "bearers": ["AN"], "acts": [5, 7]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open", "borne_out": "not_applicable", "mode": "opposition",
+      "evidence": {"actions": [3, 4, 5, 6, 7, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"pole_1": ["PE", "PI genetic_parent_of EM", "FA genetic_parent_of PI"], "pole_2": ["ID", "PR"]},
+                "remainder": "not_applicable", "user_relation": "scientist"}
+    },
+    {
+      "code": "MV-knowledge", "conflict": "the family and the ministry told the embryos were destroyed", "unit": "not_applicable",
+      "centrality": "secondary", "poles": [],
+      "violator": ["AN", "TG"], "victims": ["FA", "HE"], "acts": [6],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [6, 8, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["KE", "KC"]}, "claimed_good": "possession", "vice": "deceit",
+                "by_omission": "no", "torn": "no", "outcome": "mixed",
+                "outcomes": {"AN": "defeated", "TG": "prevails"}}
+    }
+  ],
+  "doubts": [
+    "MT-C1 vs MV-dignity: Antoine is the protagonist and argues for cloning's cures in a scene of his own (A5), so his side passes C6; but the embryos are 'someone' only through his own 'their children could've lived to 150', and the father's reason for destruction is never stated",
+    "MT-C1 pole 1: the father's claim could be the kin's belonging or freedom over their dead son's embryos, or received_order (the dead's rest); coded dignity (the being not used), whose kin as the family voices it; no listed whose fits embryos of kin",
+    "MT-C1 vs MT-A1 ('a form of immortality through cloning'): no one names the making wrong in itself, and the work does not present death as to be accepted (P4); no MT-A1",
+    "MT-C1 answer: open; it works, he is left 'washed up' and 'it's still a mystery', Technogen lists embryo banks and 'no one even blinked'; the director's 'not an indictment' is a maker's statement (P1) and was not used",
+    "MV-knowledge outcome: Antoine himself tells that it worked (A9), confession without regret, so defeated; Technogen profits, prevails; claimed_good possession (the second lab, the company's interest)",
+    "IVF 'at the risk of patients' lives', unapproved drugs, little information (A1): from a description of the film with no named scene; MV-welfare not coded",
+    "Marie advised to eliminate two of four foetuses (A2): one line, adviser unnamed (P1); no entry",
+    "Technogen listing human embryo banks (A10) as MV-dignity: a closing line only (P1); cited as evidence"
+  ]
+}

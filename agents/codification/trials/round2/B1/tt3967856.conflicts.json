@@ -1,0 +1,64 @@
+{
+  "imdb_id": "tt3967856",
+  "entries": [
+    {
+      "code": "AC-G1",
+      "conflict": "Okja: meat product or a friend and family member",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "the engineered pig as a product bred for meat", "bearers": ["MC", "JW", "NA"], "acts": [1, 3, 14, 16]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Okja as a friend and member of the family, not meat", "bearers": ["MI"], "acts": [10, 15]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 10, 14, 15, 16, 17], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": [], "abstract": ["PR"]}, {"relations": ["MI close_to OK"], "abstract": ["IO"]}]}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Mirando uses the super pigs as breeding stock and meat",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MC", "LU", "NA", "JW", "LS"], "victims": ["OK", "SP"], "acts": [3, 7, 13, 14],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 7, 11, 12, 13, 14, 16], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "exploitation", "by_omission": "no", "outcome": "mixed",
+                "outcomes": {"MC": "prevails", "LU": "defeated", "NA": "prevails", "JW": "prevails", "LS": "prevails"},
+                "torn": "no",
+                "cites": {"relations": ["JW works_under LU", "LS works_under MC", "SP works_under MC", "LU member_of MC"], "abstract": ["PR", "KT"]}}
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "the ALF sends Okja back to the lab with a recorder",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "dignity", "whose": "made_being", "at_stake": "Okja not sent back as a tool; Mija's wish to take her home", "bearers": ["MI"], "acts": []},
+        {"value": "knowledge+welfare", "whose": "the_many", "at_stake": "footage exposing the mistreatment of all the super pigs", "bearers": ["JY", "AL", "K"], "acts": [5, 6, 11]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [5, 6, 7, 11], "dossier": ["Mija asks to be returned to the mountains, but K purposely mistranslates, telling the group Mija agrees"]},
+      "other": {"framing_disputed": "no", "remainder": "no",
+                "pole_cites": [{"relations": ["MI close_to OK"], "abstract": ["KM"]}, {"relations": ["JY member_of AL", "K member_of AL"], "abstract": ["KT"]}],
+                "user_relation": "anyone_else"}
+    }
+  ],
+  "doubts": [
+    "genetic thread: the harms fall on engineered pigs used for the purpose they were made for, and the forced breeding bears on heredity; read as on the thread, though the genetics is the premise rather than the stake",
+    "AC-G1 vs only MV-dignity: Mija's photo argument (15, idea IO) is the one explicit argue; the 'thing' side is only acted by the corporation, never argued",
+    "MT-C1 answer pole_1: the work punishes K's lie (Jay beats and expels him) but keeps the exposure as the means of victory; open or compromise also arguable, and MV-knowledge by K (redeemed) was the alternative code",
+    "Lucy's environmentalist front (2) not coded MV-knowledge: the dossier does not show what is hidden or that anyone is harmed by it in a scene",
+    "MV-dignity outcomes: Wilcox's and the staff's fates are not stated; coded prevails as impunity"
+  ]
+}
