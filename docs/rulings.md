@@ -818,3 +818,23 @@ problem (show the case); otherwise work within them.
   `authority`, `legitimacy`, `whose` on violations. The trial plan gains a triage rule: an editor
   proposes a rule only for a problem in at least two works or both teams' feedback that would
   change an entry's code or kind.
+
+## Facts trial round 1 (curator, 2026-12-16; `runs/codification/trials/facts/round1/report.md`)
+
+- Eugenics from selection counts only when people are selected; a person or organisation that
+  only benefits does not count (the Mirando breeding of pigs in *Okja* is not eugenics).
+  `derive_tags.py` changed.
+- Consent is coded only for a patient whose body, genome, life or liberty the act takes or
+  changes, including the person tested by a covert DNA test; `not_applicable` for someone only
+  told something, for what is talked about, for a being made by the act, and on refusals, rulings
+  and upbringing (`facts.md` §5.6).
+- Coders write only the slots that differ from their defaults, plus `consent` and `foresight`
+  wherever they apply; `code/validate_coding.py` fills the rest with explicit sentinels and lists
+  what it filled (`facts_format.md`).
+- Editorial, no objection: the action target applies per unit; `halt` takes the technique and
+  trait of the project it ends; organisations take a `narrative_role` (the format's example);
+  every slot takes the sentinels.
+- An `argue` is never genetic: technique `not_applicable`, trait `none`, whatever its topic; the
+  scripts read it so and the validator flags a technique or trait on it. Reveals, concealments
+  and tests of genetic facts, and acts done because of heredity, stay genetic. (Effect on the
+  judgements trial: Mr. Pomfritt, the teacher in *Dobie Gillis*, is no longer a practitioner.)

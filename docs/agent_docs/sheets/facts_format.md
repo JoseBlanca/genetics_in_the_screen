@@ -1,7 +1,8 @@
 # Facts output format
 
 One file per work: `<imdb_id>.facts.json`. No `null` anywhere: `none`, `not_stated`,
-`not_applicable`, or `[]` for an empty list. A slot marked "several" is always a list, even with one
+`not_applicable`, or `[]` for an empty list; every slot takes these sentinels, even where its list
+does not show them. A slot marked "several" is always a list, even with one
 value. Every reference is an id: participant ids (short capitals: `WU`), action `order` numbers.
 What each value means: `facts.md`.
 
@@ -54,9 +55,16 @@ of `{"society": "<id>", "value"}`), `realism`, `register` (list), `social_axis` 
 
 ### Defaults: when the dossier does not show it, write the sentinel; do not infer
 
+You may **leave out any slot whose value is its default** below: `code/validate_coding.py` writes it
+in and lists what it filled, so the stored file is complete and has no `null`. Never leave out
+`consent` or `foresight` where they apply (write `not_stated` if the dossier is silent), nor ids,
+`order`, `act`, `agents`, `patients`, `evidence`, `central_conflict`. Write a slot whenever its value
+is a choice, even if it equals the default.
+
 | Field | Default |
 |---|---|
-| `motive`, `purpose`, `beneficiary`, `foresight`, `consent`, traits that apply | `not_stated` |
+| `motive`, `purpose`, `beneficiary`, traits that apply | `not_stated` |
+| `foresight`, `consent` where they apply | always written (`not_stated` when not said) |
 | scientist traits for non-scientists; portrayal traits for things, groups, beings without a person's mind; `stance`, `expression` where they do not apply | `not_applicable` |
 | `defies` | `["none"]` |
 | `by_heredity`, `by_omission`, `experimental`, `backstory`, `revealed_late` | `no` |
@@ -106,7 +114,7 @@ of `{"society": "<id>", "value"}`), `realism`, `register` (list), `social_axis` 
      "variant_origin": "not_applicable", "knows_origin": "not_applicable", "mind": "not_applicable",
      "life_stage": "not_applicable", "sex": "not_applicable", "gender": "not_applicable",
      "expertise": ["authority", "scientist"], "affiliation": "corporation",
-     "narrative_role": "not_applicable", "attitude_to_own_work": "not_applicable",
+     "narrative_role": "antagonist", "attitude_to_own_work": "not_applicable",
      "life_outside_work": "not_applicable", "method": "not_applicable", "manner": "not_applicable",
      "practical_sense": "not_applicable", "warmth": "not_applicable", "fixation": "not_applicable",
      "mental_state": "not_applicable", "trait_basis": {}, "changes": [], "story_end": [], "evidence": []},

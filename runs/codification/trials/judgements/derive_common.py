@@ -123,6 +123,8 @@ class Facts:
         self.actions = {}
         for a in data.get("actions", []):
             if isinstance(a, dict) and "order" in a:
+                if a.get("act") == "argue":  # never genetic (curator, 2026-12-16)
+                    a = {**a, "technique": ["not_applicable"], "trait": ["none"]}
                 self.actions[a["order"]] = a
         self.relations = set()
         for r in data.get("relations", []):
@@ -158,7 +160,10 @@ class Facts:
     def is_genetic(a):
         """2_facts.md §2.4. The coder's `technique` already encodes the computed status
         (`not_applicable` on every non-genetic action, a value, `none` or `not_stated` on a
-        genetic one), so it is read together with the explicit rules."""
+        genetic one), so it is read together with the explicit rules. An `argue` is never
+        genetic (curator, 2026-12-16)."""
+        if a.get("act") == "argue":
+            return False
         if a.get("act") in GENETIC_ACTS:
             return True
         if a.get("by_heredity") == "yes":

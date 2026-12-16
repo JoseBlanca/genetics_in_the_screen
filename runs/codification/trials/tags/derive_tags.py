@@ -45,8 +45,9 @@ Facts, trait, purpose, social axis, kinship
 - eugenics: [chosen] an action with purpose `shape_heredity` with a person among its patients; or
   a `prevent` with `by_heredity: yes` or technique `selection` on a person (sterilisation, a ban on
   breeding, forgoing children because of heredity: the "eugenics without technology" of 2_facts
-  §2.4); or technique `selection` whose patients or beneficiaries include a person population or
-  organisation ("selection for a population").
+  §2.4); or technique `selection` whose patients include a person population or organisation
+  ("selection for a population"); people must be the ones selected: a beneficiary alone does not
+  count (curator, 2026-12-16: the Mirando breeding of pigs in *Okja* is not eugenics).
 - genetic_discrimination: [chosen] an action `reject`, `confine` or `rule` with `by_heredity: yes`
   and an `affected` person patient (barring or excluding because of what one inherits, including a
   made being's designed nature); or `social_axis` `minority_allegory` (made or mutant beings shown
@@ -117,6 +118,14 @@ def as_list(x):
     return [x]
 
 
+def speech_neutral(a):
+    """An `argue` is never genetic (curator, 2026-12-16): its technique and trait are read as
+    `not_applicable` and `none`, whatever the coder wrote. Its purpose and patients stay."""
+    if a.get("act") == "argue":
+        return {**a, "technique": ["not_applicable"], "trait": ["none"]}
+    return a
+
+
 def derived_tags(tag_list=None):
     tl = tag_list or json.loads(TAG_LIST.read_text())
     return [t for t, how in tl["obtained"].items() if how in DERIVED_KINDS]
@@ -126,7 +135,7 @@ class Facts:
     def __init__(self, data: dict):
         self.data = data
         self.parts = {p["id"]: p for p in data.get("participants", []) if isinstance(p, dict) and "id" in p}
-        self.actions = [a for a in data.get("actions", []) if isinstance(a, dict)]
+        self.actions = [speech_neutral(a) for a in data.get("actions", []) if isinstance(a, dict)]
         self.by_order = {a.get("order"): a for a in self.actions}
         self.relations = [r for r in data.get("relations", []) if isinstance(r, dict)]
         self.context = data.get("context", {}) or {}
@@ -274,7 +283,7 @@ def derive_from_facts(F: Facts, res: Result):
              and any(F.is_person(p) for p in F.patients(a))]
     hits += [F.label(a) + " (selection for a population)" for a in A if F.has(a, "technique", "selection")
              and any(F.is_person(p) and F.parts[p].get("collectivity") in ("population", "organisation")
-                     for p in F.patients(a) + as_list(a.get("beneficiary")) if p in F.parts)]
+                     for p in F.patients(a) if p in F.parts)]
     res.set("eugenics", hits, "no shape_heredity, eugenic prevent or population selection on people")
 
     # genetic_discrimination
