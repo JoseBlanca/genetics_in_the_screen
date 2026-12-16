@@ -850,3 +850,16 @@ problem (show the case); otherwise work within them.
    the double-coded subsample that compares sheets A and B.
 4. Models: facts Opus and Sonnet; conflicts two Opus analysts and an Opus adjudicator; judgements
    Opus and Sonnet; tags Sonnet and Haiku; enrichment Sonnet.
+
+## Dossier enrichment (curator, 2026-12-16; `docs/agent_docs/enrich_dossiers.md`)
+
+1. Enrichment goes in a separate file next to the dossier, `works/dossiers/<id>.enrichment.md`;
+   the dossier is never edited.
+2. Written by Claude agents from the sources (Sonnet; Opus where it does better: series for now).
+3. Agents may fetch whatever pages they need, through `webget.py`. The OPUS OpenSubtitles corpus
+   is downloaded again and kept, so dialogue of any title or episode can be extracted on demand.
+4. Dialogue: only from files checked against the title's plot; short quotes with speaker.
+5. A series gets an enrichment file for the series and one dossier per episode with a genetic
+   story (`works/dossiers/episodes/<episode_id>.md`).
+6. Run on the 100 trial works first and evaluate before the rest of the database; then for every
+   title, and for every new title as it is added.

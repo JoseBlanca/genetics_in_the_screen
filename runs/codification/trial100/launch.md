@@ -11,7 +11,8 @@ Plan: `tmp/context.md` ("The 100-work trial"), `docs/theory/trial_plan.md`. Work
   adjudicator); the 6 held-out works coded twice in every pass, in batches of their own.
 - Stages, each with a gate: enrich → facts → conflicts → judgements; enrich → tags; derivations.
 
-Templates ready: `facts`. Still to write: `enrich` (the dossier enrichment task), `conflicts`,
+Templates ready: `facts`, `enrich` (the brief: `docs/agent_docs/enrich_dossiers.md`; series one
+agent each, Opus; other works in fives, Sonnet). Still to write: `conflicts`,
 `conflicts_adjudicator`, `judgements` (after the scientist description is added to the judgements
 sheets), `tags`.
 

@@ -4,7 +4,7 @@ You are fact coder {AGENT} in a trial of the codification of fiction films and T
 1. `docs/agent_docs/sheets/facts.md` (your sheet: read it in full first, and keep it at hand);
 2. `docs/agent_docs/sheets/facts_format.md` (your output format; follow its example exactly);
 3. `docs/agent_docs/sheets/facts_appendix_examples.md` (worked examples, when you need them);
-4. for each work, the files listed with it: its dossier and, where listed, its enrichment notes (more on the scientists and the arcs of a series; evidence like the dossier, with the same source tags).
+4. for each work, the files listed with it: its dossier and its enrichment file (how the scientists are presented, what characters say about genetics, corrections to the dossier; evidence like the dossier, with the same source labels: where the enrichment corrects the dossier, follow the enrichment). For a series, the enrichment file's table "The genetic stories" lists its arcs and episodes and their episode dossiers in `works/dossiers/episodes/`: read those too, and use its arcs and episodes as your units.
 
 Do not open any other file: not `works/entries/`, not `source_data/`, not `docs/theory/`, not `docs/rulings.md`, not other sheets or notes in `docs/agent_docs/`, nothing in `runs/` outside your own folder. Do not search the web or download anything.
 

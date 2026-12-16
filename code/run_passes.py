@@ -23,7 +23,9 @@ Stages, in order, each with a gate (`approve`) before the stages that read it:
 A stage's prompt template is `<trial>/prompts/<stage>.md` (`conflicts_adjudicator.md` for the
 adjudicator); a stage whose template does not exist yet cannot be rendered.
 
-Folders: `<trial>/<stage>/<agent>/` for each agent's output (`<stage>/<track>/<agent>/` for the
+Folders: enrichment goes next to the dossier, `works/dossiers/<id>.enrichment.md` (and episode
+dossiers in `works/dossiers/episodes/`, docs/agent_docs/enrich_dossiers.md); otherwise
+`<trial>/<stage>/<agent>/` for each agent's output (`<stage>/<track>/<agent>/` for the
 passes with sheets A and B), `<trial>/rendered/<stage>/<agent>.md` for the prompts, and
 `<trial>/state.json` for gates and the chosen sheet.
 """
@@ -40,6 +42,7 @@ sys.path.insert(0, str(ROOT / "code"))
 
 import validate_coding as vc  # noqa: E402
 
+DOSSIERS = ROOT / "works/dossiers"  # enrichment is written next to the dossier
 STAGES = ("enrich", "facts", "conflicts", "judgements", "tags")
 UPSTREAM = {"enrich": [], "facts": ["enrich"], "conflicts": ["facts"], "judgements": ["conflicts"],
             "tags": ["enrich"]}
@@ -49,7 +52,7 @@ SUFFIX = {"enrich": "enrichment.md", "facts": "facts.json", "conflicts": "confli
 DEFAULTS = {
     # batch size (works per agent) and models: coder 1, coder 2 (phase 1); the adjudicator
     "batch": {"enrich": 5, "facts": 5, "conflicts": 5, "judgements": 5, "tags": 10},
-    "models": {"enrich": ["sonnet"], "facts": ["opus", "sonnet"], "conflicts": ["opus", "opus"],
+    "models": {"enrich": ["sonnet"], "enrich_series": "opus", "facts": ["opus", "sonnet"], "conflicts": ["opus", "opus"],
                "conflicts_adjudicator": "opus", "judgements": ["opus", "sonnet"],
                "tags": ["sonnet", "haiku"]},
 }
@@ -75,6 +78,7 @@ def make_plan(trial: Path, batch=None, models=None) -> dict:
     phase_ids = {1: [w["imdb_id"] for w in works if w["double_coded"]],
                  2: [w["imdb_id"] for w in works if not w["double_coded"]]}
     held = [w["imdb_id"] for w in works if w.get("held_out")]
+    series = {w["imdb_id"] for w in works if w.get("type") == "series"}
     batch = {**DEFAULTS["batch"], **(batch or {})}
     models = {**DEFAULTS["models"], **(models or {})}
     agents = []
@@ -87,16 +91,21 @@ def make_plan(trial: Path, batch=None, models=None) -> dict:
                 n_coders = 1
             tracks = ["A", "B"] if (stage in TRACKED and phase == 1) else (["chosen"] if stage in TRACKED else [None])
             chunks = [(c, 1) for c in batches(ids, batch[stage])]
-            if phase == 2:  # the held-out works in batches of their own, coded twice
+            if stage == "enrich":  # a series is rebuilt into episode dossiers: one agent each
+                chunks = [(c, 1) for c in batches([i for i in ids if i not in series], batch[stage])] + \
+                         [([i], 1) for i in ids if i in series]
+            elif phase == 2:  # the held-out works in batches of their own, coded twice
                 chunks = [(c, 1) for c in batches([i for i in ids if i not in held], batch[stage])] + \
                          [(c, 2) for c in batches([i for i in ids if i in held], batch[stage])]
             for b, (chunk, times) in enumerate(chunks, 1):
                 for track in tracks:
                     for c in range(1, max(n_coders, times if stage != "enrich" else 1) + 1):
                         name = f"{stage[:4]}-p{phase}-b{b:02d}" + (f"-{track}" if track else "") + f"-c{c}"
+                        model = models[stage][c - 1]
+                        if stage == "enrich" and chunk[0] in series:
+                            model = models["enrich_series"]
                         agents.append({"name": name, "stage": stage, "phase": phase, "batch": b,
-                                       "track": track, "coder": c, "model": models[stage][c - 1],
-                                       "works": chunk})
+                                       "track": track, "coder": c, "model": model, "works": chunk})
                     if stage == "conflicts":
                         name = f"conf-p{phase}-b{b:02d}" + (f"-{track}" if track else "") + "-adj"
                         agents.append({"name": name, "stage": "conflicts", "phase": phase, "batch": b,
@@ -134,6 +143,8 @@ def out_dir(trial: Path, agent: dict, state: dict) -> Path:
 
 
 def output(trial, agent, state, imdb_id) -> Path:
+    if agent["stage"] == "enrich":  # next to the dossier (curator, 2026-12-16)
+        return DOSSIERS / f"{imdb_id}.enrichment.md"
     suffix = SUFFIX[agent["stage"]]
     if agent["coder"] == "adjudicator":
         suffix = "conflicts.json"
@@ -209,7 +220,7 @@ def blockers(trial, plan, state, agent) -> list[str]:
                 if not p.exists():
                     why.append(f"{i}: no dossier")
             elif check_file(label.split()[0] if label != "enrichment" else "enrich", p):
-                why.append(f"{i}: {label} not ready ({p.relative_to(trial)})")
+                why.append(f"{i}: {label} not ready ({rel(p)})")
     return why
 
 

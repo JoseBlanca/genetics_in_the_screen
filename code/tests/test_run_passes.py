@@ -16,6 +16,8 @@ IDS = ["tt21209692", "tt0901230", "tt0088960", "tt0083959"]
 
 
 def make_trial(tmp_path):
+    rp.DOSSIERS = tmp_path / "dossiers"  # never write into works/dossiers
+    rp.DOSSIERS.mkdir()
     trial = tmp_path / "trial"
     (trial / "prompts").mkdir(parents=True)
     works = [{"imdb_id": i, "title": i, "double_coded": n < 2, "held_out": n == 3} for n, i in enumerate(IDS)]
@@ -39,7 +41,7 @@ def test_plan_shape(tmp_path):
     assert len(by("facts", 1)) == 2 and len(by("facts", 2)) == 3
     held = [a for a in by("facts", 2) if "tt0083959" in a["works"]]
     assert len(held) == 2 and all(a["works"] == ["tt0083959"] for a in held)
-    assert len([a for a in by("enrich", 2)]) == 2
+    assert len(by("enrich", 2)) == 1  # enrichment is done once, whatever the coding
     assert {a["track"] for a in by("conflicts", 1)} == {"A", "B"}
     assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 1)) == 2
     assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 2)) == 2

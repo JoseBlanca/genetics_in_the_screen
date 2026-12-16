@@ -3,7 +3,11 @@
     uv run code/subtitle_corpus.py scan      # one pass over the corpus zip: lines with genetics terms
     uv run code/subtitle_corpus.py score     # prefilter: score titles, set police DNA identification aside
     uv run code/subtitle_corpus.py recall    # how many of our own titles each score threshold keeps
-    uv run code/subtitle_corpus.py extract IDS_FILE [--ours]   # full dialogue, before the zip is deleted
+    uv run code/subtitle_corpus.py extract IDS_FILE [--ours]   # full dialogue of many titles
+    uv run code/subtitle_corpus.py get ID [ID ...]             # one title's or episode's dialogue, on demand
+
+The zip is kept (curator, 2026-12-16): `get` extracts the dialogue of any title or episode in it
+to cache/opus/texts/<id>.txt.gz (episodes under their own IMDb id); the dossier enrichment uses it.
 
 The corpus zip (36 GB, cache/opus/) holds several subtitle files per IMDb ID; `scan` reads the
 largest one of each. Its hits (each line with a genetics term, plus the line before and after) go to
@@ -326,6 +330,29 @@ def cmd_extract(args) -> int:
     return 0
 
 
+def cmd_get(args) -> int:
+    """Dialogue of the given IMDb IDs (titles or episodes) to cache/opus/texts/<id>.txt.gz."""
+    members = json.loads((HITS_DIR / "members.json").read_text())
+    if not ZIP.exists():
+        print(f"the corpus zip is not there ({ZIP.relative_to(ROOT)}): download it first", file=sys.stderr)
+        return 1
+    TEXT_DIR.mkdir(parents=True, exist_ok=True)
+    status = 0
+    with zipfile.ZipFile(ZIP) as zf:
+        for imdb in args.ids:
+            out = TEXT_DIR / f"{imdb}.txt.gz"
+            if imdb not in members:
+                print(f"{imdb}: not in the corpus")
+                status = 1
+                continue
+            if not out.exists():
+                text = "\n".join(lines_of(zf.read(members[imdb]), members[imdb])) + "\n"
+                with gzip.open(out, "wt", encoding="utf-8") as f:
+                    f.write(text)
+            print(f"{imdb}: {out.relative_to(ROOT)} (read with zcat)")
+    return status
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -338,8 +365,11 @@ def main() -> int:
     e = sub.add_parser("extract")
     e.add_argument("ids_file")
     e.add_argument("--ours", action="store_true")
+    g = sub.add_parser("get")
+    g.add_argument("ids", nargs="+")
     args = parser.parse_args()
-    return {"scan": cmd_scan, "score": cmd_score, "recall": cmd_recall, "extract": cmd_extract}[args.cmd](args)
+    return {"scan": cmd_scan, "score": cmd_score, "recall": cmd_recall, "extract": cmd_extract,
+            "get": cmd_get}[args.cmd](args)
 
 
 if __name__ == "__main__":
