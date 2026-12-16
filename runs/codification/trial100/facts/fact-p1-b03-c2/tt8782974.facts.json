@@ -1,0 +1,949 @@
+{
+ "imdb_id": "tt8782974",
+ "title": "Mommy's Little Princess",
+ "coder": "fact-p1-b03-c2",
+ "central_conflict": "A girl told by a DNA test she has royal blood loses her grip on reality and harms others to live as a princess, until she is brought back by her family.",
+ "units": [],
+ "relations": [
+  {
+   "a": "JU",
+   "relation": "rearing_parent_of",
+   "b": "LI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lizzy is adopted by career woman Julianna and her boyfriend Greg"
+  },
+  {
+   "a": "GR",
+   "relation": "genetic_parent_of",
+   "b": "AL",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Greg's teenage daughter Allie"
+  },
+  {
+   "a": "GR",
+   "relation": "partner_of",
+   "b": "JU",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Julianna and her boyfriend Greg"
+  }
+ ],
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "The report on Lizzy's descent comes from Bethany's uncle, not a professional genealogist.",
+   "quote": "A genealogist reports that Lizzy is too far removed from the family to hold any title [dialogue].",
+   "replacement": "Bethany's uncle, who is not a professional genealogist, researched the family records and reports through Bethany that Lizzy is a member of the Wittelsbaum family but too far removed to have a title."
+  },
+  {
+   "field": "genetics_summary",
+   "problem": "'The film attributes Lizzy's behaviour to trauma rather than ancestry' is the dossier's inference, not a stated line.",
+   "quote": "The film attributes Lizzy's behaviour to her early trauma and neglect rather than to her ancestry [dialogue; https://www.yidio.com/movie/mommys-little-princess/190171].",
+   "replacement": "Greg says Lizzy was severely neglected and the synopsis says her fixation arises from neglect; no line states the film's explanation."
+  }
+ ],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "S1 scope, actions 3, 4 and 8",
+   "chosen": "coded as one step from the reveal, via Lizzy's 'princess' belief",
+   "alternative": "code only actions 1, 2, 5, 6, 7",
+   "why": "Lizzy's escalating acts (damage, a plan of poison ivy, vinegar) follow from the test only through her delusion, and the film (per the dossier) may attribute them to trauma. I coded the one act that harms someone and is named (Ms. Mila), as one step from the delusion; this stretches S1(c)."
+  },
+  {
+   "where": "action 4, trait ancestry, technique none",
+   "chosen": "genetic by reason: ancestry (the agent's own lineage as reason)",
+   "alternative": "not coded",
+   "why": "S1(b): another genetic_status named as a reason; by_heredity left no because the act is not done because of what she inherits but because of her belief about it."
+  },
+  {
+   "where": "action 1, agent and consent",
+   "chosen": "agent JU, LI source consent proxy",
+   "alternative": "agent the test company; LI agreed",
+   "why": "The test company is not an agent in the dossier; Lizzy is ten and Julianna decides but invites her ('it would be fun if we did it together')."
+  },
+  {
+   "where": "idea ID",
+   "chosen": "group, asserts, borne_out no, decided_by circumstances, built_to_test yes",
+   "alternative": "built_to_test no; decided_by not_stated",
+   "why": "The story turns on whether ancestry makes a princess; the genealogist's verdict denies a title, but the film's own view of nature versus trauma is not stated."
+  },
+  {
+   "where": "Lizzy genetic_status",
+   "chosen": "lineage",
+   "alternative": "none",
+   "why": "Royal blood is the line treated as distinct; the sheet's examples of lineage are royal blood."
+  },
+  {
+   "where": "action 6 patients outcomes",
+   "chosen": "standing harm not_stated",
+   "alternative": "mind",
+   "why": "The dossier does not say how Lizzy takes the verdict beyond 'I'm not a princess?'."
+  },
+  {
+   "where": "action 8, accept",
+   "chosen": "accept, closes the story (S1(d))",
+   "alternative": "not coded",
+   "why": "Ends the story of the central participant; patient's outcome bonds benefit."
+  },
+  {
+   "where": "not coded",
+   "chosen": "the classmate's allergic reaction, vinegar on the painting, the planned poison ivy, Lizzy's threat",
+   "alternative": "damage actions",
+   "why": "Agent not stated or plan not carried out."
+  }
+ ],
+ "participants": [
+  {
+   "id": "JU",
+   "name": "Julianna",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "LI",
+   "name": "Lizzy",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "lineage"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "no",
+   "mind": "person",
+   "life_stage": "child",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [
+    {
+     "trait": "knows_origin",
+     "value": "yes",
+     "after": 2,
+     "because_of": [
+      1,
+      2
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "gain"
+    }
+   ],
+   "evidence": [
+    "Lizzy does not know who her biological father is; the test shows ancestry of a German noble family (maternal great-great-grandmother a Wittelsbaum)"
+   ]
+  },
+  {
+   "id": "GR",
+   "name": "Greg",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "AL",
+   "name": "Allie",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adolescent",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "MM",
+   "name": "Ms. Mila",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "BT",
+   "name": "Bethany",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "UN",
+   "name": "Bethany's uncle",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "attitude_to_own_work": "not_applicable",
+   "life_outside_work": "not_applicable",
+   "method": "not_applicable",
+   "manner": "not_stated",
+   "practical_sense": "not_stated",
+   "warmth": "not_stated",
+   "fixation": "not_stated",
+   "mental_state": "not_stated",
+   "trait_basis": {},
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "KN",
+   "name": "Lizzy's ancestry and health risks, as the test shows them",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KT",
+   "name": "Lizzy's descent from the Wittelsbaum family and her distance from any title",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "ID",
+   "name": "royal blood makes one a princess",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "idea",
+   "claim": "group",
+   "polarity": "asserts",
+   "borne_out": "no",
+   "decided_by": [
+    "circumstances"
+   ],
+   "built_to_test": "yes"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "stance": "not_applicable",
+   "technique": [
+    "molecular_test"
+   ],
+   "trait": [
+    "ancestry",
+    "disease"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "LI",
+     "role": "source",
+     "consent": "proxy",
+     "outcomes": []
+    },
+    {
+     "id": "JU",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "Julianna buys Lizzy an online genetics test, they discover that Lizzy is related to a German royal family",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "I thought it'd be fun if we did it together [dialogue]"
+    },
+    {
+     "slot": "purpose",
+     "quote": "Find your genealogy, medical history ... Lizzy doesn't even know who her biological father is."
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "unit": "not_applicable",
+   "caused_by": [
+    1
+   ],
+   "backstory": "no",
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "stance": "not_applicable",
+   "technique": [
+    "molecular_test"
+   ],
+   "trait": [
+    "ancestry",
+    "disease"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "LI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "no predispositions to any serious illnesses ... 65% German ... a Wittelsbaum ... \"it means that you have some royal blood.\"",
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "unit": "not_applicable",
+   "caused_by": [
+    2
+   ],
+   "backstory": "no",
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "stance": "for",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "prove"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "Lizzy tells classmates she is a princess",
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "unit": "not_applicable",
+   "caused_by": [
+    3
+   ],
+   "backstory": "no",
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "stance": "not_applicable",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "ancestry"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "MM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "Lizzy struggles with her for the phone and Ms. Mila falls and hits her head, ending in a coma",
+   "evidence_extra": [
+    {
+     "slot": "trait",
+     "quote": "as Lizzy's fascination with being a princess grows she begins to lose her grip on reality"
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "unit": "not_applicable",
+   "caused_by": [
+    2
+   ],
+   "backstory": "no",
+   "agents": [
+    "UN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "stance": "not_applicable",
+   "technique": [
+    "inference"
+   ],
+   "trait": [
+    "ancestry"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "LI",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "BT"
+   ],
+   "beneficiary": [
+    "JU"
+   ],
+   "revealed_late": "no",
+   "evidence": "Bethany's uncle ... researched our family back 26 generations, to check the German family records [dialogue]",
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "unit": "not_applicable",
+   "caused_by": [
+    5
+   ],
+   "backstory": "no",
+   "agents": [
+    "BT"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "stance": "not_applicable",
+   "technique": [
+    "inference"
+   ],
+   "trait": [
+    "ancestry"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "JU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "JU"
+   ],
+   "revealed_late": "no",
+   "evidence": "A genealogist reports that Lizzy is too far removed from the family to hold any title",
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "unit": "not_applicable",
+   "caused_by": [
+    2
+   ],
+   "backstory": "no",
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "stance": "against",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "LI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "partly",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "\"It doesn't matter who you're related to, honey, you, you are special\"",
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "unit": "not_applicable",
+   "caused_by": [
+    4,
+    6
+   ],
+   "backstory": "no",
+   "agents": [
+    "JU",
+    "GR",
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "stance": "not_applicable",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "none"
+   ],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "defies": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "experimental": "no",
+   "patients": [
+    {
+     "id": "LI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "bond",
+    "reform"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "none"
+   ],
+   "beneficiary": [
+    "LI"
+   ],
+   "revealed_late": "no",
+   "evidence": "Lizzy confesses, and the family promises to stand by her",
+   "evidence_extra": []
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "normalised",
+  "access": "universal",
+  "realism": "real",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "class"
+  ]
+ },
+ "coding_basis": "complete"
+}

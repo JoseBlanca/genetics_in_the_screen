@@ -66,19 +66,24 @@ sheets), `tags`.
 
 Plan change 2026-12-16 (before any facts agent): every series gets an agent of its own in every stage, as in enrichment (a series now carries up to 77 episode dossiers). Enrichment batches unchanged.
 
-| fact-p1-b01-c1 | opus | 2026-12-16 | running |
-| fact-p1-b01-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b02-c1 | opus | 2026-12-16 | running |
-| fact-p1-b02-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b03-c1 | opus | 2026-12-16 | running |
-| fact-p1-b03-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b04-c1 | opus | 2026-12-16 | running |
-| fact-p1-b04-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b05-c1 | opus | 2026-12-16 | running |
-| fact-p1-b05-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b06-c1 | opus | 2026-12-16 | running |
-| fact-p1-b06-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b07-c1 | opus | 2026-12-16 | running |
-| fact-p1-b07-c2 | sonnet | 2026-12-16 | running |
-| fact-p1-b08-c1 | opus | 2026-12-16 | running |
-| fact-p1-b08-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b01-c1 | opus | 2026-12-16 | done: 5 works, 69 actions, validator 0 errors, 1 warning kept; proposal: social_axis intelligence |
+| fact-p1-b01-c2 | sonnet | 2026-12-16 | done: 5 works (Miss Beautiful minor), 50 actions, validator ok |
+| fact-p1-b02-c1 | opus | 2026-12-16 | done: 5 works, 64 actions, validator 0 errors, 1 warning kept |
+| fact-p1-b02-c2 | sonnet | 2026-12-16 | done: 5 works (Accidental Spy minor), 44 actions, validator ok |
+| fact-p1-b03-c1 | opus | 2026-12-16 | done: 5 works (Kevin 0 actions, minor; proposes coding_basis no_genetics), validator ok. LEAK: saw the Kevin ruling in the recent-commit list of its starting context (commit 9c90b40d); read no forbidden file |
+| fact-p1-b03-c2 | sonnet | 2026-12-16 | done: 5 works (Kevin 0 actions, thin), validator 0 errors, 1 warning |
+| fact-p1-b04-c1 | opus | 2026-12-16 | done: The Red Virgin, 10 actions, validator ok |
+| fact-p1-b04-c2 | sonnet | 2026-12-16 | done: The Red Virgin, 7 actions, validator ok |
+| fact-p1-b05-c1 | opus | 2026-12-16 | done: Clone High, 3 units (same split as c2), 30 actions, validator ok |
+| fact-p1-b05-c2 | sonnet | 2026-12-16 | done: Clone High, 3 units, 24 actions, validator ok; 5 premise-only episodes left uncoded |
+| fact-p1-b06-c1 | opus | 2026-12-16 | done: Painkiller Jane, 4 units (Neuro-of-the-week folded into the Neuros arc), 42 actions, validator ok |
+| fact-p1-b06-c2 | sonnet | 2026-12-16 | done: Painkiller Jane, 5 units (one grouped Neuro-of-the-week unit), 39 actions, validator ok |
+| fact-p1-b07-c1 | opus | 2026-12-16 | done: The Lottery as one work, 35 actions, validator ok |
+| fact-p1-b07-c2 | sonnet | 2026-12-16 | done: The Lottery as one work (single arc), 20 actions, validator ok |
+| fact-p1-b08-c1 | opus | 2026-12-16 | done: Mouse as one arc, 45 actions (c2: 25), validator ok; proposal: social_axis criminality |
+| fact-p1-b08-c2 | sonnet | 2026-12-16 | done: Mouse as one arc, 25 actions, validator ok; read only the "Genetic elements" of 13 of 20 episode dossiers |
+
+**Blinding through commit messages (2026-12-16).** Every agent starts with the repository's recent
+commit subjects in its context. A commit subject naming a ruling about a trial work (9c90b40d, on
+We Need to Talk About Kevin) reached fact-p1-b03-c1; it was in the starting context of all 16 phase-1 facts coders (launched after it), so the Kevin codings of both b03 coders are not blind on scope. From now on, while trial agents run, commit
+subjects name no work and no ruling ("trial100: rulings update", "trial100: phase-2 facts").
