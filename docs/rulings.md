@@ -838,3 +838,15 @@ problem (show the case); otherwise work within them.
   scripts read it so and the validator flags a technique or trait on it. Reveals, concealments
   and tests of genetic facts, and acts done because of heredity, stay genetic. (Effect on the
   judgements trial: Mr. Pomfritt, the teacher in *Dobie Gillis*, is no longer a practitioner.)
+
+## The 100-work trial: draw and driver (curator, 2026-12-16; `runs/codification/trial100/`)
+
+1. Excluded from the draw: the 21 trial works and every work named in the sheets, the theory
+   documents, the rulings or the dossier tasks.
+2. Eugenics and nature-against-nurture works drawn 3 times as often as genetics-only works; early
+   decades over-sampled (allocation 10 / 16 / 32 / 36 by decade bin); each work's inclusion
+   probability recorded for weighting.
+3. The 6 held-out works are coded in phase 2 with the chosen sheet, twice in every pass; never in
+   the double-coded subsample that compares sheets A and B.
+4. Models: facts Opus and Sonnet; conflicts two Opus analysts and an Opus adjudicator; judgements
+   Opus and Sonnet; tags Sonnet and Haiku; enrichment Sonnet.
