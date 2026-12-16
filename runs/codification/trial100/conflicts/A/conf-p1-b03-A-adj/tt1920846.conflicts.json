@@ -1,0 +1,50 @@
+{
+  "imdb_id": "tt1920846",
+  "entries": [
+    {
+      "code": "MV-welfare", "conflict": "the bioweapon that infects humanity", "unit": "not_applicable",
+      "centrality": "central", "poles": [],
+      "violator": ["CF", "PR"], "victims": ["IN", "SU"], "acts": [1, 2],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["KN"]}, "claimed_good": "esteem", "vice": "recklessness",
+                "by_omission": "no", "torn": "no", "outcome": "mixed",
+                "outcomes": {"CF": "defeated", "PR": "not_stated"}}
+    },
+    {
+      "code": "MV-knowledge", "conflict": "the survivor who hid the cause", "unit": "not_applicable",
+      "centrality": "secondary", "poles": [],
+      "violator": ["HS"], "victims": ["SU"], "acts": [5],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["KN"]}, "claimed_good": "not_stated", "vice": "cover_up",
+                "by_omission": "no", "torn": "no", "outcome": "defeated", "outcomes": {}}
+    }
+  ],
+  "doubts": [
+    "P0: the pathogen is a made bioweapon ('biological weapons experiment'; fact coding: create, origin engineered) but the film never mentions genes or engineering; coded on the thread as a made threat; a stricter reading of 'genetic act' would give no entries.",
+    "MV-welfare claimed_good: esteem from CF's 'This was my baby! The highlight of my career!'; alternatives security (purpose weapon) or knowledge (curiosity, act 9). Vice recklessness ('got out of hand'), though 'I made sure there wouldn't be one [cure]' could read as cruelty.",
+    "MV-welfare outcome: CF confesses without regret and is himself infected and dying (defeated); the programme's fate is not given (not_stated), hence mixed.",
+    "MV-received_order (hubris) considered, not coded: 'I am God' and 'this monstrosity of an experiment' are the violator's own lines (C4) and the Genesis chapter headings are an ambiguous frame; no one else names the making wrong in itself.",
+    "MV-knowledge: HS (mid-film admitter) and CF (late confessor) may be the same man; the enrichment says the sources do not tell. CF's falsified signatures (fraud) are part of the making, not coded apart.",
+    "Action 7 ('your obsessive curiosity got us here'): a one-line accusation with unlabelled speaker and target; no MT-A2 or WK (P1).",
+    "AC-G1 (are the infected still persons?) not argued in the sources; euthanasia is a listed theme without a scene in the dossier.",
+    "CF's choosing the hospital hoping for 'research subjects' (act 9): an MV-dignity aim not carried out on anyone named; not coded."
+  ],
+  "adjudication": [
+    {"code": "MV-welfare", "conflict": "the bioweapon that infects humanity", "issue": "acts",
+     "analyst_1": "acts [1, 2]", "analyst_2": "acts [1, 2, 3, 4]",
+     "decision": "acts [1, 2]; 3 and 4 stay in evidence.actions",
+     "reason": "Acts 3 and 4 are done by the virus (VI) and the infected (IN), not by the violators CF and PR; the violation's own acts in the fact coding are the making (1) and the release (2), the harms they cause are evidence."},
+    {"code": "MV-received_order", "conflict": "the maker who calls himself God", "issue": "presence",
+     "analyst_1": "MV-received_order, secondary, vice hubris", "analyst_2": "no entry (doubt)",
+     "decision": "no entry; recorded as a doubt",
+     "reason": "The only condemnations of the making as such are the confessor's own 'I am God' and 'monstrosity of an experiment' (enrichment), which C4 makes the violator's claim, not the work's judgement; the enrichment withdraws the dossier's 'hubris', and the Genesis headings do not say what they condemn."},
+    {"code": "MV-knowledge", "conflict": "the survivor who hid the cause", "issue": "evidence",
+     "analyst_1": "dossier quote 'Didn't you ever stop to think why the infected don't attack one another?...'", "analyst_2": "dossier []",
+     "decision": "dossier []",
+     "reason": "The fact coding already shows the concealment and its exposure (act 5 conceal, act 8 reveal, with the accusation in act 5's evidence), so E2 allows no quote."}
+  ]
+}

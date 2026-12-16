@@ -1,0 +1,48 @@
+{
+  "imdb_id": "tt11839578",
+  "entries": [
+    {
+      "code": "MV-received_order", "conflict": "editing octopus traits into the human line", "unit": "not_applicable",
+      "centrality": "central", "poles": [],
+      "violator": ["LI", "CN"], "victims": ["OC"], "acts": [2],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [2, 4, 5, 6, 8, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["PE", "KL", "ID"]}, "claimed_good": "welfare", "vice": "hubris",
+                "by_omission": "no", "torn": "no", "outcome": "defeated", "outcomes": {}}
+    },
+    {
+      "code": "MV-welfare", "conflict": "the octopus kills the crew and turns the engineering against humankind", "unit": "not_applicable",
+      "centrality": "central", "poles": [],
+      "violator": ["OC"], "victims": ["KA", "CR"], "acts": [1, 7, 8],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 7, 8, 9, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["KS", "ID"]}, "claimed_good": "welfare", "vice": "cruelty",
+                "by_omission": "no", "torn": "no", "outcome": "prevails", "outcomes": {}}
+    }
+  ],
+  "doubts": [
+    "MV-received_order: Ling's plan is never carried out beyond taking the octopus to isolate its genes (act 2, plans and starts to act); the condemnation rests on Rudd's 'I was wrong. We put it back in the sea' (act 6) and on the twist and narration that turn the meddling against humankind (act 11). The would-be 'new species of human' is not a participant.",
+    "MV-dignity (the octopus, person-minded, taken as genetic material; 'We're both trying to take from this animal what we don't have') is the alternative good for Ling's act; not coded, since the work does not treat the octopus as a victim used as a thing (it is the killer and the victor).",
+    "MV-welfare by the octopus: claimed_good welfare of its own kind (beneficiary OK); the closing narration ('the true inheritors of the Earth') frames its victory as fate, close to granting it (then MT-B1); kept as a violation since no one the work does not condemn argues for it in a scene. Vice cruelty is approximate: killing obstacles has no listed vice.",
+    "Act 1 (Kasper's death) precedes any genetic act; included because the twist makes it part of the octopus's plan (the enrichment doubts it entered on purpose).",
+    "Ling's own fate is not stated; 'defeated' read from her project being sabotaged (act 8).",
+    "Rudd and Carp's secret deal to extract pain-medicine chemicals is not genetic and not in the fact coding; not coded.",
+    "Victims of the octopus's sabotage are humankind at large, with no participant id; CR and KA stand for them."
+  ],
+  "adjudication": [
+    {"code": "MV-received_order", "conflict": "editing octopus traits into the human line", "issue": "code",
+     "analyst_1": "MV-received_order, vice hubris, cited PE KL ID", "analyst_2": "MV-dignity, vice exploitation, cited PE",
+     "decision": "MV-received_order, vice hubris",
+     "reason": "By the test 'one act, several goods' the work dwells on the making of 'a new species of human', which Rudd renounces (act 6, against PE) and the narration turns against humankind (act 11, the work arguing 'meddling with heredity cannot be controlled', claim natural_order), while it never treats the octopus, the killer and victor, as a being wronged by use."},
+    {"code": "MV-received_order", "conflict": "editing octopus traits into the human line", "issue": "acts",
+     "analyst_1": "acts [2, 5]", "analyst_2": "acts [2]",
+     "decision": "acts [2]; act 5 in evidence.actions",
+     "reason": "Act 5 is Ling's argument for the practice (her claim), not a deed of the violation; act 2 (use of the octopus for its genetic material) is the start of the making."},
+    {"code": "MV-welfare", "conflict": "the octopus kills the crew and turns the engineering against humankind", "issue": "evidence",
+     "analyst_1": "cited [KS]", "analyst_2": "cited [KS, ID]",
+     "decision": "cited [KS, ID]",
+     "reason": "Idea ID ('the engineering will serve the octopuses' rise', act 11) is the very sabotage of act 8 stated as the work's claim, so it is cited by this violation."}
+  ]
+}

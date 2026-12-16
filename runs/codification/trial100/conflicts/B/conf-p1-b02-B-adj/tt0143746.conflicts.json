@@ -1,0 +1,239 @@
+{
+ "imdb_id": "tt0143746",
+ "entries": [
+  {
+   "code": "MT-A1",
+   "conflict": "re-engineering Molly's brain against accepting her as she is",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "Molly as she was born, accepted with her autism",
+     "bearers": [
+      "BU"
+     ],
+     "acts": [
+      9
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "Molly's dormant brain restored: speech, understanding, social life",
+     "bearers": [
+      "SB",
+      "HO"
+     ],
+     "acts": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [
+       "BU genetic_sibling_of MO"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "SB member_of HO"
+      ],
+      "abstract": [
+       "TH"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "a second graft: Molly 'like lab rats' against 'breaking new ground'",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "dignity",
+     "whose": "kin",
+     "at_stake": "his sister not drilled into as an experiment ('My sister nearly died')",
+     "bearers": [
+      "BU"
+     ],
+     "acts": [
+      4
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "science",
+     "at_stake": "what the doctors learn from the procedure",
+     "bearers": [
+      "SB"
+     ],
+     "acts": [
+      3
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [
+       "BU genetic_sibling_of MO"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "SB member_of HO"
+      ],
+      "abstract": [
+       "TH"
+      ]
+     }
+    ],
+    "user_relation": "scientist"
+   }
+  },
+  {
+   "code": "AC-G1",
+   "conflict": "is Molly a person only once the graft works? 'You made her into a person' / 'She was always a person'",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "thing",
+     "whose": "not_applicable",
+     "at_stake": "Molly before the graft not yet a person, made one by the cells",
+     "bearers": [
+      "BU"
+     ],
+     "acts": [
+      7
+     ]
+    },
+    {
+     "value": "person",
+     "whose": "not_applicable",
+     "at_stake": "Molly a person all along, with or without the cells",
+     "bearers": [
+      "SB",
+      "BU"
+     ],
+     "acts": [
+      8,
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "pole_2",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "TH"
+      ]
+     },
+     {
+      "relations": [
+       "BU genetic_sibling_of MO"
+      ],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MT-A1 answer pole_1 read from the ending (Buck accepts her autism, makes her a room); remainder yes (her months of flourishing lost); alternative open.",
+  "MT-C1 vs prudential risk (§6.3 B3 waiting row): only Molly is at risk, but Buck's charge is use ('like lab rats') and Susan argues the knowledge gained ('We learned so much').",
+  "AC-G1 rests on one argued exchange (acts 7, 8) settled by the ending (act 9); alternative: Buck's line is an accusation rather than a claim about personhood.",
+  "Regression (immune rejection) not NV: it follows from the doctors' act and is the loss on MT-A1's pole 2; the work does not condemn the doctors."
+ ],
+ "adjudication": [
+  {
+   "code": "AC-G1",
+   "conflict": "is Molly a person only once the graft works?",
+   "issue": "centrality",
+   "analyst_1": "central",
+   "analyst_2": "secondary",
+   "decision": "central",
+   "reason": "Both analysts cite Buck's acceptance at the end (act 9) as the 'person' pole, so the resolution settles the question (§7 centrality: the resolution settles it → central)."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "re-engineering Molly's brain against accepting her as she is",
+   "issue": "poles",
+   "analyst_1": "pole 2 whose one_person",
+   "analyst_2": "pole 2 whose kin",
+   "decision": "one_person",
+   "reason": "§7 whose is seen from the agent who acts, and pole 2's bearers are the doctors (SB, HO), to whom Molly is an unrelated patient."
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "a second graft: 'like lab rats' against 'breaking new ground'",
+   "issue": "poles",
+   "analyst_1": "pole 2 value knowledge",
+   "analyst_2": "pole 2 value knowledge+welfare",
+   "decision": "knowledge",
+   "reason": "Susan's argument is 'We learned so much from that last procedure' (act 3); Molly's welfare is the patient's good, not the user's, and MT-C1 pole 2 is the user's good (§5)."
+  }
+ ]
+}

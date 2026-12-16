@@ -124,18 +124,18 @@ subjects name no work and no ruling ("trial100: rulings update", "trial100: phas
 | conf-p1-b04-A-adj | opus | 2026-12-16 | done: 3 entries, 4 disagreements settled |
 | conf-p1-b05-A-adj | opus | 2026-12-16 | done: 2 entries, 3 field disagreements settled |
 | conf-p1-b05-B-adj | opus | 2026-12-16 | done: 2 entries, 2 field disagreements settled |
-| conf-p1-b03-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b03-A-adj | opus | 2026-12-16 | done: 5 works, 13 disagreements settled; Kevin 0 entries by both |
 | conf-p1-b07-A-adj | opus | 2026-12-16 | done: 3 entries, 5 disagreements settled |
 | conf-p1-b07-B-adj | opus | 2026-12-16 | done: 4 entries, 2 disagreements settled |
-| conf-p1-b02-A-adj | opus | 2026-12-16 | running |
-| conf-p1-b08-A-adj | opus | 2026-12-16 | running |
-| conf-p1-b01-A-adj | opus | 2026-12-16 | running |
-| conf-p1-b06-A-adj | opus | 2026-12-16 | running |
-| conf-p1-b08-B-adj | opus | 2026-12-16 | running |
-| conf-p1-b02-B-adj | opus | 2026-12-16 | running |
-| conf-p1-b06-B-adj | opus | 2026-12-16 | running |
-| conf-p1-b01-B-adj | opus | 2026-12-16 | running |
-| conf-p1-b03-B-adj | opus | 2026-12-16 | running |
+| conf-p1-b02-A-adj | opus | 2026-12-16 | done: 5 works, 18 disagreements settled (7 entries dropped) |
+| conf-p1-b08-A-adj | opus | 2026-12-16 | done: 10 entries, 20 disagreements settled |
+| conf-p1-b01-A-adj | opus | 2026-12-16 | done: 5 works, 19 disagreements settled |
+| conf-p1-b06-A-adj | opus | 2026-12-16 | done: 13 entries, 19 disagreements settled |
+| conf-p1-b08-B-adj | opus | 2026-12-16 | done: 8 entries, 10 disagreements settled |
+| conf-p1-b02-B-adj | opus | 2026-12-16 | done: 5 works, 22 disagreements settled |
+| conf-p1-b06-B-adj | opus | 2026-12-16 | done: 13 entries, 21 disagreements settled |
+| conf-p1-b01-B-adj | opus | 2026-12-16 | done: 5 works, 27 disagreements settled, none on codes or centrality |
+| conf-p1-b03-B-adj | opus | 2026-12-16 | done: 5 works, 22 disagreements settled; Kevin 0 entries |
 
 | tags-p1-b01-A-c1 | sonnet | 2026-12-16 | running |
 | tags-p1-b01-A-c2 | haiku | 2026-12-16 | running |

@@ -1,0 +1,51 @@
+{
+  "imdb_id": "tt8782974",
+  "entries": [
+    {
+      "code": "MV-welfare", "conflict": "Lizzy harms others to live as a princess", "unit": "not_applicable",
+      "centrality": "central", "poles": [],
+      "violator": ["LZ"], "victims": ["CM", "GR", "RI", "ML"], "acts": [5, 6, 8, 10],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 5, 6, 8, 10, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["ID"]}, "claimed_good": "esteem", "vice": "greed",
+                "by_omission": "no", "torn": "no", "outcome": "redeemed", "outcomes": {}}
+    },
+    {
+      "code": "MT-A2", "conflict": "the test that set off the delusion", "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "kin", "at_stake": "Lizzy's peace of mind",
+         "bearers": ["JU"], "acts": [7]},
+        {"value": "knowledge", "whose": "one_person", "at_stake": "Lizzy's origin and medical history",
+         "bearers": ["JU"], "acts": [1, 2]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open", "borne_out": "not_applicable", "mode": "dilemma",
+      "evidence": {"actions": [1, 2, 7], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"pole_1": [], "pole_2": ["KA", "PT"]}, "remainder": "not_applicable"}
+    }
+  ],
+  "doubts": [
+    "P0 for MV-welfare: Lizzy's acts are on the thread only because the DNA test's 'royal blood' drives them (facts: by_heredity yes); a reading of them as ordinary misbehaviour of a neglected child would take them off. Acts 5 and 6 have contested agents in the fact coding.",
+    "MV-welfare vs NV (Will or force?): Lizzy 'loses her grip on reality' and ends in treatment, but she plans and threatens (acts 8, 10) and the police seek her; coded MV, outcome redeemed (she confesses, act 13).",
+    "MT-A2 near threshold: the veil's side rests on Julianna's hedged 'maybe it was a mistake to do the genetic tests' (act 7) and on the harm that follows; the ending ('You were special long before we took those tests') does not rank the goods, hence open.",
+    "AC-H1 considered, not coded: 'royal blood makes her a princess' (idea ID) is tested by the genealogy, but it is a claim about a title, not about what made Lizzy who she is; that neglect (nurture) caused her behaviour is the dossier's inference, withdrawn by the enrichment, and Julianna's 'special because you're you' fits no force cleanly.",
+    "MT-E3 (the family stands by her instead of handing her to the police, act 13) not coded: the punishment side is not argued in a scene in the dossier."
+  ],
+  "adjudication": [
+    {"code": "MV-welfare", "conflict": "Lizzy harms others to live as a princess", "issue": "evidence",
+     "analyst_1": "vice greed", "analyst_2": "vice cruelty",
+     "decision": "vice greed",
+     "reason": "The fact coding gives Lizzy's harms an acquisitive purpose (acts 5 and 8: acquire, a camp place and the Cinderella role; act 10: evade), i.e. gains taken at others' cost, not harm sought for itself."},
+    {"code": "MT-A2", "conflict": "the test that set off the delusion", "issue": "poles",
+     "analyst_1": "pole 1 bearers [JU, AL]", "analyst_2": "pole 1 bearers [JU]",
+     "decision": "pole 1 bearers [JU]",
+     "reason": "Only Julianna argues that the test was a mistake (act 7, agent JU); Allie's 'The problem is Mommy's little princess' complains of favour to Lizzy, not of the knowledge."},
+    {"code": "AC-H1", "conflict": "does royal blood make her a princess", "issue": "presence",
+     "analyst_1": "no entry (doubt)", "analyst_2": "AC-H1, secondary, poles nature/will, borne_out nurture",
+     "decision": "no entry; recorded as a doubt",
+     "reason": "The genealogy tests whether descent gives a title ('too far removed to have a title', act 11), not what made Lizzy who she is (Q2), and analyst 2's borne_out nurture rests on Greg's 'severely neglected' line, which is not in the fact coding, and on the dossier's 'the film attributes', which the enrichment withdraws."}
+  ]
+}

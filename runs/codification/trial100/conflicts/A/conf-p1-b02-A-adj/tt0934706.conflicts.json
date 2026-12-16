@@ -1,0 +1,130 @@
+{
+  "imdb_id": "tt0934706",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Doomsday, an engineered super-soldier, loosed on Metropolis",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DC"],
+      "victims": ["WK", "SU"],
+      "acts": [1, 3, 6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 5, 6], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"violation": ["KD"]},
+        "claimed_good": "security",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "torn": "no",
+        "outcome": "defeated",
+        "outcomes": {}
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Luthor's clone and clone army, bred and controlled to do his bidding",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["LX"],
+      "victims": ["CL", "AC", "SU"],
+      "acts": [7, 9, 11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [7, 8, 9, 11, 13, 14, 15, 16, 17], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"violation": ["KA", "KS"]},
+        "claimed_good": "possession",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "torn": "no",
+        "outcome": "defeated",
+        "outcomes": {}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the clone's violence: Toyman killed, Superman fought",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["CL"],
+      "victims": ["TY", "SU"],
+      "acts": [12, 18],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [12, 18, 19], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"violation": []},
+        "claimed_good": "security",
+        "vice": "cruelty",
+        "by_omission": "no",
+        "torn": "no",
+        "outcome": "defeated",
+        "outcomes": {}
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "is the clone Superman",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "body", "whose": "not_applicable", "at_stake": "Superman from his DNA, powers and body",
+         "bearers": ["LX"], "acts": [7, 8]},
+        {"value": "mind", "whose": "not_applicable", "at_stake": "Superman only with his mind and history, which the clone lacks",
+         "bearers": ["RB", "LO"], "acts": [14, 15]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [7, 8, 14, 15, 19], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"pole_1": ["CL shares_genome_with SU"], "pole_2": ["KS"]},
+        "situation": "copy"
+      }
+    }
+  ],
+  "doubts": [
+    "Doomsday: MV-welfare by its unseen makers, not NV ('its creators' are known); LexCorp's illegal dig that freed it (2, release unforeseen) kept as evidence, not as a violation; Luthor's killing of Mercy Graves to hide LexCorp's involvement is not in the fact coding. Outcome defeated: the threat is stopped; the makers' fate is not given.",
+    "MV-dignity rather than MT-C1: Luthor's aim (an army 'policing the skies', 'the law of Luthor') is voiced only by him (C6). claimed_good possession ('I brought you into this world'); security, from 'policing', also arguable. The freedom harm to Metropolis is a plan stopped before it acts.",
+    "Clone's violence: outcome defeated (killed by Superman, 19); his dying 'Protect the people. It's why I'm here.' could be read as redeemed, but no regret for Toyman is shown. claimed_good security from the purpose punish (Toyman had killed a child).",
+    "AC-G1 (is the clone a person?) considered, not coded: no one argues it; the dying line suggests a person.",
+    "The clone's destruction of the unawakened clones (16) not coded: purpose not stated and they are not treated as someone."
+  ],
+  "adjudication": [
+    {"code": "MV-welfare", "conflict": "Doomsday loosed", "issue": "participants",
+     "analyst_1": "violator DC; acts 1, 3, 6; cited KD", "analyst_2": "violators DC, LC; acts 1, 2; cited []",
+     "decision": "violator DC; acts 1, 3, 6; cited KD",
+     "reason": "Test 6.2 names the makers as the violators of a made threat, and LexCorp is not its maker: its dig freed Doomsday without foresight (fact 2) and the dossier does not weigh the dig as a wrong; the threat's harms (3, 6) are what show the violation."},
+    {"code": "MV-welfare", "conflict": "Doomsday loosed", "issue": "outcome",
+     "analyst_1": "defeated", "analyst_2": "mixed {DC: not_stated, LC: prevails}",
+     "decision": "defeated",
+     "reason": "With LexCorp not a violator, the one violation left is stopped when Superman defeats Doomsday (fact 5), so the mixed outcome falls with LexCorp."},
+    {"code": "MV-dignity", "conflict": "Luthor's clone and clone army", "issue": "outcome",
+     "analyst_1": "claimed_good security; cited KA, KS; evidence with 15", "analyst_2": "claimed_good possession; cited []; evidence without 15",
+     "decision": "claimed_good possession; cited KA, KS; evidence with 15",
+     "reason": "The sheet's 'using a being' row gives MV-dignity's claimed good as possession or knowledge, and Luthor claims the clone as his making ('I brought you into this world. I can take you out of it', enrichment); his policing is the use he puts his property to."},
+    {"code": "MV-welfare", "conflict": "the clone's violence", "issue": "outcome",
+     "analyst_1": "claimed_good security; outcome defeated", "analyst_2": "claimed_good not_stated; outcome redeemed",
+     "decision": "claimed_good security; outcome defeated",
+     "reason": "Fact 12 gives the killing of Toyman the purpose punish, after Toyman killed a child (enrichment), a claim to security; and the clone is killed by Superman in the fight (fact 19) with no regret shown for his violence, only the dying 'Protect the people'."},
+    {"code": "AC-G2", "conflict": "is the clone Superman", "issue": "poles",
+     "analyst_1": "pole 1 acts [8]; cited pole_1 'CL continues SU', pole_2 KS; evidence without 19; no quote", "analyst_2": "pole 1 acts [7, 8]; cited pole_1 'CL shares_genome_with SU', pole_2 []; evidence with 19; Luthor's 'not your mind' quote",
+     "decision": "pole 1 acts [7, 8]; cited pole_1 'CL shares_genome_with SU', pole_2 KS; evidence with 19; no quote",
+     "reason": "The body pole rests on Luthor sculpting the clone 'with a strand of DNA' (fact 7), whose relation is the shared genome, and KS (the risen Superman is a clone) is the knowledge the mind side reveals; the quote is already in fact 7's evidence, so E2 allows none."}
+  ]
+}

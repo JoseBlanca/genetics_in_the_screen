@@ -1,0 +1,206 @@
+{
+ "imdb_id": "tt0104981",
+ "entries": [
+  {
+   "code": "MV-belonging",
+   "conflict": "Genetic Prosecutions take Stark and Sandy's son (and other children judged mutant)",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "JE",
+    "AU"
+   ],
+   "victims": [
+    "SO",
+    "ST",
+    "SA",
+    "MC"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     8,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "ST genetic_parent_of SO",
+      "SA genetic_parent_of SO",
+      "JE member_of AU"
+     ],
+     "abstract": [
+      "EUG",
+      "KS"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the son dies after being taken: 'He killed our son'",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "JE",
+    "AU"
+   ],
+   "victims": [
+    "SO"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     7,
+     10,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "ST genetic_parent_of SO",
+      "SA genetic_parent_of SO",
+      "JE member_of AU",
+      "ST rival_of JE"
+     ],
+     "abstract": [
+      "EUG",
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "Sandy sterilised under the mutant law",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "AU"
+   ],
+   "victims": [
+    "SA"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "coercion",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "ST partner_of SA"
+     ],
+     "abstract": [
+      "EUG"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "Removal of the son coded MV-belonging (the scenes dwell on the lost bond: 'He was my son'); the sterilisation kept apart as MV-freedom (sheet §6.1 lists forced sterilisation under freedom); alternative one MV-freedom for the whole policy.",
+  "Quarantine of mutants (act 2) only in announcements with no named victim shown: cited as context, no victims from MU.",
+  "Final standoff (Reno calms Stark, they leave): not MT-E3; one dossier sentence, mercy neither argued nor shown as a choice, Reno not a participant.",
+  "claimed_good not_stated: the law's defenders say only 'It had to be done' / 'It's the law' / 'He was mutant'.",
+  "Xander's laser experiments (act 1): no entry; the mutation harm is shown in no named character and the work does not weigh it as his wrong."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-belonging",
+   "conflict": "the Authority takes Stark and Sandy's son",
+   "issue": "code",
+   "analyst_1": "MV-belonging (acts 4; victims SO, ST, SA, MC)",
+   "analyst_2": "folded into one MV-freedom with the quarantine and sterilisation (acts 2, 4, 6; victims incl. MU)",
+   "decision": "MV-belonging, acts [4], victims SO, ST, SA, MC",
+   "reason": "Two goods in one act go to the one the work dwells on (§6.1), and the dialogue dwells on the lost son ('He was my son' / 'I found his grave'), not on his confinement."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "Sandy sterilised under the mutant law",
+   "issue": "presence",
+   "analyst_1": "separate MV-freedom, secondary, act 6",
+   "analyst_2": "sterilisation merged into the removal entry, central",
+   "decision": "separate MV-freedom, act 6, victim SA, secondary",
+   "reason": "§6.1 names forced sterilisation as freedom while the removal is a different good (K7: one code per good), and Sandy's 'You let them fix me like some dumb animal' weighs it in a scene of its own; it does not drive the climax, so secondary."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "quarantine of mutants (act 2) as part of the violation",
+   "issue": "participants",
+   "analyst_1": "not an act of the violation; no MU victim",
+   "analyst_2": "act 2 and MU among the victims",
+   "decision": "left out",
+   "reason": "The quarantine exists only as a public announcement and no named mutant is shown harmed by it (§3 'all': a harm must be shown in a named, shown character)."
+  },
+  {
+   "code": "MT-E3",
+   "conflict": "Stark's revenge on Jenkins, called off",
+   "issue": "presence",
+   "analyst_1": "no entry (doubt)",
+   "analyst_2": "MT-E3, central, answer pole_2, mode implicit",
+   "decision": "no entry",
+   "reason": "The dossier gives one sentence ('a standoff ... ends when Reno calms Stark and they leave together'); mercy is neither argued nor shown as a choice and pole 2 has no bearer, so M1 fails (revenge alone: no MT-E3)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the son dies after being taken",
+   "issue": "evidence",
+   "analyst_1": "evidence 5, 7, 10, 12; cites both parent relations and EUG, KD",
+   "analyst_2": "evidence 4, 5, 7, 10, 12; cites one parent relation and KD",
+   "decision": "evidence 4, 5, 7, 10, 12 with analyst 1's cites",
+   "reason": "Act 4 (the removal) is the step that leads to the death (fact coding caused_by), and analyst 1's cites include all relations the entry rests on."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "imdb_id": "tt7086706",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Durant's genetically enhanced sharks and their pups kill the facility's people",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DU", "DK"],
+      "victims": ["CR", "JO", "LK", "MS"],
+      "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 6, 7, 8, 9, 11, 12, 13, 14, 15], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["DK works_under DU", "BE genetic_parent_of PU"], "abstract": ["KE", "PE"]}
+      }
+    },
+    {
+      "code": "MV-received_order",
+      "conflict": "Durant's 'God complex': speeding up evolution in the sharks and himself",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["DU"],
+      "victims": [],
+      "acts": [1, 3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 13], "dossier": ["\"I think you've got a God complex\" ... \"When I'm successful, we can all be gods. Or monsters.\""]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "hubris",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": [], "abstract": ["PE"]}
+      }
+    }
+  ],
+  "doubts": [
+    "MT-A1 rejected at K5: Durant's aim (mankind's supremacy over AI, act 4) is voiced only by the antagonist and answered by Trent's 'man is the real threat'; Daniel's wealth motive is rebuked by Leslie; so violations with claimed_good",
+    "claimed_good security (Durant's fear that AI will make man obsolete); welfare (enhanced intelligence) and Daniel's wealth are alternatives",
+    "Daniel Kim co-violator (designed the delivery molecules) on the fact coding's reading of an unlabelled speaker; he and Durant are killed by the sharks, which is their outcome (defeated), so neither is listed as a victim",
+    "MV-received_order kept as a second entry (§6.1 'two goods in one act'): the 'God complex' exchange is a scene of its own; the accuser is unlabelled and only Trent's 'man is the real threat' backs it, so it is near the §3 bar; victims [] because the good harmed is the order of kinds, held by no participant",
+    "outcome defeated for both violators (both killed), though the threat itself persists (Bella and the pups free, act 15)",
+    "MV-dignity of the sharks not coded: Leslie's 'That's absolutely inhumane' (act 5) is one objection, rebutted, and the work treats the sharks as killers to be destroyed (acts 12, 14), not as someones",
+    "MT-B3 for the self-destruct (act 14) not coded: no one argues for the sharks' lives at the end",
+    "Daniel's secret seven-month collaboration using Leslie's work (enrichment) has no fact; a possible MV-belonging or MV-possession, not coded: Leslie's one reply does not weigh it as a wrong",
+    "Durant's self-experimentation (act 3) harms only himself: no welfare entry; it is cited in MV-received_order because 'we can all be gods' is about human enhancement",
+    "WK (Misty's observation against weekly tests for the pregnancy) not coded: one scene; the work does not weigh the ways themselves"
+  ],
+  "adjudication": [
+    {"code": "MV-welfare", "conflict": "Durant's genetically enhanced sharks and their pups kill the facility's people", "issue": "participants",
+     "analyst_1": "victims CR, JO, LK, MS", "analyst_2": "victims CR, JO, LK, DK, MS",
+     "decision": "victims CR, JO, LK, MS",
+     "reason": "DK is a co-violator of act 1 and his death by the pups (act 11, story_end death) is his outcome 'defeated', exactly as Durant's death (act 13) is, so listing him as a victim would count his fate twice."},
+    {"code": "MV-welfare", "conflict": "Durant's genetically enhanced sharks and their pups kill the facility's people", "issue": "cited",
+     "analyst_1": "relations DK works_under DU, BE genetic_parent_of PU; evidence includes act 12", "analyst_2": "relation DK works_under DU; evidence without act 12",
+     "decision": "both relations; act 12 in evidence",
+     "reason": "most killings are by the pups (act 11), which are on the thread only through descent from the engineered Bella (BE genetic_parent_of PU, act 8), and Misty's insistence that the sharks must not reach the ocean (act 12) is the counter-act the dossier stages."},
+    {"code": "MV-received_order", "conflict": "Durant's 'God complex': speeding up evolution in the sharks and himself", "issue": "participants",
+     "analyst_1": "victims []", "analyst_2": "victims SH, BE",
+     "decision": "victims []",
+     "reason": "the good harmed is the order of kinds, and the fact coding gives the sharks only a body benefit from act 1, so no participant suffers this harm; analyst 2's own doubt calls SH and BE 'no better slot'."},
+    {"code": "MV-received_order", "conflict": "Durant's 'God complex': speeding up evolution in the sharks and himself", "issue": "acts",
+     "analyst_1": "acts [1, 3]", "analyst_2": "acts [1]",
+     "decision": "acts [1, 3]",
+     "reason": "Durant's answer to the 'God complex' charge, 'we can all be gods', is about enhancing humans, which he starts on himself (act 3: 'He just started taking the new drugs himself', enrichment)."},
+    {"code": "MV-received_order", "conflict": "Durant's 'God complex': speeding up evolution in the sharks and himself", "issue": "evidence",
+     "analyst_1": "evidence [1, 3, 4, 13], dossier quote of the 'God complex' exchange", "analyst_2": "evidence [1, 3, 4, 5, 8], no quote",
+     "decision": "evidence [1, 3, 4, 13], the quote kept",
+     "reason": "the 'God complex' exchange that carries this entry has no fact (enrichment only), so §8 allows the quote; act 13 is the violator's end, while acts 5 (dignity objection) and 8 (the birth) do not bear on the order."},
+    {"code": "MV-dignity", "conflict": "the sharks as experimental subjects", "issue": "presence",
+     "analyst_1": "MV-dignity, secondary, DU against SH and BE", "analyst_2": "no entry",
+     "decision": "dropped",
+     "reason": "it rests on Leslie's single 'That's absolutely inhumane' (act 5), rebutted by Durant and weighed in no other scene, and the work treats the sharks as killers to be destroyed (acts 12, 14), so §4's 'any being the work treats as someone' and §3 MV's weighing are not met."}
+  ]
+}
