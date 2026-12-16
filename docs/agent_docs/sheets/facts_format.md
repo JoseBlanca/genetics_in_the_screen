@@ -68,11 +68,12 @@ reports and run it again until it reports none.
 |---|---|
 | `motive`, `purpose`, `beneficiary`, traits that apply | `not_stated` |
 | `foresight`, `consent` where they apply | always written (`not_stated` when not said) |
+| `story_end` of a concrete participant | always written (`[]` when the ending is not significant or not stated) |
 | scientist traits for non-scientists; portrayal traits for things, groups, beings without a person's mind; `stance`, `expression` where they do not apply | `not_applicable` |
 | `defies` | `["none"]` |
 | `by_heredity`, `by_omission`, `experimental`, `backstory`, `revealed_late` | `no` |
 | `instigator` | `["none"]` |
-| `caused_by`, `changes`, `story_end`, `evidence_extra`, `units` (work not in units) | `[]` |
+| `caused_by`, `changes`, `evidence_extra`, `units` (work not in units) | `[]` |
 | `unit` (work not in units) | `not_applicable` |
 
 ## Example (abridged *Jurassic Park*; see `facts_appendix_examples.md` for the full coding)

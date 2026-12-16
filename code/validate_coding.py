@@ -206,7 +206,7 @@ def fill_participant(p, rep, where):
             if k not in p:
                 rep.fill(p, k, v, where)
         return
-    for k, v in (("units", [NA]), ("trait_basis", {}), ("changes", []), ("story_end", []),
+    for k, v in (("units", [NA]), ("trait_basis", {}), ("changes", []),
                  ("evidence", []), ("gender", NA)):
         if k not in p:
             rep.fill(p, k, v, where)
@@ -327,7 +327,7 @@ def check_participant(p, parts, labels, orders, rep):
         return
     required = ("kind", "hybrid", "collectivity", "origin", "genetic_status", "variant_origin",
                 "knows_origin", "mind", "life_stage", "sex", "gender", "expertise", "affiliation",
-                "narrative_role") + SCIENTIST_TRAITS + PORTRAYAL_TRAITS
+                "narrative_role", "story_end") + SCIENTIST_TRAITS + PORTRAYAL_TRAITS
     for k in required:
         if k not in p:
             rep.err(w, f"missing {k} (no default: write it)")

@@ -53,7 +53,7 @@ def test_all_round1_files_parse_and_validate_without_crashing():
 
 # ---------------------------------------------------------------------------------- filling
 
-DEFAULTS_P = {"units": [vc.NA], "trait_basis": {}, "changes": [], "story_end": [], "evidence": [],
+DEFAULTS_P = {"units": [vc.NA], "trait_basis": {}, "changes": [], "evidence": [],
               "gender": vc.NA}
 DEFAULTS_A = {"unit": vc.NA, "caused_by": [], "backstory": "no", "by_heredity": "no", "by_omission": "no",
               "experimental": "no", "revealed_late": "no", "instigator": [vc.NONE], "evidence_extra": []}
@@ -237,3 +237,10 @@ def test_cli(tmp_path, capsys):
     rpt = tmp_path / "r.json"
     assert vc.main(["facts", str(f), "--report", str(rpt)]) == 1
     assert json.loads(rpt.read_text())[str(f)]["errors"]
+
+
+def test_story_end_has_no_default():
+    d = load()
+    p = next(x for x in d["participants"] if "abstract" not in x)
+    del p["story_end"]
+    assert has(check(d), "missing story_end (no default: write it)")

@@ -884,3 +884,18 @@ problem (show the case); otherwise work within them.
     is a bioweapon.
 15. In a series without a genetic premise an episode gets a dossier when a genetic act or claim
     drives at least one scene; a single line only earns a mention in the series table.
+
+## The 100-work trial: phase-1 facts (curator, 2026-12-16; `runs/codification/trial100/compare/facts_p1/`)
+
+1. `story_end` has no default: coders write it for every concrete participant (`[]` when the ending
+   is not significant or not stated); the validator rejects a file without it. Most story-end
+   disagreements were an ending one coder wrote and the other left to the default.
+2. `genetic_discrimination` fires only for barring, excluding or punishing people for what they
+   inherit: not when the act takes their genes for use (purpose `material` or `spare_parts`), nor
+   when someone declines a person for themselves (a mate: a `reject` whose agent is its patient).
+3. `amendments` correct the dossier's Synopsis (`plot`) and Genetic content (`genetics_summary`),
+   which coders read; coders never open the entries.
+4. The values coders proposed in one work each (social axes criminality and intelligence, coding
+   basis "no genetics", purpose population control) wait for phase 2: added only if they recur.
+5. Commit subjects reach every agent's starting context: while trial agents run they name no work
+   and no ruling.

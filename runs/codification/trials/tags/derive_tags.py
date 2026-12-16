@@ -49,8 +49,10 @@ Facts, trait, purpose, social axis, kinship
   ("selection for a population"); people must be the ones selected: a beneficiary alone does not
   count (curator, 2026-12-16: the Mirando breeding of pigs in *Okja* is not eugenics).
 - genetic_discrimination: [chosen] an action `reject`, `confine` or `rule` with `by_heredity: yes`
-  and an `affected` person patient (barring or excluding because of what one inherits, including a
-  made being's designed nature); or `social_axis` `minority_allegory` (made or mutant beings shown
+  and an `affected` person patient (barring, excluding or punishing because of what one inherits,
+  including a made being's designed nature), unless it takes the person's genes for use (purpose
+  `material` or `spare_parts`) or is someone declining a person for themselves (a mate: a `reject`
+  whose agent is also its patient); or `social_axis` `minority_allegory` (made or mutant beings shown
   as a group set apart). The other social axes (race, class, sex, disability) record which
   distinction the story ties to heredity, not that people are treated differently, so they count
   only through a barring act; they are listed in the basis.
@@ -287,8 +289,12 @@ def derive_from_facts(F: Facts, res: Result):
     res.set("eugenics", hits, "no shape_heredity, eugenic prevent or population selection on people")
 
     # genetic_discrimination
+    def own_choice(a):  # declining someone for oneself (a mate): the one who refuses is its patient
+        ids = {p.get("id") for p in as_list(a.get("patients")) if isinstance(p, dict)}
+        return a.get("act") == "reject" and bool(ids & set(as_list(a.get("agents"))))
     hits = [F.label(a) + " (by_heredity)" for a in A if a.get("act") in ("reject", "confine", "rule")
-            and a.get("by_heredity") == "yes" and any(F.is_person(p) for p in F.patients(a, {"affected"}))]
+            and a.get("by_heredity") == "yes" and any(F.is_person(p) for p in F.patients(a, {"affected"}))
+            and not F.has(a, "purpose", "material", "spare_parts") and not own_choice(a)]
     axes = [x for x in as_list(F.context.get("social_axis")) if x != "none"]
     if "minority_allegory" in axes:
         hits.append("context social_axis minority_allegory")

@@ -96,7 +96,8 @@ or mind changed for good) · `captivity` · `freedom` (escape, release) · `gain
 wealth or health won) · `loss` (bonds, standing or wealth lost: ruin, exile). One record per unit in
 which its story ends. `[]` when the ending is not significant, not stated, or the participant not
 central: your judgement (the hero who survives unchanged: `[]`; the clone who dies on the operating
-table: `death`). A stated ending always has its action (S9).
+table: `death`). A stated ending always has its action (S9). Write `story_end` for every concrete
+participant, `[]` included: it has no default.
 
 ## 5. Actions [2 §2]
 > An **agent** does an **act** to a **patient**, with or without **consent**, for a **purpose** (out of a
@@ -212,5 +213,5 @@ Year, type, country, genre, scope, prominence and work sets are joined from the 
 | Field | Values |
 |---|---|
 | `coding_basis` | `complete` · `thin` (no resolution stated, or fewer than 3 actions codable) · `anthology` · `minor` (S11) |
-| `amendments` | where the entry's `plot` or `genetics_summary` is wrong, misleading or misses something important for the genetics: field, problem, dossier sentence, replacement; `[]` if none; never edit an entry |
+| `amendments` | where the dossier's Synopsis (`plot`) or Genetic content (`genetics_summary`) is wrong, misleading or misses something important for the genetics (the enrichment's corrections are the usual source): field, problem, dossier sentence, replacement; `[]` if none |
 | `proposals`, `doubts` | G2, G8 |
