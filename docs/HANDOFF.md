@@ -6,14 +6,14 @@ State as of 2026-12-11. Read this first in a new session. **The work in progress
 
 A database and static website of fiction films, series and TV episodes in which genetics or geneticists play a part, with an evaluation of how each portrays genetics. The curator (Jose, a geneticist) makes the methodological decisions; Claude coordinates agents and builds the tooling. The website is published at **jblanca.net/movies/**, menu entry "Cine y genética".
 
-## Data (single source of truth: `data/titles/<imdb_id>.json`)
+## Data (single source of truth: `works/entries/<imdb_id>.json`)
 
 - **1715 entries** (273 added by discovery run 1 on 2026-12-09, 193 net by run 2 on 2026-12-10, 169 by run 3 on 2026-12-11, then the curator review of 2026-12-11 (series entries added, episodes moved out to `replaced_episodes/`), then 155 by run 4 on 2026-12-11, 142 by run 5 on 2026-12-12 and 47 by the curator's review of run 5's doubts the same day; the publishable counts below are from before run 4). 16 documentaries, 4 `site_exclusion` titles and 62 titles in no scope group are not published, so **1289 titles qualify for the site**: 1120 in the default view (genetics plot theme or eugenics) and 169 more behind the "Titles" filter (genetics mentions, nature vs nurture).
-- **Scope** (`scope` field, rules in `agents/evaluate_titles.md`, "Scope: groups and prominence"): groups `genetics` (prominence `plot_theme` or `mention`), `eugenics`, `nature_nurture` (with a stance: nature / nurture / both) and `forensics`. A title can be in several. Counts of publishable titles (2026-12-11): genetics plot theme 1092, mention 126, eugenics 74, nature vs nurture 101, forensics (always alongside another group) 44. An empty group list means out of scope: kept in the database, not published. **Forensics-only titles are out of scope** since the curator ruling of 2026-12-11 (39 entries set to no group); `forensics` is recorded only alongside another group, so the site's "DNA forensics" filter in `scripts/build_site.py` now shows only such titles.
-- **Schema:** `data/schema/title.schema.json`. **Rules:** `data/README.md`. **No nulls:** missing values use sentinels (`pending`, `not_classified`, `not_applicable`). **Provenance on every value:** `origin` (curator / ai / wikidata), `reviewed`, `sources`, and `process` for the evaluation (agreed / adjudicated / curator).
+- **Scope** (`scope` field, rules in `docs/agent_docs/evaluate_titles.md`, "Scope: groups and prominence"): groups `genetics` (prominence `plot_theme` or `mention`), `eugenics`, `nature_nurture` (with a stance: nature / nurture / both) and `forensics`. A title can be in several. Counts of publishable titles (2026-12-11): genetics plot theme 1092, mention 126, eugenics 74, nature vs nurture 101, forensics (always alongside another group) 44. An empty group list means out of scope: kept in the database, not published. **Forensics-only titles are out of scope** since the curator ruling of 2026-12-11 (39 entries set to no group); `forensics` is recorded only alongside another group, so the site's "DNA forensics" filter in `code/build_site.py` now shows only such titles.
+- **Schema:** `works/schema/title.schema.json`. **Rules:** `works/README.md`. **No nulls:** missing values use sentinels (`pending`, `not_classified`, `not_applicable`). **Provenance on every value:** `origin` (curator / ai / wikidata), `reviewed`, `sources`, and `process` for the evaluation (agreed / adjudicated / curator).
 - **Main fields:**
   - titles in three languages, type (film / series / episode), documentary flag, episode details, IMDb and FilmAffinity links;
-  - `image`: a WebP poster, 687 have one (episodes use a season DVD/Blu-ray cover or an episode still where one exists; logos and title cards were removed; see `agents/posters_v2/` to `posters_v5/`);
+  - `image`: a WebP poster, 687 have one (episodes use a season DVD/Blu-ray cover or an episode still where one exists; logos and title cards were removed; see `runs/archive/posters_v2/` to `posters_v5/`);
   - `curator_note`: the curator's original Spanish notes, protected;
   - `plot.en` and `genetics_summary.en`: AI-written, sourced, `reviewed: no`;
   - `evaluation`: `overall_portrayal`, `intervention_outcome`, and `practitioners`, a list of {name, role, research_purpose, purpose_valence, framing, affiliation, rationale};
@@ -21,22 +21,22 @@ A database and static website of fiction films, series and TV episodes in which 
   - `tags.genre`: from Wikidata. `tags.content` and `tags.audience` are still pending;
   - `curator_rating`: the curator's archived original ratings;
   - `site_exclusion`.
-- **Dossiers:** `data/dossiers/<id>.md`, about 1,500-word source-grounded accounts per title (local model, or Claude web research for 17). They're used for evaluation and not published.
-- **Caches** (git-ignored): `data/sources/` (raw source texts) and `data/cache/http/` (every download).
+- **Dossiers:** `works/dossiers/<id>.md`, about 1,500-word source-grounded accounts per title (local model, or Claude web research for 17). They're used for evaluation and not published.
+- **Caches** (git-ignored): `works/sources/` (raw source texts) and `cache/http/` (every download).
 
 ## Conventions (important)
 
 - **Python:** always `uv run`, Python 3.15 (see `pyproject.toml`).
-- **Edits:** every entry edit goes through `scripts/update_entry.py`. New entries go through `scripts/add_entry.py`. Never write the JSON files directly; agents run in parallel.
-- **Downloads:** every download goes through `scripts/webget.py`, which caches and identifies the project with the contact URL https://jblanca.net/movies/ (approved by the curator). Agents use `uv run scripts/webget.py URL`.
+- **Edits:** every entry edit goes through `code/update_entry.py`. New entries go through `code/add_entry.py`. Never write the JSON files directly; agents run in parallel.
+- **Downloads:** every download goes through `code/webget.py`, which caches and identifies the project with the contact URL https://jblanca.net/movies/ (approved by the curator). Agents use `uv run code/webget.py URL`.
 - **Agents:** give each agent its own scratch folder. Agents never commit; Claude commits after checking.
-- **Validation:** `uv run scripts/validate.py`.
+- **Validation:** `uv run code/validate.py`.
 
-## Evaluation (rubric v6: `agents/evaluate_titles.md`)
+## Evaluation (rubric v6: `docs/agent_docs/evaluate_titles.md`)
 
-- **Two raters:** Claude (no web, from the dossiers) and the local Qwen3.6-27B in LM Studio (`scripts/eval_local.py`; load it with `lms load qwen/qwen3.6-27b -c 32768`).
-- **Adjudicator:** settles disagreements, with the brief `agents/adjudicate_v6.md`.
-- **Curator rulings:** `agents/curator_rulings.json`, 13 titles. They're final and serve as worked examples.
+- **Two raters:** Claude (no web, from the dossiers) and the local Qwen3.6-27B in LM Studio (`code/eval_local.py`; load it with `lms load qwen/qwen3.6-27b -c 32768`).
+- **Adjudicator:** settles disagreements, with the brief `docs/agent_docs/adjudicate_v6.md`.
+- **Curator rulings:** `docs/curator_rulings.json`, 13 titles. They're final and serve as worked examples.
 - **Key curator decisions encoded in the rubric:**
   - judge as the makers intended, for the audience of their time (eugenic propaganda counts as a positive portrayal);
   - the portrayal follows what the genetics leads to and how the story ends, not who is to blame;
@@ -48,58 +48,58 @@ A database and static website of fiction films, series and TV episodes in which 
   - profit is a selfish aim; defence is positive and aggression negative;
   - lab-held viruses and bioweapons count as genetic; DNA-keyed technology counts.
 - **Only genetics plot themes and eugenics titles are rated** (608). Mentions, nature-vs-nurture-only and forensics-only titles get `not_evaluated`; nature vs nurture has its own stance instead.
-- **Results imported:** the original 322 in `agents/eval_v6/` (148 adjudicated, 163 agreed, 11 curator); discovery pass 3 in `agents/eval_new/` (152 adjudicated, 160 agreed), `eval_new2/` (13 redone from rebuilt dossiers), `eval_nn/` (8 nature-vs-nurture titles) and `eval_mando/`. Import with `scripts/import_evaluation.py --dir DIR`.
+- **Results imported:** the original 322 in `runs/archive/eval_v6/` (148 adjudicated, 163 agreed, 11 curator); discovery pass 3 in `runs/archive/eval_new/` (152 adjudicated, 160 agreed), `eval_new2/` (13 redone from rebuilt dossiers), `eval_nn/` (8 nature-vs-nurture titles) and `eval_mando/`. Import with `code/import_evaluation.py --dir DIR`.
 - **Main page:** a "Titles" select (URL parameter `show`): genetics and eugenics (default), genetics plot theme, all genetics, eugenics, nature vs nurture, forensics, all.
 - **Main-page pies (fiction):** "Does genetics cause harm?" (Yes 91%) and "Is there a villainous geneticist?" (Yes 72%), Yes first, with a link to the statistics page.
-- **Statistics page** (`statistics.html`, `site_src/static/stats.js`): a client-side dashboard. Theme badges at the top (none selected = all; several = titles with any of them) filter every chart, and the same "Titles" select sets the scope: titles per decade, a nature-or-nurture pie and per-decade lines (before 1970 grouped), four evaluation pies, negative, mixed and positive per decade, geneticist framing by affiliation, and genre counts split by portrayal. Data is embedded by `stats_records()` in `build_site.py`.
-- **Notes for the curator:** `agents/eval_v6/notes.md` and `agents/eval_v6/adjudication_notes.md`, with the close calls (*Rampage*, *The Origin of Species*, *Minority Report*, *Godzilla vs. Biollante*, *Replicas*…).
+- **Statistics page** (`statistics.html`, `site/static/stats.js`): a client-side dashboard. Theme badges at the top (none selected = all; several = titles with any of them) filter every chart, and the same "Titles" select sets the scope: titles per decade, a nature-or-nurture pie and per-decade lines (before 1970 grouped), four evaluation pies, negative, mixed and positive per decade, geneticist framing by affiliation, and genre counts split by portrayal. Data is embedded by `stats_records()` in `build_site.py`.
+- **Notes for the curator:** `runs/archive/eval_v6/notes.md` and `runs/archive/eval_v6/adjudication_notes.md`, with the close calls (*Rampage*, *The Origin of Species*, *Minority Report*, *Godzilla vs. Biollante*, *Replicas*…).
 
 ## Website
 
-- **Build:** `scripts/build_site.py` (Jinja2 templates in `site_src/`, MiniSearch, inline SVG pies) writes to `_site/`. Preview it with `python3 -m http.server 8765 --directory _site`.
-- **For jblanca.net:** `scripts/build_for_web.sh OUTPUT_DIR` is the stable interface. The website repo `/Users/jose/webs/web_jblanca` (Zensical; another Claude session, "web-jblanca") calls it in `building_scripts/build_web.py`. Never edit that repo from here.
+- **Build:** `code/build_site.py` (Jinja2 templates in `site/`, MiniSearch, inline SVG pies) writes to `_site/`. Preview it with `python3 -m http.server 8765 --directory _site`.
+- **For jblanca.net:** `code/build_for_web.sh OUTPUT_DIR` is the stable interface. The website repo `/Users/jose/webs/web_jblanca` (Zensical; another Claude session, "web-jblanca") calls it in `building_scripts/build_web.py`. Never edit that repo from here.
 - **Rules:** fiction only; documentaries and `site_exclusion` entries are left out. Pies use green for positive, amber for mixed, red for negative and grey for neutral (palette validated for colour blindness). The curator dislikes academic hedging on the site: no "preliminary" labels.
 
 ## Pipeline for new titles
 
-1. **Discovery** (`agents/discover_titles.md`): candidates JSON (search genetics, eugenics and nature vs nurture actively; forensics only when found).
-2. **Sources and dossiers for candidates:** `fetch_sources.py --candidates FILE`, then `build_dossier.py --candidates FILE --out-dir DIR --model qwen/qwen3.6-27b`. Dossiers of rejected candidates stay in `agents/classify_pass3/dossiers/` (git-ignored).
-3. **Classify and tag scope** from the dossiers (Claude agents, `agents/scope_tagging/brief.md`); doubtful calls go to the curator on a review page (`agents/review_doubts/` is the model: evidence quotes from raw sources plus a suggestion, answers stored in the page's database).
-4. **Add:** `agents/new_titles/prepare_add.py` (titles from Wikidata) → `add_entry.py`; set scope with `update_entry`; copy dossiers to `data/dossiers/`.
-5. **Texts, themes and Opus rating** in one pass per dossier (`agents/new_titles/brief_texts_eval.md`).
-6. **Qwen rating** (`eval_local.py`), **adjudication** (`prepare_adjudication.py --dir`, `agents/adjudicate_v6.md`), **import** (`import_evaluation.py --dir`).
+1. **Discovery** (`docs/agent_docs/discover_titles.md`): candidates JSON (search genetics, eugenics and nature vs nurture actively; forensics only when found).
+2. **Sources and dossiers for candidates:** `fetch_sources.py --candidates FILE`, then `build_dossier.py --candidates FILE --out-dir DIR --model qwen/qwen3.6-27b`. Dossiers of rejected candidates stay in `runs/archive/classify_pass3/dossiers/` (git-ignored).
+3. **Classify and tag scope** from the dossiers (Claude agents, `runs/archive/scope_tagging/brief.md`); doubtful calls go to the curator on a review page (`runs/archive/review_doubts/` is the model: evidence quotes from raw sources plus a suggestion, answers stored in the page's database).
+4. **Add:** `runs/archive/new_titles/prepare_add.py` (titles from Wikidata) → `add_entry.py`; set scope with `update_entry`; copy dossiers to `works/dossiers/`.
+5. **Texts, themes and Opus rating** in one pass per dossier (`runs/archive/new_titles/brief_texts_eval.md`).
+6. **Qwen rating** (`eval_local.py`), **adjudication** (`prepare_adjudication.py --dir`, `docs/agent_docs/adjudicate_v6.md`), **import** (`import_evaluation.py --dir`).
 7. **Genres** (`wikidata_genres.py`, `assign_genres.py`) and **posters** (`fetch_posters.py`, then a visual review: series logos must be replaced).
 
 ## Dialogue (subtitles), started 2026-12-09
 
 - **Why:** the dialogue is first-hand evidence (what characters say about genetics, mention vs plot theme, vocabulary), strongest where Wikipedia is thin (episodes). Not yet used by dossiers or evaluation: how to use it is the curator's decision.
-- **Tool:** `scripts/opensubtitles.py` (`search`, `download`, `verify ID yes|no`, `status`), OpenSubtitles REST API through `webget.py`. Credentials in `~/.config/opensubtitles/credentials` (outside the project, mode 600). Free account: **20 downloads a day**, reset at 00:00 UTC; searches are free.
-- **Output:** `data/sources/<id>/dialogue/` (srt, dialogue-only txt, meta.json), deliberately not in the sources manifest. Availability in `agents/subtitles/availability.json`: English subtitles for 131/133 episodes, 435/484 films, 94/108 series.
+- **Tool:** `code/opensubtitles.py` (`search`, `download`, `verify ID yes|no`, `status`), OpenSubtitles REST API through `webget.py`. Credentials in `~/.config/opensubtitles/credentials` (outside the project, mode 600). Free account: **20 downloads a day**, reset at 00:00 UTC; searches are free.
+- **Output:** `works/sources/<id>/dialogue/` (srt, dialogue-only txt, meta.json), deliberately not in the sources manifest. Availability in `runs/subtitles/availability.json`: English subtitles for 131/133 episodes, 435/484 films, 94/108 series.
 - **Files are often mislabelled** (wrong episode under the right label), so every download is `verified: pending` until checked against the dossier (guest characters and plot devices, not recurring characters). Episodes are matched by title, falling back to series + season + number. Rejected files are blocked and the next candidate is tried.
 - **Queue:** episodes first, then films with the thinnest sources. Series entries: which episodes to fetch is still to be decided.
-- **Daily job:** launchd `net.jblanca.subtitles` (`~/Library/LaunchAgents/net.jblanca.subtitles.plist`) runs `scripts/subtitles_daily.sh` at 09:00; log in `agents/subtitles/daily.log`. It removes itself after 2027-02-09 or when the queue is empty. Downloads still need verifying (`opensubtitles.py status`).
-- **OPUS corpus (2026-12-09):** `scripts/subtitle_corpus.py`. The OPUS OpenSubtitles v2024 English dump (36 GB, 444,501 IMDb IDs; folders are `<imdb>` or `<episode>_<series>_<season>_<number>`) was scanned once and deleted. Kept (git-ignored): `data/cache/opus/hits/` (every line with a genetics term, for re-scoring), `data/cache/opus/texts/` (full dialogue of the 25,827 new fiction titles scoring >= 3), and `data/sources/<id>/dialogue/opus_en.txt` for 572 of our titles (14/14 hand-checked episodes were right). The API queue now skips those, leaving 49 titles.
-- **Discovery prefilter (no AI):** term classes with weights; DNA next to police words is `dna_forensic` (worth 0), DNA about family ties `dna_kinship`; idioms, the name Gene, cloned phones dropped; non-fiction by IMDb genre (`data/cache/imdb/`). Output `agents/subtitle_discovery/scores.tsv`. Recall on our plot-theme titles in the corpus: 400/431 at score >= 1, 364 at >= 4, 306 at >= 8 (new fiction titles: 42k, 14k, 6k). Misses are mostly stories that never name the science (*Never Let Me Go*). *Evil* "C Is for Cop" scores 10. Next: a local-model pass reading full dialogue in descending score order, stopping when the yield falls.
+- **Daily job:** launchd `net.jblanca.subtitles` (`~/Library/LaunchAgents/net.jblanca.subtitles.plist`) runs `code/subtitles_daily.sh` at 09:00; log in `runs/subtitles/daily.log`. It removes itself after 2027-02-09 or when the queue is empty. Downloads still need verifying (`opensubtitles.py status`).
+- **OPUS corpus (2026-12-09):** `code/subtitle_corpus.py`. The OPUS OpenSubtitles v2024 English dump (36 GB, 444,501 IMDb IDs; folders are `<imdb>` or `<episode>_<series>_<season>_<number>`) was scanned once and deleted. Kept (git-ignored): `cache/opus/hits/` (every line with a genetics term, for re-scoring), `cache/opus/texts/` (full dialogue of the 25,827 new fiction titles scoring >= 3), and `works/sources/<id>/dialogue/opus_en.txt` for 572 of our titles (14/14 hand-checked episodes were right). The API queue now skips those, leaving 49 titles.
+- **Discovery prefilter (no AI):** term classes with weights; DNA next to police words is `dna_forensic` (worth 0), DNA about family ties `dna_kinship`; idioms, the name Gene, cloned phones dropped; non-fiction by IMDb genre (`cache/imdb/`). Output `runs/subtitle_discovery/scores.tsv`. Recall on our plot-theme titles in the corpus: 400/431 at score >= 1, 364 at >= 4, 306 at >= 8 (new fiction titles: 42k, 14k, 6k). Misses are mostly stories that never name the science (*Never Let Me Go*). *Evil* "C Is for Cop" scores 10. Next: a local-model pass reading full dialogue in descending score order, stopping when the yield falls.
 - **Discovery run 1 (night of 2026-12-09):** 273 entries added from the OPUS dialogue (741 -> 1014). **Run 2 (2026-12-10):** 1014 -> 1207. Details and how to continue: "Ongoing: subtitle discovery" below.
 
 ## Recently done
 
-- **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`agents/new_titles/`, `agents/new_titles_nn/`). All rated, texted and postered.
-- **Curator review of 54 doubtful scope and rating calls** applied (`agents/review_doubts/`): 15 titles out, eugenics removed from 5.
-- **Data errors fixed** (`agents/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
-- **Scope audit** of radiation-caused mutations and a 60-title sample of older entries (`agents/scope_audit/`): 53 of 60 older titles were right; the curator's 17 answers are applied. Radiation, nuclear or chemical mutations count only when the story frames them in genetic terms.
+- **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`runs/archive/new_titles/`, `runs/archive/new_titles_nn/`). All rated, texted and postered.
+- **Curator review of 54 doubtful scope and rating calls** applied (`runs/archive/review_doubts/`): 15 titles out, eugenics removed from 5.
+- **Data errors fixed** (`runs/archive/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
+- **Scope audit** of radiation-caused mutations and a 60-title sample of older entries (`runs/archive/scope_audit/`): 53 of 60 older titles were right; the curator's 17 answers are applied. Radiation, nuclear or chemical mutations count only when the story frames them in genetic terms.
 
 ## Ongoing: subtitle discovery (continue here)
 
-Finding new titles by reading the dialogue of the OPUS corpus titles in `agents/subtitle_discovery/`. Nothing of it is committed yet.
+Finding new titles by reading the dialogue of the OPUS corpus titles in `runs/subtitle_discovery/`. Nothing of it is committed yet.
 
 **Pipeline.**
 1. `reading_order.txt`: 25,536 new fiction titles with prefilter score >= 3, in descending score order (from `scores.tsv`).
-2. Qwen reads each title's full dialogue and says whether it is fiction and which scope groups apply (`scripts/triage_dialogue.py run`, output appended to `reading.jsonl`). It resumes by itself: `--limit N` reads the next N unread titles.
+2. Qwen reads each title's full dialogue and says whether it is fiction and which scope groups apply (`code/triage_dialogue.py run`, output appended to `reading.jsonl`). It resumes by itself: `--limit N` reads the next N unread titles.
 3. `make_batch.py` takes the titles Qwen cleared, drops those already dispatched (`dispatched.json`), in the database or whose series is, groups episodes by series, writes `batches/bNNN/` (`input.json`, `candidates.json`) and fetches web sources (`fetch_sources.py --candidates`). `--pending` only counts what waits.
 4. One Opus agent per batch (general-purpose subagent, background) follows `brief_opus.md`: for each title it adds the entry (`add_entry.py`), writes an Opus dossier, patches plot, genetics summary, scope and themes, and puts a rubric v6 rating (only for genetics plot themes and eugenics) in the batch's `evaluation.json`, not in the entry. It also writes `decisions.json`, `doubts.json`, `leads.json`. Prompt used:
-   > You are a decision agent for the "Genetics on Screen" project at /Users/jose/analyses/film_and_genetics (run commands from that folder; run Python with `uv run`). Read and follow `agents/subtitle_discovery/brief_opus.md` exactly. Your batch folder is `agents/subtitle_discovery/batches/bNNN/` (input.json is there). Other agents are working on other batches in parallel: write only in your folder, and change entries only through scripts/add_entry.py and scripts/update_entry.py. Do the work yourself: do not spawn or fork other agents. Never commit. Finish with the report the brief asks for.
-5. `summarize.py` writes `summary.md` (yield per 100 titles read, decisions, the added list, doubts, leads). Then `uv run scripts/validate.py`.
+   > You are a decision agent for the "Genetics on Screen" project at /Users/jose/analyses/film_and_genetics (run commands from that folder; run Python with `uv run`). Read and follow `runs/subtitle_discovery/brief_opus.md` exactly. Your batch folder is `runs/subtitle_discovery/batches/bNNN/` (input.json is there). Other agents are working on other batches in parallel: write only in your folder, and change entries only through code/add_entry.py and code/update_entry.py. Do the work yourself: do not spawn or fork other agents. Never commit. Finish with the report the brief asks for.
+5. `summarize.py` writes `summary.md` (yield per 100 titles read, decisions, the added list, doubts, leads). Then `uv run code/validate.py`.
 
 **Curator rules for this run.**
 - An independent genetics episode (like *Evil* S2E6) is added as an episode; genetics as a recurring theme adds the series as one entry. A genetics arc in only one or two seasons of a long series is a doubt.
@@ -109,7 +109,7 @@ Finding new titles by reading the dialogue of the OPUS corpus titles in `agents/
 
 **How to run a night** (the Mac must stay awake: `caffeinate -i`; check `lms ps` shows qwen/qwen3.6-27b loaded with ctx 49152, parallel 4):
 ```
-uv run scripts/triage_dialogue.py run agents/subtitle_discovery/reading.jsonl --ids agents/subtitle_discovery/reading_order.txt --limit 600 --workers 2 >> agents/subtitle_discovery/reading.log 2>&1
+uv run code/triage_dialogue.py run runs/subtitle_discovery/reading.jsonl --ids runs/subtitle_discovery/reading_order.txt --limit 600 --workers 2 >> runs/subtitle_discovery/reading.log 2>&1
 ```
 Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss either). Meanwhile, in the session: a background loop waits until `make_batch.py --pending` reports 12 or more cleared titles (or the reader has ended), runs `make_batch.py`, and launches an Opus agent on the new batch; at most about 4 agents at a time. When the reader ends, flush the rest with `make_batch.py` until it prints nothing, wait for all agents, then `summarize.py` and `validate.py`.
 
@@ -130,14 +130,14 @@ Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss ei
 - Series questions left as doubts: *Rick and Morty* (fourth batch), *Gotham* and *Blood & Treasure* (again), *Hemlock Grove* and *Dark Matter* (two batches each), *The Sarah Jane Adventures*, *Snowpiercer*, *Absentia*, *Arctic Circle* (season 1 of 4), *Charité* (eugenics, season 2 of 4), *Made in Oslo*, *Transformers Prime*, *Van Helsing*, *The Strain*, *Arrow* (season-3 bioweapon arc), *Road Rovers*, *Wolfblood*, *Grand Star*, *Runaways*, *Offspring*, *Cells at Work!*, *She-Ra*, *War of the Worlds* (1988), *See You In Time*. b126 also flags *Ben 10: Alien Force* "War of the Worlds Pt. 2" (strongly genetic) as a possible exception to the sequel ruling.
 - Mislabelled dialogue pointed to in-scope titles not yet in the database (leads): *Elementary* "Crowned Clown, Downtown Brown" (added in b131), *Regular Show* "Party Re-Pete", *Welcome to Paradox* "Acute Triangle"; also *Lewis* "The Lions of Nemea" Part 2 and *Spiders* (2000).
 
-**Curator review of run 5 doubts (2026-12-12; not committed).** The curator went through all 99 run-5 doubts in conversation, from a paragraph per title on its genetic content. Every ruling, one line each, is in `agents/subtitle_discovery/curator_review_run5/rulings.md`, with the agents' brief (`brief.md`), work lists and output folders (`singles1-3/`); the new series entries are in `curator_series/<name>/`. Every title ruled in has its scope marked curator-reviewed. Entries 1668 -> 1713, all valid.
+**Curator review of run 5 doubts (2026-12-12; not committed).** The curator went through all 99 run-5 doubts in conversation, from a paragraph per title on its genetic content. Every ruling, one line each, is in `runs/subtitle_discovery/curator_review_run5/rulings.md`, with the agents' brief (`brief.md`), work lists and output folders (`singles1-3/`); the new series entries are in `curator_series/<name>/`. Every title ruled in has its scope marked curator-reviewed. Entries 1668 -> 1713, all valid.
 - **Series added (13):** *Runaways*, *She-Ra and the Princesses of Power* and *Dark Matter* (mentions), *Grand Star*, *Made in Oslo*, *Snowpiercer*, *Transformers: Prime*, *Hemlock Grove*, *Absentia*, *The Sarah Jane Adventures*, *Arctic Circle*, *See You In Time* (genetics plot themes) and *Charité* (eugenics, season 2). *Needless* (added by b139) kept. A one-season arc in a longer series was accepted as a series here (*Absentia*, *Arctic Circle*, *Charité*); *Arrow*'s season-3 bioweapon arc instead became its two finale episodes (S3E22-23); *Blood & Treasure* and *Gotham* stay as single episodes, not series.
 - **Single entries added (32)**, among them sketches and parodies (*Mr. Show* Hitler clones, *Farce Wars*, *Eagleheart* "Quint", *Johnny Bravo*'s Dr. Morceau), nature vs nurture episodes (*Desperate Housewives*, *Criminal Minds* "Masterpiece" with the XYY claim rejected, *The Conners*, *Brain Works*, *Anselmi*, *L&O: CI* "Shibboleth"), one-scene framings the curator found telling (*2012*'s "perfect gene pool", *The Vagabonds*' designer-baby talk), *SVU* "Quickie" (HIV phylogenetics, kept despite the forensics-only rule) and *The Moon Child* (XP, in although never presented as inherited). Two dialogue files were mislabelled: the ruled content belongs to *Stripperella* tt0711786 and *Johnny Bravo* tt0616725, which were added instead of the listed IDs.
 - **Out:** the other 49 doubts, including the series questions *Rick and Morty* (and its episode *Rick Potion #9*, added by b123, now with no scope group; its b123 rating is not to be imported), *War of the Worlds* (1988), *Offspring*, *Wolfblood*, *Zoids Wild Zero*, *Van Helsing*, *Cells at Work!*, *The Strain*, *Road Rovers*.
 - **Ratings** for the new plot themes and eugenics titles are in the agents' `evaluation.json` files (singles folders and `curator_series/<name>/`), not in the entries.
 - **Curator follow-up:** *Grand Star*'s original title set to "La Compagnie des glaces"; *Dark Matter* lowered to a mention (its rating in `curator_series/dark_matter/evaluation.json` is not to be imported); *My Girlfriend Is an Alien* 2.23 and 2.25 added like 2.24 (eugenics + genetics plot theme, `singles4/`; entries now 1715); no `pharmacogenetics` keyword (too precise). Leads: *NightMan* "Knight Life", *Arrow* "The Fallen" / "Al Sah-him" / "Welcome to Hong Kong", *Blood & Treasure* "Mystery at Poison Island".
 
-**Curator review of runs 2 and 3 (2026-12-11).** Every ruling, one line each, is in `agents/subtitle_discovery/curator_review/rulings.md` (patches in the same folder); the series rulings, with reasons, are in `agents/subtitle_discovery/curator_series/rulings.md`. Every title ruled on has its scope marked curator-reviewed (origin curator, reviewed yes). In short:
+**Curator review of runs 2 and 3 (2026-12-11).** Every ruling, one line each, is in `runs/subtitle_discovery/curator_review/rulings.md` (patches in the same folder); the series rulings, with reasons, are in `runs/subtitle_discovery/curator_series/rulings.md`. Every title ruled on has its scope marked curator-reviewed (origin curator, reviewed yes). In short:
 - **Removed:** *Altered States* (too far from genetics), *Ben 10: Ultimate Alien* (the original *Ben 10* stands for the franchise; sequels not added), and the 39 forensics-only titles under the new rule (among them *Criminal Code*, *The Nest* and *Silent Witness* "History" Part One).
 - **Changed:** *Dobie Gillis* "The Fast White Mouse" loses eugenics (individual mate choice is not eugenics); *Roswell, New Mexico* nature vs nurture stance nurture -> both; *Limitless* "Page 44" and *Daybreak* downgraded to mentions; *Alias* "Repercussions" raised to plot theme; *Unhuman* title.original fixed to "Amanut"; *Danny Phantom* "Kindred Spirits" set to S2E17, 2006 (Wikipedia broadcast order; IMDb says S2E14, 2005); *Trigun Stampede* FilmAffinity link fixed.
 - **New series entries, each built by an agent in its own `curator_series/<name>/` folder:** *Stargate SG-1* (reverses the ruling of 2026-12-10), *The X-Files* (mythology; standalone episodes kept), *Earth: Final Conflict*, *God's Quiz*, *Appleseed XIII*, *Designated Survivor*, *Justice League Unlimited*, *Riverdale* (nature vs nurture, nature), *Alex Rider*, *Big Hero 6: The Series*, *The Pretender*, *Sanctuary*, *Wolverine and the X-Men*, *Temporarily Dead*, *Black Scorpion* (its agent found DNA cloning in only two episodes; the curator kept the series ruling). Episodes they replace were moved with `git mv` to `curator_series/<name>/replaced_episodes/` (*Strange New Worlds* 2, *SG-1* 11, *X-Files* 9, *Appleseed XIII* 1, *Sanctuary* 1).
@@ -153,22 +153,22 @@ Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss ei
 - `make_batch.py` skips OpenSubtitles internal IDs (longer than 10 characters) and titles without a name, and has a `SAME_WORK` set for re-edits of titles we have (*Starhunter ReduX*, the *Clone High* revival); extend it if other duplicates recur.
 - Mislabelled dialogue is common; the agents check it against the web sources.
 
-**Still to do for the added titles** (runs 1 and later): second Qwen rating (`eval_local.py`), adjudication (`prepare_adjudication.py`, `agents/adjudicate_v6.md`, with the batches' `evaluation.json` as the Claude rating) and `import_evaluation.py`; genres (`wikidata_genres.py`, `assign_genres.py`); posters (`fetch_posters.py` plus visual review); copying their OPUS dialogue (`data/cache/opus/texts/`) to `data/sources/<id>/dialogue/`. The 92 leads in `summary.md` (related titles the agents noticed while researching, e.g. *X-Men Origins: Wolverine*, *Carnosaur 3*, *20th Century Boys*) are not yet acted on.
+**Still to do for the added titles** (runs 1 and later): second Qwen rating (`eval_local.py`), adjudication (`prepare_adjudication.py`, `docs/agent_docs/adjudicate_v6.md`, with the batches' `evaluation.json` as the Claude rating) and `import_evaluation.py`; genres (`wikidata_genres.py`, `assign_genres.py`); posters (`fetch_posters.py` plus visual review); copying their OPUS dialogue (`cache/opus/texts/`) to `works/sources/<id>/dialogue/`. The 92 leads in `summary.md` (related titles the agents noticed while researching, e.g. *X-Men Origins: Wolverine*, *Carnosaur 3*, *20th Century Boys*) are not yet acted on.
 
 ## Earlier
 
-- **The 6 virus/DNA titles were re-evaluated under the new pathogen rule and imported** (`agents/eval_v6_virus/`).
+- **The 6 virus/DNA titles were re-evaluated under the new pathogen rule and imported** (`runs/archive/eval_v6_virus/`).
   - *Outbreak* and *7aum Arivu*: mixed. *28 Days Later* and *The Walking Dead: World Beyond*: negative. *Tomorrowland*: positive (low confidence). *Spiral*: unchanged (its virus is a supernatural curse).
   - Judgement calls for the curator: Spiral (could Sadako's curse count as a bioweapon?); Tomorrowland positive vs neutral.
   - The rater suggested a `dna_technology` keyword for DNA-keyed devices.
 
 ## Open items (ask the curator before acting)
 
-1. **Content and audience tags:** the vocabulary draft `agents/tags_vocabulary_draft.md` awaits the curator's review. Then the local model tags all titles, with a 10% Claude spot-check.
+1. **Content and audience tags:** the vocabulary draft `runs/archive/tags_vocabulary_draft.md` awaits the curator's review. Then the local model tags all titles, with a 10% Claude spot-check.
 2. **Statistics page:** for example, practitioner framing by affiliation (corporations, the military and criminals are mostly villains; academia has more heroes than villains), trends by decade, themes.
-3. **Story analysis:** `docs/methodology_story_analysis.md`. Slots (including the curator's "Why do things go wrong?": power and abuse, hubris, malice, accident), story beats, clustering, typical stories per tag.
+3. **Story analysis:** `docs/theory/methodology_story_analysis.md`. Slots (including the curator's "Why do things go wrong?": power and abuse, hubris, malice, accident), story beats, clustering, typical stories per tag.
 4. **Spanish version of the site:** texts have `es` fields, still pending.
-5. **Curator review:** texts are all `reviewed: no`; `agents/reports/curator_note_issues.md` lists 37 possible errors in the curator's own notes.
+5. **Curator review:** texts are all `reviewed: no`; `runs/archive/reports/curator_note_issues.md` lists 37 possible errors in the curator's own notes.
 6. **Recurring keyword proposals from raters,** not adopted: immortality / life_extension, ancestry, artificial_humans, extraterrestrial_life, reanimation, memory/identity in clones.
 7. **Rubric gaps** raised by raters: no affiliation value for mixed organisations (Starfleet, the Atlantis expedition, NERV); whether doctors who cure a lab-made pathogen are practitioners; the "curiosity" purpose scores neutral even when the film celebrates it.
 8. **Open data questions:** *The Terror Beneath* vs "Seeds of Destruction" (title.en); *Perfect Creature* 2006 vs 2007; Spanish titles of *Dark Medicine* and *Teleios*.
@@ -177,10 +177,10 @@ Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss ei
 
 - **Keep the Mac awake during long agent runs** (`caffeinate -i`): sleep interrupted the agents once. Interrupted agents can be resumed with SendMessage; they write incrementally.
 - **Reasoning effort for local dossiers:** use `"reasoning_effort": "none"`, otherwise the Qwen models spend all their tokens thinking. Evaluation keeps reasoning on.
-- **LM Studio context:** if the model gets unloaded, LM Studio's automatic reload uses an 8K context and an idle timeout, and dossier and evaluation prompts then fail with HTTP 400. Load it explicitly (`lms load qwen/qwen3.6-27b -c 32768 --parallel 4`) and check `lms ps` before long runs. Only **one** process may (re)load the model: several runners that each reload it race and leave two copies loaded, one at 8K, which gets the requests. Run all Qwen work from one driver (`agents/new_titles/driver/run_all.sh`).
+- **LM Studio context:** if the model gets unloaded, LM Studio's automatic reload uses an 8K context and an idle timeout, and dossier and evaluation prompts then fail with HTTP 400. Load it explicitly (`lms load qwen/qwen3.6-27b -c 32768 --parallel 4`) and check `lms ps` before long runs. Only **one** process may (re)load the model: several runners that each reload it race and leave two copies loaded, one at 8K, which gets the requests. Run all Qwen work from one driver (`runs/archive/new_titles/driver/run_all.sh`).
 - **Candidates before entries:** `fetch_sources.py` and `build_dossier.py` take `--candidates FILE` (and `--out-dir`), so new candidates get sources and dossiers before classification and nothing is read twice.
 - **Wikimedia** throttles clients without a contact in the User-Agent (already handled in `webget.py`).
 - **Few-source titles:** `build_dossier.py` shares the 75K-character budget among few sources; before, a single season page or episode guide was cut at 10K and dossiers missed endings and twists.
-- **Qwen dossiers invent details when sources are thin** (plots, quotes, endings). Texts and ratings must be checked against the raw sources in `data/sources/<id>/`; agents are told so.
+- **Qwen dossiers invent details when sources are thin** (plots, quotes, endings). Texts and ratings must be checked against the raw sources in `works/sources/<id>/`; agents are told so.
 - **IMDb IDs:** check that the ID is the work itself and not a game, a season or a sequel (*Dune 2000*, *Trigun*).
 - **zsh does not split unquoted variables:** pass ID lists with `xargs`, not `$IDS`.
