@@ -869,8 +869,8 @@ problem (show the case); otherwise work within them.
    (in its feedback, relayed to the curator) instead of deciding alone.
 9. Every dossier will be reviewed (the enrichment's corrections are the start).
 10. The Accidental Spy stays: the typical bioweapon device plot, a typical mention. We Need to
-    Talk About Kevin stays for now: the boy seems always to have been that way; whether the film
-    talks about nature and nurture decides whether it is removed later in the pipeline. Works are
+    Talk About Kevin stays for now (the boy seems always to have been that way), but it is removed
+    if the film does not discuss nature and nurture: then there is nothing genetic about it. Works are
     not taken out of the draw; pass 0 (scope) judges them.
 11. In a series whose premise is genetic every episode gets a dossier; in other series only the
     episodes with a genetic story.
