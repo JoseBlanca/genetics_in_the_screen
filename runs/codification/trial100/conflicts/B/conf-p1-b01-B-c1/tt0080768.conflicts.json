@@ -1,0 +1,111 @@
+{
+  "imdb_id": "tt0080768",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Operation Phoenix makes MM-88, which kills almost all humanity",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["OP", "AG", "GA"],
+      "victims": ["HU", "PR", "ME", "SS"],
+      "acts": [2],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 6, 9, 12, 15], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["AG member_of OP", "GA member_of OP"], "abstract": ["PB", "ID"]}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the theft of MM-88 hidden from the President",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["GA", "OP"],
+      "victims": ["PR", "ME", "HU"],
+      "acts": [4, 11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 10, 11, 14, 15], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["GA member_of OP", "RK works_under GA", "ME works_under RK"], "abstract": ["KT"]}
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Meyer committed to silence him",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["OP"],
+      "victims": ["ME"],
+      "acts": [11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [10, 11, 14], "dossier": ["\"No, no! I'm not crazy! It's not me, it's them!\""]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["ME works_under RK"], "abstract": ["KT"]}
+      }
+    },
+    {
+      "code": "MT-B3",
+      "conflict": "Latour keeps a live MM-88 sample aboard to make a vaccine",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "many_people", "at_stake": "the submarine crew and the sanctuary exposed to the virus", "bearers": ["NE"], "acts": []},
+        {"value": "welfare", "whose": "many_people", "at_stake": "a vaccine for all the survivors", "bearers": ["LA"], "acts": [17, 18]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [17, 18, 19], "dossier": ["Latour: \"I ask of you - do not eject the sample! ... There is no danger as long as we keep it isolated.\""]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": ["LA member_of AS"], "abstract": []}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare outcome: Garland's death in the pandemic comes only from wikipedia_fr; the geneticist's fate is not given; 'defeated' read from the violators' world being destroyed by their own creation",
+    "MV-welfare claimed_good security (a weapon system): not granted, Garland and Rankin lie about it; the broken 1981 ban (act 1, 'defies ban' on act 2) and Krause's 'Frankenstein monster' line could add MV-security or MV-received_order, but neither is weighed in a scene of its own beyond the title card and one line",
+    "MV-welfare violators: the theft (act 3, agent not stated) and the buyers' release in the crash (act 9, unforeseen) also lead to the pandemic; not counted as violators of the made threat",
+    "MV-freedom kept apart from MV-knowledge because Meyer's internment is weighed in a scene of its own (his protest; 'incurably sane'); could be folded into the cover-up",
+    "MT-B3 (the sample): the captain who objects is not a participant; bearer is the Nereid crew (NE) with no act of its own (the warning is only the 'defies: warning' on act 17); the poles are the same survivors' welfare at risk now against a vaccine later, which fits B3's 'waiting' only loosely",
+    "the Nereid's sinking of the infected Soviet submarine (act 13) not coded: one line, no one weighs it",
+    "Krause's death (act 8) not coded: his conscience act (act 7) defies his state, but the soldiers' killing is not shown as harm from the making"
+  ]
+}

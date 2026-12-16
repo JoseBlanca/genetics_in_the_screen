@@ -87,3 +87,77 @@ Plan change 2026-12-16 (before any facts agent): every series gets an agent of i
 commit subjects in its context. A commit subject naming a ruling about a trial work (9c90b40d, on
 We Need to Talk About Kevin) reached fact-p1-b03-c1; it was in the starting context of all 16 phase-1 facts coders (launched after it), so the Kevin codings of both b03 coders are not blind on scope. From now on, while trial agents run, commit
 subjects name no work and no ruling ("trial100: rulings update", "trial100: phase-2 facts").
+
+| conf-p1-b01-A-c1 | opus | 2026-12-16 | done: 9 entries over 5 works |
+| conf-p1-b01-A-c2 | opus | 2026-12-16 | done: 12 entries over 5 works |
+| conf-p1-b01-B-c1 | opus | 2026-12-16 | done: 12 entries over 5 works |
+| conf-p1-b01-B-c2 | opus | 2026-12-16 | done: 15 entries over 5 works |
+| conf-p1-b02-A-c1 | opus | 2026-12-16 | done: 13 entries over 5 works |
+| conf-p1-b02-A-c2 | opus | 2026-12-16 | done: 13 entries over 5 works |
+| conf-p1-b02-B-c1 | opus | 2026-12-16 | done: 15 entries over 5 works |
+| conf-p1-b02-B-c2 | opus | 2026-12-16 | done: 14 entries over 5 works |
+| conf-p1-b03-A-c1 | opus | 2026-12-16 | done: 9 entries over 5 works |
+| conf-p1-b03-A-c2 | opus | 2026-12-16 | done: 8 entries over 5 works |
+| conf-p1-b03-B-c1 | opus | 2026-12-16 | done: 10 entries over 5 works |
+| conf-p1-b03-B-c2 | opus | 2026-12-16 | done: 9 entries over 5 works |
+| conf-p1-b04-A-c1 | opus | 2026-12-16 | done: 4 entries |
+| conf-p1-b04-A-c2 | opus | 2026-12-16 | done: 3 entries |
+| conf-p1-b04-B-c1 | opus | 2026-12-16 | done: 3 entries |
+| conf-p1-b04-B-c2 | opus | 2026-12-16 | done: 3 entries |
+| conf-p1-b05-A-c1 | opus | 2026-12-16 | done: 2 entries |
+| conf-p1-b05-A-c2 | opus | 2026-12-16 | done: 2 entries |
+| conf-p1-b05-B-c1 | opus | 2026-12-16 | done: 2 entries |
+| conf-p1-b05-B-c2 | opus | 2026-12-16 | done: 2 entries |
+| conf-p1-b06-A-c1 | opus | 2026-12-16 | done: 11 entries |
+| conf-p1-b06-A-c2 | opus | 2026-12-16 | done: 14 entries |
+| conf-p1-b06-B-c1 | opus | 2026-12-16 | done: 13 entries |
+| conf-p1-b06-B-c2 | opus | 2026-12-16 | done: 16 entries |
+| conf-p1-b07-A-c1 | opus | 2026-12-16 | done: 5 entries |
+| conf-p1-b07-A-c2 | opus | 2026-12-16 | done: 4 entries |
+| conf-p1-b07-B-c1 | opus | 2026-12-16 | done: 4 entries |
+| conf-p1-b07-B-c2 | opus | 2026-12-16 | done: 4 entries |
+| conf-p1-b08-A-c1 | opus | 2026-12-16 | done: 9 entries (read all 20 episode dossiers) |
+| conf-p1-b08-A-c2 | opus | 2026-12-16 | done: 9 entries |
+| conf-p1-b08-B-c1 | opus | 2026-12-16 | done: 10 entries (read 12 of 20 episode dossiers) |
+| conf-p1-b08-B-c2 | opus | 2026-12-16 | done: 8 entries |
+| conf-p1-b04-B-adj | opus | 2026-12-16 | done: 3 entries, 2 minor disagreements settled |
+| conf-p1-b04-A-adj | opus | 2026-12-16 | done: 3 entries, 4 disagreements settled |
+| conf-p1-b05-A-adj | opus | 2026-12-16 | done: 2 entries, 3 field disagreements settled |
+| conf-p1-b05-B-adj | opus | 2026-12-16 | done: 2 entries, 2 field disagreements settled |
+| conf-p1-b03-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b07-A-adj | opus | 2026-12-16 | done: 3 entries, 5 disagreements settled |
+| conf-p1-b07-B-adj | opus | 2026-12-16 | done: 4 entries, 2 disagreements settled |
+| conf-p1-b02-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b08-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b01-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b06-A-adj | opus | 2026-12-16 | running |
+| conf-p1-b08-B-adj | opus | 2026-12-16 | running |
+| conf-p1-b02-B-adj | opus | 2026-12-16 | running |
+| conf-p1-b06-B-adj | opus | 2026-12-16 | running |
+| conf-p1-b01-B-adj | opus | 2026-12-16 | running |
+| conf-p1-b03-B-adj | opus | 2026-12-16 | running |
+
+| tags-p1-b01-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b01-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b01-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b01-B-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b02-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b02-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b02-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b02-B-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b03-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b03-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b03-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b03-B-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b04-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b04-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b04-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b04-B-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b05-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b05-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b05-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b05-B-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b06-A-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b06-A-c2 | haiku | 2026-12-16 | running |
+| tags-p1-b06-B-c1 | sonnet | 2026-12-16 | running |
+| tags-p1-b06-B-c2 | haiku | 2026-12-16 | running |

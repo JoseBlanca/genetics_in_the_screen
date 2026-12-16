@@ -1,0 +1,87 @@
+{
+  "imdb_id": "tt8782974",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "does royal blood make Lizzy a princess",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "royal blood makes her a princess",
+         "bearers": ["LZ"], "acts": [3]},
+        {"value": "will", "whose": "not_applicable", "at_stake": "special because she is herself, not her relations",
+         "bearers": ["JU"], "acts": [12]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "open",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 9, 11, 12, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["MO genetic_parent_of LZ"], "abstract": ["ID", "KA"]},
+          {"relations": ["JU rearing_parent_of LZ"], "abstract": ["KT"]}
+        ]
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Lizzy harms those in the way of her princess fantasy",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["LZ"],
+      "victims": ["ML", "RI"],
+      "acts": [8, 10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 5, 6, 8, 10, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "not_stated",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": [], "abstract": ["ID"]}
+      }
+    },
+    {
+      "code": "MT-A2",
+      "conflict": "was it a mistake to do the genetic test",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "kin", "at_stake": "Lizzy's peace of mind and grip on reality",
+         "bearers": ["JU"], "acts": [7]},
+        {"value": "knowledge", "whose": "one_person", "at_stake": "Lizzy's ancestry and medical history",
+         "bearers": ["JU"], "acts": [1, 2]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [1, 2, 7, 11, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {"relations": ["JU rearing_parent_of LZ"], "abstract": ["PT"]},
+          {"relations": ["FA genetic_parent_of LZ"], "abstract": ["KA"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "AC-H1 pole 2 'will' is the closest value for Julianna's 'you are special and terrific because you're you' (act 12): it denies blood's claim but is not quite self-authorship; nurture (neglect, per Greg) is never argued as what made her",
+    "AC-H1 borne_out open: the test (acts 9, 11) refutes the nature claim (idea ID borne_out no: 'too far removed to have a title'), yet the title is still decided by descent, and no other force is shown to make her what she is; a coder may read 'will'",
+    "AC-H1 as code at all: the claim is about a status (a title) fixed by birth, which the appendix lists under 'role fixed by birth'; it is not about character",
+    "MV-welfare on the thread only because the harms are driven by her belief in her genetic ancestry (fact coding by_heredity yes); a coder may hold them off the thread as a child's ordinary misbehaviour",
+    "MV against NV: she 'loses her grip on reality' and ends in treatment, a possible harm without will (§6.2), but her acts are intentional (threat, struggle for the phone) and she confesses, so MV with outcome redeemed",
+    "acts 5 and 6 (classmate's allergy, the ruined painting) have a contested agent: cited in evidence only; the poison ivy is only prepared, not coded",
+    "MT-A2 rests on Julianna's 'maybe it was a mistake to do the genetic tests' in a scene with Allie and her 'you were special long before we took those tests'; answer open because the resolution neither undoes the test nor endorses it, and further knowledge (act 11) helps end the delusion"
+  ]
+}

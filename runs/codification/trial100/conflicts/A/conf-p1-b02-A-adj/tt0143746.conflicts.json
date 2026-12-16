@@ -1,0 +1,74 @@
+{
+  "imdb_id": "tt0143746",
+  "entries": [
+    {
+      "code": "AC-G1",
+      "conflict": "was Molly made into a person by the cells, or always one",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "Molly before the cells as less than a person",
+         "bearers": ["BU"], "acts": [7]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Molly a person as she is, autistic",
+         "bearers": ["SB", "BU"], "acts": [8, 9]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 6, 7, 8, 9], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"pole_1": ["TH"], "pole_2": []},
+        "situation": "made"
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Molly's immune system rejects the engineered cells and she regresses",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": ["MO"],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 6], "dossier": ["After a few months her brain begins to reject the transplanted cells and she regresses"]},
+      "other": {
+        "framing_disputed": "no",
+        "cited": {"violation": ["KR"]},
+        "outcome": "lost",
+        "source": "natural"
+      }
+    }
+  ],
+  "doubts": [
+    "AC-G1 situation: 'made' (a changed being the work may define by its making: 'You made her into a person'); 'lost' arguable, since the regression threatens the person the cells brought out. Pole 1 'thing' is the closest value for 'not yet a person'.",
+    "NV: the rejection is an outcome of act 2, not a separate harming act, so acts []; the doctors are not condemned ('You knew that in the beginning'). Could be no entry if the regression is read as the procedure's foreseen risk.",
+    "Experimental surgery ('lab rats' against 'we're breaking new ground') considered for MT-C1 or MV-dignity, not coded: the treatment is for Molly herself (6.4 one patient: prudence) and the knowledge claim is one line.",
+    "MT-A1 (accepting Molly's autism against the cure, P4 third clause) considered, not coded: no one names the cure as wrong, the acceptance follows the body's rejection, and the regression is shown as a loss.",
+    "MT-D3 (Buck's own life against caring for his sister) considered, not coded: only 'Struggling to cope' in the dossier, no act in the facts."
+  ],
+  "adjudication": [
+    {"code": "AC-G1", "conflict": "was Molly made into a person", "issue": "borne_out",
+     "analyst_1": "situation made; evidence 2, 7, 8, 9", "analyst_2": "situation lost; evidence 2, 6, 7, 8, 9",
+     "decision": "situation made; evidence 2, 6, 7, 8, 9",
+     "reason": "The claim disputed is whether the therapy made her a person (Buck: 'You made her into a person'; Susan: 'She was always a person'), a changed being defined by its making, not a person who may no longer be one; the rejection (6) is what prompts the exchange."},
+    {"code": "NV", "conflict": "immune rejection and regression", "issue": "participants",
+     "analyst_1": "victims MO, BU; dossier quote of the immune line", "analyst_2": "victims MO; dossier quote of the regression",
+     "decision": "victims MO; the regression quote",
+     "reason": "The harm the dossier shows is Molly's regression; Buck's distress (fact 6 mind harm) ends in his acceptance and a bond gained (fact 9), so it is not dwelt on as his loss, and the quote should show the harm itself."},
+    {"code": "MT-C1", "conflict": "Molly as a test subject", "issue": "presence",
+     "analyst_1": "MT-C1, secondary, answer open", "analyst_2": "no entry (doubt)",
+     "decision": "no entry; recorded as a doubt",
+     "reason": "Facts 1-3 give the procedure the purpose heal for Molly herself, so test 6.4 ('one patient': prudence, no tension) applies, and Susan's 'We learned so much' is a single line answered by a single objection (P1)."},
+    {"code": "MT-A1", "conflict": "accepting Molly's autism against the cure", "issue": "presence",
+     "analyst_1": "MT-A1, central, answer pole_1, implicit", "analyst_2": "no entry (doubt)",
+     "decision": "no entry; recorded as a doubt",
+     "reason": "P4 is not met: no one names the cure as wrong, Buck's acceptance (fact 9) follows the body's rejection rather than a choice against mastery, and both analysts code the regression as a loss (NV lost), which contradicts presenting autism as an order to be accepted."}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "imdb_id": "tt1021759",
+  "entries": [
+    {
+      "code": "MT-D3",
+      "conflict": "a bright mate for the children's sake or love for Dobie",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "welfare", "whose": "kin", "at_stake": "the future children's intelligence", "bearers": ["ZE", "DO", "PR"], "acts": [3, 5, 6, 8]},
+        {"value": "welfare", "whose": "own", "at_stake": "Zelda's love and life with Dobie", "bearers": ["ZE", "DO"], "acts": [10, 11, 12, 13]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [3, 5, 6, 8, 9, 10, 11, 12, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": ["DO partner_of ZE"], "abstract": ["ID", "ID2"]},
+          {"relations": ["DO partner_of ZE"], "abstract": ["KN"]}
+        ]
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "does heredity decide intelligence",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "bright parents produce bright offspring", "bearers": ["PR", "CH", "DO"], "acts": [1, 3, 4, 5]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "other factors 'very important too'; heredity not foolproof", "bearers": ["PR", "ZE"], "acts": [3, 13]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "open",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 5, 9, 13], "dossier": ["Professor: \"I'm not trying to tell you that heredity is the only factor that counts. Of course, there are others, and they are very important too. But you can't discount heredity.\""]},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["OF genetic_parent_of CH"], "abstract": ["ID"]},
+          {"relations": [], "abstract": ["ID"]}
+        ]
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "the professor rigs his heredity demonstration to keep the couple together",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "belonging", "whose": "community", "at_stake": "Dobie and Zelda kept together", "bearers": ["PR"], "acts": [9]},
+        {"value": "integrity", "whose": "own", "at_stake": "his standing as an honest scientist ('not much of a scientist')", "bearers": ["PR"], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [9, 12], "dossier": ["\"Obviously, I'm not much of a scientist lousing up an experiment this way. But I figure we can stretch science a little bit if it means keeping you two together\""]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {"relations": ["DO partner_of ZE"], "abstract": []},
+          {"relations": [], "abstract": ["KN"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MT-D3 vs no entry: the comedy may mock heredity-based mate choice (thoroughbreds, the Osborne line, royal blood thinning), which would leave the heredity side ungranted; kept because the professor, whom the work presents as 'always right', argues heredity straight and Zelda acts on it in scenes of her own",
+    "MT-D3 pole 2: Zelda's love for Dobie is a bond (belonging), which §5 does not list for a D3 pole 2; coded welfare (her happiness) as the closest listed good",
+    "MT-D3 bearer DO: Dobie argues the heredity pole only as a pretext to be rid of Zelda (act 5, motive liberty); kept as bearer because he argues it in the scene",
+    "AC-H1 pole 2 'nurture': the professor names unspecified 'other factors' and Zelda says heredity 'isn't all that foolproof'; neither names upbringing; the decisive race is rigged so the test never runs, hence borne_out open",
+    "MT-D1 (professor): a confession in the last scene, kept secondary; pole 2 could be knowledge (science's) rather than integrity, but D1's pole 2 lists integrity, and his words are about being a poor scientist; remainder yes is light (said as a joke)",
+    "Dobie's lie to Zelda (act 5) and the eugenic Osborne line (act 2) not coded as MV: comic, no harm weighed"
+  ]
+}

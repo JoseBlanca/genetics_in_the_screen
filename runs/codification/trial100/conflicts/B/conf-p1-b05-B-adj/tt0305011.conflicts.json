@@ -1,0 +1,77 @@
+{
+  "imdb_id": "tt0305011",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "the Board raises the clones as a secret military experiment and comes to take them",
+      "unit": "Cloney Island",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BD"],
+      "victims": ["CL", "ABE", "JOAN", "GAN", "JFK"],
+      "acts": [1, 4, 28],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 4, 12, 27, 28, 29, 30], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["SC works_under BD", "ORIG genetic_source_of CL"], "abstract": ["PR"]}
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "living up to the clonefather: does the original's DNA make the clone",
+      "unit": "Clonefather",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable",
+         "at_stake": "the clone has its original's character and gifts (Lincoln's peacemaking, Joan's voices, JFK's caring leadership)",
+         "bearers": ["ABE", "JOAN", "JFKD", "LINC"], "acts": [9, 10, 22, 23, 26]},
+        {"value": "will", "whose": "not_applicable",
+         "at_stake": "the clones make themselves otherwise (Gandhi the party machine, Joan the goth)",
+         "bearers": ["GAN", "JOAN"], "acts": [6, 10]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "will",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 8, 9, 10, 11, 22, 23, 26], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["ORIG genetic_source_of CL", "ABE shares_genome_with LINC"], "abstract": ["ID1"]},
+          {"relations": [], "abstract": ["ID1"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "thin unit: GESH. The wager (14-15), Geshy's kidnapping (16) and Geshy's rampage (20-21) are on the thread (a creature engineered by CP, 3) but are sight gags no scene weighs as a wrong (sheet §1 mockery, §3 MV); a made-threat MV-welfare by CP, or an AC-H1 on ID2 (engineered superhumans against clones, 72-1, a sports bet) were weighed by both analysts and left out",
+    "Cloney Island: Scudworth's own Cloney Island plan (7, 27) not coded as a second MV-dignity: it never goes beyond a model, a funding request and a tape, is never begun on the clones and is mocked, not weighed (§3 'a threat never carried out'); alternative a secondary MV-dignity by SC, claimed_good possession, outcome no_ending",
+    "Cloney Island MV-dignity: SC is co-agent of 1 and 4 (paid monitor) but his aim differs and at the climax he stops the Board; violator kept to BD (alternative [BD, SC], outcome mixed). The work's weighing of the harm is near the threshold in a comic satire: it rests on the finale (the Board claims the clones' 'collective asses', a protest that they are 'not ready', the Board stopped)",
+    "Cloney Island: the prom freeze (30) confines the clones but is framed as the rescue from the Board and not judged (cliffhanger); no MV-freedom or MT-D2. The Board's attempt on Scudworth (24) is off the thread",
+    "Clonefather AC-H1 borne_out 'will' rather than 'together' or 'open': the facts give ID1 borne_out mixed, decided by will and circumstances; Abe's DNA claim fails at once (23, 26), Joan's 'inherited' voices are radio (11), Gandhi and Joan remake themselves (6, 10); the echoes of the originals are jokes, a dream (Gandhi's hunger-strike win) and a vision (22)",
+    "Clonefather: JFK blames his macho behaviour on his foster fathers and one says 'Baby was born that way' (ep. 1 dossier), a nature-nurture aside with no act in the fact coding; not enough for a nurture pole. Abe's 'genetic duplicate ... not fit to be president' (8) denies the inherited gift as an evasion, not self-authorship: cited in evidence only. No AC-G2: Abe as 'replica' and 'my son' is never argued to be Lincoln himself"
+  ],
+  "adjudication": [
+    {"code": "AC-H1", "conflict": "living up to the clonefather: does the original's DNA make the clone", "issue": "poles",
+     "analyst_1": "pole 2 will; bearers GAN, JOAN, acts 6, 10; pole 1 acts 9, 10, 22, 23, 26; pole 2 cites ID1",
+     "analyst_2": "pole 2 nurture+will; bearers GAN, ABE, acts 6, 8; pole 1 acts 9, 10, 22, 23; pole 2 cites none",
+     "decision": "pole 2 will, bearers GAN and JOAN (acts 6, 10); pole 1 adds act 26; pole 2 cites ID1",
+     "reason": "No act stages upbringing shaping a clone (the foster fathers' 'born that way' aside has no fact), while the dossier has Gandhi 'reinventing himself' against his clonefather's expectations (synopsis; act 6) and Joan saying 'instead, I became a cynical, angst-ridden goth girl' (act 10); Abe's 'not fit to be president' (8) is an evasion denying the gift, not self-authorship, and act 26 ('this replica of the original Abe Lincoln') argues for ID1."},
+    {"code": "AC-H1", "conflict": "living up to the clonefather: does the original's DNA make the clone", "issue": "borne_out",
+     "analyst_1": "will",
+     "analyst_2": "together",
+     "decision": "will",
+     "reason": "Every staged test of the nature claim fails in the story world (Abe's DNA claim undercut at once, 23; recital pelted, 26; Joan's voices are radio, 11), and the only counter-echoes are jokes, a drug dream and a vision, which the facts' 'decided_by: will, circumstances' does not turn into a joint verdict with nature."}
+  ]
+}

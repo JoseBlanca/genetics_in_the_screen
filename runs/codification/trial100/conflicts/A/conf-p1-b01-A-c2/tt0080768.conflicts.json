@@ -1,0 +1,61 @@
+{
+  "imdb_id": "tt0080768",
+  "entries": [
+    {
+      "code": "MV-welfare", "conflict": "MM-88, an engineered doomsday virus, made and lost", "unit": "not_applicable",
+      "centrality": "central", "poles": [],
+      "violator": ["OP", "AG"], "victims": ["HU", "PR", "ME", "SS"], "acts": [2, 12],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 6, 9, 12, 15, 18, 19], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["PB", "ID"]}, "claimed_good": "security", "vice": "recklessness",
+                "by_omission": "no", "torn": "no", "outcome": "defeated", "outcomes": {}}
+    },
+    {
+      "code": "MV-received_order", "conflict": "the 'Frankenstein monster' made by re-assembling DNA", "unit": "not_applicable",
+      "centrality": "secondary", "poles": [],
+      "violator": ["OP", "AG"], "victims": ["HU"], "acts": [2],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 6], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["ID", "PB"]}, "claimed_good": "security", "vice": "hubris",
+                "by_omission": "no", "torn": "no", "outcome": "defeated", "outcomes": {}}
+    },
+    {
+      "code": "MV-knowledge", "conflict": "the cover-up of Operation Phoenix and the theft", "unit": "not_applicable",
+      "centrality": "secondary", "poles": [],
+      "violator": ["GA", "OP"], "victims": ["PR", "ME"], "acts": [4, 11],
+      "answer": "not_applicable", "borne_out": "not_applicable", "mode": "not_applicable",
+      "evidence": {"actions": [4, 10, 11, 14, 15], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "cited": {"violation": ["KT", "KF"]}, "claimed_good": "not_stated", "vice": "cover_up",
+                "by_omission": "no", "torn": "no", "outcome": "defeated", "outcomes": {}}
+    },
+    {
+      "code": "MT-A2", "conflict": "Latour keeps a live MM-88 sample to make a vaccine", "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "security", "whose": "community", "at_stake": "the sanctuary kept free of the virus",
+         "bearers": ["NE"], "acts": []},
+        {"value": "knowledge", "whose": "humankind", "at_stake": "the virus studied and a vaccine made",
+         "bearers": ["LA"], "acts": [17, 18, 19]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_2", "borne_out": "not_applicable", "mode": "opposition",
+      "evidence": {"actions": [17, 18, 19], "dossier": ["\"Was I wrong ... to allow Letour to bring that viral sample into our sanctuary\""]},
+      "other": {"framing_disputed": "no",
+                "cited": {"pole_1": [], "pole_2": ["VA"]}, "remainder": "no"}
+    }
+  ],
+  "doubts": [
+    "MV-welfare violators: the makers (Operation Phoenix and its geneticist); the agents who carried the stolen sample (TH, action 9) not included: their release is an unforeseen crash and their aim (acquiring it) is staged apart",
+    "MV-welfare outcome defeated by Garland's confession to the President (action 15); the makers' own deaths are not shown",
+    "MV-received_order or MV-security: the on-screen 1981 ban on creating new viruses is a ban kept out of fear of harm (security), but Krause frames the making itself as 'a Frankenstein monster' and the idea is borne out; received_order chosen, near the threshold",
+    "MV-knowledge on the thread because the concealed knowledge is of the engineered virus and the delay lets it spread; Meyer's internment (action 11) folded in as the cover-up's means, not a separate MV-freedom",
+    "MT-A2 pole 1 value: security (the captain's and survivors' fear of the sample), not in the sheet's list of veil goods for MT-A2; the bearer (the Nereid's captain, in NE) has no action of his own: his warning is only in action 17's defies",
+    "MT-A2 or MT-B3: no count decides (the same community risks and benefits), so the risky inquiry against the community's safety; answer pole_2 (the vaccine works)",
+    "Krause's deception by the buyers (action 5) and his death (action 8) not coded: not dwelt on as a wrong in the dossier",
+    "the Nereid sinking the infected Soviet submarine (action 13) not coded: one line in the dossier, the crew's loss not weighed (P1)",
+    "the nuclear plot (ARS, earthquake) off the genetic thread (P0)"
+  ]
+}
