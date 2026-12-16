@@ -228,3 +228,64 @@ out, as instructed), `1_foundations.md` (creators' view, evidence, units), `pilo
     `heredity_stance`; `1_foundations.md`'s document table and map of terms predate the layered
     order; `6_tensions_and_violations.md` §14 ("a tension's answer is derived from pole-tagged
     judgements") is obsolete under the layered order and was ignored.
+
+# Notes on sheet A (tags, trial)
+
+Sources: `tags_review.md` (every tag and meaning), `pipeline_spec.md` §3–§4, `1_foundations.md`
+(Evidence, Units), `trials/tags/tag_list.json`, `trials/tags/coder_format.md`. Where
+`tags_review.md` gives no meaning (most content tags, `genetic_disease`, `gene_therapy`), the meaning
+is taken from its named source `agents/tags_vocabulary_draft.md` (trace `D`) or from the derivation
+rule in `pipeline_spec.md` §4, written as what makes the tag `yes`; no tag added, dropped or renamed.
+
+## Design choices
+
+1. `tags.md`, 104 lines: general rules G1–G8, a three-question key, one row per tag (48) in the
+   three groups of `tags_review.md`, five near-miss pairs. † marks the 20 tags derived in production;
+   they are coded by the same rule.
+2. **Definitions of derived tags follow their derivation**, so that the calibration compares like
+   with like: `eugenics` needs selection for a population; `genetic_discrimination` includes made or
+   mutant beings shown as a group set apart (`social_axis: minority_allegory`); `human_experimentation`
+   needs the research to be shown as a wrong (it is derived from an MV entry); `dystopian_future`
+   needs a future time and a genetic order imposed or normalised with unequal or imposed access.
+3. **Series (G7):** `yes` if the tag holds for the continuing story or any genetic arc or
+   stand-alone genetic episode the dossier describes. This matches the facts derivations ("any
+   action of the work") rather than the pooled-vote rule of `1_foundations.md` Units, which is for
+   judgements.
+
+## Unclear or overlapping definitions (for the curator)
+
+1. **`engineered_creatures` and accidental mutation.** "made or modified genetically": does an
+   animal changed by radiation or a chemical accident, with no intended act, count? The sheet says
+   it needs a human genetic act (engineering, cloning, hybridising, a mutagen experiment); a natural
+   or accidental giant animal is `mutants` only. Also unclear: humans turned into creatures (*The
+   Fly*), and made beings that are people (clones, replicants); the sheet keeps people who stay
+   people out.
+2. **`bioweapon` "organism":** does it cover engineered soldiers who are people? The sheet says no
+   (`human_enhancement` + `military`); engineered animals built as weapons count.
+3. **`heredity` and `dna_identification` both list paternity.** The sheet allows both: a test →
+   `dna_identification`; the kinship driving events → `heredity`. A paternity test that matters
+   will usually get both; tell us if one should win.
+4. **`based_on_true_story` and `real_setting`.** It is derived from `based_on_real_events`; the
+   sheet counts only a dramatised real story (`dramatised_real`), not fiction in a real historical
+   frame (`real_setting`: *The Boys from Brazil*). If `real_setting` should count, the definition
+   changes. `real_science` likewise excludes a real scientist in an invented plot.
+5. **`teen` has no source value:** `audience` in `2_facts.md` §5 is `children` · `family` · `adult`,
+   so `teen` cannot be derived from it as `pipeline_spec.md` §4 says. Either `audience` gains `teen`
+   or `teen` is coded.
+6. **`b_movie`** is partly a judgement: is a studio-made creature feature (*Deep Blue Sea*) a
+   `b_movie` because it is a creature feature, or not because it is not low-budget? The sheet takes
+   low budget as the core and excludes studio blockbusters; dossiers rarely state budgets, so
+   expect low agreement.
+7. **`twins`:** the draft said "twins or doubles"; `tags_review.md` says only `twins`. The sheet
+   counts doubles only when the story treats them as twins, so a clone and its original is
+   `cloning` alone.
+8. **`mutants` / `evolution` / `human_enhancement`** overlap for "the next step of humanity" and for
+   induced changes: the sheet uses intent (designed → `genetic_engineering`/`human_enhancement`),
+   chance (→ `mutants`) and generations (→ `evolution`); several may hold.
+9. **`gene_therapy` vs `genetic_disease`:** a non-genetic cure for a genetic disease (*Lorenzo's
+   Oil*) is `genetic_disease` only, following the facts rule that such a drug is not genetic.
+10. **`robots_ai` and biological androids** (*Blade Runner*'s replicants): the sheet sends flesh
+    made beings to `cloning`/`engineered_creatures`, not `robots_ai`; the site's old usage may
+    differ.
+11. **Centrality of content tags in genetics-light works** (`investigators` in a procedural,
+    `military` as background) remains the most judgement-laden rule; G2 lists the roles that count.

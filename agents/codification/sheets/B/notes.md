@@ -230,3 +230,67 @@ script's file and the derivation table D1–D21).
     rule in the sheet.
 20. **"An idea the story bears out → usually endorsed"** (sheet §6) comes from `2_facts.md` §1.2,
     not from `3_judgements.md`; *The Bad Seed* example (§16) applies it.
+
+# Notes on sheet B (tags, trial draft 1, 2026-12-16)
+
+`tags.md`, 104 lines. Definitions from `tags_review.md`; where it gives no meaning (`cloning`,
+`genetic_disease`, `gene_therapy`, most content tags) the sheet takes it from `pipeline_spec.md` §4,
+`2_facts.md` §5 or the draft list (`agents/tags_vocabulary_draft.md`), marked by source.
+
+## Design choices
+
+1. A four-step key per tag (contains it, central, not excluded, else doubt), then one table per
+   group with a "Not" column giving the most likely confusion and the tag it goes to.
+2. Centrality: themes by the rubric's rule (drives an event or is an explicit subject); content
+   "acts in the main plot, is where the main action happens, or the plot turns on it";
+   `post_apocalyptic` may hold by setting alone (the rubric's exception).
+3. Evidence for `b_movie`, `children_family`, `teen` is a production fact the dossier states, since
+   these tags are about the work as made and the story rule of `1_foundations.md` gives no evidence
+   for them.
+4. Series: `yes` if central in the continuing story or in any described arc or stand-alone episode
+   (a reading of `1_foundations.md`, Units, which says how facts and judgements pool units, not tags).
+5. Five near-miss pairs, all from works cited in the design documents and not in the trial lists.
+
+## Unclear or overlapping definitions (with the tags)
+
+1. **`heredity` / `dna_identification`:** both list paternity. The sheet gives a DNA test used to
+   identify to `dna_identification` and the blood tie as a plot element to `heredity`; a paternity
+   plot with a DNA test may be both. A ruling would help.
+2. **`heredity` / `nature_nurture`:** every `nature_nurture` work also has heredity in the plot; the
+   sheet lets both be `yes`. If `heredity` is meant for works without the nurture question, say so.
+3. **`engineered_creatures`:** "made or modified genetically" leaves open (a) hybrids made by
+   surgery (*The Island of Dr. Moreau* before the 1996 version), (b) animals mutated by accident
+   (radiation, a spill), (c) a person turned into a creature (*The Fly*). The sheet takes (c) as
+   yes (a hybrid) and sends (b) to `mutants`; (a) is left to the coder's doubt.
+4. **`gmo` "for industry":** unclear whether a pharma company's production organisms (*Splice*'s
+   protein-making hybrids), park attractions or lab animals count. The sheet reads it as organisms
+   made as products (food, farming, materials, drugs), not research subjects, weapons or shows.
+5. **`twins`:** `tags_review.md` gives no meaning; the draft said "twins or doubles". The sheet
+   counts a same-age clone met as a double (*The 6th Day*), not a clone born later. Clone films
+   could make `twins` overlap heavily with `cloning`; the curator may prefer natural twins only.
+6. **`robots_ai`:** biological made people the dossier may call "androids" (*Blade Runner*'s
+   replicants). The sheet says `no` unless shown as machines; needs a ruling.
+7. **`b_movie`:** "low-budget genre film, creature feature, made-for-TV monster film" can be read
+   as three alternatives (any creature feature) or as kinds of low-budget film. The sheet takes the
+   second (a studio creature film is `no`). Dossiers seldom state budgets, so this tag may rest on
+   critics' genre labels; expect low agreement.
+8. **`based_on_true_story` / `real_science` / `nazi`:** the derivation from `based_on_real_events`
+   does not say whether `real_setting` (fiction in a real frame: Nazi science) counts. The sheet says
+   only `dramatised_real`. `real_science` includes documentaries, which `0_scope.md` may exclude.
+9. **`gene_therapy`:** `pipeline_spec.md` §4 derives it from technique `biologic` or `engineering`
+   on a patient to treat, so an enzyme or vaccine treatment (*Extraordinary Measures*) is `yes`;
+   hand coders will read "gene therapy" narrowly. The sheet follows §4; calibration will show the gap.
+10. **`human_experimentation` / `animal_experimentation`:** derived from MV-dignity or MV-welfare
+    with a subject used in research, i.e. only when the work condemns it; the tags say "without valid
+    consent" and "ethically questioned". A consented but harmful trial, or a questioned but
+    uncondemned one, can differ between hand and derived values.
+11. **`eugenics` / `predictive_testing` / `genetic_discrimination`:** *GATTACA*-like worlds where
+    selection is private but general sit between eugenics (population) and individual testing. The
+    sheet lets the coder tag all three when the work shows a society shaped by selection.
+12. **`dystopian_future`:** the derivation (future time, regime imposed or normalised, access unequal
+    or imposed) is genetic; a non-genetic oppressive future (*Divergent*'s factions are partly
+    genetic) may differ. The sheet codes any oppressive future order.
+13. **`zombies` / `vampires_werewolves`:** infected hosts the work calls vampires (*I Am Legend*'s
+    source) are placed by the work's own name; works vary.
+14. **`military` / `bioweapon`:** an army that holds a pathogen makes both; the sheet keeps them
+    independent.

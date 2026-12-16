@@ -64,7 +64,7 @@ earlier outputs of the same work.
 
 The tag vocabulary was reviewed by the curator on 2026-12-16 (`tags_review.md`, the full list): one
 vocabulary in four groups, **genetics themes** (23), **content** (22: creatures, people and
-institutions, settings and plot devices), **audience and format** (10) and **genre** (Wikidata,
+institutions, settings and plot devices), **audience and format** (7) and **genre** (Wikidata,
 joined, not coded). Each tag sits in one group; a content tag applies only when the element is
 central; tags below about 30 titles are dropped or merged (`nazi` and `real_science` are kept for
 their importance). Tags are needed in full only for the fully coded titles.
@@ -77,11 +77,11 @@ has a feature, which does not depend on how the actions were split.
 | Derived from | Tags |
 |---|---|
 | facts, `technique` | `cloning`, `genetic_engineering`, `mutants` (mutagenesis, spontaneous), `predictive_testing` (molecular test in a selection or prediction), `dna_identification`, `gene_therapy` (biologic or engineering on a patient to treat), `evolution`, `engineered_pathogens` |
-| facts, `trait`, `purpose`, `social_axis`, kinship | `genetic_disease` (trait disease), `eugenics` (selection for a population, eugenic `by_heredity` acts), `genetic_discrimination` (social axis, or acts barring by heredity), `human_enhancement`, `donor_conception` |
-| facts, context | `based_on_true_story` (`based_on_real_events`), `children_family` and `teen` (`audience`), `dystopian_future` (time future and regime imposed or normalised, with access unequal or imposed), `anthology` (`coding_basis`) |
+| facts, `trait`, `purpose`, `social_axis`, kinship | `hereditary_disease` (trait disease), `eugenics` (selection for a population, eugenic `by_heredity` acts), `genetic_discrimination` (social axis, or acts barring by heredity), `human_enhancement`, `donor_conception` |
+| facts, context | `based_on_true_story` (`based_on_real_events`), `dystopia` (a regime normalised, with access unequal or imposed, in any period), `anthology` (`coding_basis`) |
 | conflicts | `nature_nurture` (an AC-H1 entry); `human_experimentation` (MV-dignity or MV-welfare with a person used in research); `animal_experimentation` (the same, with animals) |
 | site metadata | `silent`, `short`, `tv_film`, `miniseries` (year and sound, runtime, title type); `animated`, `anime` (Wikidata genre `animation`; `anime` when Japanese) |
-| coded in pass 4 | `nazi`, `engineered_creatures`, `heredity`, `bioweapon`, `pandemic`, `gmo`, `real_science`; the content tags (creatures, people and institutions, `outer_space`, `post_apocalyptic`, `courtroom`, `lab_escape`); `b_movie` |
+| coded in pass 4 | `nazi`, `engineered_creatures`, `heredity`, `bioweapon`, `pandemic`, `gmo`, `real_science`; the content tags (creatures, people and institutions, `outer_space`, `post_apocalyptic`, `courtroom`, `escape`) |
 
 Each derived tag is checked once, in calibration, against the same tag coded by hand; a mapping
 that disagrees is fixed or the tag moves to pass 4.

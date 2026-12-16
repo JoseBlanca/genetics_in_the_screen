@@ -756,6 +756,14 @@ problem (show the case); otherwise work within them.
   `children_teens` and `adult_content` dropped; bats and birds, sea creatures and reptiles merged
   into `wild_animals`; `apes` kept apart (special in bioethics); `anime` kept apart from `animated`
   (Western and Eastern works often treat technology differently); `lab_escape` kept.
+- **After the tags trial** (2026-12-16; `trials/tags/round1/report.md`): `nature_nurture` stays
+  derived from the AC-H1 entries; `eugenics` includes eugenics without technology; `mutants`
+  includes accidental or undesigned change; `twins` only natural (triplets, quadruplets); `pets`
+  only real dogs and cats; a made creature built as a weapon is a `bioweapon`; renamed:
+  `genetic_disease` → `hereditary_disease` (inherited or genetic, named as a disease or not; may go
+  with `heredity`), `lab_escape` → `escape` (from anywhere), `dystopian_future` → `dystopia` (any
+  period), `robots_ai` → `robots_cyborgs_ai`; `gmo` includes organisms for farming, industry or the
+  environment; dropped: `children_family`, `teen`, `b_movie`.
 - **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
   1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
      of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal
