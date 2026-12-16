@@ -70,7 +70,7 @@ none for relations or other participants.
 The participant's judgement record holds its starting value.
 
 `<scientist>` (each participant with `expertise` scientist or clinician):
-`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown", "turn_after": order|"none", "evidence": {…}}`.
+`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown", "turn_after": order|"none", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
 
 **Checks** (`code/validate_coding.py`, before any agreement is computed [S §5]): every ref exists
 in the facts; every entry exists in the conflicts file; a `carried` or `overridden` value's

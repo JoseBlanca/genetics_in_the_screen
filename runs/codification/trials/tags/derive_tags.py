@@ -40,8 +40,10 @@ Facts, technique
   `damage` or `modify`, or the patient of a `free` or `use` with purpose `weapon`.
 
 Facts, trait, purpose, social axis, kinship
-- hereditary_disease: an action with trait `disease`; [chosen] also a participant with
-  `genetic_status` `disease_variant` (hereditary disease, carrier status, a predicted risk).
+- hereditary_disease: an action with trait `disease` done because of heredity (`by_heredity: yes`)
+  or by a genetic technique (not contagion, biologic or unexplained, nor the making of a microbe: an infection is not hereditary;
+  `engineered_pathogens` covers it); [chosen] also a participant with `genetic_status`
+  `disease_variant` (hereditary disease, carrier status, a predicted risk).
 - eugenics: [chosen] an action with purpose `shape_heredity` with a person among its patients; or
   a `prevent` with `by_heredity: yes` or technique `selection` on a person (sterilisation, a ban on
   breeding, forgoing children because of heredity: the "eugenics without technology" of 2_facts
@@ -272,7 +274,14 @@ def derive_from_facts(F: Facts, res: Result):
     res.set("engineered_pathogens", hits, "no made microbe that harms or is made to harm")
 
     # hereditary_disease
-    hits = [F.label(a) for a in A if F.has(a, "trait", "disease")]
+    # inherited disease only: by heredity, or by a genetic technique; an infection is not hereditary
+    # (curator, 2026-12-16: engineered_pathogens covers it)
+    genetic_tech = ("selection", "cloning", "engineering", "mutagenesis", "recombination", "molecular_test",
+                    "natural_reproduction", "assisted_reproduction")
+    hits = [F.label(a) for a in A if F.has(a, "trait", "disease")
+            and (a.get("by_heredity") == "yes" or F.has(a, "technique", *genetic_tech))
+            and not any("microbe" in as_list(F.parts.get(q.get("id"), {}).get("kind"))
+                        for q in as_list(a.get("patients")) if isinstance(q, dict) and q.get("role") == "product")]
     hits += [f"participant {pid} genetic_status disease_variant" for pid, p in F.parts.items()
              if "disease_variant" in as_list(p.get("genetic_status"))]
     res.set("hereditary_disease", hits, "no action with trait disease, no disease_variant participant")

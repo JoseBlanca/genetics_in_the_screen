@@ -1,6 +1,6 @@
 # Tags sheet (A)
 
-You tag one work from its dossier: each of the 48 tags below is `yes` or `no`. Write
+You tag one work from its dossier: each tag below in `tag_list.json`'s `hand_coded_in_trial` (45) is `yes` or `no`. Write
 `<imdb_id>.tags.json` as `coder_format.md` says (every tag once, one evidence line per `yes`,
 `doubts`). Bracketed traces (`[T themes]`) are for the sheet's editors; skip them.
 † = calibration only: derived from another pass in production. Code it here exactly like the others.

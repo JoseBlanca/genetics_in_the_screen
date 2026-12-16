@@ -899,3 +899,18 @@ problem (show the case); otherwise work within them.
    basis "no genetics", purpose population control) wait for phase 2: added only if they recur.
 5. Commit subjects reach every agent's starting context: while trial agents run they name no work
    and no ruling.
+
+## The 100-work trial: phase-1 conflicts and tags (curator, 2026-12-16; `runs/codification/trial100/compare/`)
+
+1. Sheet B for conflicts and tags (more reliable in conflicts; tags tied); the final choice waits
+   for the judgements stage, run on both sheets.
+2. `hereditary_disease` (derived) only for an inherited disease: an action with trait `disease`
+   done by heredity or by a genetic technique, not the making of a microbe; or a participant
+   with `genetic_status` `disease_variant`. Infections are `engineered_pathogens`.
+3. Genetic thread (conflicts P0 / §3): not a response to a genetic act's consequences that is
+   itself no genetic act and makes no being (a state seizing ordinary IVF embryos after a virus
+   made people infertile; killings in a scramble for a made weapon), nor a dispute where genetics
+   is only the topic (a free-speech fight in a GM-food debate).
+4. Judgements §10: each scientist or clinician who does genetic work gets a `description`: three
+   to six sentences on how the work presents them, as a person and as a scientist, from the
+   enrichment and the facts, with source labels, in the work's own terms; no predefined labels.

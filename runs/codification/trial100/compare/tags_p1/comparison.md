@@ -80,7 +80,7 @@ Alpha (percent agreement). Few-yes: fewer than 3 works with a yes from any coder
 | human_enhancement | 4 | 4 | 0.895, 0.692, 1 | 0.900 (+1/-1) | 0.850 (+1/-2) | 0.900 (+1/-1) | 0.850 (+1/-2) |
 | mutants | 2 | 3 | 0.947, 0.776, 1 | 0.900 (+0/-2) | 0.900 (+0/-2) | 0.950 (+0/-1) | 0.900 (+0/-2) |
 | nature_nurture | 0 | 0 | undefined, undefined, 0 | undefined (+0/-0) | undefined (+0/-0) | undefined (+0/-0) | undefined (+0/-0) |
-| hereditary_disease | 8 | 2 | 0.632, 0.008, 1 | 0.600 (+7/-1) | 0.650 (+6/-1) | 0.700 (+6/-0) | 0.600 (+7/-1) |
+| hereditary_disease | 5 | 2 | 0.789, 0.229, 1 | 0.750 (+4/-1) | 0.800 (+3/-1) | 0.850 (+3/-0) | 0.750 (+4/-1) |
 | predictive_testing | 4 | 2 | 0.900, 0.618, 0 | 0.850 (+3/-0) | 0.950 (+1/-0) | 0.900 (+2/-0) | 0.950 (+1/-0) |
 | donor_conception | 1 | 1 | 1.000, 1.000, 0 | 1.000 (+0/-0) | 1.000 (+0/-0) | 1.000 (+0/-0) | 1.000 (+0/-0) |
 | genetic_discrimination | 3 | 3 | 0.900, 0.618, 0 | 0.900 (+1/-1) | 0.850 (+0/-3) | 0.900 (+1/-1) | 0.900 (+1/-1) |
@@ -106,10 +106,7 @@ Per coder: percent agreement with the derived value (+derived yes where the code
 | tt27599713 | human_enhancement | yes | no | no | no | no | no |  |
 | tt0305011 | mutants | no | tie | yes | yes | no | no |  |
 | tt0866432 | mutants | no | yes | yes | yes | yes | yes |  |
-| tt0076458 | hereditary_disease | yes | no | no | no | no | no |  |
-| tt0080768 | hereditary_disease | yes | no | no | no | no | no |  |
 | tt0143746 | hereditary_disease | yes | no | no | no | no | no |  |
-| tt0271946 | hereditary_disease | yes | no | no | no | no | no |  |
 | tt0866432 | hereditary_disease | yes | tie | no | yes | yes | no |  |
 | tt13634792 | hereditary_disease | no | yes | yes | yes | no | yes |  |
 | tt3314228 | hereditary_disease | yes | no | no | no | no | no |  |

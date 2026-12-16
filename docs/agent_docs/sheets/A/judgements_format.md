@@ -61,6 +61,7 @@ The coder records only the fields below. The portrayal, the stances and the site
 | `participant`, `unit` | id; unit label or `not_applicable` |
 | `weighs_people_first` | `yes` · `no` · `not_shown` (default `not_shown`) |
 | `repents_after` | `order` of the act of repentance after a violation (regret in words or acts), or `none` |
+| `description` | three to six sentences, with source labels (sheet §10); `not_applicable` for a scientist who does no genetic work |
 | `evidence` | as for judgements; all `[]` when both values are defaults |
 
 ### Aim (only a practitioner whose genetic acts fall in more than one `research_purpose` class, §4 D9)
