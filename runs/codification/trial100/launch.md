@@ -63,3 +63,22 @@ sheets), `tags`.
 | followup-p2/dark_angel | opus | 2026-12-16 | done: 17 more episode dossiers (all 42 now), series file updated; 4 more mislabelled OPUS files; C.R.E.A.M. dialogue wanted |
 | followup-p2/riverdale | opus | 2026-12-16 | done: 6 more episode dossiers (S2E15-16 Chic test, S4E4/S4E8 chimerism, S5E17 DNA kinship, S6E16 paternity), series file rebuilt; questions incl. a forensic-DNA rule |
 | followup-p2/atlantis | opus | 2026-12-16 | done: 6 more episode dossiers (Travelers, The Lost Tribe, Enemy at the Gate, Sanctuary, Irresistible, Harmony), Hot Zone and Coup D'etat kept, series file updated; borderline ones kept under ruling 15 |
+
+Plan change 2026-12-16 (before any facts agent): every series gets an agent of its own in every stage, as in enrichment (a series now carries up to 77 episode dossiers). Enrichment batches unchanged.
+
+| fact-p1-b01-c1 | opus | 2026-12-16 | running |
+| fact-p1-b01-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b02-c1 | opus | 2026-12-16 | running |
+| fact-p1-b02-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b03-c1 | opus | 2026-12-16 | running |
+| fact-p1-b03-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b04-c1 | opus | 2026-12-16 | running |
+| fact-p1-b04-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b05-c1 | opus | 2026-12-16 | running |
+| fact-p1-b05-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b06-c1 | opus | 2026-12-16 | running |
+| fact-p1-b06-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b07-c1 | opus | 2026-12-16 | running |
+| fact-p1-b07-c2 | sonnet | 2026-12-16 | running |
+| fact-p1-b08-c1 | opus | 2026-12-16 | running |
+| fact-p1-b08-c2 | sonnet | 2026-12-16 | running |

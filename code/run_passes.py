@@ -90,13 +90,16 @@ def make_plan(trial: Path, batch=None, models=None) -> dict:
             if stage == "enrich":
                 n_coders = 1
             tracks = ["A", "B"] if (stage in TRACKED and phase == 1) else (["chosen"] if stage in TRACKED else [None])
-            chunks = [(c, 1) for c in batches(ids, batch[stage])]
-            if stage == "enrich":  # a series is rebuilt into episode dossiers: one agent each
-                chunks = [(c, 1) for c in batches([i for i in ids if i not in series], batch[stage])] + \
-                         [([i], 1) for i in ids if i in series]
-            elif phase == 2:  # the held-out works in batches of their own, coded twice
-                chunks = [(c, 1) for c in batches([i for i in ids if i not in held], batch[stage])] + \
-                         [(c, 2) for c in batches([i for i in ids if i in held], batch[stage])]
+            # a series, with its episode dossiers, gets an agent of its own in every stage; in
+            # phase 2 the held-out works go in batches of their own and are coded twice (not enriched)
+            twice = (lambda i: 2) if (phase == 2 and stage != "enrich") else (lambda i: 1)
+            films = [i for i in ids if i not in series]
+            if phase == 2 and stage != "enrich":
+                chunks = [(c, 1) for c in batches([i for i in films if i not in held], batch[stage])] + \
+                         [(c, 2) for c in batches([i for i in films if i in held], batch[stage])]
+            else:
+                chunks = [(c, 1) for c in batches(films, batch[stage])]
+            chunks += [([i], twice(i) if i in held else 1) for i in ids if i in series]
             for b, (chunk, times) in enumerate(chunks, 1):
                 for track in tracks:
                     for c in range(1, max(n_coders, times if stage != "enrich" else 1) + 1):
