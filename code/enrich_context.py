@@ -44,7 +44,7 @@ def dialogue(imdb_id: str) -> list[str]:
             m = json.loads((folder / meta).read_text()) if (folder / meta).exists() else {}
             out.append(f"{(folder / name).relative_to(ROOT)} ({m.get('words', '?')} words, verified: {m.get('verified', '?')})")
     if (OPUS_TEXTS / f"{imdb_id}.txt.gz").exists():
-        out.append(f"{(OPUS_TEXTS / f'{imdb_id}.txt.gz').relative_to(ROOT)} (OPUS cache, gzip; read with zcat)")
+        out.append(f"{(OPUS_TEXTS / f'{imdb_id}.txt.gz').relative_to(ROOT)} (OPUS cache, gzip; read with gzcat)")
     elif in_opus_zip(imdb_id):
         out.append(f"in the OPUS corpus: get it with `uv run code/subtitle_corpus.py get {imdb_id}`")
     return out

@@ -15,7 +15,8 @@ From Python (scripts in this directory):
 
 Command line (for agents: use this instead of fetching pages yourself):
     uv run code/webget.py URL [--raw] [--max-chars N] [--refresh]
-prints the page's visible text (or raw body with --raw).
+prints the page's visible text (or raw body with --raw). A fandom.com /wiki/ link is read through
+the wiki's API (the pages themselves answer 403).
 
 Set WEBGET_REFRESH=1 (or refresh=True) to bypass the cache and re-download.
 """
@@ -229,6 +230,20 @@ def get_text(url: str, params: dict | None = None, **kwargs) -> str:
     return html_to_text(get(url, params, **kwargs).decode("utf-8", errors="replace"))
 
 
+FANDOM_WIKI = re.compile(r"^https?://([a-z0-9.-]+)\.fandom\.com(/[a-z]{2,3}(?:-[a-z]+)?)?/wiki/([^?#]+)")
+
+
+def fandom_api(url: str) -> str | None:
+    """Fandom serves its /wiki/ pages to browsers only (403); its MediaWiki API answers. Returns
+    the API URL of the article's rendered text, or None for other sites."""
+    m = FANDOM_WIKI.match(url)
+    if not m:
+        return None
+    wiki, lang, page = m.groups()
+    return (f"https://{wiki}.fandom.com{lang or ''}/api.php?action=parse&page={page}"
+            "&prop=text&format=json&formatversion=2&redirects=1")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch a URL through the project's cache.")
     parser.add_argument("url")
@@ -236,13 +251,16 @@ def main() -> int:
     parser.add_argument("--max-chars", type=int, default=0)
     parser.add_argument("--refresh", action="store_true", help="re-download even if cached")
     args = parser.parse_args()
-    hit = cached(args.url)
+    api = fandom_api(args.url)
+    hit = cached(api or args.url)
     try:
-        body = get(args.url, retries=2, refresh=args.refresh)
+        body = get(api or args.url, retries=2, refresh=args.refresh)
     except (urllib.error.URLError, TimeoutError, OSError) as exc:
         print(f"ERROR fetching {args.url}: {exc}", file=sys.stderr)
         return 1
     text = body.decode("utf-8", errors="replace")
+    if api and not args.raw:  # the article's HTML inside the API's JSON
+        text = json.loads(text).get("parse", {}).get("text", "")
     if not args.raw:
         text = html_to_text(text)
     if args.max_chars:

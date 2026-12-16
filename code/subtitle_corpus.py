@@ -349,7 +349,7 @@ def cmd_get(args) -> int:
                 text = "\n".join(lines_of(zf.read(members[imdb]), members[imdb])) + "\n"
                 with gzip.open(out, "wt", encoding="utf-8") as f:
                     f.write(text)
-            print(f"{imdb}: {out.relative_to(ROOT)} (read with zcat)")
+            print(f"{imdb}: {out.relative_to(ROOT)} (read with gzcat)")
     return status
 
 

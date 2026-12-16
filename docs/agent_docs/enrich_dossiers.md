@@ -27,8 +27,10 @@ Never edit `works/dossiers/<id>.md`, `works/entries/`, or any file outside the o
    details when the sources were thin: check every claim you take from it against a source).
 3. The dialogue (below).
 4. **Fetch what you need**: episode articles, episode guides, fandom and wiki pages, reviews that
-   describe the characters. Only through `uv run code/webget.py URL [--max-chars N]` (cached and
-   polite; never fetch pages any other way). Save each page you use as
+   describe the characters. Find pages with WebSearch (to search only); read every page through
+   `uv run code/webget.py URL [--max-chars N]` (cached and polite; never fetch pages any other way;
+   fandom `/wiki/` links work through it). Some sites refuse automated reading (403): move on to
+   another source. Save each page you use as
    `works/sources/<id>/enrich_<n>.txt` (for an episode of a series: `works/sources/<episode_id>/…`)
    with its URL on the first line, and name it in your file's source list. Do not download
    subtitles: list missing dialogue under "Dialogue wanted".
@@ -37,7 +39,7 @@ Never edit `works/dossiers/<id>.md`, `works/entries/`, or any file outside the o
 
 Dialogue is first-hand evidence, the best there is for how a character speaks and is spoken of.
 Files (listed by `enrich_context.py`): `works/sources/<id>/dialogue/opus_en.txt` and
-`opensubtitles_en.txt`, and `cache/opus/texts/<id>.txt.gz` (read with `zcat`; episodes of series
+`opensubtitles_en.txt`, and `cache/opus/texts/<id>.txt.gz` (read with `gzcat`; plain `zcat` fails on macOS; episodes of series
 are under the episode's own id). When it says a title or episode is in the OPUS corpus, get its
 dialogue with `uv run code/subtitle_corpus.py get <id> [<id> …]` (the OPUS OpenSubtitles corpus,
 about 444,000 titles and episodes, kept locally). Search them for the characters' names and genetic terms (`gene`,
@@ -51,7 +53,9 @@ the session applies the verdicts after the batch.
 
 **Quote little.** The dossiers are not published, but dialogue is copyrighted: quote single lines
 (at most two consecutive lines), each with its speaker and a cue to the scene, and paraphrase the
-rest.
+rest; about 25 quoted lines per film or episode in all. Subtitle files often lack speaker labels:
+name the speaker when the scene makes it certain, otherwise write "unlabelled" and the scene.
+A fan wiki's "Notable quotes" section gives speakers and can settle an attribution.
 
 ## Evidence rules (as in the dossiers)
 
@@ -84,15 +88,19 @@ not every character). For each, what the sources and dialogue show of:
 - life outside the work (family, friends, sacrificed for the work); their attitude to their own
   work (committed, doubting, regretful) and whether it changes;
 - how other characters speak of them, and how they speak of themselves and their work.
-Each point with its source, as what the work shows (a scene, a line), not a verdict. Leave out a
-point the sources do not show. No typology: describe, do not classify.
+These are what to look for, not values to assign: write what a scene, a line or a sourced
+description shows ("he shouts at the farmer for water before filming [dialogue]"; "described as
+'disturbed' [wikipedia_en] (cast list)"), never your own adjective. Leave out a point the sources do
+not show. No typology: describe, do not classify.
 
 **What characters say about genetics.** The key lines about genetics, heredity, cloning,
 engineering, eugenics, nature and nurture: who says it, to whom, in what scene, with the line.
 About five to fifteen for a film; fewer when genetics is only mentioned.
 
-**Corrections to the dossier.** Where the dossier is wrong, invents, or leaves out something
-important for the genetics: the dossier's sentence, the problem, the source that shows it.
+**Corrections to the dossier.** Where the dossier is wrong, invents, cites the wrong source, or
+leaves out something important for the genetics (such as characters disputing what was done: one
+says the creatures were found in nature, another that they were made in a lab): the dossier's
+sentence, the problem, the source that shows it.
 
 **Uncertainties.** Gaps and contradictions, sources that could not be found or fetched.
 
@@ -113,6 +121,12 @@ The series file keeps the four sections above for the recurring people and lines
   the episode's IMDb id. An episode that already has its own entry and dossier (`enrich_context.py`
   shows "dossier") is not rewritten: point to it. Very many genetic episodes (more than about 25):
   write the 25 most central and list the rest in the table with "no dossier yet".
+- **Screen only.** Franchise wikis mix in novels, comics and games: use a claim only when the page
+  ties it to an episode of this series.
+- **Labels across folders.** An episode's own sources are in `works/sources/<episode_id>/`, the
+  series' in `works/sources/<series_id>/`, and the labels collide. In an episode dossier write
+  `[series enrich_5]` for a series source; in the series file write `[<episode_id> enrich_1]` and
+  `[dialogue: <episode_id>]`; plain labels mean the file's own folder.
 - An **arc** gets a paragraph in the series file telling the whole story across its episodes, and
   its episodes their own dossiers.
 
@@ -122,7 +136,7 @@ enrichment sections:
 ```
 # <Series> "<Episode title>" (S<season>E<number>, <year>)
 
-Series: <series id>. Sources used: … Dialogue check: …
+Series: <series id>. Sources used: … Dialogue check: … Dialogue wanted: …
 
 ## Synopsis                       (the whole episode in order, with the ending; 300–800 words)
 ## People involved with genetics or science
@@ -136,7 +150,8 @@ Series: <series id>. Sources used: … Dialogue check: …
 
 ## Scale and order
 
-Each agent takes a batch: about five films or episodes, or one or two series. After each batch the
+Each agent takes a batch: about five films or episodes, or one series (an Opus agent; SG-1, 213 episodes and 25 episode
+dossiers, took one agent about 16 minutes). After each batch the
 session checks the files (sections present, every claim with a source label, quotes short),
 applies the dialogue verdicts, and logs the batch. Order: the 100-work trial first
 (`runs/codification/trial100/`), evaluated before the rest; then the works coded in full; then
