@@ -1,0 +1,87 @@
+# Facts sheet: worked examples (read on demand)
+
+Notation: `order. AGENT act{technique; trait} → PATIENT(role, consent; domain:valence:foresight) |
+purpose | motive | success | instigator | beneficiary | caused_by`. Omitted slots take their
+default (`facts_format.md`). `experimental` is `no` unless shown. [2 §7]
+
+## Jurassic Park (1993)
+
+`central_conflict`: "A businessman's park of cloned dinosaurs escapes his control and kills, as a
+scientist warned it would."
+
+Participants: HA Hammond (human, single, authority, corporation, member_of IG, protagonist); WU Wu
+(scientist, corporation, member_of IG); IG InGen (organisation, corporation); DN dinosaurs (animal,
+population, sentient, origin cloned, genetic_status clone); MA Malcolm (scientist, academia); NE
+Nedry (engineer, corporation); BS Biosyn (organisation); VI visitors and staff (human, group); EM
+embryos (animal, population, unborn, cloned); PK the park (thing); ID "life cannot be contained"
+(idea, natural_order, asserts, borne_out yes, built_to_test yes).
+
+1. WU create{cloning, engineering; whole_genome, sex, fertility} expression contrary → DN(product; reproduction:benefit:unforeseen: made female and sterile, they breed through the frog DNA) | spectacle, contain | orders | achieved | IG | IG
+2. IG confine → DN(affected, incapable no_one; liberty:harm:intended) | spectacle | wealth | achieved | none | IG | 1
+3. MA argue stance for → HA(addressee), ID(topic) | protect | obligation | failed | none | VI
+4. NE use → EM(affected, no_one) (stolen) | acquire | wealth | failed | BS | NE, BS
+5. NE free → DN(affected; liberty:benefit:unforeseen), VI(affected; life:harm:unforeseen, after 6) | evade | wealth | achieved | BS | NE, BS | 4
+6. DN damage → NE, VI(affected; life:harm) | agency instinctive, motive drive | 5
+7. HA halt → PK | protect | obligation | achieved | none | VI | 6
+
+`story_end`: NE `[{"action": 6, "fate": "death"}]`. Context: regime `exceptional`, access
+`not_applicable`.
+
+## The Bad Seed (1956)
+
+`central_conflict`: "A mother finds that her little daughter is a murderer, and that the evil may
+come from her own blood."
+
+GM Bessie Denker; CH Christine (protagonist); RB Richard Bravo; RH Rhoda (child); FA Rhoda's father;
+CL Claude (child); PU Rhoda's future victims (human, population); ID "evil is inherited" (idea,
+mind, asserts, borne_out yes). Relations: GM genetic_parent_of CH (secret_to_one: CH does not know;
+revealed_late yes); RB rearing_parent_of CH (secret_to_one); CH genetic_parent_of RH (known).
+
+1. GM, not_stated transmit{natural_reproduction; behaviour} expression as_predicted → CH(product; genome:none) agency nonvolitional
+2. RB conceal → CH(addressee; mind:harm:intended) (her origin) | protect | love | achieved | none | CH
+3. CH, FA transmit{natural_reproduction; behaviour} expression as_predicted → RH(product; genome:none) agency nonvolitional
+4. RH damage → CL(affected; life:harm:intended) | acquire | not_stated | achieved | none | RH
+5. RB reveal → CH(addressee; mind:harm:unforeseen) (her origin) | inform | obligation | achieved | none | CH | revealed_late yes
+6. RB argue stance against → CH(addressee), ID(topic) ("nurture, not nature") | protect | compassion | failed | none | CH
+7. CH damage by_heredity yes → RH(affected) | protect | obligation, love | failed (no outcome: RH survives) | none | PU, RH | 4
+8. (agent none) damage → RH(affected; life:harm) (lightning)
+
+`story_end`: CL `[{"action": 4, "fate": "death"}]`; RH `[{"action": 8, "fate": "death"}]`. Action 4
+is on the thread by S1 (b)/(c): Rhoda acts from the inherited nature the story turns on.
+
+## Near misses (one per hard boundary)
+
+| Case | Code | Nearly identical case | Code |
+|---|---|---|---|
+| a clinic runs a DNA test on a man to see if he is the father | `discover`{molecular_test; identity}, the man `source` | a company gives a man an untested gene treatment to see if it works | `use`{engineering; …}, purpose `know`, `experimental: yes` |
+| a doctor tells a family their son will die without the operation, and they refuse it | `care` declined by the family, success `stopped` | a doctor's hospital fires him for refusing to falsify results | `reject`, outcome `wealth` |
+| an insurer refuses to pay for a gene therapy a girl needs | `care`{engineering; disease}, purpose `heal`, success `stopped` (a declined help) | a company refuses a man a job because of his genome (*GATTACA*) | `reject`, `by_heredity: yes`, technique `none` |
+| a lab clones a sheep from an udder cell | `create`{cloning} | an alien force copies a soldier who walked into it, mechanism unknown | `create`{cloning, unexplained}, the double `genetic_status: clone` |
+| a radiation leak mutates the townspeople, "evolution in reverse" | `modify`{mutagenesis, evolution} | a breeder selects calmer foxes over twenty generations | `create`{selection, evolution} |
+| a virus that turns its hosts into zombies | `modify`{contagion} | a lab virus that only kills | `damage` by the virus (agency `nonvolitional`); its release a `free` with the exposed population as patient |
+| an enzyme treatment saves the children (*Extraordinary Measures*) | `care`{biologic}, genetic | an oil treatment slows the disease (*Lorenzo's Oil*) | `care`, not genetic, technique `not_applicable` |
+| the state sterilises "unfit" people | `prevent`{selection or none}, `by_heredity: yes`; context access `imposed` | rich parents buy designed embryos at a clinic (*GATTACA*) | `create`{assisted_reproduction, selection}; access `unequal` |
+| clones are raised and harvested for organs while everyone else gets transplants (*Never Let Me Go*) | access `imposed` (done to people who cannot refuse) | every citizen may have a free gene screen | access `universal` |
+| a mother kills her daughter because she believes her evil inherited (*The Bad Seed*) | `damage`, `by_heredity: yes` | a villain kidnaps a scientist's son to force him to work | `confine`, `by_heredity: no` (kinship as leverage) |
+| the made creature kills its maker's bride, from its made fury (*Frankenstein*) | on the thread, S1 (b) | a clone girl is jealous of her friend's boyfriend (*Never Let Me Go*) | off the thread (ordinary life it lives) |
+| a scientist says "Have I the right?" and then destroys the incubators | `argue` by him, stance `against`, plus the act | he wonders whether the charges will go off in time | no `argue` (a practical doubt) |
+| a guard leaves the cage open, the animal escapes | `free`, `by_omission: yes` | a guard decides not to help a trapped colleague | `free` declined, success `stopped`, `by_omission: no` |
+
+## story_end: who gets one
+
+| Participant | `story_end` |
+|---|---|
+| the creature who dies in the burning mill | `[{"action": n, "fate": "death"}]` |
+| the scientist turned into a fly-hybrid by his own experiment, who then dies | the death, the later action; the transformation is a trait change (`kind`, `hybrid`) |
+| the replicant who escapes with the detective | `freedom` |
+| the clone who learns her origin and goes on with her life, unchanged | `[]` (no significant ending), the learning a `knows_origin` change |
+| the company stripped of its programme by a court | `loss` (an organisation can have one when central) |
+| a visitor eaten in one scene who matters for nothing else | `[]` (not central) |
+
+## A work in units (shape only)
+
+A series with the arcs "Egghead" and "Asgard" and one stand-alone episode "Home": `units` lists the
+three (`arc`, `arc`, `episode`), each with its own `central_conflict`. A scientist in both arcs has
+`units: ["Egghead", "Asgard"]` and `narrative_role: [{"unit": "Egghead", "value": "protagonist"},
+{"unit": "Asgard", "value": "minor"}]`; each action carries its unit; the backstory cloning both arcs
+rest on is coded once in "Egghead" and cited by `caused_by` from "Asgard".

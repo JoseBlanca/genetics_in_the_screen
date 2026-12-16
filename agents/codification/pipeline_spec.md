@@ -79,7 +79,8 @@ has a feature, which does not depend on how the actions were split.
 | facts, `technique` | `cloning`, `genetic_engineering`, `mutants` (mutagenesis, spontaneous), `predictive_testing` (molecular test in a selection or prediction), `dna_identification`, `gene_therapy` (biologic or engineering on a patient to treat), `evolution`, `engineered_pathogens` |
 | facts, `trait`, `purpose`, `social_axis`, kinship | `hereditary_disease` (trait disease), `eugenics` (selection for a population, eugenic `by_heredity` acts), `genetic_discrimination` (social axis, or acts barring by heredity), `human_enhancement`, `donor_conception` |
 | facts, context | `based_on_true_story` (`based_on_real_events`), `dystopia` (a regime normalised, with access unequal or imposed, in any period), `anthology` (`coding_basis`) |
-| conflicts | `nature_nurture` (an AC-H1 entry); `human_experimentation` (MV-dignity or MV-welfare with a person used in research); `animal_experimentation` (the same, with animals) |
+| conflicts | `nature_nurture` (an AC-H1 entry) |
+| facts, `experimental` | `human_experimentation` (a research act on a person without valid consent, or harming them); `animal_experimentation` (the same, with animals) |
 | site metadata | `silent`, `short`, `tv_film`, `miniseries` (year and sound, runtime, title type); `animated`, `anime` (Wikidata genre `animation`; `anime` when Japanese) |
 | coded in pass 4 | `nazi`, `engineered_creatures`, `heredity`, `bioweapon`, `pandemic`, `gmo`, `real_science`; the content tags (creatures, people and institutions, `outer_space`, `post_apocalyptic`, `courtroom`, `escape`) |
 

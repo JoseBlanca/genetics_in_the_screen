@@ -31,7 +31,7 @@ time: an inference from the work, not anyone's stated opinion [F creators]. Weig
 | Cue | Where in the facts [F creators] |
 |---|---|
 | what characters say | `argue`, `reveal`, `conceal` and their topics; counts as far as the story backs the speaker (events prove them right; the protagonist; rewarded or punished) |
-| framing | whose story (`narrative_role` of agent and patient), genre and register, narration (`agent: the_work`), the resolution (`practice_at_end`, who is rewarded) |
+| framing | whose story (`narrative_role` of agent and patient), genre and register, narration (`agent: the_work`), the resolution (`story_end`, who is rewarded) |
 | intention | `motive` (self-serving: wealth, power, ambition, pleasure, reputation, liberty, jealousy, cruelty; other-serving: compassion, love, obligation, conscience, redress; orders neutral), `purpose`, `foreseen` harms |
 | consequences | outcomes and consent, and who suffers them: weigh each harm by the patient's `narrative_role`, vulnerability and `fate_earned` |
 | what befalls each | the outcome of the action that ends its story, set against its earlier acts |
@@ -190,7 +190,8 @@ redeemed, or a bearer who crosses to the other pole: the change cites the later 
 
 Give a direction, with one reason line (also for `0`), to **every judged action, every judged
 abstract participant (practice, knowledge, idea), and every judged maker, sponsor or other
-practitioner**. No direction for relations or other participants.
+practitioner** (one who only refuses a genetic treatment or its funding, for reasons other than
+heredity, is not a practitioner). No direction for relations or other participants.
 
 > As the work shows it, does this element **advance** genetic intervention, selection or a genetic
 > regime and the people who practise them (`1`); **stop, resist, evade or renounce** them (`-1`);

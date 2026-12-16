@@ -40,8 +40,8 @@ The decisions are recorded in `pipeline_spec.md` §4 and `pilot/rulings.md`.
 | `pandemic` | epidemics and outbreaks, natural or not | coded |
 | `gmo` | engineered crops, animals or organisms for food, farming, industry or the environment (seeds engineered to absorb toxins) | coded |
 | `evolution` | evolution, including accelerated evolution | derived |
-| `human_experimentation` | research on people without valid consent | derived (MV-dignity or MV-welfare with a person used in research) |
-| `animal_experimentation` | cruel or ethically questioned experiments on animals | derived (the same, with animals) |
+| `human_experimentation` | research on people without valid consent, or that harms them; the work need not condemn it | derived (facts: an `experimental` act on a person) |
+| `animal_experimentation` | experiments on animals; the work need not condemn them | derived (facts: the same, with animals) |
 | `real_science` | biographies, documentaries or dramatisations of real research (kept apart from `based_on_true_story`: the portrayal is expected to differ, and a true story need not be about the science) | coded |
 
 Dropped: `religion`, `regeneration`, `de_extinction` (covered by `cloning`). Moved to content:

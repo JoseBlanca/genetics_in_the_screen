@@ -71,11 +71,11 @@ Facts, context and coding notes
 
 Conflicts
 - nature_nurture: an `AC-H1` entry.
-- human_experimentation: [chosen] an `MV-dignity` or `MV-welfare` entry with a person victim who
-  is a patient of an action of the entry (`acts` or `evidence.actions`) that is research: purpose
-  `know` (2_facts: an experiment on people is a `use` with purpose `know`), or a `modify` or `use`
-  with purpose `enhance` or `mastery` (an untested intervention on the body).
-- animal_experimentation: the same with an animal victim.
+- human_experimentation: a research act (`experimental: yes`; in codings made before that slot:
+  a `use`, `modify` or `create` with purpose `know` (a test, a `discover`, is not research), or a `modify` or `use` with purpose `enhance` or `mastery`) with a person as
+  `affected` or `source` patient whose consent is not `agreed` or `proxy`, or who is harmed. The
+  work need not condemn it (curator, 2026-12-16).
+- animal_experimentation: the same with an animal.
 
 Metadata (`trials/tags/metadata.json`)
 - short: `imdb_title_type` `short` or `tvShort`, or a film (`movie`, `tvMovie`, `video`,
@@ -328,6 +328,32 @@ def derive_from_facts(F: Facts, res: Result):
         if reg == "normalised" and acc in ("unequal", "imposed"):
             hits.append(f"time {time}; regime normalised, access {acc}" + ("" if soc == "_" else f" ({soc})"))
     res.set("dystopia", hits, f"time {time}; regime {ctx.get('regime')}; access {ctx.get('access')}")
+    # experimentation, from the facts; the work need not condemn it (curator, 2026-12-16)
+    exp = {"human_experimentation": [], "animal_experimentation": []}
+    for a in A:
+        if "experimental" in a:
+            research = a.get("experimental") == "yes"
+        else:  # codings made before the facts sheet had the slot
+            research = (a.get("act") in ("use", "modify", "create") and F.has(a, "purpose", "know")) or (
+                a.get("act") in ("modify", "use") and F.has(a, "purpose", "enhance", "mastery"))
+        if not research:
+            continue
+        for pt in as_list(a.get("patients")):
+            if not isinstance(pt, dict) or pt.get("role") not in ("affected", "source"):
+                continue
+            v = pt.get("id")
+            where = ("human_experimentation" if F.is_person(v)
+                     else "animal_experimentation" if F.is_animal(v) else None)
+            if not where:
+                continue
+            consent = pt.get("consent")
+            harmed = any(isinstance(o, dict) and o.get("valence") == "harm" for o in as_list(pt.get("outcomes")))
+            if consent not in ("agreed", "proxy") or harmed:
+                exp[where].append(f"{F.label(a)}: subject {v}, consent {consent}" + (", harmed" if harmed else ""))
+    res.set("human_experimentation", exp["human_experimentation"],
+            "no research act on a person without valid consent or with harm")
+    res.set("animal_experimentation", exp["animal_experimentation"],
+            "no research act on an animal without valid consent or with harm")
     cb = F.data.get("coding_basis")
     res.set("anthology", [f"coding_basis {cb}"] if cb == "anthology" else [], f"coding_basis {cb}")
 
@@ -336,28 +362,6 @@ def derive_from_conflicts(F: Facts, conflicts: dict, res: Result):
     entries = [e for e in as_list(conflicts.get("entries")) if isinstance(e, dict)]
     hits = [f"{e.get('code')} '{e.get('conflict')}'" for e in entries if e.get("code") == "AC-H1"]
     res.set("nature_nurture", hits, "no AC-H1 entry")
-    exp = {"human_experimentation": [], "animal_experimentation": []}
-    for e in entries:
-        if e.get("code") not in ("MV-dignity", "MV-welfare"):
-            continue
-        orders = list(dict.fromkeys(as_list(e.get("acts")) + as_list((e.get("evidence") or {}).get("actions"))))
-        for v in as_list(e.get("victims")):
-            for o in orders:
-                a = F.by_order.get(o)
-                if not a or v not in F.patients(a):
-                    continue
-                research = F.has(a, "purpose", "know") or (
-                    a.get("act") in ("modify", "use") and F.has(a, "purpose", "enhance", "mastery"))
-                if not research:
-                    continue
-                where = ("human_experimentation" if F.is_person(v)
-                         else "animal_experimentation" if F.is_animal(v) else None)
-                if where:
-                    exp[where].append(f"{e.get('code')} '{e.get('conflict')}': victim {v} in {F.label(a)}")
-    res.set("human_experimentation", exp["human_experimentation"],
-            "no MV-dignity or MV-welfare with a person used in research")
-    res.set("animal_experimentation", exp["animal_experimentation"],
-            "no MV-dignity or MV-welfare with an animal used in research")
 
 
 def derive_from_metadata(meta: dict, res: Result):

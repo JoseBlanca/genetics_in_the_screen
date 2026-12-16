@@ -760,7 +760,8 @@ genetic action (`2_facts.md` §2.4). Participants who do nothing genetic are not
 whatever they are (a physicist, a psychiatrist), and neither is a participant who only holds views
 about heredity: their views reach the portrayal as ideas. One who acts on such views, doing
 something because of what someone inherits (`by_heredity`, `2_facts.md` §2.4), is a practitioner
-(the dean of *Bedtime for Bonzo*, who bars a marriage for "tainted blood"). Practitioners in the
+(the dean of *Bedtime for Bonzo*, who bars a marriage for "tainted blood"). One who only refuses a
+genetic treatment, or its funding, for reasons other than heredity is not a practitioner. Practitioners in the
 backstory count when the story says what they wanted or how it presents them. A group that acts as
 one is one practitioner. **Central** practitioners (usually 1 to 3, at most 5) are those whose genetic
 acts are cited in a central conflict entry or belong to the minimum set (§8.3). For each:

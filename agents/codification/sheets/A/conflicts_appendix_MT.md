@@ -104,8 +104,8 @@ member; `modify`, `conceal` or `substitute` on oneself to be accepted; self moti
 `attitude_to_own_work`; self-sacrifice: the agent also a patient with `life` or `body` harm
 `intended`/`foreseen` and another beneficiary; `works_under`, `member_of`, `instigator`, motive
 `orders`; the subordinate's `free`, `damage`, `reject` or `defies` against the authority; a
-`reveal` or `defies` against one's organisation; context `regime` (one per society),
-`practice_at_end`; `conceal`, `free` or `care` for a relative with `defies: ban`, and the
+`reveal` or `defies` against one's organisation; context `regime` (one per society);
+`conceal`, `free` or `care` for a relative with `defies: ban`, and the
 authority's `argue` against it.
 
 ## MT-D2 Protection against freedom [6 §4 MT-D2]

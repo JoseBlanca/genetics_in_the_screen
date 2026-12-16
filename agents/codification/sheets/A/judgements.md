@@ -240,7 +240,8 @@ For **each judged action, abstract participant (knowledge, idea, practice) and p
 
 A practitioner is any participant that carries out or deploys genetic work, scientist or not,
 including one who acts because of what someone inherits (`by_heredity`: the dean of *Bedtime for
-Bonzo*); one who only holds views about heredity is not (their views are ideas). [J §15.4]
+Bonzo*); one who only holds views about heredity is not (their views are ideas), nor one who only
+refuses a genetic treatment or its funding for other reasons (a help declined). [J §15.4]
 
 ## 11. Evidence, units, reading, doubts
 

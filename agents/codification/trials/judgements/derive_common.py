@@ -184,9 +184,17 @@ class Facts:
                     ids.add(p.get("id"))
         return {i for i in ids if i in self.parts}
 
-    def narrative_roles(self, pid):
+    def narrative_roles(self, pid, unit=None):
+        """Roles at the start and after changes. In a series coded in units the facts sheet gives
+        `narrative_role` as a list of {"unit", "value"}: the unit's value, or every unit's."""
         p = self.parts.get(pid, {})
-        roles = {p.get("narrative_role")}
+        roles = set()
+        for r in as_list(p.get("narrative_role")):
+            if isinstance(r, dict):
+                if unit in (None, NA) or r.get("unit") == unit:
+                    roles.add(r.get("value"))
+            else:
+                roles.add(r)
         for c in as_list(p.get("changes")):
             if isinstance(c, dict) and c.get("trait") == "narrative_role":
                 roles.add(c.get("value"))
@@ -196,7 +204,7 @@ class Facts:
         """The part of J §8.3 a script can find: protagonists, antagonists, and their acts that
         harm another participant."""
         in_unit = self.participants_in(unit) if unit != NA else set(self.parts)
-        pa = {pid for pid in in_unit if self.narrative_roles(pid) & {"protagonist", "antagonist"}}
+        pa = {pid for pid in in_unit if self.narrative_roles(pid, unit) & {"protagonist", "antagonist"}}
         acts = []
         for a in self.unit_actions(unit):
             agents = set(as_list(a.get("agents")))
@@ -824,11 +832,20 @@ def scientist_ethics(row, entries, sheet, turn_key, practitioners=None):
     return value, changes, flags
 
 
+def declined_help(a):
+    """A help declined (facts sheet §5.2): a `care` or `free` the agent refuses, success `stopped`,
+    not done because of heredity. Refusing a gene therapy does not make one a practitioner
+    (curator, 2026-12-16); a refusal by heredity (the dean of Bedtime for Bonzo) still does."""
+    return (a.get("act") in ("care", "free") and a.get("success") == "stopped"
+            and a.get("by_heredity") != "yes")
+
+
 def practitioner_acts(facts, unit):
-    """{pid: {"agent": [actions], "instigator": [actions]}} over the unit's genetic actions."""
+    """{pid: {"agent": [actions], "instigator": [actions]}} over the unit's genetic actions,
+    leaving out helps declined."""
     out = {}
     for a in facts.unit_actions(unit):
-        if not Facts.is_genetic(a):
+        if not Facts.is_genetic(a) or declined_help(a):
             continue
         for pid in as_list(a.get("agents")):
             if pid in facts.parts:

@@ -27,7 +27,7 @@ from the work, never a report of anyone's opinion. Weigh the cues [F creators]:
 | Cue | Where in the facts [F creators] |
 |---|---|
 | what characters say | `argue`, `reveal`, `conceal` and their topics; counts only as far as the story backs the speaker (events prove them right, the protagonist, rewarded or punished) |
-| framing | whose story (protagonist, `narrative_role` of agent and patient), genre and register, narration (`agent: the_work`), the resolution chosen (`practice_at_end`, who is rewarded) |
+| framing | whose story (protagonist, `narrative_role` of agent and patient), genre and register, narration (`agent: the_work`), the resolution chosen (`story_end`, who is rewarded) |
 | intention | `motive` (self-serving: wealth, power, ambition, pleasure, reputation, liberty, jealousy, cruelty; other-serving: compassion, love, obligation, conscience, redress; orders neutral), `purpose`, `foreseen` harms |
 | consequences | outcomes, consent, and who suffers them: weigh each harm by the patient's `narrative_role`, vulnerability and whether it follows from the patient's own acts |
 | what befalls each | the outcome of the action that ends its story, set against its own earlier acts |

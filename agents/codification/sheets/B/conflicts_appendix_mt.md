@@ -105,7 +105,7 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
   `attitude_to_own_work`; self-sacrifice: agent also patient, `life` or `body` harm, another
   beneficiary; an order: `works_under`, `member_of`, `instigator`, motive `orders`; the subordinate's
   `free`, `damage`, `reject`, `defies` against the authority; a `reveal` or `defies` against one's
-  organisation; context `regime` per society, `practice_at_end`; the law against my bond: `conceal`,
+  organisation; context `regime` per society; the law against my bond: `conceal`,
   `free` or `care` for a relative with `defies: ban`, and the authority's `argue`.
 
 ## MT-D2 Protection against freedom [6 §4 MT-D2]

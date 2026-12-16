@@ -61,4 +61,4 @@ Failing to rise against tyranny: `cowardice` or `complicity`, with `by_omission:
 | MV-esteem | credit taken; context `access: unequal` |
 | MV-belonging | `reject` within a relation |
 | made threat | the `create`, `modify` or release by its makers, harm `foreseen` or by recklessness, and the threat's harm to its victims |
-| NV | agents with agency `nonvolitional`, `instinctive` or `none` whose harm falls on the victims; the threat's `origin` (not a making or release); counter-acts (`care`, `prevent`, `confine`, `damage` of the threat) and their `success`; `practice_at_end`; fates |
+| NV | agents with agency `nonvolitional`, `instinctive` or `none` whose harm falls on the victims; the threat's `origin` (not a making or release); counter-acts (`care`, `prevent`, `confine`, `damage` of the threat) and their `success`; fates (`story_end`) |

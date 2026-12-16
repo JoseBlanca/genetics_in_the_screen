@@ -764,6 +764,29 @@ problem (show the case); otherwise work within them.
   with `heredity`), `lab_escape` → `escape` (from anywhere), `dystopian_future` → `dystopia` (any
   period), `robots_ai` → `robots_cyborgs_ai`; `gmo` includes organisms for farming, industry or the
   environment; dropped: `children_family`, `teen`, `b_movie`.
+
+## The facts sheet (curator, 2026-12-16; `sheets/facts.md`, `sheets/facts_notes.md`)
+
+- The sheet compiles `2_facts.md` draft 13 for coders. New: `central_conflict` moved into the
+  facts; `units` and each participant's units; `story_end` (the action that ends a central
+  participant's story and its fate); `experimental` on actions; rule fixes for copies made by any
+  agent (`cloning`), declined treatments keeping their technique, `access` `imposed` for people who
+  cannot refuse, and `evolution` as the work frames it.
+- Dropped from the facts: `audience`, `prominence` (joined from pass 0), `practice_at_end`,
+  `real_person`, and the relations `close_to` and `twin_of`.
+- Kept: `gender` (for gender analyses later), and the scientist portrayal traits: the curator
+  wants the scientist portrayed as far as possible; it will be part of the analyses. That no later
+  pass reads a field yet is no reason to drop it: the passes planned so far are a start. A better
+  way to obtain the portrayal is to be designed. Decided: (1) a dossier task collects, for each scientist,
+  how the work presents them, from sources and dialogue; (2) the judgements pass describes each
+  central practitioner as the work presents them, from their acts, the descriptions and their
+  fate, with reasons. No predefined traits or typology for that description: the kinds of
+  scientist are to come out of the analysis.
+- `known_at_start` kept; watched in calibration.
+- `human_experimentation` and `animal_experimentation` are derived from the facts; the work need
+  not condemn the experiment.
+- Someone who only refuses a genetic treatment or its funding, for reasons other than heredity, is
+  not a practitioner.
 - **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
   1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
      of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal

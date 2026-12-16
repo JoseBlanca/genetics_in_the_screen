@@ -133,14 +133,21 @@ F = facts([P("S"), P("H"), P("R", kind=["animal"])],
           [A(1, "use", agents=["S"], purpose=["know"], patients=[("H", "affected"), ("R", "affected")]),
            A(2, "damage", agents=["S"], purpose=["punish"], patients=[("H", "affected")])])
 mv = lambda code, victims, acts: {"code": code, "conflict": "c", "victims": victims, "acts": acts, "evidence": {"actions": acts, "dossier": []}}
-t = run(F, {"entries": [mv("MV-dignity", ["H", "R"], [1]), {"code": "AC-H1", "conflict": "n"}]})
-yes(t, "human_experimentation", "animal_experimentation", "nature_nurture")
-t = run(F, {"entries": [mv("MV-welfare", ["H"], [2])]})
-no(t, "human_experimentation", "animal_experimentation", "nature_nurture")
-t = run(F, {"entries": [mv("MV-freedom", ["H"], [1])]})
-no(t, "human_experimentation")
+# experimentation from the facts, no conflict needed
+t = run(F, {"entries": [{"code": "AC-H1", "conflict": "n"}]})
+yes(t, "human_experimentation", "animal_experimentation", "nature_nurture")   # old coding: use + know, consent unknown
+t = run(F, {"entries": []})
+yes(t, "human_experimentation"); no(t, "nature_nurture")
+F3 = facts([P("S"), P("H")], [A(1, "use", agents=["S"], purpose=["know"], patients=[("H", "affected")])])
+F3["actions"][0]["experimental"] = "yes"; F3["actions"][0]["patients"][0]["consent"] = "agreed"
+no(run(F3, {"entries": []}), "human_experimentation")                         # agreed, unharmed
+F3["actions"][0]["patients"][0]["outcomes"] = [{"domain": "body", "valence": "harm"}]
+yes(run(F3, {"entries": []}), "human_experimentation")                        # agreed but harmed
+F3["actions"][0]["experimental"] = "no"; F3["actions"][0]["patients"][0]["consent"] = "unaware"
+no(run(F3, {"entries": []}), "human_experimentation")                         # not research
 F2 = facts([P("S"), P("H")], [A(1, "modify", agents=["S"], technique=["engineering"], purpose=["enhance"], patients=[("H", "affected")])])
-yes(run(F2, {"entries": [mv("MV-dignity", ["H"], [1])]}), "human_experimentation")
+yes(run(F2, {"entries": []}), "human_experimentation")
+no(run(facts([P("S"), P("H")], [A(2, "damage", agents=["S"], purpose=["punish"], patients=[("H", "affected")])]), {"entries": []}), "human_experimentation")
 
 # --- metadata
 m = lambda **kw: dict({"imdb_title_type": "movie", "runtime_minutes": "100", "imdb_genres": "Drama", "wikidata_genres": []}, **kw)

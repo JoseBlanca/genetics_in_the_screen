@@ -69,6 +69,6 @@ recorded as a field [6 §12].
 | MV-esteem | credit taken; context `access: unequal` |
 | MV-belonging | `reject` within a relation |
 | made threat | the `create`, `modify` or release by its makers, harm `foreseen` or by recklessness, and the threat's harm to its victims |
-| NV | agents with agency `nonvolitional`, `instinctive` or `none` harming the victims; the threat's `origin` (never a making or release); counter-acts (`care`, `prevent`, `confine`, `damage` of the threat) and their `success`; `practice_at_end`; fates |
+| NV | agents with agency `nonvolitional`, `instinctive` or `none` harming the victims; the threat's `origin` (never a making or release); counter-acts (`care`, `prevent`, `confine`, `damage` of the threat) and their `success`; fates (`story_end`) |
 
 The work's condemnation itself is read from the creators' view (sheet §1), not from one fact.
