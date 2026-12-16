@@ -13,6 +13,8 @@ Plan: `tmp/context.md` ("The 100-work trial"), `docs/theory/trial_plan.md`. Work
 
 Curator's go-ahead for phase-1 enrichment: 2026-12-16 (rulings, Dossier enrichment 7–8).
 
+Phase-1 enrichment approved 2026-12-16 ("commit and go on"); phase-2 enrichment launched the same day.
+
 Templates ready: `facts`, `enrich` (the brief: `docs/agent_docs/enrich_dossiers.md`; series one
 agent each, Opus; other works in fives, Sonnet). Still to write: `conflicts`,
 `conflicts_adjudicator`, `judgements` (after the scientist description is added to the judgements
@@ -28,3 +30,31 @@ sheets), `tags`.
 | enri-p1-b06-c1 | opus | 2026-12-16 | done: series file + 9 episode dossiers, 4 pages fetched, all 22 episodes' dialogue matches (series-level OPUS file is S1E14); questions: 5 borderline episodes without dossiers |
 | enri-p1-b07-c1 | opus | 2026-12-16 | done (~35 min): series file + 10 episode dossiers, 4 pages fetched, all episode dialogue matches (series-level OPUS file is ep. 4); its question (full dossiers for arc-only episodes) is already answered by ruling 7: yes |
 | enri-p1-b08-c1 | opus | 2026-12-16 | done: series file + 20 episode dossiers (agent split into 4 forks), 3 pages fetched; ep. 1 file is the Theatrical Cut (dialogue wanted), series-level file a recap special; questions: Theatrical Cut, Special |
+| followup-p1/clone_high | opus | 2026-12-16 | done: 5 more episode dossiers (all 13 now), series file updated, no clip shows |
+| followup-p1/painkiller | opus | 2026-12-16 | done: 12 more episode dossiers (21 of 22; S1E16 clip show excluded), series file updated |
+| enri-p2-b01-c1 | sonnet | 2026-12-16 | done: 5 files (two held-out), 2 pages fetched; only Wounded has dialogue (matches); Tomorrow's Children sources disagree on sterilisation timing; no questions |
+| enri-p2-b02-c1 | sonnet | 2026-12-16 | done: 5 files (Picnic held-out), 12 pages fetched, all dialogue matches; no questions |
+| enri-p2-b03-c1 | sonnet | 2026-12-16 | done: 5 files, 4 pages fetched; Space Seed OPUS file does NOT match (another Star Trek episode; dialogue wanted); Zachary Wheeler no dialogue; no questions |
+| enri-p2-b04-c1 | sonnet | 2026-12-16 | done: 5 files (Rabid held-out), 4 pages fetched, all dialogue matches; Anna to the Infinite Power: dossier follows Wikipedia against the dialogue; no questions |
+| enri-p2-b05-c1 | sonnet | 2026-12-16 | done: 5 files, 2 pages fetched, all dialogue matches; cached wikipedia_en of Hamara Khandaan is a list of 1988 films; no questions |
+| enri-p2-b06-c1 | sonnet | 2026-12-16 | done: 5 files, 3 pages fetched, all dialogue matches; DNA year 1996 (Wikipedia) vs 1997 (database); no questions |
+| enri-p2-b07-c1 | sonnet | 2026-12-16 | done: 5 files, 5 pages fetched, all dialogue matches; cached wikipedia_en of the B5 episode is the series article (episode sources may share this fault); no questions |
+| enri-p2-b08-c1 | sonnet | 2026-12-16 | done: 5 files, 3 pages fetched, all dialogue matches; No Ordinary Baby: dossier says ending unknown, dialogue shows it; no questions |
+| enri-p2-b09-c1 | sonnet | 2026-12-16 | done: 5 files, 8 pages fetched, all dialogue matches; no questions |
+| enri-p2-b10-c1 | sonnet | 2026-12-16 | done: 5 files, 3 pages fetched, all dialogue matches; Fringe dossier calls Peter Olivia's father; no questions |
+| enri-p2-b11-c1 | sonnet | 2026-12-16 | done: 5 files, 5 pages fetched, all dialogue matches; Spermicide had no source folder (dialogue only); no questions |
+| enri-p2-b12-c1 | sonnet | 2026-12-16 | done: 5 files, 9 pages fetched, all dialogue matches; no questions |
+| enri-p2-b13-c1 | sonnet | 2026-12-16 | done: 5 files, 5 pages fetched, all dialogue matches; Seobok dossier invents a victim and the CIA's end; no questions |
+| enri-p2-b14-c1 | sonnet | 2026-12-16 | done: 3 files, no pages fetched, all dialogue matches; no questions |
+| enri-p2-b15-c1 | opus | 2026-12-16 | done: Gargoyles, series file + 9 episode dossiers (Mutates, Thailog clones, Hunter's Moon virus), 29 pages fetched; many OPUS files under the wrong episode; questions: engineered virus, Sanctuary, Kingdom, Vendettas, Monsters |
+| enri-p2-b16-c1 | opus | 2026-12-16 | done: Dark Angel, series file + 25 episode dossiers (cap; 17 of 42 "no dossier yet"), ~52 pages fetched; 8 mislabelled OPUS episode files; dossier mixes in novels and the unproduced season 3 |
+| enri-p2-b17-c1 | opus | 2026-12-16 | done: Yasha, series file + 11 episode dossiers (genetic premise), 4 pages fetched; series-level OPUS file is ep. 11 (re-file under tt2165501); dossier wrongly says nature vs nurture not discussed; no questions |
+| enri-p2-b18-c1 | opus | 2026-12-16 | done: Stargate Atlantis (held-out), series file + 25 episode dossiers (premise judged not genetic), 54 pages fetched; 5 OPUS files hold another episode; questions: Travelers, four thin episodes |
+| enri-p2-b19-c1 | opus | 2026-12-16 | done: Heroes, series file + 25 episode dossiers (cap; 53 of 78 "no dossier yet"), 48 pages fetched; 5 OPUS episode files do not match; questions: S1E19 vs S1E20, Fugitives/Redemption, unaired pilot |
+| enri-p2-b20-c1 | opus | 2026-12-16 | done: V, series file + 15 episode dossiers (arcs Hybrid, Breeding programme), 21 pages fetched; OPUS mislabels: Red Rain, Hearts and Minds; questions: Siege, It's Only the Beginning, Pilot |
+| enri-p2-b21-c1 | opus | 2026-12-16 | done: Guilty Crown, series file + 23 episode dossiers (22 eps + OVA; recap excluded), 16 pages fetched; no episode in OPUS (dialogue wanted for all); genetic-premise call put to the curator |
+| enri-p2-b22-c1 | opus | 2026-12-16 | done: Riverdale, series file + 7 episode dossiers ("serial killer gene" arc), 12 pages fetched, all 137 episodes searched; questions: S2E21 prologue, three threads without dossiers (Blossom eugenics lines, Chic DNA test, Cheryl chimerism) |
+| enri-p2-b23-c1 | opus | 2026-12-16 | done: Black Lightning, series file + 25 episode dossiers (cap; 33 of 58 "no dossier yet"), 29 pages fetched; S3E6 OPUS file holds S3E8; questions: genetic premise?, vaccine episodes without "gene" |
+| enri-p2-b24-c1 | opus | 2026-12-16 | done: Nemesis, series file + 10 episode dossiers (genetic premise), 6 pages fetched, all dialogue matches; its question (setting-only episodes keep dossiers?) answered by ruling 11: yes |
+| enri-p2-b25-c1 | opus | 2026-12-16 | done: All of Us Are Dead, series file + 12 episode dossiers (engineered virus taken as genetic premise), 4 pages fetched, all dialogue matches; questions: engineered virus as genetic premise?, S2E1 unreleased |
+| enri-p2-b26-c1 | opus | 2026-12-16 | done: Triptych, series file + 8 episode dossiers (genetic premise: all episodes), 9 pages fetched, all dialogue matches; no questions |

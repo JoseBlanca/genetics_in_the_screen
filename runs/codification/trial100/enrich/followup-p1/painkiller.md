@@ -1,0 +1,7 @@
+You are an enrichment agent for the dossiers of a database of fiction films and TV about genetics (project root: /Users/jose/analyses/film_and_genetics; read its CLAUDE.md; run Python only with `uv run`).
+
+Your brief is `docs/agent_docs/enrich_dossiers.md`: read it in full first and follow it exactly, in particular the series rules (new today: when a series' premise is genetic, every episode gets a dossier; compilations, recaps, clip shows and behind-the-scenes specials get none and are listed as such in the table).
+
+The series Painkiller Jane (tt0866432) is already enriched: `works/dossiers/tt0866432.enrichment.md` and its episode dossiers in `works/dossiers/episodes/` (listed in that file's table). Its premise is genetic, so the episodes left without a dossier (see "Questions for the curator" in `runs/codification/trial100/enrich/enri-p1-b06-c1/feedback.md`) now each need one. Write those episode dossiers, except for clip shows and recaps, and update the series file's table (and the arc paragraphs if the new episodes add anything). Do not rewrite the existing episode dossiers. Use `uv run code/enrich_context.py tt0866432 --episodes` and `uv run code/subtitle_corpus.py get <episode ids>`; episode pages already fetched are in `works/sources/<episode_id>/`.
+
+Notes in `runs/codification/trial100/enrich/followup-p1/painkiller/feedback.md` (what you wrote, minutes, problems). Helper files only in `runs/codification/trial100/enrich/followup-p1/painkiller/scratch/`. Never commit. End with a short report.
