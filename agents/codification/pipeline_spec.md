@@ -62,23 +62,26 @@ earlier outputs of the same work.
 
 ## 4. Tags
 
-Three kinds of work-level label exist today:
-- **genre**, from Wikidata, joined (not coded);
-- the rubric's **themes** (28 keywords, `agents/evaluate_titles.md`);
-- the draft **content and audience tags** (`agents/tags_vocabulary_draft.md`, awaiting review).
+The tag vocabulary was reviewed by the curator on 2026-12-16 (`tags_review.md`, the full list): one
+vocabulary in four groups, **genetics themes** (23), **content** (22: creatures, people and
+institutions, settings and plot devices), **audience and format** (10) and **genre** (Wikidata,
+joined, not coded). Each tag sits in one group; a content tag applies only when the element is
+central; tags below about 30 titles are dropped or merged (`nazi` and `real_science` are kept for
+their importance). Tags are needed in full only for the fully coded titles.
 
-**Rule: derive a tag when another pass already records it; code only the rest.** A derived tag
-costs no tokens and is as reliable as what it comes from. Deriving from facts is robust even though
-facts are segmented differently: a tag asks whether *any* action of the work has a feature, which
-does not depend on how the actions were split.
+**Rule: derive a tag when another pass, or the site's metadata, already records it; code only the
+rest.** A derived tag costs no tokens and is as reliable as what it comes from. Deriving from facts
+is robust even though facts are segmented differently: a tag asks whether *any* action of the work
+has a feature, which does not depend on how the actions were split.
 
-| Derived from | Tags (examples; the full mapping is drawn up with the tag sheet) |
+| Derived from | Tags |
 |---|---|
-| facts, `technique` | `cloning`, `genetic_engineering`, `mutants` (mutagenesis, spontaneous), `genetic_testing` (molecular test in a selection or prediction), `dna_identification`, `gene_therapy` (biologic or engineering on a patient to treat), `evolution` |
-| facts, `trait`, `purpose`, `social_axis` | `genetic_disease` (trait disease), `eugenics` (selection for a population), `genetic_discrimination` (social axis, or acts barring by heredity), `human_enhancement` |
-| facts, context | `based_on_true_story` (`based_on_real_events`), audience tags (`audience`), `dystopian_future` (time future and regime imposed or normalised, with access unequal or imposed) |
+| facts, `technique` | `cloning`, `genetic_engineering`, `mutants` (mutagenesis, spontaneous), `predictive_testing` (molecular test in a selection or prediction), `dna_identification`, `gene_therapy` (biologic or engineering on a patient to treat), `evolution`, `engineered_pathogens` |
+| facts, `trait`, `purpose`, `social_axis`, kinship | `genetic_disease` (trait disease), `eugenics` (selection for a population, eugenic `by_heredity` acts), `genetic_discrimination` (social axis, or acts barring by heredity), `human_enhancement`, `donor_conception` |
+| facts, context | `based_on_true_story` (`based_on_real_events`), `children_family` and `teen` (`audience`), `dystopian_future` (time future and regime imposed or normalised, with access unequal or imposed), `anthology` (`coding_basis`) |
 | conflicts | `nature_nurture` (an AC-H1 entry); `human_experimentation` (MV-dignity or MV-welfare with a person used in research); `animal_experimentation` (the same, with animals) |
-| coded in pass 4 | what nothing records: the setting (`post_apocalyptic`, `outer_space`, `isolated_location`), the creatures (`dinosaurs`, `zombies`, `aliens` …), `pandemic`, `bioweapon`, `religion`, `nazi`, format tags (`silent`, `anime` …) |
+| site metadata | `silent`, `short`, `tv_film`, `miniseries` (year and sound, runtime, title type); `animated`, `anime` (Wikidata genre `animation`; `anime` when Japanese) |
+| coded in pass 4 | `nazi`, `engineered_creatures`, `heredity`, `bioweapon`, `pandemic`, `gmo`, `real_science`; the content tags (creatures, people and institutions, `outer_space`, `post_apocalyptic`, `courtroom`, `lab_escape`); `b_movie` |
 
 Each derived tag is checked once, in calibration, against the same tag coded by hand; a mapping
 that disagrees is fixed or the tag moves to pass 4.

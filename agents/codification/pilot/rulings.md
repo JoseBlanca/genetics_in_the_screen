@@ -746,6 +746,16 @@ problem (show the case); otherwise work within them.
   for the whole entry, with its reason; the count of §14.5 is kept as a check that flags a
   difference; `analyst_reading` is merged into it. *Dobie Gillis* "It Takes Two": the episode treats
   the nature-nurture debate and leaves it open (`what_makes_us` open; portrayal neutral).
+- **The tag vocabulary** (2026-12-16; `tags_review.md`): one vocabulary in four groups (genetics
+  themes 23, content 22, audience and format 10, genre from Wikidata); derived where another pass or
+  the metadata records it, needed in full only for the fully coded titles; a floor of about 30
+  titles (except `nazi`, closely tied to eugenics, and `real_science`, kept apart from
+  `based_on_true_story` because its portrayal is expected to differ). `genetic_testing` becomes
+  `predictive_testing`; `hybrids_chimeras` and `monsters` become `engineered_creatures`; `religion`,
+  `regeneration`, `de_extinction`, `superpowers`, `isolated_location`, `time_travel`, `romance`,
+  `children_teens` and `adult_content` dropped; bats and birds, sea creatures and reptiles merged
+  into `wild_animals`; `apes` kept apart (special in bioethics); `anime` kept apart from `animated`
+  (Western and Eastern works often treat technology differently); `lab_escape` kept.
 - **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
   1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
      of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal
