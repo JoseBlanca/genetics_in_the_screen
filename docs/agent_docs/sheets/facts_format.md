@@ -61,6 +61,9 @@ in and lists what it filled, so the stored file is complete and has no `null`. N
 `order`, `act`, `agents`, `patients`, `evidence`, `central_conflict`. Write a slot whenever its value
 is a choice, even if it equals the default.
 
+Check and fill with `uv run code/validate_coding.py facts <your folder> --fill`; fix every error it
+reports and run it again until it reports none.
+
 | Field | Default |
 |---|---|
 | `motive`, `purpose`, `beneficiary`, traits that apply | `not_stated` |
