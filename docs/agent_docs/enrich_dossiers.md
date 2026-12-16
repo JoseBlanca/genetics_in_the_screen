@@ -48,7 +48,9 @@ about 444,000 titles and episodes, kept locally). Search them for the characters
 **Check the file first.** Subtitle files are often mislabelled (the wrong episode, a remake). Match
 guest characters and plot devices of this title, not recurring characters. Record the verdict in
 your file (`Dialogue check: <file>: matches | does not match | unclear`, with the names that
-decided it); never quote from a file that does not match. Do not run `opensubtitles.py verify`:
+decided it); never quote from a file that does not match. A file filed under another
+episode's id whose content matches this episode may be quoted: name it in the check line
+(`Dialogue check: <file> (filed under <other id>): matches`). Do not run `opensubtitles.py verify`:
 the session applies the verdicts after the batch.
 
 **Quote little.** The dossiers are not published, but dialogue is copyrighted: quote single lines
@@ -118,15 +120,19 @@ The series file keeps the four sections above for the recurring people and lines
   story: a stand-alone genetic episode (`episode`), or a run of episodes carrying one continuing
   genetic story (`arc`, with a short label such as "Egghead"). Say how you found each.
   Include episodes the dossier missed. When the series' premise is genetic (clones, engineered
-  people, a genetic condition the story turns on), every episode gets a dossier, even where
-  genetics is only the setting; in other series, only the episodes with a genetic story.
+  people or pathogens, powers from genes, a genetic condition the story turns on), every episode
+  gets a dossier, even where genetics is only the setting. In other series an episode gets a
+  dossier when a genetic act or claim drives at least one scene (a DNA test that settles something,
+  a breeding plan carried out, an engineered being made or studied); an episode with only a line
+  about genetics is listed in the table as "genetics mentioned only".
   Compilations, recaps, clip shows and behind-the-scenes specials get no dossier: list them in the
   table as such. When you doubt whether an episode belongs, write it under
   "Questions for the curator" in your feedback file with a line on its plot, and go on.
 - **One dossier per episode** with a genetic story, `works/dossiers/episodes/<episode_id>.md`, using
   the episode's IMDb id. An episode that already has its own entry and dossier (`enrich_context.py`
-  shows "dossier") is not rewritten: point to it. Very many genetic episodes (more than about 25):
-  write the 25 most central and list the rest in the table with "no dossier yet".
+  shows "dossier") is not rewritten: point to it. There is no cap: write every dossier the rules call
+  for. For a long series, split the episodes among helper agents (forks), five to ten each, and
+  check their quotes and labels yourself.
 - **Screen only.** Franchise wikis mix in novels, comics and games: use a claim only when the page
   ties it to an episode of this series.
 - **Labels across folders.** An episode's own sources are in `works/sources/<episode_id>/`, the

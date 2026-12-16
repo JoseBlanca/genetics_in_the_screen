@@ -58,3 +58,8 @@ sheets), `tags`.
 | enri-p2-b24-c1 | opus | 2026-12-16 | done: Nemesis, series file + 10 episode dossiers (genetic premise), 6 pages fetched, all dialogue matches; its question (setting-only episodes keep dossiers?) answered by ruling 11: yes |
 | enri-p2-b25-c1 | opus | 2026-12-16 | done: All of Us Are Dead, series file + 12 episode dossiers (engineered virus taken as genetic premise), 4 pages fetched, all dialogue matches; questions: engineered virus as genetic premise?, S2E1 unreleased |
 | enri-p2-b26-c1 | opus | 2026-12-16 | done: Triptych, series file + 8 episode dossiers (genetic premise: all episodes), 9 pages fetched, all dialogue matches; no questions |
+| followup-p2/heroes | opus | 2026-12-16 | done: 52 more episode dossiers (all 77 aired now), ~73 pages fetched, quote check scripted; 9 mislabelled files, 8 episodes with no file; some dossiers quote 30-48 strings |
+| followup-p2/black_lightning | opus | 2026-12-16 | done: 33 more episode dossiers (all 58 now), 33 pages fetched, series file rebuilt; quote check scripted; S3E6 file holds S3E8 |
+| followup-p2/dark_angel | opus | 2026-12-16 | done: 17 more episode dossiers (all 42 now), series file updated; 4 more mislabelled OPUS files; C.R.E.A.M. dialogue wanted |
+| followup-p2/riverdale | opus | 2026-12-16 | done: 6 more episode dossiers (S2E15-16 Chic test, S4E4/S4E8 chimerism, S5E17 DNA kinship, S6E16 paternity), series file rebuilt; questions incl. a forensic-DNA rule |
+| followup-p2/atlantis | opus | 2026-12-16 | done: 6 more episode dossiers (Travelers, The Lost Tribe, Enemy at the Gate, Sanctuary, Irresistible, Harmony), Hot Zone and Coup D'etat kept, series file updated; borderline ones kept under ruling 15 |

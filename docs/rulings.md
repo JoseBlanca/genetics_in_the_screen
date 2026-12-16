@@ -876,3 +876,11 @@ problem (show the case); otherwise work within them.
     episodes with a genetic story.
 12. Compilations, recaps, clip shows and behind-the-scenes specials get no dossier; the series
     table lists them as such.
+13. No cap of 25 episode dossiers: in a series with a genetic premise every episode gets one.
+14. Engineered pathogens and engineered powers are genetic premises (All of Us Are Dead, Guilty
+    Crown, Black Lightning, the Hunter's Moon episodes of Gargoyles). On the weapon question: an
+    agent is a weapon only when made as one. The virus of All of Us Are Dead looks like an accident,
+    not a weapon; a vaccine is not a weapon; a super-soldier engineered in a secret lab (Dark Angel)
+    is a bioweapon.
+15. In a series without a genetic premise an episode gets a dossier when a genetic act or claim
+    drives at least one scene; a single line only earns a mention in the series table.
