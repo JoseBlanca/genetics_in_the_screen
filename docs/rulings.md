@@ -863,3 +863,16 @@ problem (show the case); otherwise work within them.
    story (`works/dossiers/episodes/<episode_id>.md`).
 6. Run on the 100 trial works first and evaluate before the rest of the database; then for every
    title, and for every new title as it is added.
+7. After the film and series tests: no cap on richness. An arc episode where genetics is only the
+   premise still gets a full dossier; a richer dossier is not a problem.
+8. An agent that finds a genetic episode the dossier missed includes it; when in doubt it asks
+   (in its feedback, relayed to the curator) instead of deciding alone.
+9. Every dossier will be reviewed (the enrichment's corrections are the start).
+10. The Accidental Spy stays: the typical bioweapon device plot, a typical mention. We Need to
+    Talk About Kevin stays for now: the boy seems always to have been that way; whether the film
+    talks about nature and nurture decides whether it is removed later in the pipeline. Works are
+    not taken out of the draw; pass 0 (scope) judges them.
+11. In a series whose premise is genetic every episode gets a dossier; in other series only the
+    episodes with a genetic story.
+12. Compilations, recaps, clip shows and behind-the-scenes specials get no dossier; the series
+    table lists them as such.

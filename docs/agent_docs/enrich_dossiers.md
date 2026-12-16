@@ -117,6 +117,12 @@ The series file keeps the four sections above for the recurring people and lines
   episode guides you fetch, and the dialogue's genetic terms, list every episode with a genetic
   story: a stand-alone genetic episode (`episode`), or a run of episodes carrying one continuing
   genetic story (`arc`, with a short label such as "Egghead"). Say how you found each.
+  Include episodes the dossier missed. When the series' premise is genetic (clones, engineered
+  people, a genetic condition the story turns on), every episode gets a dossier, even where
+  genetics is only the setting; in other series, only the episodes with a genetic story.
+  Compilations, recaps, clip shows and behind-the-scenes specials get no dossier: list them in the
+  table as such. When you doubt whether an episode belongs, write it under
+  "Questions for the curator" in your feedback file with a line on its plot, and go on.
 - **One dossier per episode** with a genetic story, `works/dossiers/episodes/<episode_id>.md`, using
   the episode's IMDb id. An episode that already has its own entry and dossier (`enrich_context.py`
   shows "dossier") is not rewritten: point to it. Very many genetic episodes (more than about 25):
