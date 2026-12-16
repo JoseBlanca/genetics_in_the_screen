@@ -123,3 +123,110 @@ NV `acts: []` with counter-acts and a dossier line; thin units (§0); "no value 
 by anyone, AC-G1 `person` as someone, plot facts inside a critic's sentence (appendices, §0).
 Dropped from the format: `facets`, `authority`, `legitimacy`, and `whose` on MV and NV; the legitimacy
 rules stay in the violations appendix. Decision 13 (AC-G2 pole order, point 11 above) is closed: body first.
+
+# Notes on sheet B (judgements, round 0, 2026-12-15)
+
+Files: `judgements.md` (core, 250 lines), `judgements_appendix_directions.md` (the worked readings of
+`3_judgements.md` §14.2–14.4, read on demand), `judgements_format.md` (the analyst's file, the
+script's file and the derivation table D1–D21).
+
+## Design choices
+
+1. **Key order.** J1–J6 run per element, the most mechanical questions first: is it cited by an
+   entry (J1), do two entries clash (J2), does the family carry a value (J3), is the violator
+   redeemed (J4), does it depart from its conflict (J5, the only judgement in the carry-over), and
+   only then the minimum set and the analyst's choice (J6). Directions have their own key D1–D7,
+   ordered so that the rules that give `0` whatever else holds come first (plot device, the "0 as a
+   rule" list, ideas and `argue`), then the antagonist's attack (D4) before the general purpose
+   question (D5), since D5 alone would read the *Children of Auron* acts as "keeps it going". The
+   order is a design choice; each line keeps its source.
+2. **What the coder records and what the script derives.** The analyst records judgements,
+   directions, fates, changes, `analyst_reading`, and two new inputs per scientist: `weighs_people_first`
+   (step 3 of §15.3, which needs judgement) and `turn_after` (the act of repentance, which §15.3
+   needs as the `after` of the change). Everything in §14.5–14.6, §15.1–15.4 and the series pooling
+   is derived (format D1–D21). The carry-over pre-fill (§9.7) is mechanical too, but §7 gives it to
+   the analyst; the validator recomputes it (format §2, checks).
+3. **Top-level fields as in `pipeline_spec.md` §5:** `judgements`, `fates`, `changes`, `directions`,
+   `analyst_reading`, `doubts`; plus `units`, `scientists`, `proposals`. Directions sit in their own
+   list (the spec's choice), keyed by element and ref.
+4. **`central_conflict` (§6) and stated intent (§18) left out**, as the brief says.
+5. **Entry reference** `{"code", "conflict"}`, the spec's "entry code with its `conflict` label".
+6. **The input conflicts format** is the one in `trials/judgements/conflicts_input_format.md`
+   (format A: `answer` `pole_1`/`pole_2`, `other.cited` with `pole_1`, `pole_2`, `violation`); the
+   sheet's §3 reads that format, not sheet B's (`pole_cites`).
+
+## Unclear, in conflict, or interpreted (with the sections)
+
+1. **A bearer of both poles under `no_ending`.** §9.3 says `no_ending` carries nothing, and also that
+   a bearer of both poles is `contested` "whatever the answer" (and the §9.7 table lists both rows).
+   The sheet follows "whatever the answer" (J3, §4). A ruling would settle it.
+2. **WK, a bearer of both ways.** §9.4 has no rule; applying the pole rules would give one entry two
+   values. The sheet says: judge from the facts, add a doubt. Proposal: extend the MT rule to WK
+   (§2 says WK "works like a tension").
+3. **MV `cited` relations and abstract participants.** §9.1 carries cited relations and abstract
+   participants "on a pole"; §9.2 is silent on those an MV cites. The sheet carries nothing from
+   them (judged from the facts).
+4. **Redeemed violator with `outcome: mixed`.** §9.2 reads `outcome: redeemed`; with several
+   violators of different fates, the sheet reads each violator's own value in `outcomes`.
+5. **Override values in §5.** §10 lists the cases ("good science, bad scientist"; a practitioner of
+   the endorsed pole shown as cruel) without the new value; the sheet writes "`condemned` or
+   `contested`", which is my reading.
+6. **Judging central practitioners.** §15.4 derives `framing` from the participant's judgement, but
+   §8.3 does not require practitioners to be judged (only "usually deserve a look"). The sheet asks
+   the analyst to judge every agent or instigator of a genetic act cited in a central entry or in
+   the minimum set, so the script has what it needs; otherwise `framing` is `not_applicable` (D14).
+   This is a new obligation drawn from §15.4: please confirm.
+7. **Which value of a changing participant enters the portrayal and `framing`.** §13 records
+   changes; §14.5 and §15.4 do not say whether the starting or the final value counts. The script
+   uses the recorded (starting) value (D1). A redeemed violator (condemned, then endorsed) would
+   enter as condemned; the final value may be closer to how the work leaves them.
+8. **`science_valence` versus the tiers.** §14.6 names "genetic actions, their maker and sponsors,
+   practices and knowledge"; §14.5 and §14.2 put every action with a non-zero direction (genetic or
+   not) in tier 1, and ideas in tier 2. The derivation follows §14.5.
+9. **`what_makes_us` with several AC-H1 entries, none central and differing:** §15.1 covers only
+   the central cases; D6 gives `open`.
+10. **`identity_stance`.** The §15.2 table does not say what an `open` entry does beside a settled
+    central one, nor what entries in opposite directions with none central give. D7: any `open` →
+    `contested`; opposite with no single central → `contested`. The first row joins AC-G1 and AC-G2
+    with ";": read as "either maps to `person_defines`".
+11. **`scientist_ethics` changes.** §15.3 says a scientist who violates and then repents "starts
+    `indifferent` and changes to `conflicted`, `after` the act of repentance"; the entries do not
+    carry that act's order, so the analyst records `turn_after`. When both a violation and a
+    dilemma exist without a recorded turn, the tie rule gives `conflicted`.
+12. **Practitioners in the backstory** "count when the story says what they wanted or how it
+    presents them" (§15.4): D9 reads this as a stated purpose or motive on their genetic acts, or a
+    judgement of them.
+13. **Central practitioners "usually 1 to 3, at most 5"** (§15.4): no rule picks among more than
+    five; D10 lists them all and flags the work for the curator.
+14. **`role`, "a genetic act on a product or with it"** (§15.4): read as a patient whose `origin`
+    is made (assisted, selected, cloned, engineered, assembled) or technique `biologic`. `confine`
+    and `rule` by a maker are not in the list and give no role.
+15. **`research_purpose` and `purpose_valence`.** The mapping gives several aims to one
+    practitioner (Wu: `contain` → benevolent, `spectacle` → commercial). D12 keeps a list. "The main
+    one (the central entry's) decides; `mixed` only when both carry real weight" is read in D13 as:
+    the aims of acts cited by a central entry, `mixed` if those still point both ways. `neutral`
+    aims are taken as not pointing. For `military`, `revenge` and `ideological` aims whose acts carry
+    different judgements, no rule; D13 would need one (proposal: `mixed`).
+16. **`intervention_outcome` is a count, and counts mislead.** "Mainly", "substantial" and "none
+    notable" (§15.4) are judgement words; the brief puts §15.4 with the script, so D17 counts
+    patient outcomes (weight 1 each, threshold a third). On the *Jurassic Park* facts of `2_facts.md`
+    §7 the count gives `mixed` (the dinosaurs breeding and being freed count as benefits, from the
+    patient's side) where any reader says `negative`. The curator prefers judgement to counting
+    (stage 3 ruling on *Warning Sign*). **Proposal:** make `intervention_outcome` an analyst value
+    under the §15.4 definition, with one reason line, or count only harms and benefits to
+    participants other than the products themselves. Either is a rule change for the curator.
+17. **Series pooling** (`1_foundations.md`, Units) is defined for positive/negative/mixed/neutral
+    values. D20 pools only `science_valence` and `overall_portrayal`; how `what_makes_us`,
+    `identity_stance`, `intervention_outcome` and the practitioners pool is not stated.
+18. **Anthology works.** `1_foundations.md` Units says an anthology gets only its context, while
+    §15.4 gives anthology a `confidence` (medium), implying derived values. The sheet gives no rule;
+    a coder would leave every list empty and write a doubt. Proposal: an anthology gets
+    `judgements: []`, an `analyst_reading` and the derived defaults (`neutral`, `none`, `unmarked`).
+19. **Stale pointers in the sources:** §7 points to "the adjudicated entries of
+    `6_tensions_and_violations.md` §12"; `6_tensions_and_violations.md` §14 still says "a tension's
+    answer is derived from pole-tagged judgements", which the layered order reverses; the ruling
+    "Last two points of judgements §17 settled" appears twice in `pilot/rulings.md`; the rulings'
+    "Value judgements" section still names `heredity_stance`, retired on 2026-12-15. None changed a
+    rule in the sheet.
+20. **"An idea the story bears out → usually endorsed"** (sheet §6) comes from `2_facts.md` §1.2,
+    not from `3_judgements.md`; *The Bad Seed* example (§16) applies it.

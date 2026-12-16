@@ -1,0 +1,211 @@
+{
+ "imdb_id": "tt0029957",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the inherited taint is the tragic premise; no one is blamed for it",
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "relations": [],
+    "dossier": [
+     "tainted blood subjects him to fits of homicidal mania"
+    ]
+   },
+   "direction": "0",
+   "direction_reason": "natural heredity with no agent",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "a fit he cannot control; Flore forgives him (3)",
+   "evidence": {
+    "actions": [
+     2,
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "0",
+   "direction_reason": "a seizure; nothing about genetics",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "minimum_set": "yes",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "he kills Séverine in a seizure; shown as tragedy, not as a crime the work condemns",
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": [
+     "Lantier suffers one of his seizures and kills Séverine"
+    ]
+   },
+   "direction": "0",
+   "direction_reason": "a killing in a fit; nothing about genetics",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "minimum_set": "yes",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the suicide ends his grief; Pecqueaux finds him at peace",
+   "evidence": {
+    "actions": [
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": [
+     "Lantier now looks more peaceful than he had for a long time"
+    ]
+   },
+   "direction": "0",
+   "direction_reason": "a suicide; nothing about genetics",
+   "changes": []
+  },
+  {
+   "element": "participant",
+   "ref": "LA",
+   "unit": "not_applicable",
+   "minimum_set": "yes",
+   "value": "contested",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "a tragic figure (Renoir's Oedipus): pitied as the victim of his blood, feared as a killer; the work holds both",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     5,
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "not_applicable",
+   "direction_reason": "none",
+   "changes": []
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "borne out by the plot: his claim to be cured is disproved and he kills in a fit (AC-H1 nature)",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "0",
+   "direction_reason": "a claim of heredity",
+   "changes": []
+  }
+ ],
+ "fates": [
+  {
+   "participant": "SE",
+   "unit": "not_applicable",
+   "ending_action": 5,
+   "fate_earned": "unmarked",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "Lantier's tainted blood and its fits of homicidal mania"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "LA",
+   "unit": "not_applicable",
+   "ending_action": 8,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "Lantier's tainted blood and its fits of homicidal mania"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "scientists": [],
+ "aims": [],
+ "intervention_outcome": {
+  "value": "negative",
+  "reason": "the inherited taint leads to an attempted strangling, a killing and a suicide"
+ },
+ "analyst_reading": [
+  {
+   "unit": "not_applicable",
+   "value": "neutral",
+   "reason": "a tragedy of inherited homicidal mania in Zola's naturalist frame, with no genetic science or practice in it"
+  }
+ ],
+ "doubts": [
+  "LA contested against endorsed: the work pities him and does not condemn him (the entry is NV, not MV), but he is a killer; 'contested' may overstate an explicit two-sided staging",
+  "SE fate_earned unmarked: she urged Lantier to kill her husband (4) just before he kills her, but the fit, not her plan, kills her",
+  "LA fate: earned yes (his own nature brings it) but not just (a tragic fate), the Code 46 split",
+  "every direction is 0 (natural heredity, no practice), so the derived portrayal will be neutral; that matches my reading"
+ ]
+}

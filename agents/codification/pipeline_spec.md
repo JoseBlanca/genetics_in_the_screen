@@ -23,7 +23,7 @@ from them and add no rule of their own.
 | 2. Conflicts | MV, NV, MT, WK, AC entries, with bearers and evidence | dossier, facts | `<id>.conflicts.json` | two analysts per work, and an adjudicator where they differ |
 | 3. Judgements | element judgements (carried, overridden, judged), fates, changes, directions, `analyst_reading` | dossier, facts, adjudicated conflicts | `<id>.judgements.json` | one analyst per work; two in calibration and trial |
 | 4. Tags | the work-level tags no other pass records (§4) | dossier | `<id>.tags.json` | a cheap model; two in calibration; a spot-check by Claude |
-| 5. Derived (a script) | portrayal, stances, derived tags, agreement statistics | all the above | `<id>.derived.json`; reports | `scripts/`, no model |
+| 5. Derived (a script) | stances, derived tags, the portrayal count (a check on the judged portrayal), agreement statistics | all the above | `<id>.derived.json`; reports | `scripts/`, no model |
 
 Order: 1 → 2 → 3, each after the one before for the same work. Pass 4 is independent and can run at
 any time, in parallel. Pass 5 runs last, and again whenever a rule of derivation changes; it needs
@@ -94,7 +94,7 @@ pipeline, so that the rubric is no longer needed by any pass:
 | Which titles are evaluated (genetics plot themes and eugenics) | pass 0 decides which titles are coded in full: genetics plot themes, eugenics and nature against nurture (`0_scope.md` §3) |
 | Practitioners: who counts, `role`, `research_purpose`, `purpose_valence`, `framing`, `affiliation`, `rationale` | derived in pass 5 from facts and judgements (`3_judgements.md` §15.4) |
 | `intervention_outcome` | derived from the facts' outcomes (`3_judgements.md` §15.4) |
-| `overall_portrayal` and its rulings (what the genetics leads to and the ending's tone, the main topic, good against bad genetics, good people tempted, hollow happy endings, happiness built on deception, sympathy for products, prejudice without genetics) | derived (`3_judgements.md` §14); the rulings are worked readings of §14.4 |
+| `overall_portrayal` and its rulings (what the genetics leads to and the ending's tone, the main topic, good against bad genetics, good people tempted, hollow happy endings, happiness built on deception, sympathy for products, prejudice without genetics) | judged by the analyst (`3_judgements.md` §14.6); the rulings are worked readings of §14.4 |
 | Nature against nurture's answer | derived from AC-H1 (`3_judgements.md` §15.4) |
 | `themes` | tags, derived or coded (above) |
 | `confidence` | derived from `coding_basis` |
@@ -140,7 +140,7 @@ merged up a level (`1_foundations.md`). Aim at 0.8 for conflicts and tags.
 **Validity:** the curator reads every disagreement and override in calibration; tags are checked
 against a small reference set the curator marks (tags are low-inference, so a reference set does not
 bias what the analysts may find, unlike tensions, for which there is no gold set); the derived
-portrayal is compared with the site and with `analyst_reading`; `central_conflict` is compared with
+portrayal (the analysts' judgement, `3_judgements.md` §14.6) is compared with the site, with the count of §14.5 and with the curator's readings (`trials/judgements/curator_readings.md`); `central_conflict` is compared with
 the entries.
 
 ## 7. Cost

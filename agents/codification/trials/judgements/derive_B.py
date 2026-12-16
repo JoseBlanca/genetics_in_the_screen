@@ -1,0 +1,350 @@
+"""Validate sheet B judgements and write the script-derived values (sheets/B/judgements_format.md).
+
+Usage: uv run derive_B.py <coder_folder> [--scope scope_groups.json] [--no-write]
+
+For each `<id>.judgements.json` in the folder: run the format's checks (§2, "Checks"; errors and
+warnings per file; a bad file never stops the run), then write `<id>.derived.json` next to it in
+the shape of format §3 (D1-D21), and `derive_report_B.json` with every file's errors and
+warnings. One addition to the shape: `for_curator.flags`, the lines D10 asks for ("more than 5 → a
+line in for_curator") and every case the sources leave open (value `flagged`).
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import derive_common as C  # noqa: E402
+
+NA = C.NA
+TOP_KEYS = ("imdb_id", "analyst", "units", "judgements", "directions", "fates", "changes", "scientists",
+            "intervention_outcome", "analyst_reading", "portrayal", "doubts", "proposals")
+J_KEYS = ("element", "ref", "unit", "value", "source", "entries", "carried_value", "clash", "minimum_set",
+          "reason", "evidence")
+
+
+def parse_direction(rep, where, d):
+    if isinstance(d, bool):
+        rep.err(f"{where}: direction {d!r} not in [1, 0, -1]")
+        return None
+    if d in (1, 0, -1):
+        return d
+    if d in ("+1", "1", "-1", "0"):
+        rep.err(f"{where}: direction {d!r} must be an integer")
+        return int(d)
+    rep.err(f"{where}: direction {d!r} not in [1, 0, -1]")
+    return None
+
+
+def validate(data, imdb_id, facts, conflicts):
+    rep = C.Report()
+    C.check_top(rep, data, imdb_id, TOP_KEYS)
+    units, kinds = C.check_units(rep, data, facts)
+    pract_by_unit = {u: C.practitioner_acts(facts, u) for u in units}
+    judged, seen = [], set()
+    for i, j in enumerate(data.get("judgements", []) if isinstance(data.get("judgements"), list) else []):
+        where = f"judgements[{i}]"
+        if not isinstance(j, dict):
+            rep.err(f"{where}: not an object")
+            continue
+        for k in J_KEYS:
+            if k not in j:
+                rep.err(f"{where}: missing key {k!r}")
+        el = j.get("element")
+        C.check_enum(rep, f"{where}.element", el, C.ELEMENTS)
+        if el not in C.ELEMENTS:
+            continue
+        ref = C.norm_ref(el, j.get("ref"))
+        unit = j.get("unit", NA)
+        where = f"judgements[{i}] ({C.ref_label(el, ref, unit)})"
+        if el == "action" and not isinstance(j.get("ref"), int):
+            rep.err(f"{where}: action ref must be an integer")
+        C.check_ref_exists(rep, where, el, ref, facts)
+        if unit not in units:
+            rep.err(f"{where}: unit {unit!r} not a unit of the file")
+        C.check_enum(rep, f"{where}.value", j.get("value"), C.JUDGEMENT_VALUES)
+        C.check_enum(rep, f"{where}.source", j.get("source"), C.SOURCES)
+        C.check_enum(rep, f"{where}.clash", j.get("clash"), C.YES_NO)
+        C.check_enum(rep, f"{where}.minimum_set", j.get("minimum_set"), C.YES_NO)
+        src, clash = j.get("source"), j.get("clash") == "yes"
+        if src == "overridden":
+            C.check_enum(rep, f"{where}.carried_value", j.get("carried_value"), C.JUDGEMENT_VALUES)
+        elif j.get("carried_value", NA) != NA:
+            rep.err(f"{where}: carried_value must be not_applicable unless overridden")
+        if clash and src != "judged":
+            rep.err(f"{where}: clash yes requires source judged")
+        if clash and len(j.get("entries", [])) < 2:
+            rep.err(f"{where}: clash yes needs the clashing entries (at least two)")
+        if src == "judged" and not clash and j.get("entries"):
+            rep.err(f"{where}: judged without a clash must have entries []")
+        if (src == "overridden" or clash) and j.get("reason") in (None, "", "none"):
+            rep.err(f"{where}: a reason is required ({'overridden' if src == 'overridden' else 'clash'})")
+        ev = C.check_evidence(rep, where, j.get("evidence", {}), facts)
+        empty = not (C.as_list(ev.get("actions")) or C.as_list(ev.get("relations")) or C.as_list(ev.get("dossier")))
+        if empty and src != "carried":
+            rep.err(f"{where}: evidence may be all [] only when carried")
+        if (el, ref, unit) in seen:
+            rep.err(f"{where}: the element appears twice in one unit (first kept)")
+            continue
+        seen.add((el, ref, unit))
+        C.check_carry(rep, where, {**j, "element": el, "ref": ref, "unit": unit}, conflicts, facts, "B", strict=True)
+        if clash:
+            named = [conflicts.find(e) for e in j.get("entries", [])]
+            vals = {C.carried_value(e, el, ref, "B") for e in named if e is not None} - {None}
+            if len(vals) < 2 and "no_rule" not in vals:
+                rep.warn(f"{where}: clash yes, but the named entries carry {sorted(vals) or 'nothing'} by the table")
+        judged.append({"element": el, "ref": ref, "unit": unit, "value": j.get("value"), "source": src,
+                       "clash": j.get("clash"), "minimum_set": j.get("minimum_set"),
+                       "entries": j.get("entries", []), "direction": None})
+    jindex = {(j["element"], j["ref"], j["unit"]): j for j in judged}
+    dseen = set()
+    for i, d in enumerate(data.get("directions", []) if isinstance(data.get("directions"), list) else []):
+        where = f"directions[{i}]"
+        if not isinstance(d, dict):
+            rep.err(f"{where}: not an object")
+            continue
+        el = d.get("element")
+        if el not in ("action", "participant"):
+            rep.err(f"{where}: element {el!r} must be action or participant (none for relations)")
+            continue
+        ref = C.norm_ref(el, d.get("ref"))
+        unit = d.get("unit", NA)
+        where = f"directions[{i}] ({C.ref_label(el, ref, unit)})"
+        C.check_ref_exists(rep, where, el, ref, facts)
+        v = parse_direction(rep, where, d.get("direction"))
+        if d.get("reason") in (None, "", "none"):
+            rep.warn(f"{where}: no reason")
+        key = (el, ref, unit)
+        if key in dseen:
+            rep.err(f"{where}: two directions for one element")
+            continue
+        dseen.add(key)
+        if key not in jindex:
+            rep.warn(f"{where}: a direction for an element not judged (not counted)")
+            continue
+        if el == "participant" and not facts.is_abstract(ref) and ref not in pract_by_unit.get(unit, {}):
+            rep.warn(f"{where}: a direction for a concrete participant that is not a practitioner")
+        jindex[key]["direction"] = v
+    for j in judged:
+        needs = j["element"] == "action" or (j["element"] == "participant" and facts.is_abstract(j["ref"]))
+        if needs and (j["element"], j["ref"], j["unit"]) not in dseen:
+            rep.err(f"{C.ref_label(j['element'], j['ref'], j['unit'])}: judged with no direction")
+        if (j["element"] == "participant" and not facts.is_abstract(j["ref"])
+                and j["ref"] in pract_by_unit.get(j["unit"], {}) and (j["element"], j["ref"], j["unit"]) not in dseen):
+            rep.warn(f"{C.ref_label(j['element'], j['ref'], j['unit'])}: a judged practitioner with no direction")
+    keys = set(jindex)
+    C.check_minimum_set(rep, keys, facts, units, strict=True)
+    for u in units:
+        parts, acts = facts.minimum_set(u)
+        mset = {("participant", p, u) for p in parts} | {("action", a, u) for a in acts}
+        for k in mset & keys:
+            if jindex[k]["minimum_set"] != "yes":
+                rep.warn(f"{C.ref_label(*k)}: in the minimum set but minimum_set is {jindex[k]['minimum_set']!r}")
+    for i, c in enumerate(data.get("changes", []) if isinstance(data.get("changes"), list) else []):
+        where = f"changes[{i}]"
+        if not isinstance(c, dict):
+            rep.err(f"{where}: not an object")
+            continue
+        C.check_ref_exists(rep, where, "participant", c.get("participant"), facts)
+        if ("participant", c.get("participant"), c.get("unit", NA)) not in keys:
+            rep.warn(f"{where}: change for a participant with no judgement record (its starting value)")
+        C.check_changes(rep, where, [c], facts)
+    C.check_fates(rep, data, facts, conflicts, units)
+    sci = C.check_scientists(rep, data, facts, units, key="turn_after")
+    readings = C.check_readings(rep, data, units, require_whole=False)  # B: per unit in a series (sheet §10)
+    return rep, units, kinds, judged, sci, readings
+
+
+def practitioners_B(facts, entries, judged, unit, flags):
+    jvals = {(j["element"], j["ref"], j["unit"]): j["value"] for j in judged}
+    mset = {j["ref"] for j in judged if j["element"] == "action" and j["unit"] == unit and j["minimum_set"] == "yes"}
+    cacts = C.central_acts(entries)
+    out = []
+    for pid, d in C.practitioner_acts(facts, unit).items():
+        gen = {a["order"]: a for a in d["agent"] + d["instigator"]}
+        judged_p = ("participant", pid, unit) in jvals
+        if all(a.get("backstory") == "yes" for a in gen.values()):
+            stated = any([x for x in C.as_list(a.get("purpose")) + C.as_list(a.get("motive")) if x not in C.SENTINELS]
+                         for a in gen.values())
+            if not (stated or judged_p):
+                continue      # D9: a backstory-only practitioner with no stated aim, not judged
+        cited = [o for o in gen if o in cacts]
+        central = "yes" if (cited or any(o in mset for o in gen)) else "no"
+        agent_acts = {a["act"] for a in d["agent"]}
+        creator = bool(agent_acts & {"create", "modify"})
+        deployer = False
+        for a in d["agent"]:
+            if a["act"] in ("use", "free", "damage", "care"):
+                on_product = any(isinstance(p, dict) and facts.origin(p.get("id")) in C.PRODUCT_ORIGINS
+                                 for p in C.as_list(a.get("patients")))
+                if on_product or "biologic" in C.as_list(a.get("technique")):
+                    deployer = True
+        if creator and deployer:
+            role = "creator_and_deployer"
+        elif creator:
+            role = "creator"
+        elif deployer:
+            role = "deployer"
+        elif not d["agent"] and d["instigator"]:
+            role = "sponsor"
+        else:
+            role = "flagged"
+            flags.append(f"practitioner {pid} [{unit}]: role: its genetic acts as agent ({sorted(agent_acts)}) "
+                         f"match no D11 clause")
+        aff = facts.affiliation(pid)
+        aim_acts = {}
+        for a in gen.values():
+            for c in C.act_classes(a, aff):
+                aim_acts.setdefault(c, []).append(a)
+        aims = sorted(aim_acts) or ["not_stated"]
+
+        def aim_valence(aim):
+            if aim in C.BY_JUDGEMENT:
+                v, why = C.acts_judgement(aim_acts[aim], jvals, unit)
+                if why:
+                    flags.append(f"practitioner {pid} [{unit}]: purpose_valence for {aim}: the acts with that aim {why} (D13)")
+                return v
+            return C.CLASS_VALENCE.get(aim, NA)
+
+        def combine(aim_list):
+            vals = {a: aim_valence(a) for a in aim_list}
+            if "flagged" in vals.values():
+                return "flagged"
+            pointing = {v for v in vals.values() if v in ("positive", "negative", "mixed")}
+            if "mixed" in pointing or {"positive", "negative"} <= pointing:
+                return "both_ways"
+            if pointing:
+                return pointing.pop()
+            return "neutral"
+
+        if aims == ["not_stated"]:
+            valence = NA
+        else:
+            valence = combine(aims)
+            if valence == "both_ways":
+                # aims both ways: the aims of its acts cited by a central entry; still both → mixed
+                central_aims = sorted({c for o in cited for c in C.act_classes(gen[o], aff)})
+                valence = combine(central_aims) if central_aims else "both_ways"
+                if valence == "both_ways":
+                    valence = "mixed"
+        jv = jvals.get(("participant", pid, unit))
+        framing = C.FRAMING[jv] if jv is not None else NA
+        rationale = sorted({f"{e.get('code')}: {e.get('conflict')}" for o in cited for e in cacts[o]})
+        rationale += [o for o in sorted(gen) if ("action", o, unit) in jvals]
+        if jv is not None:
+            rationale.append(pid)
+        out.append({"participant": pid, "central": central, "role": role, "research_purpose": aims,
+                    "purpose_valence": valence, "framing": framing,
+                    "affiliation": C.map_affiliation(aff), "rationale": rationale})
+    n_central = sum(p["central"] == "yes" for p in out)
+    if n_central > 5:
+        flags.append(f"[{unit}] more than 5 central practitioners ({n_central}) (D10)")
+    return out
+
+
+def derive_unit(unit, facts, conflicts, judged, sci, groups, flags):
+    entries = conflicts.of_unit(unit)
+    uj = [j for j in judged if j["unit"] == unit]
+    value, working, _, _ = C.portrayal(uj, facts)
+    wmu, f = C.what_makes_us(entries, flag_none_central=False)
+    if f:
+        flags.append(f"[{unit}] {f}")
+    ids, fl = C.identity_stance(entries, "B")
+    flags.extend(f"[{unit}] {x}" for x in fl)
+    ethics = []
+    for row in sci:
+        if row.get("unit", NA) != unit:
+            continue
+        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", set(C.practitioner_acts(facts, unit)))
+        flags.extend(f"[{unit}] {x}" for x in fl)
+        ethics.append({"participant": row.get("participant"), "value": v, "changes": ch})
+    pract = practitioners_B(facts, entries, judged, unit, flags)
+    return {"science_valence": value, "overall_portrayal": value, "working": working,
+            "what_makes_us": wmu, "identity_stance": ids, "scientist_ethics": ethics,
+            "practitioners": pract, "nature_nurture": nature_nurture(wmu, groups, flags)}
+
+
+def nature_nurture(wmu, groups, flags):
+    if groups is None:
+        msg = "nature_nurture: scope groups not supplied (--scope); the title's groups decide D18"
+        if msg not in flags:
+            flags.append(msg)
+        return "flagged"
+    if "nature_nurture" not in groups:
+        return NA
+    return C.NATURE_NURTURE.get(wmu, "flagged")
+
+
+def derive(data, imdb_id, facts, conflicts, groups=None):
+    rep, units, kinds, judged, sci, readings = validate(data, imdb_id, facts, conflicts)
+    flags = []
+    per_unit = {u: derive_unit(u, facts, conflicts, judged, sci, groups, flags) for u in units}
+    confidence = C.CONFIDENCE.get(facts.coding_basis, "flagged")
+    if confidence == "flagged":
+        flags.append(f"confidence: coding_basis {facts.coding_basis!r} not mapped (D19)")
+    overrides = [j["ref"] if j["unit"] == NA else {"ref": j["ref"], "unit": j["unit"]}
+                 for j in judged if j["source"] == "overridden"]
+    clashes = [j["ref"] if j["unit"] == NA else {"ref": j["ref"], "unit": j["unit"]}
+               for j in judged if j["clash"] == "yes"]
+    if units == [NA]:
+        top = per_unit[NA]
+        by_unit = []
+        differs = readings.get(NA) is not None and readings.get(NA) != top["overall_portrayal"]
+        portrayal = top["overall_portrayal"]
+    else:
+        portrayal = C.pool_units({u: per_unit[u]["overall_portrayal"] for u in units}, kinds, flags)
+        flags.append("series: D20 pools only science_valence and overall_portrayal; the other values are per unit (by_unit)")
+        top = {"working": {"tier": "none", "pos": 0, "neg": 0, "elements": []},
+               "what_makes_us": "flagged", "identity_stance": "flagged", "scientist_ethics": [],
+               "practitioners": [], "nature_nurture": "flagged"}
+        by_unit = []
+        differs = readings.get(NA) is not None and readings.get(NA) != portrayal
+        for u in units:
+            r = per_unit[u]
+            by_unit.append({"unit": u, "kind": kinds.get(u, "not_stated"), **r,
+                            "analyst_reading": readings.get(u, "not_stated")})
+            if readings.get(u) is not None and readings.get(u) != r["overall_portrayal"]:
+                differs = True
+    # The portrayal is the coder's judgement (curator, 2026-12-16); the tier count is a check.
+    count_check = portrayal
+    if readings.get(NA):
+        portrayal = readings[NA]
+    else:
+        flags.append("portrayal: no whole-entry judgement recorded; the count is used")
+    for row in by_unit:
+        row["count_check"] = row.get("overall_portrayal")
+        if readings.get(row["unit"]):
+            row["overall_portrayal"] = row["science_valence"] = readings[row["unit"]]
+    derived = {
+        "imdb_id": imdb_id,
+        "count_check": count_check,
+        "science_valence": portrayal,
+        "overall_portrayal": portrayal,
+        "working": top["working"],
+        "what_makes_us": top["what_makes_us"],
+        "identity_stance": top["identity_stance"],
+        "scientist_ethics": top["scientist_ethics"],
+        "practitioners": top["practitioners"],
+        "nature_nurture": top["nature_nurture"],
+        "confidence": confidence,
+        "by_unit": by_unit,
+        "for_curator": {"overrides": overrides, "clashes": clashes,
+                        "reading_differs": "yes" if differs else "no", "flags": flags},
+    }
+    return derived, rep
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("folder")
+    ap.add_argument("--scope", default=None, help="JSON {imdb_id: [scope groups]} for D18")
+    ap.add_argument("--no-write", action="store_true")
+    args = ap.parse_args(argv)
+    results = C.run_folder(args.folder, derive, "B", args.scope, write=not args.no_write)
+    C.print_results(results, args.folder)
+
+
+if __name__ == "__main__":
+    main()

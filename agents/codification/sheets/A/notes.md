@@ -121,3 +121,110 @@ MV-belonging by anyone, AC-G1 `person` as someone, a plot fact inside a critic's
 P1). Dropped from the format: `facets`, `authority`, `legitimacy`, and `whose` on MV and NV (so
 design choice 6's MV/NV `whose` no longer holds); the legitimacy rules stay in §4. Decision 13
 (AC-G2: body first) is now closed (point 11 above).
+
+---
+
+# Notes on sheet A (judgements, round 0)
+
+Files: `judgements.md` (core, 250 lines), `judgements_appendix_readings.md` (worked readings of
+directions and judgements, the two examples), `judgements_format.md` (schema, coder/script split,
+derivation rules D1–D13, example). Sources: `3_judgements.md` draft 12 Part II (§6 and §18 left
+out, as instructed), `1_foundations.md` (creators' view, evidence, units), `pilot/rulings.md`
+(recent sections), `6_tensions_and_violations.md` §12 and the conflicts input format,
+`2_facts.md` (field names), `pipeline_spec.md` §3, §5.
+
+## Design choices
+
+1. **Key.** Per element: anthology → minimum set → is the element cited by a carrying entry →
+   do the carrying entries agree (else clash) → does it clearly depart (override) → if not cited,
+   minimum set or worth judging → fates → changes → directions → inputs → reading. Carry-over
+   comes first because it is the most mechanical step; the override and the judged elements, the
+   least reliable, come after.
+2. **The coder never computes the derived values.** J §7 steps 7–8 (the analyst derives the
+   portrayal and the stances) are replaced, as the task asks, by the script (format §4). The coder
+   records only judgements, sources, directions, fates, changes, `analyst_reading`, and three
+   small inputs the derivations need but cannot read from the files: `weighs_people_first`,
+   `repents_after` (§15.3) and `main_aim` (§15.4).
+3. **`not_judged` is never written:** an element absent from `judgements` is `not_judged`; this
+   keeps the file small and makes "not looked at" unambiguous.
+4. **A clash** is a `judged` element with entries listed (no fourth `source` value), so the
+   three sources of J §8.2 stay as they are.
+5. **Direction** is asked for actions, abstract participants and practitioners (J §7 step 6);
+   relations and other participants take `not_applicable`. The tier of an element (D2) is then
+   computed from its kind, with no extra field.
+6. **Directions are strings** (`"+1"`, `"-1"`, `"0"`, `"not_applicable"`) so that the slot keeps one
+   type and a sentinel.
+7. **Examples** only from works the design documents cite; *Jurassic Park* and *The Bad Seed* as
+   the worked examples (J §16).
+
+## Unclear, in conflict, or interpreted (for the curator)
+
+1. **Counting against discretion.** The stage 3 ruling (rulings, "After stage 3": *Warning Sign*)
+   planned to compare a discretion variant and an emphasis variant against the count; draft 12
+   keeps the mechanical tiers and threshold, and the task assigns them to a script. The sheet
+   follows draft 12; the comparison is not built in. Worth confirming, given the curator's stated
+   preference for judgement over counting.
+2. **The target of the critique** (rulings, stage 3: a work-level field, "not yet in the
+   format") is not in `3_judgements.md` Part II, so it is left out. Which pass records it (tags?)
+   is undecided.
+3. **`intervention_outcome`** (J §15.4) uses "mainly", "substantial", "none notable": judgement
+   words. Because the task assigns §15.4 to the script, D10 counts the outcomes' valences over a
+   defined set of actions (genetic actions, one `caused_by` step from them, and acts by or on a
+   made being, R trial 2). The set and the count are my reading; the alternative is a coder value.
+4. **`science_valence`** is defined (J §14.6) "from the judgements on genetic actions, their maker
+   and sponsors, practices and knowledge", while §14.2 and §14.5 admit every element with a
+   non-zero direction, genetic or not, and ideas. D4 uses §14.5 (every element with a numeric
+   direction).
+5. **Practitioners against the facts' "genetic".** `2_facts.md` §2.4 makes every act with
+   `by_heredity: yes` genetic, so the dean barring a marriage for "tainted blood" would be a
+   practitioner by D9, yet J §15.4 excludes "a participant who only holds views about heredity (a
+   dean, a parent)". A rule is needed (proposal: exclude agents whose only genetic acts are
+   `argue`, `reject` or `rule` done `by_heredity` with technique `none`).
+6. **A participant whose judgement changes:** which value enters tier 3 and `framing`? J §13 says
+   the carried value is the value "over the acts its entry cites", but not which value the
+   portrayal reads. D1/D9 use `value` (the starting value).
+7. **MV violators with `outcome: mixed`:** J §9.2 names `outcome: redeemed`; I read
+   `outcomes[violator] = redeemed` as the same.
+8. **What an MV cites besides acts:** J §9.1 carries to relations and abstract participants "it
+   cites on a pole"; MV entries have `other.cited.violation`, which J does not mention. The sheet
+   carries nothing to them; should a practice cited in a violation be `condemned`?
+9. **One act on both poles of one entry** is not covered by J §9.3 (only a participant on both
+   poles is). The sheet says: judge from the facts and write a doubt (the trial round 1 practice
+   for edge cases), not a new rule.
+10. **`what_makes_us` with differing AC-H1 entries and none central**, and **`identity_stance`
+    with opposite entries and none central:** not settled by J §15.1–15.2; the script flags them.
+11. **`identity_stance` precedence:** J §15.2's table gives `contested` for "an AC-G1 or AC-G2
+    entry answered open", and the text says that when entries are borne out in opposite directions
+    and one is central, it decides. When a secondary entry is `open` and a central one is borne
+    out, the literal reading gives `contested`; D7 follows it. Check.
+12. **`scientist_ethics`, change or tie-break?** J §15.3 says entries pointing both ways are
+    settled by the central entry (tie → `conflicted`), and also that a scientist who violates and
+    then repents changes from `indifferent` to `conflicted` "after the act of repentance". Only the
+    coder can tell the order and give that act, so the sheet asks for `repents_after`; when it is
+    given the script records a change, otherwise the tie-break. An MV `redeemed` with no
+    `repents_after` is flagged.
+13. **`research_purpose` with several classes:** J gives the "main one (the central entry's)"
+    rule for `purpose_valence` only and no precedence among the classes. The format applies the
+    coder's `main_aim` to both. `mastery` is mapped to `power` ("mastery for oneself"); "for
+    oneself" cannot be read mechanically, so every `mastery` purpose maps to `power`. Check.
+14. **`purpose_valence`** for `military`, `revenge` or `ideological` acts judged `unmarked`, or
+    judged differently from each other: not stated; flagged.
+15. **Units:** F Units pools only the portrayal; how the stances and the site fields pool for a
+    series entry is not stated (flagged). The format asks for unit `kind` (`arc` · `episode`), which
+    pooling needs and the facts may not record. `analyst_reading` per unit and for the whole entry:
+    my reading of J §14.7 with F Units.
+16. **Anthology:** J says nothing; F Units gives an anthology only its context and the conflicts
+    give it no entries, so the sheet writes `judgements: []` and keeps the required
+    `analyst_reading`.
+17. **Evidence: labels.** `1_foundations.md`, Evidence (draft 4) says critics' labels "are evidence
+    for the value judgement analysis"; the newer creators' view (rule 4) and J §8.2 say never a
+    critic's sentence. The sheet follows the newer text; the Evidence section should be updated.
+18. **Rules taken from outside `3_judgements.md`:** an `argue` by `the_work` is `endorsed`
+    (`2_facts.md` §2.2, rulings C3); mockery as a cue (rulings, trial round 1, decision 5, stated for
+    the conflicts but framed as a cue of the creators' view); `realism` never enters a judgement
+    (`2_facts.md` §5). Check that they belong in the judgements sheet.
+19. **Editorial points in the sources:** rulings.md repeats the section "Last two points of
+    judgements §17 settled" twice; its older "Value judgements" section still names
+    `heredity_stance`; `1_foundations.md`'s document table and map of terms predate the layered
+    order; `6_tensions_and_violations.md` §14 ("a tension's answer is derived from pole-tagged
+    judgements") is obsolete under the layered order and was ignored.

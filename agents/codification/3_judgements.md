@@ -183,8 +183,8 @@ Four checks stay outside the chain of layers (`layers_design.md` §5):
 - **`central_conflict`**, written blind before the facts, compared with the entries
   (`4_analysis.md` §3.3) (§6);
 - **two conflict analysts per work**, with α per entry, as the reliability of the conflicts;
-- **`analyst_reading`**, the analyst's own reading of the portrayal, never changed by the derived
-  value (§14.7);
+- **the count of §14.5**, computed from the element judgements, against the analyst's portrayal
+  judgement (§14.6);
 - **the overrides**, which show where carried-over judgements fail (§10).
 
 ---
@@ -225,9 +225,9 @@ never the analyst's own view or today's).
 5. **Changes during the story**, for participants and scientists (§13).
 6. **Directions:** for each judged action, abstract participant and maker, sponsor or other
    practitioner, the direction toward genetics with one line of reason (§14.1–14.4).
-7. **Derive** `science_valence` and `overall_portrayal` (§14.5, §14.6).
+7. **Judge the portrayal** (`science_valence`, which is `overall_portrayal`) as a whole, with its
+   reason (§14.6); the script computes the count as a check (§14.5).
 8. **Derive** `what_makes_us`, `identity_stance` and `scientist_ethics` (§15).
-9. **Record `analyst_reading`** (§14.7).
 10. **Check the evidence:** every value cites what it rests on; every override has its line.
 
 In a series coded in units (`1_foundations.md`, Units), the procedure runs once per unit, with
@@ -376,8 +376,8 @@ new value and **one line of reason** citing the facts.
 - The override changes the element judgement, never the entry. If the analyst thinks an entry is
   wrong (a tension that should be a violation, a missing bearer), they say so in `doubts`, for the
   adjudicator and the curator.
-- A derived value (the portrayal, the stances) is never overridden. Where the analyst thinks it
-  misreads the work, `analyst_reading` (§14.7) or `doubts` says so.
+- A derived value (the stances) is never overridden. Where the analyst thinks it misreads the work,
+  `doubts` says so. The portrayal is the analyst's own judgement (§14.6).
 - **Every override is listed for the curator**, with the clashes of §9.6. The overrides are one of
   the checks that stay independent of the layers (§5): they show where the elements and the
   conflicts part.
@@ -612,11 +612,31 @@ the question of §14.1 and say why.
 - **Hereditarian prejudice without genetics:** an antagonist who embodies hereditarian prejudice,
   with no genetics done, makes the portrayal `negative` through the condemned belief (`+1`,
   `condemned`: the dean of *Bedtime for Bonzo*, above).
+- **Genetic change as horror, with no practitioner:** a genetic change by a natural or alien force,
+  which no one in the story does or deploys, used for horror, is not by itself a portrayal of
+  genetics: its elements point `0` and the portrayal can be `neutral`, even when the change is
+  frightening and its outcome `negative` (*Annihilation*'s Shimmer).
+- **The made being and its making:** what decides is what the story shows about the making, not
+  the being's suffering as such. A creature that suffers or is hunted because of what it was made
+  as, and is saved by love against its maker's design, shows the making wrong; the saving belongs
+  to the creature and to those who love it, not to the making (Frankenstein's creature, had it been
+  loved). A made being whose nature is terrible indicts the making through what it is (Khan, the
+  engineered superman and psychopath of *Star Trek II*), and its defeat is the defeat of something
+  terrible, which goes against genetics; its suffering counts for nothing either way.
+- **Good intentions and an unethical practice:** genetic work surrounded by deception, risk to
+  patients, unapproved means or a company's commercial control is not made positive by a good aim
+  or by its success: at most `mixed`, often `negative`, as the work frames it.
+
+These readings guide a judgement; they are not rules to apply mechanically. Each work is read as a
+whole, from its creators' view.
 
 Ideas are judged from the work's own point of view, never by whether they are good science: a film
 is not a research paper.
 
-### 14.5 Contribution and tiers
+### 14.5 Contribution and tiers (the count: a check)
+
+The count is no longer the portrayal (§14.6): a script computes it from the element judgements and
+directions, and a work where it differs from the analyst's judgement is flagged for review.
 
 Contribution = direction × judgement (`endorsed` +1, `condemned` −1, `unmarked` 0). A `contested`
 element with a non-zero direction puts a weight of 1 on **each** side: the work holds both, so it is
@@ -631,21 +651,28 @@ carries at least a third of the absolute weight (with one +1 and four −1 the s
 fifth: negative; with two +1 and three −1 it is two fifths: mixed); otherwise the sign of the sum
 decides (positive or negative). Nothing in any tier → neutral.
 
-### 14.6 science_valence and overall_portrayal
+### 14.6 The portrayal: the analyst's judgement
 
-- **`science_valence`**: the work's view of genetics as science and technology, from the judgements
-  on genetic actions, their maker and sponsors, practices and knowledge, with the directions and
-  tiers above (`positive` · `negative` · `mixed` · `neutral`).
-- **`overall_portrayal` follows `science_valence`.** The stances (§15) do not enter it:
-  `what_makes_us` is neither positive nor negative, and `identity_stance` is reported apart.
+**`science_valence`**, the work's view of genetics as science and technology (`positive` ·
+`negative` · `mixed` · `neutral`), is the analyst's judgement of the work as a whole, from its
+creators' view, with two or three sentences of reason: what the work shows about the genetic
+practice and its making, and what decides the value. In a series coded in units it is judged per
+unit and for the whole entry. The element judgements and directions (§14.1–§14.4) are its evidence;
+the worked readings of §14.4 guide it; the count of §14.5 is a check. Where the judgement departs
+from what the elements suggest, the reason says why. Two analysts judge each work independently.
 
-### 14.7 analyst_reading (required)
+**`overall_portrayal` is `science_valence`.** The stances (§15) do not enter it: `what_makes_us` is
+neither positive nor negative, and `identity_stance` is reported apart.
 
-After deriving the values, the analyst records how they would read the work's portrayal as a whole
-(`positive` · `negative` · `mixed` · `neutral`), with one sentence of reason, in `analyst_reading`.
-It never changes the derived value, and the derived value never changes it; where they differ, the
-case goes to the curator, since it shows what the element judgements miss. It is one of the checks
-that stay independent of the layers (§5).
+*Why a judgement* (curator, 2026-12-16; `trials/judgements/portrayal_test/results.md`). A formula
+cannot weigh what a story shows as a whole: it could not express that a made being's plight can
+count against its making. In the test, two analysts judging the 21 trial works agreed on 19, and
+both agreed with every reading the curator had given, where the count missed one.
+
+### 14.7 analyst_reading (retired)
+
+The separate `analyst_reading` is merged into the portrayal judgement (§14.6). Its role as an
+independent check passes to the count of §14.5.
 
 ## 15. Derived stances
 
@@ -701,7 +728,9 @@ personhood without making them a view of genetic science.
 
 ### 15.3 scientist_ethics (scientists and clinicians)
 
-How the work presents their weighing of people against the work: `scrupulous` (weighs people first,
+Only scientists and clinicians who do genetic work in the story (practitioners, §15.4) are rated;
+for the others `scientist_ethics` is `not_applicable`. How the work presents their weighing of
+people against the work: `scrupulous` (weighs people first,
 without visible struggle) · `conflicted` (the weighing is shown as a struggle or a regret, whether
 or not lines are crossed) · `indifferent` · `unmarked`. Derived from the scientist's entries, in
 this order:
@@ -709,7 +738,7 @@ this order:
    moral violation by the scientist with `torn: yes`: `conflicted`;
 2. a moral violation by the scientist (`torn: no`): `indifferent`;
 3. neither, and the work shows them weighing people first (from their acts, consents obtained,
-   foresight and motives in the facts): `scrupulous`;
+   foresight and motives in the facts): `scrupulous` (the input is `yes` · `no` · `not_shown`);
 4. otherwise `unmarked`.
 
 When the entries point both ways (a violation in one conflict, a dilemma in another), the central
@@ -729,7 +758,9 @@ pipeline gives every value the rubric gave (`pipeline_spec.md` §4).
 story, scientist or not, human or not, individual or organisation: the agent or the instigator of a
 genetic action (`2_facts.md` §2.4). Participants who do nothing genetic are not practitioners,
 whatever they are (a physicist, a psychiatrist), and neither is a participant who only holds views
-about heredity (a dean, a parent): their views reach the portrayal as ideas. Practitioners in the
+about heredity: their views reach the portrayal as ideas. One who acts on such views, doing
+something because of what someone inherits (`by_heredity`, `2_facts.md` §2.4), is a practitioner
+(the dean of *Bedtime for Bonzo*, who bars a marriage for "tainted blood"). Practitioners in the
 backstory count when the story says what they wanted or how it presents them. A group that acts as
 one is one practitioner. **Central** practitioners (usually 1 to 3, at most 5) are those whose genetic
 acts are cited in a central conflict entry or belong to the minimum set (§8.3). For each:
@@ -745,10 +776,13 @@ acts are cited in a central conflict entry or belong to the minimum set (§8.3).
 
 **`intervention_outcome`.** From the outcomes of the genetic actions and of the actions on the
 genetic thread that follow from them (`2_facts.md` S1 (c)), including what genetic power leads
-people to do, even when stopped, and the harms done to or by the beings genetic acts made (they stem
-from the making, `2_facts.md` S1 (b)): mainly benefits → `positive`; mainly harms → `negative`;
+people to do, even when stopped, and the harms done to or by the beings genetic acts made, when they come from the making
+(`2_facts.md` S1 (b)): mainly benefits → `positive`; mainly harms → `negative`;
 substantial both, the smaller side at least a third of the weight → `mixed`; none notable →
-`neutral`; no genetic action (genetics only discussed or believed in) → `not_applicable`.
+`neutral`; no genetic action (genetics only discussed or believed in) → `not_applicable`. Count the
+harms and benefits the work lays at the door of the genetic practice, including people barred or
+discriminated against because of their genes, even in a comic story; harms it lays at the door of
+others (a health system, a prejudice, a separate treatment that fails) do not count against it.
 
 **`overall_portrayal`:** as derived (§14.6).
 
@@ -817,11 +851,11 @@ dinosaurs escapes his control and kills, as a scientist warned it would."
   (`argue` that the making cannot be contained, `−1`, endorsed: −1); act 7, the halt (`−1`,
   endorsed: −1); act 2, the park (`+1`, contested: 0); acts 4 and 5 (`0`: done for the bribe and the
   escape, another end, §14.4); act 6 (`0`: the acts of a product). All non-zero contributions are
-  negative: `science_valence` negative, **portrayal derived: negative**.
+  negative: the count gives negative. **Portrayal judged: negative** ("the film's lesson is Malcolm's
+  warning": the park's making brings the disaster).
 - `what_makes_us`: `none` (no AC-H1). `identity_stance`: `unmarked` (no AC-G1 or AC-G2).
   `scientist_ethics`: Wu `unmarked` (no entry in dilemma mode, no violation, no weighing of people
   shown); Malcolm `unmarked` (his own work is not shown).
-- `analyst_reading`: negative ("the film's lesson is Malcolm's warning").
 - Listed for the curator: the override on act 1.
 
 ### The Bad Seed
@@ -870,11 +904,11 @@ daughter is a murderer, and that the evil may come from her own blood."
   (`0`: a mother stopping her own child's killings neither advances nor resists any genetic
   practice; what it says about heredity goes to `what_makes_us`); acts 2 and 5, a kinship secret
   kept and told (`0`); ID (`0`: a claim of heredity against upbringing, §14.4). No element has a
-  non-zero contribution in any tier: `science_valence` neutral, **portrayal derived: neutral**. The
-  work favours nature, which is not a view of genetic science.
+  non-zero contribution in any tier: the count gives neutral. **Portrayal judged: neutral** ("a story
+  of inherited evil, with no genetic science in it"). The work favours nature, which is not a view
+  of genetic science.
 - `what_makes_us`: `nature` (C1, `borne_out: nature`). `identity_stance`: `unmarked`.
   `scientist_ethics`: no scientists or clinicians.
-- `analyst_reading`: neutral ("a story of inherited evil, with no genetic science in it").
 - Listed for the curator: the override on Christine.
 
 ---

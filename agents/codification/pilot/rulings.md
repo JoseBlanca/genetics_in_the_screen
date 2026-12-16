@@ -695,15 +695,6 @@ problem (show the case); otherwise work within them.
      too and only the will is anti-determinist. It is replaced by `what_makes_us`, AC-H1's
      `borne_out` as it is (`nature` · `nurture` · `luck` · `will` · `together` · `open` · `none`),
      which also gives the site's answer to nature against nurture.
-- **Last two points of judgements §17 settled** (2026-12-15):
-  1. A bearer of both poles of a tension carries `contested` (Hammond: a good aim, a terrible
-     outcome); an override with a reason makes them `endorsed` where the work clearly does
-     (Christine in *The Bad Seed*: to fulfil what she holds her duty she must act against a mother's
-     duty to her daughter, and kills herself for it; the work endorses her and shows the cost).
-  2. `heredity_stance` (`hereditarian` · `anti_determinist`) is retired: nurture is a determinism
-     too and only the will is anti-determinist. It is replaced by `what_makes_us`, AC-H1's
-     `borne_out` as it is (`nature` · `nurture` · `luck` · `will` · `together` · `open` · `none`),
-     which also gives the site's answer to nature against nurture.
 - **Before trial round 1: rulings on the conflicts document** (2026-12-15), from points both sheet
   writers found unclear: (1) goods on a pole are only the eleven: a due is esteem, a bond or a
   people's unity belonging, a promised privacy freedom (settles decision 11); (2) `whose` is
@@ -725,7 +716,36 @@ problem (show the case); otherwise work within them.
   making (*Lilo & Stitch*'s Stitch, *Okja*). Applied to the conflicts document §11, both sheets,
   facts S1 (b) and `intervention_outcome`. Format: `claimed_good` and a violator's entry in
   `outcomes` may be `not_stated`. Agreement of about 0.8 accepted; the conflicts loop stops and
-  the judgements loop starts.
+  the judgements loop starts. Then: a being conceived by ordinary descent is not made by a genetic
+  act, unless conceived for a genetic purpose (a donor for a sibling, a eugenic breeding); and one
+  who acts because of what someone inherits is a practitioner (the dean of *Bedtime for Bonzo*),
+  while one who only holds views about heredity is not. The made-being harm must come from the
+  making (what the being was made as or for, or how its status leads others to treat it), not from
+  ordinary life it lives; no sharp line, the coder judges (Stitch's engineered destruction: on;
+  Ruth's jealousy in *Never Let Me Go*: off).
+- **Judgements round 1** (2026-12-16; `trials/judgements/round1/report.md`): a genetic change by a
+  natural or alien force, with no practitioner, used for horror, is not by itself a negative
+  portrayal (*Annihilation*: `neutral`, as all four coders derived; the site's `negative` is not
+  followed). Added to `3_judgements.md` §14.4. `intervention_outcome` counts the harms and benefits the
+  work lays at the door of the genetic practice, including discrimination by genes even in a comic
+  story, and not those it lays at others' door (a health system, a prejudice, a separate treatment
+  that fails); no rule tailored to one work. `scientist_ethics` rates only scientists and clinicians
+  who do genetic work (the rest `not_applicable`); `weighs_people_first` gains `not_shown`. *The Good Fight* "The End of a Saturday": the CRISPR
+  therapy is not questioned; the racial discrimination the episode discusses (the NIH's funding)
+  is not related to genetics, so `intervention_outcome` is `neutral`.
+- **Judgements round 2** (2026-12-16; `trials/judgements/round2/report.md`,
+  `trials/judgements/curator_readings.md`): the portrayal should be a judgement, not a formula
+  (to be tested on the trial works). Worked readings added to `3_judgements.md` §14.4, as guidance
+  and not rules: what decides is what the story shows about the making, not a made being's
+  suffering as such (a creature saved by love against its maker's design shows the making wrong;
+  Khan's nature indicts the making and his defeat is the defeat of something terrible); good
+  intentions do not make an unethical practice, under a company's control, positive.
+- **The portrayal is a judgement** (2026-12-16; `trials/judgements/portrayal_test/results.md`): after
+  the test (two analysts agree on 19 of 21 works and with every curator reading; the count missed
+  *Lilo & Stitch*), the portrayal is the analyst's judgement of the work as a whole, per unit and
+  for the whole entry, with its reason; the count of §14.5 is kept as a check that flags a
+  difference; `analyst_reading` is merged into it. *Dobie Gillis* "It Takes Two": the episode treats
+  the nature-nurture debate and leaves it open (`what_makes_us` open; portrayal neutral).
 - **Trial round 1: the curator's decisions** (2026-12-15; `trials/round1/decisions.md`):
   1. A side is granted only if someone the work does not condemn argues or acts for it in a scene
      of its own, or the work shows its loss as a loss; a premise, a system or an opponent's formal

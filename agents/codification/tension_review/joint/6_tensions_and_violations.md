@@ -1053,7 +1053,13 @@ claim at issue is about heredity; or the harm is done to or by a being that exis
 genetic act (made, cloned, engineered or genetically changed). Such a being exists because of the
 act, so what it suffers and what it does both stem from its making, as with Frankenstein's
 creature: this holds when the making happened before the story and when the harm is done by
-ordinary means (a capture, a slaughter, a rampage). A harm that only sets off a genetic act (a disease that leads to
+ordinary means (a capture, a slaughter, a rampage). The harm must come from the making: from what
+the being was made as or for (its nature, powers or purpose), or from how its made status leads
+others to treat it; not from ordinary life the being happens to live. No sharp line can be drawn,
+and the coder judges: Stitch's destruction, engineered into him, is on the thread; a clone's
+ordinary jealousy that wrecks a friendship (Ruth in *Never Let Me Go*) is not. A being conceived by ordinary descent is not
+made by a genetic act, unless it was conceived for a genetic purpose (a child conceived as a donor
+for a sibling, a eugenic breeding). A harm that only sets off a genetic act (a disease that leads to
 DNA tests), or that a genetic tool only solves (a crime solved by DNA, DNA as a forensic tool), is
 not on the thread, and neither is a conflict for which genetics is only someone's job. The facts
 keep their broader thread (one step from a genetic act, `2_facts.md` S1) as context; the conflicts

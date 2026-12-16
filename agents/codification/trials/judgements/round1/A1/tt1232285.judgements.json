@@ -1,0 +1,276 @@
+{
+ "imdb_id": "tt1232285",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a jealous resident tries to make Bob sick and devolves the biosphere"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "a mutagenic alteration of people: an act of the practice, in a jealous rival's hands",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the team's diagnosis is right and leads to the cure",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "genetic knowledge gained by study",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the cure team's work is the episode's solution",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "engineering a gene therapy to reverse the alteration",
+   "changes": []
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "minimum_set": "yes",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the hero's shot restores Bob: the resolution",
+   "evidence": {
+    "actions": [
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "Carter fires a modified biosensor gun with a DNA-coated bullet that reverses Bob's transformation"
+    ]
+   },
+   "direction": "+1",
+   "direction_reason": "gene therapy that heals",
+   "changes": []
+  },
+  {
+   "element": "participant",
+   "ref": "CA",
+   "unit": "not_applicable",
+   "minimum_set": "yes",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "the protagonist who saves Bob",
+   "evidence": {
+    "actions": [
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "deploys the gene therapy",
+   "changes": []
+  },
+  {
+   "element": "participant",
+   "ref": "JR",
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a jealous resident tries to make Bob sick and devolves the biosphere"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "practitioner of the harmful mutagenesis",
+   "changes": []
+  },
+  {
+   "element": "participant",
+   "ref": "TM",
+   "unit": "not_applicable",
+   "minimum_set": "no",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "reason": "Henry, Stark and Zane find the cure",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "direction": "+1",
+   "direction_reason": "makers of the gene therapy",
+   "changes": []
+  }
+ ],
+ "fates": [
+  {
+   "participant": "BO",
+   "unit": "not_applicable",
+   "ending_action": 6,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a jealous resident tries to make Bob sick and devolves the biosphere"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "JR",
+   "unit": "not_applicable",
+   "ending_action": 4,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a jealous resident tries to make Bob sick and devolves the biosphere"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "scientists": [
+  {
+   "participant": "TM",
+   "unit": "not_applicable",
+   "weighs_people_first": "yes",
+   "repents_after": "none",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "BO",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "repents_after": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "RE",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "repents_after": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "JR",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "repents_after": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "aims": [],
+ "intervention_outcome": {
+  "value": "mixed",
+  "reason": "a malicious mutagenesis turns the residents into snake-men; a gene therapy reverses it"
+ },
+ "analyst_reading": [
+  {
+   "unit": "not_applicable",
+   "value": "positive",
+   "reason": "the harm comes from a jealous man's sabotage; genetic science is the rescuer that reverses it"
+  }
+ ],
+ "doubts": [
+  "act 1 direction +1: the jealous resident's mutagenesis is done to get rid of a rival (another end), but it is itself a genetic alteration; I read it as the practice in a villain's hands. With 0 the derived portrayal would be clearly positive; with +1 condemned it is likely mixed or positive by weight",
+  "TM weighs_people_first yes: their work is to heal the residents (3, 5); nothing more is shown",
+  "the corporate downsizing subplot (Eva Thorne) is not in the facts and is left out"
+ ]
+}
