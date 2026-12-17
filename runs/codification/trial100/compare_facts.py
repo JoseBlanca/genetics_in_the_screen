@@ -4,7 +4,7 @@ Gathers each batch's coder 1 (Opus) and coder 2 (Sonnet) files into `compare/fac
 (symlinks), then runs the facts round's comparison (`runs/codification/trials/facts/compare_facts.py`)
 on them, without the old codings. Writes comparison.json, comparison.md and validation.json there.
 
-Usage: uv run runs/codification/trial100/compare_facts.py
+Usage: uv run runs/codification/trial100/compare_facts.py [PHASE]  (default 1; in phase 2 the held-out works)
 """
 import importlib.util
 import json
@@ -19,10 +19,15 @@ sys.path.insert(0, str(spec.origin and Path(spec.origin).parent))
 spec.loader.exec_module(cf)
 
 
+PHASE = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+
+
 def main():
     plan = json.loads((HERE / "plan.json").read_text())
-    agents = [a for a in plan["agents"] if a["stage"] == "facts" and a["phase"] == 1]
-    out = HERE / "compare/facts_p1"
+    agents = [a for a in plan["agents"] if a["stage"] == "facts" and a["phase"] == PHASE]
+    twice = {w for a in agents if a["coder"] == 2 for w in a["works"]}  # only works coded twice
+    agents = [a for a in agents if set(a["works"]) <= twice]
+    out = HERE / f"compare/facts_p{PHASE}"
     works = []
     for a in agents:
         d = out / f"c{a['coder']}"

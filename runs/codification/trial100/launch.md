@@ -211,15 +211,15 @@ subjects name no work and no ruling ("trial100: rulings update", "trial100: phas
 | fact-p2-b14-c1 | opus | 2026-12-17 | done: 5 held-out works, 52 actions, validator ok |
 | fact-p2-b14-c2 | sonnet | 2026-12-17 | done: 5 held-out works, 34 actions, validator 0 errors, 1 warning kept |
 | fact-p2-b15-c1 | opus | 2026-12-17 | done: Gargoyles, 5 units, 59 actions, validator 0 errors, 4 warnings kept |
-| fact-p2-b16-c1 | opus | 2026-12-17 | running |
+| fact-p2-b16-c1 | opus | 2026-12-17 | done: Dark Angel, 12 units, 146 actions, validator 0 errors, 6 warnings kept |
 | fact-p2-b17-c1 | opus | 2026-12-17 | done: Yasha, 37 actions, validator 0 errors, 2 warnings kept |
-| fact-p2-b18-c1 | opus | 2026-12-17 | running |
+| fact-p2-b18-c1 | opus | 2026-12-17 | done: Stargate Atlantis (held-out), 8 units, 121 actions, validator 0 errors, 3 warnings kept; read another agent's file in the shared scratchpad (another work, unused) |
 | fact-p2-b18-c2 | sonnet | 2026-12-17 | done: Stargate Atlantis (held-out), 8 units, 82 actions, validator 0 errors, 2 warnings kept |
 | fact-p2-b19-c1 | opus | 2026-12-17 | done: Heroes, 6 units, 91 actions, validator ok; proposal technique absorption |
 | fact-p2-b20-c1 | opus | 2026-12-17 | done: V, 2 units, 38 actions, validator ok |
 | fact-p2-b21-c1 | opus | 2026-12-17 | done: Guilty Crown, 3 units, 49 actions, validator ok |
 | fact-p2-b22-c1 | opus | 2026-12-17 | done: Riverdale, 5 units, 51 actions, validator ok |
-| fact-p2-b23-c1 | opus | 2026-12-17 | running |
+| fact-p2-b23-c1 | opus | 2026-12-17 | done: Black Lightning, 6 units, 88 actions, validator ok |
 | fact-p2-b24-c1 | opus | 2026-12-17 | done: Nemesis, 2 units, 36 actions, validator 0 errors, 2 warnings kept |
 | fact-p2-b25-c1 | opus | 2026-12-17 | done: All of Us Are Dead, 31 actions, validator 0 errors, 5 warnings kept (expression on the virus's own acts) |
 | fact-p2-b26-c1 | opus | 2026-12-17 | done: Triptych, 2 units, 28 actions, validator ok |
