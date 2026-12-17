@@ -914,3 +914,15 @@ problem (show the case); otherwise work within them.
 4. Judgements §10: each scientist or clinician who does genetic work gets a `description`: three
    to six sentences on how the work presents them, as a person and as a scientist, from the
    enrichment and the facts, with source labels, in the work's own terms; no predefined labels.
+
+## The 100-work trial: phase-1 judgements (curator, 2026-12-17; `runs/codification/trial100/compare/judgements_p1_*`)
+
+1. Sheet B for all passes (conflicts clearly more reliable; tags tied; judgements close, B ahead
+   on portrayal and scientists). The adjudicators' and coders' small clarifications go into sheet B
+   as one editorial edit, listed for the curator's review.
+2. The scientist description covers everyone who does or orders a genetic act in the story,
+   whatever their profession, and only them; each record keeps `expertise` from the fact coding,
+   so scientists and lay practitioners are told apart (Aurora in *The Red Virgin* is lay).
+3. Judgements follow the conflicts' genetic-thread rule: an act that only responds to a genetic
+   act's consequences and makes no being, or a dispute where genetics is only the topic, points
+   `0` (direction key D5b).

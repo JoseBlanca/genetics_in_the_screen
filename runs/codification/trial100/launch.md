@@ -194,3 +194,33 @@ subjects name no work and no ruling ("trial100: rulings update", "trial100: phas
 | judg-p1-b08-A-c2 | sonnet | 2026-12-16 | running |
 | judg-p1-b08-B-c1 | opus | 2026-12-16 | running |
 | judg-p1-b08-B-c2 | sonnet | 2026-12-16 | running |
+
+| fact-p2-b01-c1 | opus | 2026-12-17 | running |
+| fact-p2-b02-c1 | opus | 2026-12-17 | running |
+| fact-p2-b03-c1 | opus | 2026-12-17 | running |
+| fact-p2-b04-c1 | opus | 2026-12-17 | running |
+| fact-p2-b05-c1 | opus | 2026-12-17 | running |
+| fact-p2-b06-c1 | opus | 2026-12-17 | running |
+| fact-p2-b07-c1 | opus | 2026-12-17 | running |
+| fact-p2-b08-c1 | opus | 2026-12-17 | running |
+| fact-p2-b09-c1 | opus | 2026-12-17 | running |
+| fact-p2-b10-c1 | opus | 2026-12-17 | running |
+| fact-p2-b11-c1 | opus | 2026-12-17 | running |
+| fact-p2-b12-c1 | opus | 2026-12-17 | running |
+| fact-p2-b13-c1 | opus | 2026-12-17 | running |
+| fact-p2-b14-c1 | opus | 2026-12-17 | running |
+| fact-p2-b14-c2 | sonnet | 2026-12-17 | running |
+| fact-p2-b15-c1 | opus | 2026-12-17 | running |
+| fact-p2-b16-c1 | opus | 2026-12-17 | running |
+| fact-p2-b17-c1 | opus | 2026-12-17 | running |
+| fact-p2-b18-c1 | opus | 2026-12-17 | running |
+| fact-p2-b18-c2 | sonnet | 2026-12-17 | running |
+| fact-p2-b19-c1 | opus | 2026-12-17 | running |
+| fact-p2-b20-c1 | opus | 2026-12-17 | running |
+| fact-p2-b21-c1 | opus | 2026-12-17 | running |
+| fact-p2-b22-c1 | opus | 2026-12-17 | running |
+| fact-p2-b23-c1 | opus | 2026-12-17 | running |
+| fact-p2-b24-c1 | opus | 2026-12-17 | running |
+| fact-p2-b25-c1 | opus | 2026-12-17 | running |
+| fact-p2-b26-c1 | opus | 2026-12-17 | running |
+| clarifications-B | opus | 2026-12-17 | running (draft for the curator) |

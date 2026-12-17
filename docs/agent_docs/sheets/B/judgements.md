@@ -210,6 +210,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D3 | Is it an `argue`, an idea (abstract participant), or a moral hesitation over a genetic act? [3 §14.4] | for `argue` and ideas, what the idea proposes × stance: doing or using intervention `1`, stopping or limiting it or "it cannot work" `-1`; ideas of identity or of heredity against upbringing `0` (they go to the stances); a hesitation over a genetic act points as an `argue` against it; over ending a programme or destroying its products `0`, unless the work shows it as a view for the science |
 | D4 | Is it an antagonist's act to seize, corrupt or exploit a practice the work endorses **apart from** the antagonist's acts? [3 §14.4] | `-1` (else the practice is only in villains' hands: `1`) |
 | D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1`; another end, touching it on the way `0` |
+| D5b | Is it off the genetic thread: a response to a genetic act's consequences that is itself no genetic act and makes no being (a state seizing ordinary IVF embryos after a virus made people infertile; killings in a scramble for a made weapon), or a dispute where genetics is only the topic? (conflicts sheet §3) | `0` |
 | D6 | An act on a made being for what it is as a person (fear, prejudice, cruelty, compassion), a fight its making plays no part in, self-defence? [3 §14.4] | usually `0` |
 | D7 | Otherwise: creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |
 
@@ -226,13 +227,14 @@ Sympathy for a practitioner as a person, or for a made being, never enters the d
 
 ## 10. Scientists, portrayal, doubts
 
-**Scientists' inputs** [3 §15.3]: for each participant with `expertise` scientist or clinician,
+**Scientists' inputs** [3 §15.3]: for each participant with `expertise` scientist or clinician, and for each
+participant who does or orders a genetic act in the story (agent or instigator), whatever their expertise; record `expertise` as the fact coding gives it (`scientist`, `clinician`, `lay`, …), so lay practitioners stay apart,
 record `weighs_people_first` (`yes`: the work shows them weighing people first, from their acts,
 consents obtained, foresight and motives in the facts · `no`: it shows them not doing so ·
 `not_shown`: no such choice is shown; the script rates only those who do genetic work, the rest
 are `not_applicable`), with evidence, and `turn_after`: the
 `order` of their act of repentance when they violate and then repent (an MV `redeemed`, or a later
-dilemma or regret), else `none`; and `description`: three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a scientist who does no genetic work: `not_applicable`. The script reads the entries for the rest.
+dilemma or regret), else `none`; and `description` (for each who does or orders a genetic act): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a scientist or clinician who does no genetic act: `not_applicable`. The script reads the entries for the rest.
 
 **`intervention_outcome`** (with one line of reason) [3 §15.4] [R trial 2]: from the outcomes of the genetic actions and of the actions on the genetic thread that follow from them, including what genetic power leads people to do (even when stopped) and the harms done to or by the beings genetic acts made, when they come from the making: mainly benefits → `positive`; mainly harms → `negative`; substantial both, the smaller side at least a third of the weight → `mixed`; none notable → `neutral`; no genetic action → `not_applicable`. Weigh as the work does, not by counting outcomes. Count the harms and benefits the work lays at the door of the genetic practice, including people barred or discriminated against because of their genes, even in a comic story; harms it lays at the door of others (a health system, a prejudice, a separate treatment that fails) do not count against it [judgements round 1].
 

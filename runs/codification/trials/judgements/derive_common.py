@@ -521,8 +521,9 @@ def check_scientists(rep, data, facts, units, key="repents_after"):
             continue
         pid = s.get("participant")
         check_ref_exists(rep, where, "participant", pid, facts)
-        if pid in facts.parts and not set(facts.expertise(pid)) & {"scientist", "clinician"}:
-            rep.warn(f"{where}: {pid} has no expertise scientist or clinician")
+        if pid in facts.parts and not set(facts.expertise(pid)) & {"scientist", "clinician"} \
+                and pid not in practitioner_acts(facts, s.get('unit', NA) if s.get('unit', NA) in units else NA):
+            rep.warn(f"{where}: {pid} is neither a scientist or clinician nor a practitioner")
         unit = s.get("unit", NA)
         if unit not in units:
             rep.err(f"{where}: unit {unit!r} not a unit of the file")

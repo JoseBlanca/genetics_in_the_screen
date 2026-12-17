@@ -69,8 +69,8 @@ none for relations or other participants.
 `<change>`: `{"participant", "unit", "value", "after": order, "because_of": [orders and/or "development"] | ["not_stated"]}`.
 The participant's judgement record holds its starting value.
 
-`<scientist>` (each participant with `expertise` scientist or clinician):
-`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown", "turn_after": order|"none", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
+`<scientist>` (each participant with `expertise` scientist or clinician, and each who does or orders a genetic act):
+`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown", "turn_after": order|"none", "expertise": "<as in the fact coding: scientist, clinician, lay, …>", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
 
 **Checks** (`code/validate_coding.py`, before any agreement is computed [S §5]): every ref exists
 in the facts; every entry exists in the conflicts file; a `carried` or `overridden` value's
