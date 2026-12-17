@@ -467,7 +467,7 @@ def check_action(a, parts, actions, labels, rep):
     if act in GENETIC_ACTS:
         if set(as_list(a.get("technique", []))) <= {NA}:
             rep.err(w, f"a {act} is genetic: technique cannot be not_applicable")
-        if a.get("expression") == NA:
+        if a.get("expression") == NA and a.get("agency") not in NO_WILL:  # a virus or instinct predicts nothing
             rep.warn(w, f"expression not_applicable on a {act}: as_predicted, partly, contrary or not_shown?")
     if not is_genetic(a, parts) and act not in SPEECH:
         if [t for t in as_list(a.get("trait", [])) if t not in (NONE, NA)]:

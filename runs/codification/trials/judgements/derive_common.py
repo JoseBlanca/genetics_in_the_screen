@@ -249,9 +249,29 @@ def family(entry):
     return "?"
 
 
+def other_cited(entry):
+    """The entry's cited items in the shared shape {pole_1, pole_2, violation} (lists of ids and
+    "A relation B" strings). Reads the adjudicated format (`other.cited`) and sheet B's own format
+    (`other.pole_cites`: one {relations, abstract} per pole; MV/NV `other.cites`)."""
+    other = entry.get("other", {}) or {}
+    cited = other.get("cited")
+    if isinstance(cited, dict):
+        return cited
+    out = {}
+    pc = other.get("pole_cites")
+    if isinstance(pc, list):
+        for i, c in enumerate(pc[:2]):
+            if isinstance(c, dict):
+                out[f"pole_{i + 1}"] = list(as_list(c.get("relations"))) + list(as_list(c.get("abstract")))
+    cs = other.get("cites")
+    if isinstance(cs, dict):
+        out["violation"] = list(as_list(cs.get("relations"))) + list(as_list(cs.get("abstract")))
+    return out
+
+
 def pole_items(pole, idx, entry, element, with_cited=True):
     """Does pole `idx` (0, 1) of the entry cite this element?"""
-    cited = (entry.get("other", {}) or {}).get("cited", {})
+    cited = other_cited(entry)
     cited_list = cited.get(f"pole_{idx + 1}", []) if isinstance(cited, dict) else []
     out = set()
     if element == "action":
@@ -278,7 +298,7 @@ def entry_cites(entry, element, ref):
     for i, pole in enumerate(as_list(entry.get("poles"))):
         if isinstance(pole, dict) and ref in pole_items(pole, i, entry, element):
             return True
-    cited = (entry.get("other", {}) or {}).get("cited", {})
+    cited = other_cited(entry)
     if isinstance(cited, dict) and fam in ("MV", "NV"):
         if ref in as_list(cited.get("violation")):
             return True

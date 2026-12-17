@@ -195,32 +195,32 @@ subjects name no work and no ruling ("trial100: rulings update", "trial100: phas
 | judg-p1-b08-B-c1 | opus | 2026-12-16 | running |
 | judg-p1-b08-B-c2 | sonnet | 2026-12-16 | running |
 
-| fact-p2-b01-c1 | opus | 2026-12-17 | running |
-| fact-p2-b02-c1 | opus | 2026-12-17 | running |
-| fact-p2-b03-c1 | opus | 2026-12-17 | running |
-| fact-p2-b04-c1 | opus | 2026-12-17 | running |
-| fact-p2-b05-c1 | opus | 2026-12-17 | running |
-| fact-p2-b06-c1 | opus | 2026-12-17 | running |
-| fact-p2-b07-c1 | opus | 2026-12-17 | running |
-| fact-p2-b08-c1 | opus | 2026-12-17 | running |
-| fact-p2-b09-c1 | opus | 2026-12-17 | running |
-| fact-p2-b10-c1 | opus | 2026-12-17 | running |
-| fact-p2-b11-c1 | opus | 2026-12-17 | running |
-| fact-p2-b12-c1 | opus | 2026-12-17 | running |
-| fact-p2-b13-c1 | opus | 2026-12-17 | running |
-| fact-p2-b14-c1 | opus | 2026-12-17 | running |
-| fact-p2-b14-c2 | sonnet | 2026-12-17 | running |
-| fact-p2-b15-c1 | opus | 2026-12-17 | running |
+| fact-p2-b01-c1 | opus | 2026-12-17 | done: 5 works, 57 actions, validator ok |
+| fact-p2-b02-c1 | opus | 2026-12-17 | done: 5 works, 60 actions, validator 0 errors, 2 warnings kept |
+| fact-p2-b03-c1 | opus | 2026-12-17 | done: 5 works, 67 actions, validator 0 errors, 1 warning kept |
+| fact-p2-b04-c1 | opus | 2026-12-17 | done: 5 works, 59 actions, validator ok |
+| fact-p2-b05-c1 | opus | 2026-12-17 | done: 5 works, 61 actions, validator ok (read the validator source; harmless) |
+| fact-p2-b06-c1 | opus | 2026-12-17 | done: 5 works, 51 actions, validator ok |
+| fact-p2-b07-c1 | opus | 2026-12-17 | done: 5 works, 77 actions, validator 0 errors, 1 warning kept (read the validator source) |
+| fact-p2-b08-c1 | opus | 2026-12-17 | done: 5 works, 73 actions, validator ok |
+| fact-p2-b09-c1 | opus | 2026-12-17 | done: 5 works, 67 actions, validator 0 errors, 1 warning kept |
+| fact-p2-b10-c1 | opus | 2026-12-17 | done: 5 works, 74 actions, validator ok (read the validator source; harmless) |
+| fact-p2-b11-c1 | opus | 2026-12-17 | done: 5 works, 57 actions, validator ok; found rule 5.7 vs Jurassic Park example conflict |
+| fact-p2-b12-c1 | opus | 2026-12-17 | done: 5 works, 69 actions, validator 0 errors, 3 warnings kept |
+| fact-p2-b13-c1 | opus | 2026-12-17 | done: 3 works, 51 actions, validator ok; proposals fusion/fused |
+| fact-p2-b14-c1 | opus | 2026-12-17 | done: 5 held-out works, 52 actions, validator ok |
+| fact-p2-b14-c2 | sonnet | 2026-12-17 | done: 5 held-out works, 34 actions, validator 0 errors, 1 warning kept |
+| fact-p2-b15-c1 | opus | 2026-12-17 | done: Gargoyles, 5 units, 59 actions, validator 0 errors, 4 warnings kept |
 | fact-p2-b16-c1 | opus | 2026-12-17 | running |
-| fact-p2-b17-c1 | opus | 2026-12-17 | running |
+| fact-p2-b17-c1 | opus | 2026-12-17 | done: Yasha, 37 actions, validator 0 errors, 2 warnings kept |
 | fact-p2-b18-c1 | opus | 2026-12-17 | running |
-| fact-p2-b18-c2 | sonnet | 2026-12-17 | running |
-| fact-p2-b19-c1 | opus | 2026-12-17 | running |
-| fact-p2-b20-c1 | opus | 2026-12-17 | running |
-| fact-p2-b21-c1 | opus | 2026-12-17 | running |
-| fact-p2-b22-c1 | opus | 2026-12-17 | running |
+| fact-p2-b18-c2 | sonnet | 2026-12-17 | done: Stargate Atlantis (held-out), 8 units, 82 actions, validator 0 errors, 2 warnings kept |
+| fact-p2-b19-c1 | opus | 2026-12-17 | done: Heroes, 6 units, 91 actions, validator ok; proposal technique absorption |
+| fact-p2-b20-c1 | opus | 2026-12-17 | done: V, 2 units, 38 actions, validator ok |
+| fact-p2-b21-c1 | opus | 2026-12-17 | done: Guilty Crown, 3 units, 49 actions, validator ok |
+| fact-p2-b22-c1 | opus | 2026-12-17 | done: Riverdale, 5 units, 51 actions, validator ok |
 | fact-p2-b23-c1 | opus | 2026-12-17 | running |
-| fact-p2-b24-c1 | opus | 2026-12-17 | running |
-| fact-p2-b25-c1 | opus | 2026-12-17 | running |
-| fact-p2-b26-c1 | opus | 2026-12-17 | running |
-| clarifications-B | opus | 2026-12-17 | running (draft for the curator) |
+| fact-p2-b24-c1 | opus | 2026-12-17 | done: Nemesis, 2 units, 36 actions, validator 0 errors, 2 warnings kept |
+| fact-p2-b25-c1 | opus | 2026-12-17 | done: All of Us Are Dead, 31 actions, validator 0 errors, 5 warnings kept (expression on the virus's own acts) |
+| fact-p2-b26-c1 | opus | 2026-12-17 | done: Triptych, 2 units, 28 actions, validator ok |
+| clarifications-B | opus | 2026-12-17 | done: 31 clarifications, 16 method questions |

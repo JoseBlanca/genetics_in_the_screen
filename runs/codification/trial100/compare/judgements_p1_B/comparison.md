@@ -84,7 +84,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | count_check **≠** |  |  | negative | mixed |
 | ethics PR |  |  | scrupulous | scrupulous |
 | elements judged |  |  | 21 | 20 |
-| format errors |  |  | 9 | 9 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0076458 The Night They Took Miss Beautiful
 
@@ -99,7 +99,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | count_check |  |  | mixed | mixed |
 | ethics UN |  |  | unmarked | unmarked |
 | elements judged |  |  | 21 | 19 |
-| format errors |  |  | 6 | 5 |
+| format errors |  |  | 0 | 1 |
 
 ### tt0080100 The Visitor
 
@@ -134,7 +134,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics OP |  |  | indifferent | indifferent |
 | ethics YO |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 30 | 26 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0104981 Neon City
 
@@ -165,7 +165,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics HO |  |  | unmarked | unmarked |
 | ethics SB |  |  | scrupulous | scrupulous |
 | elements judged |  |  | 16 | 17 |
-| format errors |  |  | 6 | 6 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0271946 The Accidental Spy
 
@@ -195,7 +195,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | mixed | mixed |
 | count_check |  |  | mixed | mixed |
 | elements judged |  |  | 15 | 15 |
-| format errors |  |  | 4 | 4 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0934706 Superman: Doomsday
 
@@ -276,7 +276,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | mixed | mixed |
 | count_check |  |  | mixed | mixed |
 | elements judged |  |  | 20 | 18 |
-| format errors |  |  | 8 | 8 |
+| format errors |  |  | 0 | 0 |
 
 ### tt11839578 The Twilight Zone "8"
 
@@ -372,7 +372,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [The Beast of Bolnar] **≠** |  |  | positive | neutral |
 | reading [The Beast of Bolnar] **≠** |  |  | positive | neutral |
 | elements judged |  |  | 83 | 78 |
-| format errors |  |  | 12 | 12 |
+| format errors |  |  | 0 | 0 |
 
 ### tt3314228 The Lottery
 
@@ -410,134 +410,8 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics PM |  |  | unmarked | unmarked |
 | ethics YH |  |  | unmarked | unmarked |
 | elements judged |  |  | 63 | 58 |
-| format errors |  |  | 17 | 17 |
+| format errors |  |  | 0 | 0 |
 
 ## Format errors
 
-- B1 tt1021759: judgements[4] (relation DO partner_of ZE): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite relation DO partner_of ZE
-- B1 tt1021759: judgements[4] (relation DO partner_of ZE): entry MT-D1 'the professor rigs his own experiment to keep the couple together' does not cite relation DO partner_of ZE
-- B1 tt1021759: judgements[4] (relation DO partner_of ZE): a named entry carries nothing to relation DO partner_of ZE by the table
-- B1 tt1021759: judgements[8] (participant ID): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite participant ID
-- B1 tt1021759: judgements[8] (participant ID): a named entry carries nothing to participant ID by the table
-- B1 tt1021759: judgements[9] (participant ID2): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite participant ID2
-- B1 tt1021759: judgements[9] (participant ID2): a named entry carries nothing to participant ID2 by the table
-- B1 tt1021759: judgements[14] (participant KN): entry MT-D1 'the professor rigs his own experiment to keep the couple together' does not cite participant KN
-- B1 tt1021759: judgements[14] (participant KN): a named entry carries nothing to participant KN by the table
-- B1 tt0076458: judgements[6] (participant KN): entry MT-B3 'destroy hostages with the virus cylinder ('preventive murder')' does not cite participant KN
-- B1 tt0076458: judgements[6] (participant KN): a named entry carries nothing to participant KN by the table
-- B1 tt0076458: judgements[7] (relation FA member_of AG): entry MT-B3 'destroy hostages with the virus cylinder ('preventive murder')' does not cite relation FA member_of AG
-- B1 tt0076458: judgements[7] (relation FA member_of AG): a named entry carries nothing to relation FA member_of AG by the table
-- B1 tt0076458: judgements[8] (participant PK): entry MT-B3 'destroy hostages with the virus cylinder ('preventive murder')' does not cite participant PK
-- B1 tt0076458: judgements[8] (participant PK): a named entry carries nothing to participant PK by the table
-- B1 tt0080768: judgements[10] (relation LA member_of AS): entry MT-B3 'Latour keeps a live virus sample aboard to make a vaccine' does not cite relation LA member_of AS
-- B1 tt0080768: judgements[10] (relation LA member_of AS): a named entry carries nothing to relation LA member_of AS by the table
-- B1 tt0143746: judgements[10] (participant TH): entry MT-A1 're-engineering Molly's brain against accepting her as she is' does not cite participant TH
-- B1 tt0143746: judgements[10] (participant TH): entry MT-C1 'a second graft: Molly 'like lab rats' against 'breaking new ground'' does not cite participant TH
-- B1 tt0143746: judgements[10] (participant TH): a named entry carries nothing to participant TH by the table
-- B1 tt0143746: judgements[11] (relation SB member_of HO): entry MT-A1 're-engineering Molly's brain against accepting her as she is' does not cite relation SB member_of HO
-- B1 tt0143746: judgements[11] (relation SB member_of HO): entry MT-C1 'a second graft: Molly 'like lab rats' against 'breaking new ground'' does not cite relation SB member_of HO
-- B1 tt0143746: judgements[11] (relation SB member_of HO): a named entry carries nothing to relation SB member_of HO by the table
-- B1 tt0557346: judgements[7] (participant GM): entry MT-B3 'GM food in the cafeteria: unknown risk against crops that feed the hungry' does not cite participant GM
-- B1 tt0557346: judgements[7] (participant GM): a named entry carries nothing to participant GM by the table
-- B1 tt0557346: judgements[12] (relation SN rearing_parent_of EM): entry MT-D1 'Emma's protest against the principal's rule over the school' does not cite relation SN rearing_parent_of EM
-- B1 tt0557346: judgements[12] (relation SN rearing_parent_of EM): a named entry carries nothing to relation SN rearing_parent_of EM by the table
-- B1 tt8782974: judgements[6] (participant PT): entry MT-A2 'was it a mistake to do the genetic test' does not cite participant PT
-- B1 tt8782974: judgements[6] (participant PT): a named entry carries nothing to participant PT by the table
-- B1 tt8782974: judgements[7] (participant KA): entry MT-A2 'was it a mistake to do the genetic test' does not cite participant KA
-- B1 tt8782974: judgements[7] (participant KA): a named entry carries nothing to participant KA by the table
-- B1 tt8782974: judgements[8] (relation FA genetic_parent_of LZ): entry MT-A2 'was it a mistake to do the genetic test' does not cite relation FA genetic_parent_of LZ
-- B1 tt8782974: judgements[8] (relation FA genetic_parent_of LZ): a named entry carries nothing to relation FA genetic_parent_of LZ by the table
-- B1 tt8782974: judgements[9] (relation JU rearing_parent_of LZ): entry MT-A2 'was it a mistake to do the genetic test' does not cite relation JU rearing_parent_of LZ
-- B1 tt8782974: judgements[9] (relation JU rearing_parent_of LZ): a named entry carries nothing to relation JU rearing_parent_of LZ by the table
-- B1 tt0866432: judgements[13] (relation SI member_of NE [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation SI member_of NE
-- B1 tt0866432: judgements[13] (relation SI member_of NE [Neuros]): a named entry carries nothing to relation SI member_of NE by the table
-- B1 tt0866432: judgements[14] (relation AN member_of TM [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation AN member_of TM
-- B1 tt0866432: judgements[14] (relation AN member_of TM [Neuros]): a named entry carries nothing to relation AN member_of TM by the table
-- B1 tt0866432: judgements[15] (relation SE member_of TM [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation SE member_of TM
-- B1 tt0866432: judgements[15] (relation SE member_of TM [Neuros]): a named entry carries nothing to relation SE member_of TM by the table
-- B1 tt0866432: judgements[16] (participant PR [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant PR
-- B1 tt0866432: judgements[16] (participant PR [Neuros]): a named entry carries nothing to participant PR by the table
-- B1 tt0866432: judgements[17] (participant ID1 [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant ID1
-- B1 tt0866432: judgements[17] (participant ID1 [Neuros]): a named entry carries nothing to participant ID1 by the table
-- B1 tt0866432: judgements[18] (participant KS [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant KS
-- B1 tt0866432: judgements[18] (participant KS [Neuros]): a named entry carries nothing to participant KS by the table
-- B1 tt13634792: judgements[54] (participant ID): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant ID
-- B1 tt13634792: judgements[54] (participant ID): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant ID
-- B1 tt13634792: judgements[54] (participant ID): a named entry carries nothing to participant ID by the table
-- B1 tt13634792: judgements[55] (participant P1): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant P1
-- B1 tt13634792: judgements[55] (participant P1): a named entry carries nothing to participant P1 by the table
-- B1 tt13634792: judgements[56] (participant K1): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant K1
-- B1 tt13634792: judgements[56] (participant K1): a named entry carries nothing to participant K1 by the table
-- B1 tt13634792: judgements[57] (participant K2): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant K2
-- B1 tt13634792: judgements[57] (participant K2): a named entry carries nothing to participant K2 by the table
-- B1 tt13634792: judgements[58] (participant K5): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant K5
-- B1 tt13634792: judgements[58] (participant K5): a named entry carries nothing to participant K5 by the table
-- B1 tt13634792: judgements[60] (relation KH rearing_parent_of BR): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation KH rearing_parent_of BR
-- B1 tt13634792: judgements[60] (relation KH rearing_parent_of BR): a named entry carries nothing to relation KH rearing_parent_of BR by the table
-- B1 tt13634792: judgements[61] (relation SJ genetic_parent_of BR): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation SJ genetic_parent_of BR
-- B1 tt13634792: judgements[61] (relation SJ genetic_parent_of BR): a named entry carries nothing to relation SJ genetic_parent_of BR by the table
-- B1 tt13634792: judgements[62] (relation SJ rearing_parent_of YH): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation SJ rearing_parent_of YH
-- B1 tt13634792: judgements[62] (relation SJ rearing_parent_of YH): a named entry carries nothing to relation SJ rearing_parent_of YH by the table
-- B2 tt1021759: judgements[9] (participant ID): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite participant ID
-- B2 tt1021759: judgements[9] (participant ID): a named entry carries nothing to participant ID by the table
-- B2 tt1021759: judgements[10] (participant ID2): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite participant ID2
-- B2 tt1021759: judgements[10] (participant ID2): a named entry carries nothing to participant ID2 by the table
-- B2 tt1021759: judgements[11] (relation DO partner_of ZE): entry MT-D3 'Zelda: bright children by a bright mate, or her love for Dobie' does not cite relation DO partner_of ZE
-- B2 tt1021759: judgements[11] (relation DO partner_of ZE): entry MT-D1 'the professor rigs his own experiment to keep the couple together' does not cite relation DO partner_of ZE
-- B2 tt1021759: judgements[11] (relation DO partner_of ZE): a named entry carries nothing to relation DO partner_of ZE by the table
-- B2 tt1021759: judgements[14] (participant KN): entry MT-D1 'the professor rigs his own experiment to keep the couple together' does not cite participant KN
-- B2 tt1021759: judgements[14] (participant KN): a named entry carries nothing to participant KN by the table
-- B2 tt0076458: judgements[8] (relation FA member_of AG): entry MT-B3 'destroy hostages with the virus cylinder ('preventive murder')' does not cite relation FA member_of AG
-- B2 tt0076458: judgements[8] (relation FA member_of AG): a named entry carries nothing to relation FA member_of AG by the table
-- B2 tt0076458: judgements[9] (participant KN): entry MT-B3 'destroy hostages with the virus cylinder ('preventive murder')' does not cite participant KN
-- B2 tt0076458: judgements[9] (participant KN): a named entry carries nothing to participant KN by the table
 - B2 tt0076458: judgements[10] (participant PK): clash yes needs the clashing entries (at least two)
-- B2 tt0080768: judgements[10] (relation LA member_of AS): entry MT-B3 'Latour keeps a live virus sample aboard to make a vaccine' does not cite relation LA member_of AS
-- B2 tt0080768: judgements[10] (relation LA member_of AS): a named entry carries nothing to relation LA member_of AS by the table
-- B2 tt0143746: judgements[7] (participant TH): entry MT-A1 're-engineering Molly's brain against accepting her as she is' does not cite participant TH
-- B2 tt0143746: judgements[7] (participant TH): entry MT-C1 'a second graft: Molly 'like lab rats' against 'breaking new ground'' does not cite participant TH
-- B2 tt0143746: judgements[7] (participant TH): a named entry carries nothing to participant TH by the table
-- B2 tt0143746: judgements[8] (relation SB member_of HO): entry MT-A1 're-engineering Molly's brain against accepting her as she is' does not cite relation SB member_of HO
-- B2 tt0143746: judgements[8] (relation SB member_of HO): entry MT-C1 'a second graft: Molly 'like lab rats' against 'breaking new ground'' does not cite relation SB member_of HO
-- B2 tt0143746: judgements[8] (relation SB member_of HO): a named entry carries nothing to relation SB member_of HO by the table
-- B2 tt0557346: judgements[8] (participant GM): entry MT-B3 'GM food in the cafeteria: unknown risk against crops that feed the hungry' does not cite participant GM
-- B2 tt0557346: judgements[8] (participant GM): a named entry carries nothing to participant GM by the table
-- B2 tt0557346: judgements[9] (relation SN rearing_parent_of EM): entry MT-D1 'Emma's protest against the principal's rule over the school' does not cite relation SN rearing_parent_of EM
-- B2 tt0557346: judgements[9] (relation SN rearing_parent_of EM): a named entry carries nothing to relation SN rearing_parent_of EM by the table
-- B2 tt8782974: judgements[14] (participant PT): entry MT-A2 'was it a mistake to do the genetic test' does not cite participant PT
-- B2 tt8782974: judgements[14] (participant PT): a named entry carries nothing to participant PT by the table
-- B2 tt8782974: judgements[15] (participant KA): entry MT-A2 'was it a mistake to do the genetic test' does not cite participant KA
-- B2 tt8782974: judgements[15] (participant KA): a named entry carries nothing to participant KA by the table
-- B2 tt8782974: judgements[16] (relation JU rearing_parent_of LZ): entry MT-A2 'was it a mistake to do the genetic test' does not cite relation JU rearing_parent_of LZ
-- B2 tt8782974: judgements[16] (relation JU rearing_parent_of LZ): a named entry carries nothing to relation JU rearing_parent_of LZ by the table
-- B2 tt8782974: judgements[17] (relation FA genetic_parent_of LZ): entry MT-A2 'was it a mistake to do the genetic test' does not cite relation FA genetic_parent_of LZ
-- B2 tt8782974: judgements[17] (relation FA genetic_parent_of LZ): a named entry carries nothing to relation FA genetic_parent_of LZ by the table
-- B2 tt0866432: judgements[13] (participant PR [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant PR
-- B2 tt0866432: judgements[13] (participant PR [Neuros]): a named entry carries nothing to participant PR by the table
-- B2 tt0866432: judgements[14] (participant ID1 [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant ID1
-- B2 tt0866432: judgements[14] (participant ID1 [Neuros]): a named entry carries nothing to participant ID1 by the table
-- B2 tt0866432: judgements[15] (participant KS [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite participant KS
-- B2 tt0866432: judgements[15] (participant KS [Neuros]): a named entry carries nothing to participant KS by the table
-- B2 tt0866432: judgements[16] (relation SI member_of NE [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation SI member_of NE
-- B2 tt0866432: judgements[16] (relation SI member_of NE [Neuros]): a named entry carries nothing to relation SI member_of NE by the table
-- B2 tt0866432: judgements[17] (relation AN member_of TM [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation AN member_of TM
-- B2 tt0866432: judgements[17] (relation AN member_of TM [Neuros]): a named entry carries nothing to relation AN member_of TM by the table
-- B2 tt0866432: judgements[18] (relation SE member_of TM [Neuros]): entry MT-B1 'hunting and chipping the Neuros' does not cite relation SE member_of TM
-- B2 tt0866432: judgements[18] (relation SE member_of TM [Neuros]): a named entry carries nothing to relation SE member_of TM by the table
-- B2 tt13634792: judgements[42] (participant K1): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant K1
-- B2 tt13634792: judgements[42] (participant K1): a named entry carries nothing to participant K1 by the table
-- B2 tt13634792: judgements[43] (participant K2): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant K2
-- B2 tt13634792: judgements[43] (participant K2): a named entry carries nothing to participant K2 by the table
-- B2 tt13634792: judgements[44] (participant K5): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant K5
-- B2 tt13634792: judgements[44] (participant K5): a named entry carries nothing to participant K5 by the table
-- B2 tt13634792: judgements[45] (participant ID): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant ID
-- B2 tt13634792: judgements[45] (participant ID): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite participant ID
-- B2 tt13634792: judgements[45] (participant ID): a named entry carries nothing to participant ID by the table
-- B2 tt13634792: judgements[46] (participant P1): entry MT-B3 'the bill to abort fetuses carrying the psychopath gene' does not cite participant P1
-- B2 tt13634792: judgements[46] (participant P1): a named entry carries nothing to participant P1 by the table
-- B2 tt13634792: judgements[55] (relation KH rearing_parent_of BR): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation KH rearing_parent_of BR
-- B2 tt13634792: judgements[55] (relation KH rearing_parent_of BR): a named entry carries nothing to relation KH rearing_parent_of BR by the table
-- B2 tt13634792: judgements[56] (relation SJ genetic_parent_of BR): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation SJ genetic_parent_of BR
-- B2 tt13634792: judgements[56] (relation SJ genetic_parent_of BR): a named entry carries nothing to relation SJ genetic_parent_of BR by the table
-- B2 tt13634792: judgements[57] (relation SJ rearing_parent_of YH): entry MT-B1 'the mothers of a gene-carrying child: others' safety against their own child' does not cite relation SJ rearing_parent_of YH
-- B2 tt13634792: judgements[57] (relation SJ rearing_parent_of YH): a named entry carries nothing to relation SJ rearing_parent_of YH by the table
