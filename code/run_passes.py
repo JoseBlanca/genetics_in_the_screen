@@ -347,8 +347,10 @@ def main(argv=None):
                and track_name(a, state) in (None, state["chosen_sheet"])]
         args.command = {"revise": "render", "check-revision": "check"}.get(args.command, args.command)
         if args.command == "approve-revision":
+            # works recoded outside the driver (state "replaced_works": id -> folder) are skipped
+            replaced = state.get("replaced_works", {})
             bad = [(a["name"], i) for a in ags for i in a["works"]
-                   if check_file(args.stage, output(trial, a, state, i))]
+                   if i not in replaced and check_file(args.stage, output(trial, a, state, i))]
             if bad:
                 print(f"cannot approve: {len(bad)} files missing or not valid, e.g. {bad[:3]}")
                 return 1

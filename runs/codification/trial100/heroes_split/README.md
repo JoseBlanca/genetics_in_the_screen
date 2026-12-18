@@ -31,3 +31,12 @@ Shanti virus negative, Redemption not_applicable; the rest the same.)
 **These files replace the driver's b19 Heroes files** for the derivations and the final results.
 Open points: whether "Redemption" (genetics as setting only) is on the genetic thread; how to weigh a
 future the heroes avert (S1E20); facts coder C coded acts against people with abilities as `by_heredity`.
+
+## Decision 26 applied (`r26/`)
+
+Curator decision 26 (genetics as only the background) applied by one Opus reviser: Redemption lost 17
+actions, 7 participants, its 8 conflict entries and most of its judgements; one act stays on the
+thread (179, from Sylar's being made into Nathan), so the unit stays, neutral. Action 7 `by_heredity`
+yes → no. Series portrayal and intervention outcome unchanged (negative). Derivation check 0 errors.
+**`r26/` is now the current Heroes coding** (facts, conflicts, judgements); the files above are its
+history. See `r26/report.md`.
