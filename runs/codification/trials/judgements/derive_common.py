@@ -202,7 +202,10 @@ class Facts:
                 roles.add(r)
         for c in as_list(p.get("changes")):
             if isinstance(c, dict) and c.get("trait") == "narrative_role":
-                roles.add(c.get("value"))
+                # in a series in units, a change counts only in the unit of the act it follows
+                after = self.actions.get(c.get("after"), {})
+                if unit in (None, NA) or after.get("unit", NA) in (NA, unit):
+                    roles.add(c.get("value"))
         return roles
 
     def minimum_set(self, unit):
@@ -547,7 +550,7 @@ def check_scientists(rep, data, facts, units, key="repents_after"):
         unit = s.get("unit", NA)
         if unit not in units:
             rep.err(f"{where}: unit {unit!r} not a unit of the file")
-        check_enum(rep, f"{where}.weighs_people_first", s.get("weighs_people_first"), ("yes", "no", "not_shown"))
+        check_enum(rep, f"{where}.weighs_people_first", s.get("weighs_people_first"), ("yes", "no", "not_shown", NA))
         t = s.get(key)
         if t != "none" and norm_ref("action", t) not in facts.actions:
             rep.err(f"{where}.{key}: {t!r} is neither none nor an action order")

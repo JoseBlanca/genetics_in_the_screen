@@ -1,0 +1,23 @@
+# Feedback: heroes-conf-B-c2 (tt0813715 Heroes, units "Shanti virus" and "The formula")
+
+## (a) Where the sheet was unclear or forced an uncertain choice
+
+1. **K5 and §6.2 (tension or violation) for a protagonist who falls: Mohinder's self-injection.** He argues for the formula in a scene of his own (S3E1) before the work turns him into a "monster" and his future self calls the aim "Impetuous. Selfish." K5 asks whether "someone the work does not condemn" argues for it, but it does not say *when* that is judged: at the time of the argument, or from the work's final verdict. I read it at the time of the argument, added that other sympathetic people use the formula well (Ando, Peter, the Marine Scott), and coded MT-A1 with answer pole_1. MV-received_order with `claimed_good: welfare` is the other reading. A line on judging a bearer who later repents would help.
+2. **K5 and MT-C1 against MV-dignity: Claire's blood taken to cure Niki (S2E7–S2E10).** Curing Niki is a good the work grants: her suffering is shown, and the cure works. But the one who carries out the taking (Mohinder) is framed as having "gone native", and Claire's consent ("Take my blood", if they leave her father alone) is coerced. K5's cost clause ("someone the work does not condemn must accept that cost") is hard to apply when the only one who accepts the cost is the coerced victim. I coded MV-dignity.
+3. **MT-A1 pole 1 when the objection is fear of harm, not order (§6.1, received order against security).** Against Pinehearst's formula, Maya calls it "against the laws of nature", which is received order. Angela's "will lead to disaster" and the future Peter's war of the made against the born are security. §5 fixes MT-A1's pole 1 as received_order, and the A1 threshold accepts "a catastrophe follows from the making". So fear of the catastrophe sits on a received-order pole. I kept received_order. Should pole 1 be `received_order+security`?
+4. **§7 MV outcome, regret followed by a relapse.** Bob apologises for ordering the virus test on Monica ("What I asked you to do was wrong"), then orders it used on Maury the next episode. `redeemed` is "only for regret about this wrong", and the sheet does not say what to do when the same violator repeats the wrong. I gave Monica's entry `redeemed` and put the Maury order under the welfare entry.
+5. **K7, one entry per aim: Mohinder's experiments.** His experiments in his own lab and Pinehearst's tests serve his own aim (a cure for himself and Maya), while Pinehearst's tests also serve Arthur's aim (an army). I made one entry. K7 does not say whose aim counts when two violators of one act have different aims.
+6. **§3 genetic thread, harm one step from a made virus.** Sylar shoots Maya to test the cure for his infection by the Company's made strain, and Maury makes Niki inject herself with that strain. Both are "done to use or stop" a genetic product, but at one remove. I coded both as secondary entries and flagged them.
+7. **§7 MV outcome, a violator who dies for an unconnected reason (Arthur, infants' engineering).** Arthur dies because of his lie about parentage, so his death does not count. He got what he intended (Nathan given an ability), so I coded `prevails`, but "prevails" reads oddly for a wrong done decades before the story. Perhaps `not_stated` is what is meant.
+
+## (b) What the fact coding lacked
+
+- **Shanti virus: Noah Bennet has no part in this unit**, so the hostage exchange, Mohinder shooting Bennet (S2E9) and Bennet's revival with Claire's blood have no actions. The fact coder left them out deliberately. I coded around it: these events appear only in the doubts of the Claire's-blood MV-dignity entry, which cites acts 97–99.
+- **Shanti virus: Bob's order to inject Monica and Maury is coded only as Mohinder's refused acts (89, 93) with Bob as instigator.** I cited those acts for Bob's violations.
+- **Shanti virus: no act for Angela's false heredity cover story (S2E8), and no act or participant for Micah's "it runs in the family" (S2E5).** I did not code either. The first is a single line; for the second, Micah is not a participant.
+- **The formula: no act for Tracy killing Knox, or for Elle shooting Claire on Arthur's orders (S3E10–S3E11).** I left out the MV-welfare for Knox killing Scott, partly because Knox's end is not in the facts. I left out the Claire shooting for lack of facts.
+- **Shanti virus: no participant for the averted pandemic's dead.** The 93% future is only knowledge (YU), which is enough: I cite it as evidence and in `cites`.
+
+## (c) Minutes per work
+
+- tt0813715 Heroes, two units: about 9 minutes by the system clock (11:47 to 11:56), covering the sheet, the 25 episode dossiers, the coding and the checks.
