@@ -12,7 +12,7 @@
 | 1 | Mommy's Little Princess | mixed | mixed |  | 0 | 1 |
 | 1 | Mouse | negative | negative |  | 0 | 7 |
 | 1 | Neon City | negative | negative |  | 0 | 1 |
-| 1 | Painkiller Jane | negative | negative | Neuros: mixed; Vonotek: negative; The Amazing Howie: negative; The Beast of Bolnar: positive | 0 | 5 |
+| 1 | Painkiller Jane | negative | negative | Neuros: mixed; Vonotek: negative; The Amazing Howie: negative; The Beast of Bolnar: neutral | 0 | 5 |
 | 1 | She Demons | negative | negative |  | 0 | 0 |
 | 1 | Superman: Doomsday | negative | negative |  | 0 | 3 |
 | 1 | The Accidental Spy | negative | negative |  | 0 | 0 |

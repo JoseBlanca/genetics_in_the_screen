@@ -41,12 +41,21 @@ The curator read plain summaries of ten works.
 
 ## Results
 
-Overall portrayal of the 100 works: 68 negative, 18 mixed, 7 neutral, 6 positive. One work, *We
-Need to Talk About Kevin*, has no genetic thread.
+Overall portrayal of the 100 works: 66 negative, 17 mixed, 3 neutral, 4 positive; 8 works in scope
+only as nature versus nurture are not rated (decision 32); 2 are out of scope (*We Need to Talk
+About Kevin*, *Hamara Khandaan*).
+
+Curator's review of the positive works (2026-12-18): *Brilliant*, *Doraemon: Nobita and the Birth
+of Japan*, *Babylon 5* "Darkness Ascending" and *The Escape* (low confidence: favour towards
+eugenics, thin sources) stay positive; the positive storylines "ATA gene" (*Stargate Atlantis*) and
+"Julian" (*Riverdale*, very minor) too; "The Beast of Bolnar" (*Painkiller Jane*) becomes neutral.
+Lesson: coders tended to read a DNA test that settles a mystery as a positive portrayal; a test is
+judged by what the work does with it (in *Painkiller Jane* the same test sorts people for
+internment).
 
 ## Rule changes during the trial
 
-Decisions 22–31 (`compare/clarification_decisions.md`). The ones that changed values:
+Decisions 22–32 (`compare/clarification_decisions.md`). The ones that changed values:
 - who counts as doing genetics (24);
 - a work's main genetic act always stays judged (27);
 - a return to the natural way is not a cure (28);

@@ -152,3 +152,7 @@ Japan*, *Babylon 5* "Darkness Ascending" and *The Escape* stay positive. *The Es
 (favour towards eugenics, resting on the prologue); dossier rests on one Wikipedia summary: flag for
 more sources (reviews of 1914, intertitles), like *Terminus*. *Hamara Khandaan* out of scope and
 *Wounded* not rated (decision 32).
+Storylines reviewed (curator, 2026-12-18): "ATA gene" (*Stargate Atlantis*) and "Julian" (*Riverdale*,
+very minor even in its episodes) stay positive; "The Beast of Bolnar" (*Painkiller Jane*) becomes
+neutral at most: in the series the DNA test is used to discriminate against and imprison people
+(`batch3/curator/tt0866432.judgements.json`).
