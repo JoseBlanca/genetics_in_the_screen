@@ -1,0 +1,196 @@
+{
+ "imdb_id": "tt0067669",
+ "entries": [
+  {
+   "code": "MV-dignity",
+   "conflict": "somas grown from Wheeler's DNA and harvested for organs",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "RE",
+    "JO",
+    "FI"
+   ],
+   "victims": [
+    "SO",
+    "XS"
+   ],
+   "acts": [
+    1,
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "WH genetic_source_of SO",
+      "WH shares_genome_with SO",
+      "XS member_of SO",
+      "RE works_under FI",
+      "JO works_under FI"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "medical blackmail of the senator",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "FI"
+   ],
+   "victims": [
+    "WH"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     7,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "coercion",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "FI member_of CO"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the Committee hides the senator's admission",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CO"
+   ],
+   "victims": [
+    "WA"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     8,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KO"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "somas are coded mind non_sentient ('mindless'); MV-dignity kept because Wheeler is horrified (4) and argues against the practice (7, 10) and Walsh takes a soma for the senator and frees it (8, 9); alternatives MV-received_order or AC-G1 made",
+  "who grows and harvests the somas (RE, JO) is the dossier's inference per the enrichment; FI added as violator as the one who directs them",
+  "outcomes no_ending: three sources give three endings (exposure agreed, Walsh killed, the survivor perhaps a clone); the Committee plans a new client (11)",
+  "claimed_good not_stated for the blackmail and cover-up: the Committee's aim ('a new type of money') is power, which is no good id",
+  "Dr. Johnson's betrayal of Wheeler appears only in [enrich_2] and has no act; not coded"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-dignity",
+   "conflict": "somas grown from Wheeler's DNA and harvested for organs",
+   "issue": "acts",
+   "analyst_1": "[1, 2, 11]",
+   "analyst_2": "[1, 2]",
+   "decision": "[1, 2]",
+   "reason": "Act 11 is Fielding and Redding talking of a new client (an argue), evidence of the practice's continuation, not itself an act of growing or harvesting; it stays in evidence."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "somas grown from Wheeler's DNA and harvested for organs",
+   "issue": "cited",
+   "analyst_1": "adds WH shares_genome_with SO",
+   "analyst_2": "adds XS member_of SO",
+   "decision": "both relations cited",
+   "reason": "Each names a fact-coded tie that the violation rests on: the somas share Wheeler's genome, and the freed extra soma is one of them."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "medical blackmail of the senator",
+   "issue": "participants",
+   "analyst_1": "violator FI",
+   "analyst_2": "violator FI, CO",
+   "decision": "violator FI",
+   "reason": "Facts act 6, the blackmail, has Fielding alone as agent; the Committee is cited through 'FI member_of CO'."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "medical blackmail of the senator",
+   "issue": "claimed_good",
+   "analyst_1": "welfare",
+   "analyst_2": "not_stated",
+   "decision": "not_stated",
+   "reason": "The fee is described as 'a new type of money' (dossier) and Fielding's motive is power (facts act 6), so no good the violator claims for the blackmail is shown."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "imdb_id": "tt0002241",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "the son's inherited Indian character",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the son inherits his mother's Indian character; the war-cry of his ancestors stirs his blood",
+         "bearers": [], "acts": [2, 6]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 6, 8], "dossier": ["the child, who inherits his mother's Indian character, passes on to boyhood. Then the racial difference between the father and son is felt"]},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["MO genetic_parent_of SO", "FA genetic_parent_of SO"], "abstract": ["ID"]}, {"relations": [], "abstract": []}]}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the father forces the son away from his people",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["FA"], "victims": ["SO"], "acts": [3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 6, 7, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "not_stated", "vice": "coercion", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["FA genetic_parent_of SO", "SO member_of TR"], "abstract": []}}
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "the father ashamed of his Indian wife and son",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["FA"], "victims": ["MO", "SO"], "acts": [4],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 7, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "betrayal", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["FA partner_of MO", "FA genetic_parent_of SO"], "abstract": []}}
+    }
+  ],
+  "doubts": [
+    "AC-H1: heredity is asserted by the narration/intertitle-like synopsis and nothing contests it; the boy is also raised among the tribe, so nurture could be read in, but the work names only the blood: taken at face value (§0, §3 AC-H1), borne_out nature",
+    "ending: sources differ (TV Guide: father destroyed, mother and son 'claimed by their own'; it.wikipedia: all three meet a tragic end); outcomes follow the fact coding (TV Guide); 'defeated' holds under either reading since the father is destroyed",
+    "MV-freedom and MV-belonging: on the genetic thread only through genetic kinship and the inherited 'racial difference' that the dossier ties to the father's anger and shame (facts 3, 4 by_heredity yes); if that link is judged too weak, both drop",
+    "MV-freedom outcome 'defeated': the father is destroyed by the attack his own crimes (bad guns and whiskey, act 5) provoke, not directly for the coercion; the son is returned to his people",
+    "MV-belonging vs MV-esteem: the shame in front of other whites could be read as discrimination (esteem); coded belonging because the fact is a reject within the family bond and the work dwells on the father-son difference",
+    "not coded: the purchase of the bride (act 1, backstory, not a genetic harm) and the sale of broken guns and whiskey (act 5, harm to the tribe's welfare, off the genetic thread)"
+  ]
+}

@@ -166,3 +166,4 @@ regard for the victim (*Mouse*: the organisation kills a family to keep its expe
 - MQ15: a work with no genetic thread: no judgements, portrayal `not_applicable` (Kevin ruling).
 - MQ16: AC `situation` recorded in sheet B conflicts; derive reads it.
 - Clarifications 20, 21: carry the existing rulings into tags.md.
+- 2026-12-18, during phase-2 conflicts: §6.1 'two goods in one act' aligned with K7 (ruling 8: one violation per kind of harm, mentioned ones included); analysts launched before saw the contradiction, adjudicators after see the fix.

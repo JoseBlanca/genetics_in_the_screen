@@ -1,0 +1,48 @@
+{
+  "imdb_id": "tt1461321",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "altering the unborn son so he can survive",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "a child the mother's body could not carry left unborn; the human kind kept whole",
+         "bearers": ["PB"], "acts": [11]},
+        {"value": "welfare", "whose": "kin", "at_stake": "the son's survival, the father's wish for a son",
+         "bearers": ["AH", "WB"], "acts": [1, 10]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [1, 3, 4, 8, 9, 10, 11, 13], "dossier": ["\"Could you imagine living with a burden like that? When all you wanted was a son?\""]},
+      "other": {"framing_disputed": "yes", "remainder": "yes",
+                "pole_cites": [{"relations": [], "abstract": ["PR"]}, {"relations": ["AH genetic_parent_of BH", "EV genetic_parent_of BH"], "abstract": ["PR"]}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the made son kills the people of Lansdale",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["AH"], "victims": ["RA", "VI", "OD"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 5, 8, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "recklessness", "by_omission": "no", "outcome": "redeemed",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["AH genetic_parent_of BH"], "abstract": ["PR"]}}
+    }
+  ],
+  "doubts": [
+    "MT-A1 rather than MV-received_order: Hughes' aim (his son's life) is granted by the closing line on his burden and his 'For five minutes, I had a son'; only Peter's 'that is sick' names the making wrong, the catastrophe speaks for the order; Walter's 'brilliant' gives a dispute over the making, hence framing_disputed yes",
+    "MT-A1 pole 2: the making serves the son's life and the father's wish for a son; coded welfare (kin), belonging would also fit",
+    "MT-A1 answer pole_1 read from the outcome chain (killings, creature crushed, maker's suicide) and the episode's framing; remainder yes because the son's loss is shown as the father's loss",
+    "MV-welfare outcome: redeemed (regret shown in acts: the bear traps to capture his son, then suicide); defeated is the alternative since the creature is killed and the maker dies",
+    "Hughes' concealment of his living son (act 2) and refused blood test (act 6) while people die: not coded as MV-knowledge; the episode does not weigh it apart from the killings",
+    "the son is said to be 'not entirely human' but no one asks whether it is a person: no AC-G1"
+  ]
+}

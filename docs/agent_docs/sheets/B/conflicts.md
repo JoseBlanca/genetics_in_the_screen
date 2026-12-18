@@ -162,7 +162,7 @@ Pole 1 always limits or is owed. Changing the good or whose it is gives another 
 | freedom / dignity | stopped from choosing (marriage barred, quarantine, forced sterilisation) → freedom; used for another's purpose (experiment without consent, harvesting) → dignity |
 | dignity / esteem / integrity | harmed by use as a thing even if accepted without power to refuse → dignity; disgrace, low rank, shame (the "in-valid") → esteem; betraying one's standards, guilt, even unseen → integrity |
 | cleanliness / received order | disgust at the flesh itself → cleanliness; a category crossed (hybrid, monster, forbidden union) or the dead disturbed → received_order; another group → MT-B1, or MV-esteem/MV-freedom when condemned |
-| two goods in one act | the one the work dwells on; the other only if weighed in a scene of its own (a cover-up that kills a witness → MV-knowledge and MV-welfare) [6 §10 Violations] |
+| two goods in one act | tensions: the one the work dwells on, the other only if weighed in a scene of its own; violations: one entry per kind of harm, even one only mentioned (`secondary`), as K7 (a cover-up that kills a witness → MV-knowledge and MV-welfare) [6 §10 Violations] |
 | obedience / rebellion | fix by the good the authority serves (state: security; doctor, parent: welfare of those in care; church: received order; maker, owner: possession; science establishment: knowledge) against the good the rebel defends |
 
 ### 6.2 Violations (all rows [6 §10] unless marked)

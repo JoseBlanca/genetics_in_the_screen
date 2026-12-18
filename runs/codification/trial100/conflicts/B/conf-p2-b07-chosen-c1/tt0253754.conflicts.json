@@ -1,0 +1,96 @@
+{
+  "imdb_id": "tt0253754",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "same genes, same man? Picard and his clone",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the shared Picard blood makes Shinzon what Picard is ('You are me', 'I can't fight what I am')",
+         "bearers": ["SH"], "acts": [9]},
+        {"value": "nurture+will", "whose": "not_applicable", "at_stake": "the events of a life make the man ('He is what his life has made him'), and he could still make himself better",
+         "bearers": ["DA", "PI"], "acts": [10, 12]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 9, 10, 12, 13], "dossier": ["Picard: \"He is what his life has made him.\""]},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["SH shares_genome_with PI"], "abstract": ["ID"]}, {"relations": [], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the Romulans abandon their dying clone to the mines",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["RO"], "victims": ["SH"], "acts": [2, 3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 5, 6], "dossier": ["\"They sent me there to die\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SH works_under RO"], "abstract": ["PR", "KS"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "a clone made to replace Picard as a spy",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["RO"], "victims": ["SH", "PI"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 4], "dossier": ["\"when I was ready, they were going to replace you with me. Put a Romulan agent at the heart of Starfleet.\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["PI genetic_source_of SH"], "abstract": ["PR"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Shinzon kidnaps Picard to harvest his blood",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["SH"], "victims": ["PI"], "acts": [7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 7, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SH shares_genome_with PI"], "abstract": ["KS"]}}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the clone turns the thalaron weapon on his original",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["SH"], "victims": ["PI"], "acts": [11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [11, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "cruelty", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["PI genetic_source_of SH"], "abstract": ["ID"]}}
+    }
+  ],
+  "doubts": [
+    "AC-H1 pole 2 'nurture+will': Picard argues both his life made him and he could still choose; Shinzon never changes and dies, so only nurture is borne out (the facts' ID idea: decided_by circumstances and upbringing)",
+    "Identity as copy (AC-G2: 'You are me', 'A shadow? An echo?') folded into AC-H1: the film argues character, not whether Shinzon is Picard; Data's 'he would not be me' is about the android B-4, off the genetic thread",
+    "MV-welfare (Romulans): outcome 'defeated' because the made clone later seizes power and the Senate is disintegrated in his coup; the fact coding has no act for the Senate's killing, and whether that Senate is the abandoning government is not stated",
+    "Romulan abandonment also harms freedom (enslaved in the mines, A3 liberty harm): not split off, the work dwells on being sent to die and the engineered decay",
+    "MV-dignity (made as a spy): thinly condemned, only through Shinzon's account and his identity crisis; Picard included as victim since his DNA was taken unaware (A1)",
+    "Thalaron attack (11) kept on the thread as the clone's need to 'destroy the original'; the plan against Earth itself is political and has no separate entry; claimed_good esteem ('go down in history'), vice cruelty (revenge), ruthlessness the alternative"
+  ]
+}

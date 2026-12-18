@@ -1,0 +1,81 @@
+{
+  "imdb_id": "tt0282178",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "injecting the spider serum to become a hero",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "the human body as given, man and spider kept apart",
+         "bearers": [], "acts": []},
+        {"value": "welfare", "whose": "own", "at_stake": "Quentin's dream of superhero strength",
+         "bearers": ["QU"], "acts": [3, 4]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {"actions": [1, 3, 4, 5, 9, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "yes",
+                "pole_cites": [{"relations": [], "abstract": []}, {"relations": [], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the man-spider kills",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["QU"], "victims": ["VI", "TR", "GR", "QU"], "acts": [3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 5, 8, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "recklessness", "by_omission": "no", "outcome": "redeemed",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["GR partner_of TR"], "abstract": ["KN3"]}}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the man-spider kidnaps Stephanie",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["QU"], "victims": ["ST"], "acts": [9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [9, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "not_stated", "vice": "not_stated", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "yes",
+                "cites": {"relations": [], "abstract": []}}
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the lab hides its spider-human research",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["CA"], "victims": ["GR"], "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 6, 7], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "cover-up", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["CA member_of BC"], "abstract": ["KN1"]}}
+    }
+  ],
+  "doubts": [
+    "MT-A1 against MV-received_order: nobody calls the self-injection playing God; his aim (becoming like the Arachnid Avenger) is acted for by the sympathetic protagonist (3, 4: he saves Stephanie), so granted; the catastrophe alone speaks for the order (implicit, §3 MT-A1 'a catastrophe follows from the making itself')",
+    "MV-welfare beside MT-A1: the killings are a made threat (Quentin made himself the threat by injecting), so not NV even though he kills instinctively; the deaths themselves (5) are evidence, the violating act is the injection (3); outcome redeemed because he begs to be killed out of conscience (10), alternative defeated (shot)",
+    "BiochemCo made the serum (1) and might be a co-violator of the made threat; not included: the dossier never shows them releasing it and Quentin took it himself (defies ban)",
+    "whether the injection was deliberate is disputed (Quentin: 'It was an accident'); followed the facts (intentional, purpose enhance)",
+    "MV-freedom: kidnapping (9) has agency not_stated; coded as a separate kind of harm done in the climax; torn yes because he begs Grillo to kill him; claimed_good and vice not stated",
+    "MV-knowledge: Callaway's 'We never got that far' / 'That's classified' (6) concealing the lab's spider-human work, yielded under threat of a warrant (7); claimed_good possession (the lab's classified work) is an inference",
+    "no AC-G1: nobody asks whether the man-spider is still a person; his plea shows him still someone"
+  ]
+}

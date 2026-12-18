@@ -1,0 +1,209 @@
+{
+ "imdb_id": "tt1256105",
+ "entries": [
+  {
+   "code": "AC-H1",
+   "conflict": "born to be a killer (XYY, shared family genes) or a choice",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "an extra Y and his brother's genes made him a killer",
+     "bearers": [
+      "HG"
+     ],
+     "acts": [
+      7,
+      8,
+      12
+     ]
+    },
+    {
+     "value": "will",
+     "whose": "not_applicable",
+     "at_stake": "\"Killing someone or not killing someone is a choice\"",
+     "bearers": [
+      "RO"
+     ],
+     "acts": [
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "will",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     7,
+     8,
+     9,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "HG genetic_sibling_of WG"
+      ],
+      "abstract": [
+       "ID1",
+       "KX"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "ID1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Grace kills seven women and holds five hostages to take revenge on Rossi",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "HG"
+   ],
+   "victims": [
+    "VIC",
+    "CAP"
+   ],
+   "acts": [
+    4,
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HG genetic_sibling_of WG"
+     ],
+     "abstract": [
+      "ID1",
+      "KK"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "Grace holds five captives",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "HG"
+   ],
+   "victims": [
+    "CAP"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "coercion",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MV entries on the thread through §6.2 (a killer who claims his inheritance compels him, held responsible by the work); without that row the revenge murders would be off the genetic thread.",
+  "MV-welfare: vice ruthlessness (victims as means to his revenge on Rossi); claimed_good welfare from 'My life ended the day you arrested him' (redress for his ruined life), an approximation.",
+  "MV-freedom kept beside MV-welfare (K7, another kind of harm: the five captives confined, fact 5).",
+  "AC-H1: Grace's 'intelligence is genetics, not education' (6, ID2) is part of the same hereditarian voice the work rejects; folded, not coded as a second AC-H1.",
+  "AC-H1: Grace also gives nurture-like causes (pariah after his brother's arrest, fiancée leaving), but the work does not set them as a force; poles kept nature vs will.",
+  "Grace's stigma and the fiancée leaving him (3) not coded: the work does not condemn her or the community."
+ ],
+ "adjudication": [
+  {
+   "code": "AC-H1",
+   "conflict": "born to be a killer (XYY, shared family genes) or a choice",
+   "issue": "acts",
+   "analyst_1": "nature pole acts 6,8,12; cites ID1, ID2",
+   "analyst_2": "nature pole acts 7,8,12; cites ID1, KX",
+   "decision": "acts 7,8,12; cites ID1, KX",
+   "reason": "The pole's claim is that the extra Y and his brother's genes made him a killer: fact 7 is the revelation of the extra Y, while fact 6 argues a different idea (intelligence, ID2)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Grace kills seven women and holds five hostages to take revenge on Rossi",
+   "issue": "vice",
+   "analyst_1": "claimed_good none, vice cruelty",
+   "analyst_2": "claimed_good welfare, vice ruthlessness",
+   "decision": "welfare, ruthlessness",
+   "reason": "The killings serve his revenge on Rossi (facts 4, 5 motive redress; 'My life ended the day you arrested him' [dossier]), harm used as a means to his own end, which §4 calls ruthlessness, not harm sought for its own sake."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Grace kills seven women and holds five hostages to take revenge on Rossi",
+   "issue": "participants",
+   "analyst_1": "victims VIC, CAP",
+   "analyst_2": "victims VIC, CAP, RO",
+   "decision": "VIC, CAP",
+   "reason": "No fact shows Rossi harmed in life or health; he is the target of the revenge and the addressee, not a victim of the killings."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "Grace holds five captives",
+   "issue": "presence",
+   "analyst_1": "MV-freedom secondary, act 5, vice coercion",
+   "analyst_2": "no entry (captivity folded into MV-welfare)",
+   "decision": "kept",
+   "reason": "K7 and §6.1 ask one entry per kind of harm: the five are confined ('are captive', fact 5, liberty harm), a freedom harm distinct from the killings."
+  }
+ ]
+}

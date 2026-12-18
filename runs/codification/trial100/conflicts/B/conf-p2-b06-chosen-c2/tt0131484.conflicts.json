@@ -1,0 +1,82 @@
+{
+  "imdb_id": "tt0131484",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the donor kills to claim the child",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BI"], "victims": ["CO", "PA", "CA"], "acts": [1, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 9, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "belonging", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["PA partner_of CA"], "abstract": []}}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the donor tracks down the mother and takes her hostage",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BI"], "victims": ["CA"], "acts": [5, 12],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "belonging", "vice": "coercion", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["KN0"]}}
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the killer poses as the songwriter donor",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["BI"], "victims": ["CL", "CA", "PA"], "acts": [2],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 4, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "belonging", "vice": "fraud", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["KN2"]}}
+    },
+    {
+      "code": "MT-B2",
+      "conflict": "the genetic father or the husband as the baby's father",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "belonging", "whose": "one_person", "at_stake": "the donor's bond as the genetic father of her baby",
+         "bearers": ["CA", "BI"], "acts": [6, 7]},
+        {"value": "belonging", "whose": "partner", "at_stake": "Paul as the baby's father",
+         "bearers": ["FR"], "acts": [8]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [6, 7, 8, 11, 14, 15, 16], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "not_applicable",
+                "pole_cites": [{"relations": ["CA genetic_parent_of BA"], "abstract": ["ID", "KN1"]},
+                               {"relations": ["PA partner_of CA", "PA genetic_parent_of BA"], "abstract": ["KN3"]}]}
+    }
+  ],
+  "doubts": [
+    "MT-B2 answer: open because the DNA twist makes the genetic and the social father the same man, so the work never ranks the two ties (facts: ID not_tested); pole_2 (the husband, whom the work sympathises with) is the alternative, but Caitlin rejects and accepts the baby on genetic grounds alone",
+    "MT-B2 vs MT-B1: the agent is Caitlin; the donor is a stranger and Paul her partner, but the sides are set by genetic against social fatherhood, not by circles, so M7 'neither'; whose one_person / partner",
+    "MT-B2 pole 1 granted (K5) through Caitlin, the protagonist, acting on her pull to the donor (act 7); Billy, condemned, is also a bearer",
+    "AC-H1 not coded: Caitlin's 'I can't keep this baby' once the father is a 'monster' implies the child would inherit his nature, but no one states it and the test result removes the question",
+    "MV-freedom includes the breach of the clinic's confidentiality to find Caitlin (act 5, a promised privacy) with the hostage-taking: same violator, same aim",
+    "Dr Sorenson's killing not cited: the facts do not code it (enrichment: not shown)",
+    "MT-A1 on donor selection ('trick nature', 'craft a generation programmed for intelligence, health') not coded: one clinic line, the couple laugh at the 'genetic perfection' profile, no one names it wrong and the catastrophe comes from a killer's fraud, not from the selection"
+  ]
+}

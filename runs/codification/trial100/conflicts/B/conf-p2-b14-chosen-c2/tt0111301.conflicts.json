@@ -1,0 +1,89 @@
+{
+  "imdb_id": "tt0111301",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "Charlie made the guinea pig for Bison's genetic supersoldiers",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BI", "SC", "DH"],
+      "victims": ["CB"],
+      "acts": [2, 5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 5, 6, 9, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "exploitation", "by_omission": "no", "outcome": "mixed",
+                "outcomes": {"BI": "defeated", "SC": "not_stated", "DH": "redeemed"}, "torn": "no",
+                "cites": {"relations": ["CB works_under BI", "DH works_under BI", "SC works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "a supersoldier weapon: Charlie's warped body and the hostages threatened",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["BI", "SC", "DH"],
+      "victims": ["CB", "HO"],
+      "acts": [5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 9, 10, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "cruelty", "by_omission": "no", "outcome": "mixed",
+                "outcomes": {"BI": "defeated", "SC": "not_stated", "DH": "redeemed"}, "torn": "no",
+                "cites": {"relations": ["SC works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "MV-integrity",
+      "conflict": "Dhalsim forced to twist his science",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["BI"],
+      "victims": ["DH"],
+      "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 13], "dossier": ["Dhalsim: \"The same: Warped, corrupted. My science twisted to serve perversion instead of peace.\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "coercion", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["DH works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "'You call this human?': is the mutated Charlie still a person",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "Charlie as a beast and weapon, a body to be put out of its suffering",
+         "bearers": ["GU", "BI"], "acts": [9, 10]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Charlie's preserved mind, 'the capacity for good'",
+         "bearers": ["DH"], "acts": [4, 11]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 8, 9, 10, 11, 13], "dossier": ["Guile: \"You call this human?\"; Dhalsim: \"Will you kill him because he has difficulty understanding the difference?\""]},
+      "other": {"framing_disputed": "no", "situation": "made",
+                "pole_cites": [{"relations": [], "abstract": ["SP"]}, {"relations": [], "abstract": ["K1"]}]}
+    }
+  ],
+  "doubts": [
+    "MV-dignity claimed_good: Bison claims his soldier is 'for good', a 'Pax Bisonica'; security is the nearest good to that claim (his real motive, power, is no good)",
+    "violators: Dhalsim is a co-agent of the procedure (5) under coercion and atones; included with outcome redeemed. Alternative: only Bison and his loyal scientists ('It was Bison's scientists who warped his body')",
+    "outcome: Bison counted defeated (apparently killed, plan foiled) despite the post-credits revival; the loyal scientists' fate is not told",
+    "MV-welfare vs MV-dignity: two goods in one programme; welfare kept as a second entry because Charlie's suffering is weighed in a scene of its own (Guile's mercy-kill, 10) and the hostages are threatened with the made weapon (9); vice cruelty chosen over ruthlessness for the planned killing of the hostages by a beast as punishment, a borderline call",
+    "MV-integrity: rests on Dhalsim's line and his captivity (1, from wikipedia_es); a mentioned kind of harm kept per the K7 rule; outcome defeated as Bison's hold on him ends",
+    "AC-G1 situation: Charlie is a changed, not a newly made, being; 'made' chosen because the question is the standing of a being produced by the genetic act; 'lost' (is anyone still there?) is the alternative",
+    "AC-G1 borne_out pole_2: Charlie protects Dhalsim (8) and stays with him (13); Bison's treatment of him as a beast (9) is cited for pole 1",
+    "Dhalsim's choice to stay and atone while Guile urges him to leave (13): a possible MT-E3 (wrongdoer), but it is one closing line with no act for Guile's plea; no entry",
+    "hostage-taking, ransom and the war against Bison: off the genetic thread; no entries"
+  ]
+}

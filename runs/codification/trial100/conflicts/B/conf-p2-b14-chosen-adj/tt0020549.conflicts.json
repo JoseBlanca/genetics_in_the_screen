@@ -1,0 +1,65 @@
+{
+  "imdb_id": "tt0020549",
+  "entries": [
+    {
+      "code": "MT-D1",
+      "conflict": "the bred baby: the Goodhues' promised child or the Garvins' own",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "belonging", "whose": "strangers", "at_stake": "the child the childless Goodhues were promised for adoption",
+         "bearers": ["AC"], "acts": [2, 3, 6]},
+        {"value": "belonging", "whose": "kin", "at_stake": "Joe and Nora keeping their own baby and their new marriage",
+         "bearers": ["JG", "NO"], "acts": [4, 5]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 7, 8, 9], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "no",
+                "pole_cites": [{"relations": ["AC genetic_sibling_of EG", "EG partner_of GG"], "abstract": []},
+                               {"relations": ["JG genetic_parent_of BB", "NO genetic_parent_of BB", "JG partner_of NO"], "abstract": []}]}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "selected parents breed a better child",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "a child bred from selected parents will be better",
+         "bearers": ["AC"], "acts": [1, 2, 3]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": [], "abstract": ["ID"]}, {"relations": [], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "MT-D1 vs MV: the Garvins break the bargain, but the work sides with their love and gives the Goodhues their own child; the Goodhues' wish (years of frustration) is granted, so tension, not MV",
+    "MT-D1 whose 'strangers' for the Goodhues: the nearest value for the Garvins' employers; no value names employers",
+    "MT-D1 remainder 'no': the Goodhues' loss is undone by Edith's pregnancy at the end",
+    "AC-H1: Alan's breeding claim is never tested (the child's qualities are not shown) and nothing contests heredity itself; the plan fails socially, so taken at face value; mockery of Alan is sympathy, not the story world. Alternative: open",
+    "no MT-A1: nobody names the eugenic breeding wrong and no catastrophe follows; the natural pregnancy is a counterpoint, not an argument",
+    "thin dossier: one source, no dialogue"
+  ],
+  "adjudication": [
+    {"code": "MT-D1", "conflict": "the bred baby: the Goodhues' promised child or the Garvins' own", "issue": "poles",
+     "analyst_1": "pole 1 value belonging+welfare", "analyst_2": "pole 1 value belonging",
+     "decision": "belonging",
+     "reason": "What is at stake on pole 1 is the promised child as a family bond ('create a child ... for them to adopt'), the same good the Garvins defend, and the dossier gives no separate scene weighing the Goodhues' welfare."},
+    {"code": "MT-D1", "conflict": "the bred baby: the Goodhues' promised child or the Garvins' own", "issue": "participants",
+     "analyst_1": "pole 1 bearers AC, EG, GG; acts 2, 6, 7", "analyst_2": "pole 1 bearers AC; acts 2, 3, 6",
+     "decision": "bearers AC; acts 2, 3, 6",
+     "reason": "Only Alan argues and acts for the claim on the baby (actions 2, 3, 6); the Goodhues' one act (7) rejects the orphan, which is no act for the promised child, and the dossier shows them make no claim on the Garvins."},
+    {"code": "MT-D1", "conflict": "the bred baby: the Goodhues' promised child or the Garvins' own", "issue": "poles",
+     "analyst_1": "pole 2 whose kin", "analyst_2": "pole 2 whose own",
+     "decision": "kin",
+     "reason": "Pole 2 is the Garvins' own baby and marriage (relations JG/NO genetic_parent_of BB, JG partner_of NO), i.e. their family as a whole, which the sheet's list calls kin, not the agent's own good."}
+  ]
+}

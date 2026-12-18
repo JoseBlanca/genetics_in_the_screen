@@ -1,0 +1,81 @@
+{
+  "imdb_id": "tt4303142",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "students turned into monsters",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MT", "KO"], "victims": ["MA", "TE", "SY", "MU"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 4, 5, 6, 7, 9], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "knowledge", "vice": "ruthlessness", "by_omission": "no", "outcome": "no_ending",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["MT member_of KO", "MT works_under FA"], "abstract": ["KN1", "KN2"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "students used as research subjects",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["MT", "KO"], "victims": ["MA", "TE"], "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2], "dossier": ["\"We are grateful today for your participation as research subjects.\" [dialogue]"]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "knowledge", "vice": "exploitation", "by_omission": "no", "outcome": "no_ending",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["MT member_of KO"], "abstract": []}}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Schreient hunt the escaped subject",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["SC", "MT"], "victims": ["MA"], "acts": [8],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "coercion", "by_omission": "no", "outcome": "no_ending",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SC works_under MT"], "abstract": []}}
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "is the changed student still human?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "a beast with patchwork DNA, 'a monster'",
+         "bearers": [], "acts": [5]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "'I'm human. I'm not a monster.'",
+         "bearers": ["TE"], "acts": [7, 9]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "open",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 7, 9], "dossier": ["\"We can't turn you back into a human but we can avenge you.\" [dialogue]"]},
+      "other": {"framing_disputed": "no", "situation": "made",
+                "pole_cites": [{"relations": [], "abstract": ["KN1"]}, {"relations": ["TE partner_of SY"], "abstract": ["ID"]}]}
+    }
+  ],
+  "doubts": [
+    "thin dossier: the captions stop at the Schreient confrontation and no episode plot source exists, so every outcome is no_ending and AC-G1 is open",
+    "MV-welfare against MV-dignity in one act (1): the work dwells on 'those who've turned humans into monsters' (welfare, loss of oneself); dignity (use as research subjects, consent not stated per the enrichment) kept as a secondary entry for the 'research subjects' and 'lab subject' scenes",
+    "MV-welfare: the muggers killed by Matsuo (3) are victims of the made threat; Matsuo, acting instinctively, is not a violator",
+    "MV-freedom: the hunt is said in one line ('We'll get the one which escaped'); kept as a mentioned harm of another kind, secondary; claimed_good possession (recovering the lab's subject) is an inference",
+    "AC-G1 situation 'made' (a changed being); Weiß's 'can't turn you back into a human' denies his humanity in body while they treat him as someone owed revenge; no one bears the 'thing' pole in a scene, so it rests on the DNA finding (5)",
+    "no MV-received_order: the human-gorilla-Komodo patchwork crosses kinds but nobody argues the boundary or calls it playing God ('The doing of a genius')",
+    "no MT-A2 for Tetsuya hiding his change from Sayaka (7): one scene, nobody argues for telling"
+  ]
+}

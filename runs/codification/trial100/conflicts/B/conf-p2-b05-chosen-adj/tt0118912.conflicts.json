@@ -1,0 +1,193 @@
+{
+ "imdb_id": "tt0118912",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Wessinger revives Balacau to clone and sell as a weapon; it kills",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "WE"
+   ],
+   "victims": [
+    "VI",
+    "MZ",
+    "MA",
+    "SO",
+    "AZ"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "possession",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AZ works_under WE",
+      "WE works_under CI"
+     ],
+     "abstract": [
+      "PR",
+      "K2"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-received_order",
+   "conflict": "Wessinger plays God reviving an alien creature",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "WE"
+   ],
+   "victims": [
+    "VI",
+    "MZ"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     10,
+     11
+    ],
+    "dossier": [
+     "Mattley's own view: \"You think you're God?\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "hubris",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Wessinger hides the weapon plan from his assistant",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "WE"
+   ],
+   "victims": [
+    "AZ"
+   ],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     9
+    ],
+    "dossier": [
+     "Azenfeld's reply: \"You never said anything about using it as a weapon.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "possession",
+    "vice": "deceit",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AZ works_under WE"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "violator: Wessinger only; Azenfeld co-made Balacau (3) but was not told of the weapon aim ('You never said anything about using it as a weapon') and sacrifices himself, so he is among the victims",
+  "MV-welfare claimed_good possession ('I'm just a simple supplier. I've a product to sell'); vice greed, recklessness also fits",
+  "MV-received_order from Mattley's 'You think you're God?' (§6.2: one line suffices beside a made threat); claimed_good esteem from 'I have created a scientific miracle!' and 'waiting for a medal'",
+  "MV-knowledge: the fact coding has no act for the lie to Azenfeld; acts [] with the reveal (9) as evidence",
+  "the betrayal in the cave (2), the imprisonment of Mattley and Sommers (8) and the use of Azenfeld as bait (12): harms in getting material for, or in the scramble over, the made creature (§3 'not either'); borderline, not coded"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Wessinger revives Balacau to clone and sell as a weapon; it kills",
+   "issue": "cited",
+   "analyst_1": "relations AZ works_under WE; abstract PR, K2",
+   "analyst_2": "relations WE works_under CI; abstract PR",
+   "decision": "relations AZ works_under WE, WE works_under CI; abstract PR, K2",
+   "reason": "Both relations bear on the wrong in the fact coding: Azenfeld co-makes Balacau under Wessinger (act 3), and the CIA funded the research (K1 revealed in act 6), while K2 is how he brought the creature back."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Wessinger revives Balacau to clone and sell as a weapon; it kills",
+   "issue": "evidence",
+   "analyst_1": "no dossier quote",
+   "analyst_2": "quote Mattley's 'You created a monster that takes human life...'",
+   "decision": "no dossier quote",
+   "reason": "Mattley's line is already the evidence of action 11 in the fact coding, and a quote is only for what the facts do not show (sheet §8)."
+  },
+  {
+   "code": "MV-received_order",
+   "conflict": "Wessinger plays God reviving an alien creature",
+   "issue": "claimed_good",
+   "analyst_1": "esteem (abstract PR)",
+   "analyst_2": "possession (no cites)",
+   "decision": "esteem, abstract PR",
+   "reason": "Mattley's 'You think you're God?' and 'waiting for a medal' answer Wessinger's 'I have created a scientific miracle!' and 'elevated it to a status of purity and perfection' (enrichment): the hubris the work names is about his standing, while the sale is already the claimed good of the welfare entry."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Wessinger hides the weapon plan from his assistant",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "MV-knowledge, secondary, victim AZ",
+   "decision": "keep MV-knowledge, secondary",
+   "reason": "K7 gives one entry per kind of harm of a violation already present, even one only mentioned; Azenfeld's 'You never said anything about using it as a weapon' and the enrichment's 'he lied to his assistant' show a deceit about the made creature's purpose."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "imdb_id": "tt0220107",
+  "entries": [
+    {
+      "code": "MV-freedom",
+      "conflict": "court-ordered eugenic sterilisation",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["ST"], "victims": ["AL", "MA", "MM", "JB"], "acts": [2, 3, 5, 10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "tyranny", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["JB partner_of AL", "MM rearing_parent_of AL", "MA rearing_parent_of AL"], "abstract": ["PR", "ID"]}}
+    },
+    {
+      "code": "MV-esteem",
+      "conflict": "the family branded a corrupt bloodline",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["ST"], "victims": ["AL", "MA", "MM", "SI"], "acts": [2],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 8], "dossier": ["Mason comes from a family with biologically inferior genes"]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "discrimination", "by_omission": "no", "outcome": "no_ending",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["MA genetic_parent_of SI", "MM genetic_parent_of SI"], "abstract": ["ID"]}}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "is unfitness in the bloodline?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the Masons' 'corrupt bloodline' passes alcoholism, disability and crime to their children, Alice included",
+         "bearers": ["ST"], "acts": [2, 3, 10]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "worth not fixed by parents' fitness (Poe, Einstein); Alice good and healthy though raised by the Masons",
+         "bearers": ["BR", "PH"], "acts": [7, 8]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "open",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 7, 8, 11, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["MA genetic_parent_of SI", "MM genetic_parent_of SI"], "abstract": ["ID"]}, {"relations": ["MA rearing_parent_of AL", "MM rearing_parent_of AL"], "abstract": ["KN"]}]}
+    }
+  ],
+  "doubts": [
+    "MV-freedom vs tension: the state's eugenic aim is voiced only through the system (court order, the judge's Holmes quotation, officials) against a work [wikipedia_en] calls critical; no one the work does not condemn argues it in a scene of its own (K5), so violation with claimed_good welfare (the future's protection from 'unfit' births); [wikipedia_it] says the film only 'partially' criticises, and an unused search summary has Brooks supporting some sterilisations, so framing_disputed could be argued, kept 'no'",
+    "MV-freedom outcome 'defeated' (Alice's operation stopped, the plan for her foiled), although the parents' sterilisation stands and the state is never punished; 'prevails' for the parents' part, not coded separately (same violator, same aim, K7)",
+    "MV-freedom victims: JB included as the fiancé whose wish to have a family with Alice is threatened; whether the parents were already sterilised or only accept the order differs between sources",
+    "MV-esteem: a second kind of harm in the same rule (K7): the family classed as biologically inferior; coded secondary, outcome no_ending since the classification of the Masons is never lifted; drop if the branding is judged part of the freedom harm only",
+    "AC-H1 pole 2: the doctors' Poe/Einstein argument denies that parents' 'fitness' decides offspring without naming a force; nurture is the closest value (Alice good despite the Masons' home), gap named here",
+    "AC-H1 borne_out 'open': Alice turns out not to be of the Masons' blood, so her goodness neither confirms nor refutes the bloodline claim (the rescue itself rests on blood); the siblings' afflictions are never shown to be hereditary (fact coding doubt)"
+  ]
+}

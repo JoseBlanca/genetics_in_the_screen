@@ -1,0 +1,86 @@
+{
+  "imdb_id": "tt0459392",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "King sets his man-shark son on his guests",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"], "victims": ["DO", "WH", "ME", "AM", "TR"], "acts": [7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 6, 7, 10, 12, 13], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "cruelty", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["KI works_under WH", "KI genetic_parent_of PA"], "abstract": ["KP"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "breeding a human-shark race: Amelia taken as a womb",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"], "victims": ["AM", "PA", "SU"], "acts": [4, 8],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 5, 8, 9, 10, 11], "dossier": ["\"I can combine species, but I can't mate them. ... For that, I need a womb.\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "esteem", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["AM partner_of PA"], "abstract": ["PR", "NO"]}}
+    },
+    {
+      "code": "MV-received_order",
+      "conflict": "splicing his son with shark DNA to found 'Spyrna Sapiens'",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"], "victims": ["PA"], "acts": [1, 4, 8],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 4, 5, 9, 10, 13], "dossier": ["King: \"I must be content to be the creator.\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "hubris", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["KI genetic_parent_of PA"], "abstract": ["NO", "PR"]}}
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "is the man-shark still Paul or a mindless killer?",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "the body lives on, Paul is gone ('That thing is not Paul. Paul is dead.')",
+         "bearers": ["TR"], "acts": []},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Paul still there, to remember Amelia and grow 'more humanlike'",
+         "bearers": ["KI"], "acts": [8]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_1",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 8, 10, 12], "dossier": ["\"That thing is not Paul. Paul is dead.\""]},
+      "other": {"framing_disputed": "no", "situation": "lost",
+                "pole_cites": [{"relations": [], "abstract": ["KP"]}, {"relations": ["KI genetic_parent_of PA", "AM partner_of PA"], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "MV-received_order rather than MT-A1: the cure for Paul's cancer is King's own claim; nobody the work does not condemn argues for the making (Medevenko disowns King), so welfare is claimed_good; King's 'content to be the creator' and 'new Eve' read as the maker's own playing-God boast; Krause's 'this has gone too far' (5) is the recoil",
+    "MV-welfare claimed_good esteem for revenge on those who fired him (or, per a review, stole his work); the sources disagree; Amelia and Tom included as victims put under threat",
+    "MV-dignity joins the lab subjects carrying hybrid embryos (4) and Amelia's capture (8) as one aim (the breeding programme); Amelia's confinement (liberty) not split off as MV-freedom",
+    "AC-G1 pole 1 bearer TR: 'That thing is not Paul' is unlabelled (given as Amelia's companion) and has no act in the facts; borne_out pole_1: Paul does not recognise Amelia and bites his father (10)",
+    "Not coded: King hiding Paul's survival from Amelia (2); Whitney's firing of King (3, backstory, cause disputed); the three-eyed pig and engineered plants (props)"
+  ],
+  "adjudication": [
+    {"code": "MV-welfare", "conflict": "King sets his man-shark son on his guests", "issue": "participants", "analyst_1": "victims DO, WH, ME, AM, TR", "analyst_2": "victims DO, WH, ME", "decision": "DO, WH, ME, AM, TR", "reason": "Amelia and Tom are among the guests the creature hunts and are 'the only survivors' (dossier synopsis), and §7 counts people put under threat as victims."},
+    {"code": "MV-dignity", "conflict": "breeding a human-shark race: Amelia taken as a womb", "issue": "claimed_good", "analyst_1": "esteem", "analyst_2": "welfare", "decision": "esteem", "reason": "The breeding serves King's ambition (act 8 motive ambition) to 'evolve the human race into a whole new species' and be 'the creator' (enrichment), a claim to standing; the welfare aim (the cure) belongs to the earlier making, coded in MV-received_order."},
+    {"code": "MV-received_order", "conflict": "splicing his son with shark DNA to found 'Spyrna Sapiens'", "issue": "acts", "analyst_1": "[1, 4, 8]", "analyst_2": "[1, 8]", "decision": "[1, 4, 8]", "reason": "The lab's subjects carrying hybrid embryos (act 4, purpose shape_heredity) are part of the same crossing of kinds King boasts of ('I can combine species')."},
+    {"code": "AC-G1", "conflict": "is the man-shark still Paul or a mindless killer?", "issue": "participants", "analyst_1": "pole 1 acts [12]", "analyst_2": "pole 1 acts []", "decision": "[]", "reason": "Tom kills the creature to protect Amelia and himself (act 12 purpose protect), which argues nothing about whether Paul is still there; his pole rests on the line 'That thing is not Paul', which has no act in the facts."},
+    {"code": "AC-G1", "conflict": "is the man-shark still Paul or a mindless killer?", "issue": "evidence", "analyst_1": "King's journal quote; pole 2 cites AM partner_of PA", "analyst_2": "'That thing is not Paul' quote; pole 2 cites KI genetic_parent_of PA and AM partner_of PA", "decision": "'That thing is not Paul' quote; both relations", "reason": "Pole 1 has no act, so its line is the one the facts do not show; King's hope rests on both his fatherhood and Amelia's bond (act 8)."}
+  ]
+}

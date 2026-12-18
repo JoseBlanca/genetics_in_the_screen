@@ -1,0 +1,102 @@
+{
+  "imdb_id": "tt0119860",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "growing the dead wife's cells",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "the dead wife left at rest, her body not cultured",
+         "bearers": [], "acts": []},
+        {"value": "welfare", "whose": "partner", "at_stake": "Kiyomi made to live again in her cells; his grief relieved",
+         "bearers": ["NA"], "acts": [3]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {"actions": [3, 5, 6, 7, 9, 11], "dossier": ["\"Why are you cultivating your own wife's cells?\" [dialogue]"]},
+      "other": {"framing_disputed": "no", "remainder": "yes",
+                "pole_cites": [{"relations": [], "abstract": []},
+                               {"relations": ["NA partner_of KI", "KI genetic_source_of MI", "MI continues KI"], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the mitochondria kill to replace humanity",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MI"], "victims": ["KI", "CM", "AU", "NA"], "acts": [2, 7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 6, 7, 8, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["KN1", "KN2"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "bodies used as vessels for a new Eve",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MI"], "victims": ["KI", "SA", "MA"], "acts": [1, 5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 5, 8, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SA works_under NA"], "abstract": ["KN2"]}}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "inherited mitochondria made Kiyomi's life and love",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the mother-line mitochondria rule a person's life and feelings",
+         "bearers": ["MI"], "acts": [8]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 8], "dossier": ["\"We created her love for you.\" [dialogue]"]},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": [], "abstract": ["ID", "KN2"]}, {"relations": [], "abstract": []}]}
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "are the grown cells still Kiyomi?",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "body", "whose": "not_applicable", "at_stake": "Kiyomi lives on in her cultured cells",
+         "bearers": ["NA"], "acts": [3, 11]},
+        {"value": "mind", "whose": "not_applicable", "at_stake": "the creature is the mitochondrial collective, not Kiyomi",
+         "bearers": ["MI"], "acts": [8]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 5, 8, 11], "dossier": ["\"Each and every one of those cells it's Kiyomi.\" [dialogue]"]},
+      "other": {"framing_disputed": "no", "situation": "changed",
+                "pole_cites": [{"relations": ["MI continues KI", "KI genetic_source_of MI"], "abstract": []}, {"relations": [], "abstract": ["KN2"]}]}
+    }
+  ],
+  "doubts": [
+    "MT-A1: pole 2 is really Nagashima's love for his wife (belonging); §5 limits MT-A1 pole 2 to welfare, security, esteem, possession, so coded welfare (her life restored, his grief relieved)",
+    "MT-A1 rather than MV-received_order: the work is sympathetic to the grieving protagonist (loss shown as loss), so his aim is granted; the colleague who objects ('Are you crazy!') is unnamed and not in the facts, so pole 1 has no bearer and the catastrophe speaks for it (implicit)",
+    "MT-A1: whether culturing cells is a 'making' is arguable (facts code no create; the creature is said to be natural mitochondria); coded because the catastrophe follows from the cultivation",
+    "AC-H1: the mitochondria are maternally inherited and steer her will; read as nature (what is in the body), stated by the creature and contested by nothing",
+    "AC-G2 is a judgement call: Nagashima asserts the cells are Kiyomi and embraces the creature as her; the creature speaks of Kiyomi as another ('Kiyomi loved you... because I made her'), so pole_2 borne out",
+    "MV-welfare victims include NA as the grieving husband; his own death (11) is his act, not counted as the violator's"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "imdb_id": "tt0119860",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "growing his dead wife's cells to make her live again",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "Kiyomi's death accepted, her body left at rest",
+         "bearers": [], "acts": []},
+        {"value": "welfare", "whose": "partner", "at_stake": "Kiyomi made to live again in her cultured cells",
+         "bearers": ["NA"], "acts": [3]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {"actions": [3, 5, 8, 11], "dossier": ["A colleague confronts him: \"Why are you cultivating your own wife's cells?\""]},
+      "other": {"framing_disputed": "no", "remainder": "yes",
+                "pole_cites": [{"relations": [], "abstract": []},
+                               {"relations": ["MI continues KI", "NA partner_of KI"], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the mitochondria kill to found a new species",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MI"], "victims": ["KI", "CM", "AU", "NA"], "acts": [2, 7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 6, 7, 8, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["KN1", "KN2"]}}
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "bodies used as vessels for the new Eve",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MI"], "victims": ["KI", "SA", "MA"], "acts": [1, 5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 5, 9, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["KI genetic_source_of MI"], "abstract": []}}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "inherited mitochondria made Kiyomi's life and love",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "Kiyomi's love for Nagashima and her life steered by her maternally inherited mitochondria",
+         "bearers": ["MI"], "acts": [1, 8]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 8], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": ["KI genetic_source_of MI"], "abstract": ["ID"]},
+                               {"relations": [], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "genetic thread for the MV entries: the collective is natural (facts), not made; taken as on the thread because the harms are done by maternally inherited organisms with their own DNA, steering a life by heredity (act 1 by_heredity) and aiming at a new species through a changed womb",
+    "MT-A1 vs MV-received_order for Nagashima: his aim (love, mourning; protagonist) read as respected, so tension; only an unnamed colleague objects and the catastrophe follows from the cultivation, hence mode implicit",
+    "MT-A1 threshold rests on catastrophe following from the making; the facts code the cultivation as a non-genetic use (act 3), and the mitochondria engineered it, so the making is partly theirs",
+    "MT-A1 pole 2 whose: partner (Kiyomi revived) chosen over own (his relief from grief)",
+    "AC-H1 centrality: the account is revealed on the roof (climax) and explains the launch (the accident); central, though it could be read as a late twist (secondary)",
+    "MV-dignity: Sachiko's possession and Mariko's abduction also harm freedom; coded in the dignity entry as the work dwells on bodies used for the new species"
+  ]
+}

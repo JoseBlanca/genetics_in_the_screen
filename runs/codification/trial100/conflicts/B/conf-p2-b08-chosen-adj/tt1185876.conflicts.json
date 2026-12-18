@@ -1,0 +1,191 @@
+{
+ "imdb_id": "tt1185876",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the Fulcrum assassin releases the influenza bioweapon at the conference",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "AS"
+   ],
+   "victims": [
+    "AUD",
+    "CA"
+   ],
+   "acts": [
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AS member_of FU"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Cole-MacGregor makes and secretly sells a deadly influenza bioweapon",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "CM"
+   ],
+   "victims": [
+    "AUD",
+    "CA"
+   ],
+   "acts": [
+    1,
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     4,
+     7,
+     8
+    ],
+    "dossier": [
+     "our company secretly sells the influenza bioweapon"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "GL member_of CM"
+     ],
+     "abstract": [
+      "KB"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the assassin kills LeFleur",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "AS"
+   ],
+   "victims": [
+    "GL",
+    "JI"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     6,
+     7,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AS member_of FU",
+      "JI works_under GL"
+     ],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "Genetic thread thin: the threat is a laboratory influenza strain ('a modified version of the viral strain'); coded as a made threat on the thread, though no line concerns genes or heredity.",
+  "Two MV-welfare entries for the weapon (K7, aims staged apart): the company's secret trade for profit and the Fulcrum assassin's release at the conference; the episode never links the assassin to the company.",
+  "Company entry: Guy LeFleur left out of the violators; only wikipedia_en says he helped develop the strain, and the work presents him as the whistleblower. Outcome no_ending: the company's fate is not told.",
+  "Killing of LeFleur: the assassin's purpose is not stated (facts 6), but the killing follows his decision to expose the trade (caused_by 4) and the same assassin then releases the weapon; vice ruthlessness (an obstacle removed) is an inference.",
+  "No MV-knowledge for the cover-up: the company's covering up is one line in Jill's account, no concealing act is coded, and the talk is given anyway.",
+  "Chuck volunteering his blood for the serum (9, consent agreed): no entry."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the influenza bioweapon made, sold and released",
+   "issue": "participants",
+   "analyst_1": "one central entry, violators CM and AS, acts 1,3,8, outcome defeated, vice greed",
+   "analyst_2": "two entries: AS's release (central, claimed_good and vice not_stated, defeated) and CM's making and sale (secondary, greed, no_ending)",
+   "decision": "two entries as analyst 2",
+   "reason": "K7 asks one entry per aim within a good: the company sells the weapon for profit ('our company secretly sells the influenza bioweapon' [dossier]) while the assassin is 'a rogue CIA agent' of Fulcrum (enrichment) whose aim and link to the company are never stated, so their fates and aims cannot be pooled."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Cole-MacGregor makes and secretly sells a deadly influenza bioweapon",
+   "issue": "outcome",
+   "analyst_1": "defeated (pooled with the assassin's death)",
+   "analyst_2": "no_ending",
+   "decision": "no_ending",
+   "reason": "Nothing in the dossier or enrichment tells the company's fate or shows it exposed; only the assassin is stopped."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the assassin kills LeFleur",
+   "issue": "presence",
+   "analyst_1": "MV-welfare secondary, violator AS, victims GL, JI, vice ruthlessness",
+   "analyst_2": "no entry (assassin's motive and sender not stated; off the thread)",
+   "decision": "kept, claimed_good not_stated",
+   "reason": "LeFleur is killed right after deciding to present the research 'so that the company couldn't cover it up any more' (fact 6 caused_by 4), by the agent who then releases the weapon (fact 8): a named, shown killing tied to the made weapon's trade, which the work punishes (fact 12); its claimed good is not stated in the dossier."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "burying LeFleur's exposure of the weapon trade",
+   "issue": "presence",
+   "analyst_1": "MV-knowledge secondary, violators CM and AS, acts 3,6",
+   "analyst_2": "no entry",
+   "decision": "dropped",
+   "reason": "No concealing act is in the facts (act 3 is the sale, act 6 the killing), the cover-up is only Jill's one line, and the exposure is not shown to be lost (Sarah gives the talk), so the knowledge harm is not visibly shown (§3 'all')."
+  }
+ ]
+}

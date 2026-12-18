@@ -1,0 +1,65 @@
+{
+  "imdb_id": "tt0282178",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "a guard makes himself a spider-hero",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "the human body as given",
+         "bearers": [], "acts": []},
+        {"value": "welfare", "whose": "own", "at_stake": "his strength and his dream of becoming a superhero",
+         "bearers": ["QU"], "acts": [3, 4]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {"actions": [3, 4, 5, 9, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no", "remainder": "yes",
+                "pole_cites": [{"relations": [], "abstract": []},
+                               {"relations": [], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the man-spider kills",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["QU"], "victims": ["VI", "TR", "GR", "ST", "QU"], "acts": [3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 5, 9, 10, 11], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "recklessness", "by_omission": "no", "outcome": "redeemed",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["GR partner_of TR"], "abstract": []}}
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the lab manager hides the spider research",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["CA"], "victims": ["GR"], "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 6, 7], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "not_stated", "vice": "cover-up", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["CA member_of BC"], "abstract": ["KN1"]}}
+    }
+  ],
+  "doubts": [
+    "MT-A1 vs MV-received_order: Quentin's enhancement aim is granted (protagonist; his new strength saves Stephanie in a scene of its own, act 4), so tension; no one names the change wrong, the threshold rests on the catastrophe that follows, hence mode implicit",
+    "MV-welfare vs NV: the killings are instinctive (facts), but the spider nature was made by Quentin's own injection (act 3), so K3 fails (a force someone the story knows made); violator Quentin for recklessness, the killings as evidence",
+    "MV-welfare outcome: redeemed (he begs Grillo to kill him, act 10, motive conscience) chosen over defeated (shot by Grillo, killed by his own making)",
+    "BiochemCo (act 1, makers of the serum) not listed as violator: the work does not dwell on the lab's making as a wrong beyond Callaway's evasions; adding BC with outcome not_stated is the alternative",
+    "the kidnapping of Stephanie (act 9) is a freedom harm by the transformed Quentin; folded into the MV-welfare victims (put under threat) rather than a separate MV-freedom, since its agency is not stated and it comes from the same reckless making",
+    "MV-knowledge claimed_good not_stated: Callaway cites classified military work; security or possession are possible"
+  ]
+}

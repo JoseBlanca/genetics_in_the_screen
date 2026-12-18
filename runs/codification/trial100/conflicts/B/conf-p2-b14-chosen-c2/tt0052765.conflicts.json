@@ -1,0 +1,87 @@
+{
+  "imdb_id": "tt0052765",
+  "entries": [
+    {
+      "code": "MV-received_order",
+      "conflict": "artificial insemination to replace love and improve the race",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["EA", "LR", "IS"],
+      "victims": ["EA", "NE"],
+      "acts": [2, 3, 4, 6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 7, 8, 10, 13, 14], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "hubris", "by_omission": "no", "outcome": "redeemed",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["IS works_under EA", "EA genetic_parent_of CH", "NE genetic_parent_of CH"], "abstract": ["ID1", "ID2"]}}
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "the cousins drive Nénette away to keep Alexis for the programme",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["LR"],
+      "victims": ["NE", "EA"],
+      "acts": [9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 9, 12, 14], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["EA partner_of NE"], "abstract": ["ID1"]}}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the cousins restrain Alexis after 'Down with science!'",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["LR"],
+      "victims": ["EA"],
+      "acts": [11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [10, 11, 13, 14], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "welfare", "vice": "coercion", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["ID1"]}}
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "'to improve the race we can only count on heredity control'",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "heredity control by biologists improves the race",
+         "bearers": ["EA", "IS"], "acts": [2, 3, 6]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 6], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "pole_cites": [{"relations": [], "abstract": ["ID1", "KN"]}, {"relations": [], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "MV-received_order vs MT-A1: Alexis is the sympathetic protagonist and argues his programme in scenes of his own (2, 6), but the work mocks it (sheet §1 mockery: mocked side not granted) and dwells on what it would take away (natural love, passion), so a violation with claimed_good welfare ('improve humanity'); the priest calls it blasphemy (5). Alternative: MT-A1 answer pole_1 with Alexis as a torn bearer of both poles",
+    "MV-received_order: the insemination of Nénette is never carried out; the violation rests on the programme argued and started (her recruitment and measurement, 3) and the Poignants' earlier child (1, agent not stated, not cited as the violators' act)",
+    "MV-received_order victims: received order has no participant; the lovers whose natural passion the programme would suppress (EA, NE) are listed as the nearest",
+    "MV-received_order outcome: redeemed for Alexis ('Down with science!', choosing Nénette and the natural child); the cousins' and institute staff's fates are not told, so not mixed; whether Alexis drops insemination is not stated (he keeps the presidency and gives a speech 'on science and nature')",
+    "MV-belonging and MV-freedom: the cousins' acts serve keeping Alexis at the head of the insemination programme for profit; coded under K7 as further kinds of harm of the programme's promoters. Alternative: off the genetic thread (genetics only the topic) and no entries",
+    "MV-belonging vice: no belonging vice fits (not betrayal or abandonment); ruthlessness (harm as a means to their own end) chosen",
+    "AC-H1: Alexis's heredity claim is stated and contested by nothing (the priest attacks evolution, not heredity) and never tested; taken at face value. The satire mocks him, but mockery is sympathy for accounts. Alternative: open, or no entry as the claim is ideology",
+    "Marie-Charlotte jilted at the altar (13): not on the genetic thread; no entry"
+  ]
+}

@@ -224,3 +224,84 @@ subjects name no work and no ruling ("trial100: rulings update", "trial100: phas
 | fact-p2-b25-c1 | opus | 2026-12-17 | done: All of Us Are Dead, 31 actions, validator 0 errors, 5 warnings kept (expression on the virus's own acts) |
 | fact-p2-b26-c1 | opus | 2026-12-17 | done: Triptych, 2 units, 28 actions, validator ok |
 | clarifications-B | opus | 2026-12-17 | done: 31 clarifications, 16 method questions |
+
+
+Phase 2 conflicts and tags (2026-12-18), after the sheet-B review (compare/clarification_decisions.md; commit 29be3020). Concurrent limit 64: tags b12-b20 wait for free slots.
+
+| agent | model | date | status |
+|---|---|---|---|
+| conf-p2-b01-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b01-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b02-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b02-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b03-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b03-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b04-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b04-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b05-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b05-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b06-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b06-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b07-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b07-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b08-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b08-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b09-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b09-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b10-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b10-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b11-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b11-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b12-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b12-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b13-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b13-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b14-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b14-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b15-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b15-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b16-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b16-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b17-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b17-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b18-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b18-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b19-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b19-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b20-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b20-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b21-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b21-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b22-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b22-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b23-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b23-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b24-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b24-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b25-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b25-chosen-c2 | opus | 2026-12-18 | launched |
+| conf-p2-b26-chosen-c1 | opus | 2026-12-18 | launched |
+| conf-p2-b26-chosen-c2 | opus | 2026-12-18 | launched |
+| tags-p2-b01-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b02-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b03-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b04-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b05-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b06-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b07-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b08-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b08-chosen-c2 | haiku | 2026-12-18 | launched |
+| tags-p2-b09-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b10-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b11-chosen-c1 | sonnet | 2026-12-18 | launched |
+| tags-p2-b12-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b12-chosen-c2 | haiku | 2026-12-18 | launched when a slot freed |
+| tags-p2-b13-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b14-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b15-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b16-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b17-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b18-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b19-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| tags-p2-b20-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
+| sheet fix | | 2026-12-18 | conflicts §6.1 'two goods in one act' aligned with K7 (ruling 8) mid-run; affects adjudicators launched after this line |
