@@ -1,0 +1,118 @@
+CENTRAL: A duke's son, born against the orders of a sisterhood's centuries-long breeding programme that seeks a prescient messiah, survives his family's betrayal and destruction and flees into the desert, haunted by visions of a holy war in his name.
+P PA Paul Atreides | ['human'] selected ['lay'] protagonist end: [{'action': 10, 'fate': 'gain'}] units ['not_applicable']
+P JE Lady Jessica | ['human'] natural ['lay'] supporting end: [] units ['not_applicable']
+P LE Duke Leto Atreides | ['human'] natural ['authority'] supporting end: [] units ['not_applicable']
+P MO Reverend Mother Gaius Helen Mohiam | ['human'] natural ['authority'] supporting end: [] units ['not_applicable']
+P BG the Bene Gesserit | ['human'] not_applicable ['authority'] supporting end: [] units ['not_applicable']
+P BL the bloodlines bred by the Bene Gesserit | ['human'] selected ['lay'] minor end: [] units ['not_applicable']
+P FR the Fremen | ['human'] natural ['lay'] supporting end: [] units ['not_applicable']
+P BP the Bene Gesserit breeding programme | None None None None end: None units ['not_applicable']
+P LG the prophecy of the Lisan al-Gaib planted among the Fremen | None None None None end: None units ['not_applicable']
+P IK bloodlines can be crossed to bring forth the Kwisatz Haderach, a prescient mind that will guide humanity | None None None None end: None units ['not_applicable']
+A 1 not_applicable ['BG'] create [('BL', 'product', 'not_applicable', [('genome', 'none')])] ['selection', 'natural_reproduction'] ['enhance', 'shape_heredity'] ['belief'] | Bene Gesserit Breeding Program: A centuries-long eugenics program designed to manipulate bloodlines to create the Kwisatz Haderach [wikipedia_en].
+A 2 not_applicable ['BG'] conceal [('FR', 'addressee', 'not_applicable', [('mind', 'none')]), ('LG', 'topic', 'not_applicable', [])] ['not_applicable'] ['control'] ['power'] | The Fremen chant "Lisan al Gaib" (prophet/messiah) upon seeing Paul and Jessica, a belief sown by the Bene Gesserit centuries earlier [wikipedia_en].
+A 3 not_applicable ['JE'] create [('PA', 'product', 'not_applicable', [('body', 'none')]), ('LE', 'source', 'not_stated', [])] ['selection', 'natural_reproduction'] ['reproduce', 'enhance'] ['ambition'] | Jessica was instructed to bear a daughter, but she disobeyed and bore a son, Paul, whom she trains in Bene Gesserit practices [wikipedia_en].
+A 4 not_applicable ['MO', 'BG'] discover [('PA', 'source', 'coerced', [('body', 'harm')]), ('BP', 'topic', 'not_applicable', [])] ['inference'] ['identify'] ['belief'] | Reverend Mother Gaius Helen Mohiam, an Imperial Truthsayer, subjects Paul to a dangerous gom jabbar test to assess his humanity and impulse control, which he pa
+A 5 not_applicable ['MO'] argue [('JE', 'addressee', 'not_applicable', []), ('BP', 'topic', 'not_applicable', [])] ['not_applicable'] ['shape_heredity'] ['belief'] | to Jessica she says "You were told to bear only daughters. But you, in your pride, thought you could produce the Kwisatz Haderach", "So much potential, wasted i
+A 6 not_applicable ['JE'] reveal [('PA', 'addressee', 'not_applicable', [('mind', 'harm')]), ('BP', 'topic', 'not_applicable', [])] ['none'] ['inform'] ['not_stated'] | Jessica (explaining to Paul, after the test): "For thousands of years, we've been carefully crossing bloodlines to bring forth-- ... A mind... powerful enough t
+A 7 not_applicable ['JE'] reveal [('PA', 'addressee', 'not_applicable', []), ('LG', 'topic', 'not_applicable', [])] ['not_applicable'] ['inform'] ['not_stated'] | Paul asks what the crowd is shouting and is told "Lisan al-Gaib. 'Voice from the Outer World.' It's their name for 'messiah.' It means the Bene Gesserit have be
+A 8 not_applicable ['MO', 'BG'] care [('PA', 'affected', 'not_applicable', []), ('JE', 'affected', 'not_applicable', [])] ['not_applicable'] ['protect', 'preserve'] ['belief'] | Mohiam travels to the Harkonnen planet Giedi Prime and insists that Baron Vladimir Harkonnen spare Paul and Jessica during his coup; the Baron duplicitously agr
+A 9 not_applicable ['PA'] argue [('JE', 'addressee', 'not_applicable', []), ('BP', 'topic', 'not_applicable', [])] ['not_applicable'] ['not_stated'] ['not_stated'] | after her son's trance Paul shouts at her "You Bene Gesserit made me a freak!" [dialogue].
+A 10 not_applicable ['PA'] accept [('FR', 'affected', 'not_applicable', [('bonds', 'benefit')]), ('PA', 'affected', 'not_applicable', [('bonds', 'benefit')])] ['not_applicable'] ['bond', 'protect'] ['obligation'] | Contrary to Jessica's wishes, Paul joins the Fremen, determined to fulfill his father's goal of bringing peace to Arrakis [wikipedia_en].
+FD {"where": "scope", "chosen": "only the breeding programme, its product and the acts that serve or protect him; the Harkonnen coup, Leto's death, Kynes and the duel with Jamis left out", "alternative": "code the coup as actions against the product", "why": "the coup is a house feud, not done because of what Paul is (S1); the dossier gives no genetic
+FD {"where": "action 3, act", "chosen": "create {selection, natural_reproduction}, Jessica as agent defying the order", "alternative": "transmit by Jessica and Leto", "why": "Paul was conceived for a genetic purpose (a eugenic breeding), and Jessica chose his sex; transmit is for ordinary descent"}
+FD {"where": "action 4, act", "chosen": "discover (a test of what Paul is), consent coerced", "alternative": "use, experimental", "why": "the gom jabbar tests his nature, not an intervention; he is threatened with death if he fails"}
+FD {"where": "action 2, act", "chosen": "conceal (a false belief planted)", "alternative": "argue by the Bene Gesserit", "why": "planting a superstition falsifies what the Fremen believe; whether the prophecy is false is not settled by the film"}
+FD {"where": "action 3 and 1, expression", "chosen": "partly (Paul has prescient visions) and not_shown for the programme", "alternative": "as_predicted", "why": "whether Paul is the Kwisatz Haderach is left open in this first part"}
+FD {"where": "context, regime", "chosen": "clandestine", "alternative": "exceptional", "why": "the programme is run by one order and hidden ('from the shadows'), but not said to be against any law"}
+FD {"where": "context, access", "chosen": "imposed", "alternative": "not_applicable", "why": "Bene Gesserit women are told whom to bear; Jessica disobeyed, so imposition is partial"}
+FD {"where": "PA, story_end", "chosen": "gain (joins the Fremen)", "alternative": "[] (story continues in part two)", "why": "the film ends on his joining the Fremen, a new bond"}
+E MT-C1 | Paul as the instrument of the breeding programme | central | viol [] victims [] acts [] answer open borne not_applicable mode opposition
+   pole dignity made_being Paul's life put to the gom jabbar; made 'a freak' for the programme's ends ['PA'] [9]
+   pole welfare the_many a prescient mind to guide humanity 'into a better future' ['BG', 'MO', 'JE'] [1, 4, 5, 6]
+   other {"framing_disputed": "no", "remainder": "not_applicable", "user_relation": "maker_owner"}
+E MT-D1 | Jessica bears a son against the order's breeding instruction | secondary | viol [] victims [] acts [] answer open borne not_applicable mode opposition
+   pole welfare group the order's centuries-long plan ['MO'] [5]
+   pole esteem own Jessica's hope to produce the Kwisatz Haderach herself ['JE'] [3]
+   other {"framing_disputed": "no", "remainder": "not_applicable"}
+E AC-H1 | Paul's power inherited from crossed bloodlines | central | viol [] victims [] acts [] answer not_applicable borne nature mode not_applicable
+   pole nature not_applicable Paul's prescience bred into the bloodline ['JE', 'MO'] [5, 6]
+   pole not_applicable not_applicable not_applicable [] []
+   other {"framing_disputed": "no"}
+C-doubts "MT-C1 rather than MV-dignity: the programme's aim is granted in Jessica's explanation ('help us into a better future', action 6); Paul's 'You Bene Gesserit made me a freak!' (action 9) is his only line against it"
+C-doubts "MT-C1 and MT-D1 answer open: this first part ranks neither side"
+C-doubts "MT-D1 is thin: backstory and one reproach scene (action 5); pole 2 esteem from 'in your pride' and Jessica's hope to produce the Kwisatz Haderach; freedom is the alternative"
+C-doubts "AC-H1 borne_out nature: 'You inherit too much power' and real prescient visions; training and spice also shape Paul, and whether he is the One is left open, so open is the alternative"
+C-doubts "the Harkonnen coup, Leto's and Kynes's deaths are off the genetic thread"
+C-adjudication {"code": "MT-C1", "conflict": "Paul as the instrument of the breeding programme", "issue": "evidence", "analyst_1": "evidence includes action 8; pole 1 cites BP", "analyst_2": "evidence without action 8; pole 1 cites no abstract", "decision": "analyst 1", "reason": "Mohiam's insistence that the Baron spare Paul (action 8) is the order protecting its product, part of the use the entry codes."}
+C-adjudication {"code": "MT-D1", "conflict": "Jessica bears a son against the order's breeding plan", "issue": "poles", "analyst_1": "pole 2 freedom (her choice of child)", "analyst_2": "pole 2 esteem (her hope to produce the Kwisatz Haderach)", "decision": "esteem", "reason": "The dossier says she disobeyed 'because she hoped her son, Paul, would become the Kwisatz Haderach', Mohiam reproaches her 'in your pride', and the fact coding gives her motive as ambition (action 3), so the good she acts for is her standing, not a freedom the work stresses."}
+C-adjudication {"code": "AC-H1", "conflict": "Paul's powers come from his bred bloodline", "issue": "centrality", "analyst_1": "secondary", "analyst_2": "central", "decision": "central", "reason": "The claim launches the genetic thread (the gom jabbar and Jessica's bloodline explanation, actions 4-6) and comes back in Paul's visions ('Kwisatz Haderach awakes') through to the ending, which meets \u00a77's test for central."}
+C-adjudication {"code": "AC-H1", "conflict": "Paul's powers come from his bred bloodline", "issue": "participants", "analyst_1": "pole 1 bearers BG, MO, JE, acts 1, 5, 6", "analyst_2": "pole 1 bearers JE, MO, acts 5, 6", "decision": "analyst 2", "reason": "Bearers argue or act in a scene the dossier describes; the breeding programme (action 1) is backstory with no scene, while Mohiam and Jessica state the claim on screen (actions 5, 6)."}
+C-adjudication {"code": "MV-knowledge", "conflict": "the Bene Gesserit plant the Lisan al-Gaib superstition", "issue": "presence", "analyst_1": "MV-knowledge, secondary, outcome prevails", "analyst_2": "no entry", "decision": "no entry", "reason": "The planting is backstory and the fact coding records no harm to the Fremen (action 2, mind none); the film names it ('Superstition.') but does not weigh a harm as a wrong, so it fails the MV threshold."}
+J action 1 not_applicable contested carried carried:not_applicable clash:no | none
+J action 3 not_applicable contested carried carried:not_applicable clash:no | none
+J action 4 not_applicable contested carried carried:not_applicable clash:no | none
+J action 5 not_applicable contested carried carried:not_applicable clash:no | none
+J action 6 not_applicable contested carried carried:not_applicable clash:no | none
+J action 9 not_applicable contested carried carried:not_applicable clash:no | none
+J participant PA not_applicable contested carried carried:not_applicable clash:no | none
+J participant BG not_applicable contested carried carried:not_applicable clash:no | none
+J participant MO not_applicable contested carried carried:not_applicable clash:no | none
+J participant JE not_applicable contested carried carried:not_applicable clash:no | none
+J participant BP not_applicable contested carried carried:not_applicable clash:no | none
+J participant IK not_applicable contested carried carried:not_applicable clash:no | none
+J relation PA member_of BL not_applicable contested carried carried:not_applicable clash:no | none
+J relation MO member_of BG not_applicable contested carried carried:not_applicable clash:no | none
+J relation JE member_of BG not_applicable contested carried carried:not_applicable clash:no | none
+J relation JE works_under MO not_applicable contested carried carried:not_applicable clash:no | none
+J relation JE genetic_parent_of PA not_applicable contested carried carried:not_applicable clash:no | none
+J action 10 not_applicable endorsed judged carried:not_applicable clash:no | Paul joining the Fremen to bring peace to Arrakis, as his father wished, is the hero's choice the film ends on
+DIR 1 not_applicable 1 the centuries-long breeding programme: eugenic selection (D7)
+DIR 3 not_applicable 1 Jessica choosing to bear a son to produce the Kwisatz Haderach herself: selective breeding (D7)
+DIR 4 not_applicable 1 the gom jabbar tests the programme's product (D7: testing)
+DIR 5 not_applicable 1 Mohiam argues for the order's breeding plan (D3)
+DIR 6 not_applicable 1 Jessica explains the programme approvingly, as help 'into a better future' (stance for)
+DIR 9 not_applicable -1 Paul's 'You Bene Gesserit made me a freak!' argues against the breeding (D3)
+DIR 10 not_applicable 0 joining the Fremen for peace and his father's goal: another end (D5)
+DIR BP not_applicable 1 the breeding programme as a practice
+DIR IK not_applicable 1 an idea proposing breeding to bring forth a superior mind (practice resting on a hereditarian claim: 1)
+DIR BG not_applicable 1 the order that runs the breeding programme
+DIR MO not_applicable 1 tests the product and argues for the breeding plan
+DIR JE not_applicable 1 bred a son to produce the Kwisatz Haderach and explains the programme approvingly
+FATE PA not_applicable 10 yes unmarked
+CHANGES []
+SCI BG not_applicable authority no none 
+    The Bene Gesserit are a sisterhood with advanced physical and mental abilities who run a centuries-long programme of 'carefully crossing bloodlines' to bring forth the Kwisatz Haderach, a mind 'powerful enough to bridge space and time' that will help humanity 'into a better future' [wikipedia_en] [dialogue]. They steer 'the politics of the Imperium from the shadows' and have planted the Lisan al-Gaib superstition among the Fremen to prepare the way [dialogue]. Their methods are cold: women are told to bear only daughters, and candidates are tested on pain of death ('we sift people') [dialogue]. Paul calls them the ones who 'made me a freak' [dialogue]. The order is untouched at the end of this first part, its plan still unresolved [wikipedia_en].
+SCI MO not_applicable authority no none 
+    Reverend Mother Mohiam, the Imperial Truthsayer, puts Paul to the 'highly dangerous gom jabbar test' of his humanity [wikipedia_en], telling him 'Like sifting sand through a screen, we sift people' and 'If you had been unable to control your impulses, like an animal, we could not let you live' [dialogue]. She reproaches Jessica for bearing a son 'in your pride', calling him 'So much potential, wasted in a male' [dialogue]. She later insists that the Baron spare Paul and Jessica, which he duplicitously agrees to [wikipedia_en]. The sources show nothing of her private life; she survives the film [wikipedia_en].
+SCI JE not_applicable lay not_shown none 
+    Lady Jessica is a Bene Gesserit acolyte and the Duke's concubine who was told to bear a daughter but bore a son, Paul, hoping he would be the Kwisatz Haderach [wikipedia_en] [wikipedia_es]. She trains him in the order's skills, such as the Voice, and explains the breeding plan to him as a way 'into a better future' [dialogue]. Mohiam blames her pride; Paul turns on her with 'You Bene Gesserit made me a freak!' [dialogue]. The studio calls her a 'warrior priestess' [wikipedia_en]; she uses the Voice to escape the Harkonnens and survives to join the Fremen with Paul [wikipedia_en].
+IO {'value': 'mixed', 'reason': "the programme yields a gifted heir with real prescience, but at the cost of a lethal test, of Paul's sense of being made 'a freak' and of visions of a holy war in his name; the work leaves the balance open"}
+PORT [{'unit': 'not_applicable', 'value': 'mixed', 'reason': "Dune presents the Bene Gesserit breeding programme as a shadowy, centuries-long manipulation run by a religious order (a test that could kill a boy, superstitions planted, a son called 'wasted in a male', Paul's 'You made me a freak'), yet it grants the programme's aim, a mind to guide humanity 'into a better future', and makes its product the gifted hero. Both tensions over it are left open in this first part and Paul's future, as messiah or as cause of a holy war, is unresolved, so the portrayal is mixed, leaning to unease."}]
+DOUBT PA kept contested (MT-C1 pole 1 bearer, open answer) though the film clearly makes him its hero; an override to endorsed is the alternative
+DOUBT action 4 (gom jabbar) kept contested as carried; the coercion and threat of death could support condemned, but the film frames it as a rite Paul passes
+DOUBT action 6 direction 1 (a reveal presenting the programme as help 'into a better future'); 0 would fit if a reveal never pushes
+DOUBT the Bene Gesserit breeding is read as eugenics without technology; the film does not say whether their other powers are genetic
+DOUBT JE weighs_people_first not_shown: her breeding choice is ambition (action 3); no choice between people and the plan is shown
+DOUBT Yueh (a Suk doctor) and Kynes (an ecologist) are not in the fact coding (off the genetic thread), so they get no scientist record although the enrichment describes them
+DOUBT PA fate at action 10 (joining the Fremen) is the end of a first part, not of his story
+ADJ 7 presence | not recorded | unmarked, judged; direction 0 | not recorded (judgement and direction dropped) | the explanation of the planted prophecy to Paul (7) is outside the minimum set (no harm, ends no story) and is in no entry; the planting itself (2) and the prophecy (LG) are already judged, so the she
+ADJ PA source | overridden: contested -> endorsed | carried: contested (MT-C1 pole 1, answer open) | carried contested | Paul embodies the open tension over his use as the programme's instrument (MT-C1) and his visions of a holy war in his name keep its cost in view; like Hammond in the near misses (sheet §5), the carri
+ADJ LG direction | 1 | 0 | 0 | the Lisan al-Gaib prophecy as an idea proposes a messiah who will lead the Fremen to paradise, not any genetic intervention (D3); the act of planting it for the programme (2) already carries direction
+ADJ PA fate_just | unmarked | yes | unmarked | joining the Fremen (10) closes only this first part and is shadowed by Paul's visions of a holy war fought in his name (dossier synopsis); the work does not clearly frame it as deserved (sheet §1 rule
+REV 2 dropped unmarked, judged, minimum_set no -> not listed | the Bene Gesserit planting the messiah belief is in no entry and outside the minimum set (no harm outcome, no protagonist or antagonist agent), and the work weighs nothing of it in this part (judged u
+REV 2 dropped 1 -> not listed | its direction existed only because the element was judged; the element is dropped
+REV 8 dropped unmarked, judged, minimum_set no -> not listed | Mohiam's plea to spare Paul and Jessica is in no entry and outside the minimum set, and the work does not weigh it (judged unmarked), so rule 2 leaves it out
+REV 8 dropped 1 -> not listed | its direction existed only because the element was judged; the element is dropped
+REV LG dropped unmarked, judged, minimum_set no -> not listed | the Lisan al-Gaib prophecy is in no entry and outside the minimum set, and the work leaves it open (judged unmarked), so rule 2 leaves it out
+REV LG dropped 0 -> not listed | its direction existed only because the element was judged; the element is dropped
+DERIVED {"imdb_id": "tt1160419", "count_check": "mixed", "science_valence": "mixed", "overall_portrayal": "mixed", "what_makes_us": "nature", "identity_stance": "unmarked", "scientist_ethics": [{"participant": "BG", "value": "unmarked", "changes": []}, {"participant": "MO", "value": "unmarked", "changes": []}, {"participant": "JE", "value": "unmarked", "changes": []}], "practitioners": [{"participant": "BG", "central": "yes", "role": "creator_and_deployer", "research_purpose": ["benevolent", "ideological"], "purpose_valence": "mixed", "framing": "ambivalent", "affiliation": "religious", "rationale": ["MT-C1: Paul as the instrument of the breeding programme", 1, 4, "BG"]}, {"participant": "JE", "central": "yes", "role": "creator", "research_purpose": ["curiosity", "personal"], "purpose_valence": "neutral", "framing": "ambivalent", "affiliation": "religious", "rationale": ["AC-H1: Paul's power inherited from crossed bloodlines", "MT-C1: Paul as the instrument of the breeding programme", 3, 6, "JE"]}, {"participant": "MO", "central": "yes", "role": "deployer", "research_purpose": ["benevolent", "ideological"], "purpose_valence": "mixed", "framing": "ambivalent", "affiliation": "religious", "rationale": ["MT-C1: Paul as the instrument of the breeding programme", 4, "MO"]}], "nature_nurture": "flagged", "confidence": "high", "by_unit": [], "for_curator": {"overrides": [], "clashes": [], "reading_differs": "no", "flags": ["nature_nurture: scope groups not supplied (--scope); the title's groups decide D18"]}}
+TAGS yes: ['eugenics', 'eugenic_enhancement', 'heredity', 'wild_animals', 'military', 'outer_space']
+   eugenics : The Bene Gesserit have for thousands of years been 'carefully crossing bloodlines' by instructing who bears what, to produce the Kwisatz Haderach.
+   eugenic_enhancement : The breeding programme aims at a superbeing, the Kwisatz Haderach, 'a mind powerful enough to bridge space and time'.
+   heredity : Bloodlines are crossed to produce Paul; Mohiam: 'You inherit too much power'; Jessica bears a son against orders.
+   wild_animals : Giant sandworms of Arrakis drive scenes (spice-harvester rescue, Kynes devoured).
+   military : Sardaukar troops and House Harkonnen's strike destroy House Atreides; the Emperor plots a trap.
+   outer_space : Set on the planets Caladan, Arrakis and Giedi Prime, with interstellar travel.
+TDOUBT human_enhancement: Paul is a product of selective breeding (eugenic_enhancement), not augmented in his lifetime; the Voice is training; no.
+SETTLED {"tag": "human_enhancement", "value": "no", "rule": "yes", "hand": "no", "reason": "Paul is bred over generations by the Bene Gesserit's crossing of bloodlines, not engineered or augmented in his own lifetime, so the breeding goes to eugenic_enhancement."}
