@@ -310,3 +310,19 @@ Phase 2 conflicts and tags (2026-12-18), after the sheet-B review (compare/clari
 
 - After the curator's decisions 11–19 (compare/clarification_decisions.md), the 26 settled codings are revised to the new rules: `uv run code/run_passes.py revise --trial runs/codification/trial100 --stage conflicts --phase 2` renders `conf-p2-bNN-chosen-rev` (Opus, prompts/conflicts_reviser.md); output in `conflicts/B/conf-p2-bNN-chosen-rev/`. All 26 launched. After `approve-revision`, the judgements read the revised codings.
 - Team test (team_test.py): two independent teams (T1, T2), each two analysts (a1 Opus, a2 Sonnet) and an adjudicator (Opus), on batches b08 and b14 (10 works), with the revised sheet. The 8 analysts launched; the 4 adjudicators (`team_test/rendered/team-Tx-bNN-adj.md`) go once their two analysts finish. Then `uv run runs/codification/trial100/team_test.py compare`.
+
+## Phase 2: judgements (2026-12-18)
+
+Curator approved the revised conflicts (revision plus re-check of rule-1 merges under decision 21:
+62 merges re-checked, 42 restored, 20 kept; entries 524 settled → 465 revised → 507 final) and
+the conflicts stage. Following the team test, phase-2 judgements use two Opus analysts per batch
+and an Opus adjudicator (`prompts/judgements_adjudicator.md`); phase-1 judgements keep their
+recorded models (Opus, Sonnet). Plan regenerated: only the phase-2 judgements agents changed.
+Launched the 52 analysts (`judg-p2-bNN-chosen-c1`, `-c2`, all Opus); the 26 adjudicators
+(`judg-p2-bNN-chosen-adj`) render once both analysts of a batch are done.
+All 52 analysts and 26 adjudicators finished (adjudicators launched only after both analysts of
+a batch reported). 240 files valid. Analysts' agreement (compare/judgements_p2/, script
+compare_judgements_p2.py): elements α 0.94, directions 0.92, portrayal 0.89 (121 of 131 portrayal
+values, whole works and units, the same), intervention outcome 0.86. 848 adjudication records.
+Settled whole-work portrayal: 50 negative, 16 mixed, 8 positive, 6 neutral. Heroes: both analysts
+read about 15 of 77 episode dossiers.

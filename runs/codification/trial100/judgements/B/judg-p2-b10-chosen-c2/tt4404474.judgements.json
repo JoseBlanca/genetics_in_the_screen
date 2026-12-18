@@ -1,0 +1,292 @@
+{
+ "imdb_id": "tt4404474",
+ "analyst": "judg-p2-b10-chosen-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Leo makes a zombie virus and infects his schoolmates to win friends"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Leo makes a zombie virus and infects his schoolmates to win friends"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the framing of Kraemer is a one-line comic payoff (\"I framed you, yeah\"); the work neither condemns it nor pities him",
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the cure turns the zombies back and makes Leo the celebrated hero; the work rewards it, and its last words claim everyone is \"smarter and more motivated than before\"",
+   "evidence": {
+    "actions": [
+     4,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "\"Without you, we'd all be zombies by now. You're the hottest stud\""
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the police act on Leo's anonymous tip; the arrest is a gag the work does not weigh",
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LE",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Leo makes a zombie virus and infects his schoolmates to win friends"
+    }
+   ],
+   "carried_value": "condemned",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the comedy makes the violator its protagonist and rewards him (6: hero, friends) while marking the poisoning as unsayable (9), so it presents both sides without settling them",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": [
+     "\"So if you have the same problem I had, deal with it like I did. Poison your peers with some... No wait, I can't say that.\""
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "KR",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the head of the elite school that branded Leo \"a loser\" is the comic butt whose arrest closes the story; the sources do not say he bullied Leo himself",
+   "evidence": {
+    "actions": [
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": [
+     "\"Leo's a loser! A shame to our lovely school!\""
+    ]
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "making a virus that changes people: an act of the practice (D7)"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "infecting people with the made virus to transform them (D7)"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "framing a man for revenge and cover; the virus is only touched on the way (D5, another end)"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "the cure completes Leo's plan: infect, then cure to become the hero (D5, completes); read as undoing the virus it would be -1"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "a police step aimed at a supposed crime (D5, another end)"
+  },
+  {
+   "element": "participant",
+   "ref": "LE",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "the maker and deployer of the virus (acts 1, 2)"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "LE",
+   "unit": "not_applicable",
+   "ending_action": 6,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Leo makes a zombie virus and infects his schoolmates to win friends"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "KR",
+   "unit": "not_applicable",
+   "ending_action": 7,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "LE",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": "lay",
+   "description": "Leo is a bullied pupil from an elite school, branded \"a loser\" there, who moves to an ordinary school and falls for Perle [wikipedia_de] [dialogue]. He secretly makes a zombie virus, tests it (\"a few tests proved that the virus worked perfectly, without damaging the human brain any more than a full intoxication would\"), and infects his schoolmates by putting the drops in his \"Blue Mett\" at the spring ball, \"to finally make friends\" [dialogue] [wikipedia_de]. He then claims to discover that teaching the zombies makes \"their brain cells reproduce again\", cures them and becomes a celebrated hero [dialogue] [wikipedia_en]. He frames Professor Kraemer for the virus (\"I framed you, yeah\") and ends telling the audience \"Poison your peers with some... No wait, I can't say that\" [dialogue]. No source calls him a scientist; his father is said to be a chemist [dialogue].",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "mixed",
+  "reason": "the virus turns a school into zombies under quarantine and is used to frame a man, but it is curable and Leo claims everyone ends smarter, and he wins the friends he wanted"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "neutral",
+   "reason": "The made virus is a gag in a teen spoof: never described in genetic terms, it serves a bullied boy's scheme to become a hero, and the comedy both rewards him and winks that the poisoning is wrong. The condemned infection and the endorsed cure are the work's view of Leo's prank, not of any science, so I depart from what the element judgements alone would suggest and read no view of genetics."
+  }
+ ],
+ "doubts": [
+  "Leo overridden from condemned to contested: the comedy rewards the violator (MV outcome prevails); keeping condemned is the alternative if the closing 'I can't say that' is read as the work's verdict.",
+  "J4 may apply to Leo (the work endorses his cure, act 6), but there is no turn: the cure comes before the reveal and is part of the same scheme, so no change is recorded.",
+  "Act 6 direction 1 (the cure completes Leo's infect-then-cure plan); -1 (reversing the virus's change) is the alternative reading of the same act.",
+  "Kraemer judged condemned on the comic framing of the elite school's head; the subtitles do not name who calls Leo 'a loser', so this rests on Kraemer being that head.",
+  "Portrayal neutral departs from the element count (two condemned genetic acts against one endorsed): the virus is a comic device with no genetic content, so I read no view of the science.",
+  "The fate of Leo: fate_just unmarked because the comedy celebrates him yet marks the poisoning as wrong; MV outcome prevails points to just no."
+ ],
+ "proposals": []
+}
