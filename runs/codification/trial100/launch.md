@@ -350,3 +350,9 @@ Mouse, listed in `compare/pending_problems.md` T5). Comparison with the first ph
 analysts in 1 of 27 rows (Kevin: neutral → no genetic thread); where the first analysts split, the
 redo settles on one of their two values. Phase-2 judgements revision approved; Heroes is taken from
 `heroes_split/r26` (state `replaced_works`).
+
+### Sheets frozen (2026-12-18)
+
+Curator's agreement: after the revision pass the sheets (`docs/agent_docs/sheets/`) are frozen. New
+problems go to `compare/pending_problems.md` and are brought to the curator as one batch, then
+applied together. Frozen text: git tag `sheets-frozen-trial100`.
