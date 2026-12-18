@@ -35,8 +35,15 @@ An agent reads each work's entry scope, dossier and dialogue and answers:
   family (a swapped baby, biological against social parents) is not nature versus nurture unless it
   asks what makes the person (decision 32). Schoolbook facts (chromosomes decide sex) are not
   genetics.
-- **Which groups**, the genetics prominence (plot theme or mention), and the nature-versus-nurture
-  stance (nature, nurture, both).
+- **Which groups**, and the nature-versus-nurture stance (nature, nurture, both).
+- **How relevant the genetics is to the plot** (genetic science or eugenics), on three levels
+  (curator, 2026-12-18; `evaluate_titles.md`, "Relevance"; for a series also per storyline):
+  - *central*: the story is about it; without it there is no story;
+  - *relevant*: a storyline, a recurring element or a turning point; without it part of the plot
+    changes;
+  - *mention*: a line, a scene or a background detail; without it the plot stands.
+  The present `prominence` field maps onto it (plot theme = central or relevant). Two agents set it
+  blind; their differences go to the curator with the scenes.
 - **Doubts**, with the scenes that raise them.
 
 The agent proposes; the curator rules on every proposed change and every doubt, in the usual
@@ -49,8 +56,7 @@ What follows from scope:
 |---|---|
 | no group | nothing; the entry stays, unpublished |
 | nature versus nurture only (with or without forensics) | no portrayal of genetics (decision 32); the stance is the entry's scope; tags only |
-| genetics as a mention only | **to decide**: the trial coded mentions in full; a lighter coding may do |
-| genetics plot theme, or eugenics | the full pipeline, steps 1–7 |
+| genetics (any relevance), or eugenics | the full pipeline, steps 1–7 (curator, 2026-12-18: mentions too) |
 
 ## Steps 1–5: coding
 
@@ -140,5 +146,5 @@ stays in `runs/<run>/` until it is settled, and only settled files are copied to
 3. The writer of `works/codings/` and the script that builds tables from it.
 4. A cost estimate from the trial's usage, per work and per step.
 5. Curator decisions pending: the rule on tests (a genetic test is judged by what the work does with
-   it, not as positive because it settles a question) to add to the sheets; how much to code for
-   genetics mentions.
+   it, not as positive because it settles a question) to add to the sheets. The relevance field in the
+   entry schema (approved; to add with the scope check).

@@ -926,3 +926,23 @@ problem (show the case); otherwise work within them.
 3. Judgements follow the conflicts' genetic-thread rule: an act that only responds to a genetic
    act's consequences and makes no being, or a dispute where genetics is only the topic, points
    `0` (direction key D5b).
+
+## Codification pipeline (curator, 2026-12-18; `docs/codification_pipeline.md`)
+
+1. Close of the 100-work trial (decision 32 in its `compare/clarification_decisions.md`): nature
+   versus nurture is not rated positive or negative; a work in scope only as nature versus nurture
+   gets no portrayal of genetics, only its stance.
+2. A story only about who counts as family (a swapped baby) is not nature versus nurture unless it
+   asks what makes the person: *Hamara Khandaan* is out of scope. *We Need to Talk About Kevin* is
+   out (no genetic content and no nature-versus-nurture discussion in its dialogue).
+3. *Riverdale* is also `genetics` (plot theme): it shows predictive genetic testing as a practice.
+   Inherited character is also genetics when the story shows genetic science at work on it.
+4. The scope check is the pipeline's first step.
+5. Works that only mention genetics are coded in full.
+6. A relevance measure for genetics and eugenics content, three levels (central, relevant,
+   mention) by "what happens to the plot without it?", per work and per storyline; set in the scope
+   check by two agents blind, differences settled by the curator.
+7. Settled codings are stored as JSON files, one per step, in a folder of their own; tables and
+   databases are built from them.
+8. Validity: a fresh run of 10–20 works through the frozen pipeline read by the curator; the
+   disagreements with the older single-agent evaluation; scholarship for famous works.

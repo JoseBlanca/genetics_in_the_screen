@@ -37,12 +37,19 @@ Rulings that decide the group:
 - **A hereditary disease** is `genetics` (plot theme) when it is central and the story presents it as inherited; if the story never presents it as inherited, it does not count.
 - **Clone stories** are also `nature_nurture` only when the story makes upbringing versus genes an explicit question.
 - **Reproductive technology** alone (sperm donation, IVF) belongs to no group; it can qualify through another group (e.g. `nature_nurture`).
-- **Inherited character** (evil, madness, a compulsion to kill) as a main topic is `nature_nurture`, not `genetics` (*The Bad Seed*, *La Bête humaine*). The hereditary-disease ruling covers diseases, not character.
-- **Biological versus social parenthood** as a main topic (donor fathers, adoption, children switched at birth) is `nature_nurture`.
+- **Inherited character** (evil, madness, a compulsion to kill) as a main topic is `nature_nurture`, not `genetics` (*The Bad Seed*, *La Bête humaine*). The hereditary-disease ruling covers diseases, not character. It is also `genetics` when the story shows genetic science at work on it, such as testing people for the gene (*Riverdale*, curator ruling 2026-12-18).
+- **Biological versus social parenthood** (donor fathers, adoption, children switched at birth) is `nature_nurture` only when the story asks what makes the person: whether character or traits come from the blood or from the upbringing. A story only about who counts as family is in no group (*Hamara Khandaan*, curator ruling 2026-12-18).
 - **Innate versus environment without heredity** (feral children, "born or made") is `nature_nurture` only when the story or its makers frame it explicitly as nature against nurture. A debate left implicit does not qualify (*East of Eden*).
 - **Mutations caused by radiation, a nuclear experiment or accident, or chemical pollution** are not genetics, even when inherited, unless the story frames them explicitly in genetic terms (genes, DNA, hybridisation, GMOs). Without that framing it is atomic or nuclear fiction, outside this site (*The Invisible Boy*, *Fallout*, *The Fantastic Four: First Steps* are out). With it, it counts: in *E-I-E-I-(Annoyed Grunt)* plutonium triggers a tomato–tobacco hybrid presented as a GMO.
 
 **Prominence** (genetics group only): `plot_theme` if removing the genetic element would change the story. This includes genetics that only appears in the backstory but creates the premise: when the story's central threat or character exists because of genetic work (Khan in *The Wrath of Khan*, the virus in *28 Days Later*, the dinosaurs of the *Jurassic Park* sequels), it is `plot_theme` even if the film does not dwell on it. `mention` only when the genetic element is incidental to what happens: a passing reference to DNA or genetics, a geneticist whose profession plays no part, mutants or clones the story barely frames in genetic terms. Outside the genetics group, prominence is `not_applicable`.
+
+**Relevance** (curator decision, 2026-12-18; genetics and eugenics content): how much the genetics matters to the plot, judged by one question, *what happens to the plot without it?*
+- `central`: the story is about it; without it there is no story (*Gattaca*, *Womb*).
+- `relevant`: a storyline, a recurring element or a turning point; without it part of the plot changes (the "serial killer gene" in *Riverdale*).
+- `mention`: a line, a scene or a background detail; without it the plot stands (the bioweapon device in *The Accidental Spy*).
+
+For a series it is also given per storyline. It is set in the codification pipeline's scope check by two agents working blind, and the curator settles their differences (`docs/codification_pipeline.md`, step 0). Until it is recorded in the entries, `prominence` stands for it: `plot_theme` is `central` or `relevant`.
 
 **Nature vs nurture** (that group only): what the story favours, `nature`, `nurture` or `both` (*Mighty Aphrodite*: `nurture`). Otherwise `not_applicable`.
 
