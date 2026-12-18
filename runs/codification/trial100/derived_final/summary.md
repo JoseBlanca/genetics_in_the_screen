@@ -23,18 +23,18 @@
 | 1 | The Twilight Zone "8" | negative | negative |  | 0 | 1 |
 | 1 | The Visitor | negative | negative |  | 0 | 6 |
 | 1 | Virus | negative | negative |  | 0 | 2 |
-| 1 | We Need to Talk About Kevin | not_applicable | not_applicable |  | 1 | 2 |
+| 1 | We Need to Talk About Kevin | out of scope | | | 1 | |
 | 2 | All of Us Are Dead | negative | negative |  | 0 | 4 |
-| 2 | And Then Came Love | neutral | neutral |  | 0 | 0 |
+| 2 | And Then Came Love | not rated (nature vs nurture: nurture) | | | 0 | |
 | 2 | Anna to the Infinite Power | negative | negative |  | 0 | 2 |
 | 2 | Arrow "My Name Is Oliver Queen" | negative | negative |  | 0 | 2 |
 | 2 | Babylon 5 "Darkness Ascending" | positive | positive |  | 0 | 2 |
-| 2 | Big Business | neutral | neutral |  | 0 | 4 |
+| 2 | Big Business | not rated (nature vs nurture: nature) | | | 0 | |
 | 2 | Black Lightning | negative | negative | Pod children: negative; Convict metas: negative; Inheritance: negative; Occupation: mixed; Harvesting: negative; Rebuilt Jennifer: neutral | 0 | 11 |
 | 2 | Brilliant | positive | positive |  | 0 | 2 |
 | 2 | Children of the Damned | mixed | mixed |  | 0 | 2 |
 | 2 | Chuck "Chuck Versus the Ex" | negative | negative |  | 0 | 0 |
-| 2 | Criminal Minds "Masterpiece" | neutral | neutral |  | 0 | 1 |
+| 2 | Criminal Minds "Masterpiece" | not rated (nature vs nurture: nurture) | | | 0 | |
 | 2 | Dark Angel | negative | negative | Manticore: negative; Red Series: mixed; Tinga: negative; Logan virus: negative; Breeding cult: negative; Freaks in public: negative; Shorties in Love: negative; Gill Girl: negative; Brainiac: neutral; The Berrisford Agenda: negative; Love in Vein: negative; Fuhgeddaboudit: neutral | 0 | 38 |
 | 2 | DNA | negative | negative |  | 0 | 2 |
 | 2 | Doraemon: Nobita and the Birth of Japan | positive | positive |  | 0 | 2 |
@@ -46,16 +46,16 @@
 | 2 | Godzilla vs. King Ghidorah | negative | negative |  | 0 | 1 |
 | 2 | Guardians | mixed | mixed |  | 0 | 2 |
 | 2 | Guilty Crown | mixed | mixed | Part 1: mixed; Part 2: mixed; Lost Christmas: negative | 0 | 10 |
-| 2 | Hamara Khandaan | positive | positive |  | 0 | 4 |
+| 2 | Hamara Khandaan | out of scope | | | 0 | |
 | 2 | Hammerhead: Shark Frenzy | negative | negative |  | 0 | 0 |
-| 2 | Heredity | neutral | neutral |  | 0 | 2 |
+| 2 | Heredity | not rated (nature vs nurture: nature) | | | 0 | |
 | 2 | Heroes | negative | negative | Chandra's list: mixed; Shanti virus: negative; The formula: negative; Coyote Sands: negative; Fugitives: negative; Redemption: neutral | 0 | 23 |
 | 2 | I Love Trouble | negative | negative |  | 0 | 3 |
 | 2 | Karate-Robo Zaborgar | mixed | mixed |  | 0 | 4 |
 | 2 | Krispr | negative | negative |  | 0 | 0 |
 | 2 | Man of Steel | negative | negative |  | 0 | 0 |
 | 2 | Maximum Ride | negative | negative |  | 0 | 5 |
-| 2 | Misbegotten | mixed | mixed |  | 0 | 1 |
+| 2 | Misbegotten | not rated (nature vs nurture: nature) | | | 0 | |
 | 2 | Monster from Green Hell | mixed | mixed |  | 0 | 0 |
 | 2 | Nemesis | mixed | mixed | GE10.6: mixed; Salmon: mixed | 0 | 5 |
 | 2 | No Ordinary Baby | mixed | mixed |  | 0 | 5 |
@@ -75,7 +75,7 @@
 | 2 | Seobok | negative | negative |  | 0 | 5 |
 | 2 | Sexmission | negative | negative |  | 0 | 3 |
 | 2 | Shangri-La: Near Extinction | negative | negative |  | 0 | 2 |
-| 2 | Spermicide | negative | negative |  | 0 | 2 |
+| 2 | Spermicide | not rated (nature vs nurture: nature) | | | 0 | |
 | 2 | Star Trek: Lower Decks "Twovix" | mixed | mixed |  | 0 | 1 |
 | 2 | Star Trek: Nemesis | negative | negative |  | 0 | 1 |
 | 2 | Star Trek: The Original Series "Space Seed" | negative | negative |  | 0 | 4 |
@@ -101,7 +101,7 @@
 | 2 | Wild, Wild Planet | negative | negative |  | 0 | 0 |
 | 2 | Womb | negative | negative |  | 0 | 4 |
 | 2 | Wonder Woman "Anschluss '77" | negative | negative |  | 0 | 1 |
-| 2 | Wounded | positive | positive |  | 0 | 2 |
+| 2 | Wounded | not rated (nature vs nurture: nurture) | | | 0 | |
 | 2 | Yasha | negative | negative |  | 0 | 3 |
 | 2 | Zardoz | mixed | mixed |  | 0 | 5 |
 

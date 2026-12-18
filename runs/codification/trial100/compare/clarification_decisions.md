@@ -270,3 +270,11 @@ Applied without a ruling (2026-12-18): centrality in units made of separate epis
     neither way. Amends decision 24 ("applying a product of genetics"). Facts §2 `technique`
     (`biologic`), sheet B judgements §9; the 27 works with a medical act coded genetic are rechecked
     in the next batch.
+32. **Nature versus nurture is not rated positive or negative** (review of the positive works:
+    *Hamara Khandaan*, *Wounded*). A work in scope only as nature versus nurture (with or without
+    forensics) gets no portrayal of genetics; its stance (nature, nurture, both) is the entry's
+    scope. A natural inheritance (a gene passed down, not made or tested as science) is nature versus
+    nurture. A story about who counts as family (a swapped baby, biological against social parents)
+    is not nature versus nurture unless it asks what makes the person. *Hamara Khandaan* is out of
+    scope (sex determination by chromosomes only). *Riverdale* is also filed under genetics (plot theme):
+    it shows predictive genetic testing as a practice. Applied in `derive_all.py` (`rating_status`).

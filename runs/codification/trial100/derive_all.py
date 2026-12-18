@@ -95,6 +95,19 @@ def batch3(works):
     return works
 
 
+def rating_status(w):
+    """Decision 32 (curator, 2026-12-18): a work filed only under nature versus nurture (with or
+    without forensics) gets no portrayal of genetics; its stance is in the entry's scope. Works with
+    no scope group are out of the database. Returns the label to show, or "" for a rated work."""
+    scope = json.loads((ROOT / f"works/entries/{w}.json").read_text())["scope"]
+    groups = set(scope["groups"])
+    if not groups:
+        return "out of scope"
+    if groups <= {"nature_nurture", "forensics"}:
+        return f"not rated (nature vs nurture: {scope['nature_nurture']})"
+    return ""
+
+
 def main():
     global OUT
     use_b2 = "--batch2" in sys.argv
@@ -130,6 +143,10 @@ def main():
         d = r.get("derived")
         if d is None:
             lines.append(f"| {works[w][0]} | {titles[w]} | NOT DERIVED | | | {len(r['errors'])} | |")
+            continue
+        rated = rating_status(w)
+        if rated:
+            lines.append(f"| {works[w][0]} | {titles[w]} | {rated} | | | {len(r['errors'])} | |")
             continue
         units = "; ".join(f"{u['unit']}: {u['overall_portrayal']}" for u in d.get("by_unit", []))
         lines.append(f"| {works[w][0]} | {titles[w]} | {d['overall_portrayal']} | {d['science_valence']} "
