@@ -87,7 +87,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics PH |  |  | not_applicable | not_applicable |
 | ethics ST |  |  | indifferent | indifferent |
 | elements judged |  |  | 19 | 17 |
-| format errors |  |  | 1 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0214137 Wounded
 
@@ -104,7 +104,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics HD |  |  | not_applicable | not_applicable |
 | ethics RO |  |  | scrupulous | scrupulous |
 | elements judged |  |  | 20 | 20 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0050723 Monster from Green Hell
 
@@ -122,7 +122,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics PG |  |  | unmarked | unmarked |
 | ethics QB |  |  | unmarked | unmarked |
 | elements judged |  |  | 23 | 20 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0052969 The Killer Shrews
 
@@ -158,7 +158,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics OF |  |  | unmarked |  |
 | ethics TL **≠** |  |  | scrupulous | not_applicable |
 | elements judged |  |  | 21 | 19 |
-| format errors |  |  | 0 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0059914 Wild, Wild Planet
 
@@ -174,7 +174,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics CB |  |  | not_applicable | not_applicable |
 | ethics NU |  |  | indifferent | indifferent |
 | elements judged |  |  | 13 | 12 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0708447 Star Trek: The Original Series "Space Seed"
 
@@ -191,7 +191,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SC |  |  | unmarked | unmarked |
 | ethics SP |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 23 | 23 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0063729 Twisted Nerve
 
@@ -208,7 +208,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics EN |  |  | unmarked | unmarked |
 | ethics PR |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 23 | 23 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0065761 The Cat o' Nine Tails
 
@@ -227,7 +227,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics MO |  |  | not_applicable | not_applicable |
 | ethics TI |  |  | unmarked | unmarked |
 | elements judged |  |  | 18 | 18 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0067525 The Omega Man
 
@@ -336,7 +336,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics JE |  |  | indifferent | indifferent |
 | ethics SA |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 22 | 20 |
-| format errors |  |  | 3 | 3 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0088083 Sexmission
 
@@ -358,7 +358,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics WS |  |  | indifferent | indifferent |
 | ethics YA **≠** |  |  | indifferent | not_applicable |
 | elements judged |  |  | 23 | 23 |
-| format errors |  |  | 1 | 3 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0092070 Terminus
 
@@ -390,7 +390,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | count_check |  |  | neutral | neutral |
 | ethics NL |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 12 | 11 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0359374 Hamara Khandaan
 
@@ -443,7 +443,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics TE |  |  |  | unmarked |
 | ethics WG |  |  | conflicted | conflicted |
 | elements judged |  |  | 22 | 20 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0110093 I Love Trouble
 
@@ -477,7 +477,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics BB |  |  | not_applicable | not_applicable |
 | ethics WL |  |  | indifferent | indifferent |
 | elements judged |  |  | 10 | 10 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0118912 DNA
 
@@ -514,7 +514,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SA |  |  | not_applicable | not_applicable |
 | ethics YO |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 19 | 19 |
-| format errors |  |  | 3 | 3 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0131484 Misbegotten
 
@@ -534,7 +534,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics PA **≠** |  |  | scrupulous | unmarked |
 | ethics PO |  |  | unmarked | unmarked |
 | elements judged |  |  | 33 | 26 |
-| format errors |  |  | 0 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0517642 Babylon 5 "Darkness Ascending"
 
@@ -588,7 +588,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics PT |  |  | unmarked | unmarked |
 | ethics QU |  |  | indifferent | indifferent |
 | elements judged |  |  | 18 | 12 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0289658 No Ordinary Baby
 
@@ -611,7 +611,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics VH |  |  | unmarked | unmarked |
 | ethics WA |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 33 | 35 |
-| format errors |  |  | 6 | 6 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0253754 Star Trek: Nemesis
 
@@ -629,7 +629,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics RO |  |  | indifferent | indifferent |
 | ethics SH |  |  | indifferent |  |
 | elements judged |  |  | 21 | 21 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0396514 Brilliant
 
@@ -666,7 +666,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics KR |  |  | not_applicable | not_applicable |
 | ethics ME |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 20 | 18 |
-| format errors |  |  | 3 | 3 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0466391 Painkiller Jane
 
@@ -700,7 +700,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics JU |  |  | unmarked | unmarked |
 | ethics KL |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 8 | 10 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt1174954 Resident Evil: Degeneration
 
@@ -953,7 +953,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SC |  |  | indifferent | indifferent |
 | ethics WC |  |  | indifferent | indifferent |
 | elements judged |  |  | 24 | 25 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt4578118 Rupture
 
@@ -990,7 +990,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics LA |  |  | scrupulous | scrupulous |
 | ethics PA |  |  | unmarked | unmarked |
 | elements judged |  |  | 17 | 18 |
-| format errors |  |  | 1 | 0 |
+| format errors |  |  | 0 | 0 |
 
 ### tt4941032 Oxalis
 
@@ -1059,7 +1059,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics OL |  |  | scrupulous | scrupulous |
 | ethics WM |  |  | scrupulous | scrupulous |
 | elements judged |  |  | 17 | 19 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt11125620 The Addams Family 2
 
@@ -1111,7 +1111,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SH |  |  | not_applicable | not_applicable |
 | ethics SI |  |  | indifferent | indifferent |
 | elements judged |  |  | 27 | 28 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt13110406 Krispr
 
@@ -1149,7 +1149,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics TI |  |  | indifferent | indifferent |
 | ethics TL |  |  | unmarked | unmarked |
 | elements judged |  |  | 23 | 23 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt8589698 Teenage Mutant Ninja Turtles: Mutant Mayhem
 
@@ -1171,7 +1171,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics TU |  |  | scrupulous | scrupulous |
 | ethics UT |  |  | indifferent | indifferent |
 | elements judged |  |  | 29 | 30 |
-| format errors |  |  | 2 | 1 |
+| format errors |  |  | 1 | 0 |
 
 ### tt31425731 Playdate
 
@@ -1189,7 +1189,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics MD |  |  | indifferent | indifferent |
 | ethics OR |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 25 | 27 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0003890 The Escape
 
@@ -1255,7 +1255,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics RK |  |  | not_applicable | not_applicable |
 | ethics RO |  |  |  | not_applicable |
 | elements judged |  |  | 17 | 17 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0111301 Street Fighter
 
@@ -1312,7 +1312,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Hunter's Moon] |  |  | negative | negative |
 | reading [Hunter's Moon] |  |  | negative | negative |
 | elements judged |  |  | 84 | 81 |
-| format errors |  |  | 4 | 4 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0204993 Dark Angel
 
@@ -1391,7 +1391,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Fuhgeddaboudit] |  |  | neutral | neutral |
 | reading [Fuhgeddaboudit] |  |  | neutral | neutral |
 | elements judged |  |  | 230 | 247 |
-| format errors |  |  | 7 | 4 |
+| format errors |  |  | 3 | 3 |
 
 ### tt1160699 Yasha
 
@@ -1416,7 +1416,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SE |  |  | conflicted | conflicted |
 | ethics SM |  |  | indifferent | indifferent |
 | elements judged |  |  | 47 | 60 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0374455 Stargate Atlantis
 
@@ -1489,7 +1489,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [The Lost Tribe] |  |  | negative | negative |
 | reading [The Lost Tribe] |  |  | negative | negative |
 | elements judged |  |  | 186 | 177 |
-| format errors |  |  | 11 | 12 |
+| format errors |  |  | 0 | 0 |
 
 ### tt0813715 Heroes
 
@@ -1547,7 +1547,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Redemption] **≠** |  |  | not_applicable | neutral |
 | reading [Redemption] **≠** |  |  | not_applicable | neutral |
 | elements judged |  |  | 132 | 127 |
-| format errors |  |  | 8 | 8 |
+| format errors |  |  | 1 | 0 |
 
 ### tt1307824 V
 
@@ -1581,7 +1581,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Breeding programme] |  |  | negative | negative |
 | reading [Breeding programme] |  |  | negative | negative |
 | elements judged |  |  | 62 | 65 |
-| format errors |  |  | 2 | 4 |
+| format errors |  |  | 1 | 1 |
 
 ### tt2122656 Guilty Crown
 
@@ -1624,7 +1624,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Lost Christmas] |  |  | negative | negative |
 | reading [Lost Christmas] |  |  | negative | negative |
 | elements judged |  |  | 77 | 75 |
-| format errors |  |  | 2 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ### tt5420376 Riverdale
 
@@ -1667,7 +1667,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Anthony] |  |  | neutral | neutral |
 | reading [Anthony] |  |  | neutral | neutral |
 | elements judged |  |  | 47 | 71 |
-| format errors |  |  | 2 | 3 |
+| format errors |  |  | 2 | 2 |
 
 ### tt6045840 Black Lightning
 
@@ -1728,7 +1728,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Rebuilt Jennifer] |  |  | neutral | neutral |
 | reading [Rebuilt Jennifer] |  |  | neutral | neutral |
 | elements judged |  |  | 131 | 135 |
-| format errors |  |  | 6 | 6 |
+| format errors |  |  | 0 | 0 |
 
 ### tt14444722 Nemesis
 
@@ -1757,7 +1757,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [Salmon] **≠** |  |  | mixed | negative |
 | reading [Salmon] **≠** |  |  | mixed | negative |
 | elements judged |  |  | 58 | 58 |
-| format errors |  |  | 4 | 4 |
+| format errors |  |  | 0 | 0 |
 
 ### tt14169960 All of Us Are Dead
 
@@ -1778,7 +1778,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics NY |  |  | indifferent | indifferent |
 | ethics SM |  |  | conflicted | conflicted |
 | elements judged |  |  | 51 | 53 |
-| format errors |  |  | 1 | 1 |
+| format errors |  |  | 0 | 0 |
 
 ### tt20565150 Triptych
 
@@ -1807,201 +1807,26 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | portrayal [clones] |  |  | negative | negative |
 | reading [clones] |  |  | negative | negative |
 | elements judged |  |  | 37 | 36 |
-| format errors |  |  | 3 | 2 |
+| format errors |  |  | 0 | 0 |
 
 ## Format errors
 
-- B1 tt0220107: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0214137: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0050723: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0059914: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0708447: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0708447: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0063729: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0065761: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0085169: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0085169: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0085169: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0088083: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0094739: scientists[0].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt0359374: judgements[15] (participant CM): a named entry carries nothing to participant CM by the table
-- B1 tt0101962: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0610945: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0119860: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0119860: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0119860: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0282178: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0289658: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0253754: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0459392: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0459392: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0459392: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0825346: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0825283: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt4600952: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt10367074: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt13316722: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt17079354: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt17079354: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt8589698: judgements[20] (participant GA): judged without a clash must have entries []
-- B1 tt8589698: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt31425731: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt0052765: judgements[6] (participant LR): a named entry carries nothing to participant LR by the table
 - B1 tt0052765: judgements[7] (participant IS): a named entry carries nothing to participant IS by the table
-- B1 tt0076590: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0076590: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0108783: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0108783: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0108783: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0108783: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt0204993: judgements[100] (relation MX partner_of LO [Logan virus]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
 - B1 tt0204993: judgements[213] (action 100 [The Berrisford Agenda]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
 - B1 tt0204993: judgements[217] (relation RB genetic_parent_of RC [The Berrisford Agenda]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
-- B1 tt0204993: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0204993: scientists[18].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0204993: scientists[27].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0204993: scientists[29].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt1160699: scientists[9].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt1160699: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[14].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[21].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[26].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[31].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[32].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[33].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[34].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[39].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0374455: scientists[42].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[18].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[19].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[20].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[23].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[24].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[27].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt0813715: scientists[28].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt0813715: analyst_reading[5].value: 'not_applicable' not in ['positive', 'negative', 'mixed', 'neutral']
 - B1 tt1307824: judgements[23] (relation RY partner_of VA [Hybrid]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
-- B1 tt1307824: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt2122656: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt2122656: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B1 tt5420376: judgements[36] (participant KJ [Julian]): a named entry carries nothing to participant KJ by the table
 - B1 tt5420376: judgements[37] (relation CD works_under MB [Julian]): a named entry carries nothing to relation CD works_under MB by the table
-- B1 tt6045840: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt6045840: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt6045840: scientists[16].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt6045840: scientists[23].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt6045840: scientists[28].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt6045840: scientists[30].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt14444722: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt14444722: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt14444722: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt14444722: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt14169960: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt20565150: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt20565150: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B1 tt20565150: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0220107: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0220107: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0214137: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0050723: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0056931: scientists[0].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0059914: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0708447: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0708447: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0063729: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0065761: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0085169: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0085169: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0085169: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0088083: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0088083: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0088083: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0094739: scientists[0].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0101962: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0610945: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0119860: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0119860: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0119860: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0131484: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0282178: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0289658: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0253754: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0459392: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0459392: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0459392: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0825346: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0825283: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt10367074: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt13316722: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt17079354: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt17079354: scientists[5].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt8589698: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt31425731: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B2 tt0052765: judgements[6] (participant LR): a named entry carries nothing to participant LR by the table
 - B2 tt0052765: judgements[7] (participant IS): a named entry carries nothing to participant IS by the table
-- B2 tt0076590: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0076590: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0108783: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0108783: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0108783: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0108783: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B2 tt0204993: judgements[96] (action 100 [The Berrisford Agenda]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
 - B2 tt0204993: judgements[244] (relation MX partner_of LO [Logan virus]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
 - B2 tt0204993: judgements[246] (relation RB genetic_parent_of RC [The Berrisford Agenda]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
-- B2 tt0204993: scientists[12].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt1160699: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt1160699: scientists[9].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[9].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[18].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[19].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[28].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[29].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[36].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[37].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[38].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[39].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[40].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[41].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0374455: scientists[42].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[18].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[19].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[22].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[23].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[26].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[27].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[28].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt0813715: scientists[29].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B2 tt1307824: judgements[25] (relation RY partner_of VA [Hybrid]): the carry-over table has no rule for this element in a named entry (one item on both poles, or a WK bearer of both ways); should be judged
-- B2 tt1307824: scientists[1].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt1307824: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt1307824: scientists[4].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt2122656: scientists[3].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt2122656: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
 - B2 tt5420376: judgements[53] (participant KJ [Julian]): a named entry carries nothing to participant KJ by the table
 - B2 tt5420376: judgements[58] (relation CD works_under MB [Julian]): a named entry carries nothing to relation CD works_under MB by the table
-- B2 tt5420376: scientists[2].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[17].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[25].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[30].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt6045840: scientists[32].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt14444722: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt14444722: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt14444722: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt14444722: scientists[10].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt14169960: scientists[6].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt20565150: scientists[7].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
-- B2 tt20565150: scientists[8].weighs_people_first: 'not_applicable' not in ['yes', 'no', 'not_shown']
