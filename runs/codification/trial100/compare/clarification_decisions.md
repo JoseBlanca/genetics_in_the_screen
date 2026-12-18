@@ -167,3 +167,31 @@ regard for the victim (*Mouse*: the organisation kills a family to keep its expe
 - MQ16: AC `situation` recorded in sheet B conflicts; derive reads it.
 - Clarifications 20, 21: carry the existing rulings into tags.md.
 - 2026-12-18, during phase-2 conflicts: §6.1 'two goods in one act' aligned with K7 (ruling 8: one violation per kind of harm, mentioned ones included); analysts launched before saw the contradiction, adjudicators after see the fix.
+
+## After the phase-2 conflicts (2026-12-18)
+
+11. **Steps of a larger wrong.** One wrong per kind of harm stays, mentioned harms included, but a harm that only serves as a step toward another wrong by the same person belongs to that wrong (captivity kept only to experiment; a lie that only lures victims). A harm with its own aim (killing a witness to protect a secret; blackmail through a child's illness) is still its own entry. Applied to sheet B `conflicts.md` K7 and §6.1 "two goods in one act". Reason: long series reached 20–70 entries (median 4 per work), one villain's experiment split into 4–11 entries.
+
+12. **Reach of the genetic story.** On the genetic thread: what happens because of a genetic act, done to make it, protect it, use it or stop it, or done by its products, even by ordinary means. The bombing that contains a made virus (*All of Us Are Dead*) counts ("the harm it causes is caused only because of the virus"); the murder and cover-up that protect a genetic secret (*Nemesis*) count; the killings by plague-changed people (*Omega Man*) count. Out: genetics only as setting or prize, or only the topic of a dispute. Replaces sheet B §3's "Not either: a response to a genetic act's consequences…" clause.
+
+13. **Wrongdoers.** Whoever the work holds responsible for the harm: those who order, fund or direct it count, even off screen (Sterling in *Shangri-La*, TCRI, Manticore); not those it presents as not responsible: will taken away (Isaac, *Dark Angel*), real coercion while objecting (Joshua, *V*). A willing follower of orders counts. Added to sheet B §7 `violator`.
+
+14. **Outcome across units.** A wrong's outcome is judged from the whole work, not only its unit; a fall elsewhere counts when it answers this wrong (Manticore burned, *Dark Angel*), not when it is for something unconnected. Added to sheet B §7 MV `outcome`.
+
+15. **Mockery is contesting.** A claim the work ridicules, or voices only through a figure it ridicules, is not taken at face value (*The Very Idea*, *Picnic on the Grass*: heredity left `open`). Added to sheet B §0 of conflicts and judgements, and to the AC-H1 appendix.
+
+16. **Granted at the cost.** A side is granted only if someone the work does not condemn accepts the cost at stake, not merely wants the same good. *Man of Steel*: Jor-El wants Krypton saved but not at humanity's expense, so Zod's plan is a violation with `claimed_good` the race's survival. Added to sheet B K5.
+
+17. **Breeding for a better kind.** Breeding or designing future people to improve them → `eugenic_enhancement`; add `eugenics` only when the plan marks out a group as worse (excluded, sterilised, culled, ruled over). *The Very Idea* → enhancement only; *Zardoz* and "Space Seed" → both. Added to sheet B tags.md.
+
+18. **Who runs a eugenic plan.** Any planner that governs a population's or a people's reproduction counts (state, cult, ruling family, aliens), carried out or only discussed; `eugenics` still needs a group marked out as worse (*Babylon 5*'s Narn telepath plan → `eugenic_enhancement`). Added to sheet B tags.md.
+
+Applied without a ruling (2026-12-18): the AC-G2 appendix's reading of the poles assumed a copy never has the original's mind, so it read backwards for a clone given the original's memories (*Stargate Atlantis*'s Beckett). The poles now name the ground on which the work settles identity (body or mind), and the verdict follows from what the copy shares.
+
+19. **Claimed good for revenge, money, power.** What the violator says or shows they serve, read generously but not invented. Revenge → `esteem` (a due collected); money for its own sake → `none` (`welfare` only when shown serving a need); power for its own sake → `none` (`security` only against a real threat); `not_stated` only when the motive is never shown. Added to sheet B §7 MV and conflicts_format.
+
+Applied without a ruling (2026-12-18): centrality in units made of separate episodes (no single climax) — `central` if the entry launches the unit's arc, recurs across its episodes or settles it. Proposed by several adjudicators; added to sheet B §7 `centrality`.
+
+20. **Method.** Two analysts plus an adjudicator worked well (curator); proposed as the standard for conflicts and judgements, with the two analysts on different models. The 80 works are revised to decisions 11–19 before the judgements; a team test (two independent teams on 10 works) measures whether adjudication raises agreement.
+
+21. **Grave steps stay separate.** Decision 11 is limited: a step toward a larger wrong is folded in only when the work does not weigh its harm on its own. A killing, another grave harm, or a step with scenes of its own stays a separate entry with its own outcome (the parents murdered "to match the variables" in *Triptych*; the unpunished shooting in *Yasha*; Annie's murder in *Dark Angel*). Captivity kept only for the experiment, or a lie that only lures victims, is still folded in. Added to sheet B K7 and §6.1. The revisers' 61 merges are re-checked against it.

@@ -1,0 +1,88 @@
+{
+  "imdb_id": "tt1174954",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Downing stages T-virus outbreaks to sell viruses and vaccine",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DO", "TER"],
+      "victims": ["AIR", "GG"],
+      "acts": [2, 4, 7, 17],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 7, 16, 17, 18], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "greed", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["TER works_under DO", "DO member_of UM"], "abstract": ["KM"]}}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Curtis turns himself into a G-virus monster and kills",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["CU", "DO"],
+      "victims": ["SOL", "AN", "LE", "CU"],
+      "acts": [11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [8, 11, 12, 13, 14, 15], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "knowledge", "vice": "recklessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["CU member_of TER", "CU genetic_sibling_of AN"], "abstract": ["KC"]}}
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "is the mutated Curtis still Angela's brother or only a thing",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "the monster that lives on in Curtis's body",
+         "bearers": ["LE"], "acts": [15]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Curtis still there, warning his sister",
+         "bearers": ["CU"], "acts": [14]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [11, 13, 14, 15], "dossier": ["Leon: \"That thing isn't your brother anymore\""]},
+      "other": {"framing_disputed": "no", "situation": "lost",
+                "pole_cites": [{"relations": [], "abstract": []}, {"relations": ["CU genetic_sibling_of AN"], "abstract": []}]}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Tricell kills Davis and takes the G-virus",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["TR"],
+      "victims": ["DA"],
+      "acts": [20],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [19, 20], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "possession", "vice": "ruthlessness", "by_omission": "no", "outcome": "prevails",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["DA member_of WP"], "abstract": []}}
+    }
+  ],
+  "doubts": [
+    "Curtis's rampage: kept apart from Downing's sales scheme (K7, aims staged apart: Curtis seeks to expose the Raccoon City cover-up, Downing to sell); Downing added as violator because the work says he manipulated Curtis ('my brother was just a tool to them'); claimed_good 'knowledge' is Curtis's, Downing's would be 'none'.",
+    "Curtis's acts after the mutation (12, 13) are instinctive and put in evidence as what the made virus does through him; the wrong is the willed self-injection (11). Holding Curtis responsible (rather than NV) because he chose the injection to fight; the work's sympathy for him is weighed, not exonerating.",
+    "Curtis treating Angela as 'a breeding tool' (13) left inside the rampage entry (Angela as victim), not a separate MV-dignity: the act is instinctive, without will.",
+    "AC-G1 borne_out pole_2: Curtis briefly regains himself and tells Angela to run before losing control again; one could read it open.",
+    "Not coded: the US government's cover-up of Raccoon City (MV-knowledge), which drives the terrorists' ultimatum and Curtis's motive, because the government is not shown acting and the fact coding has no conceal act; Umbrella's making of the T-virus (backstory, maker not shown in this film).",
+    "Not coded: WilPharma's 'human test subjects' (one reporter's question, no scene); Downing's theft from Umbrella (a step toward the sales scheme, K7).",
+    "Tricell's claimed_good read as possession (it buys WilPharma and recovers the G-virus samples); the dossier gives no stated motive for the killing.",
+    "Downing's outcome: arrested (wikipedia_it's death sentence unsupported by the dialogue); terrorists' fate untold, so not mixed."
+  ]
+}

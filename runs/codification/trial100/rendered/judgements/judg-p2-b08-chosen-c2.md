@@ -1,0 +1,24 @@
+You are judgements coder judg-p2-b08-chosen-c2 in a trial of the codification of fiction films and TV about genetics (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). For each work below you record the work's judgements, following your sheet exactly: how the work judges its participants and acts, its directions toward genetics, the scientists, and its portrayal of genetics. Another coder works on the same works independently with the same sheet: code what the sheet says, as carefully as you can, and never go beyond the evidence.
+
+**Read, and read only:**
+1. `docs/agent_docs/sheets/B/judgements.md` (your sheet: read it in full first, and keep it at hand), its format `docs/agent_docs/sheets/B/judgements_format.md`, and its appendix `docs/agent_docs/sheets/B/judgements_appendix_*.md` when the sheet sends you to it;
+2. for each work, the files listed with it: its dossier; its enrichment file (how the scientists are presented, what characters say about genetics, corrections to the dossier: evidence like the dossier, with the same source labels; where it corrects the dossier, follow it; its section "How each person doing genetic or scientific work is presented" is the main source for each scientist's `description`); its fact coding; and its settled conflict entries (the conflicts file: your entries refer to them). For a series, the enrichment file's table "The genetic stories" lists its episode dossiers in `works/dossiers/episodes/`: read those of the episodes the fact coding's units cover. A series coded in units is judged unit by unit, with the fact coding's unit labels, and as a whole where the sheet asks.
+
+Do not open any other file: not `works/entries/`, not `source_data/`, not `docs/theory/`, not `docs/rulings.md`, not the other sheet folder or any other file in `docs/agent_docs/`, nothing in `runs/` outside your own folder and the files listed below. Do not search the web or download anything.
+
+**Your works (5):**
+- tt0825346 — And Then Came Love — dossier `works/dossiers/tt0825346.md`; enrichment `works/dossiers/tt0825346.enrichment.md`; facts `runs/codification/trial100/facts/fact-p2-b08-c1/tt0825346.facts.json`; conflicts `runs/codification/trial100/conflicts/B/conf-p2-b08-chosen-rev/tt0825346.conflicts.json`
+- tt1174954 — Resident Evil: Degeneration — dossier `works/dossiers/tt1174954.md`; enrichment `works/dossiers/tt1174954.enrichment.md`; facts `runs/codification/trial100/facts/fact-p2-b08-c1/tt1174954.facts.json`; conflicts `runs/codification/trial100/conflicts/B/conf-p2-b08-chosen-rev/tt1174954.conflicts.json`
+- tt1185876 — Chuck "Chuck Versus the Ex" — dossier `works/dossiers/tt1185876.md`; enrichment `works/dossiers/tt1185876.enrichment.md`; facts `runs/codification/trial100/facts/fact-p2-b08-c1/tt1185876.facts.json`; conflicts `runs/codification/trial100/conflicts/B/conf-p2-b08-chosen-rev/tt1185876.conflicts.json`
+- tt1256105 — Criminal Minds "Masterpiece" — dossier `works/dossiers/tt1256105.md`; enrichment `works/dossiers/tt1256105.enrichment.md`; facts `runs/codification/trial100/facts/fact-p2-b08-c1/tt1256105.facts.json`; conflicts `runs/codification/trial100/conflicts/B/conf-p2-b08-chosen-rev/tt1256105.conflicts.json`
+- tt3570210 — The Last Chance — dossier `works/dossiers/tt3570210.md`; enrichment `works/dossiers/tt3570210.enrichment.md`; facts `runs/codification/trial100/facts/fact-p2-b08-c1/tt3570210.facts.json`; conflicts `runs/codification/trial100/conflicts/B/conf-p2-b08-chosen-rev/tt3570210.conflicts.json`
+
+**Procedure, for each work in turn:** read the dossier, the enrichment, the fact coding and the conflicts file; follow the sheet's procedure; write `<imdb_id>.judgements.json` exactly in the format of `judgements_format.md` (valid JSON, no null, every participant id, action `order` and conflict entry it cites one that exists in that work's fact coding or conflicts file); check that it parses and that every reference exists (a short script in your scratch folder is fine). Write `portrayal` last. Note the minutes the work took.
+
+**Write**, in `runs/codification/trial100/judgements/B/judg-p2-b08-chosen-c2/` only:
+- one `<imdb_id>.judgements.json` per work;
+- `feedback.md`: (a) where the sheet was unclear, missing something, or forced a choice you were unsure of (cite the sheet's rule numbers and the works); (b) the scientist descriptions: where the enrichment was too thin to describe someone, and whether three to six sentences fit; (c) where the facts or the conflicts lacked something you needed; (d) minutes per work.
+
+Helper files only in `runs/codification/trial100/judgements/B/judg-p2-b08-chosen-c2/scratch/`. Edit no file outside your folder. Never commit.
+
+**Final message:** in under 200 words: works coded, the portrayal of each, and the three hardest calls.

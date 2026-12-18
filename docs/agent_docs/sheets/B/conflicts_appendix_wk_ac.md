@@ -45,10 +45,13 @@ apart [6 §6].
 - `body` (identity follows the body's making) · `mind` (the continuing mind and history). Pole order
   decided: `body` first [6 §6]. Situations: **copy** (two beings at once: clone or digital copy,
   *Moon*, *Dual*); **changed** (one being over time: *Still Alice*, a mind overwritten; pole 1 = the body
-  that lives on). Takes AC-G1's "person" as given. Reading the poles: `body` borne out = the copy is
-  the original, or the changed one is still herself, because the body's making is the same; `mind`
-  borne out = identity goes with the mind and history, so the copy is another, or the changed one
-  is no longer herself.
+  that lives on). Takes AC-G1's "person" as given. Reading the poles: the pole borne out is the
+  ground on which the work settles identity, not the verdict itself. `body` borne out = identity
+  follows the body's making (the same genome, the living body); `mind` borne out = identity follows
+  the mind and history (memories, a continuous life). The verdict then follows from what the copy or
+  changed one shares: a clone without the original's memories is the original under `body`, another
+  under `mind`; a clone given the original's memories is the original under `mind`; a body whose mind
+  is overwritten is still herself under `body`, no longer under `mind`. Say the verdict in `conflict`.
 - Dementia: "still Alice?" → AC-G2; "anyone still there?" → AC-G1 lost; a family may grant both
   (still a person owed care, "not my mother any more"): record the one argued, or two entries.
 - `borne_out`: `pole_1` · `pole_2` · `open`.
@@ -67,7 +70,8 @@ apart [6 §6].
   on one side joined by `+` (`nature+nurture` against `will`). A claim the work states and nothing in it
   contests is taken at face value: pole 1 its force, pole 2 `not_applicable` (heredity simply asserted,
   as in a monster film's "it's in the blood" → `borne_out: nature`). A passing qualification ("not
-  the only factor") does not overturn the claim; only the story showing another force at work does.
+  the only factor") does not overturn the claim; only the story showing another force at work does, or the work mocking the claim or
+  the one who voices it (a satire's eugenicist → `borne_out: open`).
 - Contests: nature against nurture (character, kin or role fixed by birth or raising: *The Bad Seed*,
   *Twins*, *Switched at Birth*, *Junior*; a eugenic film bears out nature); nature or nurture against
   will (*GATTACA*); luck against will (chance or merit).

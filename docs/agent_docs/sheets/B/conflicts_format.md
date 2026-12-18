@@ -40,7 +40,7 @@ relations written `"A relation B"` with the fact coding's ids and relation name.
 | Family | Keys |
 |---|---|
 | all | `framing_disputed` [`no`] |
-| MV | `claimed_good` [`none` for plain cruelty; `not_stated` when the work does not say], `vice` [`not_stated`], `by_omission` [`no`], `outcome` (`defeated` `prevails` `unpunished` `redeemed` `no_ending` `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`; `not_stated` for a violator whose fate is not given) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
+| MV | `claimed_good` [`none` for plain cruelty, or money or power for its own sake; revenge → `esteem`; `not_stated` only when the work never shows the motive] (sheet §7), `vice` [`not_stated`], `by_omission` [`no`], `outcome` (`defeated` `prevails` `unpunished` `redeemed` `no_ending` `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`; `not_stated` for a violator whose fate is not given) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
 | NV | `source`, `outcome`, `cites` |
 | MT, WK | `remainder` [`not_applicable`], `pole_cites` `[{"relations": [], "abstract": []}, {…}]` |
 | MT-B1 | + `others`, `manner` [`not_applicable`] |

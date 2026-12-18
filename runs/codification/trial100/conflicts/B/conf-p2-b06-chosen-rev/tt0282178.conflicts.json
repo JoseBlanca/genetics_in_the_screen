@@ -1,0 +1,250 @@
+{
+  "imdb_id": "tt0282178",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "injecting the spider serum to become a hero",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "received_order",
+          "whose": "nature",
+          "at_stake": "the human body as given, man and spider kept apart",
+          "bearers": [],
+          "acts": []
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Quentin's dream of superhero strength",
+          "bearers": [
+            "QU"
+          ],
+          "acts": [
+            3,
+            4
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the man-spider kills",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "QU"
+      ],
+      "victims": [
+        "VI",
+        "TR",
+        "GR",
+        "ST",
+        "QU"
+      ],
+      "acts": [
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          3,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "GR partner_of TR"
+          ],
+          "abstract": [
+            "KN3"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the man-spider kidnaps Stephanie",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "QU"
+      ],
+      "victims": [
+        "ST"
+      ],
+      "acts": [
+        9
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          9,
+          10,
+          11
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "not_stated",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "yes",
+        "cites": {
+          "relations": [],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the lab hides its spider-human research",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "CA"
+      ],
+      "victims": [
+        "GR"
+      ],
+      "acts": [
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          6,
+          7
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CA member_of BC"
+          ],
+          "abstract": [
+            "KN1"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MT-A1 vs MV-received_order: nobody calls the injection playing God; the sympathetic protagonist's aim is granted (act 4: he saves Stephanie); the catastrophe speaks for the order (implicit)",
+    "MV-welfare vs NV: killings instinctive, but Quentin made the threat by his own injection (act 3), so K3 fails; outcome redeemed (plea, act 10) over defeated (shot)",
+    "BiochemCo (act 1) not a co-violator: the work does not dwell on the lab's making as a wrong; Quentin took the serum himself (defies ban)",
+    "whether the injection was deliberate is disputed (Quentin: 'It was an accident'); followed the facts (intentional, purpose enhance)",
+    "MV-freedom: kidnapping agency not_stated in the facts; torn yes because he begs Grillo to kill him; claimed_good and vice not stated",
+    "revision rule 7: MV-knowledge claimed_good security (classified military work); possession (protecting the lab) is the alternative"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the man-spider kills",
+      "issue": "participants",
+      "analyst_1": "victims VI, TR, GR, QU",
+      "analyst_2": "victims VI, TR, GR, ST, QU",
+      "decision": "ST included (analyst 2)",
+      "reason": "Victims include people put under threat, and the dossier has Quentin lunge at Stephanie before Grillo shoots him (act 11)."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the man-spider kidnaps Stephanie",
+      "issue": "presence",
+      "analyst_1": "MV-freedom, central",
+      "analyst_2": "no entry (folded into MV-welfare victims)",
+      "decision": "kept (analyst 1)",
+      "reason": "The kidnapping (act 9, liberty harm) is a different kind of harm from the killings and the climax is set in it ('kidnaps Stephanie and begs Frank to kill him'), so K7 gives it an entry of its own."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the lab hides its spider-human research",
+      "issue": "claimed_good",
+      "analyst_1": "possession",
+      "analyst_2": "not_stated",
+      "decision": "not_stated (analyst 2)",
+      "reason": "Callaway gives only 'That's classified information' and military work as his reason, which names no good; possession and security are both inferences, so the sentinel applies."
+    }
+  ],
+  "revision": [
+    {
+      "rule": 7,
+      "change": "field",
+      "entries": [
+        "MV-knowledge: the lab hides its spider-human research"
+      ],
+      "field": "other.claimed_good",
+      "before": "not_stated",
+      "after": "security",
+      "reason": "The work shows Callaway's motive for hiding the research, its classified military purpose ('Weapons resistance research. Drug therapies with military ops. I can't tell you anymore'), so not_stated no longer applies and the good that secrecy serves is security."
+    }
+  ],
+  "recheck": []
+}

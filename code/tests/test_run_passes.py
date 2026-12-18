@@ -46,7 +46,9 @@ def test_plan_shape(tmp_path):
     assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 1)) == 2
     assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 2)) == 2
     assert {a["track"] for a in by("tags", 2)} == {"chosen"}
-    assert len(by("judgements", 1)) == 4 and len(by("judgements", 2)) == 3
+    assert len(by("judgements", 1)) == 4 and len(by("judgements", 2)) == 6
+    assert sum(a["coder"] == "adjudicator" for a in by("judgements", 2)) == 2
+    assert not any(a["coder"] == "adjudicator" for a in by("judgements", 1))
 
 
 def test_gates_and_render(tmp_path, capsys):

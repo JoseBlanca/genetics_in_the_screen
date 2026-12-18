@@ -12,7 +12,7 @@ facts; `[R …]` rulings; `[S §n]` pipeline spec.
 
 The rules, keys and examples below are guidance, not a closed list: judge each case in its context and
 give your reason. These works are entertainment, not scientific papers: a claim the work states and
-nothing in it contests is taken at face value.
+nothing in it contests is taken at face value. Mockery is contesting: a claim the work ridicules, or voices only through a figure it ridicules, is not taken at face value (a satire's eugenicist: the question is left `open`).
 
 | Rule | Trace |
 |---|---|

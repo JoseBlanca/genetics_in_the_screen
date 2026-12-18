@@ -1,0 +1,169 @@
+{
+ "imdb_id": "tt1256105",
+ "entries": [
+  {
+   "code": "AC-H1",
+   "conflict": "born to kill: the extra Y and the brother's genes, or choice",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "Grace was born a killer by his extra Y and his brother's genes",
+     "bearers": [
+      "HG"
+     ],
+     "acts": [
+      7,
+      8,
+      12
+     ]
+    },
+    {
+     "value": "will",
+     "whose": "not_applicable",
+     "at_stake": "killing is a choice",
+     "bearers": [
+      "RO"
+     ],
+     "acts": [
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "will",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "HG genetic_sibling_of WG"
+      ],
+      "abstract": [
+       "ID1",
+       "KX"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Grace kills and takes hostages to avenge his brother's arrest",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "HG"
+   ],
+   "victims": [
+    "VIC",
+    "CAP",
+    "RO"
+   ],
+   "acts": [
+    4,
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HG genetic_sibling_of WG"
+     ],
+     "abstract": [
+      "ID1"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "AC-H1 borne_out will: Rossi calls XYY 'junk science; a joke' and says killing is a choice; the idea is defeated (ID1 borne_out no, decided by will); not_nature is the alternative, as the story also shows Grace's life wrecked by his brother's stigma.",
+  "MV-welfare on the genetic thread through §6.2: Grace claims his genes compel him to kill and the work holds him responsible despite it ('If those people die, it's because you chose to make it happen').",
+  "MV-welfare vice cruelty (the killings as a 'masterpiece', a timed game for Rossi) over ruthlessness; claimed_good esteem (revenge).",
+  "Not coded: Grace's 'intelligence is genetics' (act 6, ID2), an insult voiced only by the villain and tested by nothing; the fiancée leaving him (act 3), framed as his grievance only."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Grace kills and takes hostages to avenge his brother's arrest",
+   "issue": "presence",
+   "analyst_1": "MV-welfare, central, violator HG, claimed_good esteem, vice cruelty, outcome defeated",
+   "analyst_2": "no entry (ordinary revenge violence; genetics only the killer's excuse)",
+   "decision": "kept as analyst 1 coded it",
+   "reason": "Grace says 'I have an extra Y, it makes me a killer' and Rossi answers 'If those people die, it's because you chose to make it happen' (dossier), which is §6.2's case of a person claiming an inherited compulsion whom the work holds responsible despite it: MV, with AC-H1 beside it."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "born to kill: the extra Y or choice",
+   "issue": "acts",
+   "analyst_1": "pole 1 acts 7, 8, 12",
+   "analyst_2": "pole 1 acts 8, 12",
+   "decision": "pole 1 acts 7, 8, 12",
+   "reason": "In act 7 Grace already argues the claim: 'I was born with an extra Y chromosome. It means... I was born to be a killer' (dossier)."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "born to kill: the extra Y or choice",
+   "issue": "cited",
+   "analyst_1": "pole 1 abstract ID1, KX; pole 2 abstract ID1",
+   "analyst_2": "pole 1 abstract ID1; pole 2 nothing",
+   "decision": "pole 1 ID1, KX; pole 2 nothing",
+   "reason": "The nature pole rests on Grace's extra Y (KX) and the idea ID1, while Rossi's will pole argues against ID1 (act 9, stance against) and rests on no coded idea."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "born to kill: the extra Y or choice",
+   "issue": "evidence",
+   "analyst_1": "actions 1, 4, 7, 8, 9, 11, 12, 13; no quote",
+   "analyst_2": "actions 6, 7, 8, 9, 12, 13; quote 'Killing someone or not killing someone is a choice.'",
+   "decision": "analyst 1's actions, no quote",
+   "reason": "Act 6 is the separate intelligence claim (ID2), the facts already carry Rossi's line in act 9 (so §8 wants no quote), and acts 1, 4, 11 show the claimed inheritance, the killings and the trick that ends them."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "imdb_id": "tt0111301",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "Bison has the captured Charlie turned into his first genetic supersoldier and kept as a weapon",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BI", "SC"],
+      "victims": ["CB", "GU"],
+      "acts": [2, 5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 9, 10, 12], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "exploitation", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SC works_under BI", "CB works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the supersoldier as a weapon: Bison prepares to unleash Charlie on the hostages",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["BI", "SC"],
+      "victims": ["HO"],
+      "acts": [5, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 5, 6, 9, 12], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "ruthlessness", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["SC works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "MV-integrity",
+      "conflict": "the kidnapped Dhalsim made to twist his science to Bison's ends",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["BI"],
+      "victims": ["DH"],
+      "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 3, 5, 13], "dossier": ["My science twisted to serve perversion instead of peace."]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "none", "vice": "corruption", "by_omission": "no", "outcome": "defeated",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["DH works_under BI"], "abstract": ["SP"]}}
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "is the transformed Charlie still human? Dhalsim: his mind keeps the capacity for good",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable", "at_stake": "a programmed beast and weapon ('You call this human?')", "bearers": ["BI", "GU"], "acts": [9, 10]},
+        {"value": "person", "whose": "not_applicable", "at_stake": "Charlie's preserved mind and humanity", "bearers": ["DH"], "acts": [4, 11]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [4, 5, 8, 9, 10, 11, 13], "dossier": []},
+      "other": {"framing_disputed": "no", "situation": "made",
+                "pole_cites": [{"relations": [], "abstract": ["SP"]}, {"relations": [], "abstract": ["K1"]}]}
+    },
+    {
+      "code": "MT-E3",
+      "conflict": "Dhalsim stays in the exploding base to atone instead of leaving with Guile",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "punish", "whose": "not_applicable", "at_stake": "penance for his part in Charlie's mutation, staying with Charlie", "bearers": ["DH"], "acts": [13]},
+        {"value": "help", "whose": "not_applicable", "at_stake": "rescue and return with Guile, the wrong let go", "bearers": ["GU"], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [5, 11, 13], "dossier": ["Guile stays behind to convince Dhalsim and Charlie to return with him; they refuse, with Dhalsim wishing to atone for his role in Charlie's mutation"]},
+      "other": {"framing_disputed": "no", "remainder": "no", "position": "wrongdoer",
+                "pole_cites": [{"relations": [], "abstract": []}, {"relations": [], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "Dhalsim is not a violator of the dignity or welfare entries: kidnapped (1) and objecting (3), he secretly keeps Charlie human (4); the work presents him as coerced (sheet §7 violators); his later wish to atone is answered in MT-E3",
+    "MV-dignity and MV-welfare claimed_good none: Bison claims 'not for power, not for evil, but for good' and a 'Pax Bisonica', but this is power for its own sake with no real threat (sheet §7); alternative security",
+    "MV-dignity and MV-welfare outcome defeated: Bison apparently killed and the base destroyed; the post-credits revival does not undo the foiled plan; the loyal scientists' fate is not told",
+    "MV-welfare kept apart from MV-dignity (K7: another kind of harm, other victims); the hostage-taking for ransom itself not coded: only one source ties the ransom to the biosoldiers, so treated as ordinary crime off the genetic thread",
+    "MV-integrity: the coercion of Dhalsim could be read as only a step toward the supersoldier wrong (sheet K7), but it is a different kind of harm weighed in his own lines, so coded secondary",
+    "AC-G1 situation made (a changed being defined by its making); Guile's mercy-killing attempt (10) read as treating Charlie as no longer human ('You call this human?'); borne_out pole_2: Charlie kills a guard to protect Dhalsim (8) and stays with him (13)",
+    "MT-E3: the thin pole is mercy; Guile's plea to return has no act in the fact coding, so pole 2 acts []; alternatively the ending is only a closing vow (no entry)"
+  ]
+}

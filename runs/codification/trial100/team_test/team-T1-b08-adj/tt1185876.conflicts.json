@@ -1,0 +1,228 @@
+{
+ "imdb_id": "tt1185876",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the influenza bioweapon sold and released at the conference",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CM",
+    "AS",
+    "FU"
+   ],
+   "victims": [
+    "AUD",
+    "CA"
+   ],
+   "acts": [
+    1,
+    3,
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AS member_of FU",
+      "GL member_of CM"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the assassin throws Guy off the balcony before he can expose the company",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "AS",
+    "FU"
+   ],
+   "victims": [
+    "GL"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     6,
+     7,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AS member_of FU"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company covers up its bioweapon sales",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "CM"
+   ],
+   "victims": [
+    "GL",
+    "JI"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "GL member_of CM",
+      "JI member_of CM"
+     ],
+     "abstract": [
+      "KB"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "Bioweapon entry joins the company's making and secret selling (acts 1, 3, told only by Jill) with the Fulcrum assassin's release (act 8); the work does not say whether Fulcrum bought it from the company. Guy is not a violator: only wikipedia_en says he helped develop the strain, the dialogue presents him as exposing it (enrichment).",
+  "Who sent the assassin to kill Guy is not shown; the killing is coded as its own wrong (silencing the exposure, §6.1 two goods in one act), claimed_good none as it protects the weapon trade (money).",
+  "Cover-up entry: no conceal act in the facts; the secret selling (act 3) is cited as the violating act; outcome defeated because Jill exposes the secret to the team (act 7), the company's fate untold.",
+  "Not coded: Chuck volunteering his body to make the serum (act 9, consent agreed): consent removes the dignity harm and no one argues against it."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the influenza bioweapon sold and released",
+   "issue": "outcome",
+   "analyst_1": "defeated",
+   "analyst_2": "mixed (CM not_stated, AS defeated)",
+   "decision": "defeated",
+   "reason": "The assassin is killed (act 12) and everyone is cured (act 11), and the sheet's §7 says defeated holds 'even when a violator's fate is not told' and 'an untold fate does not make it mixed'."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the influenza bioweapon sold and released",
+   "issue": "participants",
+   "analyst_1": "violators CM, AS, FU; victims AUD, CA",
+   "analyst_2": "violators CM, AS; victims AUD, CA, CH",
+   "decision": "violators CM, AS, FU; victims AUD, CA",
+   "reason": "Beckman names the assassin 'a member of Fulcrum' (enrichment), the organisation the work holds behind him (§7: those who direct it, even off screen), while Chuck's harm is his own consented injection to make the cure (act 9, consent agreed), not a harm the release did to him."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the influenza bioweapon sold and released",
+   "issue": "cited",
+   "analyst_1": "relations AS member_of FU, GL member_of CM; abstract none",
+   "analyst_2": "relation AS member_of FU; abstract FLU",
+   "decision": "analyst 1's cites",
+   "reason": "FLU is a participant (the strain), not an abstract id."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Guy killed before he can expose the company",
+   "issue": "participants",
+   "analyst_1": "violators AS, FU; victims GL, JI",
+   "analyst_2": "violator AS; victim GL",
+   "decision": "violators AS, FU; victim GL",
+   "reason": "The assassin is a Fulcrum agent (enrichment), as in the bioweapon entry, but the dossier shows no harm to Jill from the killing beyond her general worry 'I don't know who to trust'."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Guy killed before he can expose the company",
+   "issue": "claimed_good",
+   "analyst_1": "not_stated",
+   "analyst_2": "none",
+   "decision": "none",
+   "reason": "The work shows why Guy is killed, 'so that the company couldn't cover it up any more' (dossier; the fact coding's central conflict: 'he is killed for trying to expose the company'), and protecting a weapon trade for money is `none` by §7."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company covers up its bioweapon sales",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "secondary",
+   "reason": "The cover-up is told once by Jill mid-episode (act 7), while the climax is the release and the cure (acts 8-11) and the resolution never returns to the company (dossier synopsis)."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company covers up its bioweapon sales",
+   "issue": "outcome",
+   "analyst_1": "defeated",
+   "analyst_2": "no_ending",
+   "decision": "defeated",
+   "reason": "Jill tells the spy team that 'our company secretly sells the influenza bioweapon' (dossier, act 7), so the makers are exposed, which §7 counts as defeated even when their fate is not told."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company covers up its bioweapon sales",
+   "issue": "participants",
+   "analyst_1": "victims GL, JI",
+   "analyst_2": "victim GL",
+   "decision": "victims GL, JI",
+   "reason": "Jill, a company scientist (JI member_of CM), was kept from the secret too: 'Guy learned that our company secretly sells the influenza bioweapon' (dossier)."
+  }
+ ]
+}

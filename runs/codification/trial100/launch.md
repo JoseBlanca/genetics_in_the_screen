@@ -305,3 +305,8 @@ Phase 2 conflicts and tags (2026-12-18), after the sheet-B review (compare/clari
 | tags-p2-b19-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
 | tags-p2-b20-chosen-c1 | sonnet | 2026-12-18 | launched when a slot freed |
 | sheet fix | | 2026-12-18 | conflicts §6.1 'two goods in one act' aligned with K7 (ruling 8) mid-run; affects adjudicators launched after this line |
+
+## Phase 2: conflicts revision and team test (2026-12-18)
+
+- After the curator's decisions 11–19 (compare/clarification_decisions.md), the 26 settled codings are revised to the new rules: `uv run code/run_passes.py revise --trial runs/codification/trial100 --stage conflicts --phase 2` renders `conf-p2-bNN-chosen-rev` (Opus, prompts/conflicts_reviser.md); output in `conflicts/B/conf-p2-bNN-chosen-rev/`. All 26 launched. After `approve-revision`, the judgements read the revised codings.
+- Team test (team_test.py): two independent teams (T1, T2), each two analysts (a1 Opus, a2 Sonnet) and an adjudicator (Opus), on batches b08 and b14 (10 works), with the revised sheet. The 8 analysts launched; the 4 adjudicators (`team_test/rendered/team-Tx-bNN-adj.md`) go once their two analysts finish. Then `uv run runs/codification/trial100/team_test.py compare`.
