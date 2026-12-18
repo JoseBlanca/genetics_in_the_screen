@@ -23,10 +23,12 @@ Stages, in order, each with a gate (`approve`) before the stages that read it:
 A stage's prompt template is `<trial>/prompts/<stage>.md` (`<stage>_adjudicator.md` for an
 adjudicator); a stage whose template does not exist yet cannot be rendered.
 
-Revision (`revise`): after a sheet change, one reviser per conflicts adjudicator brings the settled
-codings into line with the new rules (`prompts/conflicts_reviser.md`; output in the adjudicator's
-folder name with `-rev` for `-adj`). `approve-revision` then makes the judgements read the revised
-codings instead of the adjudicated ones.
+Revision (`revise`): after a sheet change, one reviser per adjudicator of the chosen sheet (conflicts
+or judgements) brings the settled codings into line with the new rules
+(`prompts/<stage>_reviser.md`; output in the adjudicator's folder name with `-rev` for `-adj`). For
+conflicts, `approve-revision` then makes the judgements read the revised codings instead of the
+adjudicated ones; for judgements it records the revised codings as the settled ones
+(`revised_judgements` in the state).
 
 Folders: enrichment goes next to the dossier, `works/dossiers/<id>.enrichment.md` (and episode
 dossiers in `works/dossiers/episodes/`, docs/agent_docs/enrich_dossiers.md); otherwise
@@ -91,12 +93,12 @@ def make_plan(trial: Path, batch=None, models=None) -> dict:
     for phase, ids in phase_ids.items():
         for stage in STAGES:
             n_coders = 2 if (phase == 1 and stage in ("facts", "conflicts", "judgements", "tags")) else 1
-            adjudicated = stage == "conflicts" or (stage == "judgements" and phase == 2)
-            if adjudicated:
-                n_coders = 2  # always two analysts (judgements: from phase 2, curator 2026-12-18)
             if stage == "enrich":
                 n_coders = 1
             tracks = ["A", "B"] if (stage in TRACKED and phase == 1) else (["chosen"] if stage in TRACKED else [None])
+            if phase == 1 and stage in ("conflicts", "judgements"):
+                # phase 1 redone on the chosen sheet as it stands, by the phase-2 team (curator 2026-12-18)
+                tracks = tracks + ["chosen"]
             # a series, with its episode dossiers, gets an agent of its own in every stage; in
             # phase 2 the held-out works go in batches of their own and are coded twice (not enriched)
             twice = (lambda i: 2) if (phase == 2 and stage != "enrich") else (lambda i: 1)
@@ -109,9 +111,11 @@ def make_plan(trial: Path, batch=None, models=None) -> dict:
             chunks += [([i], twice(i) if i in held else 1) for i in ids if i in series]
             for b, (chunk, times) in enumerate(chunks, 1):
                 for track in tracks:
-                    for c in range(1, max(n_coders, times if stage != "enrich" else 1) + 1):
+                    adjudicated = stage == "conflicts" or (stage == "judgements" and (phase == 2 or track == "chosen"))
+                    k = 2 if adjudicated else n_coders  # always two analysts (judgements: curator 2026-12-18)
+                    for c in range(1, max(k, times if stage != "enrich" else 1) + 1):
                         name = f"{stage[:4]}-p{phase}-b{b:02d}" + (f"-{track}" if track else "") + f"-c{c}"
-                        model = models.get(f"{stage}_p{phase}", models[stage])[c - 1]
+                        model = (models[stage] if track == "chosen" else models.get(f"{stage}_p{phase}", models[stage]))[c - 1]
                         if stage == "enrich" and chunk[0] in series:
                             model = models["enrich_series"]
                         agents.append({"name": name, "stage": stage, "phase": phase, "batch": b,
@@ -156,8 +160,6 @@ def output(trial, agent, state, imdb_id) -> Path:
     if agent["stage"] == "enrich":  # next to the dossier (curator, 2026-12-16)
         return DOSSIERS / f"{imdb_id}.enrichment.md"
     suffix = SUFFIX[agent["stage"]]
-    if agent["coder"] == "reviser":
-        suffix = "conflicts.json"
     return out_dir(trial, agent, state) / f"{imdb_id}.{suffix}"
 
 
@@ -200,31 +202,34 @@ def inputs_for(trial, plan, state, agent, imdb_id) -> dict:
     if agent["stage"] in ("conflicts", "judgements"):
         f = primary(plan, "facts", phase, imdb_id)
         out["facts"] = output(trial, f, state, imdb_id)
-    if agent["coder"] in ("adjudicator", "reviser"):
+    if agent["coder"] == "adjudicator" or (agent["coder"] == "reviser" and agent["stage"] == "conflicts"):
         for a in plan["agents"]:
             if a["stage"] == agent["stage"] and a["phase"] == phase and a["track"] == track and \
                     imdb_id in a["works"] and a["coder"] != "adjudicator":
                 out[f"{agent['stage']} analyst {a['coder']}"] = output(trial, a, state, imdb_id)
     if agent["coder"] == "reviser" or agent["stage"] == "judgements":
         c = primary(plan, "conflicts", phase, imdb_id, track, adjudicator=True)
-        if agent["coder"] == "reviser":
+        if agent["coder"] == "reviser" and agent["stage"] == "conflicts":
             out["conflicts adjudicated"] = output(trial, c, state, imdb_id)
         elif state.get("revised", {}).get(str(phase)):
             out["conflicts"] = output(trial, reviser(c), state, imdb_id)
         else:
             out["conflicts"] = output(trial, c, state, imdb_id)
+    if agent["coder"] == "reviser" and agent["stage"] == "judgements":
+        j = primary(plan, "judgements", phase, imdb_id, track, adjudicator=True)
+        out["judgements adjudicated"] = output(trial, j, state, imdb_id)
     return out
 
 
 def reviser(adj: dict) -> dict:
-    """The reviser of a conflicts adjudicator (same works and track)."""
+    """The reviser of an adjudicator (same stage, works and track)."""
     return dict(adj, name=adj["name"].removesuffix("-adj") + "-rev", coder="reviser")
 
 
 def template(agent: dict) -> str:
     """The prompt template's name: the stage, or `<stage>_adjudicator`, or the reviser's."""
     if agent["coder"] == "reviser":
-        return "conflicts_reviser"
+        return f"{agent['stage']}_reviser"
     return f"{agent['stage']}_adjudicator" if agent["coder"] == "adjudicator" else agent["stage"]
 
 
@@ -335,19 +340,23 @@ def main(argv=None):
         ap.error("--stage and --phase are needed")
     ags = select(plan, args.stage, args.phase)
     if args.command in ("revise", "check-revision", "approve-revision"):
-        if args.stage != "conflicts":
-            ap.error("revision is for the conflicts stage")
-        ags = [reviser(a) for a in ags if a["coder"] == "adjudicator"]
+        if args.stage not in ("conflicts", "judgements"):
+            ap.error("revision is for the conflicts and judgements stages")
+        # only the chosen sheet's settled codings are revised (phase 1 also has track A)
+        ags = [reviser(a) for a in ags if a["coder"] == "adjudicator"
+               and track_name(a, state) in (None, state["chosen_sheet"])]
         args.command = {"revise": "render", "check-revision": "check"}.get(args.command, args.command)
         if args.command == "approve-revision":
             bad = [(a["name"], i) for a in ags for i in a["works"]
-                   if check_file("conflicts", output(trial, a, state, i))]
+                   if check_file(args.stage, output(trial, a, state, i))]
             if bad:
                 print(f"cannot approve: {len(bad)} files missing or not valid, e.g. {bad[:3]}")
                 return 1
-            state.setdefault("revised", {})[str(args.phase)] = args.note or "approved"
+            key = "revised" if args.stage == "conflicts" else "revised_judgements"
+            state.setdefault(key, {})[str(args.phase)] = args.note or "approved"
             save_state(trial, state)
-            print(f"judgements of phase {args.phase} will read the revised conflicts")
+            print(f"phase {args.phase}: the revised {args.stage} are the settled ones"
+                  + (" (the judgements read them)" if args.stage == "conflicts" else ""))
             return 0
 
     if args.command == "render":

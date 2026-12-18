@@ -219,3 +219,17 @@ Applied without a ruling (2026-12-18): centrality in units made of separate epis
     judgements §9 and §10.
     The derivation (derive_B.py) takes as practitioners the agents of a unit's genetic acts whom the
     analyst gave a scientists record that is not `not_applicable`.
+
+25. **Very long series split by storyline.** A series with more than about 30 episode dossiers is coded
+    by storyline groups, so that every episode dossier is read: one facts coder per group and a joiner;
+    two analysts and an adjudicator per group for conflicts and judgements; a joiner writes the
+    series' portrayal and intervention outcome. Applied to Heroes (`trial100/heroes_split/`); Dark
+    Angel and Stargate Atlantis stay as coded.
+26. **Genetics as only the background.** A made or altered cause in the background puts what follows
+    from it on the genetic thread (an engineered virus behind a zombie world). A natural inborn kind
+    (people born with powers) counts only where the story ties the act to the kind's genetics at that
+    point: a gene test or DNA record, breeding, a cure, an experiment or a programme to change the
+    kind, an argument about heredity the story takes up; a label given elsewhere in the work is not
+    enough. A storyline with nothing on the thread is setting only: not a unit, no conflicts, no
+    portrayal; the series is judged on its other storylines. Facts sheet §2 (new row) and S1 (b);
+    sheet B conflicts §3 (genetic thread).

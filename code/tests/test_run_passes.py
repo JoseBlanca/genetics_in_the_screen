@@ -42,13 +42,17 @@ def test_plan_shape(tmp_path):
     held = [a for a in by("facts", 2) if "tt0083959" in a["works"]]
     assert len(held) == 2 and all(a["works"] == ["tt0083959"] for a in held)
     assert len(by("enrich", 2)) == 1  # enrichment is done once, whatever the coding
-    assert {a["track"] for a in by("conflicts", 1)} == {"A", "B"}
-    assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 1)) == 2
+    # phase 1: sheets A and B, and the redo on the chosen sheet with the phase-2 team
+    assert {a["track"] for a in by("conflicts", 1)} == {"A", "B", "chosen"}
+    assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 1)) == 3
     assert sum(a["coder"] == "adjudicator" for a in by("conflicts", 2)) == 2
     assert {a["track"] for a in by("tags", 2)} == {"chosen"}
-    assert len(by("judgements", 1)) == 4 and len(by("judgements", 2)) == 6
+    assert len(by("judgements", 1)) == 7 and len(by("judgements", 2)) == 6
     assert sum(a["coder"] == "adjudicator" for a in by("judgements", 2)) == 2
-    assert not any(a["coder"] == "adjudicator" for a in by("judgements", 1))
+    assert [a["track"] for a in by("judgements", 1) if a["coder"] == "adjudicator"] == ["chosen"]
+    redo = [a for a in by("judgements", 1) if a["track"] == "chosen"]
+    assert [a["model"] for a in redo] == ["opus", "opus", "opus"]
+    assert [a["model"] for a in by("judgements", 1) if a["track"] == "B"] == ["opus", "sonnet"]
 
 
 def test_gates_and_render(tmp_path, capsys):
@@ -100,3 +104,25 @@ def test_choose(tmp_path, capsys):
     plan, state = rp.load(trial)
     a = next(a for a in plan["agents"] if a["stage"] == "tags" and a["phase"] == 2)
     assert rp.out_dir(trial, a, state).parent.name == "B"
+
+
+def test_revisers(tmp_path):
+    trial = make_trial(tmp_path)
+    plan, state = rp.load(trial)
+    state["chosen_sheet"] = "B"
+    adj = [a for a in plan["agents"] if a["coder"] == "adjudicator"]
+    # judgements reviser: own template, judgements output, reads the settled judgements
+    jadj = next(a for a in adj if a["stage"] == "judgements")
+    jrev = rp.reviser(jadj)
+    assert rp.template(jrev) == "judgements_reviser"
+    i = jrev["works"][0]
+    assert rp.output(trial, jrev, state, i).name == f"{i}.judgements.json"
+    assert rp.output(trial, jrev, state, i).parent.name.endswith("-rev")
+    ins = rp.inputs_for(trial, plan, state, jrev, i)
+    assert "judgements adjudicated" in ins and "conflicts" in ins
+    assert not any(k.startswith("judgements analyst") for k in ins)
+    # conflicts reviser still reads the analysts and the settled conflicts
+    crev = rp.reviser(next(a for a in adj if a["stage"] == "conflicts" and a["phase"] == 1))
+    ins = rp.inputs_for(trial, plan, state, crev, crev["works"][0])
+    assert "conflicts adjudicated" in ins and "conflicts analyst 1" in ins
+    assert rp.output(trial, crev, state, crev["works"][0]).name.endswith(".conflicts.json")

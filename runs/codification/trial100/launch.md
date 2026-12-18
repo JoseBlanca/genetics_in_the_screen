@@ -326,3 +326,15 @@ compare_judgements_p2.py): elements α 0.94, directions 0.92, portrayal 0.89 (12
 values, whole works and units, the same), intervention outcome 0.86. 848 adjudication records.
 Settled whole-work portrayal: 50 negative, 16 mixed, 8 positive, 6 neutral. Heroes: both analysts
 read about 15 of 77 episode dossiers.
+
+## Revision pass and phase-1 redo (2026-12-18)
+
+Curator: finish the long-series fix, revise the phase-2 judgements for decisions 22–24, redo the 20
+phase-1 works on the current sheet B with the phase-2 team, then freeze the sheets (later problems
+batched), run the derivations, and do a ten-work validity check.
+- Phase-2 judgements revision: `uv run code/run_passes.py revise --trial runs/codification/trial100 --stage judgements --phase 2`
+  (template `prompts/judgements_reviser.md`; outputs `judgements/B/judg-p2-bNN-chosen-rev/`). Batch
+  b19 (Heroes only) not launched: `heroes_split/` replaces it.
+- Phase-1 redo: new track `chosen` for phase-1 conflicts and judgements (two Opus analysts and an
+  adjudicator; `conf-p1-bNN-chosen-*`, `judg-p1-bNN-chosen-*`), on the phase-1 facts (coder 1).
+  The old A/B phase-1 codings stay for the sheet comparison.
