@@ -141,3 +141,6 @@ Ten-work check verdicts (curator, 2026-12-18):
   the counselling).
 - *Terminus*: negative accepted (curator does not know the film); keep low confidence; flag the
   dossier for more sources (fuller plot, subtitles) and keep `cloning` only if they confirm it.
+- Left by the third batch: Heroes acts 17, 97 and Omega Man acts 5, 11 (ordinary cures not on the
+  revisers' lists; facts still genetic); missing directions in Virus (Rankin) and The Lottery (the
+  lottery physicians).

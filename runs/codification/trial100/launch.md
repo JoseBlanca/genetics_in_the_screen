@@ -378,3 +378,12 @@ Wounded positive→neutral (decision 29). Main acts restored as unmarked in 10 w
 was overruled in most settled cases (genetic_discrimination 25, hereditary_disease 15, mutants 14,
 human_experimentation 14). `eugenic_enhancement` missing from 9 phase-1 hand files: coded by
 `batch2-eugenh`.
+
+## Third revision batch and final derivations (2026-12-18)
+
+Decision 31 (ordinary medicine) applied by 7 revisers to the 27 works with a `biologic`-only act, plus
+Dune (curator: negative) and Heroes (decision 27). Validator and derivation now treat a
+create/transmit/modify coded `not_applicable` as non-genetic. Curator's ten-work corrections applied by
+`apply_check10.py` (batch3/curator/). `derive_all.py --batch3` → `derived_final/` (68 negative,
+18 mixed, 7 neutral, 6 positive, 1 not applicable); final tags in `derived_final/tags_settled/`.
+Report: `report.md`.
