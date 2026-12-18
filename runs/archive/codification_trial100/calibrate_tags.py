@@ -1,7 +1,7 @@
 """Calibrate the derived tags of the 100 settled works against the hand-coded tags.
 
 Derived tags: derived/tags/<id>.tags.json, written by
-    uv run runs/codification/trials/tags/derive_tags.py --works derived/works.json \
+    uv run code/codification/derive_tags.py --works derived/works.json \
         --conflicts-dir derived/c --root . --out derived/tags
 (run derive_all.py first). They use the settled facts and conflicts.
 
@@ -28,7 +28,7 @@ OUT = HERE / "derived"
 def main():
     plan = json.loads((HERE / "plan.json").read_text())
     titles = {w["imdb_id"]: w["title"] for w in json.loads((HERE / "works.json").read_text())["works"]}
-    obtained = json.loads((TAGS / "tag_list.json").read_text())["obtained"]
+    obtained = json.loads((ROOT / "docs/agent_docs/sheets/B/tag_list.json").read_text())["obtained"]
     derived = {p.name.split(".")[0]: json.loads(p.read_text()) for p in (OUT / "tags").glob("*.tags.json")}
     hand = defaultdict(dict)   # work -> coder -> tags
     phase = {}

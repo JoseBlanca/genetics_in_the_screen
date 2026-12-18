@@ -16,6 +16,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 from derive_all import settled  # noqa: E402
 
 CAP = 470_000
@@ -29,7 +30,7 @@ def rel(p):
 def tag_items():
     """{work: [(tag, rule value, rule basis, {coder: value})]} where rule and hand majority differ or tie."""
     plan = json.loads((HERE / "plan.json").read_text())
-    obtained = json.loads((ROOT / "runs/codification/trials/tags/tag_list.json").read_text())["obtained"]
+    obtained = json.loads((ROOT / "docs/agent_docs/sheets/B/tag_list.json").read_text())["obtained"]
     hand, files = defaultdict(dict), defaultdict(list)
     for a in plan["agents"]:
         if a["stage"] != "tags":

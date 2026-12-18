@@ -1,3 +1,4 @@
+import sys
 """Tests for derive_tags.py and compare_tags.py on fixtures. Run: uv run scripts_scratch/test_tags.py"""
 import json, shutil, sys
 from pathlib import Path
@@ -5,6 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TAGS = HERE.parent
 sys.path.insert(0, str(TAGS))
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 import derive_tags as D
 import compare_tags as C
 
@@ -12,7 +14,7 @@ FIX = HERE / "fixtures"
 if FIX.exists():
     shutil.rmtree(FIX)
 FIX.mkdir()
-TL = json.loads((TAGS / "tag_list.json").read_text())
+TL = json.loads((TAGS.parents[3] / "docs/agent_docs/sheets/B/tag_list.json").read_text())
 WANTED = D.derived_tags(TL)
 
 

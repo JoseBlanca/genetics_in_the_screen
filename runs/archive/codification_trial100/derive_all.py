@@ -19,8 +19,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "runs/codification/trials/judgements"))
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 import derive_common as C  # noqa: E402
-import derive_B as D  # noqa: E402
+import derive_portrayal as D  # noqa: E402
 
 HEROES = "tt0813715"
 OUT = HERE / "derived"

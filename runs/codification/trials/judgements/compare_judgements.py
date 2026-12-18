@@ -32,8 +32,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 import derive_A  # noqa: E402
-import derive_B  # noqa: E402
+import derive_portrayal as derive_B  # noqa: E402
 import derive_common as C  # noqa: E402
 
 NA = C.NA

@@ -34,8 +34,9 @@ from itertools import combinations
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TAG_LIST = HERE / "tag_list.json"
-DERIVED_DIR = HERE / "derived"
+ROOT = HERE.parents[1]
+TAG_LIST = ROOT / "docs/agent_docs/sheets/B/tag_list.json"
+DERIVED_DIR = ROOT / "runs/codification/trials/tags/derived"
 TEAMS = {"A": ["A1", "A2"], "B": ["B1", "B2"]}
 CODERS = TEAMS["A"] + TEAMS["B"]
 YN = ("yes", "no")

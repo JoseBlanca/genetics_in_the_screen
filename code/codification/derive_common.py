@@ -15,10 +15,11 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
-WORKS_JSON = HERE / "works.json"
-CONFLICTS_DIR = HERE / "conflicts"
-DEFAULT_SCOPE = HERE / "scope_groups.json"   # optional {"tt…": ["genetics", "nature_nurture", …]}
+ROOT = HERE.parents[1]
+TRIALS = ROOT / "runs/codification/trials/judgements"  # defaults: the 21-work trial; callers set these
+WORKS_JSON = TRIALS / "works.json"
+CONFLICTS_DIR = TRIALS / "conflicts"
+DEFAULT_SCOPE = TRIALS / "scope_groups.json"   # optional {"tt…": ["genetics", "nature_nurture", …]}
 
 NA = "not_applicable"
 SENTINELS = {"none", "not_stated", "not_applicable", "unknown", ""}

@@ -3,7 +3,7 @@
 Gathers each batch's two coders per sheet into `compare/tags_p1/{A1,A2,B1,B2}` (symlinks; c1 is
 Sonnet, c2 Haiku), writes the derived tags of the Opus fact coding (from the facts comparison's
 profiles) into `compare/tags_p1/derived/`, and runs the tags trial's comparison
-(`runs/codification/trials/tags/compare_tags.py`): α per tag within each sheet and across, and the
+(`code/codification/compare_tags.py`): α per tag within each sheet and across, and the
 calibration of the derived tags against the hand values.
 
 Usage: uv run runs/codification/trial100/compare_tags.py   (after compare_facts.py)
@@ -37,8 +37,8 @@ def main():
     der.mkdir(parents=True, exist_ok=True)
     for w, prof in facts_cmp["profiles"]["c1"].items():
         (der / f"{w}.tags.json").write_text(json.dumps({"imdb_id": w, "tags": prof["tags"]}, indent=1) + "\n")
-    subprocess.run([sys.executable, str(ROOT / "runs/codification/trials/tags/compare_tags.py"), str(out),
-                    "--derived", str(der), "--tag-list", str(ROOT / "runs/codification/trials/tags/tag_list.json")],
+    subprocess.run([sys.executable, str(ROOT / "code/codification/compare_tags.py"), str(out),
+                    "--derived", str(der), "--tag-list", str(ROOT / "docs/agent_docs/sheets/B/tag_list.json")],
                    check=True)
 
 

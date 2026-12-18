@@ -1,7 +1,7 @@
 # Tags sheet (B, trial draft 1, 2026-12-16)
 
 You tag one work from its dossier (`works/dossiers/<id>.md`). Output: `<imdb_id>.tags.json` as in
-`coder_format.md`: every tag below `yes` or `no`, one evidence line per `yes`, `doubts` (or `[]`).
+`tags_format.md`: every tag below `yes` or `no`, one evidence line per `yes`, `doubts` (or `[]`).
 Sources: [TR] `tags_review.md` · [PS4] `pipeline_spec.md` §4 · [F-Ev] / [F-Un] `1_foundations.md`
 Evidence / Units · [2§5] `2_facts.md` §5 · [Rub] the site rubric's theme rule · [Dr] the draft tag list.
 

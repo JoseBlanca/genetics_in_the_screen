@@ -18,6 +18,7 @@ ROOT = HERE.parents[2]
 JDIR = ROOT / "runs/codification/trials/judgements"
 sys.path.insert(0, str(JDIR))
 import compare_judgements as CJ  # noqa: E402
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 import derive_common as C  # noqa: E402
 
 

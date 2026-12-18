@@ -102,12 +102,12 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
+ROOT = HERE.parents[1]
 WORKS_JSON = ROOT / "runs/codification/trials/judgements/works.json"
 CONFLICTS_DIR = ROOT / "runs/codification/trials/judgements/conflicts"
-METADATA_JSON = HERE / "metadata.json"
-TAG_LIST = HERE / "tag_list.json"
-OUT_DIR = HERE / "derived"
+METADATA_JSON = ROOT / "runs/codification/trials/tags/metadata.json"
+TAG_LIST = ROOT / "docs/agent_docs/sheets/B/tag_list.json"
+OUT_DIR = ROOT / "runs/codification/trials/tags/derived"
 
 DERIVED_KINDS = ("derived_facts_conflicts", "derived_metadata")
 MADE_ORIGINS = {"engineered", "assembled", "cloned", "selected", "assisted"}

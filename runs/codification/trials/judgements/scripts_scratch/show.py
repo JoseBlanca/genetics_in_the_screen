@@ -1,6 +1,8 @@
+from pathlib import Path
 import sys, json
 sys.path.insert(0, '.')
-import derive_common as C, derive_A, derive_B
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
+import derive_common as C, derive_A, derive_portrayal as derive_B
 coder, wid = sys.argv[1], sys.argv[2]
 mod = derive_A if coder.startswith('A') else derive_B
 facts, conf = C.work_inputs(wid)

@@ -29,3 +29,5 @@ The trial scripts stay with their trials (`runs/codification/trials/`, same dept
 one-off scripts of `runs/codification/trials/round0/` and of the archive still point to the old
 layout; they are kept as records.
 | `runs/codification/trial100/` (moved 2026-12-18, trial closed) | `runs/archive/codification_trial100/` |
+| `runs/codification/trials/judgements/derive_common.py`, `derive_B.py`; `runs/codification/trials/tags/derive_tags.py`, `compare_tags.py` (moved 2026-12-18) | `code/codification/derive_common.py`, `derive_portrayal.py`, `derive_tags.py`, `compare_tags.py` |
+| `runs/codification/trials/tags/tag_list.json`, `coder_format.md` | `docs/agent_docs/sheets/B/tag_list.json`, `tags_format.md` |

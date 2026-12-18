@@ -8,8 +8,8 @@ Usage:
 PATH is a `<imdb_id>.facts.json` file or a folder of them. Exit status 1 if any file has errors.
 
 Passes: `facts` (sheet `docs/agent_docs/sheets/facts.md`, format `facts_format.md`). The other
-passes keep their trial checks for now (`trials/judgements/derive_common.py`,
-`trials/tags/compare_tags.py`); they move here as their sheets are frozen.
+passes keep their trial checks for now (`code/codification/derive_common.py`,
+`code/codification/compare_tags.py`).
 
 Filling (curator, 2026-12-16): coders may leave out any slot at its default; `--fill` writes it in
 and lists what it filled, so the stored file is complete and has no null. A slot whose value is a

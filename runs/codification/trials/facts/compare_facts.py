@@ -41,6 +41,7 @@ ROOT = HERE.parents[3]
 sys.path.insert(0, str(TRIALS / "judgements"))
 sys.path.insert(0, str(TRIALS / "tags"))
 
+sys.path.insert(0, next(str(p / "code/codification") for p in Path(__file__).resolve().parents if (p / "code/codification").is_dir()))
 import derive_common as dc  # noqa: E402
 import derive_tags as dt  # noqa: E402
 from compare_tags import alpha  # noqa: E402
