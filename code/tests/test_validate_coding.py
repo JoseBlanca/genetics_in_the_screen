@@ -244,3 +244,10 @@ def test_story_end_has_no_default():
     p = next(x for x in d["participants"] if "abstract" not in x)
     del p["story_end"]
     assert has(check(d), "missing story_end (no default: write it)")
+
+
+def test_create_coded_not_applicable_is_not_genetic():
+    # ordinary IVF or ordinary medicine (curator, 2026-12-18)
+    assert not vc.is_genetic({"act": "create", "technique": ["not_applicable"], "by_heredity": "no"}, {})
+    assert vc.is_genetic({"act": "create", "technique": ["not_applicable"], "by_heredity": "yes"}, {})
+    assert vc.is_genetic({"act": "create", "technique": ["assisted_reproduction"]}, {})

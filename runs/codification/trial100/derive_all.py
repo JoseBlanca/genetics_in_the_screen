@@ -8,7 +8,8 @@ Settled inputs:
 Output: derived/c (conflicts links), derived/j (judgements links, <id>.derived.json,
 derive_report_B.json), derived/works.json, derived/summary.md.
 With --batch2: the second revision batch's outputs (batch2/<agent>/) replace the judgements, and its
-revised fact files the facts, where present; output in derived_b2/.
+revised fact files the facts, where present; output in derived_b2/. With --batch3: also the third
+batch and the curator's corrections (batch3/); output in derived_final/.
 """
 import json
 import os
@@ -80,13 +81,28 @@ def batch2(works):
     return works
 
 
+def batch3(works):
+    """Overlay the third batch (batch3/batch3-bNN/, then batch3/curator/) where present."""
+    dirs = sorted((HERE / "batch3").glob("batch3-b*")) + [HERE / "batch3/curator"]
+    for d in dirs:
+        for j in d.glob("*.judgements.json"):
+            w = j.name.split(".")[0]
+            phase, f0, c, _ = works[w]
+            f = d / f"{w}.facts.json"
+            works[w] = (phase, f if f.exists() else f0, c, j)
+    return works
+
+
 def main():
     global OUT
     use_b2 = "--batch2" in sys.argv
     works = settled()
-    if use_b2:
+    if use_b2 or "--batch3" in sys.argv:
         works = batch2(works)
         OUT = HERE / "derived_b2"
+    if "--batch3" in sys.argv:
+        works = batch3(works)
+        OUT = HERE / "derived_final"
     titles = {w["imdb_id"]: w["title"] for w in json.loads((HERE / "works.json").read_text())["works"]}
     cdir, jdir = OUT / "c", OUT / "j"
     cdir.mkdir(parents=True, exist_ok=True)

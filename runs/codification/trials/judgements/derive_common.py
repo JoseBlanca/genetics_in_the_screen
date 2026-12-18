@@ -164,13 +164,15 @@ class Facts:
         genetic (curator, 2026-12-16)."""
         if a.get("act") == "argue":
             return False
-        if a.get("act") in GENETIC_ACTS:
-            return True
         if a.get("by_heredity") == "yes":
             return True
         tech = [t for t in as_list(a.get("technique")) if t != NA]
         if tech:
             return True
+        if a.get("act") in GENETIC_ACTS:
+            # a create/transmit/modify coded `not_applicable` is ordinary IVF or ordinary medicine
+            # (curator, 2026-12-18); with no technique at all it stays genetic
+            return "technique" not in a
         if a.get("act") in ("discover", "reveal", "conceal"):
             traits = [t for t in as_list(a.get("trait")) if t not in ("none", NA)]
             # trait not_stated on a reveal: the coder judged it a genetic fact

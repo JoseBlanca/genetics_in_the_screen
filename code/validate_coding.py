@@ -190,9 +190,13 @@ def is_genetic(a, parts):
     act = a.get("act")
     if act == "argue":
         return False
-    if act in GENETIC_ACTS or a.get("by_heredity") == "yes":
+    if a.get("by_heredity") == "yes":
         return True
-    return bool([t for t in as_list(a.get("technique", NA)) if t != NA])
+    tech = [t for t in as_list(a.get("technique", NA)) if t != NA]
+    if act in GENETIC_ACTS:
+        # ordinary IVF and ordinary medicine are coded `not_applicable` (curator, 2026-12-18)
+        return bool(tech) or "technique" not in a
+    return bool(tech)
 
 
 def fill_participant(p, rep, where):
@@ -465,8 +469,8 @@ def check_action(a, parts, actions, labels, rep):
         if [t for t in as_list(a.get("technique", [])) if t != NA] or [t for t in as_list(a.get("trait", [])) if t != NONE]:
             rep.err(w, "an argue is never genetic: technique not_applicable, trait none")
     if act in GENETIC_ACTS:
-        if set(as_list(a.get("technique", []))) <= {NA}:
-            rep.err(w, f"a {act} is genetic: technique cannot be not_applicable")
+        if set(as_list(a.get("technique", []))) <= {NA} and a.get("by_heredity") == "yes":
+            rep.err(w, f"a {act} by_heredity is genetic: technique cannot be not_applicable")
         if a.get("expression") == NA and a.get("agency") not in NO_WILL:  # a virus or instinct predicts nothing
             rep.warn(w, f"expression not_applicable on a {act}: as_predicted, partly, contrary or not_shown?")
     if not is_genetic(a, parts) and act not in SPEECH:
