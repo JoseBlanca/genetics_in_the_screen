@@ -57,6 +57,13 @@ def check_entry(entry, path: Path, validator: Draft202012Validator) -> list[str]
                 errors.append("scope/prominence must be plot_theme or mention exactly when groups include genetics")
             if ("nature_nurture" in scope["groups"]) == (scope.get("nature_nurture") == "not_applicable"):
                 errors.append("scope/nature_nurture must be set exactly when groups include nature_nurture")
+            if "relevance" in scope and (
+                    bool({"genetics", "eugenics"} & set(scope["groups"])) == (scope["relevance"] == "not_applicable")):
+                errors.append("scope/relevance must be not_applicable exactly when groups include neither genetics nor eugenics")
+            if scope.get("relevance") == "mention" and scope.get("prominence") == "plot_theme":
+                errors.append("scope/relevance mention contradicts prominence plot_theme")
+            if scope.get("relevance") in ("central", "relevant") and scope.get("prominence") == "mention":
+                errors.append("scope/relevance central or relevant contradicts prominence mention")
         rated = isinstance(scope, dict) and (
             ("genetics" in scope.get("groups", []) and scope.get("prominence") == "plot_theme")
             or "eugenics" in scope.get("groups", []))

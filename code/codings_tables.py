@@ -1,0 +1,145 @@
+"""Build analysis tables from the settled codings in works/codings/ (the JSON files are the source;
+these tables can be rebuilt at any time and are never edited).
+
+Usage: uv run code/codings_tables.py [--codings works/codings] [--out results/codings]
+
+Writes one CSV per table (UTF-8, one row per item; lists joined with "|"):
+    works.csv          one row per work: entry metadata, scope, relevance, the derived values
+    units.csv          one row per storyline of a series coded in units
+    storylines.csv     the scope check's storylines (series) with their relevance
+    actions.csv        the fact coding's actions, with `genetic` (the validator's is_genetic)
+    participants.csv   the fact coding's participants
+    conflicts.csv      the settled conflict entries
+    judgements.csv     element judgements, with their direction where there is one
+    scientists.csv     the scientist records of the judgements
+    practitioners.csv  the derivation's practitioners (per unit where coded in units)
+    tags.csv           one row per work and tag
+Load them with pandas (`uv run --with pandas python`): pd.read_csv("results/codings/works.csv").
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "code"))
+import validate_coding as vc  # noqa: E402
+
+NA = "not_applicable"
+
+
+def cell(v):
+    if isinstance(v, list):
+        return "|".join(cell(x) for x in v)
+    if isinstance(v, dict):
+        return json.dumps(v, ensure_ascii=False)
+    return "" if v is None else str(v)
+
+
+def load(p):
+    return json.loads(Path(p).read_text())
+
+
+def per_unit(value, unit_key="unit"):
+    """A field that is one object or a list of per-unit objects → [(unit, object)]."""
+    if isinstance(value, list):
+        return [(v.get(unit_key, NA), v) for v in value]
+    if isinstance(value, dict):
+        return [(value.get(unit_key, NA), value)]
+    return [(NA, {"value": value})]
+
+
+def build(codings: Path) -> dict[str, list[dict]]:
+    T = {k: [] for k in ("works", "units", "storylines", "actions", "participants", "conflicts",
+                         "judgements", "scientists", "practitioners", "tags")}
+    for d in sorted(p for p in codings.iterdir() if p.is_dir()):
+        i = d.name
+        meta = load(d / "meta.json")
+        scope = load(d / "scope.json")
+        e = load(ROOT / "works/entries" / f"{i}.json")
+        rated = meta["track"] == "full"  # decision 32: nature versus nurture only is not rated
+        der = load(d / "derived.json") if rated and (d / "derived.json").exists() else {}
+        jud = load(d / "judgements.json") if (d / "judgements.json").exists() else {}
+        whole = [v for u, v in per_unit(jud.get("portrayal", [])) if u == NA]
+        io = [v for u, v in per_unit(jud.get("intervention_outcome", {})) if u == NA]
+        T["works"].append({
+            "imdb_id": i, "title": e["title"]["en"], "year": e.get("year"), "type": e["type"],
+            "track": meta["track"], "groups": scope["groups"], "relevance": scope["relevance"],
+            "nature_nurture": scope["nature_nurture"],
+            "overall_portrayal": der.get("overall_portrayal", "not_rated"),
+            "analyst_portrayal": whole[0]["value"] if whole and rated else "not_rated",
+            "science_valence": der.get("science_valence", "not_rated"),
+            "intervention_outcome": io[0].get("value", NA) if io and rated else "not_rated",
+            "count_check": der.get("count_check", NA), "what_makes_us": der.get("what_makes_us", NA),
+            "identity_stance": der.get("identity_stance", NA), "confidence": meta.get("confidence", NA),
+            "n_units": len(der.get("by_unit", [])), "run": meta["run"], "rules_version": meta["rules_version"],
+            "curator_notes": meta.get("curator", [])})
+        for u in der.get("by_unit", []):
+            T["units"].append({"imdb_id": i, "unit": u["unit"], "kind": u.get("kind", NA),
+                               "overall_portrayal": u["overall_portrayal"], "science_valence": u["science_valence"],
+                               "what_makes_us": u.get("what_makes_us", NA), "identity_stance": u.get("identity_stance", NA)})
+        for s in scope.get("storylines", []):
+            T["storylines"].append({"imdb_id": i, **{k: s.get(k, "") for k in ("label", "relevance", "content")},
+                                    "episodes": s.get("episodes", [])})
+        if (d / "facts.json").exists():
+            F = load(d / "facts.json")
+            parts = {p["id"]: p for p in F["participants"]}
+            for a in F["actions"]:
+                T["actions"].append({"imdb_id": i, "order": a["order"], "unit": a.get("unit", NA), "act": a["act"],
+                                     "genetic": "yes" if vc.is_genetic(a, parts) else "no",
+                                     **{k: a.get(k, NA) for k in ("technique", "trait", "purpose", "motive", "agents",
+                                                                  "instigator", "agency", "by_heredity", "experimental",
+                                                                  "success", "backstory", "revealed_late", "stance")},
+                                     "patients": [p["id"] for p in a.get("patients", [])]})
+            for p in F["participants"]:
+                T["participants"].append({"imdb_id": i, **{k: p.get(k, NA) for k in (
+                    "id", "name", "kind", "abstract", "expertise", "affiliation", "narrative_role", "origin",
+                    "genetic_status", "gender", "life_stage", "warmth", "story_end", "units")}})
+        if (d / "conflicts.json").exists():
+            for c in load(d / "conflicts.json")["entries"]:
+                T["conflicts"].append({"imdb_id": i, **{k: c.get(k, NA) for k in (
+                    "unit", "code", "conflict", "centrality", "answer", "mode", "borne_out", "violator", "acts")}})
+        if jud:
+            dirs = {(x["element"], str(x["ref"]), x.get("unit", NA)): x["direction"] for x in jud.get("directions", [])}
+            for j in jud.get("judgements", []):
+                T["judgements"].append({"imdb_id": i, "element": j["element"], "ref": j["ref"],
+                                        "unit": j.get("unit", NA), "value": j["value"], "source": j["source"],
+                                        "minimum_set": j.get("minimum_set", NA),
+                                        "direction": dirs.get((j["element"], str(j["ref"]), j.get("unit", NA)), "")})
+            for s in jud.get("scientists", []):
+                T["scientists"].append({"imdb_id": i, **{k: s.get(k, NA) for k in (
+                    "participant", "unit", "expertise", "weighs_people_first", "turn_after", "description")}})
+        for unit, src in [(NA, der)] + [(u["unit"], u) for u in der.get("by_unit", [])]:
+            for p in src.get("practitioners", []) or []:
+                T["practitioners"].append({"imdb_id": i, "unit": unit, **{k: p.get(k, NA) for k in (
+                    "participant", "central", "role", "research_purpose", "purpose_valence", "framing", "affiliation")}})
+        if (d / "tags.json").exists():
+            for t, v in load(d / "tags.json")["tags"].items():
+                T["tags"].append({"imdb_id": i, "tag": t, "value": v})
+    return T
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--codings", default=str(ROOT / "works/codings"))
+    ap.add_argument("--out", default=str(ROOT / "results/codings"))
+    a = ap.parse_args(argv)
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    for name, rows in build(Path(a.codings)).items():
+        cols = list(dict.fromkeys(k for r in rows for k in r)) or ["imdb_id"]
+        with open(out / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=cols)
+            w.writeheader()
+            for r in rows:
+                w.writerow({k: cell(r.get(k, "")) for k in cols})
+        print(f"{name:14s} {len(rows):6d} rows")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

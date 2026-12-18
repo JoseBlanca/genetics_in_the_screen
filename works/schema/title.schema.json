@@ -474,7 +474,7 @@
       ]
     },
     "scope": {
-      "description": "Which of the site's groups the title belongs to (see agents/evaluate_titles.md, 'Scope'). groups: one or more of genetics, eugenics, nature_nurture, forensics. prominence: for the genetics group, plot_theme if removing the genetic element would change the story, mention if not; not_applicable outside the genetics group. nature_nurture: for that group, what the story favours. An empty groups list means the title is out of scope: kept in the database, not published.",
+      "description": "Which of the site's groups the title belongs to (see agents/evaluate_titles.md, 'Scope'). groups: one or more of genetics, eugenics, nature_nurture, forensics. prominence: for the genetics group, plot_theme if removing the genetic element would change the story, mention if not; not_applicable outside the genetics group. nature_nurture: for that group, what the story favours. An empty groups list means the title is out of scope: kept in the database, not published. relevance (optional until the scope check has run): how relevant the genetics and eugenics content is to the plot.",
       "oneOf": [
         {
           "const": "pending"
@@ -516,6 +516,15 @@
                 "nature",
                 "nurture",
                 "both",
+                "not_applicable"
+              ]
+            },
+            "relevance": {
+              "description": "How relevant the genetics and eugenics content is to the plot (evaluate_titles.md, 'Relevance'; curator decision 2026-12-18): central (the story is about it), relevant (a storyline, recurring element or turning point), mention (a line, a scene or a background detail); not_applicable when the title is in neither the genetics nor the eugenics group. Set by the codification pipeline's scope check; absent until then.",
+              "enum": [
+                "central",
+                "relevant",
+                "mention",
                 "not_applicable"
               ]
             },

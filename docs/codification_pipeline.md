@@ -7,18 +7,20 @@ rulings live elsewhere: the coder sheets in `docs/agent_docs/sheets/`, the scope
 `compare/clarification_decisions.md`. This document says who does what, in what order, and where the
 results go.
 
-Status: draft. Items marked **to build** do not exist yet.
+Status: built, not yet run on new works (2026-12-18). Driver `code/codify.py` (its docstring lists
+the commands); prompt templates `docs/agent_docs/prompts/`; derivation and tag scripts
+`code/codification/`; tables `code/codings_tables.py`.
 
 ## Overview
 
 | Step | Who | Reads | Writes | Check before the next step |
 |---|---|---|---|---|
-| 0. Scope check | 1 agent per batch | entry scope, dossier, dialogue | `scope.json` | curator reviews every change and doubt |
+| 0. Scope check | 2 Opus agents, blind | dossier, dialogue | `scope.json` | the script compares; the curator rules on every difference |
 | 1. Dossier enrichment | 1 agent (Sonnet; Opus for series) | dossier, sources, dialogue | `<id>.enrichment.md`, episode dossiers | thin dossiers flagged |
 | 2. Facts | 1 Opus coder | dossier, enrichment, sheets | `facts.json` | fact validator |
 | 3. Conflicts | 2 Opus analysts, 1 Opus adjudicator | facts, dossier, sheets | `conflicts.json` | validator |
 | 4. Judgements | 2 Opus analysts, 1 Opus adjudicator | facts, conflicts, dossier, sheets | `judgements.json` | validator |
-| 5. Tags | 1 tagger; adjudicator for flagged cases | dossier, facts, conflicts, tag sheet | `tags.json` | rule flags settled |
+| 5. Tags | 1 Sonnet tagger; Opus adjudicator for flagged tags | dossier (tagger); facts too (adjudicator) | `tags.json` | rule flags settled |
 | 6. Derivation | script | facts, conflicts, judgements | `derived.json` | derivation check: errors go to a reviser |
 | 7. Curator spot-check | curator | plain summaries | verdicts | corrections applied, rule problems batched |
 
@@ -29,7 +31,8 @@ Batches of 5 works per agent (10 for tags); a long series is a batch of its own.
 The trial found that 2 works in 100 were out of scope, 1 was in the wrong group, and 8 were in scope
 only as nature versus nurture. Coding those works was wasted or wrong, so scope is checked first.
 
-An agent reads each work's entry scope, dossier and dialogue and answers:
+Two agents (`docs/agent_docs/scope_check.md`, prompt `scope.md`) read each work's dossier and
+dialogue, blind to the entry and to each other, and answer:
 - **In scope at all?** Some genetic science or technology, eugenics, or nature versus nurture as a
   main topic (the groups and their tests are in `evaluate_titles.md`). A story about who counts as
   family (a swapped baby, biological against social parents) is not nature versus nurture unless it
@@ -46,9 +49,15 @@ An agent reads each work's entry scope, dossier and dialogue and answers:
   blind; their differences go to the curator with the scenes.
 - **Doubts**, with the scenes that raise them.
 
-The agent proposes; the curator rules on every proposed change and every doubt, in the usual
-review: one work at a time, plot context, plain language. Rulings are applied to the entries through
-`code/update_entry.py`.
+`codify.py scope-compare` settles a work when both agents agree with each other and with the
+entry's groups and stance (and the entry's prominence does not contradict their relevance); every
+other work goes to `<run>/scope/questions.md`, with both answers, their reasons, evidence and doubts.
+The curator rules on those in the usual review (one work at a time, plot context, plain language);
+the rulings go in `<run>/scope/rulings.json` (`{id: {groups, relevance, nature_nurture, note}}`), and
+`scope-settle` writes the settled scope to `<run>/scope/settled/` and to the entry (through
+`update_entry`, with the relevance; a ruled scope as curator-reviewed). The entry's `scope.relevance`
+is optional until every entry has been through the scope check, so that the discovery runs, which
+write whole scopes, keep working.
 
 What follows from scope:
 
@@ -74,15 +83,16 @@ As in the trial, with the frozen sheet B:
   unreliable (α 0.18–0.45).
 
 Blindness: coders read only their sheets, the dossiers and their inputs: never `works/entries/`,
-`source_data/`, `docs/theory/`, `docs/rulings.md`, the other sheet, other agents' folders, or the
+`works/codings/`, `source_data/`, `docs/theory/`, `docs/rulings.md`, the other sheet, other agents' folders, or the
 web. Commit subjects name no work and no ruling while coders run.
 
 ## Step 6: derivation
 
-A script turns the judgements into the work's values: overall portrayal (by storyline in a series),
+`codify.py derive` turns the judgements into the work's values: overall portrayal (by storyline in a series),
 the outcome of genetic interventions, the practitioners, the science valence. Its check reports
 judgements that do not follow the carry-over tables; each such error goes to a reviser, who fixes the
-coding (the trial's last nine were fixed this way).
+coding (the trial's last nine were fixed this way): `render --stage revise`, one round per call,
+until `derive` reports none. `settle` then copies the settled files to `works/codings/`.
 
 ## Step 7: the curator spot-check
 
@@ -110,18 +120,22 @@ the values the site shows. Each work's settled coding is stored as JSON files, o
 
 ```
 works/codings/<imdb_id>/
-  scope.json        step 0: groups, prominence, stance, doubts and rulings
+  scope.json        step 0: groups, relevance, stance, storylines, and whether agreed or ruled
   facts.json
   conflicts.json
   judgements.json
   tags.json
   derived.json      the script's output
-  meta.json         rules version (git commit of the sheets), date, agents and models per step,
-                    curator corrections, confidence
+  meta.json         run, rules version (last commit of the sheets and scripts), date, track,
+                    source files, agents and models per step, curator notes, confidence
 ```
 
-The JSON files are the only source. Tables (pandas data frames, a DuckDB or SQLite file) are built
-from them by a script and can be rebuilt at any time; they are never edited. Agents' working output
+A nature-versus-nurture-only work has only `scope.json`, `tags.json` and `meta.json`. The JSON
+files are the only source. `code/codings_tables.py` builds CSV tables from them in
+`results/codings/` (works, units, storylines, actions, participants, conflicts, judgements,
+scientists, practitioners, tags), to load as data frames; they can be rebuilt at any time and are
+never edited. The trial's 98 in-scope works are already there (`runs/archive/codification_trial100/
+to_codings.py`; relevance `not_checked`, the curator's notes in `meta.json`). Agents' working output
 stays in `runs/<run>/` until it is settled, and only settled files are copied to `works/codings/`.
 
 ## Checks of validity
@@ -136,14 +150,11 @@ stays in `runs/<run>/` until it is settled, and only settled files are copied to
   *Jurassic Park*, *The Boys from Brazil*, cloning films), compare our reading with the scholars'.
   Film critics rarely judge the portrayal of genetics, so reviews are not used for this.
 
-## To build before the full run
+## Left before the full run
 
-1. The scope-check prompt and its review page (step 0).
-2. One production driver: `code/run_passes.py` already plans, renders, checks and gates steps 1–5;
-   it needs the tag adjudication, the derivation and its error loop, and the copy of settled files to
-   `works/codings/`. The derivation scripts move from `runs/codification/trials/judgements/` to
-   `code/`.
-3. The writer of `works/codings/` and the script that builds tables from it.
-4. A cost estimate from the trial's usage, per work and per step.
-5. The relevance field in the entry schema (approved; to add with the scope check). The rule on
-   genetic tests is in the sheets (2026-12-18); the sheets are frozen from here for production.
+1. A cost estimate from the trial's usage, per work and per step.
+2. The analyses of the trial's codings the curator asked for (2026-12-18), which may add
+   requirements.
+3. The fresh check: 10–20 new works straight through the driver.
+4. The relevance field becomes required in the entry schema once every entry has been through the
+   scope check.

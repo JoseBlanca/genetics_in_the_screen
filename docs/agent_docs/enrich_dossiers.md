@@ -22,7 +22,7 @@ Never edit `works/dossiers/<id>.md`, `works/entries/`, or any file outside the o
 1. `uv run code/enrich_context.py <id>` (add `--episodes` for a series): title, year, type, the
    dossier, the cached sources, the dialogue available, and a series' episodes with their IMDb ids.
    **Do not open `works/entries/`**: it holds the site's ratings, and enrichment is evidence written
-   blind to them. Do not open `source_data/`.
+   blind to them. Do not open `works/codings/` (the codings) or `source_data/`.
 2. The dossier, then the sources in `works/sources/<id>/` (the dossier's model may have invented
    details when the sources were thin: check every claim you take from it against a source).
 3. The dialogue (below).
