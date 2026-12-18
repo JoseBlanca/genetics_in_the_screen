@@ -146,3 +146,9 @@ Ten-work check verdicts (curator, 2026-12-18):
   lottery physicians).
 - Closed by the cleanup (2026-12-18, `batch4/`): the leftover acts and directions above; T5 (checker
   fixed for elements on both poles of an MT; the rest judged by `batch4-b02`); Kevin out of scope.
+
+Positive works reviewed (curator, 2026-12-18): *Brilliant*, *Doraemon: Nobita and the Birth of
+Japan*, *Babylon 5* "Darkness Ascending" and *The Escape* stay positive. *The Escape*: low confidence
+(favour towards eugenics, resting on the prologue); dossier rests on one Wikipedia summary: flag for
+more sources (reviews of 1914, intertitles), like *Terminus*. *Hamara Khandaan* out of scope and
+*Wounded* not rated (decision 32).
