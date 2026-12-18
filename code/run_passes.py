@@ -5,8 +5,8 @@ agent's prompt once its inputs are ready and the stage before it is approved, ch
 agents wrote, and reports where every work stands. The session launches each rendered prompt as a
 background agent with the model the plan names, and logs it in `<trial>/launch.md`.
 
-    uv run code/run_passes.py plan    --trial runs/codification/trial100
-    uv run code/run_passes.py status  --trial runs/codification/trial100
+    uv run code/run_passes.py plan    --trial runs/archive/codification_trial100
+    uv run code/run_passes.py status  --trial runs/archive/codification_trial100
     uv run code/run_passes.py render  --trial … --stage facts --phase 1     # → <trial>/rendered/…
     uv run code/run_passes.py check   --trial … --stage facts --phase 1 [--fill]
     uv run code/run_passes.py approve --trial … --stage facts --phase 1 --note "curator, 2026-12-17"

@@ -22,7 +22,7 @@ def make_trial(tmp_path):
     (trial / "prompts").mkdir(parents=True)
     works = [{"imdb_id": i, "title": i, "double_coded": n < 2, "held_out": n == 3} for n, i in enumerate(IDS)]
     (trial / "works.json").write_text(json.dumps({"works": works}))
-    shutil.copy(ROOT / "runs/codification/trial100/prompts/facts.md", trial / "prompts/facts.md")
+    shutil.copy(ROOT / "runs/archive/codification_trial100/prompts/facts.md", trial / "prompts/facts.md")
     (trial / "prompts/enrich.md").write_text("Enrich {WORKS} into {OUTDIR} as {AGENT}.\n")
     plan = rp.make_plan(trial, batch={"enrich": 2, "facts": 2})
     (trial / "plan.json").write_text(json.dumps(plan))

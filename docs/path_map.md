@@ -28,3 +28,4 @@ Read an old path through this table.
 The trial scripts stay with their trials (`runs/codification/trials/`, same depth as before). The
 one-off scripts of `runs/codification/trials/round0/` and of the archive still point to the old
 layout; they are kept as records.
+| `runs/codification/trial100/` (moved 2026-12-18, trial closed) | `runs/archive/codification_trial100/` |
