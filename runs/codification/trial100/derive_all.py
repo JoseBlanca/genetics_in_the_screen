@@ -82,8 +82,10 @@ def batch2(works):
 
 
 def batch3(works):
-    """Overlay the third batch (batch3/batch3-bNN/, then batch3/curator/) where present."""
-    dirs = sorted((HERE / "batch3").glob("batch3-b*")) + [HERE / "batch3/curator"]
+    """Overlay the third batch (batch3/batch3-bNN/, then batch3/curator/), then the cleanup
+    (batch4/batch4-b01/: leftover ordinary cures and directions; batch4/batch4-b02/: check gaps)."""
+    dirs = (sorted((HERE / "batch3").glob("batch3-b*")) + [HERE / "batch3/curator"]
+            + [HERE / "batch4/batch4-b01", HERE / "batch4/batch4-b02"])
     for d in dirs:
         for j in d.glob("*.judgements.json"):
             w = j.name.split(".")[0]

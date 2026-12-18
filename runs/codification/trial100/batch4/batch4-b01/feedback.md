@@ -1,0 +1,9 @@
+# batch4-b01 feedback
+
+**1. Heroes, unit "Shanti virus".** Acts 17 (Chandra's cure) and 97 (Bob says Claire's blood could cure the virus) get technique `not_applicable`. The cure is the antibody serum that the unit's other cure acts already treat as ordinary medicine, and the story never makes it genetic. Neither act was judged, had a direction, or was cited by an entry, so the only change is to the facts. The knowledge items YE and YL already point 0. Portrayal and intervention_outcome are unchanged.
+
+**2. The Omega Man.** Acts 5 ("everything on the shelves", which are drugs) and 11 (blood drawn for its antibodies, to make serum) get technique `not_applicable`. Act 5 stays judged because it is in the minimum set: the protagonist's act harms a Family member. It stays unmarked with direction 0, and its reason now cites rule 8. Act 11's judgement and direction had already been dropped. The doubt that flagged both acts is removed because it is now settled. Portrayal and outcome are unchanged (negative).
+
+**3. Virus: Rankin is not a practitioner as coded.** The enrichment says he and Garland "order and run the weapon programme", but the facts give him no act, and Garland alone is the instigator of act 2. He has no genetic act and is not judged. His expertise is authority, not scientist or clinician, so §10 gives him no record and I dropped it. The doubt now says the facts may be missing him as co-instigator of act 2; if he were added, he would get direction 1 like Garland.
+
+**4. The Lottery: the government physicians (GPH) are practitioners.** They carry out act 9, which tests the entrants for "genetic markers of disabling diseases" to choose who carries the embryos. That is a genetic test used to classify and select people, not only to identify them. I added direction 1 (D7) and kept their record. They stay unjudged (routine background), and the doubt is updated to say so. Portrayal and outcome are unchanged.

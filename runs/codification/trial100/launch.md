@@ -387,3 +387,12 @@ create/transmit/modify coded `not_applicable` as non-genetic. Curator's ten-work
 `apply_check10.py` (batch3/curator/). `derive_all.py --batch3` → `derived_final/` (68 negative,
 18 mixed, 7 neutral, 6 positive, 1 not applicable); final tags in `derived_final/tags_settled/`.
 Report: `report.md`.
+
+## Cleanup (2026-12-18)
+
+`batch4-b01` (opus): leftover ordinary cures (Heroes 17, 97; Omega Man 5, 11) and the Virus and
+Lottery scientist records. `batch4-b02` (opus): the nine check-gap judgements. Checker fix: an
+element on both poles of an MT carries `contested` (sheet B §4). `derive_all.py --batch3` overlays
+`batch4/`; only Kevin's reading is flagged; no portrayal changed. Kevin out of scope (entry patch,
+curator ruling of 2026-12-16 confirmed). Curator reviewing the six positive works one by one:
+Brilliant kept positive.

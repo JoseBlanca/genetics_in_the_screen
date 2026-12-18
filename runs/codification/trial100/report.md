@@ -67,12 +67,12 @@ figures could not: a shared misreading of a rule.
 
 ## Open items (`compare/pending_problems.md`)
 
-- **Derivation check gaps.** 9 errors in 5 works: the carry-over table has no rule for some
-  elements, so the checker or the files need fixing. Those works still derive.
-- ***Kevin*:** to take out of scope. *Terminus*: dossier needs more sources.
-- **Left by the revisers:** in *Heroes* (acts 17, 97) and *The Omega Man* (acts 5, 11), acts about
-  ordinary cures were not on the revisers' lists. The revisers flagged them: their fact coding
-  still counts them as genetic. Two directions are missing in *Virus* and *The Lottery*.
+- **Closed in the cleanup (2026-12-18, `batch4/`):** the check gaps (the checker now carries
+  `contested` to any element on both poles of a two-goods conflict, as the sheet says; the rest
+  judged by a reviser), so only *Kevin*'s no-genetic-thread reading is flagged; *Kevin* taken out of
+  scope in the database; the four leftover ordinary-cure acts in *Heroes* and *The Omega Man*; the
+  directions in *Virus* and *The Lottery*. No portrayal changed.
+- ***Terminus*:** dossier needs more sources.
 - **Main-act choices to confirm:** *Painkiller Jane*, *Mutant Mayhem*, *Criminal Minds*,
   *Heredity*.
 - **Before the site:** the site's tag schema, and the `eugenic_enhancement` tag in the site.

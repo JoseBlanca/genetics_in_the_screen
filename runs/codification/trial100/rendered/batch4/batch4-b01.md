@@ -1,0 +1,28 @@
+You are reviser batch4-b01 in a trial of the codification of fiction films and TV about genetics (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Four works have settled codings (facts, conflict entries, judgements). A few loose ends remain after the last revision. Fix exactly these and nothing else; do not re-judge the works.
+
+**Read, and read only:**
+1. `docs/agent_docs/sheets/B/judgements.md` (in full first), `docs/agent_docs/sheets/B/judgements_format.md`, `docs/agent_docs/sheets/B/judgements_appendix_directions.md`; `docs/agent_docs/sheets/facts.md` §2 (the rows "biological agent or drug" and `technique`) and `docs/agent_docs/sheets/facts_format.md`;
+2. for each work, the files listed with it; for Heroes, the episode dossiers in `works/dossiers/episodes/` that the enrichment file's table lists, when a point turns on an episode.
+
+Do not open any other file: not `works/entries/`, not `source_data/`, not `docs/theory/`, not `docs/rulings.md`, not the other sheet folder or any other file in `docs/agent_docs/`, nothing in `runs/` outside your own folder and the files listed below. Do not search the web or download anything.
+
+**Rule 8: ordinary medicine is not genetics** (facts §2 "biological agent or drug"; judgements §9). A medical treatment (vaccine, serum, antibodies, transfusion, stem cells, a cure) counts as a genetic act only when the story makes it genetic: made by genetic engineering, changes or repairs genes, or presented as genetic; or it is current genetics that is part of ordinary medicine shown as such. Otherwise it is ordinary medicine: set the act's `technique` to `["not_applicable"]` in a revised fact file; whoever only gives, makes, seeks or finds such medicine is not a practitioner by it; a direction on the act becomes `0` with a reason, and a judgement on it is dropped unless it is in the minimum set or a conflict entry carries it (then it stays, direction 0).
+
+**Tasks**
+
+1. *Heroes* (tt0813715), unit "Shanti virus": acts 17 (Chandra "developed a cure", an antibody) and 97 (Bob reveals Claire's regenerative blood could cure the virus) were missed when the unit's other cure acts were made ordinary. Apply rule 8 to them. Files: /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b01/tt0813715.facts.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b01/tt0813715.judgements.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/heroes_split/r26/conflicts/tt0813715.conflicts.json, works/dossiers/tt0813715.md, works/dossiers/tt0813715.enrichment.md.
+2. *The Omega Man* (tt0067525): acts 5 (Neville tried "everything on the shelves" on a captured Family member) and 11 (he draws Richie's blood for the serum) were missed when the film's other cure acts were made ordinary. Apply rule 8. Files: /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b06/tt0067525.facts.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b06/tt0067525.judgements.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/conflicts/B/conf-p2-b03-chosen-rev/tt0067525.conflicts.json, works/dossiers/tt0067525.md (and its .enrichment.md if it exists).
+3. *Virus* (tt0080768): Rankin (RK) has a `scientists` record but no participant direction. Per §10, either he is a practitioner (give him a direction with a reason) or not (fix his record per §10). Files: /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b05/tt0080768.facts.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b05/tt0080768.judgements.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/conflicts/B/conf-p1-b01-chosen-adj/tt0080768.conflicts.json, works/dossiers/tt0080768.md.
+4. *The Lottery* (tt3314228): the government physicians (GPH) have a `scientists` record but no participant direction. Same fix. Files: /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch2/batch2-b05/tt3314228.facts.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch3/batch3-b05/tt3314228.judgements.json, /Users/jose/analyses/film_and_genetics/runs/codification/trial100/conflicts/B/conf-p1-b07-chosen-adj/tt3314228.conflicts.json, works/dossiers/tt3314228.md (and its .enrichment.md if it exists).
+
+In each work also check whether `portrayal` or `intervention_outcome` must change because of your edits (unlikely); change them only if the evidence requires, with a reason.
+
+**Write**, in `/Users/jose/analyses/film_and_genetics/runs/codification/trial100/batch4/batch4-b01/` only:
+- one `<imdb_id>.judgements.json` per work: the input judgements with your changes (format of `judgements_format.md`; valid JSON, no null; `analyst`: batch4-b01). Keep the `adjudication` and `revision` lists and append to `revision` one record per change: `{"rule": 8|10, "item": "judgement"|"direction"|"scientist"|"portrayal"|"intervention_outcome"|"fact", "ref": "…", "unit": "<unit or not_applicable>", "change": "added"|"dropped"|"field", "field": "<field or \"\">", "before": "…", "after": "…", "reason": "<one sentence citing the evidence>"}` (rule 10 for tasks 3–4).
+- `<imdb_id>.facts.json` only when you change the fact coding (a full copy).
+- Check that each file parses and every reference exists (a short script in `scratch/`).
+- `feedback.md`: per task, what you decided and why (under 300 words).
+
+Helper files only in `scratch/`. Edit no file outside your folder. Never commit.
+
+**Final message:** in under 150 words: per task, the change made; the files you wrote.

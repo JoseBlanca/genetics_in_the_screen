@@ -321,7 +321,8 @@ def mv_redeemed(entry, pid):
 def carried_value(entry, element, ref, sheet):
     """What one entry carries to one element (J §9; sheet A §4, sheet B §4).
     Returns a judgement value, None (carries nothing), or "no_rule" (a case the tables leave
-    open: one act on both poles of an entry; B: a bearer of both ways of a WK)."""
+    open: an element on both ways of a WK in sheet B, or an act or cited item on both poles of a
+    WK in sheet A)."""
     fam = family(entry)
     if fam == "MV":
         if element == "action" and ref in {norm_ref("action", x) for x in as_list(entry.get("acts"))}:
@@ -338,11 +339,9 @@ def carried_value(entry, element, ref, sheet):
         return None
     answer = entry.get("answer")
     if len(on) > 1:
-        if element == "participant":
-            if fam == "MT" or sheet == "A":
-                return "contested"      # a bearer of both poles, whatever the answer
-            return "no_rule"            # B: a bearer of both ways of a WK
-        return "no_rule"                # one act or cited item on both poles
+        if fam == "MT" or (sheet == "A" and element == "participant"):
+            return "contested"          # an element on both poles of an MT, whatever the answer
+        return "no_rule"                # WK (B): a bearer, act or cited item on both ways
     if answer == "no_ending":
         return None
     if answer in ("pole_1", "pole_2"):

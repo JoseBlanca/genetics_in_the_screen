@@ -144,3 +144,5 @@ Ten-work check verdicts (curator, 2026-12-18):
 - Left by the third batch: Heroes acts 17, 97 and Omega Man acts 5, 11 (ordinary cures not on the
   revisers' lists; facts still genetic); missing directions in Virus (Rankin) and The Lottery (the
   lottery physicians).
+- Closed by the cleanup (2026-12-18, `batch4/`): the leftover acts and directions above; T5 (checker
+  fixed for elements on both poles of an MT; the rest judged by `batch4-b02`); Kevin out of scope.
