@@ -7,6 +7,8 @@ Settled inputs:
 
 Output: derived/c (conflicts links), derived/j (judgements links, <id>.derived.json,
 derive_report_B.json), derived/works.json, derived/summary.md.
+With --batch2: the second revision batch's outputs (batch2/<agent>/) replace the judgements, and its
+revised fact files the facts, where present; output in derived_b2/.
 """
 import json
 import os
@@ -59,8 +61,32 @@ def settled():
     return out
 
 
+def batch2(works):
+    """Swap in the second revision batch's judgements (and revised facts) where present."""
+    plan = json.loads((HERE / "batch2/plan.json").read_text())
+    missing = []
+    for a in plan:
+        d = HERE / "batch2" / a["name"]
+        for w in a["works"]:
+            j = d / f"{w}.judgements.json"
+            if not j.exists():
+                missing.append(w)
+                continue
+            f = d / f"{w}.facts.json"
+            phase, f0, c, _ = works[w]
+            works[w] = (phase, f if f.exists() else f0, c, j)
+    if missing:
+        print(f"batch2: no output yet for {len(missing)} works; their earlier files are used")
+    return works
+
+
 def main():
+    global OUT
+    use_b2 = "--batch2" in sys.argv
     works = settled()
+    if use_b2:
+        works = batch2(works)
+        OUT = HERE / "derived_b2"
     titles = {w["imdb_id"]: w["title"] for w in json.loads((HERE / "works.json").read_text())["works"]}
     cdir, jdir = OUT / "c", OUT / "j"
     cdir.mkdir(parents=True, exist_ok=True)

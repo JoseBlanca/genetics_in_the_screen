@@ -366,3 +366,15 @@ Overall portrayal: 64 negative, 21 mixed, 8 positive, 6 neutral, 1 not applicabl
 high confidence. Derived tags (`derive_tags.py` on the settled facts and conflicts, `derived/tags/`)
 calibrated against the hand tags by `calibrate_tags.py` (`derived/tags_calibration.md`): weak for
 several tags; brought to the curator as pending item 16.
+
+## Second revision batch (2026-12-18; decisions 27-30)
+
+15 revisers (`batch2.py`, `prompts/batch2.md`, outputs `batch2/batch2-bNN/`) applied decisions 27-29
+to all 100 settled judgements and settled 226 tag cases (rule vs hand disagreements and hand ties;
+decision 30). `derive_all.py --batch2` → `derived_b2/`: same 6 works with the known check errors;
+no derived portrayal changed; practitioners fewer in Wounded (2→0), The Lottery (7→6), Spermicide
+(5→4). Analyst outcome changes: Sexmission intervention outcome mixed→negative (decision 28),
+Wounded positive→neutral (decision 29). Main acts restored as unmarked in 10 works. Tags: the rule
+was overruled in most settled cases (genetic_discrimination 25, hereditary_disease 15, mutants 14,
+human_experimentation 14). `eugenic_enhancement` missing from 9 phase-1 hand files: coded by
+`batch2-eugenh`.

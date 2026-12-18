@@ -104,3 +104,15 @@ T5. **Derivation-check errors left in the settled phase-2 judgements (8, in 4 wo
     Angel* tt0204993: MX partner_of LO, act 100, RB genetic_parent_of RC; *V*: RY partner_of VA; phase-1 redo, *Mouse*: KH rearing_parent_of BR).
     Either the checker or the files. The derivations ran anyway (2026-12-18, `derived/`): these
     elements are reported and the rest of each work derives normally.
+
+## Found by the second revision batch (for the next look)
+
+B1. **No genetic act at all:** *Big Business* (a nurse mixing up babies): like *Kevin*, a candidate to
+    take out of scope.
+B2. **Contested elements dropped by an adjudicator before decision 27:** *Heroes* (Chandra's list: PI;
+    Fugitives: ZR), each judged `contested` by one analyst. Decision 27 keeps contested extras.
+B3. **Which act is the main one** (reviser's choice, flagged): *Painkiller Jane* (the virus's making vs
+    Jane's change), *Mutant Mayhem* (the ooze's making vs the spill that makes the Turtles),
+    *Criminal Minds* and *Heredity* (a natural inheritance taken as the main act).
+B4. *The Lottery* stays `mixed` after decision 29: the scientists remain practitioners through their
+    DNA fertility tests, which the series endorses.
