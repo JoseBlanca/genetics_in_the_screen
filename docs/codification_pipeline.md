@@ -145,6 +145,5 @@ stays in `runs/<run>/` until it is settled, and only settled files are copied to
    `code/`.
 3. The writer of `works/codings/` and the script that builds tables from it.
 4. A cost estimate from the trial's usage, per work and per step.
-5. Curator decisions pending: the rule on tests (a genetic test is judged by what the work does with
-   it, not as positive because it settles a question) to add to the sheets. The relevance field in the
-   entry schema (approved; to add with the scope check).
+5. The relevance field in the entry schema (approved; to add with the scope check). The rule on
+   genetic tests is in the sheets (2026-12-18); the sheets are frozen from here for production.

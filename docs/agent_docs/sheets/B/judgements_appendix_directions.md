@@ -56,6 +56,7 @@ core sheet.
 | therapy or harm with a virus, vaccine, enzyme, antibody or engineered cells | genetic: like any genetic act | the enzyme of *Extraordinary Measures* `1` |
 | kinship acts done because of a genetic tie | `0` | *Starbuck* |
 | a test used only to identify a person or kin | `0` (forensics alone is no view of genetics) | |
+| a genetic test (diagnosis, prediction, parentage, screening) that settles a question | by what the work does with it: whom it helps or harms and how it is used (a test that sorts people for internment points against; one chosen to help the person tested, and that helps, points for); settling a question or solving a mystery is no view of genetics by itself [R 2026-12-18] | a parentage test that ends a mystery but sends a child to an internment camp: not `1` |
 | a science of heredity the work champions though false, and its attacks on the science of its day | its practice `1`; the quarrel within the science `0` | *Life in Bloom* (Michurinism `1`, attacks on Mendelism `0`) [3 §14.1] |
 
 ## D. Readings that set the judgement, for the portrayal [3 §14.4]

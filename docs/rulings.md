@@ -946,3 +946,6 @@ problem (show the case); otherwise work within them.
    databases are built from them.
 8. Validity: a fresh run of 10–20 works through the frozen pipeline read by the curator; the
    disagreements with the older single-agent evaluation; scholarship for famous works.
+9. A genetic test counts for or against genetics only by what the work does with it (whom it helps
+   or harms, how it is used); settling a question or solving a mystery is no view of genetics by
+   itself. Sheet B judgements §10 and the directions appendix.
