@@ -261,3 +261,12 @@ Applied without a ruling (2026-12-18): centrality in units made of separate epis
     not the value. Where rule and tagger differ, an adjudicator reads the work and decides, with
     the rule's basis in view but on their own judgement. The rules are kept and not tuned further.
     Trial100: the 215 differences in `derived/tags_calibration.md` go to tag adjudicators.
+31. **Ordinary medicine is not genetics** (ten-work check: *The Omega Man*, *Save Sandra*). A medical
+    treatment (vaccine, serum, transfusion, stem cells, a drug) counts as a genetic act only when the
+    story makes it genetic: it was made by genetic engineering, it changes or repairs genes, or the
+    story presents it as genetic; or it is current genetics that is part of ordinary medicine (a
+    genetic test or diagnosis in the clinic, embryo screening) and the work shows it as such.
+    Otherwise it is ordinary medicine: whoever gives it is not a practitioner by it, and it points
+    neither way. Amends decision 24 ("applying a product of genetics"). Facts §2 `technique`
+    (`biologic`), sheet B judgements §9; the 27 works with a medical act coded genetic are rechecked
+    in the next batch.

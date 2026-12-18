@@ -116,3 +116,28 @@ B3. **Which act is the main one** (reviser's choice, flagged): *Painkiller Jane*
     *Criminal Minds* and *Heredity* (a natural inheritance taken as the main act).
 B4. *The Lottery* stays `mixed` after decision 29: the scientists remain practitioners through their
     DNA fertility tests, which the series endorses.
+
+## Ten-work check (2026-12-18; summaries in `check10/`)
+
+C1. Decision 31 (ordinary medicine) to apply: revisers recheck the 27 works with an act whose only
+    technique is `biologic`.
+C2. Tag doubts raised by the summary writers: *Dune* `eugenics` (no group marked out as worse);
+    *Space Seed* `human_enhancement` (bred, not changed in their lifetime: `eugenic_enhancement`);
+    *Heroes* `escape`.
+
+Ten-work check verdicts (curator, 2026-12-18):
+- *Zardoz*: mixed confirmed; drop `predictive_testing`; the Tabernacle's rebuilding of the dead is
+  cloning (genetic) although the film calls it "reconstruction": keep `cloning` and keep it judged.
+- *Dune*: not mixed but negative: what Paul is set to do as the Kwisatz Haderach (the holy war) is
+  terrible, and he is a better person when he acts against the programming. Tags: drop `eugenics`
+  (only `eugenic_enhancement`), drop `wild_animals` (sandworms).
+- *Man of Steel*: negative confirmed; drop `bioweapon` (bred soldiers are not a biological weapon)
+  and `investigators`.
+- *Space Seed*: negative confirmed; drop `human_enhancement`; keep `eugenic_enhancement` and
+  `eugenics` (the bred men set out to control society).
+- *Heroes*: negative confirmed; drop `escape` (prisoners breaking out are not a creation escaping).
+- *Mouse*: negative confirmed; `hereditary_disease` no.
+- *Twisted Nerve*: neutral confirmed; intervention outcome negative → neutral (the film does not fault
+  the counselling).
+- *Terminus*: negative accepted (curator does not know the film); keep low confidence; flag the
+  dossier for more sources (fuller plot, subtitles) and keep `cloning` only if they confirm it.

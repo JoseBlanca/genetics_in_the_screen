@@ -214,8 +214,10 @@ breeding or cloning a living being, or testing someone's genes to classify, diag
 Ordinary IVF (fertilising eggs to make embryos, with no selection, gene test or change) is not one;
 the struggle over IVF embryos is judged as a response to whatever made people need them, direction
 `0` [R 2026-12-18]. A ministry that funds a lab's embryo engineering is one; so is a character who argues for a eugenic
-programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting a
-serum, releasing an engineered virus on people). Not practitioners: someone who only uses a made
+programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting an
+engineered serum, releasing an engineered virus on people); ordinary medicine (a vaccine, serum,
+transfusion or stem cells the story does not make genetic) does not, and points neither way
+[R 2026-12-18]. Not practitioners: someone who only uses a made
 being in other ways (rides, keeps, fights beside it), or frees, hunts, destroys or stops a product
 or a programme; a made or altered being using the powers it was given; the
 parents of a natural conception; someone who runs or reports a test used only to identify (forensic,
