@@ -1,0 +1,88 @@
+{
+  "imdb_id": "tt0104981",
+  "entries": [
+    {
+      "code": "MV-belonging",
+      "conflict": "children judged mutant taken from their parents",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["JE", "AU"],
+      "victims": ["SO", "ST", "SA", "MC", "DF", "TI"],
+      "acts": [4],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 4, 8, 10, 11], "dossier": ["\"He was my son.\" / \"He was mutant.\""]},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "tyranny", "by_omission": "no", "outcome": "prevails",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["ST genetic_parent_of SO", "SA genetic_parent_of SO", "JE member_of AU"], "abstract": ["EUG"]}}
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the son's death under the mutant law",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["JE", "AU"],
+      "victims": ["SO", "ST", "SA"],
+      "acts": [5],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 7, 10, 12], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "not_stated", "vice": "not_stated", "by_omission": "no", "outcome": "prevails",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": ["ST genetic_parent_of SO", "ST rival_of JE"], "abstract": ["KD"]}}
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Sandy forcibly sterilised",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["AU"],
+      "victims": ["SA"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 10], "dossier": []},
+      "other": {"framing_disputed": "no",
+                "claimed_good": "security", "vice": "tyranny", "by_omission": "no", "outcome": "prevails",
+                "outcomes": {}, "torn": "no",
+                "cites": {"relations": [], "abstract": ["EUG"]}}
+    },
+    {
+      "code": "MT-E3",
+      "conflict": "Stark's revenge on Jenkins given up at the standoff",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "punish", "whose": "not_applicable", "at_stake": "Jenkins made to pay for the son", "bearers": ["ST"], "acts": [12]},
+        {"value": "help", "whose": "not_applicable", "at_stake": "Jenkins spared, Stark leaves with Reno", "bearers": ["ST"], "acts": []}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [5, 10, 12], "dossier": ["a standoff between the two ends when Reno calms Stark and they leave together"]},
+      "other": {"framing_disputed": "no", "remainder": "no", "position": "wronged",
+                "pole_cites": [{"relations": ["ST rival_of JE"], "abstract": []}, {"relations": [], "abstract": []}]}
+    }
+  ],
+  "doubts": [
+    "MV-belonging vs MV-freedom for taking the son: coded belonging (the bond the work dwells on: 'He was my son'); the son's own confinement (liberty harm in act 4) left inside it, not a separate freedom entry",
+    "victims of the removal entry include Delmer's family and Timmy as people put under threat (act 11), and the sister's children (MC) from one line",
+    "the son's death: only Stark's 'He killed our son' and the grave; how he died and Jenkins's motive are not shown (claimed_good, vice not_stated); kept separate from the removal as a killing (K7)",
+    "claimed_good security for the law ('It's the law, Harry', 'It had to be done', quarantine): read generously; the work grants it nothing (a formal line), so violation not tension",
+    "outcome prevails: Jenkins is spared and the law stands at the end; no fall for the Authority is told",
+    "MT-E3 rests on one dossier line (Reno calms Stark at the standoff); Reno is not in the fact coding, so the mercy pole has Stark as its only bearer and no act; alternative: no entry (revenge alone) with the MVs' outcome prevails",
+    "Sandy's reproach 'You let them fix me' could make Stark complicit (MV by omission); not coded: whether he consented is not established",
+    "mutant quarantine (act 2): announcement only, no named victim shown confined: no entry",
+    "Xander's laser experiments (act 1) caused the catastrophe behind the mutations: not coded; an ecological, not genetic, making, and the dossier says no genetic science is shown; alternative MV-welfare by Xander, outcome redeemed",
+    "restaurant scene ('Some of them are [normal]. And some of us aren't'): a hint against the hereditarian label, not argued enough for an AC entry"
+  ]
+}

@@ -53,6 +53,15 @@ and ruled on together. Each item: the case, where it came from, and the options.
     read this as a genetic rescue (rule 1: directions -1 → 1) and the intervention outcome moved
     negative → mixed; the film frames it as nature restored, not as a win for the science. Is this
     the rule's "genetic cure shown as the rescue"? (b04) **Value-changing.**
+15. **Is making embryos by IVF a genetic act?** *The Lottery*: a virus ends human births; a fertility
+    scientist and her colleague fertilise the last viable eggs by IVF, and the state seizes the
+    embryos. The fact coding counts the embryo-making as genetic creation, which makes the scientists
+    and the ministry practitioners and gives the series its positive side; the dossier says IVF
+    alone is not genetics. Both judgements analysts raised it (phase-1 redo, b07). **Value-changing**
+    (portrayal mixed rests on it).
+    Linked: the state both funds the embryo work and seizes the embryos; one reading gives the
+    seizure a neutral direction (an example of exactly this case), another a negative one (a villain
+    seizing a practice the work endorses). The analysts followed the example; worth confirming.
 
 ## Technical (no ruling; fix before the derivations)
 
@@ -73,5 +82,5 @@ T4. **Facts gaps found by the phase-1 redo.** *Superman: Doomsday*: no act for L
 T5. **Derivation-check errors left in the settled phase-2 judgements (8, in 4 works; present before
     the revision too).** Elements judged although no named entry carries anything to them (*Picnic on
     the Grass*: LR, IS; *Riverdale*: KJ, CD works_under MB), and elements with both poles in one entry that the carry-over table has no rule for (*Dark
-    Angel* tt0204993: MX partner_of LO, act 100, RB genetic_parent_of RC; *V*: RY partner_of VA).
+    Angel* tt0204993: MX partner_of LO, act 100, RB genetic_parent_of RC; *V*: RY partner_of VA; phase-1 redo, *Mouse*: KH rearing_parent_of BR).
     Either the checker or the files; decide before the derivations.

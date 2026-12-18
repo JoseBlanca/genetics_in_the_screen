@@ -338,3 +338,15 @@ batched), run the derivations, and do a ten-work validity check.
 - Phase-1 redo: new track `chosen` for phase-1 conflicts and judgements (two Opus analysts and an
   adjudicator; `conf-p1-bNN-chosen-*`, `judg-p1-bNN-chosen-*`), on the phase-1 facts (coder 1).
   The old A/B phase-1 codings stay for the sheet comparison.
+
+### Phase-1 redo finished (2026-12-18)
+
+All 8 phase-1 batches redone on the "chosen" track: conflicts (two analysts and an adjudicator,
+current sheet B) and judgements (two analysts and an adjudicator), all Opus. Driver check: 180
+conflicts and 140 judgements files valid. Derivation check on the 20 settled works: 2 errors, both
+known (Kevin has no genetic thread, so its reading is `not_applicable`; one carry-over-table gap in
+Mouse, listed in `compare/pending_problems.md` T5). Comparison with the first phase-1 coding:
+`compare/p1_redo_portrayal.md` (`compare_p1_redo.py`): the settled portrayal differs from both first
+analysts in 1 of 27 rows (Kevin: neutral → no genetic thread); where the first analysts split, the
+redo settles on one of their two values. Phase-2 judgements revision approved; Heroes is taken from
+`heroes_split/r26` (state `replaced_works`).
