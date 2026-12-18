@@ -29,7 +29,7 @@ escapes: `cloning`, `engineered_creatures`, `dinosaurs`, `escape`). Never add, r
 | G3 As the work tells it | Tag what the story presents: a creature the work says was made by gene splicing is engineered, however impossible the science; do not correct the work. | [2§5] realism |
 | G4 Evidence | One line per `yes`: a plot fact or a line of dialogue the dossier states, from any section, quoted or closely paraphrased. Never a critic's reading, a reception sentence or a label with no source in the story ("sinister", "a cautionary tale"). For works based on real events, only sentences about the work, not about the real people. | [F-Ev] |
 | G5 Units | An entry is a film, a series or an episode, coded on its own dossier. A **series is coded as a whole**: a tag is `yes` if it holds, centrally, in the series' continuing story or in any arc or stand-alone episode the dossier describes. A procedural series: tag the standing premise (its detectives) and the episodes described. An **episode** is coded from its own story; the series' premise counts only as far as the episode stages it. | [F-Un] |
-| G6 Calibration only | Tags marked **cal** will be derived from other passes in production; here they are coded by hand exactly like the others, to check the derivation. | [PS4] |
+| G6 Own judgement | Every tag is set by your own judgement on the dossier. Tags marked **cal** also have a derivation rule; in production it is shown to you as a guideline, and where your value differs from it an adjudicator looks again. Never follow the rule against what the story shows. | [PS4] [R 2026-12-18] |
 | G8 Blindness | Read only the dossier; never `works/entries/` or another coder's output. | [F-Ev] |
 
 ## 3. Genetics themes (24)

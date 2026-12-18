@@ -233,3 +233,31 @@ Applied without a ruling (2026-12-18): centrality in units made of separate epis
     enough. A storyline with nothing on the thread is setting only: not a unit, no conflicts, no
     portrayal; the series is judged on its other storylines. Facts sheet §2 (new row) and S1 (b);
     sheet B conflicts §3 (genetic thread).
+
+## Batch after the freeze (curator, 2026-12-18; `pending_problems.md`)
+
+27. **The work's main genetic act stays judged** (items 4 and 13). Amends decision 23: a work's
+    or unit's main genetic act is always judged, as `unmarked` when the work takes no stance on it
+    (it then weighs on neither side). An element outside the minimum set that the work both
+    endorses and condemns (`contested`) is kept: it is a stance. Only extra elements with no stance
+    are left out. Sheet B judgements §2 J6 and §6; applied in the batch revision.
+    Triage: the one-work practitioner and storyline questions (items 1, 2, 3, 5, 7, 8, 9, 10) stay
+    as the coders and revisers decided; item 6 is settled by the derivation fix (T1).
+28. **Going back to the natural way is not a cure** (item 14). The exception in direction key D5
+    ("a genetic cure the work shows as the rescue keeps the practice going: 1") covers only curing a
+    living being. An act that returns reproduction or a population to its natural course and ends
+    the regime's practice (*Sexmission*: male gametes put back into the incubators) ends the practice:
+    `-1`. Sheet B judgements D5; applied in the batch revision.
+29. **IVF alone is not a genetic act** (item 15). Ordinary IVF (fertilising eggs to make embryos,
+    with no selection, testing or change of genes) is not a genetic act, and those who do, order or
+    seize it are not practitioners by it (as in the scope rule and phase-1 ruling 3). Where a made
+    cause is in the background (*The Lottery*: a virus made as a weapon that sterilises people),
+    the work stays on the genetic thread by decision 26, and the fight over the IVF embryos is a
+    response to that cause's consequences: direction `0`. Facts sheet (technique
+    `assisted_reproduction` alone is no genetic creation) and sheet B judgements D5; applied in the
+    batch revision.
+30. **Tags by judgement, rules as a guideline** (item 16). The tags are set by the taggers' own
+    judgement, from the dossier and the facts; the tag rules (`derive_tags.py`) are a guideline,
+    not the value. Where rule and tagger differ, an adjudicator reads the work and decides, with
+    the rule's basis in view but on their own judgement. The rules are kept and not tuned further.
+    Trial100: the 215 differences in `derived/tags_calibration.md` go to tag adjudicators.

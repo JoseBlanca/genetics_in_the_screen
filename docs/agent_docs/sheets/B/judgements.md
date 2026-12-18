@@ -151,7 +151,9 @@ genetic act cited in a central entry or in the minimum set (the script needs the
 `framing` [3 §15.4]); and any other element (a genetic action, a scientist, a made being, an
 idea, a relation) only when the work clearly endorses or condemns it. An element the work takes no
 stance on (a reveal, a routine test, a passing remark, a minor figure) is left out, not listed as
-`unmarked`. The judgement on a scientist and on the science can differ.
+`unmarked`; but the work's (or the unit's) **main genetic act** is always judged, as `unmarked` when
+the work takes no stance on it, and an element the work both endorses and condemns is kept as
+`contested` [R 2026-12-18]. The judgement on a scientist and on the science can differ.
 
 Judged from the facts as well [3 §11]: a redeemed violator (J4), every clashing element (J2).
 
@@ -209,7 +211,9 @@ abstract participant (practice, knowledge, idea), and every judged practitioner*
 is anyone, scientist or lay, person or institution, who carries out, orders or pays for a genetic
 intervention, or clearly argues for one. A genetic intervention is making, altering, selecting,
 breeding or cloning a living being, or testing someone's genes to classify, diagnose or treat them.
-A ministry that funds a lab's embryo work is one; so is a character who argues for a eugenic
+Ordinary IVF (fertilising eggs to make embryos, with no selection, gene test or change) is not one;
+the struggle over IVF embryos is judged as a response to whatever made people need them, direction
+`0` [R 2026-12-18]. A ministry that funds a lab's embryo engineering is one; so is a character who argues for a eugenic
 programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting a
 serum, releasing an engineered virus on people). Not practitioners: someone who only uses a made
 being in other ways (rides, keeps, fights beside it), or frees, hunts, destroys or stops a product
@@ -235,7 +239,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D2 | Is it one of the "0 as a rule" cases: a product or victim as such; change with no human agent, natural or alien; the acts of a pathogen or product; therapy with a drug or chemical; kinship acts done because of a genetic tie; a test used only to identify? [3 §14.4] | `0` |
 | D3 | Is it an `argue`, an idea (abstract participant), or a moral hesitation over a genetic act? [3 §14.4] | for `argue` and ideas, what the idea proposes × stance: doing or using intervention `1`, stopping or limiting it or "it cannot work" `-1`; ideas of identity or of heredity against upbringing `0` (they go to the stances); a hesitation over a genetic act points as an `argue` against it; over ending a programme or destroying its products `0`, unless the work shows it as a view for the science |
 | D4 | Is it an antagonist's act to seize, corrupt or exploit a practice the work endorses **apart from** the antagonist's acts? [3 §14.4] | `-1` (else the practice is only in villains' hands: `1`) |
-| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`); another end, touching it on the way `0` |
+| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure of a living being that the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`; returning reproduction or a population to its natural course is not a cure: `-1`); another end, touching it on the way `0` |
 | D5b | Is it off the genetic thread: a response to a genetic act's consequences that is itself no genetic act and makes no being (a state seizing ordinary IVF embryos after a virus made people infertile; killings in a scramble for a made weapon), or a dispute where genetics is only the topic? (conflicts sheet §3) | `0` |
 | D6 | An act on a made being for what it is as a person (fear, prejudice, cruelty, compassion), a fight its making plays no part in, self-defence? [3 §14.4] | usually `0` |
 | D7 | Otherwise: creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |

@@ -3,6 +3,9 @@
 Curator, 2026-12-18: after the revision pass the sheets are frozen; new problems are collected here
 and ruled on together. Each item: the case, where it came from, and the options.
 
+Ruled 2026-12-18: items 4 and 13 → decision 27 (`clarification_decisions.md`); items 1, 2, 3, 5,
+7, 8, 9, 10 left as coded (triage); item 6 settled by T1. Item 14 → decision 28; item 15 → decision 29; item 16 → decision 30. All ruled.
+
 1. **Arguing for a cure in one line** (practitioner, judgements §9 "clearly argues for one"). *Nemesis*:
    Anna's single closing plea to use the data for a cure; the reviser kept her as not a
    practitioner. Where is the threshold for "clearly argues"? (judg-p2-b24-chosen-rev/feedback.md)
