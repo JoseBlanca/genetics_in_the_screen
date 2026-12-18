@@ -17,7 +17,7 @@ Alpha (raw percent agreement, number of items). Across sheets: every A x B pair 
 | intervention_outcome | undefined (undefined, n=0) | 0.86 (92%, n=80) | undefined (undefined, n=0) |
 | analyst_reading | undefined (undefined, n=0) | 0.89 (94%, n=80) | undefined (undefined, n=0) |
 | count_check | undefined (undefined, n=0) | 0.91 (95%, n=80) | undefined (undefined, n=0) |
-| scientist_ethics (per scientist) | undefined (undefined, n=0) | 0.96 (98%, n=479) | undefined (undefined, n=0) |
+| scientist_ethics (per scientist) | undefined (undefined, n=0) | 0.94 (96%, n=479) | undefined (undefined, n=0) |
 
 Values left out as `flagged` or missing: what_makes_us: B1 10, B2 10; identity_stance: B1 10, B2 10.
 
@@ -83,7 +83,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | intervention_outcome |  |  | negative | negative |
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
-| ethics BR **≠** |  |  | scrupulous | unmarked |
+| ethics BR **≠** |  |  | scrupulous | not_applicable |
 | ethics PH |  |  | not_applicable | not_applicable |
 | ethics ST |  |  | indifferent | indifferent |
 | elements judged |  |  | 19 | 17 |
@@ -156,7 +156,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics DN |  |  | unmarked | unmarked |
 | ethics GR |  |  | unmarked | unmarked |
 | ethics OF |  |  | unmarked |  |
-| ethics TL **≠** |  |  | scrupulous | unmarked |
+| ethics TL **≠** |  |  | scrupulous | not_applicable |
 | elements judged |  |  | 21 | 19 |
 | format errors |  |  | 0 | 1 |
 
@@ -187,9 +187,9 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | intervention_outcome |  |  | negative | negative |
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
-| ethics MC |  |  | unmarked | unmarked |
+| ethics MC |  |  | not_applicable | not_applicable |
 | ethics SC |  |  | unmarked | unmarked |
-| ethics SP |  |  | unmarked | unmarked |
+| ethics SP |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 23 | 23 |
 | format errors |  |  | 2 | 2 |
 
@@ -224,7 +224,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics CA |  |  | indifferent | indifferent |
 | ethics CL |  |  | unmarked | unmarked |
 | ethics GV |  |  | unmarked | unmarked |
-| ethics MO |  |  | unmarked | unmarked |
+| ethics MO |  |  | not_applicable | not_applicable |
 | ethics TI |  |  | unmarked | unmarked |
 | elements judged |  |  | 18 | 18 |
 | format errors |  |  | 1 | 1 |
@@ -330,11 +330,11 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
 | ethics AL |  |  | indifferent | indifferent |
-| ethics AP |  |  | unmarked | unmarked |
+| ethics AP |  |  | not_applicable | not_applicable |
 | ethics AZ |  |  | not_applicable | not_applicable |
 | ethics BA |  |  | indifferent | indifferent |
 | ethics JE |  |  | indifferent | indifferent |
-| ethics SA |  |  | unmarked | unmarked |
+| ethics SA |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 22 | 20 |
 | format errors |  |  | 3 | 3 |
 
@@ -353,10 +353,10 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics GC |  |  | not_applicable | not_applicable |
 | ethics GX |  |  | indifferent | indifferent |
 | ethics KU |  |  | unmarked | unmarked |
-| ethics LA |  |  | indifferent | indifferent |
+| ethics LA **≠** |  |  | indifferent | not_applicable |
 | ethics MX |  |  | unmarked | unmarked |
 | ethics WS |  |  | indifferent | indifferent |
-| ethics YA |  |  | indifferent | indifferent |
+| ethics YA **≠** |  |  | indifferent | not_applicable |
 | elements judged |  |  | 23 | 23 |
 | format errors |  |  | 1 | 3 |
 
@@ -438,7 +438,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
 | ethics EM |  |  | conflicted | conflicted |
-| ethics MZ |  |  | unmarked | unmarked |
+| ethics MZ |  |  | not_applicable | not_applicable |
 | ethics SH |  |  | unmarked | unmarked |
 | ethics TE |  |  |  | unmarked |
 | ethics WG |  |  | conflicted | conflicted |
@@ -474,7 +474,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | intervention_outcome |  |  | negative | negative |
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
-| ethics BB |  |  | unmarked | unmarked |
+| ethics BB |  |  | not_applicable | not_applicable |
 | ethics WL |  |  | indifferent | indifferent |
 | elements judged |  |  | 10 | 10 |
 | format errors |  |  | 1 | 1 |
@@ -583,7 +583,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
 | ethics BC |  |  | unmarked | unmarked |
-| ethics CA |  |  | indifferent | indifferent |
+| ethics CA |  |  | not_applicable | not_applicable |
 | ethics GR |  |  | unmarked |  |
 | ethics PT |  |  | unmarked | unmarked |
 | ethics QU |  |  | indifferent | indifferent |
@@ -601,7 +601,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | intervention_outcome |  |  | negative | negative |
 | analyst_reading |  |  | mixed | mixed |
 | count_check |  |  | mixed | mixed |
-| ethics AD |  |  | unmarked | unmarked |
+| ethics AD |  |  | not_applicable | not_applicable |
 | ethics CH |  |  | unmarked | unmarked |
 | ethics CL |  |  | not_applicable | not_applicable |
 | ethics GO |  |  | scrupulous | scrupulous |
@@ -949,7 +949,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
 | ethics JB |  |  | indifferent | indifferent |
-| ethics RO |  |  | unmarked | unmarked |
+| ethics RO |  |  | not_applicable | not_applicable |
 | ethics SC |  |  | indifferent | indifferent |
 | ethics WC |  |  | indifferent | indifferent |
 | elements judged |  |  | 24 | 25 |
@@ -1055,7 +1055,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | positive | positive |
 | count_check |  |  | mixed | mixed |
 | ethics HO |  |  | scrupulous | scrupulous |
-| ethics NE |  |  | unmarked | unmarked |
+| ethics NE |  |  | not_applicable | not_applicable |
 | ethics OL |  |  | scrupulous | scrupulous |
 | ethics WM |  |  | scrupulous | scrupulous |
 | elements judged |  |  | 17 | 19 |
@@ -1187,7 +1187,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics JE |  |  | unmarked |  |
 | ethics KU |  |  | indifferent | indifferent |
 | ethics MD |  |  | indifferent | indifferent |
-| ethics OR |  |  | indifferent | indifferent |
+| ethics OR |  |  | not_applicable | not_applicable |
 | elements judged |  |  | 25 | 27 |
 | format errors |  |  | 1 | 1 |
 
@@ -1249,7 +1249,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | intervention_outcome |  |  | negative | negative |
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
-| ethics GE |  |  | unmarked | unmarked |
+| ethics GE |  |  | not_applicable | not_applicable |
 | ethics HO |  |  | unmarked | unmarked |
 | ethics KE |  |  | indifferent | indifferent |
 | ethics RK |  |  | not_applicable | not_applicable |
@@ -1289,8 +1289,8 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SE [Hunter's Moon] |  |  | indifferent | indifferent |
 | ethics SE [Monsters] |  |  | unmarked | unmarked |
 | ethics XA [Monsters] |  |  | not_applicable | not_applicable |
-| ethics CF [Mutates] |  |  | unmarked | unmarked |
-| ethics DE [Mutates] |  |  | unmarked | unmarked |
+| ethics CF [Mutates] |  |  | not_applicable | not_applicable |
+| ethics DE [Mutates] |  |  | not_applicable | not_applicable |
 | ethics GU [Mutates] |  |  | not_applicable | not_applicable |
 | ethics SE [Mutates] |  |  | indifferent | indifferent |
 | ethics XA [Mutates] |  |  | indifferent | indifferent |
@@ -1341,14 +1341,14 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics LW [Logan virus] |  |  | unmarked | unmarked |
 | ethics MC [Logan virus] |  |  | indifferent | indifferent |
 | ethics MX [Logan virus] |  |  |  | scrupulous |
-| ethics NB [Logan virus] |  |  | indifferent | indifferent |
+| ethics NB [Logan virus] **≠** |  |  | not_applicable | indifferent |
 | ethics PO [Logan virus] |  |  |  | unmarked |
 | ethics RF [Logan virus] |  |  | indifferent | indifferent |
 | ethics SD [Logan virus] |  |  | unmarked | unmarked |
 | ethics SH [Logan virus] |  |  | scrupulous | scrupulous |
 | ethics SV [Logan virus] |  |  | unmarked | unmarked |
 | ethics MR [Love in Vein] |  |  |  | indifferent |
-| ethics HN [Manticore] |  |  | unmarked | unmarked |
+| ethics HN [Manticore] |  |  | not_applicable | not_applicable |
 | ethics LY [Manticore] |  |  | indifferent | indifferent |
 | ethics MC [Manticore] |  |  | indifferent | indifferent |
 | ethics MX [Manticore] |  |  |  | conflicted |
@@ -1438,7 +1438,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics LP [ATA gene] |  |  | indifferent | indifferent |
 | ethics LR [ATA gene] |  |  | unmarked | unmarked |
 | ethics MA [ATA gene] |  |  | unmarked | unmarked |
-| ethics MK [ATA gene] |  |  | unmarked | unmarked |
+| ethics MK [ATA gene] |  |  | not_applicable | not_applicable |
 | ethics OT [ATA gene] |  |  | indifferent | indifferent |
 | ethics EX [Keller's gene therapy] |  |  | not_applicable | not_applicable |
 | ethics KE [Keller's gene therapy] |  |  | scrupulous | scrupulous |
@@ -1448,18 +1448,18 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics EX [Michael's hybrids] |  |  | not_applicable | not_applicable |
 | ethics KE [Michael's hybrids] |  |  | scrupulous | scrupulous |
 | ethics MI [Michael's hybrids] |  |  | indifferent | indifferent |
-| ethics MK [Michael's hybrids] |  |  | unmarked | unmarked |
+| ethics MK [Michael's hybrids] |  |  | not_applicable | not_applicable |
 | ethics SH [Michael's hybrids] |  |  | unmarked | unmarked |
 | ethics BE [Retrovirus] **≠** |  |  | unmarked | scrupulous |
-| ethics EL [Retrovirus] |  |  | unmarked | unmarked |
+| ethics EL [Retrovirus] **≠** |  |  | unmarked | not_applicable |
 | ethics EX [Retrovirus] |  |  | unmarked | unmarked |
-| ethics MI [Retrovirus] |  |  | unmarked | unmarked |
+| ethics MI [Retrovirus] |  |  | not_applicable | not_applicable |
 | ethics SH [Retrovirus] |  |  | unmarked | unmarked |
 | ethics WE [Retrovirus] |  |  | unmarked | unmarked |
 | ethics ZE [Retrovirus] |  |  | unmarked | unmarked |
 | ethics TD [Spoils of War] |  |  | unmarked | unmarked |
 | ethics WQS [Spoils of War] |  |  | indifferent | indifferent |
-| ethics WR [Spoils of War] |  |  | unmarked | unmarked |
+| ethics WR [Spoils of War] **≠** |  |  | not_applicable | unmarked |
 | ethics AC [Tao of Rodney] |  |  | unmarked | unmarked |
 | ethics BE [Tao of Rodney] |  |  | scrupulous | scrupulous |
 | ethics EX [Tao of Rodney] |  |  | not_applicable | not_applicable |
@@ -1470,7 +1470,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics WE [The Gift] |  |  | scrupulous | scrupulous |
 | ethics WS [The Gift] |  |  | indifferent | indifferent |
 | ethics AG [The Lost Tribe] |  |  | unmarked | unmarked |
-| ethics AL [The Lost Tribe] |  |  | unmarked | unmarked |
+| ethics AL [The Lost Tribe] **≠** |  |  | unmarked | not_applicable |
 | ethics JA [The Lost Tribe] |  |  | not_applicable | not_applicable |
 | portrayal [ATA gene] |  |  | positive | positive |
 | reading [ATA gene] |  |  | positive | positive |
@@ -1509,7 +1509,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics SY [Chandra's list] |  |  | indifferent | indifferent |
 | ethics US [Chandra's list] |  |  | indifferent | indifferent |
 | ethics CS [Coyote Sands] |  |  | indifferent | indifferent |
-| ethics MS [Coyote Sands] |  |  | unmarked | unmarked |
+| ethics MS [Coyote Sands] |  |  | not_applicable | not_applicable |
 | ethics PP [Coyote Sands] |  |  | not_applicable | not_applicable |
 | ethics US [Coyote Sands] |  |  | indifferent | indifferent |
 | ethics MS [Fugitives] |  |  | not_applicable | not_applicable |
@@ -1524,7 +1524,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics CS [Shanti virus] |  |  | unmarked | unmarked |
 | ethics MS [Shanti virus] |  |  | scrupulous | scrupulous |
 | ethics MY [Shanti virus] |  |  | indifferent |  |
-| ethics PP [Shanti virus] |  |  | unmarked | unmarked |
+| ethics PP [Shanti virus] |  |  | not_applicable | not_applicable |
 | ethics VP [Shanti virus] |  |  | indifferent | indifferent |
 | ethics AN [The formula] |  |  | unmarked | unmarked |
 | ethics AR [The formula] |  |  | indifferent | indifferent |
@@ -1532,7 +1532,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics MS [The formula] |  |  | indifferent | indifferent |
 | ethics NP [The formula] |  |  | indifferent | indifferent |
 | ethics PH [The formula] |  |  | not_applicable | not_applicable |
-| ethics PP [The formula] |  |  | unmarked | unmarked |
+| ethics PP [The formula] |  |  | not_applicable | not_applicable |
 | ethics ZI [The formula] |  |  | indifferent | indifferent |
 | portrayal [Chandra's list] |  |  | mixed | mixed |
 | reading [Chandra's list] |  |  | mixed | mixed |
@@ -1572,9 +1572,9 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics AM [Hybrid] |  |  | indifferent |  |
 | ethics AN [Hybrid] |  |  | indifferent | indifferent |
 | ethics JO [Hybrid] |  |  | unmarked | unmarked |
-| ethics LP [Hybrid] **≠** |  |  | scrupulous | unmarked |
+| ethics LP [Hybrid] **≠** |  |  | scrupulous | not_applicable |
 | ethics RY [Hybrid] |  |  | scrupulous |  |
-| ethics VD [Hybrid] |  |  | unmarked | unmarked |
+| ethics VD [Hybrid] **≠** |  |  | unmarked | not_applicable |
 | ethics VI [Hybrid] |  |  | not_applicable | not_applicable |
 | portrayal [Hybrid] |  |  | negative | negative |
 | reading [Hybrid] |  |  | negative | negative |
@@ -1612,7 +1612,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics HA [Part 2] |  |  | scrupulous | scrupulous |
 | ethics IN [Part 2] |  |  | not_applicable | not_applicable |
 | ethics KE [Part 2] |  |  | indifferent | indifferent |
-| ethics KU [Part 2] |  |  | unmarked | unmarked |
+| ethics KU [Part 2] |  |  | not_applicable | not_applicable |
 | ethics MA [Part 2] |  |  | not_applicable | not_applicable |
 | ethics SH [Part 2] |  |  | conflicted | conflicted |
 | ethics YA [Part 2] |  |  | conflicted | conflicted |
@@ -1653,7 +1653,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics DR [Serial killer gene] |  |  | unmarked | unmarked |
 | ethics GL [Serial killer gene] |  |  | indifferent | indifferent |
 | ethics HA [Serial killer gene] |  |  | indifferent | indifferent |
-| ethics PA [Serial killer gene] |  |  | unmarked | unmarked |
+| ethics PA [Serial killer gene] **≠** |  |  | unmarked | not_applicable |
 | ethics PO [Serial killer gene] |  |  | scrupulous | scrupulous |
 | ethics CU [Starkweathers] |  |  | unmarked | unmarked |
 | portrayal [Serial killer gene] |  |  | negative | negative |
@@ -1686,7 +1686,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics MV [Convict metas] |  |  | unmarked | unmarked |
 | ethics TW [Convict metas] |  |  | indifferent | indifferent |
 | ethics US [Convict metas] |  |  | unmarked | unmarked |
-| ethics AN [Harvesting] |  |  | unmarked | unmarked |
+| ethics AN [Harvesting] |  |  | not_applicable | not_applicable |
 | ethics JP [Harvesting] |  |  | unmarked | unmarked |
 | ethics LY [Harvesting] |  |  | scrupulous | scrupulous |
 | ethics MO [Harvesting] |  |  | indifferent | indifferent |
@@ -1743,14 +1743,14 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | count_check **≠** |  |  | mixed | negative |
 | ethics HA [GE10.6] |  |  | scrupulous | scrupulous |
 | ethics KL [GE10.6] |  |  | indifferent | indifferent |
-| ethics KME [GE10.6] |  |  | unmarked | unmarked |
+| ethics KME [GE10.6] |  |  | not_applicable | not_applicable |
 | ethics KY [GE10.6] |  |  | indifferent | indifferent |
 | ethics KZ [GE10.6] |  |  | unmarked | unmarked |
 | ethics MZ [GE10.6] |  |  | unmarked | unmarked |
 | ethics TL [GE10.6] |  |  | not_applicable | not_applicable |
-| ethics TO [GE10.6] |  |  | indifferent | indifferent |
+| ethics TO [GE10.6] |  |  | not_applicable | not_applicable |
 | ethics YA [GE10.6] |  |  | indifferent | indifferent |
-| ethics KZ [Salmon] |  |  | unmarked | unmarked |
+| ethics KZ [Salmon] |  |  | not_applicable | not_applicable |
 | ethics KZO [Salmon] |  |  | indifferent | indifferent |
 | portrayal [GE10.6] |  |  | mixed | mixed |
 | reading [GE10.6] |  |  | mixed | mixed |
@@ -1792,7 +1792,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | analyst_reading |  |  | negative | negative |
 | count_check |  |  | negative | negative |
 | ethics BE [Triad Project] |  |  | unmarked | unmarked |
-| ethics BF [Triad Project] |  |  | unmarked | unmarked |
+| ethics BF [Triad Project] |  |  | not_applicable | not_applicable |
 | ethics BS [Triad Project] |  |  | indifferent | indifferent |
 | ethics FT [Triad Project] |  |  | not_applicable | not_applicable |
 | ethics HS [Triad Project] |  |  | indifferent | indifferent |
@@ -1800,7 +1800,7 @@ A row marked **≠** has disagreement among the coders who coded the work.
 | ethics MI [Triad Project] |  |  | indifferent | indifferent |
 | ethics MY [Triad Project] |  |  | unmarked | unmarked |
 | ethics OB [Triad Project] |  |  | indifferent | indifferent |
-| ethics BE [clones] |  |  | unmarked |  |
+| ethics BE [clones] |  |  | not_applicable |  |
 | ethics JB [clones] |  |  | indifferent | indifferent |
 | portrayal [Triad Project] |  |  | negative | negative |
 | reading [Triad Project] |  |  | negative | negative |

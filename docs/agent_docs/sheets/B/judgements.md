@@ -49,7 +49,7 @@ presents eugenics as wise endorses its eugenic acts and eugenicists.
 ## 2. Procedure and decision key
 
 Order [3 §7]: (1) pre-fill what the entries carry (§3–§4); (2) confirm or override each (§5);
-(3) judge from the facts the rest of the minimum set and anything else worth judging (§6);
+(3) judge from the facts the rest of the minimum set and the elements §6 adds (no others);
 (4) fates (§7); (5) changes (§8); (6) directions (§9); (7) scientists' inputs (§10);
 (8) the `portrayal` (§10); (9) check that every value cites its evidence and every override and
 clash has its line.
@@ -63,7 +63,7 @@ clash has its line.
 | J3 | Does its entry carry a value to it (§4 table)? Victims, AC, NV, `no_ending` (but a bearer of both poles: §4), `remainder`, `claimed_good`, `vice`, `torn`, `borne_out` carry nothing [3 §9.2–9.5] | J4 | J6 |
 | J4 | Is it an MV violator whom the work redeems: entry `outcome: redeemed` (for `mixed`, their own `outcomes` value), or the work endorses other acts of theirs? [3 §9.2] | not pre-filled: judge it (J6) at its value over the violating acts (usually `condemned`), with a change (§8) to the value the work gives it after the turn | J5 |
 | J5 | Does the element **clearly** depart from its conflict (§5; its cases are examples)? [3 §10] | `source: overridden`, `carried_value`, new value, one-line reason citing facts | `source: carried`, entries named |
-| J6 | Is it in the minimum set (§6), or does its judgement matter to the work's perspective on genetics? [3 §8.3] | judge from the facts (§6): `source: judged` | leave it out (`not_judged`) |
+| J6 | Is it in the minimum set, or one §6 "Also judged" adds (an agent of a cited genetic act, or an element the work clearly endorses or condemns)? [3 §8.3] | judge from the facts (§6): `source: judged` | leave it out (`not_judged`) |
 
 Same value from two entries → carried, both named [3 §9.6]. An element outside the minimum set
 that an entry covers is carried too, and so becomes judged [3 §8.3].
@@ -104,7 +104,7 @@ good that limits or is owed [R tension review, uniform pole order].
 | two entries disagreeing | nothing: judged, `clash: yes`, both entries in `reason`; listed for the curator |
 
 An MV's or NV's `other.cites` carries nothing [3 §9.1–9.2]. Judge its elements from the facts only
-when J6 asks: they are in the minimum set, or they matter to the work's perspective on genetics.
+when J6 asks: they are in the minimum set, or §6 "Also judged" adds them.
 
 ## 5. Confirm or override [3 §10] [3 §14.3]
 
@@ -146,12 +146,12 @@ below are examples, not a closed list.
   it matters, with `minimum_set: no` and a doubt);
 - each participant with `narrative_role` protagonist or antagonist.
 
-**Usually worth judging** (guidance, not a closed list) [3 §8.3]: the genetic actions and their main
-consequences; the scientists, created or altered beings, carriers, and abstract participants
-(knowledge, ideas, practices); the relations the plot turns on. The judgement on a scientist and on
-the science can differ. Judge every participant who is an agent or instigator of a genetic act
-cited in a central entry or in the minimum set: the script needs their judgement for `framing`
-[3 §15.4].
+**Also judged**, and nothing else [3 §8.3]: every practitioner (§9) who is an agent or instigator of a
+genetic act cited in a central entry or in the minimum set (the script needs their judgement for
+`framing` [3 §15.4]); and any other element (a genetic action, a scientist, a made being, an
+idea, a relation) only when the work clearly endorses or condemns it. An element the work takes no
+stance on (a reveal, a routine test, a passing remark, a minor figure) is left out, not listed as
+`unmarked`. The judgement on a scientist and on the science can differ.
 
 Judged from the facts as well [3 §11]: a redeemed violator (J4), every clashing element (J2).
 
@@ -206,12 +206,18 @@ redeemed, or a bearer who crosses to the other pole: the change cites the later 
 
 Give a direction, with one reason line (also for `0`), to **every judged action, every judged
 abstract participant (practice, knowledge, idea), and every judged practitioner**. A practitioner
-is anyone, scientist or lay, person or institution, who carries out or orders a genetic
-intervention, or clearly defends or pushes for one: a ministry that funds a lab's embryo work is one;
-so is a character who argues for a eugenic programme without carrying it out. Someone who only refuses
-a genetic treatment is not one (even when the facts code the refusal as a stopped act), nor is someone
-who only talks about genetics or reveals a secret without pushing for an intervention. In other cases,
-judge and give your reason. No direction for relations or other participants.
+is anyone, scientist or lay, person or institution, who carries out, orders or pays for a genetic
+intervention, or clearly argues for one. A genetic intervention is making, altering, selecting,
+breeding or cloning a living being, or testing someone's genes to classify, diagnose or treat them.
+A ministry that funds a lab's embryo work is one; so is a character who argues for a eugenic
+programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting a
+serum, releasing an engineered virus on people). Not practitioners: someone who only uses a made
+being in other ways (rides, keeps, fights beside it), or frees, hunts, destroys or stops a product
+or a programme; a made or altered being using the powers it was given; the
+parents of a natural conception; someone who runs or reports a test used only to identify (forensic,
+paternity); someone who only refuses a genetic treatment, or only talks about genetics or reveals a
+secret without pushing for an intervention. They may still be judged as participants. In other
+cases, judge and give your reason. No direction for relations or other participants.
 
 > As the work shows it, does this element **advance** genetic intervention, selection or a genetic
 > regime and the people who practise them (`1`); **stop, resist, evade or renounce** them (`-1`);
@@ -229,7 +235,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D2 | Is it one of the "0 as a rule" cases: a product or victim as such; change with no human agent, natural or alien; the acts of a pathogen or product; therapy with a drug or chemical; kinship acts done because of a genetic tie; a test used only to identify? [3 §14.4] | `0` |
 | D3 | Is it an `argue`, an idea (abstract participant), or a moral hesitation over a genetic act? [3 §14.4] | for `argue` and ideas, what the idea proposes × stance: doing or using intervention `1`, stopping or limiting it or "it cannot work" `-1`; ideas of identity or of heredity against upbringing `0` (they go to the stances); a hesitation over a genetic act points as an `argue` against it; over ending a programme or destroying its products `0`, unless the work shows it as a view for the science |
 | D4 | Is it an antagonist's act to seize, corrupt or exploit a practice the work endorses **apart from** the antagonist's acts? [3 §14.4] | `-1` (else the practice is only in villains' hands: `1`) |
-| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1`; another end, touching it on the way `0` |
+| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`); another end, touching it on the way `0` |
 | D5b | Is it off the genetic thread: a response to a genetic act's consequences that is itself no genetic act and makes no being (a state seizing ordinary IVF embryos after a virus made people infertile; killings in a scramble for a made weapon), or a dispute where genetics is only the topic? (conflicts sheet §3) | `0` |
 | D6 | An act on a made being for what it is as a person (fear, prejudice, cruelty, compassion), a fight its making plays no part in, self-defence? [3 §14.4] | usually `0` |
 | D7 | Otherwise: creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |
@@ -248,13 +254,13 @@ Sympathy for a practitioner as a person, or for a made being, never enters the d
 ## 10. Scientists, portrayal, doubts
 
 **Scientists' inputs** [3 §15.3]: for each participant with `expertise` scientist or clinician, and for each
-participant who does or orders a genetic act in the story (agent or instigator), whatever their expertise; record `expertise` as the fact coding gives it (`scientist`, `clinician`, `lay`, …), so lay practitioners stay apart,
+practitioner (§9), whatever their expertise; record `expertise` as the fact coding gives it (`scientist`, `clinician`, `lay`, …), so lay practitioners stay apart,
 record `weighs_people_first` (`yes`: the work shows them weighing people first, from their acts,
 consents obtained, foresight and motives in the facts · `no`: it shows them not doing so ·
-`not_shown`: no such choice is shown · `not_applicable`: the participant does no genetic act (in this
-unit)), with evidence, and `turn_after`: the
+`not_shown`: no such choice is shown · `not_applicable`: the participant is not a practitioner (§9) in this
+unit), with evidence, and `turn_after`: the
 `order` of their act of repentance when they violate and then repent (an MV `redeemed`, or a later
-dilemma or regret), else `none`; and `description` (for each who does or orders a genetic act): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a group or organisation, describe how the work presents it as an agent (what it does and why, how the story treats it, how it ends). When the sources hold less, write what they hold and say so. For a scientist or clinician who does no genetic act: `not_applicable`. The script reads the entries for the rest.
+dilemma or regret), else `none`; and `description` (for each practitioner): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a group or organisation, describe how the work presents it as an agent (what it does and why, how the story treats it, how it ends). When the sources hold less, write what they hold and say so. For a scientist or clinician who is not a practitioner: `not_applicable`. The script reads the entries for the rest.
 
 **`intervention_outcome`** (with one line of reason) [3 §15.4] [R trial 2]: from the outcomes of the genetic actions and of the actions on the genetic thread that follow from them, including what genetic power leads people to do (even when stopped) and the harms done to or by the beings genetic acts made, when they come from the making: mainly benefits → `positive`; mainly harms → `negative`; substantial both, the smaller side at least a third of the weight → `mixed`; none notable → `neutral`; no genetic action → `not_applicable`. Weigh as the work does, not by counting outcomes. Count the harms and benefits the work lays at the door of the genetic practice, including people barred or discriminated against because of their genes, even in a comic story; harms it lays at the door of others (a health system, a prejudice, a separate treatment that fails) do not count against it [judgements round 1].
 

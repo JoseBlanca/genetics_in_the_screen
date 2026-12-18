@@ -195,3 +195,27 @@ Applied without a ruling (2026-12-18): centrality in units made of separate epis
 20. **Method.** Two analysts plus an adjudicator worked well (curator); proposed as the standard for conflicts and judgements, with the two analysts on different models. The 80 works are revised to decisions 11–19 before the judgements; a team test (two independent teams on 10 works) measures whether adjudication raises agreement.
 
 21. **Grave steps stay separate.** Decision 11 is limited: a step toward a larger wrong is folded in only when the work does not weigh its harm on its own. A killing, another grave harm, or a step with scenes of its own stays a separate entry with its own outcome (the parents murdered "to match the variables" in *Triptych*; the unpunished shooting in *Yasha*; Annie's murder in *Dark Angel*). Captivity kept only for the experiment, or a lie that only lures victims, is still folded in. Added to sheet B K7 and §6.1. The revisers' 61 merges are re-checked against it.
+
+## After the phase-2 judgements (2026-12-18)
+
+22. **Genetics used to undo a genetic change.** A genetic technique that cures or undoes a change,
+    shown by the work as the rescue, points toward genetics (`1`), even when what it undoes was
+    made by genetics (a gene therapy turning hybrids back into humans; separating two fused beings
+    by their genetic code). Undoing points away (`-1`) only when the work frames it as renouncing
+    the practice (a person choosing to give up an enhancement). Sheet B judgements §9 D5 and the
+    directions appendix.
+23. **Which elements to judge.** Judge the minimum set, the elements the conflict entries carry,
+    the agents of the genetic acts they cite, and any other element only when the work clearly
+    endorses or condemns it. Elements the work takes no stance on are left out, not listed as
+    `unmarked`. Sheet B judgements §2 J6 and §6.
+24. **Who is doing genetics (practitioner).** One definition for the direction and the scientist
+    record: whoever carries out, orders or pays for a genetic intervention (making, altering,
+    selecting, breeding or cloning a living being, or testing genes to classify, diagnose or treat),
+    or clearly argues for one. Applying a product of genetics to a living being counts (a gene
+    therapy, a serum, releasing an engineered virus on people). Not: those who only use a made being
+    otherwise (ride, keep, fight beside it), freers, hunters, destroyers or stoppers of a product or
+    programme; a made being using its given powers; parents of a natural conception; tests used only
+    to identify (forensic, paternity). Scientists and clinicians keep a record either way. Sheet B
+    judgements §9 and §10.
+    The derivation (derive_B.py) takes as practitioners the agents of a unit's genetic acts whom the
+    analyst gave a scientists record that is not `not_applicable`.

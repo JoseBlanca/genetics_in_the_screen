@@ -157,12 +157,14 @@ def validate(data, imdb_id, facts, conflicts):
     return rep, units, kinds, judged, sci, readings
 
 
-def practitioners_B(facts, entries, judged, unit, flags):
+def practitioners_B(facts, entries, judged, unit, flags, recorded=None):
     jvals = {(j["element"], j["ref"], j["unit"]): j["value"] for j in judged}
     mset = {j["ref"] for j in judged if j["element"] == "action" and j["unit"] == unit and j["minimum_set"] == "yes"}
     cacts = C.central_acts(entries)
     out = []
     for pid, d in C.practitioner_acts(facts, unit).items():
+        if recorded is not None and pid not in recorded:
+            continue      # not a practitioner by the analyst's reading (§9)
         gen = {a["order"]: a for a in d["agent"] + d["instigator"]}
         judged_p = ("participant", pid, unit) in jvals
         if all(a.get("backstory") == "yes" for a in gen.values()):
@@ -253,14 +255,18 @@ def derive_unit(unit, facts, conflicts, judged, sci, groups, flags):
         flags.append(f"[{unit}] {f}")
     ids, fl = C.identity_stance(entries, "B")
     flags.extend(f"[{unit}] {x}" for x in fl)
+    # practitioners are those the analyst recorded as such (sheet §9, decision 24): a scientists
+    # record in this unit that is not `not_applicable`, among the agents of the unit's genetic acts
+    recorded = {row.get("participant") for row in sci if row.get("unit", NA) == unit
+                and row.get("weighs_people_first") != NA}
     ethics = []
     for row in sci:
         if row.get("unit", NA) != unit:
             continue
-        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", set(C.practitioner_acts(facts, unit)))
+        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", set(C.practitioner_acts(facts, unit)) & recorded)
         flags.extend(f"[{unit}] {x}" for x in fl)
         ethics.append({"participant": row.get("participant"), "value": v, "changes": ch})
-    pract = practitioners_B(facts, entries, judged, unit, flags)
+    pract = practitioners_B(facts, entries, judged, unit, flags, recorded)
     return {"science_valence": value, "overall_portrayal": value, "working": working,
             "what_makes_us": wmu, "identity_stance": ids, "scientist_ethics": ethics,
             "practitioners": pract, "nature_nurture": nature_nurture(wmu, groups, flags)}
