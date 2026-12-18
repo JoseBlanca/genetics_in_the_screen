@@ -1,0 +1,103 @@
+"""Run the sheet-B derivation on the 100 settled trial works and write derived/summary.md.
+
+Settled inputs:
+- phase 1: the chosen-adjudicator conflicts and judgements (team redo), facts of coder 1;
+- phase 2: the revised (-rev) conflicts and judgements, facts of coder 1;
+- Heroes (tt0813715): heroes_split/r26, which replaces the driver's files.
+
+Output: derived/c (conflicts links), derived/j (judgements links, <id>.derived.json,
+derive_report_B.json), derived/works.json, derived/summary.md.
+"""
+import json
+import os
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "runs/codification/trials/judgements"))
+import derive_common as C  # noqa: E402
+import derive_B as D  # noqa: E402
+
+HEROES = "tt0813715"
+OUT = HERE / "derived"
+
+
+def link(src, dst):
+    if not src.exists():
+        raise SystemExit(f"missing input: {src}")
+    if dst.exists() or dst.is_symlink():
+        dst.unlink()
+    dst.symlink_to(os.path.relpath(src, dst.parent))
+
+
+def settled():
+    """{imdb_id: (phase, facts, conflicts, judgements)}"""
+    plan = json.loads((HERE / "plan.json").read_text())
+    out = {}
+    for phase in (1, 2):
+        ag = [a for a in plan["agents"] if a["phase"] == phase]
+        facts = {w: HERE / "facts" / a["name"] / f"{w}.facts.json"
+                 for a in ag if a["stage"] == "facts" and a["coder"] == 1 for w in a["works"]}
+        conf, judg = {}, {}
+        for a in ag:
+            if a["coder"] != "adjudicator" or a["stage"] not in ("conflicts", "judgements"):
+                continue
+            if phase == 1:
+                if "chosen" not in a["name"]:
+                    continue
+                folder = HERE / f"{a['stage']}/B" / a["name"]
+            else:
+                folder = HERE / f"{a['stage']}/B" / (a["name"].removesuffix("-adj") + "-rev")
+            for w in a["works"]:
+                (conf if a["stage"] == "conflicts" else judg)[w] = folder / f"{w}.{a['stage']}.json"
+        for w in judg:
+            out[w] = (phase, facts[w], conf[w], judg[w])
+    h = HERE / "heroes_split/r26"
+    out[HEROES] = (2, h / f"facts/{HEROES}.facts.json", h / f"conflicts/{HEROES}.conflicts.json",
+                   h / f"judgements/{HEROES}.judgements.json")
+    return out
+
+
+def main():
+    works = settled()
+    titles = {w["imdb_id"]: w["title"] for w in json.loads((HERE / "works.json").read_text())["works"]}
+    cdir, jdir = OUT / "c", OUT / "j"
+    cdir.mkdir(parents=True, exist_ok=True)
+    jdir.mkdir(parents=True, exist_ok=True)
+    for w, (_, _, c, j) in works.items():
+        link(c, cdir / c.name)
+        link(j, jdir / j.name)
+    wf = OUT / "works.json"
+    wf.write_text(json.dumps({"anchors": [], "round1": sorted(works), "works": {
+        w: {"imdb_id": w, "title": titles[w], "facts": str(f.relative_to(ROOT))}
+        for w, (_, f, _, _) in works.items()}}, indent=1) + "\n")
+    C.CONFLICTS_DIR = cdir
+    C.WORKS_JSON = wf
+    results = C.run_folder(jdir, D.derive, "B", None, write=True)
+
+    lines = ["# Trial100 derivations (sheet B, settled codings)", "",
+             f"{len(results)} works; written by `derive_all.py`.", "",
+             "| phase | work | portrayal | science | units (portrayal) | errors | warnings |",
+             "|---|---|---|---|---|---|---|"]
+    order = sorted(results, key=lambda w: (works[w][0], titles[w].lower()))
+    for w in order:
+        r = results[w]
+        d = r.get("derived")
+        if d is None:
+            lines.append(f"| {works[w][0]} | {titles[w]} | NOT DERIVED | | | {len(r['errors'])} | |")
+            continue
+        units = "; ".join(f"{u['unit']}: {u['overall_portrayal']}" for u in d.get("by_unit", []))
+        lines.append(f"| {works[w][0]} | {titles[w]} | {d['overall_portrayal']} | {d['science_valence']} "
+                     f"| {units} | {len(r['errors'])} | {len(r['warnings'])} |")
+    lines += ["", "## Errors", ""]
+    for w in order:
+        for e in results[w]["errors"]:
+            lines.append(f"- {titles[w]} ({w}): {e.splitlines()[0]}")
+    (OUT / "summary.md").write_text("\n".join(lines) + "\n")
+    n_err = sum(bool(r["errors"]) for r in results.values())
+    print(f"{len(results)} works derived into {jdir}; {n_err} with errors; summary in {OUT/'summary.md'}")
+
+
+if __name__ == "__main__":
+    main()

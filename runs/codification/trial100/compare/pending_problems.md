@@ -63,6 +63,19 @@ and ruled on together. Each item: the case, where it came from, and the options.
     seizure a neutral direction (an example of exactly this case), another a negative one (a villain
     seizing a practice the work endorses). The analysts followed the example; worth confirming.
 
+16. **Tags derived by rule or tagged by judgement?** With the settled codings of all 100 works the
+    rule-derived tags agree with the hand tags in 70–97% of works, but chance-corrected agreement is
+    low for many tags (alpha 0.18–0.45 for genetic discrimination, gene therapy, predictive testing,
+    hereditary disease, mutants, evolution, dystopia, animal experimentation). The rules fire too
+    often where the facts vocabulary is broad: any serum given to cure counts as gene therapy (*The
+    Omega Man*, *Chuck*), any lab holding a made creature counts as genetic discrimination (*Maximum
+    Ride*, *Playdate*), any genetic test for a power counts as predictive testing (*Heroes*, *Guilty
+    Crown*). They fire too rarely where the coders call a thing mutation or evolution without a
+    coded act (*Zardoz*, *Children of the Damned*, *Heroes*). Recommendation: tag by judgement (one
+    tagger per work, with the facts and dossier), and keep the rules as a cross-check that lists the
+    works where rule and tagger differ for a second look. Alternative: tighten each rule (14 rules)
+    and recheck. Table: `derived/tags_calibration.md`. **Changes tags on the site.**
+
 ## Technical (no ruling; fix before the derivations)
 
 T1. **Practitioners with no coded genetic act.** The derivation takes as practitioners the agents or
@@ -86,4 +99,5 @@ T5. **Derivation-check errors left in the settled phase-2 judgements (8, in 4 wo
     the revision too).** Elements judged although no named entry carries anything to them (*Picnic on
     the Grass*: LR, IS; *Riverdale*: KJ, CD works_under MB), and elements with both poles in one entry that the carry-over table has no rule for (*Dark
     Angel* tt0204993: MX partner_of LO, act 100, RB genetic_parent_of RC; *V*: RY partner_of VA; phase-1 redo, *Mouse*: KH rearing_parent_of BR).
-    Either the checker or the files; decide before the derivations.
+    Either the checker or the files. The derivations ran anyway (2026-12-18, `derived/`): these
+    elements are reported and the rest of each work derives normally.

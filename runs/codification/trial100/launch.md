@@ -356,3 +356,13 @@ redo settles on one of their two values. Phase-2 judgements revision approved; H
 Curator's agreement: after the revision pass the sheets (`docs/agent_docs/sheets/`) are frozen. New
 problems go to `compare/pending_problems.md` and are brought to the curator as one batch, then
 applied together. Frozen text: git tag `sheets-frozen-trial100`.
+
+## Derivations (2026-12-18)
+
+`uv run runs/codification/trial100/derive_all.py` derives all 100 settled works (phase 1 chosen-adj,
+phase 2 -rev, Heroes from heroes_split/r26) into `derived/` (summary in `derived/summary.md`).
+6 works report check errors, all known (pending T5, and Kevin's no-genetic-thread reading).
+Overall portrayal: 64 negative, 21 mixed, 8 positive, 6 neutral, 1 not applicable; 7 works below
+high confidence. Derived tags (`derive_tags.py` on the settled facts and conflicts, `derived/tags/`)
+calibrated against the hand tags by `calibrate_tags.py` (`derived/tags_calibration.md`): weak for
+several tags; brought to the curator as pending item 16.
