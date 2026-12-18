@@ -71,6 +71,9 @@ T1. **Practitioners with no coded genetic act.** The derivation takes as practit
     Soldier*, the Eternals in *Zardoz*, Dovenravov in *Guardians*, organisations in *Mutant Mayhem*
     and *Playdate*) are missed. Fix: count every analyst-recorded practitioner (scientists row not
     `not_applicable`), with role and purpose from their acts when they have some.
+    **Fixed 2026-12-18** (`derive_B.py`, `no_act_practitioner`): 36 practitioners added over the 79
+    phase-2 works, role sponsor (flagged); the derivation tests' sheet-B fixtures brought up to
+    decision 24.
 T2. **Stale doubts and reasons.** Revisers left old `doubts` lines (and one portrayal reason, Flashpoint)
     that describe the coding before the revision. The derivations do not read them; tidy or mark
     them before the curator's ten-work check.

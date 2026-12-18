@@ -162,9 +162,17 @@ def practitioners_B(facts, entries, judged, unit, flags, recorded=None):
     mset = {j["ref"] for j in judged if j["element"] == "action" and j["unit"] == unit and j["minimum_set"] == "yes"}
     cacts = C.central_acts(entries)
     out = []
-    for pid, d in C.practitioner_acts(facts, unit).items():
+    by_acts = C.practitioner_acts(facts, unit)
+    pids = list(by_acts) + sorted((recorded or set()) - set(by_acts))
+    for pid in pids:
         if recorded is not None and pid not in recorded:
             continue      # not a practitioner by the analyst's reading (§9)
+        if pid not in by_acts:
+            # recorded by the analyst but with no coded genetic act of its own (orders, pays or
+            # argues): role sponsor, aims from its other acts in the unit (pending problem T1)
+            out.append(no_act_practitioner(facts, entries, jvals, unit, pid, flags))
+            continue
+        d = by_acts[pid]
         gen = {a["order"]: a for a in d["agent"] + d["instigator"]}
         judged_p = ("participant", pid, unit) in jvals
         if all(a.get("backstory") == "yes" for a in gen.values()):
@@ -246,6 +254,38 @@ def practitioners_B(facts, entries, judged, unit, flags, recorded=None):
     return out
 
 
+def no_act_practitioner(facts, entries, jvals, unit, pid, flags):
+    """A practitioner the analyst recorded (§9) who is agent or instigator of no genetic act in the
+    unit. Central if a central entry names it as violator or pole bearer, or it is judged in the
+    minimum set; role sponsor; aims and their valence from its own acts in the unit."""
+    named = [e for e in entries if e.get("centrality") == "central" and (
+        pid in C.as_list(e.get("violator"))
+        or any(isinstance(p, dict) and pid in C.as_list(p.get("bearers")) for p in C.as_list(e.get("poles"))))]
+    jv = jvals.get(("participant", pid, unit))
+    aff = facts.affiliation(pid)
+    own = [a for a in facts.unit_actions(unit)
+           if pid in C.as_list(a.get("agents")) or pid in C.as_list(a.get("instigator"))]
+    aims = sorted({c for a in own for c in C.act_classes(a, aff)}) or ["not_stated"]
+    vals = {C.CLASS_VALENCE.get(x, NA) for x in aims if x not in C.BY_JUDGEMENT} - {NA}
+    if any(x in C.BY_JUDGEMENT for x in aims):
+        vals.add(C.JUDGEMENT_TO_VALENCE.get(jv, NA))      # aims judged by the work: its judgement
+        vals.discard(NA)
+    if aims == ["not_stated"] or not vals:
+        valence = NA
+    elif "mixed" in vals or {"positive", "negative"} <= vals:
+        valence = "mixed"
+    else:
+        valence = sorted(vals)[0]
+    flags.append(f"practitioner {pid} [{unit}]: recorded by the analyst with no coded genetic act; role taken as sponsor")
+    rationale = sorted({f"{e.get('code')}: {e.get('conflict')}" for e in named})
+    if jv is not None:
+        rationale.append(pid)
+    return {"participant": pid, "central": "yes" if named else "no", "role": "sponsor",
+            "research_purpose": aims, "purpose_valence": valence,
+            "framing": C.FRAMING[jv] if jv is not None else NA,
+            "affiliation": C.map_affiliation(aff), "rationale": rationale}
+
+
 def derive_unit(unit, facts, conflicts, judged, sci, groups, flags):
     entries = conflicts.of_unit(unit)
     uj = [j for j in judged if j["unit"] == unit]
@@ -263,7 +303,7 @@ def derive_unit(unit, facts, conflicts, judged, sci, groups, flags):
     for row in sci:
         if row.get("unit", NA) != unit:
             continue
-        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", set(C.practitioner_acts(facts, unit)) & recorded)
+        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", recorded)
         flags.extend(f"[{unit}] {x}" for x in fl)
         ethics.append({"participant": row.get("participant"), "value": v, "changes": ch})
     pract = practitioners_B(facts, entries, judged, unit, flags, recorded)

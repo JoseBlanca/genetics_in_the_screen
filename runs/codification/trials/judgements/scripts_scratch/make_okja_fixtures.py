@@ -66,8 +66,11 @@ for el, ref, v, src, ent, cv, rs, e, ms, d in ROWS:
 B = {"imdb_id": "tt3967856", "analyst": "hand", "units": [], "judgements": [], "directions": [], "fates": FATES,
      "changes": [],
      "scientists": [
-         {"participant": "JW", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none", "evidence": E},
-         {"participant": "LS", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": 16, "evidence": ev(16)}],
+         {"participant": "JW", "unit": "not_applicable", "weighs_people_first": "not_applicable", "turn_after": "none", "evidence": E},
+         {"participant": "LS", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": 16, "evidence": ev(16)},
+         # decision 24: practitioners are those the analyst records
+         {"participant": "MC", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none", "evidence": E},
+         {"participant": "LU", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none", "evidence": E}],
      "intervention_outcome": IO, "analyst_reading": READ, "doubts": [], "proposals": []}
 for el, ref, v, src, ent, cv, rs, e, ms, d in ROWS:
     B["judgements"].append({"element": el, "ref": ref, "unit": "not_applicable", "value": v, "source": src,

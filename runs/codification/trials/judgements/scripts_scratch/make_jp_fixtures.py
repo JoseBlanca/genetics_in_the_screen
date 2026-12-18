@@ -176,8 +176,11 @@ full_B = {
     "scientists": [
         {"participant": "WU", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none",
          "evidence": {"actions": [1], "relations": [], "dossier": []}},
-        {"participant": "MA", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none",
+        {"participant": "MA", "unit": "not_applicable", "weighs_people_first": "not_applicable", "turn_after": "none",
          "evidence": {"actions": [3], "relations": [], "dossier": []}},
+        # decision 24: practitioners are those the analyst records (InGen orders the cloning)
+        {"participant": "IG", "unit": "not_applicable", "weighs_people_first": "not_shown", "turn_after": "none",
+         "evidence": {"actions": [1], "relations": [], "dossier": []}},
     ],
     "intervention_outcome": {"value": "negative", "reason": "the cloning leads to the deaths"},
     "analyst_reading": [{"unit": "not_applicable", "value": "negative", "reason": "the film's lesson is Malcolm's warning"}],
