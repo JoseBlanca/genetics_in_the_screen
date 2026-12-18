@@ -6,7 +6,7 @@ Read when the key gives MV or NV. Traces as in the sheet.
 
 | Code | Good violated | Forms | Examples |
 |---|---|---|---|
-| MV-welfare | others' welfare, life, safety | greed at others' cost; cruelty; killing an obstacle; recklessness; neglect; leaving others to die | *Jurassic Park* (profit before safety); *28 Weeks Later* (Don leaves his wife) |
+| MV-welfare | others' welfare, life, safety | greed at others' cost; cruelty; killing an obstacle (ruthlessness); recklessness; neglect; leaving others to die | *Jurassic Park* (profit before safety); *28 Weeks Later* (Don leaves his wife) |
 | MV-freedom | a person's or group's freedom | coercion, confinement, control, forced treatment or sterilisation; choices barred by birth (genetic caste) shown as tyranny | *Dual* (controlling mother); *GATTACA* (in-valid barred from space) |
 | MV-dignity | being someone, not something | harvesting, experimenting without consent, breeding to use, selling, disposing of | *Coma*; *The Island* (clones as spare parts) |
 | MV-possession | what one made or keeps | theft of a formula or discovery; sabotage of a product | *Jurassic Park* (Nedry steals the embryos) |
@@ -68,7 +68,7 @@ recorded as a field [6 §12].
 | MV-received_order | `defies` |
 | MV-esteem | credit taken; context `access: unequal` |
 | MV-belonging | `reject` within a relation |
-| made threat | the `create`, `modify` or release by its makers, harm `foreseen` or by recklessness, and the threat's harm to its victims |
+| made threat | in `acts`: the `create`, `modify` or release by its makers, harm `foreseen` or by recklessness; in `evidence` only: the threat's own harm to its victims (a virus or a thing with no will is not a violator) |
 | NV | agents with agency `nonvolitional`, `instinctive` or `none` harming the victims; the threat's `origin` (never a making or release); counter-acts (`care`, `prevent`, `confine`, `damage` of the threat) and their `success`; fates (`story_end`) |
 
 The work's condemnation itself is read from the creators' view (sheet §1), not from one fact.

@@ -5,6 +5,9 @@ You tag one work from its dossier (`works/dossiers/<id>.md`). Output: `<imdb_id>
 Sources: [TR] `tags_review.md` · [PS4] `pipeline_spec.md` §4 · [F-Ev] / [F-Un] `1_foundations.md`
 Evidence / Units · [2§5] `2_facts.md` §5 · [Rub] the site rubric's theme rule · [Dr] the draft tag list.
 
+The definitions and examples below are guidance, not a closed list: judge each case in its context
+and, when it is not obvious, give your reason in `doubts`.
+
 ## 1. Decision key (per tag, in the order of the tables)
 
 | # | Question | If no |
@@ -29,27 +32,28 @@ escapes: `cloning`, `engineered_creatures`, `dinosaurs`, `escape`). Never add, r
 | G6 Calibration only | Tags marked **cal** will be derived from other passes in production; here they are coded by hand exactly like the others, to check the derivation. | [PS4] |
 | G8 Blindness | Read only the dossier; never `works/entries/` or another coder's output. | [F-Ev] |
 
-## 3. Genetics themes (23)
+## 3. Genetics themes (24)
 
 | Tag | cal | Yes | Not (most likely confusion) | Src |
 |---|---|---|---|---|
 | `nazi` | | Nazi scientists, Nazi eugenics or Nazi experiments act in the story or are its subject (*The Boys from Brazil*: Mengele's clones) | a villain merely compared to Nazis; a passing reference to the era → `no` (racial hygiene outside Nazism → `eugenics`) | [TR] |
-| `eugenics` | cal | improving humans, a population or a race, by selection or control of reproduction: breeding programmes, sterilisation, who may marry or have children, with or without technology (a mate refused so as not to pass on a parent's traits) (*The Black Stork*, *Brave New World*) | a couple choosing its own embryo for its own child → `predictive_testing` only | [TR] [PS4] |
+| `eugenics` | cal | a plan or discussion at the level of society to control who reproduces, by judging people or groups hereditarily better or worse: breeding programmes, sterilisation, segregation, who may marry or have children, with or without technology (*The Black Stork*, *Brave New World*) | one person's choice of a mate for their children's sake → `heredity`; designing future people to improve them → `eugenic_enhancement`; a couple choosing its own embryo for its own child → `predictive_testing` only | [TR] [PS4] [R 2026-12-18] |
+| `eugenic_enhancement` | | a plan to improve future people by designing what they inherit: designer embryos, germline editing, the making of a new or better human kind (*GATTACA*'s designed children) | people changed in their own lifetime → `human_enhancement`; an embryo chosen only to avoid a disease → `predictive_testing` | [R 2026-12-18] |
 | `genetic_engineering` | cal | direct modification of genes or genomes, gene splicing, synthetic organisms (*Splice*) | copying a genome unchanged → `cloning`; mutation by accident or radiation → `mutants` | [TR] |
 | `cloning` | cal | making a genetic copy of a being, including bringing back a lost kind (*Jurassic Park*, *The 6th Day*) | natural twins → `twins`; engineered new kind → `genetic_engineering` | [TR] |
 | `engineered_creatures` | | animals or creatures made or modified genetically, hybrids and chimeras included, human-animal and human-alien hybrids too (*Splice*'s Dren, *Species*, *Deep Blue Sea*'s sharks) | engineered or cloned people who stay human in kind → `human_enhancement` / `cloning`; a natural animal or a mutant from radiation with no making → `mutants` | [TR] |
-| `human_enhancement` | cal | people engineered or augmented beyond the normal: super-soldiers, made super-humans | a cure that restores health → `gene_therapy`; inborn mutant powers → `mutants` | [TR] |
+| `human_enhancement` | cal | people engineered or augmented beyond the normal: super-soldiers, made super-humans | a cure that restores health → `gene_therapy`; inborn mutant powers → `mutants`; designing what future people inherit → `eugenic_enhancement` | [TR] |
 | `mutants` | cal | mutants, or a mutation (accidental or undesigned included) as the source of traits or powers (*X-Men*, *Hulk*); radiation only when the work frames it as genetic | deliberate design of the trait → `genetic_engineering` | [TR] [PS4] |
-| `nature_nurture` | cal | the work sets heredity against upbringing or environment as the question of what makes someone (*Trading Places*, *Bedtime for Bonzo*, *The Bad Seed*) | inheritance with no counter-weight of environment → `heredity` only | [TR] |
-| `heredity` | | classical inheritance as a plot element: a trait passed from parent to child, family resemblance, the blood tie and paternity (*The Bad Seed*'s inherited evil, *Like Father, Like Son*'s switched sons) | a DNA test used only to identify someone → `dna_identification` only | [TR] |
-| `hereditary_disease` | cal | a disease or condition the work presents as inherited or genetic, named as a disease or not (a "tainted blood"), drives the plot; may go with `heredity` (*Lorenzo's Oil*, *Still Alice*, *Extraordinary Measures*) | an infectious disease → `pandemic` | [TR] [PS4] |
+| `nature_nurture` | cal | the work sets heredity against upbringing, environment or the person's will as the question of what makes someone, and heredity wins or loses (*Trading Places*, *Bedtime for Bonzo*, *The Bad Seed*); clones can pose it (clones nothing like their originals) | heredity simply asserted, with nothing set against it → `heredity` only | [TR] |
+| `heredity` | | classical inheritance as a plot element: a trait passed from parent to child, family resemblance, the blood tie and paternity (*The Bad Seed*'s inherited evil, *Like Father, Like Son*'s switched sons); a clone's tie to its original when the work uses it to ask what makes a person | a DNA test used only to identify someone → `dna_identification` only | [TR] |
+| `hereditary_disease` | cal | an illness or disorder the work presents as inherited, named as a disease or not (a "tainted blood"), drives the plot; may go with `heredity` (*Lorenzo's Oil*, *Still Alice*, *Extraordinary Measures*) | an infection, natural or made → `pandemic` / `engineered_pathogens`; a power, or a behaviour the work presents as inherited but not as an illness → `heredity` | [TR] [PS4] |
 | `predictive_testing` | cal | genes read to predict or select: screening, embryo selection, predictive tests (*GATTACA*, *My Sister's Keeper*) | reading DNA to say who someone is → `dna_identification` | [TR] |
 | `donor_conception` | cal | sperm, egg or embryo donation: donor-conceived children, their donors, the search between them (*Starbuck*) | cloning, surrogacy with the parents' own embryo → `no` | [TR] |
 | `genetic_discrimination` | cal | people treated differently because of their genes or genetic status, by people or institutions (*GATTACA*'s in-valids) | prejudice by race, class or sex with no genetic claim in the story → `no` | [TR] |
 | `dna_identification` | cal | identifying a person by DNA: forensics, paternity, relatives, remains | inheritance itself as the subject → `heredity` | [TR] |
 | `gene_therapy` | cal | treating a patient by changing genes, or with a virus, enzyme or engineered cells | enhancement beyond health → `human_enhancement` | [PS4] |
 | `engineered_pathogens` | cal | a virus or other pathogen engineered or made by people (*I Am Legend*: a virus engineered as a cancer cure) | a natural outbreak → `pandemic` only | [TR] |
-| `bioweapon` | | a pathogen, organism or made creature used, or built to be used, as a weapon (*Outbreak*: the army keeps the virus as a weapon; a creature engineered for destruction) | a pathogen made for another aim that kills by accident → `engineered_pathogens` | [TR] |
+| `bioweapon` | | a pathogen, organism or made creature used, or built to be used, as a weapon (*Outbreak*: the army keeps the virus as a weapon; a creature engineered for destruction); the aim of the making decides, however it is released; a person engineered to be a soldier counts (a lab super-soldier) | a pathogen made for another aim that kills by accident, or only called a weapon by a character → `engineered_pathogens` | [TR] |
 | `pandemic` | | an epidemic or outbreak spreading through a population, natural or not (*Contagion*, *Outbreak*) | one or a few people infected, no spread → `no` | [TR] |
 | `gmo` | | engineered crops, animals or organisms made for food, farming, industry or the environment (seeds engineered to absorb toxins) | creatures made for research, war or show → `engineered_creatures` only | [TR] |
 | `evolution` | cal | evolution, natural or accelerated, as a plot element or subject | a single mutation in one being → `mutants` | [TR] |
@@ -71,7 +75,7 @@ escapes: `cloning`, `engineered_creatures`, `dinosaurs`, `escape`). Never add, r
 | `plants` | | engineered or monstrous plants, crops | plants only as scenery → `no` | [TR] |
 | `zombies` | | people turned into mindless, violent or undead hosts, usually by a pathogen (*Resident Evil*) | hosts the work calls vampires → `vampires_werewolves` | [TR] [Rub] |
 | `vampires_werewolves` | | vampires or werewolves, by name or as the work presents them | mindless infected → `zombies` | [TR] |
-| `military` | | the military as an actor that drives the plot: an army programme, soldiers who act on the main story (*Outbreak*) | one character who is a soldier, or troops in the background → `no` | [TR] |
+| `military` | | the armed forces as an actor that drives the plot: an army programme, soldiers or a strike that act on the main story, a body that wants engineered soldiers for war (*Outbreak*) | one character who is a soldier, or troops in the background; an intelligence, police or civilian agency; a military plan only announced → `no` | [TR] |
 | `investigators` | | detectives, police, journalists, forensic teams whose inquiry is part of the main plot (*GATTACA*'s murder inquiry) | a scientist investigating a disease → `no` (unless also one of these) | [TR] |
 | `evil_corporation` | | a company as antagonist (*Resident Evil*'s Umbrella, *The Island*) | a company that only employs the scientist; a government agency → `no` | [TR] [Dr] |
 | `pregnancy_babies` | | pregnancy, birth, babies, fertility clinics (*Junior*, *Godsend*) | children past infancy → `no` | [TR] [Dr] |

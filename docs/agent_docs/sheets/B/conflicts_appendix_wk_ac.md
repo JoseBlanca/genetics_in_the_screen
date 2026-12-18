@@ -63,13 +63,17 @@ apart [6 §6].
   chosen: the accident, the chance meeting, the toss; only when the work answers "chance"); **will**
   (what the person makes of themselves). The will is not freedom: freedom is not being barred; the will
   is authoring oneself.
-- Poles: the forces set against each other, in the order nature, nurture, luck, will; both nature and
-  nurture against will → pole 1 `nature+nurture`.
+- Poles: the forces set against each other, in the order nature, nurture, luck, will; several forces
+  on one side joined by `+` (`nature+nurture` against `will`). A claim the work states and nothing in it
+  contests is taken at face value: pole 1 its force, pole 2 `not_applicable` (heredity simply asserted,
+  as in a monster film's "it's in the blood" → `borne_out: nature`). A passing qualification ("not
+  the only factor") does not overturn the claim; only the story showing another force at work does.
 - Contests: nature against nurture (character, kin or role fixed by birth or raising: *The Bad Seed*,
   *Twins*, *Switched at Birth*, *Junior*; a eugenic film bears out nature); nature or nurture against
   will (*GATTACA*); luck against will (chance or merit).
 - `borne_out`: `nature` · `nurture` · `luck` · `will` · `together` (the forces work together, none
-  decides alone) · `open`. Record only the account the story world bears out; ideology is not a field.
+  decides alone) · `not_nature` (heredity is defeated, and the work does not say by which force: a
+  comedy ending "heredity isn't all that foolproof"; clones nothing like their originals) · `open`. Record only the account the story world bears out; ideology is not a field.
 - Facts [6 §12]: the tested idea in asserting form ("heredity decides X") and its `borne_out`; a
   genetic prediction or classification (`discover`, `rule`, `reject` `by_heredity`) and acts against
   it (`conceal`, `substitute`, `defies: ban`); `decided_by` (the forces at work and the one borne out:

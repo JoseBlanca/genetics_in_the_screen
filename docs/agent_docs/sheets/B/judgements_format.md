@@ -15,7 +15,7 @@ written `"A relation B"` with the fact coding's ids and relation name, entries a
 | directions toward genetics, with reason | analyst | [3 §14.1–14.4] |
 | `fate_earned`, `fate_just` | analyst | [3 §12] |
 | changes of a participant's judgement | analyst | [3 §13] |
-| scientists' inputs: `weighs_people_first`, `turn_after` | analyst | [3 §15.3] step 3, changes |
+| scientists' inputs: `expertise`, `weighs_people_first`, `turn_after`, `description` | analyst | [3 §15.3] step 3, changes |
 | `intervention_outcome`, with reason | analyst | [3 §15.4] [R trial 2] |
 | `portrayal` (`science_valence` = `overall_portrayal`), with reason | analyst | [3 §14.6] |
 | `doubts`, `proposals` | analyst | [3 §10] [F principle 4] |
@@ -37,7 +37,7 @@ written `"A relation B"` with the fact coding's ids and relation name, entries a
   "changes": [ <change>, … ],
   "scientists": [ <scientist>, … ],
   "intervention_outcome": {"value": "positive"|"negative"|"mixed"|"neutral"|"not_applicable", "reason": "one line"},
-  "portrayal": [ {"unit": "not_applicable"|<label>, "value": "positive"|"negative"|"mixed"|"neutral", "reason": "two or three sentences"} ],
+  "portrayal": [ {"unit": "not_applicable"|<label>, "value": "positive"|"negative"|"mixed"|"neutral"|"not_applicable", "reason": "two or three sentences"} ],
   "doubts": [ "one line each" ],
   "proposals": [ {"slot": …, "term": …, "definition": …, "why": …} ]
 }
@@ -60,7 +60,7 @@ written `"A relation B"` with the fact coding's ids and relation name, entries a
 | `evidence` | `{"actions": [orders], "relations": ["A relation B"], "dossier": [≤ 1 quote]}`; may be all `[]` only when `carried` |
 
 `<direction>`: `{"element": "action"|"participant", "ref", "unit", "direction": 1|0|-1, "reason": "one line"}`.
-One per judged action, judged abstract participant, and judged maker, sponsor or other practitioner;
+One per judged action, judged abstract participant, and judged practitioner (sheet §9 defines it);
 none for relations or other participants.
 
 `<fate>`: `{"participant", "unit", "ending_action": order, "fate_earned": "yes"|"no"|"unmarked",
@@ -70,7 +70,7 @@ none for relations or other participants.
 The participant's judgement record holds its starting value.
 
 `<scientist>` (each participant with `expertise` scientist or clinician, and each who does or orders a genetic act):
-`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown", "turn_after": order|"none", "expertise": "<as in the fact coding: scientist, clinician, lay, …>", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
+`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown"|"not_applicable", "turn_after": order|"none", "expertise": "<as in the fact coding: scientist, clinician, lay, …>", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
 
 **Checks** (`code/validate_coding.py`, before any agreement is computed [S §5]): every ref exists
 in the facts; every entry exists in the conflicts file; a `carried` or `overridden` value's
@@ -87,7 +87,7 @@ direction; every `overridden` and clash has a reason; no ref appears twice in on
   "science_valence": "positive"|"negative"|"mixed"|"neutral",   // = the analyst's portrayal
   "overall_portrayal": same,
   "working": {"tier": 1|2|3|"none", "pos": n, "neg": n, "elements": [refs counted]},
-  "what_makes_us": "nature"|"nurture"|"luck"|"will"|"together"|"open"|"none",
+  "what_makes_us": "nature"|"nurture"|"luck"|"will"|"together"|"not_nature"|"open"|"none",
   "identity_stance": "origin_defines"|"person_defines"|"contested"|"unmarked",
   "scientist_ethics": [ {"participant", "value": "scrupulous"|"conflicted"|"indifferent"|"unmarked",
                          "changes": [ {"value", "after"} ]} ],
@@ -121,13 +121,14 @@ direction; every `overridden` and clash has a reason; no ref appears twice in on
 | D15 | `affiliation` | facts: `civil_government` → `government`; `medical_institution` → `medical`; `independent`, `not_applicable` → `independent`; `family`, `community` → `other`; the rest by name | [3 §15.4] [2 §1.1] |
 | D16 | `rationale` | the entries and judgement refs D10–D14 used | [3 §15.4] |
 | D17 | `intervention_outcome` | recorded by the analyst (sheet §10), not derived | [3 §15.4] |
-| D18 | `nature_nurture` | only for titles in scope group `nature_nurture` (else `not_applicable`): `what_makes_us` `nature` → `nature`, `nurture` → `nurture`, `luck` → `luck`, `will` → `will`, `together` → `both`, `none`/`open` → `not_applicable` | [3 §15.4] [R rubric five points, 3] |
+| D18 | `nature_nurture` | only for titles in scope group `nature_nurture` (else `not_applicable`): `what_makes_us` `nature` → `nature`, `nurture` → `nurture`, `luck` → `luck`, `will` → `will`, `together` → `both`, `not_nature` → `not_nature`, `none`/`open` → `not_applicable` | [3 §15.4] [R rubric five points, 3] |
 | D19 | `confidence` | `coding_basis`: `complete` → `high`; `anthology`, `minor` → `medium`; `thin` → `low` | [3 §15.4] |
 | D20 | units | D1–D17 per unit; the series' `science_valence` and `overall_portrayal`: each arc one vote, all episodes together one vote (their own pooled value, same rule); neutral and mixed votes set aside; among positive and negative votes `mixed` if the smaller side has ≥ a third, else the larger; no positive or negative vote → `mixed` if any vote is mixed, else `neutral` | [F units] [R rubric five points, 4] |
 | D21 | `for_curator` | every `overridden` judgement, every `clash: yes`, and `reading_differs: yes` when `count_check` ≠ the analyst's `portrayal` (per unit) | [3 §10] [3 §14.7] |
 
 D1 (starting value), D9 (backstory), D11 ("on a product"), D13 (both ways), D14 (not judged), D17
-(counting) and D20 (which values are pooled) are readings of terse rules: see `notes.md`.
+(counting) and D20 (which values are pooled) are readings of terse rules in the judgements
+document; the table states them in full.
 
 ## 4. Example (abridged *Jurassic Park*, from `2_facts.md` §7 and `3_judgements.md` §16)
 
@@ -180,8 +181,10 @@ pole 2 bearers HA, IG, WU, acts 1, 2; HA also acts on pole 1; answer `pole_1`); 
   "changes": [],
   "scientists": [
     {"participant": "WU", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none",
+     "expertise": "scientist", "description": "Hammond's chief geneticist, who fills the gaps in the dinosaur DNA with frog DNA … [dialogue]",
      "evidence": {"actions": [1], "relations": [], "dossier": []}},
-    {"participant": "MA", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none",
+    {"participant": "MA", "unit": "not_applicable", "weighs_people_first": "not_applicable", "turn_after": "none",
+     "expertise": "scientist", "description": "not_applicable",
      "evidence": {"actions": [3], "relations": [], "dossier": []}}
   ],
   "intervention_outcome": {"value": "negative", "reason": "the cloned dinosaurs kill and the park fails"},

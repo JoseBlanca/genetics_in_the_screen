@@ -60,7 +60,7 @@ AFFILIATION = {"civil_government": "government", "medical_institution": "medical
                "independent": "independent", NA: "independent", "family": "other", "community": "other"}
 CONFIDENCE = {"complete": "high", "anthology": "medium", "minor": "medium", "thin": "low"}
 NATURE_NURTURE = {"nature": "nature", "nurture": "nurture", "luck": "luck", "will": "will",
-                  "together": "both", "none": NA, "open": NA}
+                  "together": "both", "not_nature": "not_nature", "none": NA, "open": NA}
 
 
 def as_list(x):

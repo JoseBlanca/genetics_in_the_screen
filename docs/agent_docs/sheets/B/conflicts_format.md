@@ -1,7 +1,7 @@
 # Conflicts format (B)
 
 One file per work: `<imdb_id>.conflicts.json`. No `null`: every field takes a value or its sentinel
-(sheet §8). Every reference is an id: participant ids and action `order`s from the fact coding;
+(sheet §7). Every reference is an id: participant ids and action `order`s from the fact coding;
 relations written `"A relation B"` with the fact coding's ids and relation name.
 
 ## Shape
@@ -22,31 +22,31 @@ relations written `"A relation B"` with the fact coding's ids and relation name.
 | `conflict` | string | short label | label | label | label |
 | `unit` | string | unit label or `not_applicable` | same | same | same |
 | `centrality` | `central` \| `secondary` | ✓ | ✓ | ✓ | ✓ |
-| `poles` | list of 2 `<pole>`, first pole first | `[]` | `[]` | ✓ | ✓ |
+| `poles` | list of 2 `<pole>`, first pole first (AC-H1 claim nothing contests: pole 2 `{"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}`) | `[]` | `[]` | ✓ | ✓ |
 | `violator` | ids | ✓ | `[]` | `[]` | `[]` |
 | `victims` | ids | ✓ | ✓ | `[]` | `[]` |
 | `acts` | orders | violating acts | the force's harming acts, or `[]` | `[]` | `[]` |
-| `answer` | see sheet §8 | `not_applicable` | `not_applicable` | `pole_1` `pole_2` `compromise` `open` `tragic` `no_ending` | `not_applicable` |
-| `borne_out` | see sheet §8 | `not_applicable` | `not_applicable` | WK: `pole_1` `pole_2` `both` `neither` `open`; MT: `not_applicable` | G: `pole_1` `pole_2` `open`; H1: `nature` `nurture` `luck` `will` `together` `open` |
+| `answer` | see sheet §7 | `not_applicable` | `not_applicable` | `pole_1` `pole_2` `compromise` `open` `tragic` `no_ending` | `not_applicable` |
+| `borne_out` | see sheet §7 | `not_applicable` | `not_applicable` | WK: `pole_1` `pole_2` `both` `neither` `open`; MT: `not_applicable` | G: `pole_1` `pole_2` `open`; H1: `nature` `nurture` `luck` `will` `together` `not_nature` `open` |
 | `mode` | `dilemma` `opposition` `implicit` | `not_applicable` | `not_applicable` | ✓ | `not_applicable` |
 | `evidence` | `{"actions": [orders], "dossier": [≤1 short quote]}` | ✓ | ✓ | ✓ | ✓ |
 | `other` | object, below | ✓ | ✓ | ✓ | ✓ |
 
 `<pole>`: `{"value", "whose", "at_stake", "bearers": [ids], "acts": [orders]}`
-(values: sheet §5 and §8; several goods joined by `+`, e.g. `"received_order+cleanliness"`).
+(values: sheet §5 and §7; several goods joined by `+`, e.g. `"received_order+cleanliness"`).
 
 `other`, by family (all keys present for the family; sentinels in brackets):
 
 | Family | Keys |
 |---|---|
 | all | `framing_disputed` [`no`] |
-| MV | `claimed_good` [`none` for plain cruelty; `not_stated` when the work does not say], `vice` [`not_stated`], `by_omission` [`no`], `outcome` (incl. `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`; `not_stated` for a violator whose fate is not given) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
+| MV | `claimed_good` [`none` for plain cruelty; `not_stated` when the work does not say], `vice` [`not_stated`], `by_omission` [`no`], `outcome` (`defeated` `prevails` `unpunished` `redeemed` `no_ending` `mixed`), `outcomes` (`{"<violator id>": outcome, …}` when `mixed`; `not_stated` for a violator whose fate is not given) [`{}`], `torn` [`no`], `cites` `{"relations": [], "abstract": []}` |
 | NV | `source`, `outcome`, `cites` |
 | MT, WK | `remainder` [`not_applicable`], `pole_cites` `[{"relations": [], "abstract": []}, {…}]` |
 | MT-B1 | + `others`, `manner` [`not_applicable`] |
 | MT-C1 | + `user_relation` [`not_stated`] |
 | MT-E3 | + `position` |
-| AC | `pole_cites` |
+| AC | `pole_cites`; AC-G1 + `situation` (`made` `lost`); AC-G2 + `situation` (`copy` `changed`) |
 
 ## Example (abridged *Jurassic Park*; ids from a fact coding: HA Hammond, WU Wu, MA Malcolm, NE Nedry, BS Biosyn, DN dinosaurs, EM embryos, VI visitors)
 

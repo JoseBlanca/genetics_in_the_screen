@@ -75,7 +75,7 @@ Facts, context and coding notes
 - anthology: `coding_basis` = `anthology`.
 
 Conflicts
-- nature_nurture: an `AC-H1` entry.
+- nature_nurture: an `AC-H1` entry that sets two forces against each other (pole 2 not `not_applicable`).
 - human_experimentation: a research act (`experimental: yes`; in codings made before that slot:
   a `use`, `modify` or `create` with purpose `know` (a test, a `discover`, is not research), or a `modify` or `use` with purpose `enhance` or `mastery`) with a person as
   `affected` or `source` patient whose consent is not `agreed` or `proxy`, or who is harmed. The
@@ -384,8 +384,13 @@ def derive_from_facts(F: Facts, res: Result):
 
 def derive_from_conflicts(F: Facts, conflicts: dict, res: Result):
     entries = [e for e in as_list(conflicts.get("entries")) if isinstance(e, dict)]
-    hits = [f"{e.get('code')} '{e.get('conflict')}'" for e in entries if e.get("code") == "AC-H1"]
-    res.set("nature_nurture", hits, "no AC-H1 entry")
+    def contested(e):
+        # a claim nothing in the work contests has pole 2 not_applicable (curator, 2026-12-18): heredity only
+        poles = [p for p in as_list(e.get("poles")) if isinstance(p, dict)]
+        return len(poles) >= 2 and poles[1].get("value") not in ("not_applicable", "", None)
+    hits = [f"{e.get('code')} '{e.get('conflict')}'" for e in entries
+            if e.get("code") == "AC-H1" and contested(e)]
+    res.set("nature_nurture", hits, "no AC-H1 entry setting two forces against each other")
 
 
 def derive_from_metadata(meta: dict, res: Result):

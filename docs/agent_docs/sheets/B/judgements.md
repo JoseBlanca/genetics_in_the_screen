@@ -10,6 +10,10 @@ facts; `[R …]` rulings; `[S §n]` pipeline spec.
 
 ## 0. Ground rules
 
+The rules, keys and examples below are guidance, not a closed list: judge each case in its context and
+give your reason. These works are entertainment, not scientific papers: a claim the work states and
+nothing in it contests is taken at face value.
+
 | Rule | Trace |
 |---|---|
 | Every value is the creators' view (§1), never yours or today's | [3 §7] [F creators r5] |
@@ -54,11 +58,11 @@ clash has its line.
 
 | # | Question | Yes | No |
 |---|---|---|---|
-| J1 | Is the element cited by an entry: in its `acts`, a pole's `acts` or `bearers`, its `violator`, or a pole's `other.cited`? [3 §9.1] | J2 | J6 |
+| J1 | Is the element cited by an entry: in its `acts`, a pole's `acts` or `bearers`, its `violator`, or the pole's lists in `other.pole_cites`? (an MV's or NV's `other.cites` does not count: §4) [3 §9.1] | J2 | J6 |
 | J2 | Do the entries citing it carry **different** values (§4)? [3 §9.6] | `source: judged`, `clash: yes`, name both entries in `reason`; go to J6 | J3 |
 | J3 | Does its entry carry a value to it (§4 table)? Victims, AC, NV, `no_ending` (but a bearer of both poles: §4), `remainder`, `claimed_good`, `vice`, `torn`, `borne_out` carry nothing [3 §9.2–9.5] | J4 | J6 |
-| J4 | Is it an MV violator whom the work redeems: entry `outcome: redeemed` (for `mixed`, their own `outcomes` value), or the work endorses other acts of theirs? [3 §9.2] | not pre-filled: J6, usually with a change (§8) | J5 |
-| J5 | Does the element **clearly** depart from its conflict (§5 cases)? [3 §10] | `source: overridden`, `carried_value`, new value, one-line reason citing facts | `source: carried`, entries named |
+| J4 | Is it an MV violator whom the work redeems: entry `outcome: redeemed` (for `mixed`, their own `outcomes` value), or the work endorses other acts of theirs? [3 §9.2] | not pre-filled: judge it (J6) at its value over the violating acts (usually `condemned`), with a change (§8) to the value the work gives it after the turn | J5 |
+| J5 | Does the element **clearly** depart from its conflict (§5; its cases are examples)? [3 §10] | `source: overridden`, `carried_value`, new value, one-line reason citing facts | `source: carried`, entries named |
 | J6 | Is it in the minimum set (§6), or does its judgement matter to the work's perspective on genetics? [3 §8.3] | judge from the facts (§6): `source: judged` | leave it out (`not_judged`) |
 
 Same value from two entries → carried, both named [3 §9.6]. An element outside the minimum set
@@ -75,12 +79,13 @@ good that limits or is owed [R tension review, uniform pole order].
 | `conflict`, `unit` | label (tells two entries of one code apart); unit label or `not_applicable` | name an entry as `{code, conflict}` |
 | `centrality` | `central` (launches the main plot and returns, sets the climax, or the resolution settles it) · `secondary` | read by the script (§11); guides what the work is about (§9) |
 | `violator`, `victims`, `acts` (MV) | who violates, who is harmed, the violating acts (an omission included) | `acts` and `violator` carry; victims nothing |
-| `poles[]` (MT, WK, AC) | `value` (good, duty, way or account pole), `whose`, `at_stake`, `bearers` (who argue or act for it in a scene), `acts` | a pole's `bearers`, `acts` and `other.cited` carry the pole's value |
+| `poles[]` (MT, WK, AC) | `value` (good, duty, way or account pole), `whose`, `at_stake`, `bearers` (who argue or act for it in a scene), `acts` | a pole's `bearers`, `acts` and its lists in `other.pole_cites` carry the pole's value |
 | `answer` (MT, WK) | `pole_1` / `pole_2` (the side the work endorses, not who wins) · `compromise` · `open` · `tragic` · `no_ending` | picks the §4 row |
-| `mode` (MT, WK) | `dilemma` (one bearer holds both poles, hesitation shown) · `opposition` · `implicit` | dilemma feeds `scientist_ethics` (script) |
-| `borne_out` | WK: the way shown reaching the truth; AC: what the story world shows true (AC-H1: `nature` · `nurture` · `luck` · `will` · `together` · `open`) | carries nothing; AC feeds the stances (script) |
-| `other.cited` | relations (`"A relation B"`) and abstract ids per pole (`pole_1`, `pole_2`) or `violation` | pole lists carry; `violation` list: §4 note |
-| `other` (MV) | `claimed_good`, `vice`, `by_omission`, `torn` (hesitation shown), `outcome` `defeated` · `prevails` · `redeemed` · `mixed` (+ `outcomes` per violator) · `no_ending` | `outcome` decides J4 and is evidence for `fate_just` (§7); `torn` feeds `scientist_ethics` |
+| `mode` (MT, WK) | `dilemma` (the one who decides holds both poles and is torn before acting) · `opposition` · `implicit` | dilemma feeds `scientist_ethics` (script) |
+| `borne_out` | WK: the way shown reaching the truth; AC: what the story world shows true (AC-H1: `nature` · `nurture` · `luck` · `will` · `together` · `not_nature` (heredity defeated, force not said) · `open`; an AC-H1 whose pole 2 is `not_applicable` is a claim the work states and nothing contests) | carries nothing; AC feeds the stances (script) |
+| `other.pole_cites` (MT, WK, AC) | per pole, in pole order: `relations` (`"A relation B"`) and `abstract` ids | carry the pole's value |
+| `other.cites` (MV, NV) | `relations` and `abstract` ids of the violation or harm | carry nothing: §4 note |
+| `other` (MV) | `claimed_good`, `vice`, `by_omission`, `torn` (hesitation shown), `outcome` `defeated` · `prevails` · `unpunished` (harm not intended, nobody pays) · `redeemed` · `mixed` (+ `outcomes` per violator) · `no_ending` | `outcome` decides J4 and is evidence for `fate_just` (§7); `torn` feeds `scientist_ethics` |
 | `other` (NV) | `source`, `outcome` `overcome` · `survived_at_cost` · `lost` · `no_ending` | carries nothing |
 | `other.remainder` (MT, WK) | `yes`: the winner bears the other good's loss, shown as a loss | carries nothing; may support an override's reason |
 | `other.situation` (AC) | G1 `made` · `lost`; G2 `copy` · `changed` | read by the script (§11) |
@@ -92,19 +97,20 @@ good that limits or is owed [R tension review, uniform pole order].
 | MV | each act in `acts` (an omission included) → `condemned`; each violator → `condemned` unless redeemed (J4); victims → nothing |
 | MT, answer `pole_1`/`pole_2` | the endorsed pole's acts, bearers and cited → `endorsed`; the other pole's → `contested`, **never** `condemned` by carry-over |
 | MT, answer `open`, `compromise`, `tragic` | both poles' acts, bearers and cited → `contested` |
-| MT, one participant bearing both poles | that participant → `contested`, whatever the answer |
+| MT, one element on both poles (a participant bearing both; an act, relation or abstract cited on both) | that element → `contested`, whatever the answer; `entries` names the entry; not a clash |
 | MT-E3 | as MT; its poles are `punish` · `help` |
 | WK | the honoured way's acts and bearers → `endorsed`; the other way's → `contested`; `open`, `compromise`, `tragic` → both `contested`; a bearer of both ways: no rule, judge from the facts and add a doubt |
 | MT or WK `no_ending`; AC-G1, AC-G2, AC-H1; NV | nothing: judge the elements from the facts (an idea or being an account cites; the acts against a natural threat) |
 | two entries disagreeing | nothing: judged, `clash: yes`, both entries in `reason`; listed for the curator |
 
-MV `other.cited.violation` lists are not named by [3 §9.1–9.2] as carrying: judge those elements
-from the facts (see `notes.md`).
+An MV's or NV's `other.cites` carries nothing [3 §9.1–9.2]. Judge its elements from the facts only
+when J6 asks: they are in the minimum set, or they matter to the work's perspective on genetics.
 
 ## 5. Confirm or override [3 §10] [3 §14.3]
 
 Override only when the element **clearly** departs from its conflict; write `carried_value`, the new
-value and one reason line citing facts. Every override is listed for the curator [3 §10].
+value and one reason line citing facts. Every override is listed for the curator [3 §10]. The cases
+below are examples, not a closed list.
 
 | Case | Override |
 |---|---|
@@ -135,8 +141,9 @@ value and one reason line citing facts. Every override is listed for the curator
 
 **Minimum set**, always judged, mark `minimum_set: yes` [3 §8.3]:
 - each action that ends a participant's story [2 S9];
-- each action whose agent is a protagonist or antagonist and that has a harm outcome for another
-  participant, genetic or not;
+- each action whose agent is a protagonist or antagonist and that has, in the fact coding, a harm
+  outcome for another participant, genetic or not (an act whose harm the facts left out is judged if
+  it matters, with `minimum_set: no` and a doubt);
 - each participant with `narrative_role` protagonist or antagonist.
 
 **Usually worth judging** (guidance, not a closed list) [3 §8.3]: the genetic actions and their main
@@ -161,7 +168,10 @@ Judged from the facts as well [3 §11]: a redeemed violator (J4), every clashing
 ## 7. Fates [3 §12]
 
 For each participant whose story ends with a significant outcome (death, transformation, captivity,
-escape, reward), name the ending action and record two separate values with evidence.
+escape, reward), name the ending action and record two separate values with evidence. The ending
+action is the act that ends the participant's story in the fact coding (`story_end`); when the facts
+give none, or a wrong one, but a coded act plainly ends the story (a killing), use that act and add a
+doubt.
 
 | Field | Values |
 |---|---|
@@ -178,20 +188,30 @@ punishment `just: yes`, `prevails` to the escape `just: no` unless the work cele
 answered `punish` points to the wrongdoer's punishment `just: yes`, `help` to a punishment that falls
 anyway `just: no` and the sparing shown as right. Name the entries in `entries`.
 
+Whether a fate is presented as deserved is read from how the work frames the ending, not from who
+brings it about. A wrongdoer killed by other wrongdoers, by the world they built, or by what they made
+is usually shown as getting a deserved end (films often punish criminals through their own world, as a
+dramatic tool); so is the end of those a creature they used turns on.
+
 ## 8. Changes during the story [3 §13]
 
 A participant's judgement can change (the scientist who repents, the creature who turns, the hero
 who falls). The judgement you record is its value over the acts its entry cites, or its starting
-value; each later value is one `changes` record: `value`, `after` (the `order` of the last action
-before it), `because_of` (contributing orders, and/or `development`, or `not_stated`). A violator
+value; each later value is one `changes` record: `value`, `after` (the `order` of the act that brings
+the change when it is coded, else of the last coded act before it in story time; in a series, orders
+do not always follow story time), `because_of` (contributing orders, and/or `development`, or `not_stated`). A violator
 redeemed, or a bearer who crosses to the other pole: the change cites the later entry or acts.
 
 ## 9. Directions toward genetics [3 §14.1–14.4]
 
 Give a direction, with one reason line (also for `0`), to **every judged action, every judged
-abstract participant (practice, knowledge, idea), and every judged maker, sponsor or other
-practitioner** (one who only refuses a genetic treatment or its funding, for reasons other than
-heredity, is not a practitioner). No direction for relations or other participants.
+abstract participant (practice, knowledge, idea), and every judged practitioner**. A practitioner
+is anyone, scientist or lay, person or institution, who carries out or orders a genetic
+intervention, or clearly defends or pushes for one: a ministry that funds a lab's embryo work is one;
+so is a character who argues for a eugenic programme without carrying it out. Someone who only refuses
+a genetic treatment is not one (even when the facts code the refusal as a stopped act), nor is someone
+who only talks about genetics or reveals a secret without pushing for an intervention. In other cases,
+judge and give your reason. No direction for relations or other participants.
 
 > As the work shows it, does this element **advance** genetic intervention, selection or a genetic
 > regime and the people who practise them (`1`); **stop, resist, evade or renounce** them (`-1`);
@@ -231,14 +251,14 @@ Sympathy for a practitioner as a person, or for a made being, never enters the d
 participant who does or orders a genetic act in the story (agent or instigator), whatever their expertise; record `expertise` as the fact coding gives it (`scientist`, `clinician`, `lay`, …), so lay practitioners stay apart,
 record `weighs_people_first` (`yes`: the work shows them weighing people first, from their acts,
 consents obtained, foresight and motives in the facts · `no`: it shows them not doing so ·
-`not_shown`: no such choice is shown; the script rates only those who do genetic work, the rest
-are `not_applicable`), with evidence, and `turn_after`: the
+`not_shown`: no such choice is shown · `not_applicable`: the participant does no genetic act (in this
+unit)), with evidence, and `turn_after`: the
 `order` of their act of repentance when they violate and then repent (an MV `redeemed`, or a later
-dilemma or regret), else `none`; and `description` (for each who does or orders a genetic act): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a scientist or clinician who does no genetic act: `not_applicable`. The script reads the entries for the rest.
+dilemma or regret), else `none`; and `description` (for each who does or orders a genetic act): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's "How each person doing genetic or scientific work is presented" and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a group or organisation, describe how the work presents it as an agent (what it does and why, how the story treats it, how it ends). When the sources hold less, write what they hold and say so. For a scientist or clinician who does no genetic act: `not_applicable`. The script reads the entries for the rest.
 
 **`intervention_outcome`** (with one line of reason) [3 §15.4] [R trial 2]: from the outcomes of the genetic actions and of the actions on the genetic thread that follow from them, including what genetic power leads people to do (even when stopped) and the harms done to or by the beings genetic acts made, when they come from the making: mainly benefits → `positive`; mainly harms → `negative`; substantial both, the smaller side at least a third of the weight → `mixed`; none notable → `neutral`; no genetic action → `not_applicable`. Weigh as the work does, not by counting outcomes. Count the harms and benefits the work lays at the door of the genetic practice, including people barred or discriminated against because of their genes, even in a comic story; harms it lays at the door of others (a health system, a prejudice, a separate treatment that fails) do not count against it [judgements round 1].
 
-**`portrayal`** (required, written last) [3 §14.6] [3 §14.4] [R portrayal judgement]: your judgement of how the work portrays genetics as science and technology, as a whole and from its creators' view: `positive` · `negative` · `mixed` · `neutral`, with two or three sentences of reason (what the work shows about the genetic practice and its making, and what decides the value); per unit and for the whole entry in a series coded in units. Your element judgements and directions are its evidence; the worked readings guide it, as guidance and not rules; where your judgement departs from what the elements suggest, say why. A script counts the elements only as a check, which you never compute.
+**`portrayal`** (required, written last) [3 §14.6] [3 §14.4] [R portrayal judgement]: your judgement of how the work portrays genetics as science and technology, as a whole and from its creators' view: `positive` · `negative` · `mixed` · `neutral` (`not_applicable` only for a work with no genetic thread: no genetic action in the facts and no entry; say so in `doubts`), with two or three sentences of reason (what the work shows about the genetic practice and its making, and what decides the value); per unit and for the whole entry in a series coded in units. Your element judgements and directions are its evidence; the worked readings guide it, as guidance and not rules; where your judgement departs from what the elements suggest, say why. A script counts the elements only as a check, which you never compute.
 
 **`doubts`**, one line each [3 §10] [S §5]: an entry you think wrong; a value the rules did not decide;
 a thin dossier; a fact that seems miscoded. **`proposals`**: a missing term, with the case

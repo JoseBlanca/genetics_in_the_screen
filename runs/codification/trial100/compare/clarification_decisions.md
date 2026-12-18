@@ -1,0 +1,168 @@
+# Curator decisions on the sheet-B clarifications (reviewed one by one, 2026-12-17)
+
+Applied to sheet B only after the review is complete.
+
+## 1. Who is a practitioner (clarifications list item 2)
+
+Curator: a practitioner is somebody who implements, orders, or clearly defends or pushes for a genetic
+intervention, scientist or lay person. No list of every case: a definition, a few examples, and the
+coder's own judgement.
+
+Wording for judgements.md §9 (and the format's D9):
+
+> A **practitioner** is anyone, scientist or lay, person or institution, who carries out or orders a
+> genetic intervention, or clearly defends or pushes for one. For example, a ministry that funds a lab's
+> embryo work is one; so is a character who argues for a eugenic programme without carrying it out.
+> Someone who only refuses a genetic treatment is not one, nor is someone who only talks about
+> genetics or reveals a secret without pushing for an intervention. In other cases, judge and give
+> your reason.
+
+Cases from phase 1: Buck (*Molly*) no; Jane (*Painkiller Jane*) no; the health department (*The
+Lottery*) yes; the weapon buyer (*The Accidental Spy*) yes.
+
+## 2. The acts and the victims of a wrong (clarifications list item 3)
+
+Curator: (a) the wrong is what people do (making, releasing, covering up); a virus's killing (or that of
+any made thing with no will) is evidence of the harm, not a condemned act: "the virus has no agency". (b) Victims are
+everyone the work shows harmed by the wrong: a wrongdoer killed by their own creation ("a victim of
+his own making"), and also grieving relatives and people threatened, since they are harmed too.
+
+Wording for conflicts.md §7 (rows `violator, victims` and `acts`):
+
+> Acts of a wrong: what its wrongdoers do or leave undone (making a threat, releasing it, covering it
+> up). What a made virus, or another made thing with no will of its own, then does is evidence of the
+> harm, not an act of the wrong.
+> Victims: everyone the work shows harmed by the wrong, including a wrongdoer killed or hurt by their own
+> creation, relatives who grieve, and people put in fear or under threat.
+
+## 3. How a wrong ends when the wrongdoers' fate is untold (clarifications list item 5)
+
+Curator: stopped (weapon recovered, plan foiled, makers exposed) → `defeated`, even when the makers'
+fate is untold. Makers who die in the catastrophe they caused were punished → `defeated`. `mixed` only
+for fates the story shows that differ. A later wrong by the same person does not change this one's
+ending; `redeemed` only for regret about this wrong. `prevails` only when the wrongdoer got what they
+intended: a harm they did not intend, with nobody paying, is not `prevails`.
+
+New value (curator): `unpunished`: the harm stands, nobody pays for it, and it is not what the
+wrongdoers intended (*Molly*: the doctors' surgery harms her; they meant to help; nothing befalls
+them). Needs the sheet, the format, the validator and any script reading MV `outcome`.
+
+## 4. Whether a fate is deserved (clarifications list item 6)
+
+Curator: judge the dramatic framing, not who delivers the end. (a) *The Lottery*: the President's
+assassination by plotters the work also condemns is still presented as a deserved end for him; films
+often punish criminals through the world they live in, as a dramatic tool. (b) *The Twilight Zone*
+"8": the story presents the octopus's killing of the scientists as deserved.
+
+Wording for judgements.md §7:
+
+> Whether a fate is presented as deserved is read from how the work frames the ending, not from who
+> brings it about. A wrongdoer killed by other wrongdoers, by the world they built, or by what they made,
+> is usually shown as getting a deserved end. Likewise, when a creature turns on those who used it, the
+> work usually presents their end as deserved.
+
+Technical (no ruling needed): when the facts give no ending act but a coded act plainly ends the story
+(a killing), use it and add a doubt.
+
+## 5. When the making itself is condemned, "playing God" (clarifications list item 8)
+
+Curator: set the bar lower than proposed: if somebody says the maker is playing God, record it.
+
+Wording for conflicts.md §6.2 (NV / MV / MT row):
+
+> + MV-received_order when anyone in the work says the making is playing God, or otherwise names it
+> wrong in itself (hubris, against nature), even in a single line, or the framing says so. A disaster
+> that follows from the making is, on its own, the welfare wrong, not this one.
+
+Open point put to the curator: does the maker's own boast ("I am God", *Deep Blue Sea 2*) count?
+
+## 6. Heredity against upbringing (clarifications list items 7 and 12)
+
+Curator (2026-12-18):
+- Heredity asserted and not contested counts, at face value, as the work's answer: heredity
+  (*She Demons*, *The Visitor*). "These are works that pretend to entertain and cover many topics, not
+  scientific papers with extended discussions." A claim stands unless another line contests it.
+- A work can defeat heredity without saying by which force (*Dobie Gillis*: "heredity isn't all that
+  foolproof", love wins). Nurture and will often cannot be told apart: record that nature is defeated,
+  not by which force.
+- *Mommy's Little Princess*: behaviour put down to early neglect, not ancestry → nurture.
+- *Clone High*: undecided on the first summary; more context given.
+
+Consequences to settle in the sheet: AC-H1 no longer needs two argued forces; a lone uncontested
+claim makes an entry; a new answer "against nature, force unspecified".
+- *Clone High* (the clones are nothing like their originals): clearly against nature → heredity
+  defeated, force unspecified.
+- Proposed and not objected to (taken as agreed, 2026-12-18): (1) a lone uncontested claim counts;
+  (2) new answer "heredity defeated, force unclear"; (3) the `nature_nurture` tag stays for works where
+  heredity wins or loses against something; the work's answer is recorded in every case.
+
+## 5 (follow-up). The maker's own boast
+
+Curator: "I am God" (*Deep Blue Sea 2*) counts as hubris, "but we have to always consider the
+context. These are general rules, but agents should use their own judgement."
+
+## General (2026-12-18)
+
+Curator, repeated across items 1, 5 and 6: give coders a definition and a few examples, not a list of
+every case; say the rules are guidance and the coder judges in context. Each sheet edit is to be
+written that way.
+
+## 7. Site tags (clarifications list items 9, 13, 17, 18)
+
+- 7.1 `military` (item 9): agreed: the armed forces acting in the plot (an army programme, soldiers, a
+  naval strike, a body that wants engineered soldiers for war); intelligence, police or civilian
+  agencies, and plans only announced, do not count.
+- 7.2 `pregnancy_babies` (item 13): no rule on backstory births: "it depends on the context, agents
+  should use their own judgements". Animal pregnancies that drive the plot may count.
+- 7.3 `escape` (item 18): the readings are right (made or changed people escaping, accidental leaks
+  count; freeing an unknown buried creature does not), but too specific to be a rule: "We don't want to
+  overfit or to end up creating one specific rule for almost any rule. The rule is to use context and
+  judgement." No edit beyond the general principle.
+- 7.4 `heredity` for clones (item 17): "Clones can be used for nature-nurture questions": when a work
+  uses a clone's tie to its original to ask what makes a person (*Clone High*), it is heredity, not
+  only cloning. Do not add sheet A's "a clone's link to its original → cloning only".
+
+## Change of approach (2026-12-18)
+
+After 7.3: most remaining clarifications are case rules of the kind the curator does not want. Drop
+them; add the general principle to each sheet; apply the rulings above, the technical fixes, and only
+the method questions the curator decides.
+
+## 8. One wrong or several (method question MQ1)
+
+Curator: one wrong per kind of harm, including harms only mentioned, not just those the work dwells on
+in scenes of their own. (Centrality still separates a passing harm from a central one.) This lowers
+the conflicts sheet's "a single line carries nothing" bar for violations, as in item 5.
+
+## 9. Eugenics, and a new tag eugenic_enhancement (method question MQ2)
+
+Curator: eugenics is a plan or a discussion at the societal level and implies discrimination against
+a group. *Red Virgin*, *Neon City*, *The Lottery*: eugenics. *Dobie Gillis*: no, just in favour of
+nature. New tag `eugenic_enhancement` for plans to improve future people by design (*The Twilight
+Zone* "8").
+
+- `eugenics`: a plan or discussion at the level of society to control who reproduces, by judging people
+  or groups hereditarily better or worse: sterilisation, segregation, marriage bans, breeding
+  programmes. One person's choice of a mate is not.
+- `eugenic_enhancement` (new): a plan to improve future people by designing what they inherit:
+  designer embryos, germline editing, the making of a new or better human kind. People changed in their
+  own lifetime → `human_enhancement`; a couple choosing an embryo only to avoid a disease →
+  `predictive_testing`.
+
+To do: add to the tag list and the site; after the trial, one tags pass over the corpus's works tagged
+`eugenics`, `human_enhancement` or `genetic_engineering`.
+
+## 10. A vice for killing as a means (method question MQ10)
+
+Curator: add `ruthlessness` to welfare's vices: harming someone as a means to one's own end, without
+regard for the victim (*Mouse*: the organisation kills a family to keep its experiment going).
+
+## Applied without a ruling (consequences of the rulings above or of earlier ones; technical)
+
+- Clarification 1, 4 (format parts), 15, 16, part 3: field names and formats.
+- MQ12: `dilemma` only when the one who decides is torn between both sides (a definition).
+- MQ3: the judgements overrides are examples, not a closed list (judgement principle).
+- MQ7: ordinary IVF and non-genetic science are off the genetic thread (phase-1 ruling 3).
+- MQ15: a work with no genetic thread: no judgements, portrayal `not_applicable` (Kevin ruling).
+- MQ16: AC `situation` recorded in sheet B conflicts; derive reads it.
+- Clarifications 20, 21: carry the existing rulings into tags.md.
