@@ -1012,3 +1012,18 @@ problem (show the case); otherwise work within them.
    - the three kinds are named the ruthless, the caring and the haunted scientist; provisional until more
      works are coded. The names belong to the analysis only: they are never added to the coder sheets,
      the prompts or the codings.
+
+12. **Plots, the plot moves and the grouping of the stories** (`results/plots/`; analysis only, nothing
+    goes into the coding):
+   - the plot moves are marked by reading agents, not by rules on the coded facts, which found only half
+     of them; stories with fewer than 5 coded actions are left out;
+   - "a hidden truth comes out" stays as a move, though it tells little apart;
+   - beings born genetically different, or changed by nature, are never creations: people's beliefs
+     about the scientists who use genetics are what the analysis is after. They have their own move,
+     persecuted for their genes, which also covers natural creatures captured or held for their genes,
+     but not being condemned for one's sex alone;
+   - beings changed by accident through any human action (a mutagen, a plague, bombs, rockets, lasers)
+     are creations, kept with a label, to be split only if there are enough of each kind; beings that
+     inherit a change people made in a parent are creations too;
+   - the stories are grouped with Ward's linkage, into four groups, named the creature, breeding people,
+     bad blood and the germ.

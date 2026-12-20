@@ -82,6 +82,18 @@ class Role(StrEnum):
     NOT_APPLICABLE = "not_applicable"
 
 
+class Linkage(StrEnum):
+    """How the tree measures the distance between two groups: the mean distance of their members, or
+    Ward's increase in the spread within groups. The practitioners use the mean (average)."""
+
+    AVERAGE = "average"
+    WARD = "ward"
+
+
+# Guessed, the usual choice; the curator accepted the three kinds it gives (2026-12-20).
+LINKAGE = Linkage.AVERAGE
+
+
 class Kind(StrEnum):
     """The names of the groups (the curator, 2026-12-20)."""
 
@@ -289,28 +301,37 @@ def calc_distances(characters: Sequence[Character]) -> np.ndarray:
     return distances
 
 
-def _make_tree(distances: np.ndarray, order: Sequence[int]) -> np.ndarray:
-    return hierarchy.linkage(squareform(distances[np.ix_(order, order)], checks=False), "average")
+def _make_tree(distances: np.ndarray, order: Sequence[int], *, linkage: Linkage) -> np.ndarray:
+    return hierarchy.linkage(squareform(distances[np.ix_(order, order)], checks=False), str(linkage))
 
 
-def find_partition(distances: np.ndarray, order: Sequence[int], n_groups: int) -> Partition:
+def find_partition(
+    distances: np.ndarray, order: Sequence[int], n_groups: int, *, linkage: Linkage
+) -> Partition:
     """The tree's groups, as positions in `distances`; `order` may repeat a person. Fewer than
     `n_groups` when ties make that cut impossible."""
-    labels = hierarchy.fcluster(_make_tree(distances, order), n_groups, "maxclust")
+    labels = hierarchy.fcluster(_make_tree(distances, order, linkage=linkage), n_groups, "maxclust")
     groups: dict[int, set[int]] = {}
     for person, label in zip(order, labels.tolist(), strict=True):
         groups.setdefault(label, set()).add(int(person))
     return frozenset(frozenset(group) for group in groups.values())
 
 
-def find_usual_partition(distances: np.ndarray, n_groups: int, seed: int, n_orders: int = N_ORDERS) -> Usual:
+def find_usual_partition(
+    distances: np.ndarray,
+    n_groups: int,
+    seed: int,
+    n_orders: int = N_ORDERS,
+    *,
+    linkage: Linkage,
+) -> Usual:
     """The partition that most random orders of the people give."""
     rng = np.random.default_rng(seed)
     counts: Counter[Partition] = Counter()
     orders: dict[Partition, tuple[int, ...]] = {}
     for _ in range(n_orders):
         order = tuple(rng.permutation(len(distances)).tolist())
-        partition = find_partition(distances, order, n_groups)
+        partition = find_partition(distances, order, n_groups, linkage=linkage)
         counts[partition] += 1
         orders.setdefault(partition, order)
     ((partition, n_giving),) = counts.most_common(1)
@@ -320,7 +341,13 @@ def find_usual_partition(distances: np.ndarray, n_groups: int, seed: int, n_orde
 
 
 def calc_stability(
-    distances: np.ndarray, works: Sequence[str], partition: Partition, seed: int, n_draws: int = N_DRAWS
+    distances: np.ndarray,
+    works: Sequence[str],
+    partition: Partition,
+    seed: int,
+    n_draws: int = N_DRAWS,
+    *,
+    linkage: Linkage,
 ) -> frozendict[frozenset[int], float]:
     """Each group's mean best Jaccard similarity over draws of the works, people of a work together;
     a draw with nobody of a group does not count for it."""
@@ -331,7 +358,7 @@ def calc_stability(
     for _ in range(n_draws):
         drawn = [i for k in rng.integers(len(names), size=len(names)) for i in members[names[k]]]
         order = tuple(rng.permutation(drawn).tolist())
-        again = find_partition(distances, order, len(partition))
+        again = find_partition(distances, order, len(partition), linkage=linkage)
         present = frozenset(order)
         for group, similarities in best.items():
             rest = group & present
@@ -444,9 +471,9 @@ def summarise_stability(
 ) -> tuple[GroupStability, ...]:
     """The groups of one set of people; `reference` is the grouping of the main characters."""
     distances = calc_distances(characters)
-    usual = find_usual_partition(distances, n_groups, SEED)
+    usual = find_usual_partition(distances, n_groups, SEED, linkage=LINKAGE)
     works = [character.imdb_id for character in characters]
-    stability = calc_stability(distances, works, usual.partition, SEED)
+    stability = calc_stability(distances, works, usual.partition, SEED, linkage=LINKAGE)
     positions = {key: i for i, key in enumerate(sorted(frozenset().union(*reference)))}
     first = _make_partition(reference, positions)
     kept = [
@@ -491,8 +518,10 @@ def calc_chance(characters: Sequence[Character], real: Sequence[float], seed: in
     stabilities: list[list[float]] = [[] for _ in real]
     for _ in range(N_SHUFFLES):
         distances = calc_distances(shuffle_traits(characters, rng))
-        usual = find_usual_partition(distances, len(real), seed, N_REPEATS_PER_SHUFFLE)
-        stability = calc_stability(distances, works, usual.partition, seed, N_REPEATS_PER_SHUFFLE)
+        usual = find_usual_partition(distances, len(real), seed, N_REPEATS_PER_SHUFFLE, linkage=LINKAGE)
+        stability = calc_stability(
+            distances, works, usual.partition, seed, N_REPEATS_PER_SHUFFLE, linkage=LINKAGE
+        )
         for rank, group in enumerate(sort_groups(usual.partition)):
             sizes[rank].append(len(group))
             stabilities[rank].append(stability[group])
@@ -652,7 +681,9 @@ def _format_tree_svg(
     kinds: Sequence[Kind],
 ) -> str:
     """The tree, one row per person, from the order that gives the grouping kept."""
-    tree = hierarchy.dendrogram(_make_tree(calc_distances(characters), usual.order), no_plot=True)
+    tree = hierarchy.dendrogram(
+        _make_tree(calc_distances(characters), usual.order, linkage=LINKAGE), no_plot=True
+    )
     people = [usual.order[leaf] for leaf in tree["leaves"]]
     names = {i: kind for kind, group in zip(kinds, sort_groups(usual.partition), strict=True) for i in group}
     height = _TOP + _ROW * len(people) + 20
@@ -709,7 +740,7 @@ def main() -> None:
     sets = select_sets(scientists)
     grouped = sets[GROUPED]
     distances = calc_distances(grouped)
-    usual = find_usual_partition(distances, N_GROUPS, SEED)
+    usual = find_usual_partition(distances, N_GROUPS, SEED, linkage=LINKAGE)
     groups = sort_groups(usual.partition)
     stability = [
         row
@@ -719,7 +750,7 @@ def main() -> None:
             name,
             people,
             n_groups,
-            _get_keys(find_usual_partition(distances, n_groups, SEED).partition, grouped),
+            _get_keys(find_usual_partition(distances, n_groups, SEED, linkage=LINKAGE).partition, grouped),
         )
     ]
     real = [row.stability for row in stability if (row.people, row.n_groups) == (GROUPED, N_GROUPS)]

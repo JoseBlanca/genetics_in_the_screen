@@ -136,20 +136,24 @@ LINE = np.abs(np.subtract.outer([0.0, 1, 10, 11, 30], [0.0, 1, 10, 11, 30]))
 
 
 def test_the_tree_is_cut_into_the_groups_asked_for_whatever_the_order() -> None:
-    assert G.find_partition(LINE, (0, 1, 2, 3, 4), 2) == _partition({0, 1, 2, 3}, {4})
-    assert G.find_partition(LINE, (4, 2, 0, 3, 1), 3) == _partition({0, 1}, {2, 3}, {4})
+    assert G.find_partition(LINE, (0, 1, 2, 3, 4), 2, linkage=G.Linkage.AVERAGE) == _partition(
+        {0, 1, 2, 3}, {4}
+    )
+    assert G.find_partition(LINE, (4, 2, 0, 3, 1), 3, linkage=G.Linkage.AVERAGE) == _partition(
+        {0, 1}, {2, 3}, {4}
+    )
 
 
 def test_the_usual_partition_says_how_many_orders_give_it() -> None:
-    usual = G.find_usual_partition(LINE, 3, seed=1)
+    usual = G.find_usual_partition(LINE, 3, seed=1, linkage=G.Linkage.AVERAGE)
     assert (usual.partition, usual.share) == (_partition({0, 1}, {2, 3}, {4}), 1.0)
-    assert G.find_partition(LINE, usual.order, 3) == usual.partition
+    assert G.find_partition(LINE, usual.order, 3, linkage=G.Linkage.AVERAGE) == usual.partition
 
 
 def test_a_tie_shows_as_orders_that_disagree() -> None:
     # 1 is as far from 0 as from 2: either pair can be joined first, half the time each.
     tie = np.abs(np.subtract.outer([0.0, 1, 2], [0.0, 1, 2]))
-    usual = G.find_usual_partition(tie, 2, seed=1)
+    usual = G.find_usual_partition(tie, 2, seed=1, linkage=G.Linkage.AVERAGE)
     assert 0.5 <= usual.share < 0.6
 
 
@@ -157,8 +161,8 @@ def test_groups_far_apart_are_stable_and_an_arbitrary_one_is_not() -> None:
     far = np.abs(np.subtract.outer([0.0, 0.1, 0.2, 10, 10.1, 10.2], [0.0, 0.1, 0.2, 10, 10.1, 10.2]))
     works = ("a", "b", "c", "d", "e", "f")
     halves = _partition({0, 1, 2}, {3, 4, 5})
-    stable = G.calc_stability(far, works, halves, seed=1)
-    mixed = G.calc_stability(far, works, _partition({0, 3}, {1, 2, 4, 5}), seed=1)
+    stable = G.calc_stability(far, works, halves, seed=1, linkage=G.Linkage.AVERAGE)
+    mixed = G.calc_stability(far, works, _partition({0, 3}, {1, 2, 4, 5}), seed=1, linkage=G.Linkage.AVERAGE)
     assert stable.keys() == halves
     assert min(stable.values()) > 0.9
     assert max(mixed.values()) < 0.75
@@ -169,7 +173,11 @@ def test_people_of_one_work_are_drawn_together() -> None:
     # splits its half in two, {a, b} and {c}: 2/3. One draw in two has both works.
     far = np.abs(np.subtract.outer([0.0, 0.1, 0.3, 10, 10.1, 10.3], [0.0, 0.1, 0.3, 10, 10.1, 10.3]))
     stability = G.calc_stability(
-        far, ("a", "a", "a", "b", "b", "b"), _partition({0, 1, 2}, {3, 4, 5}), seed=1
+        far,
+        ("a", "a", "a", "b", "b", "b"),
+        _partition({0, 1, 2}, {3, 4, 5}),
+        seed=1,
+        linkage=G.Linkage.AVERAGE,
     )
     # Over the draws holding the half: 2/3 have both works, 1/3 only its own.
     assert list(stability.values()) == pytest.approx([2 / 3 + 1 / 3 * 2 / 3] * 2, abs=0.03)
@@ -274,14 +282,14 @@ def test_groups_are_joined_by_their_average_distance() -> None:
     # 10-13 join at 3, 6 joins them at 5.5, then 19 at 9.33, before 0 at 9.67. Complete linkage
     # would join 0 and 6 first.
     points = np.abs(np.subtract.outer([0.0, 6, 10, 13, 19], [0.0, 6, 10, 13, 19]))
-    assert G.find_partition(points, range(5), 2) == _partition({0}, {1, 2, 3, 4})
+    assert G.find_partition(points, range(5), 2, linkage=G.Linkage.AVERAGE) == _partition({0}, {1, 2, 3, 4})
 
 
 @pytest.mark.parametrize("seed", range(1, 6))
 def test_the_order_kept_gives_the_usual_partition_of_a_tie(seed: int) -> None:
     tie = np.abs(np.subtract.outer([0.0, 1, 2], [0.0, 1, 2]))
-    usual = G.find_usual_partition(tie, 2, seed)
-    assert G.find_partition(tie, usual.order, 2) == usual.partition
+    usual = G.find_usual_partition(tie, 2, seed, linkage=G.Linkage.AVERAGE)
+    assert G.find_partition(tie, usual.order, 2, linkage=G.Linkage.AVERAGE) == usual.partition
 
 
 def test_groups_are_numbered_from_the_largest() -> None:
@@ -377,3 +385,34 @@ def test_two_groups_of_the_same_kind_are_an_error() -> None:
     cold = _character("a", warmth=1.0, works_with=1.0)
     with pytest.raises(ValueError, match="ruthless"):
         G.get_kinds([[cold], [cold]])
+
+
+# On a line. Average linkage: {1, 2, 8}, {17, 21} and {31, 39} form first; the mean distance from
+# {1, 2, 8} to {17, 21} is 16.3, to {31, 39} 32.7, and from {17, 21} to {31, 39} 16.0, so the
+# last two join, then {1, 2, 8} with {17, 21}: {0-4} against {5, 6} at the cut in two. Ward joins
+# the pair that least raises the spread, n_a * n_b / (n_a + n_b) * (difference of means)^2:
+# {1, 2, 8} with {17, 21} costs 3 * 2 / 5 * 15.33^2 = 282, {17, 21} with {31, 39} 1 * 16^2 = 256,
+# so {17-39} forms and {1, 2, 8} stays apart: {0, 1, 2} against {3-6} (counted by hand, checked
+# with a separate simple implementation in the review of 2026-12-20).
+WARD_POINTS = np.array([1, 2, 8, 17, 21, 31, 39], dtype=float)
+WARD_DISTANCES = np.abs(WARD_POINTS[:, None] - WARD_POINTS[None, :])
+AVERAGE_HALVES = _partition({0, 1, 2, 3, 4}, {5, 6})
+WARD_HALVES = _partition({0, 1, 2}, {3, 4, 5, 6})
+
+
+def test_ward_linkage_splits_where_average_linkage_does_not() -> None:
+    order = range(7)
+    assert G.find_partition(WARD_DISTANCES, order, 2, linkage=G.Linkage.AVERAGE) == AVERAGE_HALVES
+    assert G.find_partition(WARD_DISTANCES, order, 2, linkage=G.Linkage.WARD) == WARD_HALVES
+
+
+def test_the_usual_partition_and_its_stability_use_the_linkage_given() -> None:
+    usual = G.find_usual_partition(WARD_DISTANCES, 2, seed=1, n_orders=20, linkage=G.Linkage.WARD)
+    assert usual.partition == WARD_HALVES
+    works = tuple("abcdefg")
+    # Ward finds its own halves again in every full draw; average linkage cuts them otherwise.
+    ward = G.calc_stability(WARD_DISTANCES, works, WARD_HALVES, seed=1, n_draws=50, linkage=G.Linkage.WARD)
+    average = G.calc_stability(
+        WARD_DISTANCES, works, WARD_HALVES, seed=1, n_draws=50, linkage=G.Linkage.AVERAGE
+    )
+    assert min(ward.values()) > max(average.values())
