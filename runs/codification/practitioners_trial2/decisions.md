@@ -20,3 +20,6 @@ there is also a real gain).
 
 4. **Counting in the analysis:** one vote per person, shared equally among the storylines they appear
    in (18 of the 182 scientists and clinicians appear in more than one).
+
+5. **Tags-only works are left out of the analysis** (5 of the 93 coded works, 11 people), as in the
+   portrayal chart. Their codings stay in `settled/`.

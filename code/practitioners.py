@@ -135,7 +135,7 @@ def _find_nulls(value: object, where: str) -> list[str]:
     return []
 
 
-def _allowed_values(trait: str, *, scientific: bool) -> tuple[str, ...]:
+def get_allowed_values(trait: str, *, scientific: bool) -> tuple[str, ...]:
     if trait in SCIENTIST_TRAITS and not scientific:
         return (NOT_APPLICABLE,)
     if trait in ALWAYS_SHOWN:
@@ -153,7 +153,7 @@ def _check_record(record: Mapping[str, Any], where: str) -> list[str]:
     for trait, value in traits.items():
         if trait not in TRAITS:
             continue
-        allowed = _allowed_values(trait, scientific=scientific)
+        allowed = get_allowed_values(trait, scientific=scientific)
         if value not in allowed:
             errors.append(f"{where}: {trait} {value!r} not in {list(allowed)}")
         elif value not in {NOT_SHOWN, NOT_APPLICABLE} and not evidence.get(trait):

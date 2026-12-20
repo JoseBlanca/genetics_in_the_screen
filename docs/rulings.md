@@ -1000,4 +1000,5 @@ problem (show the case); otherwise work within them.
      scientist or doctor who neither does nor orders genetic work there is `other`;
    - `mental_state: sound` only when the story raises the question of the person's sanity; a calm or
      calculated scheme alone is `not_shown`;
-   - in the analysis each person has one vote, shared equally among the storylines they appear in.
+   - in the analysis each person has one vote, shared equally among the storylines they appear in;
+   - the analysis leaves out the tags-only works, as the portrayal chart does.
