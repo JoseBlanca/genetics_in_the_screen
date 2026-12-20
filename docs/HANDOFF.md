@@ -2,6 +2,8 @@
 
 State as of 2026-12-11. Read this first in a new session. **The work in progress is the subtitle discovery run: see "Ongoing: subtitle discovery" below.**
 
+**Before the next coding batch:** apply every item of `runs/codification/pending_problems.md` (rule changes waiting, among them the new warnings step). Nothing in it may be skipped.
+
 ## What this is
 
 A database and static website of fiction films, series and TV episodes in which genetics or geneticists play a part, with an evaluation of how each portrays genetics. The curator (Jose, a geneticist) makes the methodological decisions; Claude coordinates agents and builds the tooling. The website is published at **jblanca.net/movies/**, menu entry "Cine y genética".

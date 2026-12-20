@@ -1,0 +1,10 @@
+# Feedback, r1_b04
+
+- **Laboratory microbes without genetics in the files** (tt0067525, tt0271946). The instructions count "laboratory-made or altered microbes", but the files say no more than "germ warfare" or "a more dangerous version of Anthrax", and the dossiers say there is no genetics. I entered them. `general` must start with "Genetics will...", which makes these sentences claim more than the works do.
+- **Mutation by radiation** (tt0101962, tt0050723). The rule on new beings that arise by mutation covers them, but "Genetics will..." fits badly when the cause is a bomb or cosmic rays.
+- **How general to be** (tt0374455). Killer creatures, armies, forced experiments, the weaponised cure and the captive's revenge belong to one connected story. I split them, which gives ten entries; a reader who prefers broader dangers could have about six.
+- **"Only something valuable"** (tt0374455). Gene carriers are kidnapped because their gene works as a key. This is near the exclusion, but the people themselves are the thing seized, so I kept it.
+- **Plans that fail or are averted** (tt0020549, tt0750229, tt11839578). `how` and `borne_out` are hard to fill in when the plan is put into action but the harm is prevented, or is only announced by a narrator. I used `voiced` or `both` according to whether part of the harm is seen.
+- **Eugenic warnings about heredity itself** (tt0003890). It is unclear whether "careless breeding will produce bad families" would count as a danger of genetics, since an inherited condition does not. The source is too thin to decide, so there are no entries.
+- **Harm in a comedy** (tt0020549). "Serious harm" is doubtful when the story plays it lightly; I judged the plan, not the tone.
+- **Hostility of victims towards the makers** (tt0271946, tt0067525). `reaction` covers hostility "towards those who made them". In tt0271946 the villagers are said to have killed the scientist in revenge; I left it out as a crime reported in one line. In tt0067525 the persecution of the scientist is central, so I entered it.

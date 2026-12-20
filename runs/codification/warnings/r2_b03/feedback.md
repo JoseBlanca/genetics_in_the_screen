@@ -1,0 +1,13 @@
+# Feedback on the instructions (batch r2_b03)
+
+1. **Inherited tendency vs. belief in it** (tt1256105 Masterpiece, tt0063729 Twisted Nerve, tt0080100 The Visitor). The rule says an inherited tendency is not a harm, but what people do because they believe in it counts. In *Masterpiece* the killer himself believes XYY made him "born to be a killer", so the person acting on the belief is the one with the supposed tendency, and the harm falls on his victims. I entered it, but the rule does not clearly cover a belief about oneself. In *Twisted Nerve* I left out the film's suggestion that a chromosome error makes the psychopath and kept only the mother's fearful watching after a carrier warning. In *The Visitor* an evil "mutant" whose powers pass down a family line could be an excluded inherited tendency or an included "new kind of being by mutation". I chose the second.
+
+2. **`borne_out` when the harm is real but the belief is false** (tt1256105). The episode calls the XYY theory junk science, but the belief does lead to harm. I marked `right` because the danger is what the belief does. A reader who takes the danger to be the genetic claim itself would mark `wrong`. A line in the instructions on which of the two to judge would help.
+
+3. **`borne_out` for hostility the story approves of** (tt0080100 The Visitor, reaction entry; tt17079354 Twovix). When the story presents the hostility or the "undoing" as justified, it is unclear whether `right` means "the harm happens" or "the story agrees it is a danger". I used `open` in both.
+
+4. **`weight` for flashback or backstory strands** (tt7968066 Origin, tt0104981 Neon City). If an episode is built around one character's flashback, or the hero's motive comes from a backstory, the genetic strand is neither clearly "the main story" nor clearly "a side story". I chose `central` for both.
+
+5. **Series with many arcs** (tt6045840 Black Lightning). "One entry per general danger" asks for a judgement about how finely to split. Experimenting on a community and making weapons of the people experimented on are bound together in the story. I kept them as two entries (harm to the subjects vs. arms race), but another reader could merge them. The series also has an energy entity that "steals" a girl's DNA. I left it out because no one is using genetics, but the instructions do not say whether non-human copying of DNA counts.
+
+6. **Non-genetic causes framed in genetic words** (tt17079354 Twovix, tt3570210 The Last Chance). In *Twovix* an alien flower in a transporter merges DNA, and I counted it as genetics. In *The Last Chance* a meteorite crystal makes the infected smarter. I did not count that change, only the man-made virus.

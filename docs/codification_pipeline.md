@@ -105,7 +105,9 @@ nature versus nurture given a portrayal).
 
 ## Rule changes during a run
 
-- The sheets are frozen for the run. A new problem is written to a pending list, not fixed in place.
+- The sheets are frozen for the run. A new problem is written to the pending list,
+  `runs/codification/pending_problems.md`, not fixed in place. That file is the one place for rule
+  changes waiting: every item in it is applied before the next batch starts.
 - Problems are batched and brought to the curator under the triage rule: only recurring problems
   that change values, numbered, each with a recommendation and plot context.
 - An approved change is written into the sheets, and revisers bring the already-settled codings into

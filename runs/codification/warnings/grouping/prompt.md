@@ -1,0 +1,7 @@
+You assign warnings to a draft list (project root /Users/jose/analyses/film_and_genetics; run Python only with `uv run`).
+
+Read `runs/codification/warnings/grouping/draft_list.md` (the list) and `runs/codification/warnings/grouping/entries.json` (441 entries from fiction films and TV; each has imdb_id, title, reader, n, and the fields sentence, general, genetics, harm, sufferers, danger_from, evidence...). Open no other file.
+
+For each entry, give the one code of the list it is a case of, judging from `sentence` and `general` together. Give a second code only when the entry really is two warnings of the list at once (e.g. B3 and A7), never as a hedge. Use `X other` only when no code fits, with a short reason and a proposed general warning; use `X out` only for the rule breaks the list names, with the reason. `danger_from: reaction` entries normally go to D; a `genetics` entry may still go to D or X if that is what it is.
+
+Write `runs/codification/warnings/grouping/assigned.json`: a list of {"imdb_id","reader","n","codes":[...],"note":"none" or a short reason}, one per entry, in the input order, all 441. Check it parses and that every code is one of the list's. Then write `runs/codification/warnings/grouping/notes.md`: codes whose boundary was hard (with examples), codes that should be merged or split, and any `X other` patterns that recur. Helper files in `grouping/scratch/`. Never commit. Final message under 120 words.
