@@ -110,7 +110,7 @@ max-complexity = 12
 [tool.ty.environment]
 python-version = "3.15"
 # Scripts import their neighbours as top-level modules, as `uv run code/x.py` lets them.
-extra-paths = ["code", "code/analysis"]
+extra-paths = ["code", "code/analysis", "code/codification"]
 
 [tool.ty.src]
 include = ["code"]
@@ -159,7 +159,7 @@ all = "error"
 [tool.pytest]
 minversion = "9.0"
 testpaths = ["code/tests"]
-pythonpath = ["code", "code/analysis"]
+pythonpath = ["code", "code/analysis", "code/codification"]
 addopts = ["-ra", "--import-mode=importlib", "--durations=5"]
 strict = true
 filterwarnings = ["error"]

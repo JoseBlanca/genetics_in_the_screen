@@ -961,3 +961,34 @@ problem (show the case); otherwise work within them.
 2. The nature-nurture-will chart shows each value inside and four broad groups in a ring around it:
    Nature; Together; Not nature (nurture, will, heredity defeated with the force unstated, luck);
    Open.
+3. Practitioners are coded in a step of their own (`docs/agent_docs/sheets/practitioners/`), for
+   every individual who is a scientist or clinician or who does or orders a genetic act; each also
+   gets the capacity in which they do it (scientist, clinician, parent, authority, other).
+4. The practitioners step codes how a person stands to their organisation, not its size: the kind
+   of organisation from the facts stands in for size.
+5. The judgements keep their fate questions (earned, just); where a person has both, they check the
+   practitioners step's punishment or reward.
+6. The facts sheet's eight trait slots move to the practitioners step at the next batch of rule
+   changes (`runs/codification/pending_problems.md`).
+
+7. **Practitioners: `fixation` is about the genetic work.** `obsessive` counts only a goal the genetic work is or serves (the work, a cure for a child, a master race, power through a super-soldier); a fixation unrelated to it is not coded. Decided after the dry run.
+
+8. **Practitioners: the temperament traits are for scientists and clinicians only.** A person whose
+   `capacity` is parent, authority or other is coded for capacity, overreach, attitude to the work,
+   organisation and the four endings; `fixation`, `warmth`, `mental_state`, `manner`, `practical_sense`,
+   `life_outside_work`, `method` and `works_with` are `not_applicable` for them. Decided after the dry
+   run; the checker in `code/practitioners.py` enforces it.
+
+9. **Practitioners, after the two-coder trial** (93 works, 411 person-unit records; every trait α ≥ 0.81
+   on all values; `runs/codification/practitioners_trial/summary.md`):
+   - capacity keeps its five values; a person whose part is taking the intervention on their own
+     body is `other` (no `subject` value); a self-experimenting scientist stays `scientist`;
+   - capacity is set per storyline, like every other trait;
+   - a foiled plan is a downfall even if the villain escapes, `punishment` when it follows from their
+     deeds; `unchanged` only for someone who ends with neither gain nor loss;
+   - what the story shows wins over a "mad scientist" label; cold, calculated cruelty is not `unstable`;
+   - remorse and redemption count only harm from the person's genetic work;
+   - manner, practical sense, mental state and life outside work stay, though rarely shown; which
+     traits enter a grouping is decided by the later analysis;
+   - the ordinary values (committed, measured, team, aligned, …) need their own evidence, as the
+     marked ones do.

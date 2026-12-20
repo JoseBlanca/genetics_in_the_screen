@@ -1,0 +1,62 @@
+# Practitioners trial: definition problems the coders raised (for the batch after the trial)
+
+- capacity decides whether eight traits are coded; a boss who also does the research (Yasha's Amemiya) can go either way.
+- capacity: an aunt who has relatives tested (Riverdale's Betty); a doctor whose only part is as sperm donor (Wounded's Rolf): no value fits.
+- organisation for a doctor in an ordinary job with no stance shown: aligned or not_shown?
+- attitude_to_own_work: misgivings, then stops for good without repenting (Nemesis's Hajime): neither doubting nor regretful.
+- obsessive: a long hunt for a stolen embryo, detective work rather than research (Nemesis's Kazama).
+- regret reported second-hand and before the story (I Love Trouble).
+- fate for a villain whose own end is unstated, only his defeat (Yasha's Rin).
+- organisation turned before the story's present (DNA's Wessinger, Nemesis's Yamato): the change rule against P8.
+- fixation for a killer whose aim is brain experiments and godhood, not genetic work (Mouse's Han Seo-joon): balanced by the new ruling.
+- attitude: stops the research without repenting (again, Nemesis).
+- capacity: a scientist who is in the story mainly a surrogate mother (Yasha's Hisako): parent switches off eight traits.
+- overreach: going ahead despite a warning the subject could die (V's Anna, Erica): the sheet's 'out of control' clause read narrowly.
+- capacity of a bred product who argues for breeding (Space Seed's Khan): other.
+- organisation: loyalty imposed by a memory wipe (V's Joshua): aligned or coerced.
+- overreach on harm warnings: the two coders of V split on it (one not_shown, one overreaching): a real definition gap.
+- capacity: someone who both orders and carries out (V's Erica): authority means ordering without doing, so other.
+- fixation: the two coders of Mouse split on Han Seo-joon (balanced, because his aim is not genetic; obsessive, through his wish for a son).
+- Mouse's list may lack two mothers who had their fetuses tested (judgements' list; data, not the sheet).
+- capacity can differ by unit for the same person (Triptych's Bátiz: scientist in one storyline, clinician in the other), which switches traits on and off by unit.
+- a person only reported, never on screen in story time (Triptych's Sáenz).
+- P5: a cast-list label alone ('mad scientist') against the person's own lines (TMNT's Stockman): label wins by the rule; is that right?
+- capacity: a man who plants his own gametes (Sexmission's Max): other or parent.
+- redemption with an unrepentant motive (Lamia saves people out of revenge).
+- method: 'careless' lab practice fits neither rigorous nor intuitive (Sapphire & Steel's McDee); a proposal in the file.
+- fixation and overreach drawn from the same evidence (No Ordinary Baby's Gordon): overlap.
+- capacity of Max (Sexmission): the two coders split, parent against other.
+- organisation: left the organisation before the story and works with its stolen research (TMNT's Stockman): against or independent.
+- endings of villains whose story just stops: remorse none or not_shown; unchanged or mixed.
+- remorse when the work does not clearly frame a death as harm (No Ordinary Baby's Gordon): the two coders split, none against not_shown.
+- scientists and clinicians on the list who do no genetic work (Rabid's Gentry, Virus's Yoshizumi): the temperament traits get filled from scenes unrelated to genetics.
+- capacity of people who make beings without lab work (Universal Soldier's John, Zardoz's Frayn): authority.
+- fixation for parents: a coder suggests coding it (The Red Virgin's Aurora), against ruling 8.
+- mental_state: cold amorality, a 'psychopath' shown calm (Triptych's Bátiz): unstable does not cover it.
+- capacity of Universal Soldier's John and Scott: the coders split (authority against other); Casoni's fixation split too (obsessive against balanced).
+- fate_as for a mixed fate is not defined (Womb's Rebecca).
+- organisation for the owner or leader of the organisation (Deep Blue Sea 2's Durant, Street Fighter's Bison): aligned or independent.
+- capacity of a lay person who makes and tests a virus (Potato Salad's Leo).
+- fixation: overriding one life for the city, framed as a hard trade-off, not obsession (Arrow's Ray Palmer).
+- capacity of a child using a gadget to make a being (Doraemon's Nobita): 'makes beings' reads as scientist.
+- organisation of a captive who sabotages throughout (Street Fighter's Dhalsim): coerced or against.
+- fate_as for a villain whose scheme succeeds: reward?
+- one line fits fixation, unworldly and work_only at once (Star Trek Nemesis's Baines).
+- capacity: a scientist who takes part only as the mother carrying the clone (Anna to the Infinite Power's Sarah Hart): parent drops eight traits (second such case, after Yasha's Hisako).
+- attitude_to_own_work for someone on the list who opposes the work from the start (Anna to the Infinite Power's Michaela): no value fits.
+- remorse and redemption for harm unrelated to genetics (Clone High, Addams Family 2): limit them to harm from the genetic work, as fixation now is? (coder's proposal)
+- fate when survival is unclear, or a villain gets away: unchanged and neither.
+- a person-minded animal on the list (Twilight Zone '8': the octopus edits genes itself): capacity other.
+- P5 again: 'mad scientist' label against a calculating character (Gargoyles's Sevarius).
+- fate for villains foiled who then escape: downfall or unchanged (Gargoyles, recurring with Yasha and Playdate).
+- attitude_to_own_work: a 'renounced' value proposed for someone who drops the plan (Dobie Gillis's Zelda); compare Nemesis's Hajime.
+- order of telling against story time for a change (All of Us Are Dead's Byeong-chan: logs recorded earlier, heard later).
+- capacity: a patient who drives their own cure (Dark Angel): a value proposed.
+- Guilty Crown: Saeko listed under Part 1 but appears only in a Part 2 episode (judgements' unit; data).
+- capacity per unit or per person? (Guilty Crown's Keido: authority in Part 1, scientist in Part 2; also Triptych's Bátiz, Painkiller Jane's Seth).
+- capacity for people who carry the plan in their own body (Guilty Crown's Mana, Gai): a value proposed.
+- test subjects still on the list (Stargate Atlantis's Ellia, McKay, Sheppard): a 'subject' capacity proposed.
+- fate within a unit when the person's story goes on in another unit (Heroes).
+- Heroes' list may lack Angela Petrelli and Kaito Nakamura (judgements; data).
+- self-experimenters: a capacity value proposed (Heroes; with Stargate Atlantis's 'subject').
+- remorse/redemption for heroes' harms the show does not frame as wrongs (Stargate Atlantis's Sheppard, Weir): the definitions push to none/not_redeemed.

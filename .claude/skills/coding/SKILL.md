@@ -70,7 +70,9 @@ does not make one.
   levels of nesting, is split (C90 caps the complexity at 12).
 - **Imports.** `uv run code/x.py` puts the script's own folder on the path, so a script imports
   its neighbours by name (`import codings`). New code does not add `sys.path.insert`; the tests
-  get their paths from `pythonpath` in `pyproject.toml`. A folder of code is never named after a
+  get their paths from `pythonpath` in `pyproject.toml`. A script in a subfolder of `code/` cannot import
+  a module of `code/` itself (found 2026-12-20), so a script that needs the validator or another
+  shared module lives in `code/`. A folder of code is never named after a
   module of the standard library (`statistics`, `random`, `csv`), because it would shadow it.
 - **The project's own rules hold for code too:** entries are changed only through
   `code/update_entry.py` and added through `code/add_entry.py`; downloads go only through

@@ -1,0 +1,97 @@
+# Practitioners trial: launches (2026-12-20)
+
+Two blind coders per batch; prompts in rendered/; model as the session (Opus).
+
+- 2026-12-20 wave 1: c1_b01, c2_b01 launched
+- 2026-12-20 wave 1: c1_b02, c2_b02 launched
+- 2026-12-20 wave 1: c1_b03, c2_b03 launched
+- 2026-12-20 wave 1: c1_b04, c2_b04 launched
+- 2026-12-20 wave 1: c1_b05, c2_b05 launched
+- c1_b05 done; checker run
+- c1_b06 launched (rolling: one new launch per finished coder)
+- c1_b02 done; checker run
+- c2_b06 launched
+- c2_b05 done; checker run
+- c1_b07 launched
+- c2_b04 done; checker run
+- c2_b07 launched
+- c2_b01, c1_b04 done; checker run
+- c1_b08, c2_b08 launched
+- c2_b02 done; checker run
+- c1_b09 launched
+- c1_b03 done; checker run
+- c2_b09 launched
+- c2_b03 done; checker run
+- c1_b10 launched
+- c1_b01 done; checker run
+- c2_b10 launched
+- c1_b06 done; checker run
+- c1_b11 launched
+- c2_b09 done; checker run
+- c2_b11 launched
+- c1_b07 done; checker run
+- c1_b12 launched
+- c1_b09 done; checker run
+- c2_b12 launched
+- c2_b07 done; checker run
+- c1_b13 launched
+- c1_b08 done; checker run
+- c2_b13 launched
+- c2_b08 done; checker run
+- c1_b14 launched
+- c1_b10 done; checker run
+- c2_b14 launched
+- c2_b06 done; checker run
+- c1_b15 launched
+- c2_b10 done; checker run
+- c2_b15 launched
+- c2_b11 done; checker run
+- c1_b16 launched
+- c1_b11 done; checker run
+- c2_b16 launched
+- c2_b13 done; checker run
+- c1_b17 launched
+- c2_b14 done; checker run
+- c2_b17 launched
+- c1_b13 done; checker run
+- c1_b18 launched
+- c1_b14 done; checker run
+- c2_b18 launched
+- c2_b12 done; checker run
+- c1_b19 launched
+- c1_b12 done; checker run
+- c2_b19 launched
+- c1_b15 done; checker run
+- c1_b20 launched
+- c2_b15 done; checker run
+- c2_b20 launched
+- c2_b18 done; checker run
+- c1_b21 launched
+- c1_b18 done; checker run
+- c2_b21 launched
+- c2_b16 done; checker run
+- c1_b22 launched
+- c1_b16 done; checker run
+- c2_b22 launched
+- c2_b17 done; checker run
+- c1_b23 launched
+- c2_b19 done; checker run
+- c2_b23 launched
+- c1_b17 done; checker run
+- c1_b24 launched
+- c1_b19 done; checker run
+- c2_b24 launched
+- c2_b23 done; checker run
+- c1_b25 launched
+- c1_b23 done; checker run
+- c2_b25 launched (last)
+- c1_b20 done; checker run
+- c1_b24 done; checker run
+- c2_b24 done; checker run
+- c2_b21 done; checker run
+- c1_b22 done; checker run
+- c2_b20 done; checker run
+- c1_b21 done; checker run
+- c2_b22 done; checker run
+- c2_b25 done; checker run
+- c1_b25 done; all 50 coders finished
