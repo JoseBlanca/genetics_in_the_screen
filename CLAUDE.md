@@ -14,6 +14,10 @@ Essentials:
 - Edit entries only through `code/update_entry.py`, and add them through `code/add_entry.py`.
 - Download only through `code/webget.py`.
 - Validate with `uv run code/validate.py`.
+- Before writing or changing code, read the `coding` skill (`.claude/skills/coding/`), and tell
+  every agent that writes code to read it. Review code with the `reviewing-code` skill and the
+  `code-reviewer` agent, not the built-in code review. Checks: `uv run --locked ruff format
+  --check`, `ruff check`, `ty check`, `pytest`.
 - Never edit `/Users/jose/webs/web_jblanca`: it is the curator's website, managed by another session.
 - Agents never commit; give each agent its own scratch folder.
 - The curator decides methodology; ask before changing the rubric (`docs/agent_docs/evaluate_titles.md`) or the curator rulings.

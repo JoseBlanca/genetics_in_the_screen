@@ -6,8 +6,157 @@ requires-python = ">=3.15"
 dependencies = [
     "jinja2>=3.1.6",
     "jsonschema>=4.26.0",
+    "mwparserfromhell>=0.7.3",
+    "pandas>=3.1.2",
     "pillow>=13.0.0",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "wordfreq>=3.1.1",
 ]
 
 [tool.uv]
 package = false
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.8",
+    "ty==1.5.0",
+]
+
+# The rules below are explained in .claude/skills/coding/SKILL.md.
+
+[tool.ruff]
+line-length = 110
+# Only the project's code; the scripts agents write in runs/ are scratch.
+include = ["code/**/*.py"]
+# Code written before 2026-12-20, under none of these rules. A file leaves this list in a commit
+# of its own that brings it to the rules (format, annotations, lint, ty), before it is changed
+# substantially (coding skill, "Code written before the rules").
+extend-exclude = [
+    "code/add_entry.py",
+    "code/assign_genres.py",
+    "code/build_dossier.py",
+    "code/build_site.py",
+    "code/codification/compare_tags.py",
+    "code/codification/derive_common.py",
+    "code/codification/derive_portrayal.py",
+    "code/codification/derive_tags.py",
+    "code/codify.py",
+    "code/codings_tables.py",
+    "code/collect_success.py",
+    "code/enrich_context.py",
+    "code/eval_agreement.py",
+    "code/eval_common.py",
+    "code/eval_disagreements.py",
+    "code/eval_local.py",
+    "code/fetch_posters.py",
+    "code/fetch_sources.py",
+    "code/import_evaluation.py",
+    "code/migrate_evaluation.py",
+    "code/migrate_scope.py",
+    "code/opensubtitles.py",
+    "code/prepare_adjudication.py",
+    "code/review_texts.py",
+    "code/run_passes.py",
+    "code/subtitle_corpus.py",
+    "code/tests/test_codify.py",
+    "code/tests/test_run_passes.py",
+    "code/tests/test_validate_coding.py",
+    "code/triage_dialogue.py",
+    "code/tsv_to_json.py",
+    "code/update_entry.py",
+    "code/validate.py",
+    "code/validate_coding.py",
+    "code/webget.py",
+    "code/wikidata_genres.py",
+]
+# Excluded files stay excluded when a command names them.
+force-exclude = true
+
+[tool.ruff.lint]
+# Ruff 0.17 already enables about 400 rules by default (B, UP, RUF, SIM, FURB, PL, I, part of PT).
+# These turn rules of the coding skill into lint errors:
+extend-select = [
+    "ANN",     # every function annotated
+    "ARG",     # unused arguments
+    "BLE",     # no blind except
+    "C90",     # functions too complex to review
+    "EM",      # exception messages built before raise
+    "FBT",     # no bool parameters that switch behaviour
+    "PLR2004", # thresholds are named constants
+    "PT",      # pytest style
+    "PTH",     # pathlib
+    "S110",    # no try/except/pass
+    "S112",    # no try/except/continue
+    "SIM105",  # no contextlib.suppress in place of a handled error
+    "RET",     # return consistency
+    "TID251",  # banned APIs, below
+    "TRY",     # raise from, no swallowed errors
+]
+
+[tool.ruff.lint.per-file-ignores]
+"code/tests/**" = ["PLR2004", "FBT"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"__future__.annotations".msg = "Not needed on 3.14+: annotations are deferred (PEP 649/749)."
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
+
+[tool.ty.environment]
+python-version = "3.15"
+# Scripts import their neighbours as top-level modules, as `uv run code/x.py` lets them.
+extra-paths = ["code", "code/analysis"]
+
+[tool.ty.src]
+include = ["code"]
+exclude = [
+    "code/add_entry.py",
+    "code/assign_genres.py",
+    "code/build_dossier.py",
+    "code/build_site.py",
+    "code/codification/compare_tags.py",
+    "code/codification/derive_common.py",
+    "code/codification/derive_portrayal.py",
+    "code/codification/derive_tags.py",
+    "code/codify.py",
+    "code/codings_tables.py",
+    "code/collect_success.py",
+    "code/enrich_context.py",
+    "code/eval_agreement.py",
+    "code/eval_common.py",
+    "code/eval_disagreements.py",
+    "code/eval_local.py",
+    "code/fetch_posters.py",
+    "code/fetch_sources.py",
+    "code/import_evaluation.py",
+    "code/migrate_evaluation.py",
+    "code/migrate_scope.py",
+    "code/opensubtitles.py",
+    "code/prepare_adjudication.py",
+    "code/review_texts.py",
+    "code/run_passes.py",
+    "code/subtitle_corpus.py",
+    "code/tests/test_codify.py",
+    "code/tests/test_run_passes.py",
+    "code/tests/test_validate_coding.py",
+    "code/triage_dialogue.py",
+    "code/tsv_to_json.py",
+    "code/update_entry.py",
+    "code/validate.py",
+    "code/validate_coding.py",
+    "code/webget.py",
+    "code/wikidata_genres.py",
+]
+
+[tool.ty.rules]
+all = "error"
+
+[tool.pytest]
+minversion = "9.0"
+testpaths = ["code/tests"]
+pythonpath = ["code", "code/analysis"]
+addopts = ["-ra", "--import-mode=importlib", "--durations=5"]
+strict = true
+filterwarnings = ["error"]
