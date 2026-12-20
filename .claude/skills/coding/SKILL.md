@@ -179,6 +179,11 @@ Errors never pass silently.
   | make | build a new value or table |
   | format | turn a value into text for a person |
   | is | answer a yes-or-no question, returning a bool |
+  | calc | work out a number or a matrix of numbers |
+  | describe | give the values of a group, one row per value |
+  | select | keep the rows a decision asks for |
+  | sort | put in an order |
+  | shuffle | put in a random order drawn from a seeded generator |
 
   When no verb fits, a row is added here in the same change as the code that first uses it.
 - A value that changes a result (a threshold, a cut between decades, a minimum cell size) is a

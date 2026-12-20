@@ -1002,3 +1002,12 @@ problem (show the case); otherwise work within them.
      calculated scheme alone is `not_shown`;
    - in the analysis each person has one vote, shared equally among the storylines they appear in;
    - the analysis leaves out the tags-only works, as the portrayal chart does.
+
+11. **Practitioners, the grouping into kinds of characters** (`results/practitioners/groups/`):
+   - it groups the protagonists and antagonists only; plain counts keep everyone;
+   - it is formed from fixation, overreach, warmth and works_with, for people with at least three of
+     them shown; endings, role, attitude, organisation and method describe the groups afterwards;
+   - the curator's spot-check of the codings was dropped (too little plot to judge from); a third
+     coder, a different model, coded 20 works instead (`runs/codification/practitioners_third/`).
+   - the three kinds are named the ruthless, the caring and the haunted scientist; provisional until more
+     works are coded.
