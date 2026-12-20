@@ -38,3 +38,48 @@ The coder sheets are frozen (curator, 2026-12-18); changes are collected here an
      coders and an adjudicator, as the other steps.
    - **After the batch:** a new warning joins the list only when `other` entries show it in many works;
      check which warnings the fact coding already recovers (through `acts`).
+
+5. **An origin value for beings people altered** (decided by the curator, 2026-12-20; to apply in the
+   batch). `origin` in the facts sheet (§4.1) gains `altered`: the being began as nature made it and a
+   person's act changed its body or genome later, on purpose or by accident (whether on purpose is
+   coded on the act). `engineered` stays for beings designed from the start; `natural` then means never
+   changed by people. Found by the plot analysis (`runs/plots/coding_gaps/`): of 118 beings a person's
+   act changes in body or genome, 68 are coded `natural`, `not_applicable`, and the same act gives
+   `engineered` to one patient and `natural` to the others (*Painkiller Jane*, tt0866432: Jane and the
+   Neuros trial subjects). The curator's reason: a natural mutant and a human creation must never be
+   confused, since the project studies what people believe of the scientists who use genetics.
+   Touches `facts.md` §4.1, `facts_format.md`, the fact validator and `code/codings_tables.py` if it
+   lists the values; the trial codings keep their values until they are revised.
+
+6. **Making a germ is always its own act** (decided by the curator, 2026-12-20; to apply in the batch).
+   An exception to S4 ("preparation merges into the act it prepares") in `facts.md`: making a virus or
+   other microbe is always coded as its own `create`, with the microbe as `product`, even when it is
+   made only to be used at once. Making beings is unchanged. Found by the plot analysis
+   (`runs/plots/coding_gaps/`): the making was folded into its use in *Guilty Crown* (tt2122656, the
+   enhanced Apocalypse virus inside the injection) and *Stargate Atlantis* (tt0374455, the clone
+   Beckett's engineered phage inside the treatment), so no coded act says a germ was made.
+
+7. **A made being that carries out harm on orders is a co-agent** (decided by the curator, 2026-12-20;
+   to apply in the batch). An exception to §5.3 of `facts.md` ("a subordinate who only executes
+   (henchman, set-on dog) is not coded"): when the one who carries out the act is a made or altered
+   being, it is coded as a co-agent beside whoever ordered it. Ordinary henchmen and animals stay
+   uncoded. Found by the plot analysis (`runs/plots/coding_gaps/`): *Karate-Robo Zaborgar* (tt1645048,
+   the made giant's crushing of the Diet coded on its maker alone) and *Black Lightning* (tt6045840,
+   the convict metas' attack coded on those who sent them).
+
+8. **A warning raised after the work began** (decided by the curator, 2026-12-20; to apply in the
+   batch). `defies: warning` in `facts.md` §5.5 also covers an objection raised after the work began,
+   when the work then goes on; it is marked on the act that continues, and a continuation that would
+   merge into the first act (S3) is coded as its own act. This matches the curator's ruling for the
+   plot moves (`runs/plots/reading/definitions.md`, warning_ignored). Found by the plot analysis
+   (`runs/plots/coding_gaps/`): *Street Fighter* (tt0111301, Dhalsim's protest after the first
+   soldier is made) and *Nemesis* (tt14444722, "Salmon": the father's objection, then Kazuo's secret
+   continuation).
+
+9. **A trait value for kinship** (decided by the curator, 2026-12-20; to apply in the batch). `trait`
+   in `facts.md` §5.4 gains `kinship`: a test or deduction of a family tie (parentage, siblings). The
+   neighbouring values are narrowed: `ancestry` is descent from a people, a line or a species;
+   `identity` is who someone is (an impostor, a clone). Touches `facts.md`, `facts_format.md`, the fact
+   validator and `code/codings_tables.py` if it lists the values. Found by the plot analysis
+   (`runs/plots/coding_gaps/`): *The Addams Family 2* (tt11125620, Wednesday's parentage test coded
+   `identity`) and *V* (tt1307824, "Hybrid": a scan of a half-alien baby coded `ancestry`).

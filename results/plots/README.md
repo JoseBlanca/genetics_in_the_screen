@@ -11,6 +11,7 @@ Analysis only: nothing here goes into the coding, the coder sheets or the prompt
 | `story_order.csv` | `code/plot_marks.py` | each story's "yes" moves in the order they first happen |
 | `left_out.csv` | `code/plot_marks.py` | the stories left out, and why |
 | `groups/` | `code/plot_groups.py --n-groups 4` | the grouping of the stories by their moves |
+| `kinds_by_plot.csv`, `kinds_by_plot.svg` | `code/analysis/kinds_by_plot.py` | the kinds of main scientist (ruthless, caring, haunted) in each plot group; one vote per person, shared among their grouped storylines |
 | `moves.csv`, `move_counts.csv` | `code/analysis/plot_moves.py` | the moves found by rules in the coded facts: a cross-check only |
 | `plot_moves.md` | by hand | draft 1 of the list of moves, for the curator; out of date |
 
