@@ -1,10 +1,15 @@
-"""Two pies of the pilot coding: the portrayal of genetics, and what makes us who we are.
+"""Pies of the pilot coding: the portrayal of genetics, how the genetic intervention turns out,
+and what makes us who we are.
 
 Reads `results/codings/works.csv` and `results/codings/units.csv`, and writes to
 `results/pilot_descriptive/`:
 
 - `portrayal.svg`, `portrayal_counts.csv`: works by `overall_portrayal` (positive, neutral,
   mixed, negative); works not rated are counted apart.
+- `outcome.svg`, `outcome_counts.csv`, `outcome_group_counts.csv`: works by
+  `intervention_outcome` (positive, neutral, mixed, negative), inside a ring of positive, neutral
+  and some negative (mixed and negative); works with no genetic intervention and works not rated
+  are counted apart.
 - `tension.svg`, `tension_counts.csv`: works whose story stages the nature-nurture-will tension
   (an AC-H1 conflict), by `what_makes_us`; works without one are counted apart.
 - `tension_works.csv`: each work's `what_makes_us` and where it came from.
@@ -36,6 +41,15 @@ class Portrayal(StrEnum):
     NOT_RATED = "not_rated"
 
 
+class InterventionOutcome(StrEnum):
+    POSITIVE = "positive"
+    NEUTRAL = "neutral"
+    MIXED = "mixed"
+    NEGATIVE = "negative"
+    NOT_APPLICABLE = "not_applicable"
+    NOT_RATED = "not_rated"
+
+
 class UnitKind(StrEnum):
     ARC = "arc"
     EPISODE = "episode"
@@ -60,6 +74,19 @@ PORTRAYAL_LEFT_OUT = ("not_rated",)
 PORTRAYAL_LABELS = {"positive": "Positive", "neutral": "Neutral", "mixed": "Mixed", "negative": "Negative"}
 # The site's colours (site/static/style.css), validated there for colour blindness.
 PORTRAYAL_COLOURS = {"positive": "#008300", "neutral": "#8a8984", "mixed": "#eda100", "negative": "#e34948"}
+
+# The outcome has the portrayal's four values, so it takes the same order, labels and colours.
+OUTCOME_SLICES = PORTRAYAL_SLICES
+OUTCOME_LEFT_OUT = ("not_applicable", "not_rated")
+# The outer ring (the curator, 2026-12-20): works with some negative outcome (mixed and negative),
+# neutral and positive. Some negative takes the red of negative (the curator, 2026-12-20).
+OUTCOME_GROUPS = (
+    ("positive", ("positive",)),
+    ("neutral", ("neutral",)),
+    ("some_negative", ("mixed", "negative")),
+)
+OUTCOME_GROUP_LABELS = {"positive": "Positive", "neutral": "Neutral", "some_negative": "Some negative"}
+OUTCOME_GROUP_COLOURS = {"positive": "#008300", "neutral": "#8a8984", "some_negative": "#e34948"}
 
 # The inner disc, clockwise from 12 o'clock: nature, the two together, the forces that defeat
 # nature, and the stories that leave it open. Each broad group of the outer ring is a run of
@@ -110,7 +137,7 @@ TENSION_GROUP_COLOURS = {
 SOURCE_TABLE = "works.csv"
 SOURCE_POOLED = "pooled from the units, one vote per arc"
 
-_WORKS_COLUMNS = ("imdb_id", "title", "track", "overall_portrayal", "what_makes_us")
+_WORKS_COLUMNS = ("imdb_id", "title", "track", "overall_portrayal", "intervention_outcome", "what_makes_us")
 _UNITS_COLUMNS = ("imdb_id", "unit", "kind", "what_makes_us")
 _SET_ASIDE = frozenset({WhatMakesUs.NONE, WhatMakesUs.OPEN})
 # Open when the values other than the commonest hold at least a third of the deciding votes, as
@@ -144,6 +171,7 @@ def read_works(path: Path) -> pd.DataFrame:
         msg = f"{path}: works listed twice: {duplicated}"
         raise ValueError(msg)
     _check_values(works, "overall_portrayal", Portrayal, path)
+    _check_values(works, "intervention_outcome", InterventionOutcome, path)
     _check_values(works, "what_makes_us", WhatMakesUs, path)
     return works
 
@@ -470,6 +498,28 @@ def main() -> None:
     )
     write_counts(args.out / "portrayal_counts.csv", counted, left_out)
     print(f"portrayal: {dict(counted)}; left out {dict(left_out)}")
+
+    counted, left_out = count_values(works["intervention_outcome"], OUTCOME_SLICES, OUTCOME_LEFT_OUT)
+    n_rated = sum(count for _, count in counted)
+    subtitle = f"{n_rated} works rated, pilot coding; left out: " + _format_left_out(
+        left_out, {"not_applicable": "with no genetic intervention", "not_rated": "not rated (tags only)"}
+    )
+    (args.out / "outcome.svg").write_text(
+        format_two_ring_svg(
+            title="How does the genetic intervention turn out?",
+            subtitle=subtitle,
+            counted=counted,
+            groups=OUTCOME_GROUPS,
+            labels=PORTRAYAL_LABELS,
+            colours=PORTRAYAL_COLOURS,
+            group_labels=OUTCOME_GROUP_LABELS,
+            group_colours=OUTCOME_GROUP_COLOURS,
+        ),
+        encoding="utf-8",
+    )
+    write_counts(args.out / "outcome_counts.csv", counted, left_out)
+    write_counts(args.out / "outcome_group_counts.csv", count_groups(counted, OUTCOME_GROUPS), left_out)
+    print(f"outcome: {dict(counted)}; left out {dict(left_out)}")
 
     tension = make_tension_table(works, units)
     tension.sort_values("imdb_id").to_csv(args.out / "tension_works.csv", index=False, lineterminator="\n")

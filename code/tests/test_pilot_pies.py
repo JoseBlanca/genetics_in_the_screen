@@ -7,7 +7,7 @@ import pytest
 
 import pilot_pies as P
 
-WORKS_HEADER = "imdb_id,title,track,overall_portrayal,what_makes_us"
+WORKS_HEADER = "imdb_id,title,track,overall_portrayal,intervention_outcome,what_makes_us"
 UNITS_HEADER = "imdb_id,unit,kind,what_makes_us"
 
 
@@ -66,9 +66,9 @@ def test_flagged_series_are_pooled_and_others_keep_their_value(tmp_path: Path) -
             "works.csv",
             [
                 WORKS_HEADER,
-                "tt1,Film,full,negative,nature",
-                "tt2,Series,full,mixed,flagged",
-                "tt3,Tags,tags_only,not_rated,not_applicable",
+                "tt1,Film,full,negative,negative,nature",
+                "tt2,Series,full,mixed,mixed,flagged",
+                "tt3,Tags,tags_only,not_rated,not_rated,not_applicable",
             ],
         )
     )
@@ -85,7 +85,7 @@ def test_flagged_series_are_pooled_and_others_keep_their_value(tmp_path: Path) -
 
 
 def test_flagged_work_without_units_is_an_error(tmp_path: Path) -> None:
-    works = P.read_works(_write(tmp_path, "works.csv", [WORKS_HEADER, "tt2,Series,full,mixed,flagged"]))
+    works = P.read_works(_write(tmp_path, "works.csv", [WORKS_HEADER, "tt2,Series,full,mixed,mixed,flagged"]))
     units = P.read_units(_write(tmp_path, "units.csv", [UNITS_HEADER]))
     with pytest.raises(ValueError, match="tt2"):
         P.make_tension_table(works, units)
@@ -109,14 +109,16 @@ def test_a_value_with_no_place_in_the_chart_is_an_error() -> None:
 
 
 def test_unknown_portrayal_in_the_table_is_an_error(tmp_path: Path) -> None:
-    path = _write(tmp_path, "works.csv", [WORKS_HEADER, "tt1,Film,full,awful,nature"])
+    path = _write(tmp_path, "works.csv", [WORKS_HEADER, "tt1,Film,full,awful,negative,nature"])
     with pytest.raises(ValueError, match=r"works\.csv.*tt1.*'awful'"):
         P.read_works(path)
 
 
 def test_duplicate_work_is_an_error(tmp_path: Path) -> None:
     path = _write(
-        tmp_path, "works.csv", [WORKS_HEADER, "tt1,Film,full,negative,nature", "tt1,Film,full,mixed,nature"]
+        tmp_path,
+        "works.csv",
+        [WORKS_HEADER, "tt1,Film,full,negative,negative,nature", "tt1,Film,full,mixed,negative,nature"],
     )
     with pytest.raises(ValueError, match="tt1"):
         P.read_works(path)
@@ -179,3 +181,27 @@ def test_pie_has_one_slice_per_counted_value_and_shows_the_counts() -> None:
     assert "Negative" in svg
     assert "3 (75%)" in svg
     assert "Neutral" not in svg
+
+
+def test_unknown_intervention_outcome_in_the_table_is_an_error(tmp_path: Path) -> None:
+    path = _write(tmp_path, "works.csv", [WORKS_HEADER, "tt1,Film,full,negative,awful,nature"])
+    with pytest.raises(ValueError, match=r"works\.csv.*tt1.*'awful'"):
+        P.read_works(path)
+
+
+def test_outcome_counts_leave_out_works_without_intervention_and_not_rated() -> None:
+    values = pd.Series(
+        ["negative", "not_applicable", "mixed", "negative", "not_rated", "positive", "not_rated"]
+    )
+    counted, left_out = P.count_values(values, P.OUTCOME_SLICES, P.OUTCOME_LEFT_OUT)
+    assert counted == (("positive", 1), ("neutral", 0), ("mixed", 1), ("negative", 2))
+    assert left_out == (("not_applicable", 1), ("not_rated", 2))
+
+
+def test_outcome_groups_put_mixed_and_negative_together() -> None:
+    counted = (("positive", 1), ("neutral", 5), ("mixed", 12), ("negative", 72))
+    assert P.count_groups(counted, P.OUTCOME_GROUPS) == (
+        ("positive", 1),
+        ("neutral", 5),
+        ("some_negative", 84),
+    )
