@@ -83,3 +83,26 @@ The coder sheets are frozen (curator, 2026-12-18); changes are collected here an
    validator and `code/codings_tables.py` if it lists the values. Found by the plot analysis
    (`runs/plots/coding_gaps/`): *The Addams Family 2* (tt11125620, Wednesday's parentage test coded
    `identity`) and *V* (tt1307824, "Hybrid": a scan of a half-alien baby coded `ancestry`).
+
+## Status (2026-12-20, step 1 of `plan_before_batch2.md`)
+
+Applied: items 1, 5, 6, 7, 8 and 9 in `facts.md` (traced `[new: pending N]`), `facts_format.md`,
+`facts_notes.md`, the MT appendix of sheet B (regret for the work now read from the dossier),
+`code/validate_coding.py` (the eight traits are an error; `altered`, `kinship` listed) and
+`code/codings_tables.py` (no `warmth` column). Item 4: prompts `docs/agent_docs/prompts/warnings.md`
+and `warnings_adjudicate.md`, `code/warning_coding.py` (list, check, agree), `warnings.csv` and the
+works' `n_warning_entries` in `code/codings_tables.py`, and the step in `docs/codification_pipeline.md`.
+
+For step 2 (revising the trial): drop the eight traits from every stored `facts.json`; recode
+`origin` for altered beings, germs made inside another act, made beings acting on orders, late
+warnings and kinship tests; check the data of items 2 and 3; code the warnings of the 98 works.
+For step 3: `code/analysis/plot_moves.py` reads `origin` (`MADE_ORIGINS`) and `trait` (`ancestry`,
+`identity`), and needs `altered` and `kinship`.
+
+Found by the code review (2026-12-20): the tag derivation read only `identity` and `ancestry` for DNA
+identification; `kinship` added to it in `code/codification/derive_tags.py` (a kin test was
+`identity` before item 9). Decided by the curator (2026-12-20), and applied: `altered` beings count as made in the
+derivation (`derive_tags.MADE_ORIGINS`, for `engineered_pathogens`; `derive_common.PRODUCT_ORIGINS`,
+for a practitioner's `deployer` role). Both lists hold every made origin but `natural`.
+Before settling the warnings of step 2: run `code/warning_coding.py check` on the adjudicators'
+folders, since `codings_tables.py` reads the stored `warnings.json` without checking it.

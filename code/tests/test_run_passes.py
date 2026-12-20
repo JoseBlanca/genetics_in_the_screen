@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code"))
 
 import run_passes as rp  # noqa: E402
+import validate_coding as vc  # noqa: E402
 
 ROUND1 = ROOT / "runs/codification/trials/facts/round1"
 IDS = ["tt21209692", "tt0901230", "tt0088960", "tt0083959"]
@@ -89,7 +90,11 @@ def test_check_facts(tmp_path, capsys):
             d = rp.out_dir(trial, a, state)
             d.mkdir(parents=True)
             for i in a["works"]:
-                shutil.copy(ROUND1 / "F2" / f"{i}.facts.json", d / f"{i}.facts.json")
+                facts = json.loads((ROUND1 / "F2" / f"{i}.facts.json").read_text())
+                for p in facts["participants"]:  # moved to the practitioners step (curator, 2026-12-20)
+                    for k in vc.MOVED_TRAITS:
+                        p.pop(k, None)
+                (d / f"{i}.facts.json").write_text(json.dumps(facts))
     # F2's Dobie Gillis breaks the consent rule (decided after it was coded): one invalid file per coder
     assert run(trial, "check", "--stage", "facts", "--phase", "1") == 1
     out = capsys.readouterr().out

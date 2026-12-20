@@ -1,4 +1,4 @@
-# Warnings format (draft 1, 2026-12-20)
+# Warnings format (draft 2, 2026-12-20)
 
 One file per work, `<imdb_id>.warnings.json`, valid JSON, no `null`:
 
@@ -31,3 +31,7 @@ One file per work, `<imdb_id>.warnings.json`, valid JSON, no `null`:
 - Every field of the sheet's §2 is present in every entry, with one of its values.
 - At most one entry per `warning` and `unit`, except `other`, which can repeat.
 - Every `acts` order and `agents` id exists in the work's fact coding.
+- `unit`: in a work whose fact coding has units, one of its unit labels; otherwise `not_applicable`.
+- `evidence`: one or two lines. `none_reason`: a sentence when `entries` is empty, else `not_applicable`.
+- Check your folder with `uv run code/warning_coding.py check <your folder>`; fix every error it
+  reports and run it again until it reports none.

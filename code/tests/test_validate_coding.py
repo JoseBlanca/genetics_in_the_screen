@@ -8,17 +8,31 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code"))
 
 import validate_coding as vc  # noqa: E402
 
 ROUND1 = ROOT / "runs/codification/trials/facts/round1"
-CLEAN = ROUND1 / "F2/tt21209692.facts.json"  # no errors under the current rules
+CLEAN = ROUND1 / "F2/tt21209692.facts.json"  # no errors under the current rules, once updated
+
+# Moved to the practitioners sheet (the curator, 2026-12-20); the round-1 files still have them.
+MOVED_TRAITS = ("attitude_to_own_work", "life_outside_work", "method", "manner", "practical_sense",
+                "warmth", "fixation", "mental_state", "trait_basis")
+
+
+def update(data):
+    """A round-1 file as it would be coded under the current rules: without the moved traits."""
+    for p in data["participants"]:
+        for k in MOVED_TRAITS:
+            p.pop(k, None)
+    return data
 
 
 def load(path=CLEAN):
-    return json.loads(path.read_text())
+    return update(json.loads(path.read_text()))
 
 
 def check(data, imdb_id="tt21209692"):
@@ -53,8 +67,7 @@ def test_all_round1_files_parse_and_validate_without_crashing():
 
 # ---------------------------------------------------------------------------------- filling
 
-DEFAULTS_P = {"units": [vc.NA], "trait_basis": {}, "changes": [], "evidence": [],
-              "gender": vc.NA}
+DEFAULTS_P = {"units": [vc.NA], "changes": [], "evidence": [], "gender": vc.NA}
 DEFAULTS_A = {"unit": vc.NA, "caused_by": [], "backstory": "no", "by_heredity": "no", "by_omission": "no",
               "experimental": "no", "revealed_late": "no", "instigator": [vc.NONE], "evidence_extra": []}
 
@@ -66,10 +79,6 @@ def sparse(data):
         for k, v in DEFAULTS_P.items():
             if p.get(k) == v:
                 del p[k]
-        if "abstract" not in p and p.get("mind") != "person":
-            for t in vc.PORTRAYAL_TRAITS:
-                if p.get(t) == vc.NA:
-                    del p[t]
     for a in d["actions"]:
         for k, v in DEFAULTS_A.items():
             if a.get(k) == v:
@@ -219,12 +228,34 @@ def test_imdb_id_matches_file_name():
     assert has(check(load(), "tt0000000"), "does not match the file name")
 
 
-def test_portrayal_trait_needs_basis():
+@pytest.mark.parametrize("trait", MOVED_TRAITS)
+def test_moved_traits_are_errors(trait):
+    # the eight traits and their basis are coded by the practitioners step (the curator, 2026-12-20)
     d = load()
     p = next(x for x in d["participants"] if x.get("mind") == "person" and x.get("collectivity") == "single")
-    p["warmth"] = "cold"
-    p["trait_basis"] = {}
-    assert has(check(d), "warmth 'cold' needs trait_basis")
+    p[trait] = {} if trait == "trait_basis" else "not_stated"
+    assert has(check(d), f"{trait}: coded by the practitioners step, not here")
+
+
+def test_fill_does_not_write_the_moved_traits():
+    d = load()
+    p = next(x for x in d["participants"] if "expertise" in x and "scientist" in x["expertise"])
+    filled, rep = fill_and_check(d)
+    assert not rep.errors
+    q = next(x for x in filled["participants"] if x["id"] == p["id"])
+    assert not set(MOVED_TRAITS) & set(q)
+
+
+def test_origin_altered_and_trait_kinship_are_listed():
+    # pending items 5 and 9 (the curator, 2026-12-20)
+    d = load()
+    p = next(x for x in d["participants"] if "abstract" not in x)
+    p["origin"] = "altered"
+    a = next(x for x in d["actions"] if x["trait"] not in (["none"], ["not_applicable"]))
+    a["trait"] = ["kinship"]
+    rep = check(d)
+    assert not has(rep, "'altered' is not a listed value")
+    assert not has(rep, "'kinship' is not a listed value")
 
 
 def test_cli(tmp_path, capsys):

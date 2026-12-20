@@ -109,6 +109,15 @@ obtain it is to be designed. P3 dropped. P4: `gender` kept; `close_to`, `twin_of
 `real_person` dropped (`rival_of` kept). P5 dropped. P6 kept. P7 yes, no condemnation needed. P8
 yes (the script leaves out helps declined, `derive_common.declined_help`).
 
+### Applied before the second batch (2026-12-20)
+
+P2 settled the other way: the curator moved the five portrayal traits, `trait_basis`, `method`,
+`life_outside_work` and `attitude_to_own_work` to the practitioners sheet, which codes them for every
+scientist and clinician (`runs/codification/pending_problems.md`, item 1). The MT appendix now points
+to the dossier for regret about the work. Items 5–9 of the same list (`origin: altered`, a germ's
+making as its own `create`, a made being on orders as co-agent, a warning after the work began,
+`trait: kinship`) are in the sheet, traced `[new: pending N]`.
+
 ## 6. Doubts
 
 1. `caused_by` with no cause: `2_facts.md` §2.1 says `none`, the pilot format uses `[]`; the sheet

@@ -32,7 +32,7 @@ YES_NO = ("yes", "no")
 FATE_VALUES = ("yes", "no", "unmarked")
 WMU_VALUES = ("nature", "nurture", "luck", "will", "together", "open")
 GENETIC_ACTS = {"create", "transmit", "modify"}
-PRODUCT_ORIGINS = {"assisted", "selected", "cloned", "engineered", "assembled"}
+PRODUCT_ORIGINS = {"assisted", "selected", "cloned", "engineered", "altered", "assembled"}  # altered: curator, 2026-12-20
 
 # research_purpose classes (A D9, B D12; 3_judgements §15.4)
 PURPOSE_CLASS = {

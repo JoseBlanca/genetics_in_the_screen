@@ -184,6 +184,7 @@ Errors never pass silently.
   | select | keep the rows a decision asks for |
   | sort | put in an order |
   | shuffle | put in a random order drawn from a seeded generator |
+  | run | carry out one command of a script's command line: read, call the pure functions, write |
 
   When no verb fits, a row is added here in the same change as the code that first uses it.
 - A value that changes a result (a threshold, a cut between decades, a minimum cell size) is a

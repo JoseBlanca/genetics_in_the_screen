@@ -13,6 +13,8 @@ Writes one CSV per table (UTF-8, one row per item; lists joined with "|"):
     judgements.csv     element judgements, with their direction where there is one
     scientists.csv     the scientist records of the judgements
     practitioners.csv  the derivation's practitioners (per unit where coded in units)
+    warnings.csv       the warnings step's entries, one per warning and unit, `other` included (works.csv
+                       `n_warning_entries` counts them per work, 0 included, or says `not_coded`)
     tags.csv           one row per work and tag
 Load them with pandas (`uv run --with pandas python`): pd.read_csv("results/codings/works.csv").
 """
@@ -55,7 +57,7 @@ def per_unit(value, unit_key="unit"):
 
 def build(codings: Path) -> dict[str, list[dict]]:
     T = {k: [] for k in ("works", "units", "storylines", "actions", "participants", "conflicts",
-                         "judgements", "scientists", "practitioners", "tags")}
+                         "judgements", "scientists", "practitioners", "warnings", "tags")}
     for d in sorted(p for p in codings.iterdir() if p.is_dir()):
         i = d.name
         meta = load(d / "meta.json")
@@ -64,6 +66,7 @@ def build(codings: Path) -> dict[str, list[dict]]:
         rated = meta["track"] == "full"  # decision 32: nature versus nurture only is not rated
         der = load(d / "derived.json") if rated and (d / "derived.json").exists() else {}
         jud = load(d / "judgements.json") if (d / "judgements.json").exists() else {}
+        warn = load(d / "warnings.json") if (d / "warnings.json").exists() else {}
         whole = [v for u, v in per_unit(jud.get("portrayal", [])) if u == NA]
         io = [v for u, v in per_unit(jud.get("intervention_outcome", {})) if u == NA]
         T["works"].append({
@@ -76,7 +79,8 @@ def build(codings: Path) -> dict[str, list[dict]]:
             "intervention_outcome": io[0].get("value", NA) if io and rated else "not_rated",
             "count_check": der.get("count_check", NA), "what_makes_us": der.get("what_makes_us", NA),
             "identity_stance": der.get("identity_stance", NA), "confidence": meta.get("confidence", NA),
-            "n_units": len(der.get("by_unit", [])), "run": meta["run"], "rules_version": meta["rules_version"],
+            "n_units": len(der.get("by_unit", [])),
+            "n_warning_entries": len(warn["entries"]) if warn else "not_coded", "run": meta["run"], "rules_version": meta["rules_version"],
             "curator_notes": meta.get("curator", [])})
         for u in der.get("by_unit", []):
             T["units"].append({"imdb_id": i, "unit": u["unit"], "kind": u.get("kind", NA),
@@ -98,7 +102,7 @@ def build(codings: Path) -> dict[str, list[dict]]:
             for p in F["participants"]:
                 T["participants"].append({"imdb_id": i, **{k: p.get(k, NA) for k in (
                     "id", "name", "kind", "abstract", "expertise", "affiliation", "narrative_role", "origin",
-                    "genetic_status", "gender", "life_stage", "warmth", "story_end", "units")}})
+                    "genetic_status", "gender", "life_stage", "story_end", "units")}})
         if (d / "conflicts.json").exists():
             for c in load(d / "conflicts.json")["entries"]:
                 T["conflicts"].append({"imdb_id": i, **{k: c.get(k, NA) for k in (
@@ -117,6 +121,10 @@ def build(codings: Path) -> dict[str, list[dict]]:
             for p in src.get("practitioners", []) or []:
                 T["practitioners"].append({"imdb_id": i, "unit": unit, **{k: p.get(k, NA) for k in (
                     "participant", "central", "role", "research_purpose", "purpose_valence", "framing", "affiliation")}})
+        for w in warn.get("entries", []):
+            T["warnings"].append({"imdb_id": i, **{k: w[k] for k in (
+                "unit", "warning", "other_warning", "sufferers", "weight", "how", "stance", "emphasis", "framing",
+                "acts", "agents", "sentence")}})
         if (d / "tags.json").exists():
             for t, v in load(d / "tags.json")["tags"].items():
                 T["tags"].append({"imdb_id": i, "tag": t, "value": v})

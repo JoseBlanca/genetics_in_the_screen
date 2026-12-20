@@ -25,12 +25,12 @@ Facts, technique
   a participant with `variant_origin: new_mutation`. Technique `contagion` (a transforming
   infection: zombies) is not counted.
 - predictive_testing: [chosen] an action with technique `molecular_test` whose `trait` names a
-  feature other than `identity`, `ancestry`, `whole_genome`, `none`, `not_stated` (a disease, risk
+  feature other than `identity`, `ancestry`, `kinship`, `whole_genome`, `none`, `not_stated` (a disease, risk
   or trait read: screening, diagnosis, prediction); or technique `selection` together with
   `molecular_test` or `assisted_reproduction` (embryo or gamete selection, which reads genes).
   Whole-genome sequencing for research is not a predictive test.
-- dna_identification: [chosen] an action with technique `molecular_test` and trait `identity` or
-  `ancestry` (identification by DNA: forensics, paternity, kin, remains).
+- dna_identification: [chosen] an action with technique `molecular_test` and trait `identity`,
+  `ancestry` or `kinship` (identification by DNA: forensics, paternity, kin, remains).
 - gene_therapy: an action `modify` or `care` with technique `engineering` or `biologic`, purpose
   `heal`, and an `affected` patient (spec: "biologic or engineering on a patient to treat").
 - evolution: an action with technique `evolution`.
@@ -110,7 +110,7 @@ TAG_LIST = ROOT / "docs/agent_docs/sheets/B/tag_list.json"
 OUT_DIR = ROOT / "runs/codification/trials/tags/derived"
 
 DERIVED_KINDS = ("derived_facts_conflicts", "derived_metadata")
-MADE_ORIGINS = {"engineered", "assembled", "cloned", "selected", "assisted"}
+MADE_ORIGINS = {"engineered", "altered", "assembled", "cloned", "selected", "assisted"}  # altered: curator, 2026-12-20
 NON_DESIGN_AGENCY = {"nonvolitional", "instinctive", "none"}
 
 
@@ -235,15 +235,15 @@ def derive_from_facts(F: Facts, res: Result):
     res.set("mutants", hits, "no mutagenesis, spontaneous mutation, undesigned modify or new mutation")
 
     # predictive_testing and dna_identification
-    pred_traits = {"identity", "ancestry", "whole_genome", "none", "not_stated"}
+    pred_traits = {"identity", "ancestry", "kinship", "whole_genome", "none", "not_stated"}  # kinship: pending 9
     hits = [F.label(a) for a in A if F.has(a, "technique", "molecular_test")
             and set(as_list(a.get("trait"))) - pred_traits]
     hits += [F.label(a) + " (selection)" for a in A if F.has(a, "technique", "selection")
              and F.has(a, "technique", "molecular_test", "assisted_reproduction")]
     res.set("predictive_testing", hits, "no molecular test of a trait or risk, no embryo or gamete selection")
     hits = [F.label(a) for a in A if F.has(a, "technique", "molecular_test")
-            and F.has(a, "trait", "identity", "ancestry")]
-    res.set("dna_identification", hits, "no molecular test of identity or ancestry")
+            and F.has(a, "trait", "identity", "ancestry", "kinship")]  # kinship: pending 9 (curator, 2026-12-20)
+    res.set("dna_identification", hits, "no molecular test of identity, ancestry or kinship")
 
     # gene_therapy
     hits = [F.label(a) for a in A if a.get("act") in ("modify", "care")

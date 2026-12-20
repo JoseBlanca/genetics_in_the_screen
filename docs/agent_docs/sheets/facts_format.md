@@ -27,11 +27,9 @@ What each value means: `facts.md`.
 `id`, `name`, `units` (unit labels; `["not_applicable"]` outside units), `kind` (list), `hybrid`,
 `collectivity`, `origin`, `genetic_status` (list), `variant_origin`, `knows_origin`, `mind`,
 `life_stage`, `sex`, `gender`, `expertise` (list), `affiliation`, `narrative_role`
-(a value; in units a list of `{"unit", "value"}`), `attitude_to_own_work`, `life_outside_work`,
-`method`, `manner`, `practical_sense`, `warmth`, `fixation`, `mental_state`, `trait_basis`
-(`{}` or `{"<trait>": "plot"·"label"}` for each filled portrayal trait), `changes` (list of
+(a value; in units a list of `{"unit", "value"}`), `changes` (list of
 `{"trait", "value", "after", "because_of"}`), `story_end` (list of `{"action", "fate"}`; `[]`),
-`evidence` (list of quotes for traits not obvious from the actions; labels with their source tag).
+`evidence` (list of quotes for traits not obvious from the actions).
 
 ### Abstract participant
 
@@ -66,10 +64,10 @@ reports and run it again until it reports none.
 
 | Field | Default |
 |---|---|
-| `motive`, `purpose`, `beneficiary`, traits that apply | `not_stated` |
+| `motive`, `purpose`, `beneficiary` | `not_stated` |
 | `foresight`, `consent` where they apply | always written (`not_stated` when not said) |
 | `story_end` of a concrete participant | always written (`[]` when the ending is not significant or not stated) |
-| scientist traits for non-scientists; portrayal traits for things, groups, beings without a person's mind; `stance`, `expression` where they do not apply | `not_applicable` |
+| `stance`, `expression` where they do not apply | `not_applicable` |
 | `defies` | `["none"]` |
 | `by_heredity`, `by_omission`, `experimental`, `backstory`, `revealed_late` | `no` |
 | `instigator` | `["none"]` |
@@ -91,37 +89,25 @@ reports and run it again until it reports none.
      "variant_origin": "not_applicable", "knows_origin": "not_applicable", "mind": "person",
      "life_stage": "adult", "sex": "male", "gender": "not_applicable", "expertise": ["scientist"],
      "affiliation": "corporation", "narrative_role": "supporting",
-     "attitude_to_own_work": "committed", "life_outside_work": "not_stated", "method": "not_stated",
-     "manner": "not_stated", "practical_sense": "not_stated", "warmth": "not_stated",
-     "fixation": "not_stated", "mental_state": "not_stated", "trait_basis": {},
      "changes": [], "story_end": [], "evidence": []},
     {"id": "NE", "name": "Dennis Nedry", "units": ["not_applicable"], "kind": ["human"], "hybrid": "no",
      "collectivity": "single", "origin": "natural", "genetic_status": ["none"],
      "variant_origin": "not_applicable", "knows_origin": "not_applicable", "mind": "person",
      "life_stage": "adult", "sex": "male", "gender": "not_applicable", "expertise": ["engineer"],
      "affiliation": "corporation", "narrative_role": "antagonist",
-     "attitude_to_own_work": "not_applicable", "life_outside_work": "not_applicable",
-     "method": "not_applicable", "manner": "not_stated", "practical_sense": "not_stated",
-     "warmth": "not_stated", "fixation": "not_stated", "mental_state": "not_stated",
-     "trait_basis": {}, "changes": [], "story_end": [{"action": 3, "fate": "death"}], "evidence": []},
+     "changes": [], "story_end": [{"action": 3, "fate": "death"}], "evidence": []},
     {"id": "DN", "name": "the dinosaurs", "units": ["not_applicable"], "kind": ["animal"], "hybrid": "yes",
      "collectivity": "population", "origin": "cloned", "genetic_status": ["clone"],
      "variant_origin": "not_applicable", "knows_origin": "not_applicable", "mind": "sentient",
      "life_stage": "mixed", "sex": "female", "gender": "not_applicable", "expertise": ["not_applicable"],
      "affiliation": "not_applicable", "narrative_role": "antagonist",
-     "attitude_to_own_work": "not_applicable", "life_outside_work": "not_applicable",
-     "method": "not_applicable", "manner": "not_applicable", "practical_sense": "not_applicable",
-     "warmth": "not_applicable", "fixation": "not_applicable", "mental_state": "not_applicable",
-     "trait_basis": {}, "changes": [], "story_end": [], "evidence": ["the frog DNA lets them change sex and breed"]},
+     "changes": [], "story_end": [], "evidence": ["the frog DNA lets them change sex and breed"]},
     {"id": "IG", "name": "InGen", "units": ["not_applicable"], "kind": ["human"], "hybrid": "no",
      "collectivity": "organisation", "origin": "not_applicable", "genetic_status": ["not_applicable"],
      "variant_origin": "not_applicable", "knows_origin": "not_applicable", "mind": "not_applicable",
      "life_stage": "not_applicable", "sex": "not_applicable", "gender": "not_applicable",
      "expertise": ["authority", "scientist"], "affiliation": "corporation",
-     "narrative_role": "antagonist", "attitude_to_own_work": "not_applicable",
-     "life_outside_work": "not_applicable", "method": "not_applicable", "manner": "not_applicable",
-     "practical_sense": "not_applicable", "warmth": "not_applicable", "fixation": "not_applicable",
-     "mental_state": "not_applicable", "trait_basis": {}, "changes": [], "story_end": [], "evidence": []},
+     "narrative_role": "antagonist", "changes": [], "story_end": [], "evidence": []},
     {"id": "ID", "name": "life cannot be contained", "units": ["not_applicable"], "abstract": "idea",
      "claim": "natural_order", "polarity": "asserts", "borne_out": "yes",
      "decided_by": ["not_applicable"], "built_to_test": "yes"}

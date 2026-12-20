@@ -21,6 +21,8 @@ the commands); prompt templates `docs/agent_docs/prompts/`; derivation and tag s
 | 3. Conflicts | 2 Opus analysts, 1 Opus adjudicator | facts, dossier, sheets | `conflicts.json` | validator |
 | 4. Judgements | 2 Opus analysts, 1 Opus adjudicator | facts, conflicts, dossier, sheets | `judgements.json` | validator |
 | 5. Tags | 1 Sonnet tagger; Opus adjudicator for flagged tags | dossier (tagger); facts too (adjudicator) | `tags.json` | rule flags settled |
+| 5b. Practitioners | 2 Opus coders, 1 Opus adjudicator | the people listed from facts and judgements; enrichment, dossier | `practitioners.json` | `code/practitioners.py check` |
+| 5c. Warnings | 2 Opus coders, 1 Opus adjudicator | facts, dossier, enrichment | `warnings.json` | `code/warning_coding.py check` |
 | 6. Derivation | script | facts, conflicts, judgements | `derived.json` | derivation check: errors go to a reviser |
 | 7. Curator spot-check | curator | plain summaries | verdicts | corrections applied, rule problems batched |
 
@@ -78,6 +80,14 @@ As in the trial, with the frozen sheet B:
   were double.
 - **Conflicts and judgements**: two analysts code blind, an adjudicator settles their differences
   with the dossier in hand. Agreement in the trial: portrayal 94% (α 0.89), conflicts α 0.86.
+- **Practitioners** (added 2026-12-20; sheet `sheets/practitioners/`, prompts `practitioners.md` and
+  `practitioners_adjudicate.md`): how the work presents each person who does genetic work, among
+  them the portrayal traits that left the facts sheet. `code/practitioners.py list` gives each
+  work's people for the prompt, `check` checks a file, `agree` writes the coders' disagreements for
+  the adjudicator.
+- **Warnings** (added 2026-12-20; sheet `sheets/warnings/`, prompts `warnings.md` and
+  `warnings_adjudicate.md`): the dangers the work attaches to genetics, as warnings of a closed list
+  of 27 or `other`. `code/warning_coding.py` has the same three commands.
 - **Tags**: a tagger decides each tag; the tag rules only flag cases for a second look, and an
   adjudicator settles the cases where tagger and rule differ (decision 30). Rule-made tags were
   unreliable (α 0.18–0.45).
@@ -127,6 +137,7 @@ works/codings/<imdb_id>/
   conflicts.json
   judgements.json
   tags.json
+  practitioners.json, warnings.json   steps 5b and 5c (from the batch after the trial)
   derived.json      the script's output
   meta.json         run, rules version (last commit of the sheets and scripts), date, track,
                     source files, agents and models per step, curator notes, confidence
@@ -135,7 +146,7 @@ works/codings/<imdb_id>/
 A nature-versus-nurture-only work has only `scope.json`, `tags.json` and `meta.json`. The JSON
 files are the only source. `code/codings_tables.py` builds CSV tables from them in
 `results/codings/` (works, units, storylines, actions, participants, conflicts, judgements,
-scientists, practitioners, tags), to load as data frames; they can be rebuilt at any time and are
+scientists, practitioners, warnings, tags), to load as data frames; they can be rebuilt at any time and are
 never edited. The trial's 98 in-scope works are already there (`runs/archive/codification_trial100/
 to_codings.py`; relevance `not_checked`, the curator's notes in `meta.json`). Agents' working output
 stays in `runs/<run>/` until it is settled, and only settled files are copied to `works/codings/`.

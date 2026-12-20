@@ -40,7 +40,8 @@ V = {
              "thing", "contested"},
     "hybrid": {"yes", "no"},
     "collectivity": {"single", "group", "organisation", "population"},
-    "origin": {"natural", "assisted", "selected", "cloned", "engineered", "assembled", "contested"},
+    "origin": {"natural", "assisted", "selected", "cloned", "engineered", "altered", "assembled",
+               "contested"},  # altered: pending item 5 (curator, 2026-12-20)
     "genetic_status": {"clone", "identical_twin", "disease_variant", "trait_variant", "lineage"},
     "variant_origin": {"inherited", "new_mutation", "induced"},
     "knows_origin": {"yes", "no"},
@@ -53,15 +54,6 @@ V = {
     "affiliation": {"independent", "family", "corporation", "military", "civil_government", "academia",
                     "medical_institution", "criminal", "religious", "community", "unknown"},
     "narrative_role": {"protagonist", "antagonist", "supporting", "minor"},
-    "attitude_to_own_work": {"committed", "doubting", "regretful"},
-    "life_outside_work": {"balanced", "sacrificed", "work_only"},
-    "method": {"rigorous", "intuitive"},
-    "manner": {"conventional", "eccentric"},
-    "practical_sense": {"practical", "unworldly"},
-    "warmth": {"warm", "cold"},
-    "fixation": {"balanced", "obsessive"},
-    "mental_state": {"sound", "unstable"},
-    "trait_basis": {"plot", "label"},
     "fate": {"death", "transformation", "captivity", "freedom", "gain", "loss"},
     # abstract participants (§4.2)
     "abstract": {"knowledge", "idea", "practice"},
@@ -79,7 +71,8 @@ V = {
                   "mutagenesis", "contagion", "spontaneous", "recombination", "evolution", "upbringing",
                   "swap", "molecular_test", "inference", "biologic", "unexplained"},
     "trait": {"disease", "intelligence", "ability", "behaviour", "sexuality", "appearance", "sex",
-              "ancestry", "lifespan", "fertility", "identity", "whole_genome"},
+              "ancestry", "kinship", "lifespan", "fertility", "identity", "whole_genome"},
+    # kinship: pending item 9 (curator, 2026-12-20)
     "yes_no": {"yes", "no"},
     "defies": {"warning", "ban", "refusal"},
     "expression": {"as_predicted", "partly", "contrary", "not_shown"},
@@ -120,8 +113,9 @@ SPEECH = {"discover", "reveal", "conceal", "argue"}
 CONSENT_NA_ACTS = {"reject", "rule", "raise", "argue", "reveal", "conceal"}  # curator, 2026-12-16
 CONSENT_NA_ROLES = {"addressee", "topic", "product"}
 NO_WILL = {"instinctive", "nonvolitional", NONE}  # foresight, defies not_applicable (§5.3, §5.5)
-SCIENTIST_TRAITS = ("attitude_to_own_work", "life_outside_work", "method")
-PORTRAYAL_TRAITS = ("manner", "practical_sense", "warmth", "fixation", "mental_state")
+# Coded by the practitioners step since pending item 1 (curator, 2026-12-20); an error here.
+MOVED_TRAITS = ("attitude_to_own_work", "life_outside_work", "method", "manner", "practical_sense",
+                "warmth", "fixation", "mental_state", "trait_basis")
 TOP_KEYS = ("imdb_id", "title", "coder", "central_conflict", "units", "participants", "actions",
             "relations", "context", "coding_basis", "amendments", "proposals", "doubts")
 CONTEXT_KEYS = ("based_on_real_events", "time", "regime", "access", "realism", "register", "social_axis")
@@ -210,20 +204,9 @@ def fill_participant(p, rep, where):
             if k not in p:
                 rep.fill(p, k, v, where)
         return
-    for k, v in (("units", [NA]), ("trait_basis", {}), ("changes", []),
-                 ("evidence", []), ("gender", NA)):
+    for k, v in (("units", [NA]), ("changes", []), ("evidence", []), ("gender", NA)):
         if k not in p:
             rep.fill(p, k, v, where)
-    exp = set(as_list(p.get("expertise", [])))
-    for t in SCIENTIST_TRAITS:
-        if t in p:
-            continue
-        applies = bool(exp & {"scientist", "clinician"}) if t != "method" else "scientist" in exp
-        rep.fill(p, t, NS if applies else NA, where)
-    person = p.get("mind") == "person" and p.get("collectivity") == "single"
-    for t in PORTRAYAL_TRAITS:
-        if t not in p:
-            rep.fill(p, t, NS if person else NA, where)
     statuses = set(as_list(p.get("genetic_status", [])))
     if "variant_origin" not in p and not statuses & {"disease_variant", "trait_variant"}:
         rep.fill(p, "variant_origin", NA, where)
@@ -331,7 +314,7 @@ def check_participant(p, parts, labels, orders, rep):
         return
     required = ("kind", "hybrid", "collectivity", "origin", "genetic_status", "variant_origin",
                 "knows_origin", "mind", "life_stage", "sex", "gender", "expertise", "affiliation",
-                "narrative_role", "story_end") + SCIENTIST_TRAITS + PORTRAYAL_TRAITS
+                "narrative_role", "story_end")
     for k in required:
         if k not in p:
             rep.err(w, f"missing {k} (no default: write it)")
@@ -339,7 +322,7 @@ def check_participant(p, parts, labels, orders, rep):
         if k in p:
             check_value(rep, f"{w}.{k}", p[k], k, several=True)
     for k in ("hybrid", "collectivity", "origin", "variant_origin", "knows_origin", "mind", "life_stage",
-              "sex", "gender", "affiliation") + SCIENTIST_TRAITS + PORTRAYAL_TRAITS:
+              "sex", "gender", "affiliation"):
         if k in p:
             check_value(rep, f"{w}.{k}", p[k], k)
     nr = p.get("narrative_role")
@@ -361,25 +344,9 @@ def check_participant(p, parts, labels, orders, rep):
     statuses = set(as_list(p.get("genetic_status", [])))
     if statuses & {"disease_variant", "trait_variant"} and p.get("variant_origin") == NA:
         rep.err(w, "a variant needs variant_origin (inherited, new_mutation, induced, not_stated)")
-    exp = set(as_list(p.get("expertise", [])))
-    if not exp & {"scientist", "clinician"}:
-        for t in SCIENTIST_TRAITS:
-            if p.get(t, NA) not in (NA, NS):
-                rep.err(w, f"{t} is for scientists and clinicians")
-    tb = p.get("trait_basis", {})
-    if not isinstance(tb, dict):
-        rep.err(w, "trait_basis must be an object")
-        tb = {}
-    for t in PORTRAYAL_TRAITS:
-        v = p.get(t)
-        if v not in (None, NA, NS) and t not in tb:
-            rep.err(w, f"{t} {v!r} needs trait_basis (plot or label)")
-    for t, b in tb.items():
-        if t not in PORTRAYAL_TRAITS:
-            rep.err(w, f"trait_basis names {t!r}, not a portrayal trait")
-        check_value(rep, f"{w}.trait_basis.{t}", b, "trait_basis")
-        if b == "label" and not any("[" in str(e) for e in as_list(p.get("evidence", []))):
-            rep.warn(w, f"{t} from a label: quote it with its source tag in evidence")
+    for t in MOVED_TRAITS:
+        if t in p:
+            rep.err(w, f"{t}: coded by the practitioners step, not here (remove it)")
     changes = p.get("changes", [])
     if not isinstance(changes, list):
         rep.err(w, "changes must be a list")

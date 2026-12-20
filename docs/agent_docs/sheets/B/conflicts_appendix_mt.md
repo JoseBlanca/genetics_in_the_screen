@@ -87,7 +87,7 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
   harvested shows it in the later `use`); the maker's or user's `care`, `raise`, `accept` against
   `use`, `confine`, `reject`, `damage`, `halt`; the product's `mind`; obedience (motive `orders`,
   `works_under`) against its `free` or `damage` against the maker; a scientist's `use` with purpose
-  `know`; a change of `attitude_to_own_work`; `beneficiary`.
+  `know`; regret for the work, as the dossier tells it; `beneficiary`.
 
 ## MT-D1 Others against me [6 §4 MT-D1]
 - Others: people at large, a community, or the order of a common life.
@@ -101,8 +101,8 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
 - Facts [6 §12]: a `member_of` beginning or ending with its `because_of`; a group's `reject` of a
   member; `modify`, `conceal` or `substitute` on oneself to be accepted; self motives (`wealth`,
   `power`, `ambition`, `pleasure`, `self_preservation`); harm to others `foreseen`/`intended`,
-  `by_omission`, or help declined (`care`/`free`, success `stopped`); a change of motive or
-  `attitude_to_own_work`; self-sacrifice: agent also patient, `life` or `body` harm, another
+  `by_omission`, or help declined (`care`/`free`, success `stopped`); a change of motive, or
+  regret for the work as the dossier tells it; self-sacrifice: agent also patient, `life` or `body` harm, another
   beneficiary; an order: `works_under`, `member_of`, `instigator`, motive `orders`; the subordinate's
   `free`, `damage`, `reject`, `defies` against the authority; a `reveal` or `defies` against one's
   organisation; context `regime` per society; the law against my bond: `conceal`,
@@ -141,7 +141,7 @@ the poles hold beyond §5, typical situations, special fields, and the facts tha
 - `position`: `wronged` or `on_behalf` (judge, community: punishment as harm, restitution or shame;
   mercy as forgiveness, pardon) · `wrongdoer` (punishment as guilt acted out: penance, self-exile,
   self-destruction; mercy as self-forgiveness: Victor Frankenstein). *Deep Blue Sea*, *Frankenstein*.
-- Facts [6 §12]: `attitude_to_own_work: regretful`; an act whose agent is its patient, with harm and
+- Facts [6 §12]: an act whose agent is its patient, with harm and
   purpose `punish`; `damage` with purpose `punish`; an `accept` restoring a bond after a harm.
 
 ## Cleanliness on a pole (MT-A2, MT-D1, MT-D3) [6 §12]
