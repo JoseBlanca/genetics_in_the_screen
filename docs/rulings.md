@@ -1010,4 +1010,5 @@ problem (show the case); otherwise work within them.
    - the curator's spot-check of the codings was dropped (too little plot to judge from); a third
      coder, a different model, coded 20 works instead (`runs/codification/practitioners_third/`).
    - the three kinds are named the ruthless, the caring and the haunted scientist; provisional until more
-     works are coded.
+     works are coded. The names belong to the analysis only: they are never added to the coder sheets,
+     the prompts or the codings.
