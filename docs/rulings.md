@@ -992,3 +992,12 @@ problem (show the case); otherwise work within them.
      traits enter a grouping is decided by the later analysis;
    - the ordinary values (committed, measured, team, aligned, …) need their own evidence, as the
      marked ones do.
+
+10. **Practitioners, after the recode** (`runs/codification/practitioners_trial2/summary.md`):
+   - `organisation` gains `heads`, for someone who owns or leads the organisation; `aligned` is for
+     people who serve someone else's goals;
+   - capacity follows what the person does with genetics in the storyline, not their profession: a
+     scientist or doctor who neither does nor orders genetic work there is `other`;
+   - `mental_state: sound` only when the story raises the question of the person's sanity; a calm or
+     calculated scheme alone is `not_shown`;
+   - in the analysis each person has one vote, shared equally among the storylines they appear in.

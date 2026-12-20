@@ -1,0 +1,113 @@
+# Practitioners trial 2 (sheet draft 4): launches (2026-12-20)
+
+Same 25 batches as trial 1; two blind coders each, then one adjudicator per batch.
+
+- c1_b01, c2_b01 launched
+- c1_b02, c2_b02 launched
+- c1_b03, c2_b03 launched
+- c1_b04, c2_b04 launched
+- c1_b05, c2_b05 launched
+- c1_b05 done; checker run
+- c1_b06 launched
+- c2_b05 done; checker run
+- adj_b05 launched; c2_b06 launched
+- c2_b02 done; checker run
+- c1_b07 launched
+- c2_b04 done; checker run
+- c2_b07 launched
+- c2_b03 done; checker run
+- c1_b08 launched
+- c1_b02 done; checker run
+- adj_b02 launched; c2_b08 launched
+- c1_b04 done; checker run
+- adj_b04 launched; c1_b09 launched
+- c1_b01 done; checker run
+- c2_b09 launched
+- adj_b05 done; checker run
+- c1_b10 launched
+- c2_b01 done; checker run
+- adj_b01 launched; c2_b10 launched
+- c1_b03 done; checker run
+- adj_b03 launched; c1_b11 launched
+- adj_b02 done; checker run
+- c2_b11 launched
+- adj_b04 done; checker run
+- c1_b12 launched
+- c2_b07 done; checker run
+- c2_b12 launched
+- c1_b07 done; checker run
+- adj_b07 launched; c1_b13 launched
+- adj_b01 done; checker run
+- c2_b13 launched
+- c2_b06 done; checker run
+- c1_b14 launched
+- c1_b08, c1_b09 done; checker run
+- c2_b14, c1_b15 launched
+- c1_b06, c2_b08, c2_b10 done; checker run
+- adj_b06, adj_b08, c2_b15 launched
+- c2_b09 done; checker run
+- adj_b09, c1_b16 launched
+- adj_b07 done; checker run
+- c2_b16 launched
+- c1_b10, adj_b03 done; checker run
+- adj_b10, c1_b17 launched
+- c1_b11 done; checker run
+- c2_b17 launched
+- c2_b11 done; checker run
+- adj_b11, c1_b18 launched
+- adj_b08 done; checker run
+- c2_b18 launched
+- adj_b09 done; checker run
+- c1_b19 launched
+- adj_b06 done; checker run
+- c2_b19 launched
+- c1_b13 done; checker run
+- c1_b20 launched
+- adj_b10 done; checker run
+- c2_b20 launched
+- c1_b12 done; checker run
+- c1_b21 launched
+- c2_b13 done; checker run
+- adj_b13, c2_b21 launched
+- usage limit cut off 17 agents; c2_b12 and c1_b14 done, checker run; resuming the 17 with SendMessage (2026-12-20)
+- 17 agents resumed; adj_b12 launched (22 disagreements); adj_b14 rendered (4), to launch when c2_b14 confirms
+- adj_b11 done, checker 0 errors (15 settled); c1_b22 launched
+- c2_b14 done, checker 0 errors; adj_b14 launched
+- c1_b18 done, checker 0 errors; c2_b22 launched
+- c1_b15, c1_b16 done, checker 0 errors; c1_b23, c2_b23 launched
+- c2_b18 done, checker 0 errors; adj_b18 launched
+- c2_b16 done, checker 0 errors; adj_b16 launched
+- c2_b15 done, checker 0 errors (12 records, same people as c1; its report miscounted); adj_b15 launched (21). adj_b13 done, checker run (8 settled); c1_b24 launched
+- c2_b17 done, checker run; c2_b24 launched
+- adj_b12 (22 settled) and adj_b14 (4 settled) done, checker run; c1_b25, c2_b25 launched
+- c1_b17, c2_b19 done, checker run; adj_b17 launched
+- c1_b19 done, checker run; adj_b19 launched
+- adj_b16 done, checker run (7 settled)
+- adj_b18 done, checker run (17 settled, 9 of them from one capacity call)
+- adj_b15 done, checker run (21 settled, 9 of them from one capacity call)
+- adj_b19 done, checker run (5 settled)
+- c2_b23 done, checker run
+- adj_b17 done, checker run (11 settled)
+- c1_b23 done, checker run; adj_b23 launched
+- c2_b20 done, checker run
+- c1_b20 done, checker run; adj_b20 launched
+- c1_b24 done, checker run
+- adj_b23 done, checker run (7 settled)
+- c2_b24 done, checker run; adj_b24 launched
+- c1_b21 done, checker run
+- c2_b21 done, checker run; adj_b21 launched
+- adj_b20 done, checker run (15 settled)
+- c1_b22 coded, checker run, but it skipped two dossier sections; sent back to read them
+- c2_b22 done, checker run; adj_b22 waits for c1_b22's reread
+- adj_b24 done (13 settled), c2_b25 done, checker run
+- c1_b25 done, checker run; adj_b25 launched
+- c1_b22 reread done (no values changed), checker run; adj_b22 launched
+- adj_b21 done, checker run (29 settled)
+- agreement measured on all 50 codings (agreement.csv, disagreements.csv: 382 cells)
+- changes compared across all batches: 76 (c1) and 75 (c2) recorded, 63 in both; every difference in the batches settled so far has a written decision in its adjudications.md; b22 and b25 pending with their adjudicators
+- adj_b25 done, checker run (29 settled, 4 changes)
+- adj_b22 done, checker run (20 settled, 4 changes). ALL 25 BATCHES SETTLED: 93 works, 411 records, 0 errors
+- curator decisions 1-3 applied to the sheet (draft 5), checker and rulings; settled/ holds the final copies; recheck_1..4 launched on 326 values
+- recheck_4 done: 22 of 81 changed (12 heads, 9 other, 1 not_shown)
+- recheck_1 done: 21 of 82 changed (10 heads, 7 other, 4 not_shown)
+- recheck_2 (28 of 82) and recheck_3 (25 of 81) done. Audit of settled/ against adj_bXX: 96 values changed, all on the recheck lists (51 heads, 34 other, 11 mental_state not_shown), 272 scientist-only traits following capacity, 1 change added; 93 files, 0 errors

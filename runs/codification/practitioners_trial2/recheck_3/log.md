@@ -1,0 +1,119 @@
+# Recheck 3
+
+## Changed values
+work | person | unit | trait | old | new | why
+
+- tt1160699 | AM | not_applicable | organisation | aligned | heads | he leads the company and sets its plan
+- tt1160699 | RI | not_applicable | mental_state | sound | not_shown | only step-by-step planning; nobody questions his mind and there is no breakdown
+- tt0094739 | NL | not_applicable | capacity | clinician | other | nurse at an ordinary birth; nobody in the film does genetic work
+  - tt0094739 | NL | not_applicable | fixation | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | warmth | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | manner | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | method | not_shown | not_applicable | follows from capacity other
+  - tt0094739 | NL | not_applicable | works_with | team | not_applicable | follows from capacity other
+- tt14444722 | HA | GE10.6 | mental_state | sound | not_shown | composure only; the story does not question his mind
+- tt14444722 | KY | GE10.6 | organisation | independent | heads | she founded and leads the laboratory the work is done for
+- tt0118912 | MA | not_applicable | capacity | clinician | other | ordinary medicine; the enzyme is a past hobby that Wessinger took over, and he neither does nor orders the cloning
+  - tt0118912 | MA | not_applicable | fixation | balanced | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | warmth | warm | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | manner | not_shown | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | method | not_shown | not_applicable | follows from capacity other
+  - tt0118912 | MA | not_applicable | works_with | not_shown | not_applicable | follows from capacity other
+- tt20565150 | JB | clones | capacity | clinician | other | in this storyline she only plants a false cloning lead
+  - tt20565150 | JB | clones | fixation | obsessive | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | warmth | cold | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | mental_state | sound | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | manner | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | method | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | JB | clones | works_with | not_shown | not_applicable | follows from capacity other
+- tt20565150 | BS | Triad Project | organisation | not_shown | heads | he owns and leads the hospital that houses the work; nobody is shown above him
+- tt20565150 | FT | Triad Project | capacity | clinician | other | he neither does nor orders the work; he finds it out
+  - tt20565150 | FT | Triad Project | fixation | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | warmth | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | manner | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | method | not_shown | not_applicable | follows from capacity other
+  - tt20565150 | FT | Triad Project | works_with | not_shown | not_applicable | follows from capacity other
+- tt0289658 | GO | not_applicable | organisation | independent | heads | founder and leader of the clinic where the cloning is done
+- tt0289658 | AD | not_applicable | capacity | clinician | other | no genetic work of hers is shown, only the leak
+  - tt0289658 | AD | not_applicable | fixation | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | warmth | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | manner | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | method | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | AD | not_applicable | works_with | not_shown | not_applicable | follows from capacity other
+- tt0289658 | NO | not_applicable | capacity | scientist | other | he only questions the work at the hearing
+  - tt0289658 | NO | not_applicable | fixation | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | warmth | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | manner | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | method | not_shown | not_applicable | follows from capacity other
+  - tt0289658 | NO | not_applicable | works_with | not_shown | not_applicable | follows from capacity other
+- tt0067669 | FI | not_applicable | organisation | aligned | heads | chairman of the body the work is done for; nobody is shown above him
+- tt31425731 | KU | not_applicable | organisation | not_shown | heads | he commissions and runs the programme with Maddox; the goal is his and nobody is shown above him
+- tt11125620 | CY | not_applicable | mental_state | sound | not_shown | a calculated scheme only; 'completely crazy' is a Wikipedia label, not a question the story raises
+- tt0770828 | ZO | not_applicable | organisation | aligned | heads | leader of the faction the work is done for, with nobody above him
+- tt13316722 | CH | not_applicable | organisation | aligned | heads | he leads the company
+- tt0374455 | LP | ATA gene | organisation | independent | heads | the ruler sets the goal himself
+- tt0374455 | CO | ATA gene | organisation | aligned | heads | he leads the Genii
+- tt0374455 | WQ | Retrovirus | organisation | aligned | heads | she leads the hive
+- tt0374455 | WQS | Spoils of War | organisation | not_shown | heads | the facility's staff answer to her and nobody is shown above her
+- tt0374455 | TD | Spoils of War | organisation | independent | heads | commander of his own hive and crew, pursuing his own goal
+- tt0374455 | TD | Keller's gene therapy | organisation | independent | heads | commander of the hive that takes the therapy, on his own decision
+- tt0374455 | AL | The Lost Tribe | organisation | aligned | heads | he leads the group, free of the High Council
+- tt0374455 | JA | The Lost Tribe | capacity | scientist | other | he only interprets what the Asgard do
+  - tt0374455 | JA | The Lost Tribe | fixation | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | warmth | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | mental_state | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | manner | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | practical_sense | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | life_outside_work | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | method | not_shown | not_applicable | follows from capacity other
+  - tt0374455 | JA | The Lost Tribe | works_with | not_shown | not_applicable | follows from capacity other
+- tt1160699 | RI | not_applicable | organisation (change added) | no change | aligned, then heads | in episode 9 his father hands him Alpha Pharmaceuticals
+
+## Kept, but close
+- tt1160699 | RI | organisation | aligned (change to heads added): he already directs the Namigiri project, but under his father until episode 9.
+- tt14444722 | YA | mental_state | sound: only his breakdown at the end raises the question; evidence line rewritten.
+- tt0118912 | WE | mental_state | sound: a technician's "You're insane"; evidence line rewritten.
+- tt20565150 | JB | Triad Project | mental_state | sound: the sisters' "psychopath", which she answers; the word may mean cruelty, not madness. Evidence line rewritten.
+- tt0374455 | MI | Michael's hybrids | mental_state | sound: Teyla's "You're insane" and the later breakdown; evidence line rewritten.
+- tt0052187 | OS | mental_state | sound: "You're mad!" answered with a reasoned defence; the evidence already showed both.
+- tt0052187 | OS | organisation | independent: a private laboratory; his guards are staff, not an organisation.
+- tt4600952 | KU | organisation | independent: his clone army is what he makes, not an organisation he works for.
+- tt0374455 | MI | Michael's hybrids | organisation | independent: same reason; his hybrids do serve him, so heads is close.
+- tt11125620 | CY | organisation | independent: he has a Strange Foundation, but the work is done in his private lab for himself.
+- tt20565150 | JB | Triad Project | organisation | independent: she leads the project, with an assistant and guards, but it is a personal project.
+- tt20565150 | JB | clones | organisation | independent: no genetic work here; not_shown is close.
+- tt4303142 | MT | organisation | aligned: he is CEO, but answers to his father.
+- tt0067669 | RE | organisation | aligned: he runs the hospital, but for the Committee.
+- tt13316722 | IM | organisation | aligned: she directs the institute, under Seoin's Chairman.
+- tt14444722 | TO | organisation | aligned: the founder's daughter; no source says she heads the lab.
+- tt0517642 | LY | organisation | aligned: she negotiates for the rogue telepaths; the sources say "acting for", not leading.
+- tt0374455 | WE | organisation | aligned: expedition leader, under the IOA and the SGC (WO likewise).
+- tt0374455 | OT | organisation | against: he takes the throne only at the end.
+- tt14444722 | KME | capacity | clinician: he knowingly delivers the genome-edited baby (treating the beings of the intervention).
+- tt20565150 | BF | capacity | clinician: nurse to the triplets and their mother within the experiment.
+- tt20565150 | MY | capacity | scientist: his separated-twin studies are research on heredity.
+- tt0289658 | WA | capacity | clinician: Gordon's colleague, arrested with her for the cloning.
+- tt0067669 | JO | capacity | clinician: runs the soma hospital with Redding.
+- tt0056931 | TL | capacity | scientist: he tests the mutant children's minds; the blood and gene work is done by others on the team.
+- tt0052969 | AN | capacity | scientist: works on the shrews' diet within the project.
+- tt0770828 | JX | capacity | scientist: finds the Codex in Clark's cells.
+
+## Count
+81 items checked: 25 values changed directly (organisation 15, capacity 7, mental_state 3), 1 change of organisation added, and the scientist-only traits of the 7 capacity changes set to not_applicable (one of them a listed mental_state: JB, clones). 5 evidence lines of kept values rewritten (4 mental_state, 1 organisation).

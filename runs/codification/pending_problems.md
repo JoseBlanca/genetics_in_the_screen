@@ -18,5 +18,7 @@ The coder sheets are frozen (curator, 2026-12-18); changes are collected here an
 
 3. **People the judgements' list may lack or misplace** (data; from the practitioners trial,
    2026-12-20): *Mouse* (tt13634792), two mothers who had their fetuses tested; *Heroes* (tt0813715),
-   Angela Petrelli and Kaito Nakamura; *Guilty Crown* (tt2122656), Saeko is listed under Part 1 but
+   Angela Petrelli, Kaito Nakamura, Thompson and Linderman; *Riverdale*, Charles Smith; *Stargate
+   Atlantis* (tt0374455), the original Beckett is listed for "Michael's hybrids", where the Beckett on
+   screen is the clone; *Guilty Crown* (tt2122656), Saeko is listed under Part 1 but
    appears only in E20, in Part 2. To check when these works' judgements are next revised.

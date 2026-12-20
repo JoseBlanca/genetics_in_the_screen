@@ -48,7 +48,7 @@ TRAITS: dict[str, tuple[str, ...]] = {
     "life_outside_work": ("balanced", "sacrificed", "work_only"),
     "method": ("rigorous", "intuitive"),
     "works_with": ("alone", "team"),
-    "organisation": ("independent", "aligned", "against", "coerced"),
+    "organisation": ("independent", "heads", "aligned", "against", "coerced"),
     "fate": ("downfall", "success", "unchanged", "mixed"),
     "fate_as": ("punishment", "reward", "neither"),
     "remorse": ("shown", "none"),

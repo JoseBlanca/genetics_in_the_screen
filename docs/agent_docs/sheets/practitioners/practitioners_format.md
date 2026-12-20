@@ -1,4 +1,4 @@
-# Practitioners output format (draft 1, 2026-12-20)
+# Practitioners output format (draft 2, 2026-12-20)
 
 One file per work, `<imdb_id>.practitioners.json`, valid JSON, no `null`:
 
@@ -15,7 +15,7 @@ One file per work, `<imdb_id>.practitioners.json`, valid JSON, no `null`:
         "fixation": "not_shown",
         "overreach": "not_shown",
         "attitude_to_own_work": "not_shown",
-        "warmth": "cold",
+        "warmth": "not_shown",
         "mental_state": "not_shown",
         "manner": "not_shown",
         "practical_sense": "not_shown",
@@ -30,7 +30,6 @@ One file per work, `<imdb_id>.practitioners.json`, valid JSON, no `null`:
       },
       "evidence": {                            // one line for each trait not `not_shown` or `not_applicable`
         "capacity": "\"I was a very peculiar doctor in those days, trying to find treatments for diseases\" [dialogue]",
-        "warmth": "\"They're vermin\" (of the Family, when Richie asks him to cure them) [dialogue]",
         "works_with": "\"Now I'm the only game in town\" (the last doctor left, drawing Richie's blood) [dialogue]"
       },
       "changes": []                            // or [{"trait", "to", "when", "evidence"}]
