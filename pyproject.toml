@@ -19,6 +19,7 @@ package = false
 
 [dependency-groups]
 dev = [
+    "pandas-stubs==3.1.2.261202",
     "pytest==9.2.0",
     "ruff==0.17.8",
     "ty==1.5.0",
@@ -28,6 +29,8 @@ dev = [
 
 [tool.ruff]
 line-length = 110
+# First-party code, for the sorting of imports: scripts import their neighbours by name.
+src = ["code", "code/analysis", "code/codification"]
 # Only the project's code; the scripts agents write in runs/ are scratch.
 include = ["code/**/*.py"]
 # Code written before 2026-12-20, under none of these rules. A file leaves this list in a commit

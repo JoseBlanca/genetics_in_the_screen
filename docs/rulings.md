@@ -949,3 +949,15 @@ problem (show the case); otherwise work within them.
 9. A genetic test counts for or against genetics only by what the work does with it (whom it helps
    or harms, how it is used); settling a question or solving a mystery is no view of genetics by
    itself. Sheet B judgements §10 and the directions appendix.
+
+## Analysis of the pilot (curator, 2026-12-20; `code/analysis/pilot_pies.py`)
+
+1. A series coded in arcs takes its `what_makes_us` by pooling its units as the portrayal does
+   (judgements_format D20): each arc one vote, the stand-alone episodes together one vote (their
+   own pooled value). Read for a value with several categories: `none` and `open` are set aside, as
+   neutral and mixed are; among the rest the commonest value wins unless the others together hold
+   at least a third of the votes, then `open`; with nothing left, `open` if any vote was open, else
+   `none`.
+2. The nature-nurture-will chart shows each value inside and four broad groups in a ring around it:
+   Nature; Together; Not nature (nurture, will, heredity defeated with the force unstated, luck);
+   Open.
