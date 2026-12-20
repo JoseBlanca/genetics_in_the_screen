@@ -76,3 +76,13 @@ In `groups/members.csv` and `group_moves.csv` the groups are numbered from the l
 3. **Bad blood** (16): someone born different, or thought to carry bad heredity, is persecuted; the
    story asks whether character comes from the genes; they learn their origin.
 4. **The germ** (10): a germ is made and gets loose, a cure is sought, the maker falls.
+
+## Open
+
+- The rule script (`code/analysis/plot_moves.py`) finds 58% of the readers' "yes" marks. In a check of
+  87 misses (`runs/plots/coding_gaps/`), 18 were the script's fault (mostly not following
+  `caused_by` and products across storylines), 36 the sheet's (five changes now pending, items 5-9 of
+  `runs/codification/pending_problems.md`), 21 coders' slips and 12 doubtful reader marks. Fix and
+  test the script only once the pending changes are in the sheets and the trial codings are revised
+  to match: then it can be checked against the readers' marks of the same 120 stories, and could
+  replace the agent reading for new works.
