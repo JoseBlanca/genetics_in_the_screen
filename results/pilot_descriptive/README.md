@@ -14,7 +14,7 @@ Made by `uv run code/analysis/pilot_pies.py` on 2026-12-20, from `results/coding
   portrayal pie, since the values are the same.
 - `tension.svg`, `tension_counts.csv`: the 43 works whose story stages nature, nurture or will
   (an AC-H1 conflict), by `what_makes_us` (3_judgements.md §15.1). 48 coded works have no AC-H1 entry; the 7
-  tags-only works have no conflicts coded.
+  tags-only works have conflicts coded but no `what_makes_us`, and are left out.
   The chart has two rings (curator, 2026-12-20): inside, each value; outside, the broad groups
   Nature, Together, Not nature (nurture, will, heredity defeated with the force unstated, and luck)
   and Open. `tension_group_counts.csv` has the group counts.
