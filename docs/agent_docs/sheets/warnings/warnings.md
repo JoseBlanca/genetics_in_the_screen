@@ -1,4 +1,4 @@
-# Warnings sheet (draft 2, 2026-12-20; after the 12-work test; rules confirmed by the curator)
+# Warnings sheet (draft 3, 2026-12-21; draft 2 after the 12-work test, draft 3 after the 98-work trial; rules confirmed by the curator)
 
 You record **the dangers the work attaches to genetics**: the harms its story traces to what people
 do with genetics, learn from it or believe about heredity, and the harm people do to others because
@@ -9,13 +9,13 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 
 | # | Rule |
 |---|---|
-| W1 | **Any serious harm the story traces to genetics**, whether or not the work makes a point of it (`emphasis` says whether it does). A harm that would be there without the genetic element (a robbery, an unrelated murder) does not count. |
+| W1 | **Any serious harm the story traces to genetics**, whether or not the work makes a point of it. A harm that would be there without the genetic element (a robbery, an unrelated murder) does not count. |
 | W2 | **Genetics is wide:** making, changing, cloning, breeding or selecting living things; laboratory-made, altered or weaponised microbes; tests and other knowledge of genes; beliefs about what is inherited; laws and programmes built on them. Biotechnology the work never puts in genetic terms (a serum, a graft, a germ weapon whose making is not described) counts too: `framing` records that it is not named as genetics. |
 | W3 | **An inherited illness, condition or tendency is not in itself a harm done by genetics**, and is not entered; if anything it is something for geneticists to treat. What people do to others because of it, or because they believe in it, counts, and so does the fear a genetic label or test puts in people. A new kind of being that arises by mutation, or the fear of it, counts even if nobody made it. |
 | W4 | **Not when genetics is only a prize:** leave out harms where genetics is something valuable that people steal, sell or fight over, and any other trade secret or fortune would do as well, and disputes over the price of a drug or access to it. |
 | W5 | **Not fear of contagion:** people shunned or abandoned because they may carry an infection are not a reaction to genes (the germ's making and escape may still count). |
 | W6 | **A harmful plan counts** even when the character who proposes it calls it a benefit (`how: voiced` if it never happens). |
-| W7 | **One entry per warning of the list**, per unit in a series coded in units. Several chains in the same work that are cases of the same warning are one entry; give the main one in `sentence` and all their acts. Chains that are cases of different warnings are separate entries, even when one leads to the other. **One chain, one entry:** a single chain goes under the warning of its main harm, even if its means fit another (blood taken to make soldiers is B3, not also B6); it gives a second entry only when it does a second, distinct harm to other sufferers (boys altered in the womb who then sicken and die: B4 for the making, A6 for the dying). Most works give none to four entries. **None is a valid answer**: do not stretch a story to find one, or add an idea known from the genre that the files do not show. |
+| W7 | **One entry per warning of the list**, per unit in a series coded in units. Several chains in the same work that are cases of the same warning are one entry; give the main one in `sentence` and all their acts. Chains that are cases of different warnings are separate entries, even when one leads to the other. **Each different kind of harm is its own entry, even when the sufferers are the same:** a project that makes children into soldiers, leaves them flawed and treats them as property gives B3, A6 and B4. **One harm, one entry:** a single harm that fits two warnings only by its means goes under the warning of the harm (blood taken to make soldiers is B3, not also B6). Most works give none to four entries. **None is a valid answer**: do not stretch a story to find one, or add an idea known from the genre that the files do not show. |
 | W8 | **Evidence.** Each entry has one or two short facts or quotations from the files, with their source label; a fact found only in the fact coding is cited `[facts, action N]`. |
 | W9 | **Blind.** Read only the files your prompt names. |
 | W10 | **Doubts.** Where two warnings or two values are close, choose and write one line in `doubts`. |
@@ -27,11 +27,10 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 | `warning` | a code of §4, or `other` |
 | `other_warning` | for `other`: the general warning in one sentence that would fit many stories ("Genetics will..." or "People will..."); else `not_applicable` |
 | `sentence` | the story's chain in one plain sentence: what genetics does or finds -> what goes wrong -> who suffers, understandable to someone who has not seen the work |
-| `sufferers` | who suffers, the largest that fits: `humanity` (all or most people) · `population` (a city, a people, an ethnic or social group, the poor) · `made_beings` (the beings made or altered, clones included, and new kinds of being that arose by mutation) · `subjects` (people tested, treated or experimented on, women made to bear children) · `family` (parents, children, partners) · `individuals` (other particular people) |
-| `weight` | `central`: the main story, or a whole arc, depends on it. `passing`: a side story, a scene or a remark |
+| `sufferers` | who suffers, the largest that fits: `humanity` (all or most people) · `population` (a city, a people, an ethnic or social group, the poor) · `made_beings` (the beings made or altered, clones included, and new kinds of being that arose by mutation; a person whose genes or biology were changed is here even when the change was an experiment on them) · `subjects` (people tested, treated, experimented on or used without being changed; women made to bear children) · `family` (parents, children, partners) · `individuals` (other particular people) |
+| `weight` | `central`: the main story, or a whole arc, depends on it. `passing`: a side story, a scene or a remark. In a series coded in units, judge against the unit, not the whole series |
 | `how` | `shown`: the harm happens in the story. `voiced`: a character only says it, fears it or plans it, and it does not happen. `both` |
 | `stance` | does the work endorse the warning, as the general warning of §4 states it? `endorsed`: the work treats the danger as real (it happens and the work does not excuse it, or a warning is borne out); a real danger that is stopped in time, or hostility that ends in acceptance after doing harm, is still `endorsed`. `rejected`: only when the work shows the danger unfounded, mistaken or overstated (the feared children turn out harmless; the made being proves good). `open`: the work leaves it unsettled. Judge the warning, not a belief a character holds: when a false belief in a "killer gene" does harm, the warning "people will be labelled as born bad, to their harm" is `endorsed`, though the gene is not real |
-| `emphasis` | `yes`: the work makes a point of the danger (a speech, the ending, the outcome it dwells on). `no`: it only drives the plot |
 | `framing` | `genetic`: the work puts this danger in genetic terms (genes, DNA, heredity, mutation, cloning, breeding, engineered organisms or germs). `not_genetic`: it does not (a serum, graft, drug or germ weapon with no genetic words) |
 | `acts` | the `order` of the fact coding's actions that make the chain (the making, the release, the harm); `[]` if none fits |
 | `agents` | the participant ids who drive the danger (makers, sponsors, rulers, persecutors); `[]` for a danger only voiced about no one |
@@ -45,6 +44,8 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
   second entry only if it also kills others.
 - **A2, A3.** A germ that escapes by accident or carelessness is A2; one released on purpose, by an
   army or a lone person, is A3. A weapon that then gets out is both.
+- **A3 or A4.** A germ or weapon aimed at the carriers of a gene, or at people of a lineage, is A4
+  only, not also A3: the more specific warning.
 - **A8, B1, B2.** A8 when the warning is a new kind displacing ordinary people; B2 when it is
   getting rid of the unfit; B1 when the powerful breed or remake people to rule a society.
 - **B1, B9.** B9 is forced childbearing: a woman made to bear a child for someone else's plan,
@@ -58,6 +59,16 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
   feared children: D1). B is a plan that uses genetics: a law, test, breeding or programme.
 - **C1 or D2.** When a genetic label or test drives a family against a child, C1; when the child's
   made or different nature does, D2.
+- **D1 or D2: decide by who rejects.** D2 is rejection by the family or relatives only. Rejection by
+  neighbours, strangers, a crowd or a state, from shunning to killing, is D1.
+- **D2 or B10.** A relative who rejects the child for what it is: D2. One who loves the child and
+  wants it "fixed", its difference removed by genetics: B10.
+- **B10.** A "cure" pressed or forced on a difference that is not an illness (powers, a mutant or
+  made nature), to make people normal. A cure of a real illness is not B10.
+- **C4: a serious harm.** It counts when the genetic act or test leaves a family tie broken or
+  confused in a way the story follows: someone disowned or leaving home, kept from knowing their
+  kin, or not knowing what they are to each other. A quarrel that blows over in the scene does not.
+  This is your judgement in each case; when unsure, choose and write a doubt (W10).
 - **C2 or C5.** A copy made to replace a lost person is C2; C5 is for abolishing death, or bringing
   back the dead as such (a cloned tyrant).
 - **A8 also covers** the powerful remaking their own kind with human genes into a master species.
@@ -92,6 +103,7 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 | B7 | Genetic tests and data will be used to identify, sort, track or detain people |
 | B8 | Those responsible will hide what genetics did or its dangers, and silence those who know |
 | B9 | Women will be made to bear children for someone else's genetic plan |
+| B10 | Genetics will be used to make people normal by removing what makes them who they are |
 
 **C. Genetics will change how we see people**
 

@@ -34,3 +34,8 @@ the curator.
 (`runs/codification/batch2/works.md`, seed 20261221, from the entries committed at 901dcf78; the uncommitted new
 titles left out). No work before 1960 is left to draw, so their places went to 1960-1989. Step 5, the coding,
 waits for the curator's go.
+
+**2026-12-21, the curator:** the storyline becomes the unit of the analyses (analysis phase; each storyline takes its
+work's weight 1/p, the work-based figure beside it where they differ, uncertainty by resampling whole works). Every
+storyline of every drawn work is coded. The split of each series into storylines is agreed before the rest of the
+coding (`pending_problems.md`, "Storylines").

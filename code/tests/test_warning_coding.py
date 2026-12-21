@@ -32,7 +32,6 @@ def _entry(**changes: object) -> dict[str, object]:
         "weight": "central",
         "how": "shown",
         "stance": "endorsed",
-        "emphasis": "yes",
         "framing": "genetic",
         "acts": [1, 3],
         "agents": ["MI"],
@@ -72,6 +71,16 @@ def test_two_other_entries_are_allowed() -> None:
         warning="other", other_warning="People will trust a machine's reading of genes over a person."
     )
     assert warning_coding.check_coding(_coding(other, copy.deepcopy(other)), FACTS) == ()
+
+
+def test_the_removed_emphasis_field_is_reported_as_unknown() -> None:
+    # `emphasis` was dropped from the sheet (the curator, 2026-12-21).
+    errors = warning_coding.check_coding(_coding(_entry(emphasis="yes")), FACTS)
+    assert errors == ("tt1 entry 1: unknown field emphasis",)
+
+
+def test_b10_a_forced_cure_of_a_difference_is_a_code() -> None:
+    assert warning_coding.check_coding(_coding(_entry(warning="B10")), FACTS) == ()
 
 
 def test_a_work_in_units_needs_its_unit_labels() -> None:
@@ -173,7 +182,7 @@ def test_a_work_in_units_rejects_not_applicable_and_unknown_units() -> None:
 def test_the_codes_are_those_of_the_sheet() -> None:
     text = SHEET.read_text(encoding="utf-8")
     sheet_codes = set(re.findall(r"^\| ([ABCD]\d+) \|", text, re.MULTILINE))
-    assert len(sheet_codes) == 27  # the sheet's §4: 10 + 9 + 5 + 3
+    assert len(sheet_codes) == 28  # the sheet's §4: 10 + 10 + 5 + 3 (B10 added by the curator, 2026-12-21)
     assert {str(code) for code in warning_coding.Code} == sheet_codes | {"other"}
 
 
@@ -303,7 +312,6 @@ def test_write_agreement_writes_fixed_columns_and_sentinels(tmp_path: Path) -> N
         "weight",
         "how",
         "stance",
-        "emphasis",
         "framing",
     ]
 

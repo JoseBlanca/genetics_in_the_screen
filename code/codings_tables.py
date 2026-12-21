@@ -123,7 +123,7 @@ def build(codings: Path) -> dict[str, list[dict]]:
                     "participant", "central", "role", "research_purpose", "purpose_valence", "framing", "affiliation")}})
         for w in warn.get("entries", []):
             T["warnings"].append({"imdb_id": i, **{k: w[k] for k in (
-                "unit", "warning", "other_warning", "sufferers", "weight", "how", "stance", "emphasis", "framing",
+                "unit", "warning", "other_warning", "sufferers", "weight", "how", "stance", "framing",
                 "acts", "agents", "sentence")}})
         if (d / "tags.json").exists():
             for t, v in load(d / "tags.json")["tags"].items():

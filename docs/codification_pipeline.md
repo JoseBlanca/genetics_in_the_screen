@@ -87,7 +87,7 @@ As in the trial, with the frozen sheet B:
   the adjudicator.
 - **Warnings** (added 2026-12-20; sheet `sheets/warnings/`, prompts `warnings.md` and
   `warnings_adjudicate.md`): the dangers the work attaches to genetics, as warnings of a closed list
-  of 27 or `other`. `code/warning_coding.py` has the same three commands.
+  of 28 or `other`. `code/warning_coding.py` has the same three commands.
 - **Tags**: a tagger decides each tag; the tag rules only flag cases for a second look, and an
   adjudicator settles the cases where tagger and rule differ (decision 30). Rule-made tags were
   unreliable (α 0.18–0.45).

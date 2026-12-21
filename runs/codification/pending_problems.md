@@ -116,14 +116,52 @@ A being changed back to normal stays `altered` (curator, 2026-12-20; the store a
 
 ## The warnings sheet, for the next batch (from step 2, 2026-12-20; 314 of 380 entries found by both coders)
 
-Not applied; for the curator with the next change of the sheets. What coders and adjudicators found unclear, most often first:
+**Applied 2026-12-21** (sheet and format draft 3, the coder prompt, `code/warning_coding.py` with tests, `code/codings_tables.py`,
+the pipeline's count of 28): every decision below. The trial's stored `works/codings/*/warnings.json` were corrected to
+match: `emphasis` dropped from all 356 entries, D2 to D1 in tt1216520 and tt0289658, `other` to B10 in tt6045840
+"Inheritance"; all 98 pass `warning_coding.py check`. Re-run: D1 13 to 15 works, D2 5 to 3, other 6 to 5, B10 1; no
+family share moved. Not done: the B10 search of the other trial works (one agent, or B10 left out of the comparison),
+and moving `warnings_trial/adjudicate.py` into `code/` (for the CLI session).
+
+What coders and adjudicators found unclear, most often first:
 - `emphasis`: no threshold between "makes a point of" and a danger that fills the plot (alpha 0.67, the lowest field).
+  **Decided by the curator (2026-12-21): remove the field**, to apply before batch 2: W1's mention and the row of
+  §2 in `warnings.md`, `warnings_format.md`, the prompts, `code/warning_coding.py` (field list), `code/codings_tables.py`
+  (column) and their tests. No analysis uses it. Dropped from the trial's stored `warnings.json` too (the values stay in
+  `runs/codification/warnings_trial/`); no reviser pass needed.
 - W7, one chain, one entry: when the same beings suffer several harms (B3, B4, B5 and A6 in one project; A5 or A7 beside A1).
+  **Decided by the curator (2026-12-21): write W7 as coders already apply it**, to apply before batch 2: each different
+  kind of harm gives its own entry, even when the sufferers are the same (Manticore's children: soldiers B3, flawed A6,
+  property B4); one entry only when a single harm fits two warnings by its means (blood taken to make soldiers is B3,
+  not also B6). Matches the trial's coding: no reviser pass.
 - `sufferers`: "the largest that fits" against the specific values (made beings who are also test subjects; women made to bear children).
+  **Decided by the curator (2026-12-21): altered people are `made_beings`**, to apply before batch 2: anyone made or
+  genetically altered by people is `made_beings`, even when experimented on; `subjects` is for people tested, treated
+  or used without being changed, and for women made to bear children. To compare the batches, `made_beings` and
+  `subjects` are merged in both (the trial settled them both ways: Vonotek in *Painkiller Jane* `subjects`, the uncle
+  in *The Addams Family 2* `made_beings`); no reviser pass.
 - `weight`: against the unit or against the whole series (the adjudicators used the unit).
+  **Decided by the curator (2026-12-21): judge against the storyline** (the unit) in a series coded in units; a film or
+  a series without units as a whole. Matches the trial's settled warnings: no reviser pass.
 - A3 or A4 for a released germ that strikes only carriers of a gene (settled as A4).
+  **Decided by the curator (2026-12-21): A4 only, the more specific warning**, to apply before batch 2 (§3 of
+  `warnings.md`): a germ or weapon aimed at the carriers of a gene is A4, not also A3. Matches the trial: no reviser pass.
 - D2 for neighbours who shun a child, or a parent who wants a child's gene removed without rejecting the child.
+  **Decided by the curator (2026-12-21): D2 is rejection by the family or relatives only**, to apply before batch 2
+  (§3 of `warnings.md`); rejection by neighbours, strangers or society, from shunning to violence, is D1. Two trial
+  entries move from D2 to D1, corrected directly: the neighbours in *Womb* (tt1216520) and the protesters at the
+  couple's home (tt0289658).
+  **Decided by the curator (2026-12-21): a new warning, B10, "Genetics will be used to make people normal by removing
+  what makes them who they are"** (a "cure" pressed or forced on a natural or made difference that is not an illness:
+  *Black Lightning*, "Inheritance"; the mutant cure of the *X-Men* films), to apply before batch 2 (§4 list and §3,
+  against D2: a relative who rejects the child is D2, one who wants the child "fixed" is B10). The curator prefers a
+  better coding to an exact comparison: the trial's warnings need a targeted reviser pass for B10 only (works with
+  such a cure; the one trial "other" entry of this kind becomes B10), or the comparison leaves B10 out.
 - C4: how serious a family quarrel over a test or a donor must be.
+  **Decided by the curator (2026-12-21):** C4 counts when the genetic act or test leaves a family tie broken or confused
+  in a way the story follows (someone disowned or leaving home, kept from knowing their kin, or not knowing what they
+  are to each other); a quarrel that blows over in the scene does not. A guide for the coder's judgement in each case,
+  not a mechanical test (W10: a doubt when unsure). To apply before batch 2 (§3 of `warnings.md`); no reviser pass.
 - The prompt: say what to read of a long series' episode dossiers, and that a series without units needs none.
 - The adjudication now works on a file of cases and a merge script (`warnings_trial/adjudicate.py`, about 60,000 tokens an
   adjudicator): move it into `code/` with tests before batch 2.
@@ -138,4 +176,33 @@ Not applied; for the curator with the next change of the sheets. What coders and
 - Origins to check in the codings: *Godzilla vs. King Ghidorah* (Godzilla is `altered` from the start, though
   radiation changes him in action 5) and *Heroes* (Sylar is altered in action 36 with no `changes` record).
 - Coders often leave out the destruction of the laboratory or the project (about half of the stories that have
-  it), though the sheet asks for it as its own `halt`: say it in the prompt.
+  it), though the sheet asks for it as its own `halt`: say it in the prompt. **Applied 2026-12-21** (facts prompt, step 2).
+
+## Storylines (curator, 2026-12-21)
+
+**Applied 2026-12-21** to the wording: `facts.md` §2 (rows "storylines" and "settled split") and the facts prompt (the
+settled storylines are the units; the `halt` line of "Code and checks"). Not done, for the CLI session: the split step
+itself (prompts for the two splitters and the adjudicator, a stage in `code/codify.py`, the settled list in the facts,
+conflicts, judgements, practitioners and warnings prompts, and its place in `docs/codification_pipeline.md`).
+
+- **The storyline is the unit of the analyses** (a film, an episode or an unsplit series is one storyline; a
+  series coded in units has one per unit). Decided for the analysis phase only; the coding already works per
+  storyline. Every storyline of every drawn work is coded, as now.
+- **The split of a series into storylines is agreed before the rest of the coding** (decided; how is still open).
+  Trial evidence, three series whose facts were coded twice: *Stargate Atlantis* 8 and 8 units, identical;
+  *Clone High* the same two arcs, but a different stand-alone episode (GESH against Homecoming); *Painkiller Jane*
+  the same four units, one coder adding a fifth that groups the "Neuro-of-the-week" episodes (against the rule:
+  each stand-alone genetic episode is a unit). The rule (`facts.md` §2) has no threshold for a stand-alone
+  episode and does not say when a long arc is split or two arcs merged. To settle with the curator, one at a time.
+- **Decided by the curator (2026-12-21), the split step:** after enrichment, two agents split each series into
+  storylines blind, from the enrichment's table of genetic stories; a script compares; an independent agent (not the
+  curator) settles the differences. Every later coder gets the settled list. Films and episodes are one storyline.
+- **Decided by the curator (2026-12-21), stand-alone episodes:** an episode is a storyline of its own when a genetic
+  act or claim drives its plot (without it the episode tells another story); a scene or a line is not enough. Similar
+  stand-alone episodes are never grouped. But a story that continues across several episodes is one storyline, all
+  its episodes in it: the canonical case is *The X-Files*, whose mythology episodes are one storyline and each
+  stand-alone monster episode with a genetic plot its own.
+- **Decided by the curator (2026-12-21), where a storyline ends:** a storyline continues while its central conflict
+  does (the same beings, project or threat, the same struggle unsettled); when that conflict ends and a new one starts,
+  it is a new storyline, even with the same characters. *The X-Files* mythology is one storyline; *Heroes* keeps its
+  six (one threat per season); in *Dark Angel* the project hunting its escapees and the breeding cult are two.

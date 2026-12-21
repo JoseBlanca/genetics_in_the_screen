@@ -67,6 +67,7 @@ class Code(enum.StrEnum):
     B7 = "B7"
     B8 = "B8"
     B9 = "B9"
+    B10 = "B10"
     C1 = "C1"
     C2 = "C2"
     C3 = "C3"
@@ -87,7 +88,6 @@ CLOSED_FIELDS = frozendict(
         "weight": frozenset({"central", "passing"}),
         "how": frozenset({"shown", "voiced", "both"}),
         "stance": frozenset({"endorsed", "rejected", "open"}),
-        "emphasis": frozenset({"yes", "no"}),
         "framing": frozenset({"genetic", "not_genetic"}),
     }
 )

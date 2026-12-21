@@ -1,4 +1,4 @@
-# Warnings format (draft 2, 2026-12-20)
+# Warnings format (draft 3, 2026-12-21)
 
 One file per work, `<imdb_id>.warnings.json`, valid JSON, no `null`:
 
@@ -16,7 +16,6 @@ One file per work, `<imdb_id>.warnings.json`, valid JSON, no `null`:
       "weight": "central",
       "how": "shown",
       "stance": "endorsed",
-      "emphasis": "yes",
       "framing": "genetic",
       "acts": [3, 5],
       "agents": ["MI"],
