@@ -24,8 +24,9 @@ is coded blind to them. Coders must not read this file.
   trial: eugenics and nature-nurture works drawn 3 times as often, early decades over-sampled, one work
   per series. No work before 1960 was left, so those places went to 1960-1989.
 - Mix: 63 films, 24 episodes, 13 series; 29 with eugenics or nature-nurture; 5 thin dossiers.
-- **20 works are double-coded** (`double_coded`): code them twice in every pass, to measure agreement
-  against the trial. There are no held-out works this time.
+- **20 works are double-coded** (`double_coded`): a second, independent facts coder and a second tagger
+  (the curator, 2026-12-21); only the first coder's facts feed the later passes. Conflicts, judgements,
+  practitioners and warnings already have two coders on every work. There are no held-out works this time.
 - `inclusion_probability` is for weighting the later analyses (1/p); the coding does not use it.
 - Only committed entries were used. Another session has added about 237 uncommitted entries and
   dossiers: leave them alone, and do not code them.
