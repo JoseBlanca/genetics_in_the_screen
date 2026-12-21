@@ -146,6 +146,20 @@ class Facts:
     def origin(self, pid):
         return self.parts.get(pid, {}).get("origin", "not_stated")
 
+    def story_place(self, order):
+        """An action added in a revision keeps a high number; `placed_after` says where it belongs."""
+        after = self.actions.get(order, {}).get("placed_after")
+        return (order,) if after is None else (*self.story_place(after), order)
+
+    def origin_at(self, pid, order):
+        """The origin when the action happens: a being altered in the story counts as altered
+        from then on (facts.md §4.1)."""
+        value = self.origin(pid)
+        for c in as_list(self.parts.get(pid, {}).get("changes")):
+            if c.get("trait") == "origin" and self.story_place(c["after"]) < self.story_place(order):
+                value = c["value"]
+        return value
+
     def unit_of(self, a):
         return a.get("unit", NA)
 

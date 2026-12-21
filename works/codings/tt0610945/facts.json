@@ -31,17 +31,6 @@
    ],
    "affiliation": "independent",
    "narrative_role": "antagonist",
-   "attitude_to_own_work": "committed",
-   "life_outside_work": "work_only",
-   "method": "not_stated",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "obsessive",
-   "mental_state": "not_stated",
-   "trait_basis": {
-    "fixation": "plot"
-   },
    "changes": [
     {
      "trait": "kind",
@@ -73,12 +62,11 @@
      ]
     },
     {
-     "trait": "attitude_to_own_work",
-     "value": "regretful",
-     "after": 8,
+     "trait": "origin",
+     "value": "altered",
+     "after": 1,
      "because_of": [
-      7,
-      8
+      1
      ]
     }
    ],
@@ -105,7 +93,7 @@
    ],
    "hybrid": "no",
    "collectivity": "single",
-   "origin": "natural",
+   "origin": "altered",
    "genetic_status": [
     "trait_variant"
    ],
@@ -120,15 +108,6 @@
    ],
    "affiliation": "not_applicable",
    "narrative_role": "protagonist",
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated",
-   "trait_basis": {},
    "changes": [],
    "story_end": [],
    "evidence": [
@@ -161,15 +140,6 @@
    ],
    "affiliation": "not_applicable",
    "narrative_role": "supporting",
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated",
-   "trait_basis": {},
    "changes": [],
    "story_end": [],
    "evidence": []
@@ -200,15 +170,6 @@
    ],
    "affiliation": "community",
    "narrative_role": "minor",
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable",
-   "trait_basis": {},
    "changes": [],
    "story_end": [],
    "evidence": []
@@ -939,6 +900,24 @@
    "chosen": "loss (exile)",
    "alternative": "transformation (beast forever)",
    "why": "the appendix: the later ending is the story_end; the irreversible change is an outcome of action 7"
+  }
+ ],
+ "revision": [
+  {
+   "rule": 5,
+   "where": "participant WL",
+   "field": "changes",
+   "before": "[{\"trait\": \"kind\", \"value\": [\"human\", \"animal\"], \"after\": 1, \"because_of\": [1]}, {\"trait\": \"genetic_status\", \"value\": [\"trait_variant\"], \"after\": 1, \"because_of\": [1]}, {\"trait\": \"variant_origin\", \"value\": \"induced\", \"after\": 1, \"because_of\": [1]}]",
+   "after": "[{\"trait\": \"kind\", \"value\": [\"human\", \"animal\"], \"after\": 1, \"because_of\": [1]}, {\"trait\": \"genetic_status\", \"value\": [\"trait_variant\"], \"after\": 1, \"because_of\": [1]}, {\"trait\": \"variant_origin\", \"value\": \"induced\", \"after\": 1, \"because_of\": [1]}, {\"trait\": \"origin\", \"value\": \"altered\", \"after\": 1, \"because_of\": [1]}]",
+   "reason": "He altered himself: he \"has developed a bestial alter ego while using himself as a test subject\"; his other traits already change after action 1."
+  },
+  {
+   "rule": 5,
+   "where": "participant BB",
+   "field": "origin",
+   "before": "natural",
+   "after": "altered",
+   "reason": "Already the Hulk when the story opens, by gamma radiation: Walter has solved \"gamma mutation on humans\" and says \"I know how to cure you\"."
   }
  ]
 }

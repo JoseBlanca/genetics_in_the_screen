@@ -28,9 +28,6 @@
    ],
    "affiliation": "medical_institution",
    "narrative_role": "protagonist",
-   "attitude_to_own_work": "committed",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
    "story_end": [
     {
      "action": 12,
@@ -45,13 +42,16 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": [
+    {
+     "trait": "origin",
+     "value": "altered",
+     "after": 8,
+     "because_of": [
+      8
+     ]
+    }
+   ]
   },
   {
    "id": "DI",
@@ -78,9 +78,6 @@
    ],
    "affiliation": "medical_institution",
    "narrative_role": "supporting",
-   "attitude_to_own_work": "committed",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
    "story_end": [],
    "evidence": [
     "Dr. Dietrich (Bruce Boxleitner; neurosurgeon, head of the lab) [wikipedia_en].",
@@ -89,13 +86,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "LA",
@@ -126,16 +117,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "JO",
@@ -160,9 +142,6 @@
    ],
    "affiliation": "not_stated",
    "narrative_role": "supporting",
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_applicable",
    "changes": [
     {
      "trait": "narrative_role",
@@ -185,13 +164,7 @@
    ],
    "units": [
     "not_applicable"
-   ],
-   "trait_basis": {},
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   ]
   },
   {
    "id": "SO",
@@ -222,16 +195,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "AN",
@@ -261,16 +225,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "SQ",
@@ -300,16 +255,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "KV",
@@ -1189,5 +1135,15 @@
    "why": "the final twist leaves her with the thief still close; the residency is her stated outcome"
   }
  ],
- "units": []
+ "units": [],
+ "revision": [
+  {
+   "rule": 5,
+   "where": "participant EB",
+   "field": "changes",
+   "before": "[]",
+   "after": "[{\"trait\": \"origin\", \"value\": \"altered\", \"after\": 8, \"because_of\": [8]}]",
+   "reason": "She has the experimental gene therapy injected into her own brain (\"this treatment would be through gene therapy?\" / \"Direct injection into the ventricles\"), and it \"restores her memory\"."
+  }
+ ]
 }

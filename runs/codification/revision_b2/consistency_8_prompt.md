@@ -1,0 +1,20 @@
+You are the consistency reviser E8 in the codification of fiction films and TV about genetics (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Twenty-two revisers brought the fact codings of 98 works into line with new rules, each on their own works. They did not draw the line at the same place. You read all their decisions on **rule 8** and apply one standard to all of them.
+
+**Read, and read only:** `docs/agent_docs/sheets/facts.md` and `facts_format.md`; `runs/codification/revision_b2/list_rule8.md` and `runs/codification/revision_b2/feedback_all.md` (every decision on this rule, with its action or participant and the reason given) ; for a case you doubt, that work's revised coding (path in the list), dossier and enrichment (`works/dossiers/<id>.md`, `<id>.enrichment.md`) and the episode dossiers in `works/dossiers/episodes/` it names. Nothing else: no `works/entries/`, `works/codings/`, `docs/rulings.md`, `results/`, nothing in `runs/` but the files named and your own folder `runs/codification/revision_b2/consistency_8/`. No web, no other agents. `docs/HANDOFF.md` does not apply to you.
+
+**The standard for rule 8** (`defies: warning`; facts.md §5.5 is the rule). Mark an act only when all four hold:
+1. Someone objects to or warns against **that act or the genetic work it belongs to**: its danger, its wrongness, its consequences. Not enough: advice to others to stay away, a threat, a plea for oneself, a victim's resistance or cry (that is `refusal`), a practical or technical remark, a quarrel over something else (revenge, a killing that is no part of the work, secrecy, money), a moral comment after it is all over.
+2. It reaches the agent of the act, or those who ordered it: said to them, or the sources make plain that they know of it.
+3. It comes before the act, or during the work, and the agent goes on **after** it. Beforehand: the warned act itself is marked. Later: the act that continues the work is marked, not the earlier one and not the objection itself (never an `argue` by the objector).
+4. The sources state the act that goes on. "The work must have gone on" is not enough.
+One warning marks the act it is about and the next act that plainly carries the same work on; it does not spread to every later act of the same agent in the story (a new warning does). Long series are where the revisers differed most: some marked every later act.
+
+Two cases the curator had in mind when he made the rule: *Street Fighter: The Legend of Chun-Li* (objection after the work began, work goes on) and, in *Nemesis* (tt14444722), the salmon work that goes on in secret after the father's objection. Check that each is marked on the act that goes on.
+
+Verdicts: for a marked act, `keep` or `undo`; for an act that should be marked and is not, `add` with `to`: `warning`; when the mark sits on the wrong act, `undo` there and `add` on the right one. For an action the revisers **added** (NEW, field `added`): `keep`, or `undo` if the sources do not state it, or it only repeats an act already coded; a doubling that makes the same being be created twice is an `undo`, with `add` on the act that goes on if there is one (a `care`, a `raise`). Also read the feedback file for cases the revisers left unmarked, and decide them.
+
+Judge every decision in the list, and for each candidate marked "not changed" decide too. Check the source whenever the quoted reason does not by itself settle it.
+
+**Write** in `runs/codification/revision_b2/consistency_8/` only: `verdicts.json`, a list with one item per decision and per candidate: `{"imdb_id", "where": "action N" | "participant XX", "verdict": "keep" | "undo" | "add" | "change", "to": "<the new value for add and change, else \"\">", "reason": "<one sentence with the source's words>"}`; and `notes.md`: the borderline types (under 300 words). Do not edit the codings: the session applies your verdicts. Never commit.
+
+**Final message,** under 150 words: the counts by verdict, and the types of case you found hardest.

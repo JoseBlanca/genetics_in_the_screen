@@ -1181,6 +1181,31 @@
      "OZ files in a \"Predator Gene Investigation\" say Yo-han was \"determined not to be a psychopath\" [dialogue: tt13938520]"
     ]
    }
+  },
+  {
+   "element": "action",
+   "ref": 47,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "Choi and OZ let the gene carrier go on killing, against Lee's plea to stop, so that the deaths would prove the abortion bill (47); the story exposes it and has her arrested (42, 43)",
+   "evidence": {
+    "actions": [
+     13,
+     24,
+     42,
+     43,
+     47
+    ],
+    "relations": [],
+    "dossier": [
+     "Lee to his superior: \"So many people have died already! How could you just watch them die?\" [tt13938514 episode dossier]"
+    ]
+   }
   }
  ],
  "directions": [
@@ -1484,6 +1509,13 @@
    "unit": "not_applicable",
    "direction": 1,
    "reason": "D7: a practice that uses a gene test to choose whom to kill"
+  },
+  {
+   "element": "action",
+   "ref": 47,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "D5: letting the gene carrier's killings continue keeps the experiment going and completes its proof for the eugenic bill"
   }
  ],
  "fates": [
@@ -2257,6 +2289,28 @@
    "before": "{\"actions\": [], \"relations\": [], \"dossier\": []}",
    "after": "{\"actions\": [16, 18, 19], \"relations\": [\"KH rearing_parent_of BR\"], \"dossier\": [\"Ba-reum's mother, in his memory, episode 17: \\\"You were born with a special DNA.\\\" [dialogue: tt13938512]\"]}",
    "reason": "the carry-over table gives no value to an item cited on both poles of one entry, so the value is the analyst's own judgement from the facts"
+  },
+  {
+   "rule": "step2",
+   "item": "judgement",
+   "ref": "47",
+   "unit": "not_applicable",
+   "change": "added",
+   "field": "",
+   "before": "not_judged",
+   "after": "condemned (judged, minimum_set yes)",
+   "reason": "a harming act of two antagonists that the revised facts added; the minimum set requires it and no conflict entry cites it, so it is judged from the facts"
+  },
+  {
+   "rule": "step2",
+   "item": "direction",
+   "ref": "47",
+   "unit": "not_applicable",
+   "change": "added",
+   "field": "",
+   "before": "none",
+   "after": "1 (D5: letting the gene carrier's killings continue keeps the experiment going and completes its proof for the eugenic bill)",
+   "reason": "follows from judging action 47"
   }
  ]
 }

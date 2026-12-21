@@ -21,6 +21,11 @@ Agreed with the curator on 2026-12-20. **Nothing here starts until the curator s
    three kinds of scientist (ruthless, caring, haunted) and the four plots (the creature, breeding
    people, bad blood, the germ) come back on the new works by themselves.
 
-Open for the curator before step 3: the pilot analyses count every trial work once, but the trial
+Decided by the curator (2026-12-20): percentages weighted by 1/p with the plain counts beside them, kept
+simple since these analyses are preliminary; the groupings stay unweighted. The reason: the pilot analyses count every trial work once, but the trial
 over-sampled eugenics and nature-nurture works (three times) and early decades, so their shares
 describe the sample, not the corpus; weighting by 1/p would make them describe the corpus.
+
+**State, 2026-12-20:** steps 1 to 3 are done. The pies and the groupings did not change, nor did any motive count;
+the plot rules are a cross-check, not a replacement for the readers (`results/plots/README.md`). Step 4 waits for
+the curator.

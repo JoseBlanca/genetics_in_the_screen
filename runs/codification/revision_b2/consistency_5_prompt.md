@@ -1,0 +1,21 @@
+You are the consistency reviser E5 in the codification of fiction films and TV about genetics (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Twenty-two revisers brought the fact codings of 98 works into line with new rules, each on their own works. They did not draw the line at the same place. You read all their decisions on **rule 5** and apply one standard to all of them.
+
+**Read, and read only:** `docs/agent_docs/sheets/facts.md` and `facts_format.md`; `runs/codification/revision_b2/list_rule5.md` and `runs/codification/revision_b2/feedback_all.md` (every decision on this rule, with its action or participant and the reason given) ; for a case you doubt, that work's revised coding (path in the list), dossier and enrichment (`works/dossiers/<id>.md`, `<id>.enrichment.md`) and the episode dossiers in `works/dossiers/episodes/` it names. Nothing else: no `works/entries/`, `works/codings/`, `docs/rulings.md`, `results/`, nothing in `runs/` but the files named and your own folder `runs/codification/revision_b2/consistency_5/`. No web, no other agents. `docs/HANDOFF.md` does not apply to you.
+
+**The standard for rule 5** (`origin: altered`; facts.md §4.1 is the rule, this settles what it leaves open):
+1. `altered`: a person's act, on purpose or by accident, changed what the being's body or genome **is**: mutation, transformation, powers given, shrinking, accelerated growth, hybridising an existing being, a plague people made that turns its victims into something else (zombies, mutants).
+2. Not altered: only sickened, wounded, killed, drugged, cured or sampled; examined or tested; a transplant or an operation that changes no part of what the being is; a disease that stays a disease. A plague of natural or unstated cause alters nobody in this sense, and neither does a change done by nature or by the being's own natural power.
+3. A change later undone stays: the origin is history. No second record back to `natural`.
+4. Offspring that inherit a change people made in their parents, and show it, are `altered` (curator: an inherited change counts as made by people). Offspring of beings designed from the start keep what they have.
+5. Altered at or before its first appearance in the story world → `origin: altered`. First seen unaltered (it acts or is acted on before the altering act) → `origin: natural` with a `changes` record to `altered` after the altering act. A backstory act counts as before the story, unless the being already does something in the coding before it is altered.
+6. `engineered` is for beings designed from the start, also when they are modified again later. An existing being that was turned into something is `altered`, whatever word the coding used. A new being made by fusing or copying others is not an altered one: leave its origin.
+7. An attempt that fails, or is only threatened or planned, alters nobody.
+8. Devices implanted in a living body, and a forced sex-change operation: leave them as they are now and list them in `notes.md`: the curator is asked. 
+
+Candidates in the list were found by a script (engineered beings no `create` makes, natural beings a `modify` affects, beings a `create` makes after they have already acted). For a candidate, `keep` means the coding is right as it is. `add` or `change`: in `to`, write either `origin: altered` or `changes: altered after N`. When a `create` really changes an existing being, say so with `"where": "action N"`, verdict `change`, `to`: `modify`.
+
+Judge every decision in the list, and for each candidate marked "not changed" decide too. Check the source whenever the quoted reason does not by itself settle it.
+
+**Write** in `runs/codification/revision_b2/consistency_5/` only: `verdicts.json`, a list with one item per decision and per candidate: `{"imdb_id", "where": "action N" | "participant XX", "verdict": "keep" | "undo" | "add" | "change", "to": "<the new value for add and change, else \"\">", "reason": "<one sentence with the source's words>"}`; and `notes.md`: the borderline types (under 300 words). Do not edit the codings: the session applies your verdicts. Never commit.
+
+**Final message,** under 150 words: the counts by verdict, and the types of case you found hardest.

@@ -40,16 +40,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "SE",
@@ -84,16 +75,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "ET",
@@ -128,16 +110,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "NA",
@@ -167,16 +140,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "DE",
@@ -208,16 +172,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "GE",
@@ -247,19 +202,10 @@
    ],
    "affiliation": "independent",
    "narrative_role": "supporting",
-   "attitude_to_own_work": "committed",
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "NI",
@@ -308,16 +254,7 @@
    ],
    "units": [
     "not_applicable"
-   ],
-   "trait_basis": {},
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   ]
   },
   {
    "id": "VS",
@@ -347,16 +284,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "PR",
@@ -807,6 +735,10 @@
     {
      "slot": "expression",
      "quote": "Selene: \"The face of my baby is the face of the man who killed Ethan.\""
+    },
+    {
+     "slot": "defies",
+     "quote": "At first he refuses: \"You're talking about a human being.\" [dialogue]"
     }
    ],
    "unit": "not_applicable",
@@ -815,7 +747,7 @@
    "revealed_late": "no",
    "stance": "not_applicable",
    "defies": [
-    "none"
+    "warning"
    ]
   },
   {
@@ -963,6 +895,7 @@
    ],
    "trait": [
     "identity",
+    "kinship",
     "behaviour"
    ],
    "purpose": [
@@ -982,6 +915,10 @@
     {
      "slot": "technique",
      "quote": "\"Nick uses his right hand.\" ... \"Ethan used his left.\""
+    },
+    {
+     "slot": "trait",
+     "quote": "\"Nick is not our son\" [dialogue]"
     }
    ],
    "unit": "not_applicable",
@@ -1612,6 +1549,87 @@
    "chosen": "not_stated",
    "alternative": "Dean",
    "why": "the enrichment corrects the dossier: the speaker is unlabelled"
+  }
+ ],
+ "revision": [
+  {
+   "rule": 8,
+   "where": "action 6",
+   "field": "defies",
+   "before": [
+    "none"
+   ],
+   "after": [
+    "warning"
+   ],
+   "reason": "John objected to the cloning beforehand (\"At first he refuses: 'You're talking about a human being.'\") and it went ahead."
+  },
+  {
+   "rule": 8,
+   "where": "action 6",
+   "field": "evidence_extra",
+   "before": [
+    {
+     "slot": "motive",
+     "quote": "\"This work... I felt it had to be done. We were never gonna get Ethan. At the very least, we could get the killer\""
+    },
+    {
+     "slot": "expression",
+     "quote": "Selene: \"The face of my baby is the face of the man who killed Ethan.\""
+    }
+   ],
+   "after": [
+    {
+     "slot": "motive",
+     "quote": "\"This work... I felt it had to be done. We were never gonna get Ethan. At the very least, we could get the killer\""
+    },
+    {
+     "slot": "expression",
+     "quote": "Selene: \"The face of my baby is the face of the man who killed Ethan.\""
+    },
+    {
+     "slot": "defies",
+     "quote": "At first he refuses: \"You're talking about a human being.\" [dialogue]"
+    }
+   ],
+   "reason": "Quote for the new value of defies: \"You're talking about a human being.\""
+  },
+  {
+   "rule": 9,
+   "where": "action 9",
+   "field": "trait",
+   "before": [
+    "identity",
+    "behaviour"
+   ],
+   "after": [
+    "identity",
+    "kinship",
+    "behaviour"
+   ],
+   "reason": "Selene deduces both that Nick is not Ethan and that he is not her child: \"Nick is not our son\"."
+  },
+  {
+   "rule": 9,
+   "where": "action 9",
+   "field": "evidence_extra",
+   "before": [
+    {
+     "slot": "technique",
+     "quote": "\"Nick uses his right hand.\" ... \"Ethan used his left.\""
+    }
+   ],
+   "after": [
+    {
+     "slot": "technique",
+     "quote": "\"Nick uses his right hand.\" ... \"Ethan used his left.\""
+    },
+    {
+     "slot": "trait",
+     "quote": "\"Nick is not our son\" [dialogue]"
+    }
+   ],
+   "reason": "Quote for the added value kinship: \"Nick is not our son\"."
   }
  ]
 }

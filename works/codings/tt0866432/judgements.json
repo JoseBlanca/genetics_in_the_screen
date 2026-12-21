@@ -1768,6 +1768,29 @@
      "\"I've confirmed that with dna. I've also confirmed that the boy is a neuro.\""
     ]
    }
+  },
+  {
+   "element": "action",
+   "ref": 43,
+   "unit": "Neuros",
+   "value": "contested",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "Jane chips harmless Neuros against their will (43), after arguing that Ethan has committed no crime (17); the work shows both her reasons (his visions can be changed, the gift may not be meant to be used) and the wrong to them, and does not settle it, as with the hunt as a whole",
+   "evidence": {
+    "actions": [
+     8,
+     17,
+     43
+    ],
+    "relations": [],
+    "dossier": [
+     "he refuses to be chipped, calling his gift \"a torture I couldn't live without\" [tt0959174 episode dossier]"
+    ]
+   }
   }
  ],
  "directions": [
@@ -2197,6 +2220,13 @@
    "unit": "The Beast of Bolnar",
    "direction": 1,
    "reason": "a DNA test that classifies the boy as an inherited Neuro as well as naming his mother, the science as the explanation (D7); not a test used only to identify kin"
+  },
+  {
+   "element": "action",
+   "ref": 43,
+   "unit": "Neuros",
+   "direction": 1,
+   "reason": "chipping enforces the genetic classification on those found to be Neuros (D5, enforces), as act 8"
   }
  ],
  "fates": [
@@ -3074,6 +3104,28 @@
    "before": "positive",
    "after": "neutral",
    "reason": "curator: in the series this test is used to discriminate against and imprison people; neutral at most"
+  },
+  {
+   "rule": "step2",
+   "item": "judgement",
+   "ref": "43",
+   "unit": "Neuros",
+   "change": "added",
+   "field": "",
+   "before": "not_judged",
+   "after": "contested (judged, minimum_set yes)",
+   "reason": "a harming act of a protagonist that the revised facts added; the minimum set requires it and no conflict entry cites it, so it is judged from the facts; contested like the hunt it belongs to"
+  },
+  {
+   "rule": "step2",
+   "item": "direction",
+   "ref": "43",
+   "unit": "Neuros",
+   "change": "added",
+   "field": "",
+   "before": "none",
+   "after": "1 (chipping enforces the genetic classification on those found to be Neuros (D5, enforces), as act 8)",
+   "reason": "follows from judging action 43"
   }
  ]
 }

@@ -187,7 +187,7 @@ def practitioners_B(facts, entries, judged, unit, flags, recorded=None):
         deployer = False
         for a in d["agent"]:
             if a["act"] in ("use", "free", "damage", "care"):
-                on_product = any(isinstance(p, dict) and facts.origin(p.get("id")) in C.PRODUCT_ORIGINS
+                on_product = any(isinstance(p, dict) and facts.origin_at(p.get("id"), a["order"]) in C.PRODUCT_ORIGINS
                                  for p in C.as_list(a.get("patients")))
                 if on_product or "biologic" in C.as_list(a.get("technique")):
                     deployer = True

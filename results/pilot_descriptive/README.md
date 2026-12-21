@@ -24,5 +24,15 @@ Series: the 12 series coded in arcs have `what_makes_us` = `flagged` in works.cs
 pooled from their arcs, one vote per arc, as the portrayal is (docs/rulings.md, "Analysis of the
 pilot", 1). Dark Angel comes out `open`; Guilty Crown `none`.
 
-The pilot works are counted as they are; whether they stand for the whole database depends on how
-they were chosen.
+- `weighted_shares.csv`, made by `uv run code/analysis/weighted_shares.py`: the plain share of each value
+  and the share weighted by 1/p (the curator, 2026-12-20), for the portrayal, the outcome, what makes us
+  and the warnings. `p` is each work's chance of being drawn
+  (`inclusion_probability` in `runs/archive/codification_trial100/works.json`). The weighted shares
+  describe the works that could be drawn, each series counted once. All 98 works are asked about warnings,
+  the tags-only ones too, and a work can have several, so those shares add up to more than 1. Two drawn
+  works were ruled out of scope and are not in the tables (tt0359374, tt1242460).
+
+The pies count the pilot works as they are, so they describe the sample: eugenics and nature-nurture works
+and early decades were drawn more often.
+
+Run again on 2026-12-20 on the revised codings (pending items 1 and 5-9 applied): no count changed.

@@ -1,11 +1,12 @@
 """The plot moves of each story, found in the coded facts.
 
 A story is a work, or one unit of a series coded in units. The moves and what each means are in
-`results/plots/plot_moves.md`; each has one rule here, a function that says whether an action of the
+`runs/plots/reading/definitions.md`; each has one rule here, a function that says whether an action of the
 story makes the move. Reads `works/codings/<id>/facts.json` for the works coded in full (`track` of
 `results/codings/works.csv`) and writes to `results/plots/`:
 
-- `moves.csv`: each story's moves, with the first action that makes each;
+- `moves.csv`: each story's moves, with the first action that makes each: its place in the story and its
+  number in the coding;
 - `move_counts.csv`: the stories and works that have each move.
 
 Stories with fewer than `MIN_ACTIONS` coded actions are left out.
@@ -40,10 +41,12 @@ LAST_PART = 2 / 3  # guessed: a bond is an ending when it forms after this share
 # What the coders write as the agent when it is no participant.
 NOBODY = frozenset({"none", "not_stated", "contested", "the_work"})
 ANIMATE = frozenset({"human", "animal", "alien", "plant", "supernatural", "machine", "contested"})
-MADE_ORIGINS = frozenset({"cloned", "engineered", "selected"})
+MADE_ORIGINS = frozenset({"cloned", "engineered", "altered", "assembled", "selected"})
 UNDONE = frozenset({"failed", "stopped"})
 CHANGES = frozenset({"harm", "benefit"})
 ALTERING = frozenset({"engineering", "mutagenesis"})
+KIN_TRAITS = frozenset({"ancestry", "identity", "kinship"})
+BORN_DIFFERENT = frozenset({"trait_variant", "lineage"})
 KINSHIP = frozenset({"genetic_parent_of", "genetic_sibling_of", "shares_genome_with", "genetic_source_of"})
 LOVED = frozenset({"partner_of", "genetic_parent_of", "rearing_parent_of", "genetic_sibling_of"})
 BAD_ENDS = frozenset({"death", "loss", "captivity"})
@@ -76,6 +79,7 @@ class Move(StrEnum):
     MAKER_FALLS = "maker_falls"
     CREATION_DIES = "creation_dies"
     CREATION_FREE = "creation_free"
+    PERSECUTED_FOR_GENES = "persecuted_for_genes"
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -88,7 +92,8 @@ class Patient:
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Action:
-    order: int
+    order: int  # its number in the coding, which other parts of the coding refer to
+    place: int  # its place in the story, from 1
     unit: str
     act: str
     agents: frozenset[str]
@@ -130,14 +135,21 @@ class Participant:
     variant_origin: str
     knows_origin: str
     learns_origin_after: frozenset[int]
+    altered_after: frozenset[int]
     roles: frozendict[str, str]  # narrative role by unit, or WHOLE_WORK
     ends: frozendict[int, str]  # fate by the action that ends their story
     claim: str
     is_tested_idea: bool
+    is_knowledge: bool
 
     @property
     def is_animate(self) -> bool:
         return not self.kinds.isdisjoint(ANIMATE)
+
+    @property
+    def is_organisation(self) -> bool:
+        """The coders give a company or a state the kind of its people, and no origin."""
+        return self.is_animate and self.origin == "not_applicable"
 
     @property
     def is_germ(self) -> bool:
@@ -160,7 +172,7 @@ class Work:
     participants: frozendict[str, Participant]
     relations: tuple[Relation, ...]
     actions: tuple[Action, ...]  # in story order
-    made: frozendict[str, int]  # each being or germ made or altered: the action from which it is
+    made: frozendict[str, int]  # each being or germ made or altered: the place of the action that did it
     makers: frozendict[str, frozenset[str]]  # each of those: who made or altered it on purpose
 
 
@@ -170,6 +182,7 @@ class MoveRow:
     title: str
     unit: str
     move: Move
+    place: int
     order: int
 
 
@@ -189,9 +202,27 @@ def _get_item_ids(item: Mapping[str, Any]) -> set[str]:
     return {*item["agents"], *(patient["id"] for patient in item["patients"])}
 
 
-def _parse_action(item: Mapping[str, Any], elsewhere: AbstractSet[str]) -> Action:
+def _get_places(items: Iterable[Mapping[str, Any]]) -> frozendict[int, int]:
+    """The place in the story of each action, by its order. An action added when the coding was revised
+    has a high order, and `placed_after` names the action it follows."""
+    anchors = {item["order"]: item["placed_after"] for item in items if "placed_after" in item}
+    orders = {item["order"] for item in items}
+    for order, anchor in anchors.items():
+        # An added action has a higher order than the one it follows, so there are no cycles.
+        if anchor not in orders | {BEFORE_THE_STORY} or anchor >= order:
+            msg = f"action {order} is placed after {anchor}, which is no earlier action"
+            raise ValueError(msg)
+
+    def get_path(order: int) -> tuple[int, ...]:
+        return (*get_path(anchors[order]), order) if order in anchors else (order,)
+
+    return frozendict({order: place for place, order in enumerate(sorted(orders, key=get_path), start=1)})
+
+
+def _parse_action(item: Mapping[str, Any], place: int, elsewhere: AbstractSet[str]) -> Action:
     return Action(
         order=item["order"],
+        place=place,
         unit=item["unit"],
         act=item["act"],
         agents=frozenset(item["agents"]) - NOBODY,
@@ -217,6 +248,13 @@ def _parse_action(item: Mapping[str, Any], elsewhere: AbstractSet[str]) -> Actio
     )
 
 
+def _get_changes(item: Mapping[str, Any], trait: str, value: str) -> frozenset[int]:
+    """The orders of the actions after which the trait has the value."""
+    return frozenset(
+        change["after"] for change in item["changes"] if change["trait"] == trait and change["value"] == value
+    )
+
+
 def _parse_participant(item: Mapping[str, Any]) -> Participant:
     if "abstract" in item:
         is_idea = item["abstract"] == "idea"
@@ -228,10 +266,12 @@ def _parse_participant(item: Mapping[str, Any]) -> Participant:
             variant_origin="not_applicable",
             knows_origin="not_applicable",
             learns_origin_after=frozenset(),
+            altered_after=frozenset(),
             roles=frozendict(),
             ends=frozendict(),
             claim=item["claim"] if is_idea else "not_applicable",
             is_tested_idea=is_idea and item["built_to_test"] == "yes",
+            is_knowledge=item["abstract"] == "knowledge",
         )
     role = item["narrative_role"]
     return Participant(
@@ -241,17 +281,15 @@ def _parse_participant(item: Mapping[str, Any]) -> Participant:
         genetic_status=frozenset(item["genetic_status"]),
         variant_origin=item["variant_origin"],
         knows_origin=item["knows_origin"],
-        learns_origin_after=frozenset(
-            change["after"]
-            for change in item["changes"]
-            if change["trait"] == "knows_origin" and change["value"] == "yes"
-        ),
+        learns_origin_after=_get_changes(item, "knows_origin", "yes"),
+        altered_after=_get_changes(item, "origin", "altered"),
         roles=frozendict(
             {WHOLE_WORK: role} if isinstance(role, str) else {r["unit"]: r["value"] for r in role}
         ),
         ends=frozendict({end["action"]: end["fate"] for end in item["story_end"]}),
         claim="not_applicable",
         is_tested_idea=False,
+        is_knowledge=False,
     )
 
 
@@ -275,23 +313,33 @@ def _is_making(action: Action) -> bool:
 
 
 def _find_made(
-    participants: Mapping[str, Participant], relations: Iterable[Relation], actions: Iterable[Action]
+    participants: Mapping[str, Participant], relations: Iterable[Relation], actions: Sequence[Action]
 ) -> tuple[frozendict[str, int], frozendict[str, frozenset[str]]]:
-    """The beings and germs made or altered on purpose, and by whom. A being whose origin says it was
-    made, in no coded action, is made before the story; so are the members of a made population."""
+    """The beings and germs made or altered, and by whom when it was on purpose. A being whose origin says
+    it was made, in no coded action, is made before the story; so are the members of a made population."""
+    places = {BEFORE_THE_STORY: BEFORE_THE_STORY} | {action.order: action.place for action in actions}
     made: dict[str, int] = {}
     makers: dict[str, set[str]] = {}
     for action in actions:
         if not _is_making(action):
             continue
-        for pid in action.get_ids("product") | _get_altered(action):
+        altered = {pid for pid in _get_altered(action) if not participants[pid].is_organisation}
+        for pid in action.get_ids("product") | altered:
             if participants[pid].is_animate or participants[pid].is_germ:
-                made.setdefault(pid, action.order)
+                made.setdefault(pid, action.place)
                 makers.setdefault(pid, set()).update(action.agents | action.instigators)
+    products = {pid for action in actions if _is_making(action) for pid in action.get_ids("product")}
     for pid, participant in participants.items():
-        altered_before = participant.variant_origin == "induced"
-        if participant.is_animate and (participant.origin in MADE_ORIGINS or altered_before):
+        if participant.is_animate and participant.origin in MADE_ORIGINS:
             made.setdefault(pid, BEFORE_THE_STORY)
+            if participant.origin != "altered" and pid not in products:
+                made[pid] = BEFORE_THE_STORY
+        for order in participant.altered_after:
+            if order not in places:
+                msg = f"{pid} is altered after {order}, which is no action"
+                raise ValueError(msg)
+            place = places[order]
+            made[pid] = min(made.get(pid, place), place)
     for relation in relations:
         if relation.kind == "member_of" and relation.b in made and participants[relation.b].is_animate:
             made.setdefault(relation.a, made[relation.b])
@@ -300,16 +348,26 @@ def _find_made(
 
 
 def parse_work(facts: Mapping[str, Any]) -> Work:
+    try:
+        return _parse_work(facts)
+    except ValueError as err:
+        msg = f"{facts['imdb_id']}: {err}"
+        raise ValueError(msg) from err
+
+
+def _parse_work(facts: Mapping[str, Any]) -> Work:
     participants = frozendict({item["id"]: _parse_participant(item) for item in facts["participants"]})
     relations = tuple(
         Relation(item["a"], item["relation"], item["b"], item["known_at_start"].startswith("secret"))
         for item in facts["relations"]
     )
+    places = _get_places(facts["actions"])
     actions = tuple(
         sorted(
             (
                 _parse_action(
                     item,
+                    places[item["order"]],
                     {
                         pid
                         for other in facts["actions"]
@@ -319,7 +377,7 @@ def parse_work(facts: Mapping[str, Any]) -> Work:
                 )
                 for item in facts["actions"]
             ),
-            key=lambda action: action.order,
+            key=lambda action: action.place,
         )
     )
     made, makers = _find_made(participants, relations, actions)
@@ -348,19 +406,9 @@ def _get_germs(work: Work, pids: Iterable[str]) -> frozenset[str]:
     return frozenset(pid for pid in pids if pid in work.participants and work.participants[pid].is_germ)
 
 
-def _get_creations(work: Work, pids: Iterable[str], order: int) -> frozenset[str]:
+def _get_creations(work: Work, pids: Iterable[str], place: int) -> frozenset[str]:
     """Those already made or altered before the action."""
-    return frozenset(pid for pid in _get_animate(work, pids) if pid in work.made and work.made[pid] < order)
-
-
-def _get_set_apart(work: Work, pids: Iterable[str], action: Action) -> frozenset[str]:
-    """The creations, and in an act done because of their genes those born different."""
-    born = frozenset(
-        pid
-        for pid in _get_animate(work, pids)
-        if action.by_heredity and "trait_variant" in work.participants[pid].genetic_status
-    )
-    return _get_creations(work, pids, action.order) | born
+    return frozenset(pid for pid in _get_animate(work, pids) if pid in work.made and work.made[pid] < place)
 
 
 def _is_being_made(work: Work, action: Action) -> bool:
@@ -373,7 +421,7 @@ def _is_being_altered(work: Work, action: Action) -> bool:
     """Undoing a change is a cure, not another alteration."""
     others = _get_animate(work, _get_altered(action) - action.agents)
     if "heal" in action.purposes:
-        others -= _get_creations(work, others, action.order)
+        others -= _get_creations(work, others, action.place)
     return bool(others)
 
 
@@ -386,14 +434,13 @@ def _is_germ_made(work: Work, action: Action) -> bool:
 
 
 def _is_breeding_plan(_work: Work, action: Action) -> bool:
-    if action.act == "prevent":
-        return action.intentional and (action.by_heredity or "shape_heredity" in action.purposes)
-    bred = {"natural_reproduction", "assisted_reproduction", "selection", "upbringing"}
-    return (
-        action.act in {"create", "raise", "use", "rule", "accept"}
-        and action.intentional
-        and not action.techniques.isdisjoint(bred)
-        and not action.purposes.isdisjoint({"shape_heredity", "enhance", "mastery"})
+    if action.act == "argue" or not action.intentional:
+        return False
+    if "shape_heredity" in action.purposes or (action.act == "prevent" and action.by_heredity):
+        return True
+    bred = {"natural_reproduction", "assisted_reproduction", "selection"}
+    return not action.techniques.isdisjoint(bred) and (
+        action.by_heredity or not action.purposes.isdisjoint({"enhance", "mastery"})
     )
 
 
@@ -415,7 +462,7 @@ def _is_for_loved_one(work: Work, action: Action) -> bool:
 
 
 def _is_warning_ignored(work: Work, action: Action) -> bool:
-    concerned = _get_creations(work, action.patient_ids, action.order) | _get_germs(work, action.patient_ids)
+    concerned = _get_creations(work, action.patient_ids, action.place) | _get_germs(work, action.patient_ids)
     return "warning" in action.defies and (action.is_genetic or bool(concerned))
 
 
@@ -423,27 +470,33 @@ def _is_creation_loose(work: Work, action: Action) -> bool:
     return (
         action.act == "free"
         and action.happened
-        and bool(_get_set_apart(work, action.patient_ids - action.harmed_ids, action))
+        and bool(_get_creations(work, action.patient_ids - action.harmed_ids, action.place))
     )
 
 
 def _is_germ_loose(work: Work, action: Action) -> bool:
     if action.act == "free":
         return action.happened and bool(_get_germs(work, action.patient_ids))
-    return bool(_get_germs(work, action.agents)) and bool(action.harmed_ids)
+    spreads = bool(_get_germs(work, action.agents)) or "contagion" in action.techniques
+    return spreads and bool(action.harmed_ids)
+
+
+def _get_attacked(action: Action) -> frozenset[str]:
+    """Whom an action attacks, even if it is stopped, or harms by using or holding them."""
+    if action.act == "damage":
+        return action.get_ids("affected") - action.agents
+    if action.act in {"use", "confine", "modify"}:
+        return action.harmed_ids - action.agents
+    return frozenset()
 
 
 def _get_victims(work: Work, action: Action) -> frozenset[str]:
     """Whom a creation harms or attacks in an action, its fights with an antagonist and its defence of others
     left out."""
-    if action.act != "damage" or "protect" in action.purposes:
-        return frozenset()
-    if not _get_creations(work, action.agents, action.order):
+    if "protect" in action.purposes or not _get_creations(work, action.agents, action.place):
         return frozenset()
     return frozenset(
-        pid
-        for pid in action.get_ids("affected") - action.agents
-        if _get_role(work, pid, action.unit) != "antagonist"
+        pid for pid in _get_attacked(action) if _get_role(work, pid, action.unit) != "antagonist"
     )
 
 
@@ -453,51 +506,65 @@ def _is_creation_harming(work: Work, action: Action) -> bool:
 
 def _is_turning_on_maker(work: Work, action: Action) -> bool:
     """On who made it, or on those who work for or belong to who made it; an antagonist too."""
-    if action.act != "damage":
-        return False
-    for creation in _get_creations(work, action.agents, action.order):
+    for creation in _get_creations(work, action.agents, action.place):
         makers = work.makers.get(creation, frozenset()) - {creation}
         people = {
             relation.a
             for relation in work.relations
             if relation.kind in {"works_under", "member_of"} and relation.b in makers
         }
-        if (action.get_ids("affected") - action.agents) & (makers | (people - work.made.keys())):
+        if _get_attacked(action) & (makers | (people - work.made.keys())):
             return True
     return False
 
 
 def _is_creation_used(work: Work, action: Action) -> bool:
-    subjects = _get_set_apart(work, action.patient_ids - action.agents, action)
-    return action.act in {"use", "confine"} and action.happened and bool(subjects)
+    """Held, used, altered again other than to heal it, or its body taken as material."""
+    if not action.happened:
+        return False
+    if action.act in {"use", "confine"}:
+        subjects = action.patient_ids
+    else:
+        subjects = action.get_ids("source") | action.get_ids("carrier")
+        if action.act == "modify" and "heal" not in action.purposes:
+            subjects |= action.get_ids("affected")
+    return bool(_get_creations(work, subjects - action.agents, action.place))
 
 
 def _is_creation_rejected(work: Work, action: Action) -> bool:
-    if action.act not in {"damage", "reject"} or _get_creations(work, action.agents, action.order):
+    """Attacked by no other creation and without having done harm first, unless it is for its genes."""
+    if action.act not in {"damage", "reject"}:
+        return False
+    targets = _get_creations(work, action.patient_ids - action.agents, action.place)
+    if action.by_heredity:
+        return bool(targets)
+    if _get_creations(work, action.agents, action.place):
         return False
     harmful = {
         pid
         for earlier in work.actions
-        if earlier.order < action.order and _get_victims(work, earlier)
+        if earlier.place < action.place and _get_victims(work, earlier)
         for pid in earlier.agents
     }
-    targets = _get_set_apart(work, action.patient_ids - action.agents, action)
     return bool(targets if action.act == "reject" else targets - harmful)
 
 
 def _is_truth_out(work: Work, action: Action) -> bool:
-    if action.act not in {"discover", "reveal"}:
-        return False
-    topics = action.get_ids("topic")
-    return any(
-        earlier.act == "conceal" and earlier.order < action.order and topics & earlier.get_ids("topic")
-        for earlier in work.actions
+    """The coders often leave out the hiding, or code it in another storyline, so any knowledge found or
+    told counts."""
+    return action.act in {"discover", "reveal"} and any(
+        work.participants[pid].is_knowledge for pid in action.get_ids("topic")
     )
 
 
 def _is_origin_learnt(work: Work, action: Action) -> bool:
-    return action.act in {"discover", "reveal"} and any(
-        action.order in participant.learns_origin_after for participant in work.participants.values()
+    if action.act not in {"discover", "reveal"}:
+        return False
+    if any(action.order in participant.learns_origin_after for participant in work.participants.values()):
+        return True
+    learners = action.agents if action.act == "discover" else action.get_ids("addressee")
+    return not action.traits.isdisjoint(KIN_TRAITS) and any(
+        work.participants[pid].knows_origin != "not_applicable" for pid in _get_animate(work, learners)
     )
 
 
@@ -506,9 +573,9 @@ def _is_blood_tie_tested(work: Work, action: Action) -> bool:
         return False
     if action.techniques.isdisjoint({"molecular_test", "inference"}):
         return False
-    if action.traits.isdisjoint({"ancestry", "identity"}):
+    if action.traits.isdisjoint(KIN_TRAITS):
         return False
-    people = _get_animate(work, action.patient_ids | action.agents)
+    people = _get_animate(work, action.patient_ids)
     return any(
         relation.kind in KINSHIP and relation.is_secret and not people.isdisjoint({relation.a, relation.b})
         for relation in work.relations
@@ -516,8 +583,13 @@ def _is_blood_tie_tested(work: Work, action: Action) -> bool:
 
 
 def _is_character_on_trial(work: Work, action: Action) -> bool:
-    ideas = (work.participants[pid] for pid in action.patient_ids)
-    return any(idea.is_tested_idea and idea.claim == "mind" for idea in ideas)
+    """The coders list an idea the work tests even when no action names it; in a work that is one story, it
+    then counts from the first action."""
+    tested = {p.id for p in work.participants.values() if p.is_tested_idea and p.claim == "mind"}
+    if tested & action.patient_ids:
+        return True
+    named = {pid for other in work.actions for pid in other.patient_ids}
+    return action is work.actions[0] and work.units == (WHOLE_WORK,) and bool(tested - named)
 
 
 def _is_inherited_illness(work: Work, action: Action) -> bool:
@@ -531,18 +603,21 @@ def _is_inherited_illness(work: Work, action: Action) -> bool:
 
 
 def _is_cure_sought(work: Work, action: Action) -> bool:
-    """By genetic means, or by any against a germ already loose in this story."""
+    """By genetic means, or by any for a creation or against a germ already loose in this story."""
     if "heal" not in action.purposes or action.act not in {"care", "create", "modify", "use"}:
         return False
-    return action.is_genetic or any(
+    if action.is_genetic or _get_creations(work, action.patient_ids, action.place):
+        return True
+    return any(
         _is_germ_loose(work, earlier)
         for earlier in work.actions
-        if earlier.unit == action.unit and earlier.order < action.order
+        if earlier.unit == action.unit and earlier.place < action.place
     )
 
 
 def _is_project_destroyed(_work: Work, action: Action) -> bool:
-    return action.act == "halt" and action.is_genetic and action.success not in UNDONE
+    """The coders use `halt` only for a genetic project, its samples or its records."""
+    return action.act == "halt" and action.success not in UNDONE
 
 
 def _is_maker_falling(work: Work, action: Action) -> bool:
@@ -557,19 +632,32 @@ def _is_maker_falling(work: Work, action: Action) -> bool:
 def _is_creation_dying(work: Work, action: Action) -> bool:
     return any(
         participant.ends.get(action.order) == "death"
-        and bool(_get_creations(work, (participant.id,), action.order))
+        and bool(_get_creations(work, (participant.id,), action.place))
         for participant in work.participants.values()
     )
 
 
 def _is_creation_free(work: Work, action: Action) -> bool:
     ended = {p.id for p in work.participants.values() if p.ends.get(action.order) in GOOD_ENDS}
-    if _get_set_apart(work, ended, action):
+    if _get_creations(work, ended, action.place):
         return True
-    orders = [other.order for other in work.actions if other.unit == action.unit]
-    is_late = orders.index(action.order) + 1 > LAST_PART * len(orders)
-    bonded = _get_creations(work, action.patient_ids | action.agents, action.order)
+    places = [other.place for other in work.actions if other.unit == action.unit]
+    is_late = places.index(action.place) + 1 > LAST_PART * len(places)
+    bonded = _get_creations(work, action.patient_ids | action.agents, action.place)
     return action.act == "accept" and is_late and bool(bonded)
+
+
+def _is_persecuted(work: Work, action: Action) -> bool:
+    """Someone born different, or kept from having children for their heredity, and not a creation."""
+    if not action.by_heredity:
+        return False
+    people = _get_animate(work, action.patient_ids - action.agents)
+    people -= _get_creations(work, people, action.place)
+    if action.act in {"prevent", "rule"}:
+        return bool(people)
+    return action.act in {"damage", "use", "confine", "reject"} and any(
+        not work.participants[pid].genetic_status.isdisjoint(BORN_DIFFERENT) for pid in people
+    )
 
 
 type Rule = Callable[[Work, Action], bool]
@@ -598,6 +686,7 @@ RULES: frozendict[Move, Rule] = frozendict(
         Move.MAKER_FALLS: _is_maker_falling,
         Move.CREATION_DIES: _is_creation_dying,
         Move.CREATION_FREE: _is_creation_free,
+        Move.PERSECUTED_FOR_GENES: _is_persecuted,
     }
 )
 
@@ -636,20 +725,25 @@ def select_stories(works: Iterable[Work]) -> tuple[tuple[Work, str], ...]:
 
 
 def _make_rows(stories: Iterable[tuple[Work, str]]) -> tuple[MoveRow, ...]:
-    return tuple(
-        MoveRow(imdb_id=work.imdb_id, title=work.title, unit=unit, move=move, order=order)
-        for work, unit in stories
-        for move, order in sorted(
-            find_moves(work, unit).items(), key=lambda item: (item[1], list(Move).index(item[0]))
-        )
-    )
+    """The stories in the order given, the moves of each in the order they happen."""
+    rows = []
+    for work, unit in stories:
+        places = {action.order: action.place for action in work.actions}
+        story = [
+            MoveRow(
+                imdb_id=work.imdb_id, title=work.title, unit=unit, move=move, place=places[order], order=order
+            )
+            for move, order in find_moves(work, unit).items()
+        ]
+        rows.extend(sorted(story, key=lambda row: (row.place, list(Move).index(row.move))))
+    return tuple(rows)
 
 
 def _write_moves(path: Path, rows: Iterable[MoveRow]) -> None:
     with path.open("w", encoding="utf-8", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
-        writer.writerow(["imdb_id", "title", "unit", "move", "order"])
-        writer.writerows([row.imdb_id, row.title, row.unit, row.move, row.order] for row in rows)
+        writer.writerow(["imdb_id", "title", "unit", "move", "place", "order"])
+        writer.writerows([row.imdb_id, row.title, row.unit, row.move, row.place, row.order] for row in rows)
 
 
 def _write_counts(path: Path, rows: Sequence[MoveRow]) -> None:

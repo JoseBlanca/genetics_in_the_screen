@@ -106,3 +106,36 @@ derivation (`derive_tags.MADE_ORIGINS`, for `engineered_pathogens`; `derive_comm
 for a practitioner's `deployer` role). Both lists hold every made origin but `natural`.
 Before settling the warnings of step 2: run `code/warning_coding.py check` on the adjudicators'
 folders, since `codings_tables.py` reads the stored `warnings.json` without checking it.
+
+Decided by the curator (2026-12-20), and applied to `facts.md` §4.1 and to the store: `altered` is only for altered
+genetics. Technological implants that make cyborgs do not count (Dark Angel's Red Series, Khalil in Black Lightning,
+Jackal and Hyena in Gargoyles: `natural`). Applied by the same rule, by the session: a forced sex-change operation
+(Sexmission), shrinking (Wild, Wild Planet), accelerated growth (two in V), and Lyta in Babylon 5 (one line,
+"what the Vorlons did to me", that names no change of her genes).
+A being changed back to normal stays `altered` (curator, 2026-12-20; the store already has it so).
+
+## The warnings sheet, for the next batch (from step 2, 2026-12-20; 314 of 380 entries found by both coders)
+
+Not applied; for the curator with the next change of the sheets. What coders and adjudicators found unclear, most often first:
+- `emphasis`: no threshold between "makes a point of" and a danger that fills the plot (alpha 0.67, the lowest field).
+- W7, one chain, one entry: when the same beings suffer several harms (B3, B4, B5 and A6 in one project; A5 or A7 beside A1).
+- `sufferers`: "the largest that fits" against the specific values (made beings who are also test subjects; women made to bear children).
+- `weight`: against the unit or against the whole series (the adjudicators used the unit).
+- A3 or A4 for a released germ that strikes only carriers of a gene (settled as A4).
+- D2 for neighbours who shun a child, or a parent who wants a child's gene removed without rejecting the child.
+- C4: how serious a family quarrel over a test or a donor must be.
+- The prompt: say what to read of a long series' episode dossiers, and that a series without units needs none.
+- The adjudication now works on a file of cases and a merge script (`warnings_trial/adjudicate.py`, about 60,000 tokens an
+  adjudicator): move it into `code/` with tests before batch 2.
+
+## Code and checks, before the next batch (from step 3, 2026-12-20)
+
+- `code/validate_coding.py` does not check `placed_after`: it must name 0 or an earlier action.
+- The value of a `changes` record on a list field is written in three ways (`["human", "animal"]`,
+  `human, animal`, `human`): say one way in the format and check it.
+- `participants.csv` gives the origin at the start only, so beings altered in the story count as `natural` there:
+  add a column for the change.
+- Origins to check in the codings: *Godzilla vs. King Ghidorah* (Godzilla is `altered` from the start, though
+  radiation changes him in action 5) and *Heroes* (Sylar is altered in action 36 with no `changes` record).
+- Coders often leave out the destruction of the laboratory or the project (about half of the stories that have
+  it), though the sheet asks for it as its own `halt`: say it in the prompt.

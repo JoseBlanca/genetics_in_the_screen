@@ -1,6 +1,8 @@
 """Tests of the plot moves (code/analysis/plot_moves.py). Each story is written as the coders write it."""
 
+import json
 from collections.abc import Mapping, Sequence
+from pathlib import Path
 
 import pytest
 
@@ -221,10 +223,10 @@ def test_attacking_a_creation_that_has_already_done_harm_is_defence() -> None:
     assert Move.CREATION_REJECTED not in _find([MAKER, CLONE, VICTIM], [MAKE, harm, attack])
 
 
-def test_a_born_mutant_counts_as_the_creation_only_when_treated_for_the_genes() -> None:
+def test_a_born_mutant_held_for_the_genes_is_persecuted_and_never_a_creation() -> None:
     mutant = _person("MU", genetic_status=["trait_variant"], variant_origin="new_mutation")
     caught = _act(1, "confine", "VI", {"MU": "affected!"})
-    assert _find([mutant, VICTIM], [caught | {"by_heredity": "yes"}]) == {Move.CREATION_USED: 1}
+    assert _find([mutant, VICTIM], [caught | {"by_heredity": "yes"}]) == {Move.PERSECUTED_FOR_GENES: 1}
     assert _find([mutant, VICTIM], [caught]) == {}
 
 
@@ -232,9 +234,6 @@ def test_a_truth_comes_out_when_what_was_hidden_is_told() -> None:
     hide = _act(1, "conceal", "MA", {"KN": "topic"})
     tell = _act(2, "reveal", "VI", {"KN": "topic"})
     assert _find([MAKER, VICTIM, TRUTH], [hide, tell]) == {Move.TRUTH_OUT: 2}
-    other: Item = {"id": "K2", "abstract": "knowledge"}
-    about_other = _act(2, "reveal", "VI", {"K2": "topic"})
-    assert _find([MAKER, VICTIM, TRUTH, other], [hide, about_other]) == {}
 
 
 def test_learning_ones_origin() -> None:
@@ -249,13 +248,15 @@ def test_a_blood_tie_is_tested_when_kinship_is_hidden_from_someone() -> None:
     test = _act(
         1, "discover", "MA", {"KN": "topic", "VI": "source"}, trait=["ancestry"], technique=["molecular_test"]
     )
-    assert _find([MAKER, VICTIM, TRUTH], [test]) == {}
+    assert Move.BLOOD_TIE_TESTED not in _find([MAKER, VICTIM, TRUTH], [test])
     known = _relate("MA", "genetic_parent_of", "VI")
-    assert _find([MAKER, VICTIM, TRUTH], [test], [known]) == {}
+    assert Move.BLOOD_TIE_TESTED not in _find([MAKER, VICTIM, TRUTH], [test], [known])
     secret = _relate("MA", "genetic_parent_of", "VI", "secret_to_both")
-    assert _find([MAKER, VICTIM, TRUTH], [test], [secret]) == {Move.BLOOD_TIE_TESTED: 1}
+    for trait in ("ancestry", "kinship"):
+        of_kin = test | {"trait": [trait]}
+        assert Move.BLOOD_TIE_TESTED in _find([MAKER, VICTIM, TRUTH], [of_kin], [secret])
     for_a_drug = test | {"trait": ["disease"]}
-    assert _find([MAKER, VICTIM, TRUTH], [for_a_drug], [secret]) == {}
+    assert Move.BLOOD_TIE_TESTED not in _find([MAKER, VICTIM, TRUTH], [for_a_drug], [secret])
 
 
 def test_ordinary_medicine_against_a_germ_that_is_loose_is_a_cure() -> None:
@@ -388,16 +389,314 @@ def test_those_a_failed_alteration_left_as_they_were_are_not_altered() -> None:
     assert _find([MAKER, VICTIM], [failed]) == {Move.SELF_EXPERIMENT: 1}
 
 
-def test_a_story_with_few_coded_actions_is_left_out() -> None:
-    def make_facts(n_actions: int) -> Item:
-        return {
+def test_an_action_added_later_takes_its_place_in_the_story() -> None:
+    added = MAKE | {"order": 9, "placed_after": 0}
+    harm = _act(2, "damage", "CL", {"VI": "affected!"})
+    natural_clone = _person("CL")
+    assert _find([MAKER, natural_clone, VICTIM], [harm, added]) == {
+        Move.BEING_MADE: 9,
+        Move.CREATION_HARMS: 2,
+    }
+
+
+def test_two_actions_added_at_the_same_point_keep_their_order() -> None:
+    added = [
+        MAKE | {"order": 8, "placed_after": 1},
+        _act(9, "damage", "CL", {"VI": "affected!"}) | {"placed_after": 1},
+    ]
+    rest = [_act(1, "argue", "MA", {}), _act(2, "argue", "MA", {})]
+    assert Move.CREATION_HARMS in _find([MAKER, _person("CL"), VICTIM], [*rest, *reversed(added)])
+
+
+def test_a_being_altered_by_accident_is_a_creation_from_then_on() -> None:
+    changed = _person("CL", changes=[{"trait": "origin", "value": "altered", "after": 2}])
+    people = [MAKER, changed, VICTIM]
+    accident = _act(2, "modify", "none", {"CL": "affected!"}, agency="nonvolitional")
+    before = _act(1, "damage", "CL", {"VI": "affected!"})
+    assert Move.CREATION_HARMS not in _find(people, [before, accident])
+    assert Move.CREATION_HARMS in _find(people, [accident, before | {"order": 3}])
+
+
+@pytest.mark.parametrize("origin", ["altered", "assembled"])
+def test_a_being_altered_or_assembled_before_the_story_is_a_creation(origin: str) -> None:
+    harm = _act(1, "damage", "CL", {"VI": "affected!"})
+    assert _find([_person("CL", origin=origin), VICTIM], [harm]) == {Move.CREATION_HARMS: 1}
+
+
+def test_a_creation_that_captures_or_uses_someone_harms_them() -> None:
+    capture = _act(2, "confine", "CL", {"VI": "affected!"})
+    assert _find([MAKER, CLONE, VICTIM], [MAKE, capture]) == {Move.BEING_MADE: 1, Move.CREATION_HARMS: 2}
+    unharmed = _act(2, "use", "CL", {"VI": "affected"})
+    assert Move.CREATION_HARMS not in _find([MAKER, CLONE, VICTIM], [MAKE, unharmed])
+
+
+def test_a_creation_that_captures_its_maker_turns_on_them() -> None:
+    capture = _act(2, "confine", "CL", {"MA": "affected!"})
+    assert Move.TURNS_ON_MAKER in _find([MAKER, CLONE], [MAKE, capture])
+
+
+def test_taking_a_creations_cells_or_altering_it_again_is_using_it() -> None:
+    take = _act(2, "create", "VI", {"CL": "source"})
+    again = _act(2, "modify", "VI", {"CL": "affected"}, technique=["engineering"])
+    for act in (take, again):
+        assert Move.CREATION_USED in _find([MAKER, CLONE, VICTIM], [MAKE, act])
+    cured = again | {"purpose": ["heal"]}
+    assert Move.CREATION_USED not in _find([MAKER, CLONE, VICTIM], [MAKE, cured])
+
+
+def test_rejecting_a_creation_for_its_genes_counts_though_it_has_done_harm() -> None:
+    harm = _act(2, "damage", "CL", {"VI": "affected!"})
+    attack = _act(3, "damage", "VI", {"CL": "affected!"}, by_heredity="yes")
+    assert Move.CREATION_REJECTED in _find([MAKER, CLONE, VICTIM], [MAKE, harm, attack])
+
+
+def test_finding_out_something_hidden_counts_though_the_hiding_is_not_an_act() -> None:
+    find = _act(1, "discover", "VI", {"KN": "topic"})
+    assert _find([VICTIM, TRUTH], [find]) == {Move.TRUTH_OUT: 1}
+    practice: Item = {"id": "PR", "abstract": "practice"}
+    assert (
+        _find([VICTIM, practice], [find | {"patients": [{"id": "PR", "role": "topic", "outcomes": []}]}])
+        == {}
+    )
+
+
+@pytest.mark.parametrize(
+    ("agent", "patients", "knows", "found"),
+    [
+        ("MA", {"CL": "addressee"}, "yes", True),
+        ("CL", {}, "yes", True),
+        ("CL", {"MA": "addressee"}, "yes", False),
+        ("MA", {"CL": "addressee"}, "not_applicable", False),
+    ],
+    ids=["told", "finds out", "tells another", "no origin to know"],
+)
+def test_learning_who_one_is(agent: str, patients: Mapping[str, str], knows: str, found: object) -> None:
+    act = "discover" if not patients else "reveal"
+    tell = _act(2, act, agent, {"KN": "topic", **patients}, trait=["identity"])
+    moves = _find([MAKER, CLONE | {"knows_origin": knows}, TRUTH], [MAKE, tell])
+    assert (Move.ORIGIN_LEARNT in moves) is found
+
+
+def test_healing_a_creation_is_seeking_a_cure() -> None:
+    care = _act(2, "care", "MA", {"CL": "affected"}, purpose=["heal"])
+    assert _find([MAKER, CLONE], [MAKE, care]) == {Move.BEING_MADE: 1, Move.CURE_SOUGHT: 2}
+
+
+def test_burning_the_records_by_no_genetic_method_destroys_the_project() -> None:
+    halt = _act(1, "halt", "VI", {"MA": "affected"})
+    assert _find([MAKER, VICTIM], [halt]) == {Move.PROJECT_DESTROYED: 1}
+
+
+@pytest.mark.parametrize(
+    ("person", "change", "found"),
+    [
+        (_person("MU", genetic_status=["trait_variant"]), {}, True),
+        (_person("MU", genetic_status=["lineage"]), {"act": "reject"}, True),
+        (_person("MU", genetic_status=["disease_variant"]), {}, False),
+        (_person("MU"), {}, False),
+        (_person("MU"), {"act": "prevent"}, True),
+        (_person("MU", genetic_status=["trait_variant"]), {"by_heredity": "no"}, False),
+        (_person("MU", genetic_status=["trait_variant"]), {"act": "care"}, False),
+        (_person("MU", genetic_status=["trait_variant"], origin="engineered"), {}, False),
+    ],
+    ids=[
+        "mutant held",
+        "bad blood cast out",
+        "a patient",
+        "ordinary",
+        "sterilised",
+        "other",
+        "cared",
+        "made",
+    ],
+)
+def test_persecuted_for_genes(person: Item, change: Item, found: object) -> None:
+    held = _act(1, "confine", "VI", {"MU": "affected!"}, by_heredity="yes") | change
+    assert (Move.PERSECUTED_FOR_GENES in _find([person, VICTIM], [held])) is found
+
+
+# --- After the review of 2026-12-20 ---
+
+
+def _parse(people: Sequence[Item], actions: Sequence[Item], relations: Sequence[Item] = ()) -> M.Work:
+    return M.parse_work(
+        {
             "imdb_id": "tt1",
             "title": "Work",
             "units": [],
-            "participants": [MAKER, CLONE],
-            "relations": [],
-            "actions": [MAKE | {"order": order} for order in range(1, n_actions + 1)],
+            "participants": people,
+            "relations": relations,
+            "actions": actions,
         }
+    )
 
-    enough, few = M.parse_work(make_facts(M.MIN_ACTIONS)), M.parse_work(make_facts(M.MIN_ACTIONS - 1))
-    assert M.select_stories([enough, few]) == ((enough, M.WHOLE_WORK),)
+
+def test_an_organisation_harmed_by_an_alteration_is_no_creation_nor_are_its_people() -> None:
+    company = _person("CO", origin="not_applicable")
+    alter = _act(1, "modify", "MA", {"CL": "affected", "CO": "affected!"}, technique=["engineering"])
+    raid = _act(2, "damage", "VI", {"MA": "affected!"})
+    people = [MAKER, _person("CL"), VICTIM, company]
+    assert _find(people, [alter, raid], [_relate("VI", "member_of", "CO")]) == {Move.BEING_ALTERED: 1}
+
+
+def test_a_being_engineered_before_the_story_is_a_creation_before_it_is_repaired() -> None:
+    soldier = _person("CL", origin="engineered", genetic_status=["trait_variant"])
+    capture = _act(1, "confine", "VI", {"CL": "affected!"}, by_heredity="yes")
+    repair = _act(2, "modify", "MA", {"CL": "affected"}, technique=["engineering"], purpose=["heal"])
+    moves = _find([MAKER, soldier, VICTIM], [capture, repair])
+    assert moves == {Move.CREATION_USED: 1, Move.CURE_SOUGHT: 2}
+
+
+def test_a_clone_made_in_the_story_is_no_creation_before_its_making() -> None:
+    early = _act(1, "damage", "CL", {"VI": "affected!"})
+    assert _find([MAKER, CLONE, VICTIM], [early, MAKE | {"order": 2}]) == {Move.BEING_MADE: 2}
+
+
+def test_a_member_of_a_made_population_is_a_creation_and_a_worker_under_it_is_not() -> None:
+    harm = _act(2, "damage", "VI", {"DE": "affected!"})
+    people = [MAKER, CLONE, VICTIM, _person("DE")]
+    assert Move.CREATION_HARMS in _find(people, [MAKE, harm], [_relate("VI", "member_of", "CL")])
+    assert Move.CREATION_HARMS not in _find(people, [MAKE, harm], [_relate("VI", "works_under", "CL")])
+
+
+def test_who_orders_the_making_is_a_maker_too() -> None:
+    ordered = MAKE | {"instigator": ["VI"]}
+    harm = _act(2, "damage", "CL", {"VI": "affected!"})
+    assert Move.TURNS_ON_MAKER in _find([MAKER, CLONE, VICTIM], [ordered, harm])
+
+
+@pytest.mark.parametrize("kind", ["animal", "alien"])
+def test_animals_and_aliens_are_beings(kind: str) -> None:
+    assert _find([MAKER, CLONE | {"kind": [kind]}], [MAKE]) == {Move.BEING_MADE: 1}
+
+
+def test_using_someone_with_no_altering_technique_does_not_alter_them() -> None:
+    use = _act(1, "use", "MA", {"VI": "affected!"}, technique=["molecular_test"])
+    assert _find([MAKER, VICTIM], [use]) == {}
+
+
+def test_undoing_a_change_is_a_cure_and_no_new_alteration() -> None:
+    undo = _act(1, "modify", "MA", {"CL": "affected"}, technique=["engineering"], purpose=["heal"])
+    assert _find([MAKER, CLONE], [undo]) == {Move.CURE_SOUGHT: 1}
+
+
+def test_healing_by_genetic_means_is_a_cure_for_anyone() -> None:
+    care = _act(1, "care", "MA", {"VI": "affected"}, purpose=["heal"], technique=["engineering"])
+    assert _find([MAKER, VICTIM], [care]) == {Move.CURE_SOUGHT: 1}
+
+
+def test_only_a_change_of_origin_makes_a_creation() -> None:
+    grown = _person("CL", changes=[{"trait": "life_stage", "value": "adult", "after": 1}])
+    harm = _act(2, "damage", "CL", {"VI": "affected!"})
+    assert _find([grown, VICTIM], [_act(1, "argue", "VI", {}), harm]) == {}
+
+
+def test_someone_made_to_stand_for_a_strangers_dead_is_not_for_a_loved_one() -> None:
+    relations = [_relate("CL", "continues", "DE"), _relate("VI", "partner_of", "DE")]
+    assert Move.FOR_LOVED_ONE not in _find([MAKER, CLONE, VICTIM, _person("DE")], [MAKE], relations)
+
+
+def test_harm_by_contagion_lets_a_germ_loose_though_the_germ_is_not_listed() -> None:
+    infect = _act(1, "use", "MA", {"VI": "affected!"}, technique=["contagion"])
+    assert _find([MAKER, VICTIM], [infect]) == {Move.GERM_LOOSE: 1}
+    harmless = _act(1, "use", "MA", {"VI": "affected"}, technique=["contagion"])
+    assert _find([MAKER, VICTIM], [harmless]) == {}
+
+
+def test_the_hidden_tie_of_the_tester_is_not_tested() -> None:
+    test = _act(1, "discover", "MA", {"VI": "source"}, trait=["kinship"], technique=["molecular_test"])
+    secret = _relate("MA", "genetic_parent_of", "DE", "secret_to_both")
+    assert _find([MAKER, VICTIM, _person("DE")], [test], [secret]) == {}
+
+
+def test_a_blood_tie_found_by_no_test_or_deduction_does_not_count() -> None:
+    told = _act(1, "reveal", "MA", {"VI": "addressee"}, trait=["kinship"], technique=["none"])
+    secret = _relate("MA", "genetic_parent_of", "VI", "secret_to_both")
+    assert _find([MAKER, VICTIM], [told], [secret]) == {}
+
+
+def test_an_idea_on_trial_that_no_action_names_counts_from_the_start_of_the_work() -> None:
+    idea: Item = {"id": "ID", "abstract": "idea", "claim": "mind", "built_to_test": "yes"}
+    first, second = _act(1, "argue", "MA", {}), _act(2, "argue", "MA", {})
+    assert _find([MAKER, idea], [first, second]) == {Move.CHARACTER_ON_TRIAL: 1}
+    named = second | {"patients": [{"id": "ID", "role": "topic", "outcomes": []}]}
+    assert _find([MAKER, idea], [first, named]) == {Move.CHARACTER_ON_TRIAL: 2}
+
+
+def test_an_illness_passed_on_is_inherited_and_another_trait_is_not() -> None:
+    birth = _act(1, "transmit", "MA", {"VI": "product"}, trait=["disease"])
+    assert Move.INHERITED_ILLNESS in _find([MAKER, VICTIM], [birth])
+    assert Move.INHERITED_ILLNESS not in _find([MAKER, VICTIM], [birth | {"trait": ["body"]}])
+
+
+def test_only_a_creation_that_did_the_harm_loses_its_innocence() -> None:
+    harm = _act(2, "damage", "MA", {"VI": "affected!"})
+    attack = _act(3, "damage", "VI", {"CL": "affected!"})
+    assert Move.CREATION_REJECTED in _find([MAKER, CLONE, VICTIM], [MAKE, harm, attack])
+
+
+@pytest.mark.parametrize(
+    ("n_before", "found"), [(0, False), (1, True)], ids=["second of three", "third of four"]
+)
+def test_a_bond_is_an_ending_only_after_two_thirds_of_the_story(n_before: int, found: object) -> None:
+    before = [_act(2 + i, "argue", "VI", {}) for i in range(n_before)]
+    bond = _act(10, "accept", "VI", {"CL": "affected"})
+    moves = _find([MAKER, CLONE, VICTIM], [MAKE, *before, bond, _act(11, "argue", "VI", {})])
+    assert (Move.CREATION_FREE in moves) is found
+
+
+def test_an_action_placed_after_an_added_one_follows_it() -> None:
+    actions = [
+        _act(1, "argue", "MA", {}),
+        _act(2, "argue", "MA", {}),
+        MAKE | {"order": 8, "placed_after": 1},
+        _act(9, "argue", "MA", {}) | {"placed_after": 8},
+    ]
+    assert [action.order for action in _parse([MAKER, CLONE], actions).actions] == [1, 8, 9, 2]
+
+
+def test_a_reference_to_no_action_is_an_error() -> None:
+    with pytest.raises(ValueError, match="tt1.*77"):
+        _parse([MAKER], [_act(1, "argue", "MA", {}) | {"placed_after": 77}])
+    changed = _person("CL", changes=[{"trait": "origin", "value": "altered", "after": 77}])
+    with pytest.raises(ValueError, match="tt1.*77"):
+        _parse([changed], [_act(1, "argue", "CL", {})])
+
+
+def test_a_story_needs_five_actions() -> None:
+    def make(n_actions: int) -> M.Work:
+        return _parse([MAKER], [_act(order, "argue", "MA", {}) for order in range(1, n_actions + 1)])
+
+    five = make(5)
+    assert M.select_stories([five, make(4)]) == ((five, "not_applicable"),)
+
+
+def test_the_tables_written_for_two_works(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    rest = [_act(order, "argue", "MA", {}) | {"unit": "one"} for order in (2, 3, 4, 5)]
+    cloning = MAKE | {"order": 9, "placed_after": 0, "unit": "one"}
+    halt = _act(5, "halt", "MA", {}) | {"unit": "one"}
+    facts = {
+        "imdb_id": "tt1",
+        "title": "Series",
+        "units": [{"label": "one"}, {"label": "two"}],
+        "participants": [MAKER, _person("CL")],
+        "relations": [],
+        "actions": [*rest[:3], halt, cloning, *[action | {"unit": "two", "order": 20 + i} for i, action in
+                    enumerate([*rest, halt])]],
+    }  # fmt: skip
+    (tmp_path / "tt1").mkdir()
+    (tmp_path / "tt1" / "facts.json").write_text(json.dumps(facts), encoding="utf-8")
+    (tmp_path / "works.csv").write_text("imdb_id,track\ntt1,full\ntt2,tags_only\n", encoding="utf-8")
+    arguments = ["--works", str(tmp_path / "works.csv"), "--codings", str(tmp_path), "--out", str(tmp_path)]
+    monkeypatch.setattr("sys.argv", ["plot_moves.py", *arguments])
+    M.main()
+    assert (tmp_path / "moves.csv").read_text(encoding="utf-8") == (
+        "imdb_id,title,unit,move,place,order\n"
+        "tt1,Series,one,being_made,1,9\n"
+        "tt1,Series,one,project_destroyed,5,5\n"
+        "tt1,Series,two,project_destroyed,10,24\n"
+    )
+    counts = (tmp_path / "move_counts.csv").read_text(encoding="utf-8").splitlines()
+    assert counts[0] == "move,n_stories,n_works"
+    assert "being_made,1,1" in counts
+    assert "project_destroyed,2,1" in counts

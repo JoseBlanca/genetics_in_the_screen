@@ -36,16 +36,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "DO",
@@ -79,19 +70,10 @@
    ],
    "affiliation": "military",
    "narrative_role": "minor",
-   "attitude_to_own_work": "not_stated",
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "KU",
@@ -127,11 +109,6 @@
    ],
    "affiliation": "military",
    "narrative_role": "antagonist",
-   "attitude_to_own_work": "committed",
-   "fixation": "obsessive",
-   "trait_basis": {
-    "fixation": "label"
-   },
    "changes": [
     {
      "trait": "affiliation",
@@ -169,17 +146,19 @@
      "because_of": [
       "development"
      ]
+    },
+    {
+     "trait": "origin",
+     "value": "altered",
+     "after": 3,
+     "because_of": [
+      3
+     ]
     }
    ],
    "units": [
     "not_applicable"
-   ],
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "mental_state": "not_stated"
+   ]
   },
   {
    "id": "GU",
@@ -189,7 +168,7 @@
    ],
    "hybrid": "no",
    "collectivity": "group",
-   "origin": "engineered",
+   "origin": "altered",
    "genetic_status": [
     "trait_variant"
    ],
@@ -212,16 +191,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "VI",
@@ -251,16 +221,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "CL",
@@ -290,16 +251,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "LA",
@@ -329,16 +281,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "MO",
@@ -368,16 +311,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "ID",
@@ -735,7 +669,8 @@
   {
    "order": 6,
    "agents": [
-    "KU"
+    "KU",
+    "CL"
    ],
    "agency": "intentional",
    "act": "damage",
@@ -1225,6 +1160,32 @@
    "chosen": "not_applicable",
    "alternative": "imposed",
    "why": "selected individuals, at least one agreeing; no intervention ordinary people meet"
+  }
+ ],
+ "revision": [
+  {
+   "rule": 5,
+   "where": "participant GU",
+   "field": "origin",
+   "before": "engineered",
+   "after": "altered",
+   "reason": "Existing people changed before the story, not designed from the start: \"genetically altering and augmenting selected individuals from different Soviet nationalities\"."
+  },
+  {
+   "rule": 5,
+   "where": "participant KU",
+   "field": "changes",
+   "before": "no origin change",
+   "after": "{\"trait\": \"origin\", \"value\": \"altered\", \"after\": 3, \"because_of\": [3]}",
+   "reason": "His own bombing changed him by accident: \"The chemicals released in the explosion altered his body's genetic structure.\""
+  },
+  {
+   "rule": 7,
+   "where": "action 6",
+   "field": "agents",
+   "before": "KU",
+   "after": "KU, CL",
+   "reason": "The cloned army made and deployed as a weapon (actions 4 and 5) attacks on Kuratov's orders: \"You are ready, my clone army, my children\", then he \"invades Moscow\"."
   }
  ]
 }

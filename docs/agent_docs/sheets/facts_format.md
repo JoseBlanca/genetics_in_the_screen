@@ -22,6 +22,11 @@ What each value means: `facts.md`.
 | `proposals` | `[]` or `{"slot", "term", "definition", "why"}` |
 | `doubts` | `[]` or `{"where", "chosen", "alternative", "why"}` |
 
+Only in a coding revised after it was settled (a coder never writes them): `revision`, the list of
+changes (`{"rule", "where", "field", "before", "after", "reason"}`); and on an action added then,
+`placed_after`, the `order` of the action it follows in the story (0: before all). Other files cite
+the `order` numbers, so an added action takes the next free one, at the end of the list.
+
 ### Concrete participant
 
 `id`, `name`, `units` (unit labels; `["not_applicable"]` outside units), `kind` (list), `hybrid`,

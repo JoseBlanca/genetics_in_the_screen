@@ -35,9 +35,6 @@
    ],
    "affiliation": "independent",
    "narrative_role": "antagonist",
-   "attitude_to_own_work": "regretful",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
    "changes": [],
    "evidence": [
     "The investigation leads them to Andre Hughes, a local resident and former doctor [fandom_1].",
@@ -46,13 +43,7 @@
    ],
    "units": [
     "not_applicable"
-   ],
-   "trait_basis": {},
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   ]
   },
   {
    "id": "EV",
@@ -84,16 +75,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "BH",
@@ -104,7 +86,7 @@
    ],
    "hybrid": "yes",
    "collectivity": "single",
-   "origin": "engineered",
+   "origin": "altered",
    "genetic_status": [
     "trait_variant"
    ],
@@ -133,16 +115,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "changes": []
   },
   {
    "id": "WB",
@@ -168,13 +141,6 @@
    ],
    "affiliation": "civil_government",
    "narrative_role": "protagonist",
-   "attitude_to_own_work": "not_stated",
-   "life_outside_work": "not_stated",
-   "method": "not_stated",
-   "manner": "eccentric",
-   "trait_basis": {
-    "manner": "plot"
-   },
    "evidence": [
     "Tells Peter \"I plan to urinate in 23 minutes\" because he cannot feel his hand after touching the paralytic goop [dialogue]",
     "\"We're all victims of our own gene pool. Someone must have peed in yours.\" [dialogue]"
@@ -182,11 +148,7 @@
    "units": [
     "not_applicable"
    ],
-   "changes": [],
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "PB",
@@ -218,16 +180,7 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
-   "changes": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "changes": []
   },
   {
    "id": "OD",
@@ -256,17 +209,8 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
    "changes": [],
-   "evidence": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "evidence": []
   },
   {
    "id": "RA",
@@ -295,17 +239,8 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
    "changes": [],
-   "evidence": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_stated",
-   "practical_sense": "not_stated",
-   "warmth": "not_stated",
-   "fixation": "not_stated",
-   "mental_state": "not_stated"
+   "evidence": []
   },
   {
    "id": "VI",
@@ -334,17 +269,8 @@
    "units": [
     "not_applicable"
    ],
-   "trait_basis": {},
    "changes": [],
-   "evidence": [],
-   "attitude_to_own_work": "not_applicable",
-   "life_outside_work": "not_applicable",
-   "method": "not_applicable",
-   "manner": "not_applicable",
-   "practical_sense": "not_applicable",
-   "warmth": "not_applicable",
-   "fixation": "not_applicable",
-   "mental_state": "not_applicable"
+   "evidence": []
   },
   {
    "id": "KN",
@@ -465,7 +391,8 @@
     "none"
    ],
    "trait": [
-    "identity"
+    "identity",
+    "kinship"
    ],
    "purpose": [
     "protect"
@@ -704,7 +631,8 @@
     "molecular_test"
    ],
    "trait": [
-    "identity"
+    "identity",
+    "kinship"
    ],
    "purpose": [
     "identify"
@@ -1274,6 +1202,32 @@
    "chosen": "13",
    "alternative": "about 10",
    "why": "two opposed argue acts and the declined test are short but each moves the thread"
+  }
+ ],
+ "revision": [
+  {
+   "rule": 5,
+   "where": "participant BH",
+   "field": "origin",
+   "before": "engineered",
+   "after": "altered",
+   "reason": "An existing fetus changed later, not designed from the start: Hughes \"genetically altered the baby in the womb to ensure its survival\"."
+  },
+  {
+   "rule": 9,
+   "where": "action 2",
+   "field": "trait",
+   "before": "[\"identity\"]",
+   "after": "[\"identity\", \"kinship\"]",
+   "reason": "What he hides is also that the creature is his son: the baby's \"casket is empty\", he claims to live alone, and Peter says \"He must have realized that it was his son\"."
+  },
+  {
+   "rule": 9,
+   "where": "action 6",
+   "field": "trait",
+   "before": "[\"identity\"]",
+   "after": "[\"identity\", \"kinship\"]",
+   "reason": "The DNA test he \"refuses to provide a blood sample for\" would show his tie to the creature whose \"human DNA. Male\" was found: it \"was his son\"."
   }
  ]
 }

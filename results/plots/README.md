@@ -77,12 +77,28 @@ In `groups/members.csv` and `group_moves.csv` the groups are numbered from the l
    story asks whether character comes from the genes; they learn their origin.
 4. **The germ** (10): a germ is made and gets loose, a cure is sought, the maker falls.
 
-## Open
+## The rules as a check on the readers
 
-- The rule script (`code/analysis/plot_moves.py`) finds 58% of the readers' "yes" marks. In a check of
-  87 misses (`runs/plots/coding_gaps/`), 18 were the script's fault (mostly not following
-  `caused_by` and products across storylines), 36 the sheet's (five changes now pending, items 5-9 of
-  `runs/codification/pending_problems.md`), 21 coders' slips and 12 doubtful reader marks. Fix and
-  test the script only once the pending changes are in the sheets and the trial codings are revised
-  to match: then it can be checked against the readers' marks of the same 120 stories, and could
-  replace the agent reading for new works.
+`code/analysis/plot_moves.py` finds the moves in the coded facts, with no agent reading the story. After the
+trial codings were revised (plan before batch 2, step 2) its rules were rewritten (2026-12-20), tuned on half
+of the works and scored on the other half (`runs/codification/revision_b2/score_plot_rules.py`):
+
+| on the half not used for tuning (65 stories) | found of the readers' "yes" | right when found |
+|---|---|---|
+| old rules, revised codings | 58% | 90% |
+| new rules, before the code review | 69% | 90% |
+| after the code review | 70% | 91% |
+
+The reviewers saw the marks of both halves, so the middle row is the clean score. On all 120 stories: 73% and 92%.
+
+- Placing each story in the plot whose stories it is nearest to on average, its own work left out
+  (`runs/codification/revision_b2/place_by_rules.py`), the rules' moves give the readers' plot for 94 of 120
+  stories; the readers' own moves give it for 109. Of the 26 others, 12 are creature stories placed with the
+  germ. The 120 include the works used for tuning.
+- So the rules stay a cross-check: the groups use the readers' marks. Still often missed: the project
+  destroyed (about half; the sheet asks for it as its own act, `halt`, and coders often leave it out), the
+  creation dies, the creation ends free, and character on trial.
+- Looser than the definitions: any knowledge found or told counts as `truth_out`, since the hiding is often not
+  coded (103 of the 120 stories have the move, so it tells little); healing a creation by any means counts as
+  `cure_sought`. An idea on trial that no action names counts from the first action of the work.
+- In `moves.csv`, `place` is the action's place in the story and `order` its number in the coding.
