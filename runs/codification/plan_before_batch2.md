@@ -29,3 +29,8 @@ describe the sample, not the corpus; weighting by 1/p would make them describe t
 **State, 2026-12-20:** steps 1 to 3 are done. The pies and the groupings did not change, nor did any motive count;
 the plot rules are a cross-check, not a replacement for the readers (`results/plots/README.md`). Step 4 waits for
 the curator.
+
+**2026-12-21:** step 4 done. The curator kept the trial's design and approved the draw
+(`runs/codification/batch2/works.md`, seed 20261221, from the entries committed at 901dcf78; the uncommitted new
+titles left out). No work before 1960 is left to draw, so their places went to 1960-1989. Step 5, the coding,
+waits for the curator's go.
