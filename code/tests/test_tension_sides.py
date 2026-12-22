@@ -291,6 +291,31 @@ def test_the_left_hand_good_is_pole_1(tmp_path: Path) -> None:
     ]
 
 
+def test_the_bars_and_the_dot_have_axes_of_their_own(tmp_path: Path) -> None:
+    """The curator, 2026-12-22: the bars' shares labelled apart from the dot's positions."""
+    svg = _svg(tmp_path)
+    # the dot's axis above the rows, the bars' below them (3 rows: they end at 150 + 3 · 56 = 318)
+    assert (
+        "<text x='520.0' y='108' font-size='11' text-anchor='middle' fill='#6b6b6b'>dot: mean position</text>"
+        in svg
+    )
+    assert ">50: undecided</text>" in svg
+    assert (
+        "<text x='520.0' y='342' font-size='11' text-anchor='middle' fill='#6b6b6b'>"
+        "bar: share of the tension's storylines, from the centre</text>"
+    ) in svg
+    bar_ticks = re.findall(
+        r"<text x='([0-9.]+)' y='328' font-size='11' text-anchor='middle' fill='#6b6b6b'>([^<]+)<", svg
+    )
+    assert bar_ticks == [
+        ("330.0", "100%"),
+        ("425.0", "50%"),
+        ("520.0", "0"),
+        ("615.0", "50%"),
+        ("710.0", "100%"),
+    ]
+
+
 def test_no_row_is_faded(tmp_path: Path) -> None:
     """The curator, 2026-12-22: no tension is drawn faded."""
     pairs = _pairs(_tiny(tmp_path))

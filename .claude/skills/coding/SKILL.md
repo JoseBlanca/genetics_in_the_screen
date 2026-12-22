@@ -203,8 +203,9 @@ Errors never pass silently.
 - **The statistics use pandas, scipy and statsmodels** (the curator, 2026-12-20; pandas 3.1.2,
   scipy 1.18.1, statsmodels 0.15.0). pandas was chosen over polars because statsmodels is built on
   it and has the models for rows grouped in works; speed does not matter at this size. Not polars
-  beside it: one table library. A DataFrame is a value like any other: a function does not change
-  the one it receives (no `inplace=True`, no assignment into an argument's columns), and returns a
+  beside it: one table library. numpy, under all three, is declared too (the curator, 2026-12-22;
+  numpy 2.5.5), so a script that imports it does not rest on pandas pulling it in. A DataFrame is
+  a value like any other: a function does not change the one it receives (no `inplace=True`, no assignment into an argument's columns), and returns a
   new one. Sentinel columns are read as strings and parsed into the column's enum values, never
   left to pandas' guessing of missing values (`keep_default_na=False`, `dtype=str` on `read_csv`).
   A join uses `merge(..., validate=...)` with the shape it expects.

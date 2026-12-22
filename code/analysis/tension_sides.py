@@ -239,6 +239,7 @@ LEGEND = (
     (GREY, "undecided: compromise, open, tragic, or both ways"),
     (ORANGE, "sides with the right-hand good"),
 )
+BAR_TICKS = ((-1, "100%"), (-0.5, "50%"), (0, "0"), (0.5, "50%"), (1, "100%"))  # shares to each side
 LEGEND_CHAR = 6.6  # pixels per character of a legend label, guessed for the font at 12px
 
 
@@ -252,15 +253,22 @@ def _calc_x_of_position(position: float) -> float:
     return _calc_x_of_share((position - POSITION_UNDECIDED) / POSITION_UNDECIDED)
 
 
-def _format_axis(height: int) -> list[str]:
+def _format_axes(n_rows: int) -> list[str]:
+    """The legend; the dot's axis above the rows (positions 0, 50, 100) and the bars' below them (shares of a
+    tension's storylines to each side of the centre), labelled apart (the curator, 2026-12-22)."""
+    rows_end = TOP + ROW * n_rows
     parts = []
     x = 20.0
     for colour, label in LEGEND:
         parts.append(
-            f"<rect x='{x:.1f}' y='{TOP - 62}' width='14' height='14' rx='2' fill='{colour}'/>"
-            f"<text x='{x + 20:.1f}' y='{TOP - 51}' font-size='12' fill='{INK}'>{label}</text>"
+            f"<rect x='{x:.1f}' y='{TOP - 72}' width='14' height='14' rx='2' fill='{colour}'/>"
+            f"<text x='{x + 20:.1f}' y='{TOP - 61}' font-size='12' fill='{INK}'>{label}</text>"
         )
         x += 20 + LEGEND_CHAR * len(label) + 26
+    parts.append(
+        f"<text x='{_calc_x_of_share(0):.1f}' y='{TOP - 42}' font-size='11' text-anchor='middle' fill='{FAINT}'>"
+        "dot: mean position</text>"
+    )
     for position, label in (
         (0, "0: all for the left good"),
         (POSITION_UNDECIDED, "50: undecided"),
@@ -273,9 +281,18 @@ def _format_axis(height: int) -> list[str]:
             else "stroke='#ececec'"
         )
         parts.append(
-            f"<line x1='{x}' x2='{x}' y1='{TOP - 22}' y2='{height - 58}' {style}/>"
+            f"<line x1='{x}' x2='{x}' y1='{TOP - 22}' y2='{rows_end - 10}' {style}/>"
             f"<text x='{x}' y='{TOP - 28}' font-size='11' text-anchor='middle' fill='{FAINT}'>{label}</text>"
         )
+    for share, label in BAR_TICKS:
+        parts.append(
+            f"<text x='{_calc_x_of_share(share):.1f}' y='{rows_end + 10}' font-size='11' text-anchor='middle' "
+            f"fill='{FAINT}'>{label}</text>"
+        )
+    parts.append(
+        f"<text x='{_calc_x_of_share(0):.1f}' y='{rows_end + 24}' font-size='11' text-anchor='middle' fill='{FAINT}'>"
+        "bar: share of the tension's storylines, from the centre</text>"
+    )
     parts.append(
         f"<text x='{COUNTS_X}' y='{TOP - 42}' font-size='11' text-anchor='end' fill='{FAINT}'>storylines</text>"
         f"<text x='{COUNTS_X}' y='{TOP - 28}' font-size='11' text-anchor='end' fill='{FAINT}'>left · undecided · right</text>"
@@ -339,7 +356,7 @@ def _format_row(row: pd.Series, y: int) -> list[str]:
 
 def format_chart_svg(table: pd.DataFrame, *, n_staging: int, n_storylines: int) -> str:
     """The bars, dots, counts and notes."""
-    height = TOP + ROW * len(table) + 70
+    height = TOP + ROW * len(table) + 80
     head = [
         f"<svg xmlns='http://www.w3.org/2000/svg' width='{WIDTH}' height='{height}' viewBox='0 0 {WIDTH} {height}' {FONT}>",
         f"<rect width='{WIDTH}' height='{height}' fill='#ffffff'/>",
@@ -369,7 +386,7 @@ def format_chart_svg(table: pd.DataFrame, *, n_staging: int, n_storylines: int) 
             "tension, rated for portrayal or not; central and secondary tensions. Plain counts.</text>"
         ),
     ]
-    return "\n".join([*head, *_format_axis(height), *rows, *foot, "</svg>"]) + "\n"
+    return "\n".join([*head, *_format_axes(len(table)), *rows, *foot, "</svg>"]) + "\n"
 
 
 # ---- writing ----
