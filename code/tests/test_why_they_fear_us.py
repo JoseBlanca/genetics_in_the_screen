@@ -164,4 +164,47 @@ def test_an_analysis_command_passes_its_inputs_inside_the_build() -> None:
 
 
 def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
-    assert all(path in {W.DRAWS_DIR, W.VOTES_FILE} for analysis in W.ANALYSES for _, path in analysis.inputs)
+    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE}
+    assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
+
+
+def test_the_population_snapshot_has_one_row_per_entry_with_the_fields_the_analyses_read() -> None:
+    entries = [
+        {
+            "imdb_id": "tt2",
+            "type": "episode",
+            "year": 1999,
+            "documentary": "no",
+            "scope": {"groups": ["genetics", "eugenics"], "prominence": "plot_theme"},
+            "episode": {"series_imdb_id": "tt9"},
+            "themes": {"values": ["cloning", "mutants"]},
+        },
+        {
+            "imdb_id": "tt1",
+            "type": "film",
+            "year": 1950,
+            "documentary": "yes",
+            "scope": {"groups": [], "prominence": "not_applicable"},
+            "themes": "pending",
+        },
+    ]
+    assert W.format_population(W.make_population(entries)) == (
+        "imdb_id,type,year,documentary,groups,prominence,series_imdb_id,themes\n"
+        "tt1,film,1950,yes,,not_applicable,not_applicable,pending\n"
+        "tt2,episode,1999,no,genetics|eugenics,plot_theme,tt9,cloning|mutants\n"
+    )
+
+
+def test_an_analysis_that_does_not_read_the_codings_is_not_given_them() -> None:
+    analysis = W.Analysis(
+        name="themes", script=Path("code/t.py"), codings=False, inputs=(("--population", "population.csv"),)
+    )
+    assert W.make_command(analysis, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/t.py",
+        "--population",
+        "/b/inputs/population.csv",
+        "--out",
+        "/b/themes",
+    )

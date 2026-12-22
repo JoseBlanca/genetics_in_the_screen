@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-22T15:15:09 by `uv run code/why_they_fear_us.py` from the code at bc6bbfc3 (changed since the commit). Do not edit: the next run replaces this folder.
+Built 2026-12-22T15:38:48 by `uv run code/why_they_fear_us.py` from the code at d43a9948 (changed since the commit). Do not edit: the next run replaces this folder.
 
 ## The works: 192 works
 
@@ -10,9 +10,10 @@ Built 2026-12-22T15:15:09 by `uv run code/why_they_fear_us.py` from the code at 
 | runs/codification/batch2/fresh | 90e3104e 2026-12-21 | 3 |
 | runs/codification/batch2/main | 90e3104e 2026-12-21 | 91 |
 
-The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`; `manifest.json` has the sha256 of each.
+The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`; `manifest.json` has the sha256 of each.
 
 ## The analyses
 
 - `portrayal/`
 - `fears/`
+- `themes/`
