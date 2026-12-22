@@ -256,3 +256,14 @@ conflicts, judgements, practitioners_warnings). Decided so far:
 - **Facts, gene-changing experiments** (curator 2026-12-22): two actions, `use` and `modify`; `facts.md` hard cases.
 - **Facts, releases** (curator 2026-12-22): a made germ's release genetic (`biologic`), a made creature's not; `facts.md` hard cases.
 - **Tags** (curator 2026-12-22): escape, human_experimentation, made germs and mutation-plus-breeding clarified in `B/tags.md`.
+- **Settled by the session as clear readings** (curator's instruction, 2026-12-22; marked [R 2026-12-22] in the sheets):
+  judgements J4 (asked before J2; one kind act is not redemption), `contested` vs `unmarked`, `weighs_people_first`,
+  fates (who gets one, entries named); practitioners `overreach`, `attitude_to_own_work`, `mental_state` (scenes over a
+  label, P5), `fixation` (unrelated → `not_shown`), `works_with`; warnings `how`, `sufferers`, `framing`, A7 makers,
+  A2 vs A3, entries in long serials; conflicts "playing God" lines, `claimed_good`, victims and violators, K5 granting.
+- **Tag rules on infections** (known, trial item 16): not a clean code fix (hits also come from `by_heredity` actions
+  and debatable Charité cases); left to the tag adjudicator (batch 2: rule kept 25 times, tagger 153).
+- **Portrayal** (curator 2026-12-22): a cure repairing the same practice's harm, or a side use with no result, does not make it `mixed`; `B/judgements.md` §10. Batch 2 kept (The Fly II, Tekken may be affected in a revision).
+- **AC-H1** (curator 2026-12-22): only for someone the work treats as a person, made monsters included (Stitch); a creature not treated as a person, or how a power was made, opens no entry. `B/conflicts.md`. Batch 2 kept; check its AC-H1 entries for monsters and powers before the what_makes_us analysis.
+- **NV source `made`** (curator 2026-12-22): a made threat with no maker shown; `B/conflicts.md`. No code reads NV `source` yet.
+- **Warnings, rescue harm** (curator 2026-12-22): a harm the work presents as a rescue is not entered (W6b). Batch 2 kept (Daleks tt0562872 and others may hold such entries).

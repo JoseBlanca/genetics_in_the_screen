@@ -88,6 +88,16 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Recently done
 
+- **Batch 2 coded, 2026-12-21/22.** 94 more works (main run 91 settled: 86 full, 5 tags only; fresh check 3), every
+  coder blind as a separate headless session (`runs/codification/batch2/launch_agent.sh`, `run_waves.sh`,
+  `usage_now.sh`). The coding store `works/codings/` holds 192 works (pilot 98 + batch 2 94); `results/codings/`
+  rebuilt from it (the `run` column tells pilot from batch 2; `participants.csv` has `origin_end`,
+  `origin_changed_at`). Costs: `runs/codification/batch2/main/costs.md` (~63M tokens). The curator's scope answers:
+  `runs/codification/batch2/main/scope/curator_answers.md`. The agents' feedback, digested:
+  `runs/codification/batch2/feedback_review/`; the curator's decisions on it are in the sheets ([R 2026-12-22]) and
+  listed at the end of `runs/codification/pending_problems.md`. **Batch 2 keeps the codes of the old rules**; before
+  the analyses check: AC-H1 entries for monsters and powers (`what_makes_us`), the portrayal of *The Fly II* and
+  *Tekken*, warnings entered for rescue harms (W6b), carry-over values of elements cited on both poles.
 - **Discovery pass 3:** 373 titles added, plus 29 nature-vs-nurture titles (`runs/archive/new_titles/`, `runs/archive/new_titles_nn/`). All rated, texted and postered.
 - **Curator review of 54 doubtful scope and rating calls** applied (`runs/archive/review_doubts/`): 15 titles out, eugenics removed from 5.
 - **Data errors fixed** (`runs/archive/fix_data/report.md`). *Frank Herbert's Dune* had the video game's IMDb ID and was moved to tt0142032.
