@@ -30,7 +30,8 @@ facts coder and a second tagger (curator, 2026-12-21); only the first feeds the 
 Practitioners and warnings coders read the settled facts (and judgements) from `<run>/codings/<id>/`,
 copied there when their prompts are rendered. The scope check decides each
 work's track: `out` (no group: nothing more), `tags_only` (nature versus nurture only, with or
-without forensics: enrichment and tags, no portrayal; decision 32) or `full`.
+without forensics: enrichment, facts, conflicts and tags, no portrayal; decision 32, and the curator
+2026-12-22 for facts and conflicts, which give their answer to what makes us) or `full`.
 
 Prompt templates: `docs/agent_docs/prompts/<template>.md`, with {AGENT} {WORKS} {N} {OUTDIR} {RUN}
 {CODINGS} {IDS}, and for the practitioners adjudicator {FIRST} {SECOND} {DISAGREEMENTS}. `check
@@ -74,8 +75,11 @@ STAGES = {
                    "tracks": ("full", "tags_only")},
     "split":      {"coders": 2, "adj": True, "batch": 1, "models": ["opus", "opus", "opus"], "tracks": ("full",),
                    "series_only": True},
-    "facts":      {"coders": 1, "adj": False, "batch": 5, "models": ["opus"], "tracks": ("full",), "double": True},
-    "conflicts":  {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
+    # facts and conflicts also for the nature-nurture works (tags_only), for their AC-H1 answer (curator, 2026-12-22)
+    "facts":      {"coders": 1, "adj": False, "batch": 5, "models": ["opus"], "tracks": ("full", "tags_only"),
+                   "double": True},
+    "conflicts":  {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"],
+                   "tracks": ("full", "tags_only")},
     "judgements": {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
     "tags":       {"coders": 1, "adj": False, "batch": 10, "models": ["sonnet"], "tracks": ("full", "tags_only"),
                    "double": True},
@@ -840,6 +844,8 @@ def cmd_settle(run, allow_errors=False):
         if track in (None, "out"):
             continue
         files = {"scope": run.settled("scope", i), "tags": run.settled("tags", i)}
+        if track == "tags_only":  # nature versus nurture only: no portrayal, but its AC-H1 answer (curator, 2026-12-22)
+            files.update({s: run.settled(s, i) for s in ("facts", "conflicts")})
         if track == "full":
             files.update({s: run.settled(s, i) for s in ("facts", "conflicts", "judgements", "derived",
                                                         "practitioners", "warnings")})

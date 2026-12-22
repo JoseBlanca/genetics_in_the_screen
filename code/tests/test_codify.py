@@ -257,3 +257,11 @@ def test_is_double_needs_the_key(run):
     run.works[1].pop("double_coded")
     with pytest.raises(KeyError):
         run.is_double("tt2")
+
+
+def test_nature_nurture_works_get_facts_and_conflicts_but_no_portrayal_stages() -> None:
+    # The curator, 2026-12-22: tags_only works are coded for their answer to what makes us.
+    for stage in ("facts", "conflicts", "enrich", "tags"):
+        assert "tags_only" in K.STAGES[stage]["tracks"], stage
+    for stage in ("judgements", "practitioners", "warnings", "revise", "split"):
+        assert "tags_only" not in K.STAGES[stage]["tracks"], stage

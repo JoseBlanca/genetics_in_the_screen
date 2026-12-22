@@ -3,10 +3,12 @@
  "run": "runs/codification/batch2/main",
  "settled": "2026-12-22",
  "track": "tags_only",
- "rules_version": "90e3104e 2026-12-21",
+ "rules_version": "facts and conflicts coded 2026-12-22 in runs/codification/nn_batch2 (tags_only track gains them); 90e3104e 2026-12-21",
  "sources": {
   "scope": "runs/codification/batch2/main/scope/settled/tt0087365.scope.json",
-  "tags": "runs/codification/batch2/main/tags/tags-b02-c1/tt0087365.tags.json"
+  "tags": "runs/codification/batch2/main/tags/tags-b02-c1/tt0087365.tags.json",
+  "facts": "runs/codification/nn_batch2/facts/facts-b01-c1/tt0087365.facts.json",
+  "conflicts": "runs/codification/nn_batch2/conflicts/conflicts-b01-adj/tt0087365.conflicts.json"
  },
  "agents": {
   "scope": [
@@ -33,6 +35,30 @@
     "name": "tags-b02-c1",
     "role": "coder",
     "model": "sonnet"
+   }
+  ],
+  "facts": [
+   {
+    "name": "facts-b01-c1",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "conflicts": [
+   {
+    "name": "conflicts-b01-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b01-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b01-adj",
+    "role": "adjudicator",
+    "model": "opus"
    }
   ]
  },
