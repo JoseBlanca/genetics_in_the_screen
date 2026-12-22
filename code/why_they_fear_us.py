@@ -101,6 +101,8 @@ ANALYSES: tuple[Analysis, ...] = (
     ),
     # Nature or not, what the storylines bear out by period; provisional (the curator, 2026-12-22).
     Analysis(name="nature", script=Path("code/analysis/nature_by_period.py")),
+    # Which good the stories side with in each moral tension (the curator, 2026-12-22).
+    Analysis(name="tensions", script=Path("code/analysis/tension_sides.py")),
     # Themes of the whole database over time, with events (the curator, 2026-12-22).
     Analysis(
         name="themes",
