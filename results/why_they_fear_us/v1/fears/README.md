@@ -26,7 +26,7 @@ Written by `code/analysis/fear_wheel.py`; do not edit. The inputs, their runs an
 | A society ranked by genes | 102 |
 | Biological weapons | 86 |
 | Altered human nature | 68 |
-| The creation turns against us | 68 |
+| The creation turns against us | 65 |
 | Defying death | 7 |
 | Fear turned on science | 3 |
 | Other warnings | 14 |
