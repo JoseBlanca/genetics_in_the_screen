@@ -20,6 +20,7 @@ Run: uv run code/analysis/themes_over_time.py --population FILE --out DIR
 
 import argparse
 import csv
+from collections import Counter
 from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
@@ -29,7 +30,16 @@ import pandas as pd
 NA = "not_applicable"
 PENDING = "pending"
 TYPES = ("film", "series", "episode")
-FILM, TV = "film", "tv"
+EPISODE = "episode"
+DOCUMENTARY = ("yes", "no")
+GROUPS = frozenset({"genetics", "eugenics", "nature_nurture", "forensics"})  # works/schema: scope.groups
+PROMINENCE = ("plot_theme", "mention", "not_applicable")  # works/schema: scope.prominence
+# Why an entry is out of scope, in the order of the checks.
+OUT_DOCUMENTARY, OUT_MENTION, OUT_NO_GROUP = (
+    "documentary",
+    "genetics only mentioned",
+    "in no group of the site",
+)
 COLUMNS = ("imdb_id", "type", "year", "documentary", "groups", "prominence", "series_imdb_id", "themes")
 # The thematic tags of the entries (works/schema): any other value is an error.
 TAGS = frozenset(
@@ -141,6 +151,10 @@ def read_population(path: Path) -> pd.DataFrame:
             msg = f"{path}: missing columns {missing}"
             raise ValueError(msg)
         records = list(reader)
+    twice = sorted(i for i, n in Counter(record["imdb_id"] for record in records).items() if n > 1)
+    if twice:
+        msg = f"{path}: entries listed twice: {twice}"
+        raise ValueError(msg)
     rows = []
     for record in records:
         where = f"{path}: entry {record['imdb_id']}"
@@ -150,7 +164,12 @@ def read_population(path: Path) -> pd.DataFrame:
         if record["type"] not in TYPES:
             msg = f"{where}: type {record['type']!r} not in {list(TYPES)}"
             raise ValueError(msg)
-        if record["type"] == "episode" and record["series_imdb_id"] == NA:
+        _check_closed(where, "documentary", record["documentary"], DOCUMENTARY)
+        _check_closed(where, "prominence", record["prominence"], PROMINENCE)
+        groups = tuple(record["groups"].split("|")) if record["groups"] else ()
+        for group in groups:
+            _check_closed(where, "group", group, GROUPS)
+        if record["type"] == EPISODE and record["series_imdb_id"] == NA:
             msg = f"{where}: an episode without its series"
             raise ValueError(msg)
         themes = () if record["themes"] in {"", PENDING} else tuple(record["themes"].split("|"))
@@ -164,7 +183,7 @@ def read_population(path: Path) -> pd.DataFrame:
                 "type": record["type"],
                 "year": int(record["year"]),
                 "documentary": record["documentary"],
-                "groups": tuple(record["groups"].split("|")) if record["groups"] else (),
+                "groups": groups,
                 "prominence": record["prominence"],
                 "series_imdb_id": record["series_imdb_id"],
                 "themes": themes,
@@ -172,6 +191,12 @@ def read_population(path: Path) -> pd.DataFrame:
             }
         )
     return pd.DataFrame(rows)
+
+
+def _check_closed(where: str, column: str, value: str, allowed: Sequence[str] | frozenset[str]) -> None:
+    if value not in allowed:
+        msg = f"{where}: {column} {value!r} not in {sorted(allowed)}"
+        raise ValueError(msg)
 
 
 def _is_in_scope(documentary: str, groups: Sequence[str], prominence: str) -> bool:
@@ -185,31 +210,41 @@ def _is_in_scope(documentary: str, groups: Sequence[str], prominence: str) -> bo
     )
 
 
-def select_in_scope(population: pd.DataFrame) -> tuple[pd.DataFrame, int]:
-    """The entries in scope, and how many were left out. An entry in scope whose tags are pending is an
-    error."""
+def _get_reason_out(documentary: str, groups: Sequence[str]) -> str:
+    """Why an entry out of scope is out."""
+    if documentary == "yes":
+        return OUT_DOCUMENTARY
+    return OUT_MENTION if "genetics" in groups else OUT_NO_GROUP
+
+
+def select_in_scope(population: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, int]]:
+    """The entries in scope, and the entries left out by reason. An entry in scope whose tags are
+    pending is an error."""
+    reasons = dict.fromkeys((OUT_DOCUMENTARY, OUT_MENTION, OUT_NO_GROUP), 0)
     if population.empty:
-        return population, 0
-    keep = [
-        _is_in_scope(d, g, p)
-        for d, g, p in zip(
-            population["documentary"], population["groups"], population["prominence"], strict=True
-        )
-    ]
+        return population, reasons
+    keep = []
+    for documentary, groups, prominence in zip(
+        population["documentary"], population["groups"], population["prominence"], strict=True
+    ):
+        inside = _is_in_scope(documentary, groups, prominence)
+        keep.append(inside)
+        if not inside:
+            reasons[_get_reason_out(documentary, groups)] += 1
     kept = population[keep].reset_index(drop=True)
     untagged = sorted(kept.loc[~kept["tagged"], "imdb_id"])
     if untagged:
         msg = f"entries in scope with their tags pending: {untagged}"
         raise ValueError(msg)
-    return kept, len(population) - len(kept)
+    return kept, reasons
 
 
 def make_works(population: pd.DataFrame) -> pd.DataFrame:
-    """One row per work (work, year, kind, themes, n_entries), sorted by work: a series and its episodes
-    together, dated by the earliest year, with the union of their tags."""
+    """One row per work (work, year, themes), sorted by work: a series and its episodes in scope
+    together, dated by the earliest year among them, with the union of their tags."""
     work = [
-        s if t == "episode" else i
-        for i, t, s in zip(
+        series if entry_type == EPISODE else imdb_id
+        for imdb_id, entry_type, series in zip(
             population["imdb_id"], population["type"], population["series_imdb_id"], strict=True
         )
     ]
@@ -218,11 +253,10 @@ def make_works(population: pd.DataFrame) -> pd.DataFrame:
         {
             "work": list(grouped.groups),
             "year": grouped["year"].min().to_list(),
-            "kind": [FILM if set(types) == {FILM} else TV for types in grouped["type"].agg(tuple)],
             "themes": [
-                tuple(sorted({tag for tags in ts for tag in tags})) for ts in grouped["themes"].agg(tuple)
+                tuple(sorted({tag for tags in entry_tags for tag in tags}))
+                for entry_tags in grouped["themes"].agg(tuple)
             ],
-            "n_entries": grouped.size().to_list(),
         }
     )
 
@@ -262,12 +296,14 @@ def count_by_period(works: pd.DataFrame) -> pd.DataFrame:
 FONT = "font-family='system-ui, -apple-system, Segoe UI, sans-serif'"
 GREY = "#8a8984"
 WIDTH, LEFT, RIGHT, TOP, PANEL, GAP = 790, 260, 60, 116, 96, 40
-SHARE_MAX = 0.8  # the theme panels' common scale (no share above it in the data; a higher one is clipped)
+SHARE_MAX = 0.8  # the theme panels' common scale; a share above it is an error (widen the scale)
+WORKS_SCALE_MIN, WORKS_SCALE_STEP = 400, 100  # the works panel's scale: at least 400, in steps of 100
 INK, MUTED = "#1a1a1a", "#6b6b6b"
 ROOM_ABOVE = 44  # pixels above a point an arrow from the top needs; with less it comes from below
 
 
-def _xs() -> list[float]:
+def _calc_xs() -> list[float]:
+    """The x of each period's point."""
     return [LEFT + 18 + j * (WIDTH - LEFT - RIGHT - 36) / (len(PERIODS) - 1) for j in range(len(PERIODS))]
 
 
@@ -285,7 +321,7 @@ def _format_panel(
     hollow: Sequence[bool],
 ) -> tuple[list[str], list[float]]:
     """A panel: its name, grid, filled line and labelled points; and the points' y."""
-    xs = _xs()
+    xs = _calc_xs()
     parts = [
         (
             f"<text x='{LEFT - 44}' y='{y0 + PANEL / 2 - 2}' font-size='13.5' font-weight='600' text-anchor='end' "
@@ -324,7 +360,7 @@ def _format_event(y0: float, ys: Sequence[float], theme: Theme) -> list[str]:
     """A dashed arrow onto the point of the event's period, its label beside it; from below when the
     point is near the panel's top."""
     j = [name for name, _ in PERIODS].index(get_period(theme.event_year))
-    x, y_point = _xs()[j], ys[j]
+    x, y_point = _calc_xs()[j], ys[j]
     dash = "stroke='#3d3d3d' stroke-width='1.3' stroke-dasharray='3 2'"
     head = "fill='none' stroke='#3d3d3d' stroke-width='1.5'"
     label = f"font-size='11' font-style='italic' fill='#3d3d3d'>{theme.event}</text>"
@@ -342,34 +378,30 @@ def _format_event(y0: float, ys: Sequence[float], theme: Theme) -> list[str]:
     ]
 
 
-def format_chart_svg(table: pd.DataFrame, n_works: int) -> str:
-    """The chart: the works per period on top (grey), then one panel per theme on one scale."""
+def _get_n_period(table: pd.DataFrame) -> list[int]:
     periods = [name for name, _ in PERIODS]
-    n_period = (
+    return (
         table.drop_duplicates("period").set_index("period")["n_period"].reindex(periods).astype(int).to_list()
     )
+
+
+def _format_theme_panels(table: pd.DataFrame, n_period: Sequence[int]) -> tuple[list[str], float]:
+    """The theme panels under the works panel, each with its event; and the bottom of the last."""
+    periods = [name for name, _ in PERIODS]
     hollow = [n < SMALL_PERIOD for n in n_period]
-    top = max(400, (max(n_period) // 100 + 1) * 100)
-    parts, _ = _format_panel(
-        y0=TOP,
-        title="Works",
-        subtitle="per period",
-        colour=GREY,
-        values=n_period,
-        top=top,
-        labels=[str(n) for n in n_period],
-        tips=[f"{p}: {n} works" for p, n in zip(periods, n_period, strict=True)],
-        ticks=[(0, "0"), (top / 2, f"{top // 2}"), (top, f"{top}")],
-        hollow=[False] * len(periods),
-    )
+    parts: list[str] = []
     y0 = TOP
     for theme in THEMES:
         y0 += PANEL + GAP
         rows = table[table["theme"] == theme.key].set_index("period").reindex(periods)
-        shares = [float(s) if s != NA else 0.0 for s in rows["share"]]
+        shares = [float(share) if share != NA else 0.0 for share in rows["share"]]
+        above = [period for period, share in zip(periods, shares, strict=True) if share > SHARE_MAX]
+        if above:
+            msg = f"{theme.key}: share above the scale ({SHARE_MAX:.0%}) in {above}"
+            raise ValueError(msg)
         tips = [
-            f"{theme.name}, {p}: {k} of {n} works"
-            for p, k, n in zip(periods, rows["n_works"], n_period, strict=True)
+            f"{theme.name}, {period}: {n_theme} of {n_works} works"
+            for period, n_theme, n_works in zip(periods, rows["n_works"], n_period, strict=True)
         ]
         panel, ys = _format_panel(
             y0=y0,
@@ -378,29 +410,56 @@ def format_chart_svg(table: pd.DataFrame, n_works: int) -> str:
             colour=theme.colour,
             values=shares,
             top=SHARE_MAX,
-            labels=[f"{s:.0%}" for s in shares],
+            labels=[f"{share:.0%}" for share in shares],
             tips=tips,
-            ticks=[(0, "0%"), (0.4, "40%"), (0.8, "80%")],
+            ticks=[(0, "0%"), (SHARE_MAX / 2, f"{SHARE_MAX / 2:.0%}"), (SHARE_MAX, f"{SHARE_MAX:.0%}")],
             hollow=hollow,
         )
         parts += panel + _format_event(y0, ys, theme)
-    y_axis = y0 + PANEL + 20
+    return parts, y0 + PANEL
+
+
+def _format_small_periods(periods: Sequence[str], n_period: Sequence[int]) -> str:
+    small = [f"{period} ({n})" for period, n in zip(periods, n_period, strict=True) if n < SMALL_PERIOD]
+    return f"periods of fewer than {SMALL_PERIOD} works, drawn hollow: {', '.join(small)}" if small else ""
+
+
+def format_chart_svg(table: pd.DataFrame, n_works: int) -> str:
+    """The chart: the works per period on top (grey), then one panel per theme on one scale."""
+    periods = [name for name, _ in PERIODS]
+    n_period = _get_n_period(table)
+    top = max(WORKS_SCALE_MIN, (max(n_period) // WORKS_SCALE_STEP + 1) * WORKS_SCALE_STEP)
+    parts, _ = _format_panel(
+        y0=TOP,
+        title="Works",
+        subtitle="per period",
+        colour=GREY,
+        values=n_period,
+        top=top,
+        labels=[str(n) for n in n_period],
+        tips=[f"{period}: {n} works" for period, n in zip(periods, n_period, strict=True)],
+        ticks=[(0, "0"), (top / 2, f"{top // 2}"), (top, f"{top}")],
+        hollow=[False] * len(periods),
+    )
+    panels, bottom = _format_theme_panels(table, n_period)
+    parts += panels
+    y_axis = bottom + 20
     parts += [
         f"<text x='{x:.1f}' y='{y_axis}' font-size='11.5' text-anchor='middle' fill='#4a4a4a'>"
-        f"{p.replace('before ', 'pre-')}</text>"
-        for x, p in zip(_xs(), periods, strict=True)
+        f"{period.replace('before ', 'pre-')}</text>"
+        for x, period in zip(_calc_xs(), periods, strict=True)
     ]
     height = y_axis + 40
-    small = [f"{p} ({n})" for p, n, h in zip(periods, n_period, hollow, strict=True) if h]
     notes = [
         (
-            f"{n_works} works in the database (no documentaries; a series counts once, in the decade it started). "
-            "Themes are AI-assigned tags."
+            f"{n_works} works in scope (no documentaries, no works where genetics is only mentioned); a series counts "
+            "once, dated by its earliest entry."
         ),
-        "The theme panels share one scale. Arrows: events, at the point of their period.",
+        "Themes are AI-assigned tags; a work can have several. Panels share one scale. Arrows: events, at their period.",
     ]
+    small = _format_small_periods(periods, n_period)
     if small:
-        notes.append(f"Hollow points: periods of fewer than {SMALL_PERIOD} works: {', '.join(small)}.")
+        notes.append(small[0].upper() + small[1:] + ".")
     head = [
         f"<svg xmlns='http://www.w3.org/2000/svg' width='{WIDTH}' height='{height:.0f}' viewBox='0 0 {WIDTH} {height:.0f}' {FONT}>",
         f"<rect width='{WIDTH}' height='{height:.0f}' fill='#ffffff'/>",
@@ -422,23 +481,30 @@ def format_chart_svg(table: pd.DataFrame, n_works: int) -> str:
 # ---- writing ----
 
 
-def format_readme(*, n_entries: int, n_left_out: int, n_works: int) -> str:
+def format_readme(*, n_entries: int, left_out: dict[str, int], n_works: int, n_period: Sequence[int]) -> str:
     """The README of the analysis folder."""
-    left_out = "entry" if n_left_out == 1 else "entries"
+    n_out = sum(left_out.values())
+    documentaries = "documentary" if left_out[OUT_DOCUMENTARY] == 1 else "documentaries"
+    small = _format_small_periods([name for name, _ in PERIODS], n_period)
     lines = [
         "# Themes of genetics fiction over time",
         "",
         "Written by `code/analysis/themes_over_time.py`; do not edit. Its input is `../inputs/population.csv`, a",
         "snapshot of every entry of the database (see `../manifest.json`).",
         "",
-        f"- {n_works} works from {n_entries} entries in scope ({n_left_out} {left_out} out of scope: documentaries, and",
-        "  works where genetics is only mentioned and that are in neither the eugenics nor the nature-nurture group).",
-        "- A series and its episodes are one work, dated by the earliest year among them, with all their tags.",
+        (
+            f"- {n_works} works from {n_entries} entries in scope, the draws' scope ({n_out} "
+            f"{'entry' if n_out == 1 else 'entries'} out of scope: {left_out[OUT_DOCUMENTARY]} {documentaries}, "
+            f"{left_out[OUT_MENTION]} with genetics only mentioned, {left_out[OUT_NO_GROUP]} in no group of the site)."
+        ),
+        "- The scope is applied to each entry, as in the draws; then a series and its episodes in scope are one",
+        "  work, dated by the earliest year among them, with the union of their tags. An episode out of scope",
+        "  neither dates its series nor adds its tags.",
         "- Themes: the entries' thematic tags (AI-assigned; about a third double-coded and agreed or adjudicated;",
         "  none reviewed by the curator). Eugenics or nature vs nurture: a work with either tag (the curator,",
-        "  2026-12-22).",
+        "  2026-12-22). A work can carry several themes, so the panels do not add up.",
         "- The whole database, not the coded sample: what the collection holds, not all fiction ever made.",
-        "- Periods: the decades, those before 1960 merged; the first two are small and drawn hollow.",
+        "- Periods: the decades, those before 1960 merged" + (f"; {small}." if small else "."),
         "- Events (the curator, 2026-12-22), each on the point of its period: "
         + "; ".join(f"{theme.name}: {theme.event}" for theme in THEMES)
         + ".",
@@ -450,7 +516,7 @@ def format_readme(*, n_entries: int, n_left_out: int, n_works: int) -> str:
 def run(*, population: Path, out: Path) -> None:
     """Read the population, count the works by period and theme, write the chart, the table, the README."""
     entries = read_population(population)
-    in_scope, n_left_out = select_in_scope(entries)
+    in_scope, left_out = select_in_scope(entries)
     if in_scope.empty:
         msg = f"{population}: no entry in scope"
         raise ValueError(msg)
@@ -460,11 +526,12 @@ def run(*, population: Path, out: Path) -> None:
     (out / "themes_over_time.svg").write_text(format_chart_svg(table, len(works)), encoding="utf-8")
     table.to_csv(out / "themes_by_period.csv", index=False, lineterminator="\n")
     (out / "README.md").write_text(
-        format_readme(n_entries=len(in_scope), n_left_out=n_left_out, n_works=len(works)), encoding="utf-8"
+        format_readme(
+            n_entries=len(in_scope), left_out=left_out, n_works=len(works), n_period=_get_n_period(table)
+        ),
+        encoding="utf-8",
     )
-    print(
-        f"themes over time: {len(works)} works from {len(in_scope)} entries; {n_left_out} entries out of scope"
-    )
+    print(f"themes over time: {len(works)} works from {len(in_scope)} entries; out of scope: {left_out}")
 
 
 def main() -> None:

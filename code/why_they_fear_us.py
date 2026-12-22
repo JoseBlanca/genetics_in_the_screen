@@ -70,14 +70,21 @@ SUBPROCESS_TIMEOUT = 600  # seconds; the slowest step, the codings tables, takes
 log = logging.getLogger(__name__)
 
 
+class Codings(StrEnum):
+    """Whether an analysis reads the codings tables (and is given `--codings`)."""
+
+    READ = "read"
+    NOT_READ = "not read"
+
+
 @dataclass(frozen=True, slots=True)
 class Analysis:
-    """One kept analysis: a script that takes `--out DIR`, `--codings DIR` when `codings`, and for each of
+    """One kept analysis: a script that takes `--out DIR`, `--codings DIR` when it reads them, and for each of
     `inputs` (flag, path inside the build's `inputs/`) that flag with that path."""
 
     name: str
     script: Path
-    codings: bool = True
+    codings: Codings = Codings.READ
     inputs: tuple[tuple[str, str], ...] = ()
 
 
@@ -95,7 +102,7 @@ ANALYSES: tuple[Analysis, ...] = (
     Analysis(
         name="themes",
         script=Path("code/analysis/themes_over_time.py"),
-        codings=False,
+        codings=Codings.NOT_READ,
         inputs=(("--population", POPULATION_FILE),),
     ),
 )
@@ -251,31 +258,44 @@ def format_votes(votes: Iterable[tuple[str, str, str]]) -> str:
 
 def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ...]:
     """The command that runs an analysis on a build: its codings tables, its extra inputs, its folder."""
-    codings = ("--codings", str(tables)) if analysis.codings else ()
+    codings = ("--codings", str(tables)) if analysis.codings is Codings.READ else ()
     extra = (part for flag, path in analysis.inputs for part in (flag, str(built / "inputs" / path)))
     return ("uv", "run", str(analysis.script), *codings, *extra, "--out", str(built / analysis.name))
 
 
+def _get_series(entry: Mapping[str, object]) -> str:
+    """An episode's series id; `not_applicable` for a film or a series (their `episode` says so)."""
+    if entry["type"] != "episode":
+        return "not_applicable"
+    episode = entry["episode"]
+    if not isinstance(episode, Mapping) or "series_imdb_id" not in episode:
+        msg = f"entry {entry['imdb_id']}: an episode without its series"
+        raise ValueError(msg)
+    return str(episode["series_imdb_id"])
+
+
 def make_population(entries: Iterable[Mapping[str, object]]) -> tuple[tuple[str, ...], ...]:
     """One row per entry (POPULATION_COLUMNS), sorted by id: the fields the analyses of the whole
-    database read. Lists are joined with `|`; tags still pending stay `pending`."""
+    database read. Lists are joined with `|`; tags still pending stay `pending`. An entry whose scope
+    is not yet set, or an episode without its series, is an error naming the entry."""
     rows = []
     for entry in entries:
-        scope = cast("Mapping[str, object]", entry["scope"])
-        themes = entry["themes"]
-        episode = cast("Mapping[str, object]", entry.get("episode") or {})  # only episodes have one
+        scope, themes = entry["scope"], entry["themes"]
+        if not isinstance(scope, Mapping):
+            msg = f"entry {entry['imdb_id']}: scope {scope!r} is not set"
+            raise TypeError(msg)
+        groups = cast("list[str]", scope["groups"])  # the schema: scope.groups is a list of strings
+        tags = cast("list[str]", themes["values"]) if isinstance(themes, Mapping) else None  # schema: a list
         rows.append(
             (
                 str(entry["imdb_id"]),
                 str(entry["type"]),
                 str(entry["year"]),
                 str(entry["documentary"]),
-                "|".join(cast("list[str]", scope["groups"])),
+                "|".join(groups),
                 str(scope["prominence"]),
-                str(episode["series_imdb_id"]) if entry["type"] == "episode" else "not_applicable",
-                "|".join(cast("Mapping[str, list[str]]", themes)["values"])
-                if isinstance(themes, Mapping)
-                else str(themes),
+                _get_series(entry),
+                "|".join(tags) if tags is not None else str(themes),
             )
         )
     return tuple(sorted(rows))

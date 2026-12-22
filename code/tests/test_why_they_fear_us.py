@@ -184,6 +184,7 @@ def test_the_population_snapshot_has_one_row_per_entry_with_the_fields_the_analy
             "type": "film",
             "year": 1950,
             "documentary": "yes",
+            "episode": "not_applicable",
             "scope": {"groups": [], "prominence": "not_applicable"},
             "themes": "pending",
         },
@@ -196,15 +197,29 @@ def test_the_population_snapshot_has_one_row_per_entry_with_the_fields_the_analy
 
 
 def test_an_analysis_that_does_not_read_the_codings_is_not_given_them() -> None:
-    analysis = W.Analysis(
-        name="themes", script=Path("code/t.py"), codings=False, inputs=(("--population", "population.csv"),)
-    )
-    assert W.make_command(analysis, Path("/b/inputs/codings"), Path("/b")) == (
+    themes = next(analysis for analysis in W.ANALYSES if analysis.name == "themes")
+    assert W.make_command(themes, Path("/b/inputs/codings"), Path("/b")) == (
         "uv",
         "run",
-        "code/t.py",
+        "code/analysis/themes_over_time.py",
         "--population",
         "/b/inputs/population.csv",
         "--out",
         "/b/themes",
     )
+
+
+def test_an_entry_without_a_proper_scope_or_series_raises_naming_it() -> None:
+    entry = {
+        "imdb_id": "tt7",
+        "type": "episode",
+        "year": 2000,
+        "documentary": "no",
+        "episode": "not_applicable",
+        "scope": {"groups": ["genetics"], "prominence": "plot_theme"},
+        "themes": {"values": []},
+    }
+    with pytest.raises(ValueError, match="tt7"):
+        W.make_population([entry])
+    with pytest.raises(TypeError, match="tt8"):
+        W.make_population([{**entry, "imdb_id": "tt8", "type": "film", "scope": "pending"}])
