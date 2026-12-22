@@ -205,10 +205,11 @@ Errors never pass silently.
   it and has the models for rows grouped in works; speed does not matter at this size. Not polars
   beside it: one table library. numpy, under all three, is declared too (the curator, 2026-12-22;
   numpy 2.5.5), so a script that imports it does not rest on pandas pulling it in. A DataFrame is
-  a value like any other: a function does not change the one it receives (no `inplace=True`, no assignment into an argument's columns), and returns a
-  new one. Sentinel columns are read as strings and parsed into the column's enum values, never
-  left to pandas' guessing of missing values (`keep_default_na=False`, `dtype=str` on `read_csv`).
-  A join uses `merge(..., validate=...)` with the shape it expects.
+  a value like any other: a function does not change the one it receives (no `inplace=True`, no
+  assignment into an argument's columns), and returns a new one. Sentinel columns are read as
+  strings and parsed into the column's enum values, never left to pandas' guessing of missing
+  values (`keep_default_na=False`, `dtype=str` on `read_csv`). A join uses `merge(...,
+  validate=...)` with the shape it expects.
 - Development tools (ruff, ty, pytest, hypothesis) are added with `uv add --dev` without asking,
   pinned to an exact version, and said in the report. A new ruff or ty release changes what the
   checks report, so raising a pin is a change of its own that fixes what the new version finds.
