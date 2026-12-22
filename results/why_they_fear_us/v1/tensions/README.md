@@ -1,17 +1,21 @@
-# Which good the stories side with
+# How much the stories favour one good, or stay undecided
 
 Written by `code/analysis/tension_sides.py`; do not edit. Inputs: `../inputs/codings/works.csv`, `units.csv`
 and `conflicts.csv`; their runs and rules versions are in `../README.md`.
 
 - 106 of 246 storylines stage a moral tension (conflicts MT-* and WK), 7 of them not rated for portrayal (they count: the curator, 2026-12-22), in 143 storyline-tension pairs: a storyline counts once under each tension it stages, so the rows add up to more than the storylines. 0 storylines of works whose conflicts were never coded left out.
 - Every tension of the sheet is staged by some storyline.
-- One line per tension: pole 1, the good that limits or is owed, at the left; pole 2 at the right. The dot is
-  the share of the storylines that take a side (the work endorses pole 1 or pole 2, not who wins) which take
-  pole 2; the whisker its 95% interval (Wilson). Compromise, open, tragic and differs are not ranked:
-  counted beside the line, they do not move the dot.
-- Of the pairs, 5 answer a tension in different ways in different entries (two conflicts of the same storyline) and count as not ranked (`differs`). Central and
-  secondary entries alike.
+- One row per tension: pole 1, the good that limits or is owed, at the left; pole 2 at the right. The bar is
+  all the tension's storylines: siding with pole 1 (the work endorses it, not who wins) to the left, undecided
+  across the centre, siding with pole 2 to the right (the curator, 2026-12-22).
+- Undecided: compromise, open, tragic and differs, all at the middle of the scale (the curator, 2026-12-22).
+  Of the pairs, 5 answer a tension in different ways in different entries (two conflicts of the same storyline): `differs`.
+- The dot is the mean position, pole 1 = 0, undecided = 50, pole 2 = 100 (the curator, 2026-12-22), as the
+  posterior mean under a uniform Dirichlet(1, 1, 1) prior on the three shares; the
+  whisker its 95% credible interval, from 1,000,000 simulated draws seeded with 20261222. A
+  tension with few storylines is pulled toward the middle: 2 of 2 storylines for pole 2 would show 70, not
+  100. `observed_position` in the table is the plain mean.
 - The names of the tensions and goods are plain words for the sheet's table (conflicts sheet, §5).
-- Plain counts, not weighted by the draws (the curator, 2026-12-22).
-- `tension_counts.csv`: one row per tension staged, in the order of the figure (storylines that take a side,
-  then all, then code). `tension_storylines.csv`: the pairs behind it, sorted by work, unit and code.
+- Plain counts, not weighted by the two samples of works (the curator, 2026-12-22).
+- `tension_counts.csv`: one row per tension staged, in the order of the figure (storylines, then code).
+  `tension_storylines.csv`: the pairs behind it, sorted by work, unit and code.
