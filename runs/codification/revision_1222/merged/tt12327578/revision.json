@@ -1,0 +1,75 @@
+[
+ {
+  "rule": "POR",
+  "where": "unit S2E5 \"Charades\"",
+  "verdict": "change",
+  "by": "rev-05",
+  "reason": "The benefit that made it mixed is 'the cure that gives it back', which only restores the genome the Kerkhovians had removed, with their own serum.",
+  "before": {
+   "value": "mixed",
+   "reason": "Rewriting a genome is shown both as a well-meant mutilation that takes half of what Spock is and as the cure that gives it back. Federation gene therapy fails and Chapel's devotion succeeds only with the makers' help; the two sides are close in weight."
+  },
+  "after": {
+   "value": "negative",
+   "reason": "Rewriting a genome is shown as a well-meant mutilation: the Kerkhovians repair the injured Spock by correcting his 'mixed instructions' and take away half of what he is ('It's not him. At least, it's not all of him because you took away the other part'). Federation gene therapy fails to undo it, and the cure Chapel wins from the makers only gives back what the same practice had taken. The work presents no benefit of the practice beyond that repair, so the portrayal is negative."
+  }
+ },
+ {
+  "rule": "CAR",
+  "where": "judgement 54",
+  "verdict": "drop",
+  "by": "rev-05",
+  "reason": "Cited on both poles of MT-A2 (answer pole_2) and by no other entry, and the work takes no clear stance on the engagement itself: T'Pring, 'hurt that everyone but her knew, asks for time apart'; the hiding (34) and the reveal (37) are judged in its place.",
+  "before": {
+   "element": "relation",
+   "ref": "TP partner_of SP",
+   "unit": "S2E5 \"Charades\"",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "Spock's change hidden from T'Pring and her family"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ },
+ {
+  "rule": "CAR",
+  "where": "judgement 55",
+  "verdict": "drop",
+  "by": "rev-05",
+  "reason": "Spock's present human state, as something known, is cited on both poles of MT-A2 (answer pole_2) and by no other entry; the work judges hiding it (34) and telling it ('he reveals that one just has', 37), not the knowledge itself.",
+  "before": {
+   "element": "participant",
+   "ref": "KS1",
+   "unit": "S2E5 \"Charades\"",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "Spock's change hidden from T'Pring and her family"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ }
+]

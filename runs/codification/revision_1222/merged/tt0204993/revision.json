@@ -1,0 +1,61 @@
+[
+ {
+  "rule": "AC",
+  "where": "entry 23",
+  "verdict": "remove",
+  "by": "rev-01",
+  "reason": "The entry only says where Case's powers come from, the premise of the hunt for him: \"Tinga has passed on at least some of her genetically engineered abilities\" [tt0554580 enrich_1]; nothing is claimed about what made him the person he is.",
+  "before": "AC-H1 \"Case inherits Tinga's engineered abilities\""
+ },
+ {
+  "rule": "AC",
+  "where": "entry 43",
+  "verdict": "remove",
+  "by": "rev-01",
+  "reason": "The entry is only about how the cult's powers were made (stronger, no pain, immune), by \"genetic breeding\" [dialogue: tt0554584] into \"The elite of our warrior breeding line\" [dialogue: tt0554573]: the premise, not a claim about what made a person.",
+  "before": "AC-H1 \"the cult's powers come from millennia of selective breeding\""
+ },
+ {
+  "rule": "CAR",
+  "where": "judgement 85",
+  "verdict": "drop",
+  "by": "rev-01",
+  "reason": "KM is cited on both poles of MT-D1, answered pole_2, and no other entry carries a value to it (MV-dignity and MV-freedom only cite it); the work takes no stance on the knowledge itself, \"Not a single speck of junk DNA in the entire batch\" (Dr George) [dialogue: tt0554576], only on those who hold or hunt Max for it, so §6 leaves it out.",
+  "before": {
+   "element": "participant",
+   "ref": "KM",
+   "unit": "Logan virus",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-D1",
+     "conflict": "the CDC holds Max against her will"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ },
+ {
+  "rule": "ORI",
+  "where": "action 110",
+  "verdict": "change",
+  "by": "rev-01",
+  "reason": "What Mia learns is both who Logan is and what was made: \"he is Eyes Only and that Manticore infected Max 'with a deadly virus that's genetically targeted to my DNA'\" [dialogue: tt0554574].",
+  "before": [
+   "identity"
+  ],
+  "after": [
+   "identity",
+   "origin"
+  ]
+ }
+]

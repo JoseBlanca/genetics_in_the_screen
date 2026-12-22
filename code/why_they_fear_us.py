@@ -1,0 +1,242 @@
+"""Build results/why_they_fear_us/v1/ again from the settled codings: every analysis kept, at once.
+
+Exploration is free (scratch scripts in `runs/explore/<topic>/`); an analysis worth keeping becomes a
+module with a test, is reviewed, and is added to `ANALYSES` below, so that every run regenerates it
+(the curator, 2026-12-22). A run after a new batch overwrites v1; the manifest and git keep the earlier
+states, and a v2 starts only when an analysis changes meaning or the curator freezes a version.
+
+Reads:
+- `works/codings/<id>/` (the settled codings), turned into tables by `code/codings_tables.py`;
+- the draws' `works.json` (each work's inclusion probability in its draw, the works each draw left out).
+
+Writes, into a new folder that replaces OUT only when every step has run:
+- `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot);
+- `inputs/draws/<draw>.json`: copies of the draws;
+- `<analysis>/`: one folder per analysis in `ANALYSES`;
+- `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
+- `README.md`: the index.
+
+Running it twice on the same codings gives the same bytes, except the time in `manifest.json` and
+`README.md`.
+
+Run: uv run code/why_they_fear_us.py [--codings DIR] [--out DIR]
+"""
+
+import argparse
+import csv
+import datetime
+import hashlib
+import json
+import logging
+import shutil
+import subprocess
+from collections import Counter
+from collections.abc import Iterable, Mapping, Sequence
+from dataclasses import dataclass
+from enum import StrEnum
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CODINGS = ROOT / "works" / "codings"
+OUT = ROOT / "results" / "why_they_fear_us" / "v1"
+# The draws of the coded works: the trial (seed 20261216) and batch 2 (seed 20261221).
+DRAWS = {
+    "trial": ROOT / "runs" / "archive" / "codification_trial100" / "works.json",
+    "batch2": ROOT / "runs" / "codification" / "batch2" / "works.json",
+}
+SUBPROCESS_TIMEOUT = 600  # seconds; the slowest step, the codings tables, takes a few seconds
+
+log = logging.getLogger(__name__)
+
+
+@dataclass(frozen=True, slots=True)
+class Analysis:
+    """One kept analysis: a script that takes `--codings DIR --out DIR`."""
+
+    name: str
+    script: Path
+
+
+# The analyses every run regenerates, in order. Added one at a time, each reviewed (the curator, 2026-12-22).
+ANALYSES: tuple[Analysis, ...] = (
+    # How the storylines portray genetics, with a ring of some negative (the curator, 2026-12-22).
+    Analysis(name="portrayal", script=Path("code/analysis/storyline_portrayal.py")),
+)
+
+
+class CodeState(StrEnum):
+    COMMITTED = "as committed"
+    CHANGED = "changed since the commit"
+
+
+@dataclass(frozen=True, slots=True)
+class RunCount:
+    run: str
+    rules_version: str
+    n_works: int
+
+
+@dataclass(frozen=True, slots=True)
+class InputFile:
+    path: str
+    sha256: str
+
+
+def count_works_by_run(works: Iterable[Mapping[str, str]]) -> tuple[RunCount, ...]:
+    """The works of the codings table, by codification run and rules version, sorted by both."""
+    counts: Counter[tuple[str, str]] = Counter()
+    for row in works:
+        for column in ("run", "rules_version"):
+            if column not in row:
+                msg = f"works table: no column {column!r} in the row of {row.get('imdb_id', '?')}"
+                raise ValueError(msg)
+        counts[row["run"], row["rules_version"]] += 1
+    if not counts:
+        msg = "works table: no works"
+        raise ValueError(msg)
+    return tuple(
+        RunCount(run=run, rules_version=version, n_works=n) for (run, version), n in sorted(counts.items())
+    )
+
+
+@dataclass(frozen=True, slots=True, kw_only=True)
+class Build:
+    """What one build was made from."""
+
+    commit: str
+    code_state: CodeState
+    generated: str
+    inputs: tuple[InputFile, ...]
+    runs: tuple[RunCount, ...]
+    analyses: tuple[str, ...]
+
+
+def make_manifest(build: Build) -> dict[str, object]:
+    """The manifest of a build: inputs sorted by path, runs as given (already sorted)."""
+    return {
+        "analyses": list(build.analyses),
+        "code": {"commit": build.commit, "state": build.code_state.value},
+        "generated": build.generated,
+        "inputs": [{"path": f.path, "sha256": f.sha256} for f in sorted(build.inputs, key=lambda f: f.path)],
+        "works": {
+            "by_run": [
+                {"n_works": r.n_works, "rules_version": r.rules_version, "run": r.run} for r in build.runs
+            ],
+            "n_works": sum(r.n_works for r in build.runs),
+        },
+    }
+
+
+def format_index(build: Build) -> str:
+    """The README of a build, for the curator."""
+    built_from = (
+        f"Built {build.generated} by `uv run code/why_they_fear_us.py` from the code at {build.commit} "
+        f"({build.code_state.value}). Do not edit: the next run replaces this folder."
+    )
+    where = (
+        "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`; "
+        "`manifest.json` has the sha256 of each."
+    )
+    lines = [
+        "# Why they fear us: v1",
+        "",
+        built_from,
+        "",
+        f"## The works: {sum(r.n_works for r in build.runs)} works",
+        "",
+        "| run | rules version | works |",
+        "|---|---|---|",
+        *(f"| {r.run} | {r.rules_version} | {r.n_works} |" for r in build.runs),
+        "",
+        where,
+        "",
+        "## The analyses",
+        "",
+    ]
+    lines += [f"- `{name}/`" for name in build.analyses] or ["No analysis yet."]
+    return "\n".join(lines) + "\n"
+
+
+def replace_dir(built: Path, target: Path) -> None:
+    """Put the finished build in place of the old one."""
+    old = target.with_name(target.name + ".old")
+    if old.exists():
+        shutil.rmtree(old)
+    if target.exists():
+        target.rename(old)
+    built.rename(target)
+    if old.exists():
+        shutil.rmtree(old)
+
+
+def calc_digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _run_command(args: Sequence[str]) -> str:
+    result = subprocess.run(
+        list(args), cwd=ROOT, capture_output=True, text=True, check=True, timeout=SUBPROCESS_TIMEOUT
+    )
+    return result.stdout
+
+
+def _get_code_state() -> tuple[str, CodeState]:
+    commit = _run_command(["git", "rev-parse", "--short", "HEAD"]).strip()
+    changed = _run_command(["git", "status", "--porcelain", "--", "code"]).strip()
+    return commit, CodeState.CHANGED if changed else CodeState.COMMITTED
+
+
+def _read_works(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def _build(codings: Path, built: Path) -> None:
+    tables = built / "inputs" / "codings"
+    _run_command(["uv", "run", "code/codings_tables.py", "--codings", str(codings), "--out", str(tables)])
+    draws = built / "inputs" / "draws"
+    draws.mkdir(parents=True)
+    for name, path in DRAWS.items():
+        shutil.copyfile(path, draws / f"{name}.json")
+    for analysis in ANALYSES:
+        log.info("analysis %s", analysis.name)
+        _run_command(
+            ["uv", "run", str(analysis.script), "--codings", str(tables), "--out", str(built / analysis.name)]
+        )
+    commit, code_state = _get_code_state()
+    inputs = tuple(
+        InputFile(path=str(f.relative_to(built)), sha256=calc_digest(f))
+        for f in sorted((built / "inputs").rglob("*.*"))
+    )
+    build = Build(
+        commit=commit,
+        code_state=code_state,
+        generated=datetime.datetime.now().replace(microsecond=0).isoformat(),
+        inputs=inputs,
+        runs=count_works_by_run(_read_works(tables / "works.csv")),
+        analyses=tuple(a.name for a in ANALYSES),
+    )
+    (built / "manifest.json").write_text(
+        json.dumps(make_manifest(build), ensure_ascii=False, sort_keys=True, indent=1) + "\n",
+        encoding="utf-8",
+    )
+    (built / "README.md").write_text(format_index(build), encoding="utf-8")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
+    parser.add_argument("--codings", type=Path, default=CODINGS)
+    parser.add_argument("--out", type=Path, default=OUT)
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    built = args.out.with_name(args.out.name + ".building")
+    if built.exists():
+        shutil.rmtree(built)  # left by a run that failed
+    built.mkdir(parents=True)
+    _build(args.codings.resolve(), built)
+    replace_dir(built, args.out)
+    print(f"built {args.out.relative_to(ROOT)}: {len(ANALYSES)} analyses")
+
+
+if __name__ == "__main__":
+    main()

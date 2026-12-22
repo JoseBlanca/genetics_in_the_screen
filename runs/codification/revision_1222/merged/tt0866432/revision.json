@@ -1,0 +1,99 @@
+[
+ {
+  "rule": "AC",
+  "where": "entry 12",
+  "verdict": "remove",
+  "by": "rev-07",
+  "reason": "Howie is a person, but the entry is only about where his power comes from: 'You have a genetic mutation and that's what gives you your power', not his late father's wand",
+  "before": "AC-H1 \"Howie's gift: a genetic mutation, not his father's wand\""
+ },
+ {
+  "rule": "AC",
+  "where": "entry 15",
+  "verdict": "remove",
+  "by": "rev-07",
+  "reason": "Kristoff is a person, but the entry is only about how his power, and the beast it projects, arose: 'the inherited ability can be different from the mother'; the rage behind the killings is traced to the man who worked him 'half to death', not to the gene",
+  "before": "AC-H1 'the Neuro trait inherited from mother to son'"
+ },
+ {
+  "rule": "CAR",
+  "where": "judgement 46",
+  "verdict": "drop",
+  "by": "rev-07",
+  "reason": "minimum_set no, and §6 leaves it out: the work takes its stance on hiding and telling (14, 42), while the knowledge itself serves Roberts's claim on Jane ('You're part of us', 28), her horror ('a monster', 42) and her rescue ('The patterns are identical', 40) side by side; no other entry carries a value to KJ",
+  "before": {
+   "element": "participant",
+   "ref": "KJ",
+   "unit": "Vonotek",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "Jane's DNA result kept from her"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ },
+ {
+  "rule": "CAR",
+  "where": "judgement 65",
+  "verdict": "judge",
+  "by": "rev-07",
+  "reason": "in this episode the practice chips a harmless man against his will (25) and he is ruled bound for internment (26); Howie's 'I'm not dangerous' (24) is borne out and Riley, who had argued for the chip (23), undoes it (27); no other entry carries a value to PR",
+  "before": {
+   "element": "participant",
+   "ref": "PR",
+   "unit": "The Amazing Howie",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-B1",
+     "conflict": "chipping a harmless Neuro (Howie)"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  "after": {
+   "element": "participant",
+   "ref": "PR",
+   "unit": "The Amazing Howie",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "in this episode the practice chips a harmless man against his will (25) and he is ruled bound for internment (26); Howie's 'I'm not dangerous' (24) is borne out and Riley, who had argued for the chip (23), undoes it (27); no other entry carries a value to PR",
+   "evidence": {
+    "actions": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ }
+]
