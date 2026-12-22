@@ -25,7 +25,7 @@ Facts, technique
   a participant with `variant_origin: new_mutation`. Technique `contagion` (a transforming
   infection: zombies) is not counted.
 - predictive_testing: [chosen] an action with technique `molecular_test` whose `trait` names a
-  feature other than `identity`, `ancestry`, `kinship`, `whole_genome`, `none`, `not_stated` (a disease, risk
+  feature other than `identity`, `ancestry`, `kinship`, `whole_genome`, `origin`, `none`, `not_stated` (a disease, risk
   or trait read: screening, diagnosis, prediction); or technique `selection` together with
   `molecular_test` or `assisted_reproduction` (embryo or gamete selection, which reads genes).
   Whole-genome sequencing for research is not a predictive test.
@@ -235,7 +235,7 @@ def derive_from_facts(F: Facts, res: Result):
     res.set("mutants", hits, "no mutagenesis, spontaneous mutation, undesigned modify or new mutation")
 
     # predictive_testing and dna_identification
-    pred_traits = {"identity", "ancestry", "kinship", "whole_genome", "none", "not_stated"}  # kinship: pending 9
+    pred_traits = {"identity", "ancestry", "kinship", "whole_genome", "origin", "none", "not_stated"}  # kinship: pending 9; origin: 2026-12-22
     hits = [F.label(a) for a in A if F.has(a, "technique", "molecular_test")
             and set(as_list(a.get("trait"))) - pred_traits]
     hits += [F.label(a) + " (selection)" for a in A if F.has(a, "technique", "selection")

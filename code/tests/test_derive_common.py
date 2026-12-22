@@ -101,3 +101,29 @@ def _derive_role(use_order: int) -> object:
 def test_using_a_man_one_has_altered_is_deploying_and_using_him_before_is_not() -> None:
     assert _derive_role(5) == "creator_and_deployer"
     assert _derive_role(2) == "creator"
+
+
+def _mt(answer: str) -> dict[str, object]:
+    """An MT entry: CH bears both poles, act 5 and the idea ID are cited on both."""
+    return {
+        "code": "MT-A1",
+        "answer": answer,
+        "poles": [{"bearers": ["CH", "AB"], "acts": [5]}, {"bearers": ["CH"], "acts": [5, 7]}],
+        "other": {
+            "pole_cites": [{"relations": [], "abstract": ["ID"]}, {"relations": [], "abstract": ["ID"]}]
+        },
+    }
+
+
+def test_an_element_cited_on_both_poles_carries_nothing_when_the_work_decides() -> None:
+    # the curator, 2026-12-22 (batch-2 feedback): judged from the facts instead of `contested`
+    decided, open_ = _mt("pole_1"), _mt("open")
+    assert derive_common.carried_value(decided, "participant", "ID", "B") is None
+    assert derive_common.carried_value(decided, "action", 5, "B") is None
+    assert derive_common.carried_value(open_, "participant", "ID", "B") == "contested"
+    assert derive_common.carried_value(open_, "action", 5, "B") == "contested"
+
+
+def test_a_bearer_of_both_poles_stays_contested_when_the_work_decides() -> None:
+    assert derive_common.carried_value(_mt("pole_1"), "participant", "CH", "B") == "contested"
+    assert derive_common.carried_value(_mt("pole_1"), "participant", "AB", "B") == "endorsed"

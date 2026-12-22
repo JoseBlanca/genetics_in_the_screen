@@ -75,6 +75,8 @@ SCIENTIST_TRAITS = frozenset(
     }
 )
 ENDING_TRAITS = frozenset({"fate", "fate_as", "remorse", "redemption"})
+# not_applicable for a person who does no genetic work, capacity `other` (curator, 2026-12-22)
+NO_WORK_TRAITS = frozenset({"organisation", "attitude_to_own_work", "overreach"})
 _CHANGE_KEYS = frozenset({"trait", "to", "when", "evidence"})
 
 
@@ -139,9 +141,11 @@ def _find_nulls(value: object, where: str) -> list[str]:
     return []
 
 
-def get_allowed_values(trait: str, *, scientific: bool) -> tuple[str, ...]:
+def get_allowed_values(trait: str, *, scientific: bool, capacity: str) -> tuple[str, ...]:
     if trait in SCIENTIST_TRAITS and not scientific:
         return (NOT_APPLICABLE,)
+    if trait in NO_WORK_TRAITS and capacity == "other":
+        return (*TRAITS[trait], NOT_SHOWN, NOT_APPLICABLE)
     if trait in ALWAYS_SHOWN:
         return TRAITS[trait]
     return (*TRAITS[trait], NOT_SHOWN)
@@ -157,7 +161,7 @@ def _check_record(record: Mapping[str, Any], where: str) -> list[str]:
     for trait, value in traits.items():
         if trait not in TRAITS:
             continue
-        allowed = get_allowed_values(trait, scientific=scientific)
+        allowed = get_allowed_values(trait, scientific=scientific, capacity=traits.get("capacity", ""))
         if value not in allowed:
             errors.append(f"{where}: {trait} {value!r} not in {list(allowed)}")
         elif value not in {NOT_SHOWN, NOT_APPLICABLE} and not evidence.get(trait):
@@ -335,6 +339,41 @@ def list_disagreements(
                     "evidence2": two["evidence"].get(trait, ""),
                 }
             )
+        rows += _list_change_disagreements(key, one, two)
+    return rows
+
+
+def _format_changes(changes: Sequence[Mapping[str, Any]]) -> tuple[str, str]:
+    """A coder's changes of one trait as (values, evidence), "none" when there is no change."""
+    if not changes:
+        return "none", ""
+    values = "; ".join(f"{change['to']} ({change['when']})" for change in changes)
+    return values, "; ".join(str(change["evidence"]) for change in changes)
+
+
+def _list_change_disagreements(
+    key: tuple[str, str, str], one: Mapping[str, Any], two: Mapping[str, Any]
+) -> list[dict[str, str]]:
+    """One row per trait whose changes differ between the coders (batch-2 feedback, 2026-12-22)."""
+    rows: list[dict[str, str]] = []
+    for trait in TRAITS:
+        first = [change for change in one.get("changes", []) if change["trait"] == trait]
+        second = [change for change in two.get("changes", []) if change["trait"] == trait]
+        if [change["to"] for change in first] == [change["to"] for change in second]:
+            continue
+        (value1, evidence1), (value2, evidence2) = _format_changes(first), _format_changes(second)
+        rows.append(
+            {
+                "imdb_id": key[0],
+                "participant": key[1],
+                "unit": key[2],
+                "trait": f"changes of {trait}",
+                "coder1": value1,
+                "coder2": value2,
+                "evidence1": evidence1,
+                "evidence2": evidence2,
+            }
+        )
     return rows
 
 

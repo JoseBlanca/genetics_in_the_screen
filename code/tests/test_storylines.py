@@ -51,7 +51,7 @@ def test_a_correct_split_has_no_errors() -> None:
         (_split("units", _arc("A", "tt1"), _arc("B")), "episodes must be a list"),
         ({**TWO_UNITS, "left_out": "none"}, "left_out must be a list"),
         (_split("units", _arc("A", "tt1"), _arc("A", "tt2")), "label A twice"),
-        (_split("units", _arc("A", "tt1", "tt2"), _episode("B", "tt2")), "tt2 in two storylines"),
+        (_split("units", _arc("A", "tt1", "tt2", "tt2"), _episode("B", "tt5")), "tt2 twice in A"),
         (
             _split("units", _episode("A", "tt1"), {**_episode("B", "tt2"), "episodes": ["tt2", "tt3"]}),
             "one episode",
@@ -73,7 +73,7 @@ def test_a_correct_split_has_no_errors() -> None:
         "no_episodes",
         "left_out_not_a_list",
         "label_twice",
-        "episode_twice",
+        "episode_twice_in_one_storyline",
         "episode_kind_with_two",
         "missing_dossier",
         "unknown_kind",
@@ -85,6 +85,12 @@ def test_a_correct_split_has_no_errors() -> None:
 )
 def test_a_wrong_split_is_reported(split: dict[str, object], message: str) -> None:
     assert message in " | ".join(sl.check_split(split, "tt9", DOSSIERS))
+
+
+def test_an_episode_may_be_in_two_storylines() -> None:
+    # an episode carrying scenes of two arcs is listed in both (curator, 2026-12-22)
+    shared = _split("units", _arc("A", "tt1", "tt2"), _arc("B", "tt2", "tt5"))
+    assert sl.check_split(shared, "tt9", DOSSIERS) == ()
 
 
 def test_two_splits_agree_when_they_group_the_same_episodes_whatever_the_labels() -> None:

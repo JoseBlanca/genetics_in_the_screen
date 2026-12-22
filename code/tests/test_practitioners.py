@@ -245,6 +245,42 @@ def test_the_disagreements_list_each_differing_trait_with_both_evidence_lines() 
     ]
 
 
+@pytest.mark.parametrize(
+    ("capacity", "error"), [("other", False), ("authority", True)], ids=["other", "authority"]
+)
+def test_not_applicable_for_who_does_no_genetic_work(capacity: str, error: bool) -> None:
+    # organisation, attitude_to_own_work, overreach: not_applicable for capacity other (curator, 2026-12-22)
+    coding = copy.deepcopy(_coding())
+    record = coding["records"][1]
+    record["traits"]["capacity"] = capacity
+    for trait in ("organisation", "attitude_to_own_work", "overreach"):
+        record["traits"][trait] = P.NOT_APPLICABLE
+        record["evidence"].pop(trait, None)
+    errors = " | ".join(P.check_coding(coding, "tt1", _people()))
+    assert ("not_applicable" in errors) is error, errors
+
+
+def test_the_disagreements_list_differing_changes_of_a_trait() -> None:
+    # changes were left out of the list (feedback of batch 2, 2026-12-22)
+    second = copy.deepcopy(_coding())
+    second["records"][0]["changes"] = [
+        {"trait": "warmth", "to": "cold", "when": "after the deaths", "evidence": "cold line [dialogue]"}
+    ]
+    rows = P.list_disagreements([_coding()], [second])
+    assert rows == [
+        {
+            "imdb_id": "tt1",
+            "participant": "SC",
+            "unit": "not_applicable",
+            "trait": "changes of warmth",
+            "coder1": "none",
+            "coder2": "cold (after the deaths)",
+            "evidence1": "",
+            "evidence2": "cold line [dialogue]",
+        }
+    ]
+
+
 # ------------------------------------------- reading folders (pending_problems, 2026-12-20)
 
 

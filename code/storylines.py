@@ -22,6 +22,7 @@ kept).
 """
 
 import enum
+from collections import Counter
 from collections.abc import Mapping, Sequence
 from collections.abc import Set as AbstractSet
 from dataclasses import dataclass
@@ -88,18 +89,17 @@ def _check_storyline(item: object, where: str, dossiers: AbstractSet[str]) -> li
 
 
 def _check_overlaps(items: list[object]) -> list[str]:
-    errors = []
+    errors: list[str] = []
     labels: dict[str, int] = {}
-    owner: dict[str, str] = {}
     for item in items:
         if not isinstance(item, dict) or not isinstance(item.get("episodes"), list):
             continue
         label = str(item.get("label"))
         labels[label] = labels.get(label, 0) + 1
-        for episode in item["episodes"]:
-            if episode in owner:
-                errors.append(f"episode {episode} in two storylines: {owner[episode]} and {label}")
-            owner[episode] = label
+        # an episode may be in two storylines (curator, 2026-12-22), but once in each
+        errors += [
+            f"episode {episode} twice in {label}" for episode, n in Counter(item["episodes"]).items() if n > 1
+        ]
     errors += [f"label {label} twice" for label, count in labels.items() if count > 1]
     return errors
 

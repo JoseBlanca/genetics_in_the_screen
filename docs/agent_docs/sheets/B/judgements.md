@@ -97,7 +97,8 @@ good that limits or is owed [R tension review, uniform pole order].
 | MV | each act in `acts` (an omission included) → `condemned`; each violator → `condemned` unless redeemed (J4); victims → nothing |
 | MT, answer `pole_1`/`pole_2` | the endorsed pole's acts, bearers and cited → `endorsed`; the other pole's → `contested`, **never** `condemned` by carry-over |
 | MT, answer `open`, `compromise`, `tragic` | both poles' acts, bearers and cited → `contested` |
-| MT, one element on both poles (a participant bearing both; an act, relation or abstract cited on both) | that element → `contested`, whatever the answer; `entries` names the entry; not a clash |
+| MT, a participant bearing both poles | that participant → `contested`, whatever the answer; `entries` names the entry; not a clash |
+| MT, an act, relation or abstract cited on both poles | answer `open`, `compromise`, `tragic` → `contested`; answer `pole_1`/`pole_2` → nothing: judge it from the facts (the practice the tension is about is judged by what the work shows it doing) [R 2026-12-22] |
 | MT-E3 | as MT; its poles are `punish` · `help` |
 | WK | the honoured way's acts and bearers → `endorsed`; the other way's → `contested`; `open`, `compromise`, `tragic` → both `contested`; a bearer of both ways: no rule, judge from the facts and add a doubt |
 | MT or WK `no_ending`; AC-G1, AC-G2, AC-H1; NV | nothing: judge the elements from the facts (an idea or being an account cites; the acts against a natural threat) |
@@ -118,6 +119,8 @@ below are examples, not a closed list.
 | a practitioner carried `endorsed` whose genetic work the work shows bringing disaster | → `contested` or `condemned`, never `endorsed`, whatever their intentions [3 §14.3] |
 | a practitioner of the endorsed pole whom the work shows as cruel; good science, bad scientist | → `condemned` or `contested` [3 §10] |
 | a bearer of both poles whom the work clearly endorses, cost shown | `contested` → `endorsed` [R last two points of §17] |
+| an act carrying out a `compromise` the work celebrates (the happy ending), and its agents | `contested` → `endorsed` [R 2026-12-22] |
+| an element a pole cites although the pole opposes, forbids or hides it (a coding the conflicts sheet now rules out) | carries nothing: judge it from the facts [R 2026-12-22] |
 
 **Near misses** [3 §16]:
 - *Jurassic Park*: Hammond carried `contested` (bears both poles of MT-A1) is **confirmed**: the
@@ -145,6 +148,9 @@ below are examples, not a closed list.
   outcome for another participant, genetic or not (an act whose harm the facts left out is judged if
   it matters, with `minimum_set: no` and a doubt);
 - each participant with `narrative_role` protagonist or antagonist.
+  An antagonist with no will of its own (a germ, an instinctive creature such as a zombie or a made
+  predator) is `unmarked`; whoever made, released or used it is judged in its place, `minimum_set: yes`
+  (curator, 2026-12-22).
 
 **Also judged**, and nothing else [3 §8.3]: every practitioner (§9) who is an agent or instigator of a
 genetic act cited in a central entry or in the minimum set (the script needs their judgement for
@@ -241,7 +247,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D2 | Is it one of the "0 as a rule" cases: a product or victim as such; change with no human agent, natural or alien; the acts of a pathogen or product; therapy with a drug or chemical; kinship acts done because of a genetic tie; a test used only to identify? [3 §14.4] | `0` |
 | D3 | Is it an `argue`, an idea (abstract participant), or a moral hesitation over a genetic act? [3 §14.4] | for `argue` and ideas, what the idea proposes × stance: doing or using intervention `1`, stopping or limiting it or "it cannot work" `-1`; ideas of identity or of heredity against upbringing `0` (they go to the stances); a hesitation over a genetic act points as an `argue` against it; over ending a programme or destroying its products `0`, unless the work shows it as a view for the science |
 | D4 | Is it an antagonist's act to seize, corrupt or exploit a practice the work endorses **apart from** the antagonist's acts? [3 §14.4] | `-1` (else the practice is only in villains' hands: `1`) |
-| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure of a living being that the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`; returning reproduction or a population to its natural course is not a cure: `-1`); another end, touching it on the way `0` |
+| D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure of a living being that the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`; returning reproduction or a population to its natural course is not a cure: `-1`); another end, touching it on the way `0` When several rules fit (a cover-up, an escape, self-defence), the act's coded `purpose` decides: hiding is `1` only when it lets the programme go on, a culprit hiding a past genetic accident or crime is `0` (*Cordon*'s lab-leak cover-up); an escape is `-1` only when leaving or ending the programme is its aim (curator, 2026-12-22). |
 | D5b | Is it off the genetic thread: a response to a genetic act's consequences that is itself no genetic act and makes no being (a state seizing ordinary IVF embryos after a virus made people infertile; killings in a scramble for a made weapon), or a dispute where genetics is only the topic? (conflicts sheet §3) | `0` |
 | D6 | An act on a made being for what it is as a person (fear, prejudice, cruelty, compassion), a fight its making plays no part in, self-defence? [3 §14.4] | usually `0` |
 | D7 | Otherwise: creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |

@@ -319,3 +319,15 @@ def test_an_action_placed_after_itself_is_an_error():
     last = d["actions"][-1]
     last["placed_after"] = last["order"]
     assert has(check(d), "placed_after")
+
+
+@pytest.mark.parametrize(("act", "error"), [("reveal", False), ("conceal", False), ("discover", False),
+                                            ("care", True)],
+                         ids=["reveal", "conceal", "discover", "care"])
+def test_trait_origin_is_only_for_discover_reveal_and_conceal(act, error):
+    # trait value `origin` (curator, 2026-12-22): whether something was made, changed or is natural
+    d = load()
+    a = d["actions"][0]
+    a["act"], a["trait"] = act, ["origin"]
+    messages = [e for e in check(d).errors if "origin" in str(e)]
+    assert bool(messages) is error, messages

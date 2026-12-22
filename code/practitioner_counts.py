@@ -115,7 +115,7 @@ def _check_traits(traits: Mapping[str, str], where: str) -> None:
         raise ValueError(msg)
     scientific = traits["capacity"] in practitioners.SCIENTIFIC_CAPACITIES
     for trait, value in traits.items():
-        allowed = practitioners.get_allowed_values(trait, scientific=scientific)
+        allowed = practitioners.get_allowed_values(trait, scientific=scientific, capacity=traits["capacity"])
         if value not in allowed:
             msg = f"{where}: {trait} {value!r} not in {allowed}"
             raise ValueError(msg)

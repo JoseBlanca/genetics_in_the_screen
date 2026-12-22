@@ -172,9 +172,9 @@ What coders and adjudicators found unclear, most often first:
 - The value of a `changes` record on a list field is written in three ways (`["human", "animal"]`,
   `human, animal`, `human`): say one way in the format and check it.
 - `participants.csv` gives the origin at the start only, so beings altered in the story count as `natural` there:
-  add a column for the change.
+  add a column for the change. **Done 2026-12-22:** `origin_end`, `origin_changed_at`.
 - Origins to check in the codings: *Godzilla vs. King Ghidorah* (Godzilla is `altered` from the start, though
-  radiation changes him in action 5) and *Heroes* (Sylar is altered in action 36 with no `changes` record).
+  radiation changes him in action 5) and *Heroes* (Sylar is altered in action 36 with no `changes` record). **Checked 2026-12-22:** both now `natural` with a change to `altered` (after 5 and 36).
 - Coders often leave out the destruction of the laboratory or the project (about half of the stories that have
   it), though the sheet asks for it as its own `halt`: say it in the prompt. **Applied 2026-12-21** (facts prompt, step 2).
 
@@ -209,13 +209,50 @@ conflicts, judgements, practitioners and warnings prompts, and its place in `doc
 
 ## From the batch-2 fresh check (2026-12-21)
 
-- **Facts, trait of a concealed or revealed origin.** Cordon (facts coder d02-c2): the cover-up and the reveal that the virus is lab-made have no trait value for "where it came from"; the coder used `identity` and proposes a value `origin`. Facts coder b02-c1, independently, used `not_stated` for the same actions: the two coders disagree only because the list lacks the value. Not changed: for the curator after batch 2.
+- **Facts, trait of a concealed or revealed origin.** Cordon (facts coder d02-c2): the cover-up and the reveal that the virus is lab-made have no trait value for "where it came from"; the coder used `identity` and proposes a value `origin`. Facts coder b02-c1, independently, used `not_stated` for the same actions: the two coders disagree only because the list lacks the value. **Decided by the curator (2026-12-22):** new trait value `origin`, only on discover, reveal and conceal; in `facts.md` and `validate_coding.py`. The pilot and batch 2 keep their codes until a later revision.
 - **Enrichment, episode dossiers when the genetic premise is only backstory.** Cordon (enrich-b02-c1): "the premise is genetic, so every episode gets a dossier" gave 20 episode dossiers, of which 4 (1.2, 1.3, 1.10, 2.10) carry genetics; both splitters read the series as one storyline. Decided by the curator (2026-12-21): when the genetics is only backstory, dossiers for the episodes with genetic content plus the first and last of each arc; written into `enrich_dossiers.md`.
 - **Scope checkers and episode dialogue.** The scope prompt lists dialogue through `code/enrich_context.py`, which shows only whether an episode has dialogue, not its path; episodes only in the corpus zip were unread (Cordon 2.4, 2.5, 2.6, 2.9; extracted by the session). Before the main run's scope check, extract the episode dialogue of the series (`code/subtitle_corpus.py get`).
 - **Prompts without the driver's check.** The conflicts and judgements coders are told to check their references with a script of their own; the driver's check (`uv run code/codify.py check --run {RUN} --stage <stage> --agent {AGENT}`) is not in their prompts, so they do not run the validator. Add it before the main run.
-- **Practitioners list.** Cordon (practitioners-b02-c2): Degelin of TradiPharma, who arranges the cure from Tyl's blood, is not on the list (the list comes from the judgements' scientists). Check against the judgements sheet's "Also judged" before the main run.
+- **Practitioners list.** Cordon (practitioners-b02-c2): Degelin of TradiPharma, who arranges the cure from Tyl's blood, is not on the list (the list comes from the judgements' scientists). Check against the judgements sheet's "Also judged" before the main run. **Checked 2026-12-22:** the settled facts fold Degelin, Singh and the spokeswoman into the participant TradiPharma (TP), a practitioner (creator_and_deployer); nothing lost but Degelin by name.
 
 - (batch-2 main scope, curator 2026-12-21) DS9 "The Quickening": the curator first ruled it out, then confirmed
   that a weaponised pathogen counts as genetics even when the episode never frames it as genetic; settled
   as genetics, relevant. The sheet's rule stands. Also: Tamala 2010 and Medical Investigation "Progeny" ruled
   out, Greystoke nurture, and Class of Nuke 'Em High 3 nature vs nurture (twins reared apart, even as parody).
+
+## From the batch-2 feedback review (2026-12-22)
+
+Digests of all agents' feedback: `runs/codification/batch2/feedback_review/` (scope_enrich_split, facts_tags,
+conflicts, judgements, practitioners_warnings). Decided so far:
+- **Judgements carry-over** (curator 2026-12-22): a pole cites only what it stands for (conflicts sheet
+  `pole_cites`); an act, relation or abstract cited on both poles of a decided MT carries nothing and is judged
+  from the facts (judgements §4; `derive_common.carried_value`, tested); a celebrated compromise's act →
+  `endorsed` (§5). Batch 2 keeps its values; re-deriving batch 2 would now report carried_value mismatches
+  where both poles cite an element. Borderline left: Platinum Data's DNA registry (`contested`).
+- **Practitioners disagreements** now list differing `changes` (`practitioners.list_disagreements`); in batch 2
+  the adjudicators settled all 14 works with change differences (13 recorded, The Quickening by the capacity
+  decision). The agreement statistics still leave changes out.
+- Subtitle files: the enrichers' match verdicts are not written back to `opus_meta.json` (all 572 `pending`);
+  The Quickening and Resident Evil: Afterlife hold other titles' dialogue (not used in any coding).
+- **Made germs** (curator 2026-12-22): a germ the story calls developed is made; a natural germ researchers develop as a weapon counts as made too. Written into `facts.md` (biological agent row). The two *Pandemic* coders (b09 genetic, d02 not, 14 actions) split on this; the settled coding is b09's.
+- **Cures against made germs** (curator 2026-12-22): judged by themselves, ordinary medicine unless the story makes the cure genetic; in `facts.md`.
+- **Scope, central vs relevant** and **eugenics definition** (curator 2026-12-22): written into `evaluate_titles.md` (Relevance; groups table) and `scope_check.md`.
+- **Nature vs nurture** (curator 2026-12-22): inherited identity counts; "choice, not blood" sides with nurture; in `evaluate_titles.md`.
+- **Machine-made doubles** (curator 2026-12-22): a clone like any other; no special rule, coders judge (Infinity Pool stays a mention). General: the curator does not want the sheets to list special cases; only recurrent problems get wording.
+- **Practitioners capacity** (curator 2026-12-22): what genetic work is, and doer-and-orderer → `scientist`; in `practitioners.md`.
+- **Practitioners organisation** (curator 2026-12-22): heads/independent/coerced clarified; `not_applicable` allowed for capacity `other` on organisation, attitude_to_own_work, overreach (sheet, format, `practitioners.py`, tested).
+- **Remorse and redemption** (curator 2026-12-22): need the person shown after the harm; silence → `not_shown` for both; harm on their orders counts; in `practitioners.md`.
+- **Practitioners endings** (curator 2026-12-22): mixed fates read by what follows from their deeds; sources stopping early → `not_shown`; in `practitioners.md`.
+- **Warnings pairs** (curator 2026-12-22): five frequent pairs written into `warnings.md` §3.
+- **Conflicts K7** (curator 2026-12-22): ordered test for splitting a wrong; scenes alone no longer split; in `B/conflicts.md`.
+- **Conflicts MV outcome** (curator 2026-12-22): ordered rule, "also impunity" dropped; no new value; in `B/conflicts.md`.
+- **Conflicts citations** (curator 2026-12-22): citation minimum in `B/conflicts.md`; the adjudicator merges citation-only differences without a record (`conflicts_adjudicator.md`).
+- **Judgements, will-less antagonists** (curator 2026-12-22): `unmarked`, the maker or releaser judged in its place; in `B/judgements.md` §6.
+- **Judgements directions** (curator 2026-12-22): the coded purpose decides between D5/D5b/D6; in `B/judgements.md` D5.
+- **Judgements `expertise`** (session, 2026-12-22, mechanical): the format now asks for the fact coding's list, copied (44 coders hesitated); nothing checks the type and `codings_tables.cell` joins lists.
+- **Splits, shared episodes** (curator 2026-12-22): an episode may be in two storylines; `storylines.py` (tested), `split.md`, `facts.md` §2.
+- **Splits, seasons** (curator 2026-12-22): a season break, new villain or new aim does not split while the same threat is unsettled; `facts.md` §2.
+- **Facts S8** (curator 2026-12-22): about 15 actions per season for a storyline over several seasons.
+- **Facts, gene-changing experiments** (curator 2026-12-22): two actions, `use` and `modify`; `facts.md` hard cases.
+- **Facts, releases** (curator 2026-12-22): a made germ's release genetic (`biologic`), a made creature's not; `facts.md` hard cases.
+- **Tags** (curator 2026-12-22): escape, human_experimentation, made germs and mutation-plus-breeding clarified in `B/tags.md`.

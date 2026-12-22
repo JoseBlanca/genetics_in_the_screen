@@ -8,7 +8,8 @@ Writes one CSV per table (UTF-8, one row per item; lists joined with "|"):
     units.csv          one row per storyline of a series coded in units
     storylines.csv     the scope check's storylines (series) with their relevance
     actions.csv        the fact coding's actions, with `genetic` (the validator's is_genetic)
-    participants.csv   the fact coding's participants
+    participants.csv   the fact coding's participants; `origin` is at the start, `origin_end` after the
+                       last change, `origin_changed_at` the actions after which it changes (or none)
     conflicts.csv      the settled conflict entries
     judgements.csv     element judgements, with their direction where there is one
     scientists.csv     the scientist records of the judgements
@@ -53,6 +54,15 @@ def per_unit(value, unit_key="unit"):
     if isinstance(value, dict):
         return [(value.get(unit_key, NA), value)]
     return [(NA, {"value": value})]
+
+
+def origin_change(participant):
+    """(origin at the story's end, the actions after which it changes, or "none"), from the participant's
+    `changes` records on `origin` (curator, 2026-12-22: participants.csv gains both columns)."""
+    changes = sorted((c for c in participant.get("changes", []) if c["trait"] == "origin"), key=lambda c: c["after"])
+    if not changes:
+        return participant.get("origin", NA), "none"
+    return changes[-1]["value"], "|".join(str(c["after"]) for c in changes)
 
 
 def build(codings: Path) -> dict[str, list[dict]]:
@@ -102,7 +112,8 @@ def build(codings: Path) -> dict[str, list[dict]]:
             for p in F["participants"]:
                 T["participants"].append({"imdb_id": i, **{k: p.get(k, NA) for k in (
                     "id", "name", "kind", "abstract", "expertise", "affiliation", "narrative_role", "origin",
-                    "genetic_status", "gender", "life_stage", "story_end", "units")}})
+                    "genetic_status", "gender", "life_stage", "story_end", "units")},
+                    **dict(zip(("origin_end", "origin_changed_at"), origin_change(p)))})
         if (d / "conflicts.json").exists():
             for c in load(d / "conflicts.json")["entries"]:
                 T["conflicts"].append({"imdb_id": i, **{k: c.get(k, NA) for k in (

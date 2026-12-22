@@ -71,6 +71,13 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
   This is your judgement in each case; when unsure, choose and write a doubt (W10).
 - **C2 or C5.** A copy made to replace a lost person is C2; C5 is for abolishing death, or bringing
   back the dead as such (a cloned tyrant).
+- **Frequent pairs** (curator, 2026-12-22, from batch 2):
+  - a creature made as a weapon and set on people is B3, plus A1 only if it escapes the weapon's purpose;
+  - a germ that turns people into monsters is A5, plus A2 or A3 for its spread;
+  - A5 when the person is no longer themselves, A9 when they stay themselves and harm others with
+    their powers; never both for the same person;
+  - experiments without consent are B5, taking genes or bodies B6; both when both happen;
+  - a cover-up is B8 only when someone suffers from the hiding.
 - **A8 also covers** the powerful remaking their own kind with human genes into a master species.
 
 ## 4. The warnings

@@ -194,7 +194,7 @@ Qwen does about 65 titles an hour (2 workers give no gain over 1, but no loss ei
 6. **Recurring keyword proposals from raters,** not adopted: immortality / life_extension, ancestry, artificial_humans, extraterrestrial_life, reanimation, memory/identity in clones.
 7. **Rubric gaps** raised by raters: no affiliation value for mixed organisations (Starfleet, the Atlantis expedition, NERV); whether doctors who cure a lab-made pathogen are practitioners; the "curiosity" purpose scores neutral even when the film celebrates it.
 8. **Open data questions:** *The Terror Beneath* vs "Seeds of Destruction" (title.en); *Perfect Creature* 2006 vs 2007; Spanish titles of *Dark Medicine* and *Teleios*.
-9. **Code debt, after batch 2:** `code/codify.py` and `code/validate_coding.py` are pre-rules files (ruff/ty exclude list) that grew the batch-2 stages (split, practitioners, warnings, double coding). Bring them under the coding skill once no coding run is in progress (review 2026-12-21). `results/codings/` is not rebuilt since the Godzilla/Sylar origin corrections (Heroes' `derived.json` was updated by hand from a re-derivation); rebuild it after `participants.csv` gets its origin-change column.
+9. **Code debt, after batch 2:** `code/codify.py` and `code/validate_coding.py` are pre-rules files (ruff/ty exclude list) that grew the batch-2 stages (split, practitioners, warnings, double coding). Bring them under the coding skill once no coding run is in progress (review 2026-12-21). `results/codings/` rebuilt 2026-12-22 with batch 2; `participants.csv` has `origin_end` and `origin_changed_at` (Heroes' `derived.json` was updated by hand from a re-derivation).
 
 ## Lessons
 

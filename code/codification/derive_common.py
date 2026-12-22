@@ -354,8 +354,11 @@ def carried_value(entry, element, ref, sheet):
         return None
     answer = entry.get("answer")
     if len(on) > 1:
+        bearer = element == "participant" and all(ref in as_list(poles[i].get("bearers")) for i in on)
+        if sheet == "B" and fam == "MT" and answer in ("pole_1", "pole_2") and not bearer:
+            return None                 # cited on both poles of a decided MT: judged from the facts (2026-12-22)
         if fam == "MT" or (sheet == "A" and element == "participant"):
-            return "contested"          # an element on both poles of an MT, whatever the answer
+            return "contested"          # an element on both poles of an MT (B: a bearer, or the work undecided)
         return "no_rule"                # WK (B): a bearer, act or cited item on both ways
     if answer == "no_ending":
         return None

@@ -70,7 +70,7 @@ none for relations or other participants.
 The participant's judgement record holds its starting value.
 
 `<scientist>` (each participant with `expertise` scientist or clinician, and each practitioner as the sheet §9 defines it):
-`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown"|"not_applicable", "turn_after": order|"none", "expertise": "<as in the fact coding: scientist, clinician, lay, …>", "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
+`{"participant", "unit", "weighs_people_first": "yes"|"no"|"not_shown"|"not_applicable", "turn_after": order|"none", "expertise": ["<the fact coding's list, copied: scientist, clinician, lay, …>"], "description": "three to six sentences with source labels (sheet §10), or not_applicable", "evidence": {…}}`.
 
 **Checks** (`code/validate_coding.py`, before any agreement is computed [S §5]): every ref exists
 in the facts; every entry exists in the conflicts file; a `carried` or `overridden` value's
@@ -181,10 +181,10 @@ pole 2 bearers HA, IG, WU, acts 1, 2; HA also acts on pole 1; answer `pole_1`); 
   "changes": [],
   "scientists": [
     {"participant": "WU", "unit": "not_applicable", "weighs_people_first": "no", "turn_after": "none",
-     "expertise": "scientist", "description": "Hammond's chief geneticist, who fills the gaps in the dinosaur DNA with frog DNA … [dialogue]",
+     "expertise": ["scientist"], "description": "Hammond's chief geneticist, who fills the gaps in the dinosaur DNA with frog DNA … [dialogue]",
      "evidence": {"actions": [1], "relations": [], "dossier": []}},
     {"participant": "MA", "unit": "not_applicable", "weighs_people_first": "not_applicable", "turn_after": "none",
-     "expertise": "scientist", "description": "not_applicable",
+     "expertise": ["scientist"], "description": "not_applicable",
      "evidence": {"actions": [3], "relations": [], "dossier": []}}
   ],
   "intervention_outcome": {"value": "negative", "reason": "the cloned dinosaurs kill and the park fails"},

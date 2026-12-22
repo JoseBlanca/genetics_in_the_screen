@@ -63,4 +63,4 @@ Things the trial settled (also in the rules):
 ```
 
 `relevance` is the work's: for a series, that of the genetic content across the whole run (a
-series whose premise is genetic is `central` even if some storylines are mentions).
+series is `central` when its genetic being or project is present throughout, even if some storylines are mentions; `relevant` when it belongs to one season or one villain). Central or relevant: see "Relevance" in `docs/agent_docs/evaluate_titles.md` (curator, 2026-12-22).

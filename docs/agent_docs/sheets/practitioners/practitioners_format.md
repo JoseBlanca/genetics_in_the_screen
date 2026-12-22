@@ -50,3 +50,5 @@ complete coding of him.
   begins").
 - Values: only those of the sheet's table, or `not_shown`. When `capacity` is not `scientist` or
   `clinician`, the eight scientist-only traits (sheet §3) are `not_applicable`, with no evidence and no change.
+  When `capacity` is `other`, `overreach`, `attitude_to_own_work` and `organisation` may also be
+  `not_applicable` (no evidence).

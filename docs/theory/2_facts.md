@@ -421,8 +421,9 @@ technique (genetic actions; several allowed)
 genetic: `disease` · `intelligence` · `ability` (strength, senses, powers, regeneration) ·
 `behaviour` (temperament, aggression, criminality, morality) · `sexuality` · `appearance` · `sex` ·
 `ancestry` · `lifespan` · `fertility` · `identity` (who someone is, who their kin are) ·
-`whole_genome` (only when no particular feature is the point) · `none` (not a genetic fact) ·
-`not_stated`.
+`whole_genome` (only when no particular feature is the point) · `origin` (whether something was
+made, changed or is natural; only on discover, reveal and conceal; curator, 2026-12-22) ·
+`none` (not a genetic fact) · `not_stated`.
 
 ### 2.6 patients: role
 

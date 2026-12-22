@@ -71,8 +71,8 @@ V = {
                   "mutagenesis", "contagion", "spontaneous", "recombination", "evolution", "upbringing",
                   "swap", "molecular_test", "inference", "biologic", "unexplained"},
     "trait": {"disease", "intelligence", "ability", "behaviour", "sexuality", "appearance", "sex",
-              "ancestry", "kinship", "lifespan", "fertility", "identity", "whole_genome"},
-    # kinship: pending item 9 (curator, 2026-12-20)
+              "ancestry", "kinship", "lifespan", "fertility", "identity", "whole_genome", "origin"},
+    # kinship: pending item 9 (curator, 2026-12-20); origin: curator, 2026-12-22, only on ORIGIN_ACTS
     "yes_no": {"yes", "no"},
     "defies": {"warning", "ban", "refusal"},
     "expression": {"as_predicted", "partly", "contrary", "not_shown"},
@@ -120,6 +120,7 @@ TOP_KEYS = ("imdb_id", "title", "coder", "central_conflict", "units", "participa
             "relations", "context", "coding_basis", "amendments", "proposals", "doubts")
 CONTEXT_KEYS = ("based_on_real_events", "time", "regime", "access", "realism", "register", "social_axis")
 LIST_SLOTS_P = ("kind", "genetic_status", "expertise")
+ORIGIN_ACTS = frozenset({"discover", "reveal", "conceal"})  # trait origin (curator, 2026-12-22)
 LIST_SLOTS_A = ("agents", "technique", "trait", "defies", "purpose", "motive", "instigator", "beneficiary",
                 "caused_by", "patients", "evidence_extra")
 
@@ -438,6 +439,9 @@ def check_action(a, parts, actions, labels, rep):
             rep.err(w, f"missing {k}: a choice on this act, write it")
         else:
             check_value(rep, f"{w}.{k}", a[k], voc)
+    if "origin" in as_list(a.get("trait", [])) and act not in ORIGIN_ACTS:
+        rep.err(w, f"trait origin is only for {', '.join(sorted(ORIGIN_ACTS))} (whether something was made, "
+                   "changed or is natural); this act takes the trait of what it does")
     if act == "argue":
         if [t for t in as_list(a.get("technique", [])) if t != NA] or [t for t in as_list(a.get("trait", [])) if t != NONE]:
             rep.err(w, "an argue is never genetic: technique not_applicable, trait none")
