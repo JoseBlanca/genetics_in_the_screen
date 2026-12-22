@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-22T15:57:20 by `uv run code/why_they_fear_us.py` from the code at fd0acfc5 (changed since the commit). Do not edit: the next run replaces this folder.
+Built 2026-12-22T16:03:12 by `uv run code/why_they_fear_us.py` from the code at 755ff635 (changed since the commit). Do not edit: the next run replaces this folder.
 
 ## The works: 192 works
 
@@ -19,4 +19,5 @@ The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/d
 
 - `portrayal/`
 - `fears/`
+- `nature/`
 - `themes/`

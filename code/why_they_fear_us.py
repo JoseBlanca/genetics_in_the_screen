@@ -98,6 +98,8 @@ ANALYSES: tuple[Analysis, ...] = (
         script=Path("code/analysis/fear_wheel.py"),
         inputs=(("--draws", DRAWS_DIR), ("--votes", VOTES_FILE)),
     ),
+    # Nature or not, what the storylines bear out by period; provisional (the curator, 2026-12-22).
+    Analysis(name="nature", script=Path("code/analysis/nature_by_period.py")),
     # Themes of the whole database over time, with events (the curator, 2026-12-22).
     Analysis(
         name="themes",
