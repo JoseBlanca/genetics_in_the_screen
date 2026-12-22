@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-22T18:23:55 by `uv run code/why_they_fear_us.py` from the code at a91cd845 (changed since the commit). Do not edit: the next run replaces this folder.
+Built 2026-12-22T18:42:14 by `uv run code/why_they_fear_us.py` from the code at 70f9f753 (changed since the commit). Do not edit: the next run replaces this folder.
 
 ## The works: 192 works
 
@@ -10,7 +10,8 @@ Built 2026-12-22T18:23:55 by `uv run code/why_they_fear_us.py` from the code at 
 | runs/archive/codification_trial100 | revision of 2026-12-22 (AC-H1 restated, portrayal cure rule, W6b, carry-over, trait origin) applied; facts: draft of 2026-12-20 (pending items 1 and 5-9 applied by revision); trial100: sheet B with decisions 22-32 applied by revision (the genetic-test rule of 2026-12-18 not applied) | 24 |
 | runs/codification/batch2/fresh | 90e3104e 2026-12-21 | 2 |
 | runs/codification/batch2/fresh | revision of 2026-12-22 (AC-H1 restated, portrayal cure rule, W6b, carry-over, trait origin) applied; 90e3104e 2026-12-21 | 1 |
-| runs/codification/batch2/main | 90e3104e 2026-12-21 | 65 |
+| runs/codification/batch2/main | 90e3104e 2026-12-21 | 60 |
+| runs/codification/batch2/main | facts and conflicts coded 2026-12-22 in runs/codification/nn_batch2 (tags_only track gains them); 90e3104e 2026-12-21 | 5 |
 | runs/codification/batch2/main | revision of 2026-12-22 (AC-H1 restated, portrayal cure rule, W6b, carry-over, trait origin) applied; 90e3104e 2026-12-21 | 26 |
 
 The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`; `manifest.json` has the sha256 of each.
@@ -20,4 +21,5 @@ The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/d
 - `portrayal/`
 - `fears/`
 - `nature/`
+- `tensions/`
 - `themes/`
