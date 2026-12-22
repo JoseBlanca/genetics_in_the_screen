@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-22T15:13:13 by `uv run code/why_they_fear_us.py` from the code at 997266b4 (changed since the commit). Do not edit: the next run replaces this folder.
+Built 2026-12-22T15:15:09 by `uv run code/why_they_fear_us.py` from the code at bc6bbfc3 (changed since the commit). Do not edit: the next run replaces this folder.
 
 ## The works: 192 works
 

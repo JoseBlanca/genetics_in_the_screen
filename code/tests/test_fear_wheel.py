@@ -169,6 +169,7 @@ def _codings(folder: Path) -> Path:
             f"tt1,{NA},B8,central,endorsed",
             f"tt1,{NA},B8,passing,endorsed",
             f"tt1,{NA},A4,passing,endorsed",
+            f"tt1,{NA},C2,central,rejected",
             "tt2,Arc,A3,central,endorsed",
             "tt2,Ep,C5,central,endorsed",
             f"tt3,{NA},A5,central,endorsed",
@@ -219,6 +220,7 @@ def test_run_writes_the_wheel_the_counts_and_the_readme(tmp_path: Path) -> None:
     assert "3 rated storylines" in readme
     assert "2 warnings of storylines\n  not rated left out" in readme
     assert "cover-up (B8): 1 storyline" in readme
+    assert "1 warning the story rejects" in readme
 
 
 def test_the_small_fears_get_no_pictogram() -> None:
@@ -339,3 +341,12 @@ def test_no_rated_storyline_is_an_error(tmp_path: Path) -> None:
     _write(codings, "warnings.csv", [WARNINGS_HEADER])
     with pytest.raises(ValueError, match="no storyline is rated"):
         F.run(codings=codings, draws=tmp_path / "draws", votes=tmp_path / "votes.tsv", out=tmp_path / "out")
+
+
+def test_warnings_the_story_rejects_are_left_out_and_counted() -> None:
+    warnings = _warnings(
+        [f"tt1,{NA},A3,central,endorsed", f"tt1,{NA},C2,central,rejected", f"tt2,{NA},C2,passing,open"]
+    )
+    kept, n_rejected = F.select_held(warnings)
+    assert list(kept["stance"]) == ["endorsed", "open"]
+    assert n_rejected == 1

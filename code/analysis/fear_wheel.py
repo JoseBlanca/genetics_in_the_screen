@@ -41,7 +41,7 @@ import storyline_portrayal as storylines_of
 NA = "not_applicable"
 NOT_RATED = "not_rated"
 PLOT_THEME = "plot_theme"
-CENTRAL, ENDORSED = "central", "endorsed"
+CENTRAL, ENDORSED, REJECTED = "central", "endorsed", "rejected"
 WEIGHTS = ("central", "passing")
 STANCES = ("endorsed", "open", "rejected")
 VOTES_NOT_FOUND = "not_found"
@@ -263,6 +263,13 @@ def select_rated(warnings: pd.DataFrame, storylines: pd.DataFrame) -> tuple[pd.D
         raise ValueError(msg)
     rated = keyed["portrayal"] != NOT_RATED
     return warnings[rated.to_numpy()].reset_index(drop=True), int((~rated).sum())
+
+
+def select_held(warnings: pd.DataFrame) -> tuple[pd.DataFrame, int]:
+    """The warning entries the story does not reject (a rejected warning is shown unfounded: no fear;
+    the curator, 2026-12-22), and how many were left out."""
+    rejected = warnings["stance"] == REJECTED
+    return warnings[~rejected].reset_index(drop=True), int(rejected.sum())
 
 
 def _shown(warnings: pd.DataFrame) -> pd.DataFrame:
@@ -616,6 +623,7 @@ def format_readme(
     *,
     n_storylines: int,
     n_dropped: int,
+    n_rejected: int,
     n_cover_up: int,
     n_no_warning: int,
     n_only_cover_up: int,
@@ -635,6 +643,8 @@ def format_readme(
         "- The fears group the warnings of the warnings sheet (the curator, 2026-12-22); `warning_counts.csv` gives",
         "  each warning's fear. A storyline counts once under each warning it carries and once under each fear, so",
         "  the shares add to more than 100%. The warnings outside the list (`other`) count as one warning.",
+        f"- {_plural(n_rejected, 'warning')} the story rejects (shows unfounded) left out: no fear (the curator,",
+        "  2026-12-22).",
         (
             f"- {n_no_warning + n_only_cover_up} rated storylines carry no warning shown: {n_no_warning} have none, "
             f"{n_only_cover_up} only the cover-up."
@@ -664,7 +674,8 @@ def run(*, codings: Path, draws: Path, votes: Path, out: Path) -> None:
     if rated_storylines.empty:
         msg = f"{codings}: no storyline is rated"
         raise ValueError(msg)
-    warnings, n_dropped = select_rated(read_warnings(codings / "warnings.csv"), storylines)
+    rated_warnings, n_dropped = select_rated(read_warnings(codings / "warnings.csv"), storylines)
+    warnings, n_rejected = select_held(rated_warnings)
     warning_counts, fear_counts = count_warnings(warnings), count_fears(warnings)
     examples = find_examples(warnings, read_prominence(draws), read_votes(votes))
     n_cover_up = _count_storylines(warnings, COVER_UP)
@@ -709,6 +720,7 @@ def run(*, codings: Path, draws: Path, votes: Path, out: Path) -> None:
         format_readme(
             n_storylines=n_storylines,
             n_dropped=n_dropped,
+            n_rejected=n_rejected,
             n_cover_up=n_cover_up,
             n_no_warning=len(rated_keys - with_warning),
             n_only_cover_up=len(with_warning - with_shown),
