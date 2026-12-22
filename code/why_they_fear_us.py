@@ -12,7 +12,8 @@ Reads:
 - `works/entries/*.json` (every entry, coded or not), for the analyses of the whole database.
 
 Writes, into a new folder that replaces OUT only when every step has run:
-- `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot);
+- `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot), with `storyline_years.csv`
+  (the year of each storyline of a series coded in units, `code/storyline_years.py`);
 - `inputs/draws/<draw>.json`: copies of the draws;
 - `inputs/votes.tsv`: the coded works' IMDb votes;
 - `inputs/population.csv`: every entry's type, year, documentary flag, scope, series and thematic tags;
@@ -328,6 +329,17 @@ def _read_works(path: Path) -> list[dict[str, str]]:
 def _build(codings: Path, built: Path) -> None:
     tables = built / "inputs" / "codings"
     _run_command(["uv", "run", "code/codings_tables.py", "--codings", str(codings), "--out", str(tables)])
+    _run_command(
+        [
+            "uv",
+            "run",
+            "code/storyline_years.py",
+            "--units",
+            str(tables / "units.csv"),
+            "--out",
+            str(tables / "storyline_years.csv"),
+        ]
+    )
     draws = built / "inputs" / DRAWS_DIR
     draws.mkdir(parents=True)
     for name, path in DRAWS.items():

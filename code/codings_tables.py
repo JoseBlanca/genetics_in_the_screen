@@ -30,9 +30,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "code"))
+sys.path.insert(0, str(ROOT / "code" / "codification"))
 import validate_coding as vc  # noqa: E402
+import derive_common  # noqa: E402
 
 NA = "not_applicable"
+NOT_CODED = "not_coded"  # a work not rated whose conflicts were never coded (tags only)
+
+
+def what_makes_us_not_rated(entries):
+    """A work not rated (nature versus nurture only, decision 32) has no derived.json; its what_makes_us comes
+    from its AC-H1 entries by the same rule (curator, 2026-12-22: they count in the nature analysis)."""
+    return derive_common.what_makes_us(entries, flag_none_central=False)[0]
 
 
 def cell(v):
@@ -87,7 +96,10 @@ def build(codings: Path) -> dict[str, list[dict]]:
             "analyst_portrayal": whole[0]["value"] if whole and rated else "not_rated",
             "science_valence": der.get("science_valence", "not_rated"),
             "intervention_outcome": io[0].get("value", NA) if io and rated else "not_rated",
-            "count_check": der.get("count_check", NA), "what_makes_us": der.get("what_makes_us", NA),
+            "count_check": der.get("count_check", NA),
+            "what_makes_us": der.get("what_makes_us", NA) if rated else (
+                what_makes_us_not_rated(load(d / "conflicts.json")["entries"]) if (d / "conflicts.json").exists()
+                else NOT_CODED),
             "identity_stance": der.get("identity_stance", NA), "confidence": meta.get("confidence", NA),
             "n_units": len(der.get("by_unit", [])),
             "n_warning_entries": len(warn["entries"]) if warn else "not_coded", "run": meta["run"], "rules_version": meta["rules_version"],
