@@ -282,3 +282,40 @@ def test_create_coded_not_applicable_is_not_genetic():
     assert not vc.is_genetic({"act": "create", "technique": ["not_applicable"], "by_heredity": "no"}, {})
     assert vc.is_genetic({"act": "create", "technique": ["not_applicable"], "by_heredity": "yes"}, {})
     assert vc.is_genetic({"act": "create", "technique": ["assisted_reproduction"]}, {})
+
+
+# ------------------------------------------- placed_after and changes of list traits (2026-12-21)
+
+@pytest.mark.parametrize(("placed_after", "error"), [(0, False), (1, False), ("x", True), (999, True), (True, True)],
+                         ids=["before_all", "earlier_action", "not_an_order", "no_such_action", "true_is_not_1"])
+def test_placed_after_names_0_or_an_earlier_action(placed_after, error):
+    d = load()
+    last = max(a["order"] for a in d["actions"])
+    d["actions"][-1]["placed_after"] = placed_after
+    assert d["actions"][-1]["order"] == last
+    assert has(check(d), "placed_after") is error
+
+
+def test_placed_after_a_later_action_is_an_error():
+    d = load()
+    first = min(d["actions"], key=lambda a: a["order"])
+    first["placed_after"] = max(a["order"] for a in d["actions"])
+    assert has(check(d), "placed_after")
+
+
+@pytest.mark.parametrize(("value", "error"), [(["human", "animal"], False), ("human, animal", True),
+                                              ("human", True), (["human", "dragon"], True)],
+                         ids=["list", "comma_string", "bare_string", "unknown_value"])
+def test_change_of_a_list_trait_is_a_list_of_values(value, error):
+    d = load()
+    p = next(x for x in d["participants"] if "abstract" not in x)
+    p["changes"] = [{"trait": "kind", "value": value, "after": d["actions"][0]["order"],
+                     "because_of": "development"}]
+    assert has(check(d), "change of kind") is error
+
+
+def test_an_action_placed_after_itself_is_an_error():
+    d = load()
+    last = d["actions"][-1]
+    last["placed_after"] = last["order"]
+    assert has(check(d), "placed_after")

@@ -120,8 +120,14 @@ The series file keeps the four sections above for the recurring people and lines
   story: a stand-alone genetic episode (`episode`), or a run of episodes carrying one continuing
   genetic story (`arc`, with a short label such as "Egghead"). Say how you found each.
   Include episodes the dossier missed. When the series' premise is genetic (clones, engineered
-  people or pathogens, powers from genes, a genetic condition the story turns on), every episode
-  gets a dossier, even where genetics is only the setting. In other series an episode gets a
+  people or pathogens, powers from genes, a genetic condition the story turns on), an episode gets a
+  dossier when a genetic act or claim drives at least one scene in it, and the first and last episode
+  of each arc get one too, so that a storyline's start and end can be seen; genetic beings merely
+  present on screen (cloned animals in a chase, a mutant in a fight) do not make a genetic scene
+  (curator, 2026-12-21, after batch 2's series: Cordon had 20 dossiers with 4 genetic, Chaos Theory 21
+  with none). A daily telenovela is coded from its series file alone, with no chapter dossiers; the
+  series file then gives each arc with the chapters where it begins, turns and ends (curator,
+  2026-12-21, after Os Mutantes: 239 chapters). In other series an episode gets a
   dossier when a genetic act or claim drives at least one scene (a DNA test that settles something,
   a breeding plan carried out, an engineered being made or studied); an episode with only a line
   about genetics is listed in the table as "genetics mentioned only".

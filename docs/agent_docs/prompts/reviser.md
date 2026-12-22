@@ -9,6 +9,8 @@ Do not open any other file: not `works/entries/`, not `works/codings/`, not `sou
 **Your works ({N}), with the errors to fix:**
 {WORKS}
 
+(A line "settled storylines" under a series gives its units, the fact coding's.)
+
 **How to fix:** an error that says a judgement's value cannot be carried by the entries it names means either the wrong entries are named (name the right ones, so that it is `carried`, or `overridden` with `carried_value` and a reason) or the value is the analyst's own judgement (`source: judged`, `entries: []`, `clash: no`, `carried_value: not_applicable`, a one-line `reason`, and `evidence` citing the actions or relations it rests on). Keep the value unless the evidence clearly contradicts it; if you change it, say why. For any other error, make the smallest change the sheet requires. Keep each element's direction consistent with your fix.
 
 **Write**, in `{OUTDIR}/` only:

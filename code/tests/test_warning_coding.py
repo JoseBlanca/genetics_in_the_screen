@@ -221,12 +221,18 @@ def test_read_facts_names_the_file_when_a_key_is_missing(tmp_path: Path) -> None
 
 
 def test_format_works_lists_the_files_and_the_units_in_story_order() -> None:
-    assert warning_coding.format_works([("tt1", "Film", FACTS), ("tt2", "Series", FACTS_IN_UNITS)]) == (
+    works = [("tt1", "Film", FACTS), ("tt2", "Series", FACTS_IN_UNITS)]
+    assert warning_coding.format_works(works, Path("works/codings")) == (
         "- tt1 Film: works/dossiers/tt1.md, works/dossiers/tt1.enrichment.md, works/codings/tt1/facts.json; "
         "units: none (the whole work: unit not_applicable)\n"
         "- tt2 Series: works/dossiers/tt2.md, works/dossiers/tt2.enrichment.md, works/codings/tt2/facts.json; "
         "units: Wano, Egghead"
     )
+
+
+def test_format_works_names_the_facts_in_the_codings_folder_given() -> None:
+    line = warning_coding.format_works([("tt1", "Film", FACTS)], Path("runs/batch2/codings"))
+    assert "runs/batch2/codings/tt1/facts.json;" in line
 
 
 # ------------------------------------------------------------------------------------ agreement

@@ -9,7 +9,11 @@ Commands (run from the project root):
         the people to code in each work, as the prompt's {WORKS} block, from works/codings/<id>/
         (facts.json and judgements.json)
     uv run code/practitioners.py check DIR
-        checks every <id>.practitioners.json in DIR against its work's list; exits 1 on errors
+        checks every <id>.practitioners.json in DIR against its work's list; exits 1 on errors, and
+        stops on an empty folder
+
+`list` and `check` take `--codings DIR` to read facts.json and judgements.json from DIR/<id>/
+instead of works/codings/ (a coding run's settled files, copied there by code/codify.py).
     uv run code/practitioners.py agree RUN
         the two coders' agreement in a trial: the files of RUN/c1_*/ against those of RUN/c2_*/;
         writes RUN/agreement.csv (one row per trait) and RUN/disagreements.csv
@@ -203,11 +207,16 @@ def calc_alpha(pairs: Sequence[tuple[str, str]]) -> float:
 
 
 def _index_records(codings: Iterable[Mapping[str, Any]]) -> dict[tuple[str, str, str], Mapping[str, Any]]:
-    return {
-        (coding["imdb_id"], record["participant"], record["unit"]): record
-        for coding in codings
-        for record in coding["records"]
-    }
+    """The records by work, person and unit; a key found twice is an error."""
+    index: dict[tuple[str, str, str], Mapping[str, Any]] = {}
+    for coding in codings:
+        for record in coding["records"]:
+            key = (coding["imdb_id"], record["participant"], record["unit"])
+            if key in index:
+                msg = f"{key[0]}: {key[1]} [{key[2]}] recorded twice"
+                raise ValueError(msg)
+            index[key] = record
+    return index
 
 
 def pair_values(
@@ -265,20 +274,42 @@ def read_sheet_traits(sheet: str) -> dict[str, tuple[str, ...]]:
     return {trait: tuple(re.findall(r"`(\w+)`", values)) for trait, values in _TRAIT_ROW.findall(sheet)}
 
 
-def _read_step(imdb_id: str, step: str) -> dict[str, Any]:
-    return json.loads((CODINGS / imdb_id / f"{step}.json").read_text(encoding="utf-8"))
+def _read_step(codings: Path, imdb_id: str, step: str) -> dict[str, Any]:
+    return json.loads((codings / imdb_id / f"{step}.json").read_text(encoding="utf-8"))
 
 
-def _find_work_people(imdb_id: str) -> tuple[Person, ...]:
-    return find_people(_read_step(imdb_id, "facts"), _read_step(imdb_id, "judgements"))
+def _find_work_people(codings: Path, imdb_id: str) -> tuple[Person, ...]:
+    return find_people(_read_step(codings, imdb_id, "facts"), _read_step(codings, imdb_id, "judgements"))
 
 
-def _read_codings(folders: Iterable[Path]) -> list[dict[str, Any]]:
-    return [
-        json.loads(path.read_text(encoding="utf-8"))
-        for folder in folders
-        for path in sorted(folder.glob("*.practitioners.json"))
-    ]
+def read_codings(folders: Iterable[Path]) -> list[dict[str, Any]]:
+    """One coder's files; a work found in two of the folders is an error."""
+    where_found: dict[str, Path] = {}
+    codings = []
+    for folder in folders:
+        for path in sorted(folder.glob("*.practitioners.json")):
+            imdb_id = path.name.removesuffix(".practitioners.json")
+            if imdb_id in where_found:
+                msg = f"{imdb_id} is in two folders of one coder: {where_found[imdb_id]} and {path}"
+                raise ValueError(msg)
+            where_found[imdb_id] = path
+            codings.append(json.loads(path.read_text(encoding="utf-8")))
+    return codings
+
+
+def run_check(folder: Path, codings: Path) -> tuple[int, tuple[str, ...]]:
+    """The number of files in `folder` and every error in them, against the people of each work's
+    facts and judgements in `codings/<imdb_id>/`."""
+    paths = sorted(folder.glob("*.practitioners.json"))
+    if not paths:
+        msg = f"{folder}: no <imdb_id>.practitioners.json file"
+        raise FileNotFoundError(msg)
+    errors: list[str] = []
+    for path in paths:
+        imdb_id = path.name.removesuffix(".practitioners.json")
+        coding = json.loads(path.read_text(encoding="utf-8"))
+        errors += check_coding(coding, imdb_id, _find_work_people(codings, imdb_id))
+    return len(paths), tuple(errors)
 
 
 def list_disagreements(
@@ -319,8 +350,8 @@ def _format_alpha(alpha: float) -> str:
 
 
 def write_agreement(run: Path) -> None:
-    first = _read_codings(sorted(run.glob("c1_*")))
-    second = _read_codings(sorted(run.glob("c2_*")))
+    first = read_codings(sorted(run.glob("c1_*")))
+    second = read_codings(sorted(run.glob("c2_*")))
     table = summarise_agreement(first, second)
     fields = ["trait", "pairs", "equal", "alpha", "alpha_shown", "both_shown", "alpha_both_shown"]
     rows = [
@@ -352,6 +383,10 @@ def main() -> None:
     list_parser.add_argument("ids", nargs="+")
     check_parser = commands.add_parser("check", help="check the coders' files in a folder")
     check_parser.add_argument("folder", type=Path)
+    for sub in (list_parser, check_parser):
+        sub.add_argument(
+            "--codings", type=Path, default=CODINGS, help="where <imdb_id>/facts.json and judgements.json are"
+        )
     agree_parser = commands.add_parser("agree", help="the two coders' agreement in a trial")
     agree_parser.add_argument("run", type=Path)
     args = parser.parse_args()
@@ -362,25 +397,18 @@ def main() -> None:
 
     if args.command == "list":
         for imdb_id in args.ids:
-            facts = _read_step(imdb_id, "facts")
+            facts = _read_step(args.codings, imdb_id, "facts")
             print(
                 f"- {imdb_id} ({facts['title']}): files works/dossiers/{imdb_id}.enrichment.md, works/dossiers/{imdb_id}.md"
             )
-            print("  " + format_people(_find_work_people(imdb_id)).replace("\n", "\n  "))
+            print("  " + format_people(_find_work_people(args.codings, imdb_id)).replace("\n", "\n  "))
         return
 
-    n_files = n_errors = 0
-    for path in sorted(args.folder.glob("*.practitioners.json")):
-        imdb_id = path.name.split(".")[0]
-        errors = check_coding(
-            json.loads(path.read_text(encoding="utf-8")), imdb_id, _find_work_people(imdb_id)
-        )
-        n_files += 1
-        n_errors += len(errors)
-        for error in errors:
-            print(error)
-    print(f"{n_files} files, {n_errors} errors")
-    if n_errors:
+    n_files, errors = run_check(args.folder, args.codings)
+    for error in errors:
+        print(error)
+    print(f"{n_files} files, {len(errors)} errors")
+    if errors:
         sys.exit(1)
 
 

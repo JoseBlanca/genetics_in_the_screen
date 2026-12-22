@@ -1,0 +1,237 @@
+{
+ "imdb_id": "tt12837488",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "David 4 murders the married David to take his place",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "D4"
+   ],
+   "victims": [
+    "DM",
+    "EC",
+    "E9"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     8,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "belonging",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "D4 rival_of DM",
+      "DM partner_of EC"
+     ],
+     "abstract": [
+      "KT"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "David 4 breaks the marriage of David and Emily to have her",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "D4"
+   ],
+   "victims": [
+    "DM",
+    "EC",
+    "E9"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4
+    ],
+    "dossier": [
+     "He falls in love with the woman this clone is married to"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "belonging",
+    "vice": "betrayal",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "DM partner_of EC",
+      "D4 rival_of DM"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "David Prime gives up his memories and skills for the clone's life and Emily's love",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare+belonging",
+     "whose": "future_people",
+     "at_stake": "the life of his future clone and that clone's love with Emily",
+     "bearers": [
+      "E9",
+      "DP"
+     ],
+     "acts": [
+      5,
+      6,
+      8
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "his memories, skills and health",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     8
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [
+       "DP genetic_source_of DM"
+      ],
+      "abstract": [
+       "KT"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "AC-G2",
+   "conflict": "is a back-up copy still David? Only the clone who carries his consciousness is",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "body",
+     "whose": "not_applicable",
+     "at_stake": "a back-up with David's genome can stand in David's place",
+     "bearers": [
+      "D4"
+     ],
+     "acts": [
+      2
+     ]
+    },
+    {
+     "value": "mind",
+     "whose": "not_applicable",
+     "at_stake": "only the clone who carries the primary consciousness continues David",
+     "bearers": [
+      "E9"
+     ],
+     "acts": [
+      7,
+      8
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "pole_2",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     7,
+     8,
+     9
+    ],
+    "dossier": [
+     "the one clone who will always carry your primary consciousness."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "situation": "copy",
+    "pole_cites": [
+     {
+      "relations": [
+       "DP genetic_source_of D4"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "G2 continues DP"
+      ],
+      "abstract": [
+       "CP"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare outcome: David 4's fate is not told and the sources differ on who kills whom; unpunished because David 2 keeps the timeline as it was, so the death stands and David 4 is not shown getting Emily; no_ending or defeated possible",
+  "MV-welfare: the facts give the murder as failed with the death as an intended outcome; coded as a violation done, since the clone's sudden death is what the conspiracy explains",
+  "MV-belonging: the bond is broken by the murder itself; kept apart as another kind of good (K7), but it could be folded into MV-welfare",
+  "MT-D1: David Prime's motive is not stated in the facts; pole 1 rests on Emily 9's plea and on what his sacrifice serves; answer open because the dossier does not show whether the film holds the price worth paying",
+  "AC-G2: no one argues the body pole in words; David 4 acts for it by trying to live as David",
+  "no MV-dignity for the back-ups used for labour and organs, the test on a back-up (13) and the museum clone (14): told with absurd humour, and the dossier shows no one weighing the harm as a wrong",
+  "no entry for the clones killing one another (11): the reasons are not stated and the sources differ",
+  "no entry for the implant in the child's brain (5), done without consent: the work shows it as an act of love and does not condemn it"
+ ]
+}

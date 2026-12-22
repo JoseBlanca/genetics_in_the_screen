@@ -1,0 +1,1 @@
+- tt12327578, S1E1 "Strange New Worlds" (tt12330364): split-b11-c1 made it an episode storyline; split-b11-c2 left it out. Chosen: left out (split-b11-c2). The genetic disguise is a means of the rescue; the warp bomb, the two factions and Pike's doubts drive the plot and settle it, and with another disguise the episode would tell the same story.

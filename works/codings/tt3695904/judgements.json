@@ -1,0 +1,320 @@
+{
+ "imdb_id": "tt3695904",
+ "analyst": "judgements-b12-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the main genetic act: shown as a sick child's best hope and contested by nobody, but it serves the plot as the motive and the work does not weigh it",
+   "evidence": {
+    "actions": [
+     2,
+     5,
+     7,
+     9
+    ],
+    "relations": [],
+    "dossier": [
+     "Here was Tabby's best hope of a cure."
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Rose to protect the IVF"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Felix, who claims the children"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LE",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the detective hero whose inquiry uncovers the truth",
+   "evidence": {
+    "actions": [
+     8
+    ],
+    "relations": [],
+    "dossier": [
+     "Lewis, Hathaway and Maddox investigate the stabbing of American classics scholar Rose Anderson"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PA",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Rose to protect the IVF"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Felix, who claims the children"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "embryo selection for a saviour sibling, a genetic intervention (D7)"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "the killing is done to protect the IVF cycle, so it keeps the treatment going (D5)"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "done to keep his family, after the pregnancy is achieved; it neither serves nor stops the treatment (D5b)"
+  },
+  {
+   "element": "participant",
+   "ref": "PA",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "he chooses the embryo selection for his daughter and kills to protect it; what the work condemns is the killing"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "RO",
+   "unit": "not_applicable",
+   "ending_action": 7,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Rose to protect the IVF"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     3,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "FE",
+   "unit": "not_applicable",
+   "ending_action": 9,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Paul kills Felix, who claims the children"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "HO",
+   "unit": "not_applicable",
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": "clinician",
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "FE",
+   "unit": "not_applicable",
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": "scientist",
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "PA",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": "clinician",
+   "description": "An optometrist who examines Lewis's eyes while telling him about the IVF [dialogue]; he does no genetic work himself, but he and his wife choose the embryo screening that may save their daughter Tabitha. He is shown as a devoted father: \"when it's your children, you do anything you can\", after three years of searching for a donor and trying \"every crackpot cure, every herbal remedy\" [dialogue]. He accepts using Felix Garwood, Tabitha's biological father, as the match, once Jennie tells him that he is not her father [dialogue]. He turns out to be the killer: he plans Rose Anderson's murder to protect the treatment, and kills Garwood when Garwood threatens to take \"his children\" away [dialogue] [enrich_1]. He confesses, saying he did it for the family [dialogue]; the sources do not tell his arrest.",
+   "evidence": {
+    "actions": [
+     2,
+     5,
+     7,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "JE",
+   "unit": "not_applicable",
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": "lay",
+   "description": "Tabitha's mother, who with Paul chooses and struggles to pay for the IVF that may give her daughter a matched sibling [dialogue] [enrich_1]. She explains the illness to the police plainly (\"Her chances aren't very good\") and becomes pregnant [dialogue]. For the sake of the match she tells Paul that Felix Garwood is the biological father [dialogue]. She tells Felix that Paul is \"Tabby's father and nothing will change that\", and reproaches Paul for having killed the father of her children [dialogue]. The story treats her as a worried mother and does not question her choice of the treatment; how it ends for her is not told.",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "CL",
+   "unit": "not_applicable",
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": "clinician",
+   "description": "The clinic's staff who carry out the IVF and the embryo screening are never shown in the dialogue [dialogue]. The family speaks only of what the treatment can do: \"they can screen the embryo and make sure the antigens match\" [dialogue]. The treatment works as far as the story goes, since Jennie becomes pregnant [dialogue]. The sources hold nothing on who they are or how they are judged.",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "mixed",
+  "reason": "the treatment gives the pregnancy and the hope of a cure, but the need to protect it and the claim it gives Felix lead Paul to kill twice"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "neutral",
+   "reason": "The embryo screening for a saviour sibling is a legitimate treatment that offers a sick child her best hope, and nobody in the story objects to it. It works as the motive of a detective plot: the story lays the killings at the door of the father, not of the treatment. The screening is neither praised nor questioned as science, which decides for neutral."
+  }
+ ],
+ "doubts": [
+  "both parts judged as one story, as in the facts and conflicts; in Part 1 alone only the disease, the search, the screening and the pregnancy would remain, and the portrayal would still be neutral",
+  "action 5 unmarked: endorsed (a sick child's best hope) or contested (it makes Felix 'a valuable commodity' and sets off the killings) are both possible; the work argues neither",
+  "action 7, direction 1 by D5 (protects the treatment), though D5b (a killing off the genetic thread) would give 0; if counted, the condemned killing weighs against genetics, which is not how the work reads",
+  "portrayal: mixed is the near alternative, because of what the treatment leads Paul to do",
+  "PA has no story_end in the facts although he confesses to the murders; no fate recorded, since no coded act ends his story",
+  "RO lends the money for the IVF; not taken as a practitioner, although the sheet counts who 'pays for' an intervention: she helps the family and neither orders nor argues for the treatment"
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "scientist",
+   "ref": "JE",
+   "issue": "weighs_people_first",
+   "analyst_1": "not_shown",
+   "analyst_2": "yes",
+   "decision": "yes",
+   "reason": "She undergoes the treatment for her daughter, out of love and with the donors' agreement (action 5), and tells Paul a truth that costs her so that the match can be made (action 4)."
+  },
+  {
+   "item": "scientist",
+   "ref": "HO",
+   "issue": "expertise",
+   "analyst_1": "clinician",
+   "analyst_2": "clinician, investigator",
+   "decision": "clinician",
+   "reason": "The facts list both; the field takes one term, and clinician is the one that puts her in this list (sheet §10)."
+  }
+ ]
+}

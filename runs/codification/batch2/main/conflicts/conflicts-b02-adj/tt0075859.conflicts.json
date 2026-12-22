@@ -1,0 +1,256 @@
+{
+  "imdb_id": "tt0075859",
+  "entries": [
+    {
+      "code": "MV-freedom",
+      "conflict": "Lucas conditions the clones to obey him alone",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "LU"
+      ],
+      "victims": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "acts": [
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "tyranny",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "C1 works_under LU",
+            "C2 works_under LU",
+            "C3 works_under LU"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Lucas makes the clones fight one another to the death",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "LU"
+      ],
+      "victims": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "acts": [
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          8,
+          9,
+          10,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "C1 shares_genome_with C2",
+            "C1 shares_genome_with C3",
+            "C2 shares_genome_with C3"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Lucas sends his men to kill the clones",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "LU",
+        "LH",
+        "IN"
+      ],
+      "victims": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "acts": [
+        11
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "LH works_under LU",
+            "IN works_under LU"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Ngai's army of metal men to conquer the world",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "NG"
+      ],
+      "victims": [
+        "BM"
+      ],
+      "acts": [
+        4
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          7
+        ],
+        "dossier": [
+          "The ones who are slow and weak will die."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "BM works_under NG"
+          ],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "adjudication": [
+    {
+      "code": "MV-freedom",
+      "conflict": "Lucas conditions the clones to obey him alone",
+      "issue": "acts",
+      "analyst_1": "[2, 8]",
+      "analyst_2": "[2]",
+      "decision": "analyst 2: [2]",
+      "reason": "The conditioning (action 2) is the wrong against their freedom; the forced fight (action 8) has its own motive, reputation and redress, and its own entry."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Lucas conditions the clones to obey him alone",
+      "issue": "evidence",
+      "analyst_1": "the quote 'You've abused your power.'",
+      "analyst_2": "the quote 'I will command you. / I and I alone.'",
+      "decision": "no quote",
+      "reason": "Both lines are already in the facts (actions 10 and 2)."
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Lucas makes the clones fight one another to the death",
+      "issue": "code",
+      "analyst_1": "action 8 inside MV-welfare, one entry with the henchmen's attack",
+      "analyst_2": "MV-dignity for the forced fight, apart from the MV-welfare of action 11",
+      "decision": "analyst 2: MV-dignity for action 8, MV-welfare with acts [11]",
+      "reason": "In action 8 Lucas uses the clones as instruments, to punish and to prove which is best; only after they refuse him does he send men to kill them (action 11, caused by 9 and 10): two kinds of harm in separate scenes."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Lucas sends his men to kill the clones",
+      "issue": "evidence",
+      "analyst_1": "actions 8, 9, 11-13; LH and IN works_under LU",
+      "analyst_2": "actions 10-13, no relations",
+      "decision": "actions 9-13, with the relations",
+      "reason": "The refusal that sets off the attack is actions 9 and 10, and the relations tie the other violators to Lucas."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Ngai's army of metal men to conquer the world",
+      "issue": "participants",
+      "analyst_1": "victims BM, C2, C3",
+      "analyst_2": "victims BM",
+      "decision": "analyst 2: BM",
+      "reason": "The facts give C2 and C3 no harm from Ngai: in action 7 they are the agents and complete the mission."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Ngai's army of metal men to conquer the world",
+      "issue": "evidence",
+      "analyst_1": "actions 4, 7 and 'Soon I will conquer the whole world!'",
+      "analyst_2": "actions 4, 5, 7 and that line with 'The ones who are slow and weak will die.'",
+      "decision": "analyst 2, only the second line quoted",
+      "reason": "The first line is already in action 4; the second shows how he treats his men and is only in the enrichment."
+    }
+  ],
+  "doubts": [
+    "MV-freedom and MV-dignity: the conditioning could be a step toward the fight; kept apart because the awakening is a scene of its own and the clones' break with him answers the control",
+    "MV-welfare (Ngai): on the thread only because the fact coding takes the serum as a change of the genome; the dossier sets it apart from the cloning",
+    "MV-esteem not coded: Lucas's grievance over his missing credit is voiced only by the villain",
+    "no AC entry: the clones as Bruce Lee come back is a premise, never argued or tested",
+    "the film producer's plan to kill Bruce Lee 1 is ordinary crime, off the thread"
+  ]
+}

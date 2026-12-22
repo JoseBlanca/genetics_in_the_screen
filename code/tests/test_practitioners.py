@@ -1,6 +1,7 @@
 """Tests of the practitioners step (code/practitioners.py)."""
 
 import copy
+import json
 import math
 from collections.abc import Callable
 from pathlib import Path
@@ -242,3 +243,57 @@ def test_the_disagreements_list_each_differing_trait_with_both_evidence_lines() 
             "evidence2": "cold line [dialogue]",
         }
     ]
+
+
+# ------------------------------------------- reading folders (pending_problems, 2026-12-20)
+
+
+def _write_json(path: Path, value: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value), encoding="utf-8")
+
+
+def _codings_folder(root: Path) -> Path:
+    codings = root / "codings"
+    _write_json(codings / "tt1" / "facts.json", {**_facts(), "title": "One"})
+    _write_json(codings / "tt1" / "judgements.json", _judgements())
+    return codings
+
+
+def test_check_reads_the_people_from_the_codings_folder_given(tmp_path: Path) -> None:
+    codings = _codings_folder(tmp_path)
+    _write_json(tmp_path / "out" / "tt1.practitioners.json", _coding())
+    assert P.run_check(tmp_path / "out", codings) == (1, ())
+
+
+def test_check_of_an_empty_folder_is_an_error(tmp_path: Path) -> None:
+    (tmp_path / "out").mkdir()
+    with pytest.raises(FileNotFoundError, match="no <imdb_id>.practitioners.json"):
+        P.run_check(tmp_path / "out", _codings_folder(tmp_path))
+
+
+def test_a_work_in_two_folders_of_one_coder_is_an_error(tmp_path: Path) -> None:
+    for folder in ("c1_b01", "c1_b02"):
+        _write_json(tmp_path / folder / "tt1.practitioners.json", _coding())
+    with pytest.raises(ValueError, match="two folders"):
+        P.read_codings([tmp_path / "c1_b01", tmp_path / "c1_b02"])
+
+
+def test_a_person_and_unit_recorded_twice_is_an_error_when_pairing() -> None:
+    twice = copy.deepcopy(_coding())
+    twice["records"].append(copy.deepcopy(twice["records"][0]))
+    with pytest.raises(ValueError, match="twice"):
+        P.pair_values([twice], [_coding()], "warmth")
+
+
+def test_check_reports_the_errors_of_every_file(tmp_path: Path) -> None:
+    codings = _codings_folder(tmp_path)
+    _write_json(codings / "tt2" / "facts.json", {**_facts(), "imdb_id": "tt2", "title": "Two"})
+    _write_json(codings / "tt2" / "judgements.json", {**_judgements(), "imdb_id": "tt2"})
+    _write_json(tmp_path / "out" / "tt1.practitioners.json", _coding())
+    wrong = copy.deepcopy(_coding())
+    wrong["imdb_id"] = "tt2"
+    wrong["records"].pop(0)
+    _write_json(tmp_path / "out" / "tt2.practitioners.json", wrong)
+    n_files, errors = P.run_check(tmp_path / "out", codings)
+    assert (n_files, errors) == (2, ("tt2: SC [not_applicable] has no record",))

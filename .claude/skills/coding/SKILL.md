@@ -185,6 +185,9 @@ Errors never pass silently.
   | sort | put in an order |
   | shuffle | put in a random order drawn from a seeded generator |
   | run | carry out one command of a script's command line: read, call the pure functions, write |
+  | compare | set two codings of the same thing side by side and say where they differ |
+  | pair | match the items of two codings one to one, keeping those left unmatched |
+  | merge | join two codings and the decisions on their differences into one |
 
   When no verb fits, a row is added here in the same change as the code that first uses it.
 - A value that changes a result (a threshold, a cut between decades, a minimum cell size) is a

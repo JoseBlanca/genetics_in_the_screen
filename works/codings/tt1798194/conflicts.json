@@ -1,0 +1,216 @@
+{
+ "imdb_id": "tt1798194",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "xeroderma pigmentosum shuts Romain out of daylight",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "RO"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     8,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "survived_at_cost",
+    "cites": {
+     "relations": [
+      "RO member_of XP"
+     ],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "David's post in Geneva against his bond with Romain",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "belonging",
+     "whose": "one_person",
+     "at_stake": "the near-filial bond and the care Romain relies on",
+     "bearers": [
+      "RO",
+      "DA",
+      "CG"
+     ],
+     "acts": [
+      8,
+      9
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the long-coveted post, his fulfilment",
+     "bearers": [
+      "DA"
+     ],
+     "acts": [
+      7
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "compromise",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     4,
+     7,
+     8,
+     9
+    ],
+    "dossier": [
+     "he cannot bring himself to tell Romain he is leaving"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Romain's father leaves after the diagnosis",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "FA"
+   ],
+   "victims": [
+    "RO",
+    "MO"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "abandonment",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "FA genetic_parent_of RO",
+      "MO genetic_parent_of RO"
+     ],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MT-D1: on the thread because the bond exists through the genetic disease and the break worsens it; off it if the departure is read as ordinary life",
+  "MT-D1: MT-D3 is the alternative (the bond is almost filial), but Romain is a patient; `one_person` is the closest `whose`",
+  "MT-D1: compromise because David returns to Romain and the files do not say he gives up the post; alternative pole_1",
+  "MV-belonging: backstory told in talk; David says only 'Maybe' to Romain's account, so the condemnation is thin",
+  "Romain's words on prenatal selection (action 6) get no entry: nobody defends or practises it"
+ ],
+ "adjudication": [
+  {
+   "code": "NV",
+   "conflict": "xeroderma pigmentosum shuts Romain out of daylight",
+   "issue": "evidence",
+   "analyst_1": "{\"actions\": [1, 8, 10], \"dossier\": []}",
+   "analyst_2": "{\"actions\": [1, 4, 8, 10], \"dossier\": []}",
+   "decision": "{\"actions\": [1, 4, 8, 10], \"dossier\": []}",
+   "reason": "David's care since Romain was two (4) is a counter-act against the disease, which NV cites as evidence."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "David's post in Geneva against his bond with Romain",
+   "issue": "acts",
+   "analyst_1": "pole_1.acts: [4, 8, 9]",
+   "analyst_2": "pole_1.acts: [8, 9]",
+   "decision": "pole_1.acts: [8, 9]",
+   "reason": "The earlier care (4) is how the bond arose; the pole is acted for when it is at stake (8, 9)."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "David's post in Geneva against his bond with Romain",
+   "issue": "participants",
+   "analyst_1": "pole_1.bearers: [\"RO\", \"DA\", \"CG\"]",
+   "analyst_2": "pole_1.bearers: [\"RO\", \"DA\"]",
+   "decision": "pole_1.bearers: [\"RO\", \"DA\", \"CG\"]",
+   "reason": "Granié calls David back to Romain's side (dossier): she acts for the bond."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "David's post in Geneva against his bond with Romain",
+   "issue": "poles",
+   "analyst_1": "pole_1.value: belonging+welfare",
+   "analyst_2": "pole_1.value: belonging",
+   "decision": "pole_1.value: belonging",
+   "reason": "The work dwells on the bond and its betrayal; the care goes on under the successor, who operates (fact 10), so welfare is not what the post costs him."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Romain's father leaves after the diagnosis",
+   "issue": "cited",
+   "analyst_1": "{\"relations\": [\"FA genetic_parent_of RO\"], \"abstract\": [\"KD\"]}",
+   "analyst_2": "{\"relations\": [\"FA genetic_parent_of RO\", \"MO genetic_parent_of RO\"], \"abstract\": [\"KD\"]}",
+   "decision": "{\"relations\": [\"FA genetic_parent_of RO\", \"MO genetic_parent_of RO\"], \"abstract\": [\"KD\"]}",
+   "reason": "The mother is a victim too, and her relation to Romain is part of the family he leaves."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "should a child like Romain be prevented from being born?",
+   "issue": "presence",
+   "analyst_1": "MT-A1",
+   "analyst_2": "no entry",
+   "decision": "no entry",
+   "reason": "Romain argues against preventing such births (fact 6), but nobody argues or acts for it, David says he does not know, and no one carries it out: the second side is not granted (K5) and there is no violator (K6)."
+  }
+ ]
+}

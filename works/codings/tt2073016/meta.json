@@ -1,0 +1,42 @@
+{
+ "imdb_id": "tt2073016",
+ "run": "runs/codification/batch2/main",
+ "settled": "2026-12-22",
+ "track": "tags_only",
+ "rules_version": "90e3104e 2026-12-21",
+ "sources": {
+  "scope": "runs/codification/batch2/main/scope/settled/tt2073016.scope.json",
+  "tags": "runs/codification/batch2/main/tags/tags-b06-c1/tt2073016.tags.json"
+ },
+ "agents": {
+  "scope": [
+   {
+    "name": "scope-b12-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "scope-b12-c2",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "enrich": [
+   {
+    "name": "enrich-b11-c1",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ],
+  "tags": [
+   {
+    "name": "tags-b06-c1",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ]
+ },
+ "errors": [],
+ "curator": [],
+ "confidence": "not_applicable"
+}

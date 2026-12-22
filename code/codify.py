@@ -11,7 +11,10 @@ background agent with the model the plan names and logs it in `<run>/launch.md`.
     uv run code/codify.py check   --run R --stage scope
     uv run code/codify.py scope-compare --run R                    # → R/scope/questions.md
     uv run code/codify.py scope-settle  --run R [--rulings R/scope/rulings.json]
-    uv run code/codify.py render  --run R --stage enrich           # then facts, conflicts, …
+    uv run code/codify.py render  --run R --stage enrich           # then split, facts, conflicts, …
+    uv run code/codify.py split-compare --run R                    # → R/split/compare.json; adjudicators
+    uv run code/codify.py render  --run R --stage split --role adjudicator   # the series that differ
+    uv run code/codify.py warnings-merge --run R                   # → R/warnings/settled/
     uv run code/codify.py render  --run R --stage conflicts --role adjudicator
     uv run code/codify.py approve --run R --stage facts --note "checked, 2026-12-19"
     uv run code/codify.py tag-flags --run R                        # rule vs tagger → tags_adj
@@ -20,12 +23,18 @@ background agent with the model the plan names and logs it in `<run>/launch.md`.
     uv run code/codify.py settle  --run R                          # → works/codings/<id>/
     uv run code/codify.py status  --run R
 
-Stages, in order: scope → enrich → facts → conflicts → judgements; enrich → tags; then tag flags
-(tags_adj), the derivation and its revisers (revise), and settle. The scope check decides each
+Stages, in order: scope → enrich → split (series only) → facts → conflicts → judgements →
+practitioners; facts → warnings; enrich → tags; then tag flags (tags_adj), the derivation and its
+revisers (revise), and settle. Works marked `double_coded` in works.json get a second, independent
+facts coder and a second tagger (curator, 2026-12-21); only the first feeds the later stages.
+Practitioners and warnings coders read the settled facts (and judgements) from `<run>/codings/<id>/`,
+copied there when their prompts are rendered. The scope check decides each
 work's track: `out` (no group: nothing more), `tags_only` (nature versus nurture only, with or
 without forensics: enrichment and tags, no portrayal; decision 32) or `full`.
 
-Prompt templates: `docs/agent_docs/prompts/<template>.md`, with {AGENT} {WORKS} {N} {OUTDIR} {RUN}.
+Prompt templates: `docs/agent_docs/prompts/<template>.md`, with {AGENT} {WORKS} {N} {OUTDIR} {RUN}
+{CODINGS} {IDS}, and for the practitioners adjudicator {FIRST} {SECOND} {DISAGREEMENTS}. `check
+--agent NAME` checks one agent's files (the agents run it on their own folder).
 Folders: `<run>/<stage>/<agent>/` for each agent's output (enrichment goes next to the dossier),
 `<run>/rendered/<stage>/<agent>.md`, `<run>/scope/` (comparison, rulings, settled scopes),
 `<run>/tags_adj/flags.json`, `<run>/derived/`, `<run>/state.json`.
@@ -34,6 +43,7 @@ Folders: `<run>/<stage>/<agent>/` for each agent's output (enrichment goes next 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import subprocess
 import sys
@@ -44,7 +54,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "code"))
 sys.path.insert(0, str(ROOT / "code/codification"))
 
+import practitioners as PR  # noqa: E402
+import storylines as SL  # noqa: E402
 import validate_coding as vc  # noqa: E402
+import warning_adjudication as WA  # noqa: E402
+import warning_coding as WC  # noqa: E402
 
 ENTRIES = ROOT / "works/entries"
 DOSSIERS = ROOT / "works/dossiers"
@@ -58,24 +72,36 @@ STAGES = {
     "scope":      {"coders": 2, "adj": False, "batch": 5, "models": ["opus", "opus"], "tracks": None},
     "enrich":     {"coders": 1, "adj": False, "batch": 5, "models": ["sonnet"], "series_model": "opus",
                    "tracks": ("full", "tags_only")},
-    "facts":      {"coders": 1, "adj": False, "batch": 5, "models": ["opus"], "tracks": ("full",)},
+    "split":      {"coders": 2, "adj": True, "batch": 1, "models": ["opus", "opus", "opus"], "tracks": ("full",),
+                   "series_only": True},
+    "facts":      {"coders": 1, "adj": False, "batch": 5, "models": ["opus"], "tracks": ("full",), "double": True},
     "conflicts":  {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
     "judgements": {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
-    "tags":       {"coders": 1, "adj": False, "batch": 10, "models": ["sonnet"], "tracks": ("full", "tags_only")},
+    "tags":       {"coders": 1, "adj": False, "batch": 10, "models": ["sonnet"], "tracks": ("full", "tags_only"),
+                   "double": True},
     "tags_adj":   {"coders": 0, "adj": True, "batch": 10, "models": ["opus"], "tracks": ("full",)},
+    "practitioners": {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
+    "warnings":   {"coders": 2, "adj": True, "batch": 5, "models": ["opus", "opus", "opus"], "tracks": ("full",)},
     "revise":     {"coders": 0, "adj": True, "batch": 5, "models": ["opus"], "tracks": ("full",)},
 }
-UPSTREAM = {"scope": [], "enrich": ["scope"], "facts": ["enrich"], "conflicts": ["facts"],
+UPSTREAM = {"scope": [], "enrich": ["scope"], "split": ["enrich"], "facts": ["enrich", "split"], "conflicts": ["facts"],
+            "practitioners": ["facts", "judgements"], "warnings": ["facts"],
             "judgements": ["conflicts"], "tags": ["enrich"], "tags_adj": ["tags", "conflicts"],
             "revise": ["judgements"]}
 SUFFIX = {"scope": "scope.json", "enrich": "enrichment.md", "facts": "facts.json",
           "conflicts": "conflicts.json", "judgements": "judgements.json", "tags": "tags.json",
-          "tags_adj": "tags.json", "revise": "judgements.json"}
+          "tags_adj": "tags.json", "revise": "judgements.json", "split": "storylines.json",
+          "practitioners": "practitioners.json", "warnings": "warnings.json"}
 TEMPLATE = {("scope", "coder"): "scope", ("enrich", "coder"): "enrich", ("facts", "coder"): "facts",
             ("conflicts", "coder"): "conflicts", ("conflicts", "adjudicator"): "conflicts_adjudicator",
             ("judgements", "coder"): "judgements", ("judgements", "adjudicator"): "judgements_adjudicator",
             ("tags", "coder"): "tags", ("tags_adj", "adjudicator"): "tags_adjudicator",
-            ("revise", "adjudicator"): "reviser"}
+            ("revise", "adjudicator"): "reviser", ("split", "coder"): "split",
+            ("split", "adjudicator"): "split_adjudicator", ("practitioners", "coder"): "practitioners",
+            ("practitioners", "adjudicator"): "practitioners_adjudicate", ("warnings", "coder"): "warnings",
+            ("warnings", "adjudicator"): "warnings_adjudicate"}
+# the later prompts that list a series' settled storylines
+STORYLINE_STAGES = ("facts", "conflicts", "judgements", "practitioners", "warnings", "revise")
 GROUPS = {"genetics", "eugenics", "nature_nurture", "forensics"}
 RELEVANCE = {"central", "relevant", "mention", NA}
 STANCES = {"nature", "nurture", "both", NA}
@@ -124,7 +150,20 @@ class Run:
         tracks = STAGES[stage]["tracks"]
         if tracks is None:
             return self.ids()
-        return [i for i in self.ids() if self.state["track"].get(i) in tracks]
+        ids = [i for i in self.ids() if self.state["track"].get(i) in tracks]
+        if STAGES[stage].get("series_only"):
+            ids = [i for i in ids if self.is_series(i)]
+        return ids
+
+    def is_series(self, imdb_id):
+        return self.info(imdb_id)["type"] == "series"
+
+    def is_double(self, imdb_id):
+        return self.info(imdb_id)["double_coded"]
+
+    def codings(self):
+        """Where the practitioners and warnings coders read the settled facts and judgements."""
+        return self.path / "codings"
 
     def agents(self, stage, role=None):
         return [a for a in self.state["agents"].get(stage, []) if role is None or a["role"] == role]
@@ -172,11 +211,28 @@ class Run:
             elif imdb_id not in self.flags():
                 a = self.agent_for("tags", imdb_id)
                 p = a and self.output(a, imdb_id)
+        elif stage == "split":
+            p = None
+            if imdb_id in self.split_compare().get("agreed", []):
+                a = self.agent_for("split", imdb_id)
+                p = a and self.output(a, imdb_id)
+            else:
+                a = self.agent_for("split", imdb_id, "adjudicator")
+                p = a and self.output(a, imdb_id)
+        elif stage == "practitioners":
+            a = self.agent_for("practitioners", imdb_id, "adjudicator")
+            p = a and self.output(a, imdb_id)
+        elif stage == "warnings":
+            p = self.path / "warnings/settled" / f"{imdb_id}.warnings.json"
         elif stage == "derived":
             p = self.path / "derived" / f"{imdb_id}.derived.json"
         else:
             raise ValueError(stage)
         return Path(p) if p and Path(p).exists() else None
+
+    def split_compare(self):
+        p = self.path / "split/compare.json"
+        return load_json(p) if p.exists() else {}
 
     def flags(self):
         p = self.path / "tags_adj/flags.json"
@@ -221,14 +277,29 @@ def check_scope_file(data, imdb_id) -> list[str]:
     return errs
 
 
-def check_file(stage, path, imdb_id, fill=False) -> list[str]:
+def people_of(run, imdb_id):
+    """The people the practitioners step codes in a work, from its settled facts and judgements."""
+    return PR.find_people(load_json(run.settled("facts", imdb_id)), load_json(run.settled("judgements", imdb_id)))
+
+
+def check_units_of(run, imdb_id, facts) -> list[str]:
+    """A series' fact units against its settled split (facts sheet §2, "settled split")."""
+    sp = run.settled("split", imdb_id) if run.is_series(imdb_id) else None
+    if sp is None:
+        return []
+    split = SL.parse_split(load_json(sp))
+    return [f"{imdb_id}: {e}" for e in SL.check_units(split, facts["units"], facts["coding_basis"])]
+
+
+def check_file(stage, path, imdb_id, fill=False, run=None) -> list[str]:
     path = Path(path)
     if not path.exists():
         return ["missing"]
     if stage == "enrich":
         return [] if path.read_text().strip() else ["empty"]
     if stage == "facts":
-        return vc.process(path, fill).errors
+        errs = vc.process(path, fill).errors
+        return errs if errs or run is None else check_units_of(run, imdb_id, load_json(path))
     try:
         data = load_json(path)
     except json.JSONDecodeError as exc:
@@ -236,6 +307,12 @@ def check_file(stage, path, imdb_id, fill=False) -> list[str]:
     errs = [f"null at {p}" for p in vc.find_nulls(data)]
     if stage == "scope":
         errs += check_scope_file(data, imdb_id)
+    elif stage == "split":
+        errs += SL.check_split(data, imdb_id, SL.read_episode_ids(DOSSIERS / "episodes"))
+    elif stage == "practitioners":
+        errs += PR.check_coding(data, imdb_id, people_of(run, imdb_id))
+    elif stage == "warnings":
+        errs += WC.check_coding(data, WC.read_facts(run.settled("facts", imdb_id)))
     return errs
 
 
@@ -253,7 +330,7 @@ def plan_stage(run, stage, role):
         if existing:
             return [a for a in existing if a["role"] == "coder"]
         ids = run.on_track(stage)
-        series = [i for i in ids if run.info(i)["type"] == "series"]
+        series = [i for i in ids if run.is_series(i)]
         chunks = batches([i for i in ids if i not in series], cfg["batch"]) + [[i] for i in series]
         agents = []
         for b, chunk in enumerate(chunks, 1):
@@ -263,11 +340,17 @@ def plan_stage(run, stage, role):
                     model = cfg["series_model"]
                 agents.append({"name": f"{stage}-b{b:02d}-c{c}", "stage": stage, "role": "coder",
                                "coder": c, "batch": b, "model": model, "works": chunk})
+        if cfg.get("double"):  # a second, independent coder for the double-coded works (curator, 2026-12-21)
+            dbl = [i for i in ids if run.is_double(i)]
+            dchunks = batches([i for i in dbl if i not in series], cfg["batch"]) + [[i] for i in dbl if i in series]
+            for b, chunk in enumerate(dchunks, 1):
+                agents.append({"name": f"{stage}-d{b:02d}-c2", "stage": stage, "role": "coder", "coder": 2,
+                               "batch": f"d{b:02d}", "model": cfg["models"][0], "works": chunk})
         run.state["agents"][stage] = agents
         return agents
     # adjudicators: the coders' batches (conflicts, judgements), or new batches of the works that
     # need one (tags_adj: flagged works; revise: works with derivation errors, one round each time)
-    if stage in ("conflicts", "judgements"):
+    if stage in ("conflicts", "judgements", "practitioners", "warnings"):
         if any(a["role"] == "adjudicator" for a in existing):
             return [a for a in existing if a["role"] == "adjudicator"]
         adjs = [{"name": f"{stage}-b{b:02d}-adj", "stage": stage, "role": "adjudicator", "coder": "adjudicator",
@@ -275,6 +358,14 @@ def plan_stage(run, stage, role):
                 for b, a in sorted({a["batch"]: a for a in existing if a["role"] == "coder"}.items())]
         run.state["agents"][stage] = existing + adjs
         return adjs
+    if stage == "split":  # the series whose two splits differ, one adjudicator each, added as they differ
+        adjs = [a for a in existing if a["role"] == "adjudicator"]
+        have = {a["works"][0] for a in adjs}
+        new = [{"name": f"split-adj-{i}", "stage": stage, "role": "adjudicator", "coder": "adjudicator",
+                "batch": len(adjs) + b, "model": cfg["models"][-1], "works": [i]}
+               for b, i in enumerate(sorted(set(run.split_compare().get("differ", {})) - have), 1)]
+        run.state["agents"][stage] = existing + new
+        return adjs + new
     ids = sorted(run.flags()) if stage == "tags_adj" else sorted(run.derive_errors())
     if stage == "tags_adj" and existing:
         return existing
@@ -294,11 +385,11 @@ def inputs_for(run, agent, imdb_id) -> dict:
     enr = DOSSIERS / f"{imdb_id}.enrichment.md"
     if stage != "enrich" and enr.exists():
         out["enrichment"] = enr
-    if stage in ("conflicts", "judgements", "tags_adj", "revise"):
+    if stage in ("conflicts", "judgements", "tags_adj", "revise", "warnings"):
         out["facts"] = run.settled("facts", imdb_id)
     if stage in ("judgements", "revise"):
         out["conflicts"] = run.settled("conflicts", imdb_id)
-    if role == "adjudicator" and stage in ("conflicts", "judgements"):
+    if role == "adjudicator" and stage in ("conflicts", "judgements", "split"):
         for c in range(1, STAGES[stage]["coders"] + 1):
             a = run.agent_for(stage, imdb_id, "coder", c)
             out[f"{stage} analyst {c}"] = run.output(a, imdb_id)
@@ -306,6 +397,26 @@ def inputs_for(run, agent, imdb_id) -> dict:
         out["tagger"] = run.output(run.agent_for("tags", imdb_id), imdb_id)
     if stage == "revise":
         out["judgements"] = run.settled("judgements", imdb_id)
+    return out
+
+
+def requires(run, agent, imdb_id) -> dict:
+    """Settled files a stage needs that its prompt does not list."""
+    out = {}
+    if agent["stage"] in ("facts", "conflicts", "judgements", "practitioners", "warnings", "revise") \
+            and run.is_series(imdb_id):
+        out["split"] = run.settled("split", imdb_id)
+    if agent["stage"] == "practitioners":
+        out["facts"] = run.settled("facts", imdb_id)
+        out["judgements"] = run.settled("judgements", imdb_id)
+    if agent["stage"] == "warnings" and agent["role"] == "adjudicator":
+        for c in (1, 2):
+            a = run.agent_for("warnings", imdb_id, "coder", c)
+            out[f"warnings analyst {c}"] = a and run.output(a, imdb_id)
+    if agent["stage"] == "practitioners" and agent["role"] == "adjudicator":
+        for c in (1, 2):
+            a = run.agent_for("practitioners", imdb_id, "coder", c)
+            out[f"practitioners analyst {c}"] = a and run.output(a, imdb_id)
     return out
 
 
@@ -318,7 +429,7 @@ def blockers(run, agent) -> list[str]:
         if not run.state["approved"].get(up):
             why.append(f"stage {up} not approved")
     for i in agent["works"]:
-        for label, p in inputs_for(run, agent, i).items():
+        for label, p in {**inputs_for(run, agent, i), **requires(run, agent, i)}.items():
             if p is None:
                 why.append(f"{i}: no settled {label}")
             elif label == "dossier":
@@ -327,7 +438,7 @@ def blockers(run, agent) -> list[str]:
             elif label != "enrichment":
                 kind = label.split()[0] if label.split()[0] in SUFFIX else (
                     "tags" if label == "tagger" else label)
-                if check_file(kind, p, i):
+                if check_file(kind, p, i, run=run):
                     why.append(f"{i}: {label} not ready ({rel(p)})")
     return why
 
@@ -336,20 +447,90 @@ def extra_lines(run, agent, imdb_id) -> list[str]:
     if agent["stage"] == "tags_adj":
         return [f"    - `{f['tag']}`: tagger {f['tagger']}, rule {f['rule']} (basis: {f['basis']})"
                 for f in run.flags().get(imdb_id, [])]
+    lines = []
     if agent["stage"] == "revise":
-        return [f"    - {e.splitlines()[0]}" for e in run.derive_errors().get(imdb_id, [])]
-    return []
+        lines += [f"    - {e.splitlines()[0]}" for e in run.derive_errors().get(imdb_id, [])]
+    if agent["stage"] in STORYLINE_STAGES and run.is_series(imdb_id):
+        lines.append("    - " + SL.format_storylines(SL.parse_split(load_json(run.settled("split", imdb_id)))))
+    return lines
+
+
+def mirror_codings(run, imdb_id, stages):
+    """Copy a work's settled facts (and judgements) to <run>/codings/<id>/, where the practitioners
+    and warnings coders and their checks read them."""
+    for stage in stages:
+        write_json(run.codings() / imdb_id / f"{stage}.json", load_json(run.settled(stage, imdb_id)))
+
+
+def works_lines(run, agent) -> list[str]:
+    """The {WORKS} block."""
+    stage, lines = agent["stage"], []
+    for i in agent["works"]:
+        if stage == "warnings":
+            facts = WC.read_facts(run.codings() / i / "facts.json")
+            lines.append(WC.format_works([(i, run.info(i)["title"], facts)], Path(rel(run.codings()))))
+        else:
+            files = "; ".join(f"{k} `{rel(p)}`" for k, p in inputs_for(run, agent, i).items() if p is not None)
+            lines.append(f"- {i} — {run.info(i)['title']} — {files}")
+        if stage == "practitioners":
+            people = PR.format_people(PR.find_people(load_json(run.codings() / i / "facts.json"),
+                                                     load_json(run.codings() / i / "judgements.json")))
+            lines.append("    " + people.replace("\n", "\n    "))
+        lines += extra_lines(run, agent, i)
+    return lines
+
+
+def write_practitioner_disagreements(run, agent) -> Path:
+    first = [load_json(run.output(run.agent_for("practitioners", i, "coder", 1), i)) for i in agent["works"]]
+    second = [load_json(run.output(run.agent_for("practitioners", i, "coder", 2), i)) for i in agent["works"]]
+    rows = PR.list_disagreements(first, second)
+    path = run.out_dir(agent) / "disagreements.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["imdb_id", "participant", "unit", "trait", "coder1", "coder2",
+                                          "evidence1", "evidence2"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    return path
+
+
+def warnings_pair(run, imdb_id):
+    """The two warnings coders' files of a work, each checked against its settled facts."""
+    out = []
+    for c in (1, 2):
+        a = run.agent_for("warnings", imdb_id, "coder", c)
+        path = a and run.output(a, imdb_id)
+        if not path or not path.exists():
+            raise ValueError(f"{imdb_id}: no file of warnings coder {c}")
+        data = load_json(path)
+        errs = WC.check_coding(data, WC.read_facts(run.settled("facts", imdb_id)))
+        if errs:
+            raise ValueError(f"{imdb_id}: the file of warnings coder {c} fails the check: " + "; ".join(errs[:3]))
+        out.append(data)
+    return tuple(out)
+
+
+def write_warning_cases(run, agent) -> int:
+    """The adjudicator's cases.md, and cases.json (which entry each case id names, checked at the
+    merge); the number of works with cases."""
+    works = [(i, run.info(i)["title"], *warnings_pair(run, i)) for i in agent["works"]]
+    cases = [c for i, _, a, b in works for c in WA.find_cases(i, a, b)]
+    path = run.out_dir(agent) / "cases.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(WA.format_cases(works) + "\n", encoding="utf-8")
+    write_json(run.out_dir(agent) / "cases.json", dict(WA.make_case_keys(cases)))
+    return len({c.case_id.rsplit("-", 1)[0] for c in cases})
 
 
 def render(run, agent) -> str:
     text = (PROMPTS / f"{TEMPLATE[(agent['stage'], agent['role'])]}.md").read_text()
-    lines = []
-    for i in agent["works"]:
-        files = "; ".join(f"{k} `{rel(p)}`" for k, p in inputs_for(run, agent, i).items() if p is not None)
-        lines.append(f"- {i} — {run.info(i)['title']} — {files}")
-        lines += extra_lines(run, agent, i)
-    fill = {"AGENT": agent["name"], "WORKS": "\n".join(lines), "N": str(len(agent["works"])),
-            "OUTDIR": rel(run.out_dir(agent)), "RUN": rel(run.path)}
+    fill = {"AGENT": agent["name"], "WORKS": "\n".join(works_lines(run, agent)), "N": str(len(agent["works"])),
+            "OUTDIR": rel(run.out_dir(agent)), "RUN": rel(run.path), "CODINGS": rel(run.codings()),
+            "IDS": " ".join(agent["works"])}
+    if agent["stage"] == "practitioners" and agent["role"] == "adjudicator":
+        fill["FIRST"] = rel(run.out_dir(run.agent_for("practitioners", agent["works"][0], "coder", 1)))
+        fill["SECOND"] = rel(run.out_dir(run.agent_for("practitioners", agent["works"][0], "coder", 2)))
+        fill["DISAGREEMENTS"] = rel(write_practitioner_disagreements(run, agent))
     for k, v in fill.items():
         text = text.replace("{" + k + "}", v)
     return text
@@ -567,6 +748,77 @@ def cmd_check_derivation(run, folder):
             print("   " + e.splitlines()[0])
 
 
+# ------------------------------------------------------------------------------- split, warnings
+
+def cmd_split_compare(run):
+    """Compare the two splitters of every series: agreed (the first splitter's split is settled) or
+    differ (an adjudicator settles it)."""
+    agreed, differ, missing = [], {}, []
+    for i in run.on_track("split"):
+        a1, a2 = run.agent_for("split", i, "coder", 1), run.agent_for("split", i, "coder", 2)
+        if not a1 or not a2 or check_file("split", run.output(a1, i), i) or check_file("split", run.output(a2, i), i):
+            missing.append(i)
+            continue
+        why = SL.compare_splits(SL.parse_split(load_json(run.output(a1, i))), SL.parse_split(load_json(run.output(a2, i))))
+        if why:
+            differ[i] = list(why)
+        else:
+            agreed.append(i)
+    write_json(run.path / "split/compare.json", {"agreed": agreed, "differ": differ, "missing": missing})
+    for i, why in differ.items():
+        print(f"{i} {run.info(i)['title']}: " + "; ".join(why))
+    if missing:
+        print("not ready: " + " ".join(missing))
+    print(f"{len(agreed)} agreed, {len(differ)} differ, {len(missing)} not ready"
+          + ("; render --stage split --role adjudicator" if differ else ""))
+
+
+def merge_warnings(run, imdb_id):
+    """A work's settled warnings (JSON), from its two coders and its adjudicator's decisions."""
+    first, second = warnings_pair(run, imdb_id)
+    cases = WA.find_cases(imdb_id, first, second)
+    if not cases:
+        return WA.make_settled_json(WA.merge_work(imdb_id, first, second, {}, "warnings agreed"))
+    adj = run.agent_for("warnings", imdb_id, "adjudicator")
+    dp = adj and run.out_dir(adj) / "decisions.json"
+    if not dp or not dp.exists():
+        raise ValueError(f"{imdb_id}: {len(cases)} cases and no decisions.json")
+    decisions = WA.parse_decisions(load_json(dp), rel(dp))
+    batch = [c for i in adj["works"] for c in WA.find_cases(i, *warnings_pair(run, i))]
+    WA.check_decision_ids(decisions, {c.case_id for c in batch})
+    kp = run.out_dir(adj) / "cases.json"
+    if not kp.exists() or {k: v for k, v in load_json(kp).items() if k.rsplit("-", 1)[0] == imdb_id} \
+            != dict(WA.make_case_keys(cases)):
+        raise ValueError(f"{imdb_id}: the cases changed since cases.md was written; render the adjudicator again")
+    return WA.make_settled_json(WA.merge_work(imdb_id, first, second, decisions, adj["name"]))
+
+
+def settle_warnings(run, imdb_id):
+    """(the merged warnings or None, the errors): one place for `check` and `warnings-merge`."""
+    try:
+        settled = merge_warnings(run, imdb_id)
+    except (ValueError, TypeError) as exc:  # malformed files or decisions: the work's error, shown to the caller
+        return None, [str(exc)]
+    errs = list(WC.check_coding(settled, WC.read_facts(run.settled("facts", imdb_id))))
+    return (None, [f"{imdb_id}: the merged file fails the check: " + "; ".join(errs[:3])]) if errs else (settled, [])
+
+
+def cmd_warnings_merge(run):
+    n, bad = 0, 0
+    for i in run.on_track("warnings"):
+        path = run.path / "warnings/settled" / f"{i}.warnings.json"
+        path.unlink(missing_ok=True)  # never leave an earlier merge in place
+        settled, errs = settle_warnings(run, i)
+        if errs:
+            bad += 1
+            print("; ".join(errs))
+            continue
+        write_json(path, settled)
+        n += 1
+    print(f"{n} works settled in {rel(run.path / 'warnings/settled')}; {bad} with errors")
+    return 1 if bad else 0
+
+
 # ------------------------------------------------------------------------------------- settle
 
 def rules_version():
@@ -582,18 +834,28 @@ def cmd_settle(run, allow_errors=False):
     errors = run.derive_errors()
     if errors and not allow_errors:
         sys.exit(f"derivation errors in {len(errors)} works; fix them (revise) or pass --allow-errors")
-    version, n = rules_version(), 0
+    version, n, skipped = rules_version(), 0, 0
     for i in run.ids():
         track = run.state["track"].get(i)
         if track in (None, "out"):
             continue
         files = {"scope": run.settled("scope", i), "tags": run.settled("tags", i)}
         if track == "full":
-            files.update({s: run.settled(s, i) for s in ("facts", "conflicts", "judgements", "derived")})
+            files.update({s: run.settled(s, i) for s in ("facts", "conflicts", "judgements", "derived",
+                                                        "practitioners", "warnings")})
+            if run.is_series(i):
+                files["storylines"] = run.settled("split", i)
         gaps = [s for s, p in files.items() if p is None]
         if gaps:
             print(f"{i}: not settled ({', '.join(gaps)}); skipped")
+            skipped += 1
             continue
+        if track == "full":  # the practitioners must match the final judgements (a reviser may change them)
+            errs = PR.check_coding(load_json(files["practitioners"]), i, people_of(run, i))
+            if errs:
+                print(f"{i}: practitioners do not match the settled judgements ({errs[0]}); skipped")
+                skipped += 1
+                continue
         d = CODINGS / i
         for s, p in files.items():
             write_json(d / f"{s}.json", load_json(p))
@@ -605,7 +867,7 @@ def cmd_settle(run, allow_errors=False):
             "agents": {s: a for s, a in agents.items() if a}, "errors": errors.get(i, []),
             "curator": [], "confidence": load_json(files["derived"]).get("confidence", NA) if track == "full" else NA})
         n += 1
-    print(f"{n} works settled into {rel(CODINGS)}")
+    print(f"{n} works settled into {rel(CODINGS)}; {skipped} skipped")
 
 
 # --------------------------------------------------------------------------------------- main
@@ -618,8 +880,8 @@ def cmd_status(run):
         ags = run.agents(stage)
         if not ags:
             continue
-        files = [(a, i) for a in ags for i in a["works"]]
-        ok = sum(not check_file(stage if stage != "tags_adj" else "tags", run.output(a, i), i) for a, i in files)
+        files = [(a, i) for a in ags for i in a["works"] if not (stage == "warnings" and a["role"] == "adjudicator")]
+        ok = sum(not check_file(stage if stage != "tags_adj" else "tags", run.output(a, i), i, run=run) for a, i in files)
         print(f"  {stage:11s} {len(ags):3d} agents, {ok}/{len(files)} files valid")
     if run.flags():
         print(f"  flagged tags in {len(run.flags())} works")
@@ -634,7 +896,8 @@ def cmd_init(path, ids):
     works = []
     for i in ids:
         e = entry(i)
-        works.append({"imdb_id": i, "title": e["title"]["en"], "type": e["type"], "year": e.get("year")})
+        works.append({"imdb_id": i, "title": e["title"]["en"], "type": e["type"], "year": e.get("year"),
+                      "double_coded": False})
     write_json(path / "works.json", {"works": works})
     (path / "launch.md").write_text(f"# Launch log: {path.name}\n\n| agent | model | date | result |\n|---|---|---|---|\n")
     print(f"{len(works)} works in {rel(path)}")
@@ -643,12 +906,14 @@ def cmd_init(path, ids):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("command", choices=["init", "render", "check", "approve", "scope-compare", "scope-settle",
-                                        "tag-flags", "derive", "check-derivation", "settle", "status"])
+                                        "split-compare", "warnings-merge", "tag-flags", "derive",
+                                        "check-derivation", "settle", "status"])
     ap.add_argument("--run", required=True)
     ap.add_argument("--ids", nargs="*")
     ap.add_argument("--ids-file")
     ap.add_argument("--stage", choices=list(STAGES))
     ap.add_argument("--role", choices=["coder", "adjudicator"])
+    ap.add_argument("--agent", help="check: only this agent's files")
     ap.add_argument("--note", default="")
     ap.add_argument("--rulings")
     ap.add_argument("--files")
@@ -673,14 +938,26 @@ def main(argv=None):
             if why:
                 print(f"{ag['name']}: blocked: " + "; ".join(why[:5]))
                 continue
+            if ag["stage"] in ("practitioners", "warnings"):
+                for i in ag["works"]:
+                    mirror_codings(run, i, ("facts", "judgements") if ag["stage"] == "practitioners" else ("facts",))
+            if ag["stage"] == "warnings" and ag["role"] == "adjudicator" and not write_warning_cases(run, ag):
+                print(f"{ag['name']}: no cases (the coders agree); warnings-merge settles its works")
+                continue
             (run.out_dir(ag) / "scratch").mkdir(parents=True, exist_ok=True)
             (outdir / f"{ag['name']}.md").write_text(render(run, ag))
             print(f"{ag['name']} ({ag['model']}): {rel(outdir / (ag['name'] + '.md'))}")
     elif a.command == "check":
         bad = 0
         for ag in run.agents(a.stage):
+            if a.agent and ag["name"] != a.agent:
+                continue
             for i in ag["works"]:
-                errs = check_file(a.stage if a.stage != "tags_adj" else "tags", run.output(ag, i), i, a.fill)
+                if a.stage == "warnings" and ag["role"] == "adjudicator":
+                    errs = settle_warnings(run, i)[1]
+                else:
+                    errs = check_file(a.stage if a.stage != "tags_adj" else "tags", run.output(ag, i), i, a.fill,
+                                      run=run)
                 if errs:
                     bad += 1
                     print(f"{ag['name']} {i}: " + "; ".join(errs[:3]))
@@ -693,6 +970,10 @@ def main(argv=None):
         cmd_scope_compare(run)
     elif a.command == "scope-settle":
         cmd_scope_settle(run, a.rulings, a.dry_run)
+    elif a.command == "split-compare":
+        cmd_split_compare(run)
+    elif a.command == "warnings-merge":
+        return cmd_warnings_merge(run)
     elif a.command == "tag-flags":
         cmd_tag_flags(run)
     elif a.command == "derive":

@@ -120,7 +120,7 @@ A being changed back to normal stays `altered` (curator, 2026-12-20; the store a
 the pipeline's count of 28): every decision below. The trial's stored `works/codings/*/warnings.json` were corrected to
 match: `emphasis` dropped from all 356 entries, D2 to D1 in tt1216520 and tt0289658, `other` to B10 in tt6045840
 "Inheritance"; all 98 pass `warning_coding.py check`. Re-run: D1 13 to 15 works, D2 5 to 3, other 6 to 5, B10 1; no
-family share moved. Not done: the B10 search of the other trial works (one agent, or B10 left out of the comparison),
+family share moved. Done 2026-12-21 (`runs/codification/b10_search/`): the B10 search of the other trial works added, by the curator's decision, B10 to Stargate Atlantis "Retrovirus" (beside its B5: two harms) and Heroes "Chandra's list" and "Fugitives"; the lures in Heroes "Coyote Sands" and "Shanti virus" are not B10. Earlier note: the B10 search of the other trial works (one agent, or B10 left out of the comparison),
 and moving `warnings_trial/adjudicate.py` into `code/` (for the CLI session).
 
 What coders and adjudicators found unclear, most often first:
@@ -206,3 +206,16 @@ conflicts, judgements, practitioners and warnings prompts, and its place in `doc
   does (the same beings, project or threat, the same struggle unsettled); when that conflict ends and a new one starts,
   it is a new storyline, even with the same characters. *The X-Files* mythology is one storyline; *Heroes* keeps its
   six (one threat per season); in *Dark Angel* the project hunting its escapees and the breeding cult are two.
+
+## From the batch-2 fresh check (2026-12-21)
+
+- **Facts, trait of a concealed or revealed origin.** Cordon (facts coder d02-c2): the cover-up and the reveal that the virus is lab-made have no trait value for "where it came from"; the coder used `identity` and proposes a value `origin`. Facts coder b02-c1, independently, used `not_stated` for the same actions: the two coders disagree only because the list lacks the value. Not changed: for the curator after batch 2.
+- **Enrichment, episode dossiers when the genetic premise is only backstory.** Cordon (enrich-b02-c1): "the premise is genetic, so every episode gets a dossier" gave 20 episode dossiers, of which 4 (1.2, 1.3, 1.10, 2.10) carry genetics; both splitters read the series as one storyline. Decided by the curator (2026-12-21): when the genetics is only backstory, dossiers for the episodes with genetic content plus the first and last of each arc; written into `enrich_dossiers.md`.
+- **Scope checkers and episode dialogue.** The scope prompt lists dialogue through `code/enrich_context.py`, which shows only whether an episode has dialogue, not its path; episodes only in the corpus zip were unread (Cordon 2.4, 2.5, 2.6, 2.9; extracted by the session). Before the main run's scope check, extract the episode dialogue of the series (`code/subtitle_corpus.py get`).
+- **Prompts without the driver's check.** The conflicts and judgements coders are told to check their references with a script of their own; the driver's check (`uv run code/codify.py check --run {RUN} --stage <stage> --agent {AGENT}`) is not in their prompts, so they do not run the validator. Add it before the main run.
+- **Practitioners list.** Cordon (practitioners-b02-c2): Degelin of TradiPharma, who arranges the cure from Tyl's blood, is not on the list (the list comes from the judgements' scientists). Check against the judgements sheet's "Also judged" before the main run.
+
+- (batch-2 main scope, curator 2026-12-21) DS9 "The Quickening": the curator first ruled it out, then confirmed
+  that a weaponised pathogen counts as genetics even when the episode never frames it as genetic; settled
+  as genetics, relevant. The sheet's rule stands. Also: Tamala 2010 and Medical Investigation "Progeny" ruled
+  out, Greystoke nurture, and Class of Nuke 'Em High 3 nature vs nurture (twins reared apart, even as parody).

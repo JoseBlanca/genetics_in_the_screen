@@ -35,6 +35,8 @@ the `order` numbers, so an added action takes the next free one, at the end of t
 (a value; in units a list of `{"unit", "value"}`), `changes` (list of
 `{"trait", "value", "after", "because_of"}`), `story_end` (list of `{"action", "fate"}`; `[]`),
 `evidence` (list of quotes for traits not obvious from the actions).
+For a list trait (`kind`, `genetic_status`, `expertise`), a change's `value` is the whole new
+list, written as a JSON list: `["human", "animal"]`.
 
 ### Abstract participant
 

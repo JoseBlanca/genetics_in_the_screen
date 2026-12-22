@@ -1,0 +1,423 @@
+{
+ "imdb_id": "tt11580602",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Brad killed to keep the trials secret",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "SU",
+    "AM"
+   ],
+   "victims": [
+    "BR"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     7,
+     13,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BR works_under SU",
+      "SU genetic_sibling_of AM"
+     ],
+     "abstract": [
+      "KH"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Brad coerced into the human trials",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "SU"
+   ],
+   "victims": [
+    "BR"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     11,
+     12,
+     16
+    ],
+    "dossier": [
+     "So Brad wasn't just euthanizing rats, he was a lab rat."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BR works_under SU"
+     ],
+     "abstract": [
+      "CR",
+      "KH"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret trials hidden and one twin posing as the other",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "SU",
+    "AM"
+   ],
+   "victims": [
+    "KB",
+    "JE"
+   ],
+   "acts": [
+    4,
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     8,
+     12,
+     13,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "fraud",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "SU shares_genome_with AM"
+     ],
+     "abstract": [
+      "KH",
+      "KI"
+     ]
+    }
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "SU",
+    "AM"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     6,
+     13
+    ],
+    "dossier": [
+     "I'm living a death sentence."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [
+      "SU shares_genome_with AM"
+     ],
+     "abstract": [
+      "KT"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "cut out the gene, or keep the father flawed and intact",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "the father kept as he is, flawed and intact",
+     "bearers": [
+      "JE"
+     ],
+     "acts": [
+      17
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "kin",
+     "at_stake": "a cure for the father's dementia",
+     "bearers": [
+      "JE",
+      "AM"
+     ],
+     "acts": [
+      9,
+      10
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     9,
+     10,
+     17
+    ],
+    "dossier": [
+     "CRISPR technology isn't guaranteed, and I'd rather have him flawed and intact."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "CR"
+      ]
+     },
+     {
+      "relations": [
+       "FA genetic_parent_of JE"
+      ],
+      "abstract": [
+       "CR"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "killing: the story leaves the killer contested between the twins; both are violators because each confesses and both are arrested",
+  "killing, claimed_good: welfare (their survival and the cure); belonging ('to save her') is the alternative",
+  "trials: MV-dignity, not MT-C1: the hope of a cure is granted, but nobody the work does not condemn accepts coercing Brad for it",
+  "trials, violator: Ambrosia is suspected of paying for them; left out, as in the facts",
+  "NV, outcome: lost is the alternative ('I'm living a death sentence')",
+  "MT-A1: Jenny's refusal is partly prudence ('isn't guaranteed'), which alone would be no tension; 'flawed and intact' speaks for the body as given",
+  "MT-A1, mode: Jenny first hopes, then declines, with little shown of being torn; opposition is the alternative",
+  "the twins' injections into each other: no entry, both agree and Jenny's warning blocks nothing"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Brad killed to keep the trials secret",
+   "issue": "participants",
+   "analyst_1": "victims BR, MO",
+   "analyst_2": "victim BR",
+   "decision": "BR",
+   "reason": "The parents only speak of Brad's hopes in the enrichment; no grief is described, and fact 7 gives harm to Brad alone."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Brad killed to keep the trials secret",
+   "issue": "evidence",
+   "analyst_1": "actions 7, 11, 12, 15",
+   "analyst_2": "actions 7, 13, 15",
+   "decision": "actions 7, 13, 15",
+   "reason": "The killing, the twins' disclosure and the arrests carry it; the test on Brad and the lab rat belong to the trials."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Brad killed to keep the trials secret",
+   "issue": "cited",
+   "analyst_1": "BR works_under SU, MO genetic_parent_of BR; KH",
+   "analyst_2": "SU genetic_sibling_of AM, BR works_under SU",
+   "decision": "BR works_under SU, SU genetic_sibling_of AM; KH",
+   "reason": "The motives are one twin's love for the other and the secret Brad threatened to expose; his mother is not a victim here."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Brad coerced into the human trials",
+   "issue": "participants",
+   "analyst_1": "violators SU, AM",
+   "analyst_2": "violator SU",
+   "decision": "SU",
+   "reason": "The dossier says Sue's lab coerced Brad and fact 5 has Sue alone; Ambrosia's funding is only suspected (enrichment)."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Brad coerced into the human trials",
+   "issue": "evidence",
+   "analyst_1": "actions 5, 12, 16",
+   "analyst_2": "actions 3, 5, 11, 12, 16",
+   "decision": "actions 5, 11, 12, 16",
+   "reason": "The test on Brad (11) uncovers the trials; breeding the rats (3) is not part of using him."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Brad coerced into the human trials",
+   "issue": "cited",
+   "analyst_1": "CR, KH",
+   "analyst_2": "KH",
+   "decision": "CR, KH",
+   "reason": "Gene editing is the treatment tried on him."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret trials hidden and one twin posing as the other",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "The disguise is there from the investigators' first visit, uncovering the secret trials is the inquiry itself, and the resolution shuts both labs for fraud (dossier; fact 16)."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret trials hidden and one twin posing as the other",
+   "issue": "vice",
+   "analyst_1": "fraud",
+   "analyst_2": "cover-up",
+   "decision": "fraud",
+   "reason": "The dossier has both labs shut down for fraud, and posing as one's twin is deceit beyond covering up."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret trials hidden and one twin posing as the other",
+   "issue": "evidence",
+   "analyst_1": "actions 4, 8, 12, 16",
+   "analyst_2": "the same and 13",
+   "decision": "with 13",
+   "reason": "The twins' disclosure (13) ends part of the deceit."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret trials hidden and one twin posing as the other",
+   "issue": "cited",
+   "analyst_1": "no relation",
+   "analyst_2": "SU shares_genome_with AM",
+   "decision": "SU shares_genome_with AM",
+   "reason": "Being identical twins is what makes the disguise possible."
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "issue": "participants",
+   "analyst_1": "victims SU, AM",
+   "analyst_2": "victims SU, AM, BR, MO",
+   "decision": "SU, AM",
+   "reason": "Brad's disease is found only by a test after his death and his mother's is only mentioned; the suffering and struggle shown are the twins'."
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "issue": "acts",
+   "analyst_1": "act 2",
+   "analyst_2": "acts 1, 2",
+   "decision": "act 2",
+   "reason": "Act 1 passes the disease to Brad, who is not a victim of this entry."
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "issue": "outcome",
+   "analyst_1": "no_ending",
+   "analyst_2": "lost",
+   "decision": "no_ending",
+   "reason": "The twins are alive at the end and one still says 'There's still a chance'; a loss only foretold is no_ending (§7)."
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "issue": "evidence",
+   "analyst_1": "actions 2, 6, 13",
+   "analyst_2": "actions 1, 2, 6, 11, 13",
+   "decision": "actions 2, 6, 13",
+   "reason": "Actions 1 and 11 concern Brad's disease, left out of the victims."
+  },
+  {
+   "code": "NV",
+   "conflict": "Huntington's disease in the twin scientists",
+   "issue": "cited",
+   "analyst_1": "SU shares_genome_with AM",
+   "analyst_2": "MO genetic_parent_of BR, SU genetic_sibling_of AM; KT, KD",
+   "decision": "SU shares_genome_with AM; KT",
+   "reason": "The shared genome explains why both have the disease, and KT is its disclosure; the rest concerns Brad."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "cut out the gene, or keep the father flawed and intact",
+   "issue": "evidence",
+   "analyst_1": "actions 9, 10, 17",
+   "analyst_2": "actions 6, 9, 10, 14, 17",
+   "decision": "actions 9, 10, 17",
+   "reason": "The twins' injections and Jenny's warning to them are about their own risk, not about the father."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "cut out the gene, or keep the father flawed and intact",
+   "issue": "cited",
+   "analyst_1": "no relation",
+   "analyst_2": "FA genetic_parent_of JE on the welfare pole",
+   "decision": "FA genetic_parent_of JE",
+   "reason": "The cure is sought for her father, the kin of the pole's whose."
+  }
+ ]
+}

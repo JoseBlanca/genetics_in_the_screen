@@ -17,16 +17,34 @@ the commands); prompt templates `docs/agent_docs/prompts/`; derivation and tag s
 |---|---|---|---|---|
 | 0. Scope check | 2 Opus agents, blind | dossier, dialogue | `scope.json` | the script compares; the curator rules on every difference |
 | 1. Dossier enrichment | 1 agent (Sonnet; Opus for series) | dossier, sources, dialogue | `<id>.enrichment.md`, episode dossiers | thin dossiers flagged |
+| 1b. Storyline split (series only) | 2 Opus splitters, blind; 1 Opus adjudicator where they differ | enrichment's table "The genetic stories", dossiers, facts sheet §2 | `<id>.storylines.json` | `codify.py split-compare` |
 | 2. Facts | 1 Opus coder | dossier, enrichment, sheets | `facts.json` | fact validator |
 | 3. Conflicts | 2 Opus analysts, 1 Opus adjudicator | facts, dossier, sheets | `conflicts.json` | validator |
 | 4. Judgements | 2 Opus analysts, 1 Opus adjudicator | facts, conflicts, dossier, sheets | `judgements.json` | validator |
 | 5. Tags | 1 Sonnet tagger; Opus adjudicator for flagged tags | dossier (tagger); facts too (adjudicator) | `tags.json` | rule flags settled |
 | 5b. Practitioners | 2 Opus coders, 1 Opus adjudicator | the people listed from facts and judgements; enrichment, dossier | `practitioners.json` | `code/practitioners.py check` |
-| 5c. Warnings | 2 Opus coders, 1 Opus adjudicator | facts, dossier, enrichment | `warnings.json` | `code/warning_coding.py check` |
+| 5c. Warnings | 2 Opus coders, 1 Opus adjudicator of the cases they differ on | facts, dossier, enrichment | `warnings.json` | `code/warning_coding.py check`, `codify.py warnings-merge` |
 | 6. Derivation | script | facts, conflicts, judgements | `derived.json` | derivation check: errors go to a reviser |
 | 7. Curator spot-check | curator | plain summaries | verdicts | corrections applied, rule problems batched |
 
 Batches of 5 works per agent (10 for tags); a long series is a batch of its own.
+
+The driver is `code/codify.py`; it runs every step above (added 2026-12-21 for batch 2: the split,
+practitioners and warnings steps, and the double-coded works). Works marked `double_coded` in the
+run's `works.json` get a second, independent facts coder and a second tagger, to measure agreement
+against the trial (curator, 2026-12-21); only the first feeds the later steps. The other double
+steps already have two coders on every work.
+
+## Step 1b: the storyline split (series only)
+
+Decided by the curator (2026-12-21; `runs/codification/pending_problems.md`, "Storylines"). After
+enrichment, two agents split each series into storylines blind (prompt `split.md`; rules of the
+facts sheet §2), each writing `<id>.storylines.json` (format: `code/storylines.py`). `codify.py
+split-compare` compares them: the same basis and the same episodes grouped into storylines of the
+same kinds is agreement, and the first splitter's split is settled; otherwise an independent agent
+(prompt `split_adjudicator.md`), not the curator, settles it. Every later prompt (facts, conflicts,
+judgements, practitioners, warnings, reviser) lists the settled storylines, and the facts coder uses
+them as the units. Films and episodes are one storyline each and are not split.
 
 ## Step 0: scope check (first, before any coding)
 
@@ -87,7 +105,11 @@ As in the trial, with the frozen sheet B:
   the adjudicator.
 - **Warnings** (added 2026-12-20; sheet `sheets/warnings/`, prompts `warnings.md` and
   `warnings_adjudicate.md`): the dangers the work attaches to genetics, as warnings of a closed list
-  of 28 or `other`. `code/warning_coding.py` has the same three commands.
+  of 28 or `other`. `code/warning_coding.py` has the same three commands. The adjudicator decides
+  only the cases the coders differ on (`cases.md`, written by the driver), in a `decisions.json`;
+  `codify.py warnings-merge` (`code/warning_adjudication.py`) merges them with what the coders agree
+  on. The practitioners and warnings coders read the settled facts and judgements from
+  `<run>/codings/<id>/`, copied there by the driver.
 - **Tags**: a tagger decides each tag; the tag rules only flag cases for a second look, and an
   adjudicator settles the cases where tagger and rule differ (decision 30). Rule-made tags were
   unreliable (α 0.18–0.45).
@@ -138,6 +160,7 @@ works/codings/<imdb_id>/
   judgements.json
   tags.json
   practitioners.json, warnings.json   steps 5b and 5c (from the batch after the trial)
+  storylines.json   step 1b, series only (from batch 2)
   derived.json      the script's output
   meta.json         run, rules version (last commit of the sheets and scripts), date, track,
                     source files, agents and models per step, curator notes, confidence

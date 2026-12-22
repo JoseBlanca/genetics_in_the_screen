@@ -32,5 +32,5 @@ One file per work, `<imdb_id>.warnings.json`, valid JSON, no `null`:
 - Every `acts` order and `agents` id exists in the work's fact coding.
 - `unit`: in a work whose fact coding has units, one of its unit labels; otherwise `not_applicable`.
 - `evidence`: one or two lines. `none_reason`: a sentence when `entries` is empty, else `not_applicable`.
-- Check your folder with `uv run code/warning_coding.py check <your folder>`; fix every error it
-  reports and run it again until it reports none.
+- Check your folder with the `code/warning_coding.py check` command your prompt gives; fix every
+  error it reports and run it again until it reports none.

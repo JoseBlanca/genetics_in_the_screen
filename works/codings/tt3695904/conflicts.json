@@ -1,0 +1,237 @@
+{
+ "imdb_id": "tt3695904",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Tabitha's Fanconi anaemia",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "TA"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     5,
+     8
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Paul kills Rose to protect the IVF",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "PA"
+   ],
+   "victims": [
+    "RO"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BB genetic_sibling_of TA"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Paul kills Felix, who claims the children",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "PA"
+   ],
+   "victims": [
+    "FE"
+   ],
+   "acts": [
+    9
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     6,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "belonging",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "FE genetic_parent_of TA",
+      "PA rearing_parent_of TA",
+      "FE genetic_parent_of BB"
+     ],
+     "abstract": [
+      "KP"
+     ]
+    }
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "who is Tabitha's father: by blood or by raising",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "Felix claims Tabitha and the baby as his children by blood",
+     "bearers": [
+      "FE"
+     ],
+     "acts": []
+    },
+    {
+     "value": "nurture",
+     "whose": "not_applicable",
+     "at_stake": "Paul, who raised her, is her father and nothing will change it",
+     "bearers": [
+      "JE"
+     ],
+     "acts": [
+      6
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "open",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     6,
+     9
+    ],
+    "dossier": [
+     "he was going to take his children, Tabitha and the baby"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "FE genetic_parent_of TA"
+      ],
+      "abstract": [
+       "IB"
+      ]
+     },
+     {
+      "relations": [
+       "PA rearing_parent_of TA"
+      ],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "both parts coded as one story, as in the fact coding; in Part 1 alone probably only the NV would stand (the enrichment places the paternity, the confession and the motives very likely in Part 2)",
+  "two MV-welfare entries for Paul: the killings serve aims the story stages apart (the treatment; keeping his family)",
+  "Paul's outcome: he confesses and shows no regret ('I did this for our family'); his arrest is not told; read as defeated",
+  "Chloe Ilson's killing (a blackmailer silenced) has no action in the facts; not coded",
+  "AC-H1 rests on two reported lines; the dossier says the story treats fatherhood as part of the motive, not as a debate about heredity"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Paul kills Felix, who claims the children",
+   "issue": "participants",
+   "analyst_1": "victims FE",
+   "analyst_2": "victims FE, JE",
+   "decision": "victims FE",
+   "reason": "The dossier and the facts (action 9) show only Felix harmed; Jennie's words on him ('crap husband', 'poison', but Tabitha's father) reproach Paul and do not describe her grief or fear."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Paul kills Felix, who claims the children",
+   "issue": "cited",
+   "analyst_1": "no abstract id",
+   "analyst_2": "KP",
+   "decision": "KP",
+   "reason": "The hidden paternity (KP, revealed in action 4) is what gives Felix a claim on the children."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Paul kills Rose to protect the IVF",
+   "issue": "cited",
+   "analyst_1": "no relation",
+   "analyst_2": "BB genetic_sibling_of TA",
+   "decision": "BB genetic_sibling_of TA",
+   "reason": "The killing protects the saviour-sibling cycle (action 7, purpose protect, caused by action 5)."
+  },
+  {
+   "code": "NV",
+   "conflict": "Tabitha's Fanconi anaemia",
+   "issue": "cited",
+   "analyst_1": "no abstract id",
+   "analyst_2": "KD",
+   "decision": "KD",
+   "reason": "KD is the disease and its prognosis, told to the police in action 8, which both analysts cite."
+  }
+ ]
+}

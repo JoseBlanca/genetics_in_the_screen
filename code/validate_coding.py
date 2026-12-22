@@ -357,6 +357,8 @@ def check_participant(p, parts, labels, orders, rep):
             continue
         if c["after"] not in orders:
             rep.err(w, f"change of {c['trait']}: after {c['after']} is not an action")
+        if c["trait"] in LIST_SLOTS_P:  # the whole new list (format, 2026-12-21)
+            check_value(rep, f"{w}: change of {c['trait']}", c["value"], c["trait"], several=True)
         for b in as_list(c["because_of"]):
             if b not in orders and b not in ("development", NS):
                 rep.err(w, f"change of {c['trait']}: because_of {b!r} is not an action, development or not_stated")
@@ -398,6 +400,10 @@ def check_action(a, parts, actions, labels, rep):
     for k in LIST_SLOTS_A:
         if k in a and not isinstance(a[k], list):
             rep.err(w, f"{k} must be a list")
+    if "placed_after" in a:  # an action added in a revision: 0 or an earlier action
+        pa = a["placed_after"]
+        if not (pa == 0 or (pa in actions and not isinstance(pa, bool) and pa < o)):
+            rep.err(w, f"placed_after {pa!r} is neither 0 nor the order of an earlier action")
     unit = a.get("unit", NA)
     if labels and unit not in labels:
         rep.err(w, f"unit {unit!r} is not among the work's units")

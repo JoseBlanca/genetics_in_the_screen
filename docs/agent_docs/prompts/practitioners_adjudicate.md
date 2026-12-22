@@ -20,7 +20,7 @@ Do not open any other file: not `works/entries/`, not `works/codings/`, not `doc
 **Write**, in `{OUTDIR}/` only:
 - one `<imdb_id>.practitioners.json` per work, in the format of `practitioners_format.md`, with `"coder": "{AGENT}"`; `doubts` holds your own remaining doubts;
 - `adjudications.md`: one line per disagreement you settled: work, person, unit, trait, coder 1's value, coder 2's value, your value, and why in a few words;
-- then run `uv run code/practitioners.py check {OUTDIR}` and fix every error it reports.
+- then run `uv run code/practitioners.py check {OUTDIR} --codings {CODINGS}` and fix every error it reports.
 
 Helper files only in `{OUTDIR}/scratch/`. Edit no file outside your folder. Never commit.
 

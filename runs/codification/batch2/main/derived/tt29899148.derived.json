@@ -1,0 +1,239 @@
+{
+ "imdb_id": "tt29899148",
+ "count_check": "negative",
+ "science_valence": "negative",
+ "overall_portrayal": "negative",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "flagged",
+ "identity_stance": "flagged",
+ "scientist_ethics": [],
+ "practitioners": [],
+ "nature_nurture": "flagged",
+ "confidence": "high",
+ "by_unit": [
+  {
+   "unit": "Sarr lab",
+   "kind": "arc",
+   "science_valence": "negative",
+   "overall_portrayal": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 7,
+    "elements": [
+     1,
+     2,
+     4,
+     10,
+     18,
+     20,
+     22
+    ]
+   },
+   "what_makes_us": "none",
+   "identity_stance": "unmarked",
+   "scientist_ethics": [
+    {
+     "participant": "SA",
+     "value": "indifferent",
+     "changes": []
+    },
+    {
+     "participant": "SS",
+     "value": "indifferent",
+     "changes": []
+    },
+    {
+     "participant": "BI",
+     "value": "not_applicable",
+     "changes": []
+    }
+   ],
+   "practitioners": [
+    {
+     "participant": "SA",
+     "central": "yes",
+     "role": "creator",
+     "research_purpose": [
+      "curiosity",
+      "personal"
+     ],
+     "purpose_valence": "neutral",
+     "framing": "villain",
+     "affiliation": "criminal",
+     "rationale": [
+      "MV-dignity: Sarr engineers the eyeless Baryonyx",
+      "MV-dignity: dinosaurs cloned as merchandise",
+      1,
+      2,
+      "SA"
+     ]
+    },
+    {
+     "participant": "SS",
+     "central": "yes",
+     "role": "creator",
+     "research_purpose": [
+      "malevolent",
+      "personal"
+     ],
+     "purpose_valence": "negative",
+     "framing": "villain",
+     "affiliation": "criminal",
+     "rationale": [
+      "MV-dignity: dinosaurs cloned as merchandise",
+      "MV-knowledge: Santos destroys the evidence of the cloning",
+      "MV-welfare: Santos kills to protect her cloning trade",
+      1,
+      22,
+      "SS"
+     ]
+    }
+   ],
+   "nature_nurture": "not_applicable",
+   "analyst_reading": "negative",
+   "count_check": "negative"
+  },
+  {
+   "unit": "Biosyn",
+   "kind": "arc",
+   "science_valence": "negative",
+   "overall_portrayal": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 14,
+    "elements": [
+     5,
+     6,
+     7,
+     8,
+     23,
+     24,
+     26,
+     27,
+     30,
+     31,
+     33,
+     36,
+     37,
+     38
+    ]
+   },
+   "what_makes_us": "none",
+   "identity_stance": "unmarked",
+   "scientist_ethics": [
+    {
+     "participant": "BI",
+     "value": "indifferent",
+     "changes": []
+    },
+    {
+     "participant": "DO",
+     "value": "indifferent",
+     "changes": []
+    },
+    {
+     "participant": "WU",
+     "value": "indifferent",
+     "changes": [
+      {
+       "value": "conflicted",
+       "after": 35
+      }
+     ]
+    },
+    {
+     "participant": "SS",
+     "value": "indifferent",
+     "changes": []
+    }
+   ],
+   "practitioners": [
+    {
+     "participant": "BI",
+     "central": "no",
+     "role": "creator",
+     "research_purpose": [
+      "malevolent"
+     ],
+     "purpose_valence": "negative",
+     "framing": "villain",
+     "affiliation": "corporation",
+     "rationale": [
+      6,
+      7,
+      "BI"
+     ]
+    },
+    {
+     "participant": "SS",
+     "central": "no",
+     "role": "flagged",
+     "research_purpose": [
+      "commercial"
+     ],
+     "purpose_valence": "negative",
+     "framing": "villain",
+     "affiliation": "criminal",
+     "rationale": [
+      24,
+      "SS"
+     ]
+    },
+    {
+     "participant": "WU",
+     "central": "yes",
+     "role": "flagged",
+     "research_purpose": [
+      "benevolent"
+     ],
+     "purpose_valence": "positive",
+     "framing": "villain",
+     "affiliation": "corporation",
+     "rationale": [
+      37,
+      38,
+      "WU"
+     ]
+    },
+    {
+     "participant": "DO",
+     "central": "yes",
+     "role": "sponsor",
+     "research_purpose": [
+      "commercial",
+      "malevolent"
+     ],
+     "purpose_valence": "negative",
+     "framing": "villain",
+     "affiliation": "corporation",
+     "rationale": [
+      "MV-dignity: dinosaurs held, sold and used as assets and weapons",
+      "MV-welfare: dinosaurs trained as assassins",
+      "DO"
+     ]
+    }
+   ],
+   "nature_nurture": "not_applicable",
+   "analyst_reading": "negative",
+   "count_check": "negative"
+  }
+ ],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner SS [Biosyn]: role: its genetic acts as agent (['use']) match no D11 clause",
+   "practitioner WU [Biosyn]: role: its genetic acts as agent (['halt']) match no D11 clause",
+   "practitioner DO [Biosyn]: recorded by the analyst with no coded genetic act; role taken as sponsor",
+   "series: D20 pools only science_valence and overall_portrayal; the other values are per unit (by_unit)"
+  ]
+ }
+}

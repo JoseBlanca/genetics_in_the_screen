@@ -12,6 +12,8 @@ Commands (run from the project root):
         the prompt's {WORKS} block: each work's files and units, from works/codings/<id>/facts.json
     uv run code/warning_coding.py check DIR
         checks every <id>.warnings.json in DIR against its work's fact coding; exits 1 on errors
+    (`list` and `check` take `--codings DIR` to read DIR/<id>/facts.json instead of works/codings/:
+    a coding run's settled facts, copied there by code/codify.py)
     uv run code/warning_coding.py agree RUN
         the two coders' agreement in a run: the files of RUN/c1_bNN/ against those of RUN/c2_bNN/, on
         the works both coded, after checking every file (it stops on any error, and on a work found
@@ -529,14 +531,15 @@ def write_disagreements(rows: Iterable[Disagreement], path: Path) -> None:
         )
 
 
-def format_works(works: Iterable[tuple[str, str, FactsIndex]]) -> str:
-    """The prompt's {WORKS} block: one line per work with its files and units, in story order."""
+def format_works(works: Iterable[tuple[str, str, FactsIndex]], codings: Path) -> str:
+    """The prompt's {WORKS} block: one line per work with its files and units, in story order;
+    `codings` is the folder of the facts as the prompt names it (relative to the project root)."""
     lines = []
     for imdb_id, title, facts in works:
         units = ", ".join(facts.units) or "none (the whole work: unit not_applicable)"
         lines.append(
             f"- {imdb_id} {title}: works/dossiers/{imdb_id}.md, works/dossiers/{imdb_id}.enrichment.md, "
-            f"works/codings/{imdb_id}/facts.json; units: {units}"
+            f"{codings / imdb_id / 'facts.json'}; units: {units}"
         )
     return "\n".join(lines)
 
@@ -550,7 +553,7 @@ def run_list(ids: Sequence[str], codings: Path) -> str:
         path = codings / imdb_id / "facts.json"
         title = _get_str(_get_key(_read_json(path), "title", str(path)), f"{path} title")
         works.append((imdb_id, title, read_facts(path)))
-    return format_works(works)
+    return format_works(works, codings.resolve().relative_to(ROOT) if codings.is_absolute() else codings)
 
 
 def _check_file(path: Path, codings: Path) -> tuple[str, ...]:
@@ -614,17 +617,19 @@ def run_agree(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("list", help="the works and their units, for the prompt").add_argument(
-        "ids", nargs="+"
-    )
-    commands.add_parser("check", help="check the coders' files in a folder").add_argument("folder", type=Path)
+    list_parser = commands.add_parser("list", help="the works and their units, for the prompt")
+    list_parser.add_argument("ids", nargs="+")
+    check_parser = commands.add_parser("check", help="check the coders' files in a folder")
+    check_parser.add_argument("folder", type=Path)
+    for sub in (list_parser, check_parser):
+        sub.add_argument("--codings", type=Path, default=CODINGS, help="where <imdb_id>/facts.json is")
     commands.add_parser("agree", help="the two coders' agreement in a run").add_argument("run", type=Path)
     args = parser.parse_args()
     match args.command:
         case "list":
-            print(run_list(args.ids, CODINGS))
+            print(run_list(args.ids, args.codings))
         case "check":
-            n_files, errors = run_check(args.folder, CODINGS)
+            n_files, errors = run_check(args.folder, args.codings)
             print("\n".join(errors) if errors else "no errors")
             print(f"{n_files} files, {len(errors)} errors")
             if errors:

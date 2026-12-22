@@ -1,0 +1,90 @@
+# Speed Grapher (2005): enrichment
+
+Sources used: [wikipedia_en] (https://en.wikipedia.org/wiki/Speed_Grapher); [enrich_1] (Wikipedia, List of Speed Grapher episodes, https://en.wikipedia.org/wiki/List_of_Speed_Grapher_episodes); [enrich_2] (Wikipedia, List of Speed Grapher characters, https://en.wikipedia.org/wiki/List_of_Speed_Grapher_characters); the English subtitles of all 24 episodes in the OPUS corpus, `cache/opus/texts/<episode_id>.txt.gz`, cited as [dialogue: <episode_id>]. Dialogue check: all 24 files match their episodes (each has the "Episode N" title card, and the guest Euphoric or plot device of that episode in [enrich_1]: e.g. tt0938458 the "Genetic Information Lab" and Yurigaoka; tt0938476 the underground lab and Suitengu's first fight; tt0938474 the island lab; tt0938459 Nishiya and Ochiai); the per-episode verdicts are in the episode dossiers. No series-level dialogue file exists.
+Dialogue wanted: none (subtitles for every episode are in the OPUS corpus; they carry no speaker labels).
+
+## The genetic stories
+
+The premise is genetic and on screen throughout: people who carry a virus that rewrites their DNA become "Euphorics", with powers shaped by their desires, when they meet a substance in Kagura's body fluids [enrich_2; dialogue: tt0938458]; a Euphoric is fought in nearly every episode [enrich_1]. Only the episodes with a genetic scene, and the first and last of the arc, keep a dossier here (curator, 2026-12-21); the others are listed under the table. Episodes were found from the episode list ([enrich_1]) and by searching every episode's subtitles for `gene`, `DNA`, `virus`, `mutat`, `carrier`, `lab`, `Odawara`, `Euphor`, `cell`.
+
+| Story | Kind | Episodes | Episode dossiers |
+|---|---|---|---|
+| Kagura and the Euphoria virus (the whole serial) | arc | 1.1–1.24 | the 17 linked below |
+| 1.1 Haitoku toshi: the club ceremony; the "Euphoria Factor"; the rubber Euphoric Shirogane | arc (premise) | 1.1 | `episodes/tt0938461.md` |
+| 1.2 Unaru satsutaba: Kagura's home life; the "Goddess Ceremony" | arc (premise only) | 1.2 | — |
+| 1.3 Shasatsu bakusatsu: Saiga's power appears; "A natural carrier...?" | arc | 1.3 | `episodes/tt0938473.md` |
+| 1.4 Ryakudatsu shojo: Shirogane killed; "Even Euphorians die..." | arc (premise) | 1.4 | — |
+| 1.5 Daiamondo fujin: the diamond Euphoric Koganei | arc (premise only) | 1.5 | — |
+| 1.6 Sayonara Daimond Fujin: Koganei defeated | arc (premise) | 1.6 | — |
+| 1.7 Ryoki doriru: Saiga asks Ryougoku to test their blood, cells and DNA | arc | 1.7 | `episodes/tt0938470.md` |
+| 1.8 Kagura no Tomoshibi: Suitengu's lab, samples sent to a genetic facility, Kagura's tumour | arc | 1.8 | `episodes/tt0938465.md` |
+| 1.9 Into the Bath: Odawara and Lab #152, "gene therapy" | arc | 1.9 | `episodes/tt0938479.md` |
+| 1.10 Suitengu kuru: the abandoned lab; "Mutated genes cannot be returned to normal" | arc | 1.10 | `episodes/tt0938476.md` |
+| 1.11 Hahakitoku sugukaere: Kagura on the research ship, kept from menstruating | arc | 1.11 | `episodes/tt0938460.md` |
+| 1.12 Hidarite ni dakarete nemure: Shinsen's "substandard genes" remodelled | arc | 1.12 | `episodes/tt0938463.md` |
+| 1.13 Ginza bangaichi: the DNA test of Saiga's cells | arc | 1.13 | `episodes/tt0938458.md` |
+| 1.14 Hitozuma kagura: Kagura's substance cultivated; the electric Euphoric Kanda | arc | 1.14 | `episodes/tt0938464.md` |
+| 1.15 Hell is a Wet Woman: the water Euphoric Miharu | arc (premise only) | 1.15 | — |
+| 1.16 Hanki kessan hokoku: "Goddess Drops"; Saiga asks where he became a carrier (part recap) | arc | 1.16 | `episodes/tt0938462.md` |
+| 1.17 Shinigami narikin: Suitengu made a Euphoric in the island lab | arc | 1.17 | `episodes/tt0938474.md` |
+| 1.18 Daisankyoku: return to Tokyo for Kagura's treatment; Nishiya | arc | 1.18 | — |
+| 1.19 Uso to kuchibiru: Ochiai the sound Euphoric | arc (premise) | 1.19 | — |
+| 1.20 Guddo baibureshon: Nishiya infects himself with the virus | arc | 1.20 | `episodes/tt0938459.md` |
+| 1.21 Sori no choshoku: Ryougoku finds the cure in Nishiya's notebook; Kamiya's Euphoric form | arc | 1.21 | `episodes/tt0938475.md` |
+| 1.22 Okanekudasai: Odawara's bio-weapon project told | arc | 1.22 | `episodes/tt0938467.md` |
+| 1.23 Satsutaba no bohyo: foreign leaders on "that bio-weapon"; the cure explained | arc | 1.23 | `episodes/tt0938471.md` |
+| 1.24 Roppongi Crisis: Saiga blind; Kagura cured, five years later | arc (end) | 1.24 | `episodes/tt0938468.md` |
+
+Episode dossiers set aside (curator, 2026-12-21: no genetic scene): S1E2 (tt0938477), S1E4 (tt0938469), S1E5 (tt0938456), S1E6 (tt0938472), S1E15 (tt0938466), S1E18 (tt0938457), S1E19 (tt0938478)
+
+No compilation or recap episode; 1.16 is framed as an audit that summarises events since episode 1, but it also has new material (the "Goddess Drops" and Saiga's memory of the island) [enrich_1; dialogue: tt0938462].
+
+**The arc.** Saiga, a former war photographer, photographs the "goddess" of the Roppongi Club, the girl Kagura, and is kissed by her; he gains the power to destroy what he photographs [enrich_1; wikipedia_en]. Someone at the ceremony says he "can't possibly have the Euphoria Factor", and when the power appears, "A natural carrier...?" [dialogue: tt0938461; dialogue: tt0938473]. On the run, Saiga asks the doctor Ryougoku to test "Our blood, cells, even our DNA, if possible!" [dialogue: tt0938470]; Ryougoku sends the samples to a university lab, "one of the best genetic facilities in Japan" [dialogue: tt0938465]. Meanwhile Suitengu's researchers report on cell recovery and are keeping Kagura from menstruating, which would stop her producing the enzyme [dialogue: tt0938465; enrich_2]. A notebook leads Saiga to Bacterial Research Lab #152, "an offshoot of the old Japanese army's biology lab", where Kagura's real father, Dr. Kazuki Odawara, "specialized in gene therapy" [dialogue: tt0938479]; in the abandoned underground lab Saiga finds burned test animals, and Suitengu tells him that Kagura was born with "her mutation", that her substances "simply triggered your virus", that he must already have been a carrier, and that "Mutated genes cannot be returned to normal" [dialogue: tt0938476]. A flashback shows Odawara remodelling the young Shinsen, judged to have "slightly-substandard genes" [dialogue: tt0938463; enrich_1: "genetically modified to become beautiful"]. The test results show a virus that "attaches to DNA and modifies its sequence at will" in response to brain signals, activated only with Kagura's substance; the researcher warns that "mutated cells deteriorate quickly" and that Saiga will lose his sight [dialogue: tt0938458; enrich_1]. Suitengu's people cultivate Kagura's substance [dialogue: tt0938464] and put "Goddess Drops", a drug "not at the level of a Euphorian awakening" that lowers serotonin, into every Tennōzu product [dialogue: tt0938462; enrich_1: "a drug that simulates Kagura's kiss"]. Suitengu's origin is shown: a child soldier sent to attack an island lab, infected by the virus there and rebuilt by its scientists as "the last carrier", with Odawara's left arm [dialogue: tt0938474; enrich_2]; Saiga wonders whether he too was infected there [dialogue: tt0938462; dialogue: tt0938471]. Professor Nishiya, who ran the tests, betrays them for research, drinks a culture of the virus from Saiga's fluids and tries to rape Kagura to activate it [dialogue: tt0938459; enrich_2]. Ryougoku finds the cure in Nishiya's notebook [dialogue: tt0938475; enrich_2]. Odawara's past is told: twenty years earlier the government had him join an allied nation's project for "the ultimate combat bio-weapons", buried after a ban treaty; he left his results in his own body and in Kagura [dialogue: tt0938467]. Foreign leaders call Suitengu "Remains of that bio-weapon we developed in collaboration with Japan" and attack Tokyo [dialogue: tt0938471]. Saiga goes blind; Suitengu dies destroying the Tennōzu building; five years later Kagura, cured by Ryougoku's treatment, returns to Saiga [enrich_1; dialogue: tt0938468].
+
+## How each person doing genetic or scientific work is presented
+
+**Kazuki Odawara (Kagura's father; seen only in flashback and through others).** A doctor "involved with genetic research" [enrich_1]; "a scientist who did work developing a bioweapon", whose traces the government tried to eliminate [enrich_2]. In the dialogue he "specialized in gene therapy" at a lab descended from the army's biology lab [dialogue: tt0938479], and was ordered by the government to join a bio-weapons project [dialogue: tt0938467]. In the flashback of 1.12 an unlabelled voice, which the character list's account makes Odawara, praises a would-be model's "bone structure", calls her genes "slightly-substandard", and says "No one approves of my techniques" before offering "my magic" [dialogue: tt0938463; enrich_2]. Shinsen loved him and waited for him at a hot spring; he never came, and she became bitter [enrich_1; enrich_2]; Kagura tells her dying mother he had come for her [enrich_2]. He left his research results in "his own body" and in Kagura [dialogue: tt0938467]; his preserved left arm is grafted onto Suitengu [enrich_2; dialogue: tt0938474].
+
+**The island lab scientists (1.17).** They rebuild the wounded young soldier because "He's probably the last carrier there is" and "lf we lose him, all our research until now will be for naught"; one says "Even if HQ does betray us, we cannot lose the results of our research!" and another objects "But this is almost like Frankenstein!" [dialogue: tt0938474]. The character list says they repaired him "so that they could preserve their work" [enrich_2].
+
+**Chōji Suitengu (orders and funds the research on Kagura).** Runs the club and a research ship where Kagura is drugged and studied [enrich_1; dialogue: tt0938465; dialogue: tt0938460]; asks his researcher "How is it progressing?" [dialogue: tt0938465]. He explains Saiga's power to him without regret: "That is your power. lt grants you the greatest ecstasy." and calls Saiga's horror at being a monster "a surprisingly plebeian notion" [dialogue: tt0938476]. He says he uses the technology "to rejuvenate this world" [dialogue: tt0938476]. He calls Kagura "My fellow carrier of the accursed factor" [dialogue: tt0938464] and, of himself and the others, "Guinea pigs, toyed with by fate" [dialogue: tt0938471, per the fork's attribution]. Called "a ruthless businessman" [enrich_2]; Anime News Network found him "bland" [enrich_2] (a review). His own past (parents dead over debt, sister sold, child soldier) is told in 1.17 [enrich_1; enrich_2].
+
+**Professor Nishiya ("Dr. Nishitani" in the 1.13 subtitles).** A university researcher and acquaintance of Ryougoku [enrich_2]. At the lab he cuts Saiga's hand without warning ("lt's just an experiment...") and exclaims "This is the discovery of the century!", while marking one claim as "entirely conjecture"; he mentions the threat to Saiga's eyes as something he "forgot to mention" [dialogue: tt0938458]. Ryougoku apologises for him: "The professor means no offense." [dialogue: tt0938458]. Later he sells them out "so he could do research on Kagura to gain fame" [enrich_2], cries "l won't let anyone obstruct my research!", drinks the virus culture, and says "Experimenting on myself is the only way!" while attacking Kagura [dialogue: tt0938459]. He is eaten by Kamiya in Euphoric form [enrich_2]. His notebook holds the research that cures Kagura; Kagura says "That notebook is me, isn't it?" [dialogue: tt0938475].
+
+**Dr. Genba Ryougoku.** Runs a small clinic, an old friend who once saved Saiga's life; his wife died of cancer while he was abroad ("Didn't even realize my own wife was sick") [enrich_2; dialogue: tt0938470]. He agrees to the tests out of friendship ("lt's you. l can't just say no.") and arranges them through a university associate [dialogue: tt0938470; dialogue: tt0938465]. He tells Kagura's diagnosis plainly ("l'll be frank.") and admits "To be honest, l don't know what to do" [dialogue: tt0938470; dialogue: tt0938465]. He brings them back to Tokyo for Kagura's treatment, reads Nishiya's notebook hoping to "find a way to save you somehow", and cries "I found it, Kagura-kun!" [enrich_1; dialogue: tt0938475]. At the end he works with Ginza tending wounded people in Africa [enrich_2].
+
+**Suitengu's researchers (research ship, 1.8, 1.11, 1.14).** Unnamed; they report sample shortages and cell recovery, keep Kagura from menstruating, and announce "We've finally managed to cultivate Kagura-sama's bodily substance!" [dialogue: tt0938465; dialogue: tt0938460; dialogue: tt0938464]. Kagura tricks one into letting her escape [enrich_1].
+
+## What characters say about genetics
+
+- Suitengu to Saiga, abandoned lab (1.10): "Kagura-sama's bodily substances simply triggered your virus." and "Mutated genes cannot be returned to normal..." [dialogue: tt0938476].
+- Unlabelled informant to Saiga, by phone (1.9): "Your Dr. Odawara was in the Medical Association until 15 years ago. He specialized in gene therapy." [dialogue: tt0938479]; the reply, unlabelled (Saiga's side of the call, from the scene): "Gene therapy at a biology lab?" [dialogue: tt0938479].
+- Saiga to Ryougoku (1.7): "Our blood, cells, even our DNA, if possible!" [dialogue: tt0938470].
+- Unlabelled flashback voice (Odawara, per [enrich_2]) about the young Shinsen (1.12): "But her slightly-substandard genes are hindering her potential..." [dialogue: tt0938463].
+- Nishiya at the Genetic Information Lab (1.13): "This one attaches to DNA and modifies its sequence at will!" and "A person with this can rewrite their genetic code simply by willing it!" [dialogue: tt0938458].
+- Nishiya (1.13): "Fascinatingly enough, Saiga-san's virus doesn't activate when implanted into the DNA of other individuals." [dialogue: tt0938458].
+- Nishiya (1.13): "l forgot to mention it, but mutated cells deteriorate quickly." [dialogue: tt0938458].
+- Saiga, remembering the island (1.16): "Was it then that l became a carrier?" [dialogue: tt0938462].
+- Island lab scientist (1.17): "He's probably the last carrier there is." [dialogue: tt0938474].
+- Nishiya to Kagura (1.20): "That was a culture of the virus l extracted from Saiga-kun's fluids." and "l realize that the virus recodes DNA and alters the body." [dialogue: tt0938459].
+- Unlabelled (Suitengu, per the fork's reading of the scene) to Kagura (1.22): "Your real father was a scientist named Odawara Kazuki." and "The substance in your body has the power to activate a certain virus and create Euphorians." [dialogue: tt0938467].
+- Foreign leader (1.23): "Remains of that bio-weapon we developed in collaboration with Japan." [dialogue: tt0938471].
+- Unlabelled, on the cure (1.23): "Kagura-kun's special substance is vulnerable to hormone changes." [dialogue: tt0938471].
+
+## Corrections to the dossier
+
+- "Suitengu reveals that a virus Kagura carries has mutated Saiga's DNA" (from [enrich_1], ep. 10): the dialogue says the opposite on who carries the virus. Suitengu tells Saiga he must already have been "a carrier" and that Kagura's substances only "triggered" the virus [dialogue: tt0938476]; in 1.13 "the virus wasn't detected in the other person's cells", only "a strange substance" [dialogue: tt0938458]. The episode list and the dialogue disagree; both are given here.
+- The dossier lists "Kagura-sama's bodily substances simply triggered your virus" and "But for it to be triggered, you need to be a carrier" under episode 13 without speaker: in 1.13 they are Suitengu's lines from 1.10, replayed as Saiga remembers them [dialogue: tt0938476; dialogue: tt0938458].
+- The dossier calls the researcher "Dr. Nishitani" (the 1.13 subtitles); the later subtitles and [enrich_2] call him Professor Nishiya [dialogue: tt0938459]. Probably the same person (the character list says Nishiya "tells Saiga about the retrovirus that has been activated within him" [enrich_2]).
+- Left out of the dossier: Odawara "specialized in gene therapy" at Lab #152, an offshoot of the army's biology lab [dialogue: tt0938479]; Odawara's work was a government bio-weapons project with an allied nation, buried after a ban treaty [dialogue: tt0938467]; foreign leaders treat Suitengu as remains of that bio-weapon [dialogue: tt0938471]; Kagura is kept from puberty because it "will apparently cause her to stop producing the enzyme" [enrich_2; dialogue: tt0938465]; the "Goddess Drops", made from Kagura and put in Tennōzu products, lower serotonin [dialogue: tt0938462]; Nishiya infects himself with a culture of the virus [dialogue: tt0938459]; the cure turns on her substance being "vulnerable to hormone changes" [dialogue: tt0938471].
+- "The science is pulp fantasy: a virus that rewrites DNA at will is a device for super-powers shaped by desire": an unsourced judgement by the dossier's model, not stated in any source.
+
+## Uncertainties
+
+- The subtitles carry no speaker labels; scientists' and Suitengu's lines are attributed from the scene, and several are marked unlabelled in the episode dossiers.
+- Who speaks in the 1.12 flashback is unlabelled; only [enrich_2] ("She would have her body 'remodeled' by a doctor named Kazuki Odawara") makes it Odawara. The old woman is Shinsen's mother in [enrich_1] but Gōtokuji, the scout, in [enrich_2].
+- Where Saiga was infected: the island lab, per [enrich_2] and Saiga's question in 1.23 [dialogue: tt0938471]; the series dialogue never settles it beyond that.
+- Dates disagree: the lab destroyed "8 years ago" (1.23) against things that happened "15 years ago" and "20 years ago" (1.9, 1.22) [dialogue: tt0938471; dialogue: tt0938479; dialogue: tt0938467].
+- Whether the "Goddess Drops" are the drug "that simulates Kagura's kiss" of [enrich_1] is likely but not stated in so many words.
+- The subtitles call Ochiai's group the "White Hawks"; [enrich_2] has "White Eagles". The subtitle title cards differ from Wikipedia's English titles for several episodes.
+- No fan wiki for the series was found (speedgrapher.fandom.com returned 404); no episode guide beyond Wikipedia was used.
