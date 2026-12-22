@@ -1,4 +1,5 @@
-"""Tests of which good the stories side with in each tension (code/analysis/tension_sides.py)."""
+"""Tests of how much the stories favour one good of each tension, or stay undecided
+(code/analysis/tension_sides.py)."""
 
 import re
 from pathlib import Path
@@ -47,6 +48,7 @@ def _tiny(folder: Path) -> Path:
             "tt2,Arc A,MT-A1,y,central,open",  # answered two ways: once, differs
             "tt2,Arc B,MT-A1,x,secondary,tragic",
             f"tt3,{NA},MT-A1,x,central,pole_1",
+            f"tt3,{NA},MT-E3,x,central,open",  # MT-E3: one pole_2 (tt1), one undecided
         ],
     )
 
@@ -69,6 +71,7 @@ def test_each_storyline_counts_once_per_tension_with_its_answer(tmp_path: Path) 
         ("tt2", "Arc A", "MT-A1", "differs"),
         ("tt2", "Arc B", "MT-A1", "tragic"),
         ("tt3", NA, "MT-A1", "pole_1"),  # not rated, counted
+        ("tt3", NA, "MT-E3", "open"),
     ]
 
 
@@ -94,7 +97,7 @@ def test_a_tension_of_a_work_never_coded_is_an_error(tmp_path: Path) -> None:
         _pairs(codings)
 
 
-def test_counts_put_the_unranked_answers_outside_the_share() -> None:
+def test_compromise_open_tragic_and_differs_count_as_undecided_at_the_middle() -> None:
     pairs = _pairs_table(
         [
             ("a", NA, "MT-B1", "pole_1"),
@@ -107,66 +110,73 @@ def test_counts_put_the_unranked_answers_outside_the_share() -> None:
             ("h", NA, "MT-B1", "differs"),
         ]
     )
-    table = T.count_sides(pairs)
+    table = T.count_sides(pairs, seed=T.SEED)
     assert list(table.columns) == [
         "code",
         "n_pole_1",
+        "n_undecided",
         "n_pole_2",
-        "n_sided",
         "n_compromise",
         "n_open",
         "n_tragic",
         "n_differs",
-        "n_unranked",
         "n_storylines",
-        "share_pole_2",
+        "observed_position",
+        "posterior_mean",
         "low",
         "high",
     ]
-    # Wilson 95% of 3 in 4, by hand: centre (3 + 1.9208)/7.8416 = 0.6275, half 1.96·sqrt(0.75 + 0.9604)/7.8416
-    # = 0.3269
-    assert list(table.iloc[0]) == ["MT-B1", 1, 3, 4, 1, 1, 1, 1, 4, 8, "0.750", "0.301", "0.954"]
+    row = list(table.iloc[0])
+    # observed: (50·4 + 100·3)/8 = 62.5; posterior Dirichlet(2, 5, 4): (50·5 + 100·4)/11 = 59.09
+    assert row[:11] == ["MT-B1", 1, 4, 3, 1, 1, 1, 1, 8, "62.5", "59.1"]
+    # interval: 400,000 draws of stdlib random.gammavariate (seed 7), independent of numpy: 38.04 to 78.64
+    assert (float(row[11]), float(row[12])) == (pytest.approx(38.04, abs=0.3), pytest.approx(78.64, abs=0.3))
 
 
-def test_rows_are_sorted_by_storylines_that_take_a_side_then_all_then_code() -> None:
+def test_rows_are_sorted_by_storylines_then_code() -> None:
     pairs = _pairs_table(
         [
-            ("a", NA, "MT-E3", "pole_2"),
-            ("b", NA, "MT-E3", "pole_1"),  # 2 sided, 2 in all: first
             ("a", NA, "MT-B1", "pole_1"),
             ("b", NA, "MT-B1", "open"),
-            ("c", NA, "MT-B1", "open"),  # 1 sided, 3 in all: second
-            ("a", NA, "MT-A1", "pole_1"),  # 1 sided, 1 in all: third
-            ("a", NA, "MT-D1", "pole_2"),  # 1 sided, 1 in all: after MT-A1 by code
+            ("c", NA, "MT-B1", "open"),  # 3 storylines: first
+            ("a", NA, "MT-E3", "pole_2"),
+            ("b", NA, "MT-E3", "pole_1"),  # 2: second
+            ("a", NA, "MT-D1", "pole_2"),  # 1: after MT-A1 by code
+            ("a", NA, "MT-A1", "pole_1"),  # 1: third
         ]
     )
-    assert list(T.count_sides(pairs)["code"]) == ["MT-E3", "MT-B1", "MT-A1", "MT-D1"]
-
-
-def test_a_tension_no_storyline_sides_in_has_no_share() -> None:
-    pairs = _pairs_table([("a", NA, "MT-B2", "open"), ("b", NA, "MT-B2", "compromise")])
-    row = T.count_sides(pairs).iloc[0]
-    assert (row["n_sided"], row["n_unranked"], row["share_pole_2"], row["low"], row["high"]) == (
-        0,
-        2,
-        NA,
-        NA,
-        NA,
-    )
+    assert list(T.count_sides(pairs, seed=T.SEED)["code"]) == ["MT-B1", "MT-E3", "MT-A1", "MT-D1"]
 
 
 @pytest.mark.parametrize(
-    ("n_pole_2", "n_sided", "low", "high"),
+    ("counts", "mean", "low", "high"),
     [
-        # Wilson 95%, by hand: centre (k + z²/2)/(n + z²), half z·sqrt(k(n-k)/n + z²/4)/(n + z²), z 1.96
-        (3, 24, 0.0434, 0.3100),
-        (0, 8, 0.0, 0.3244),
-        (1, 1, 0.2065, 1.0),
+        # mean: exact, (50·α_undecided + 100·α_pole_2)/Σα with α = counts + 1; interval: 400,000 draws of stdlib
+        # random.gammavariate (seed 7), independent of numpy
+        ((21, 5, 3), 21.875, 11.25, 35.16),
+        ((0, 0, 2), 70.0, 33.36, 95.2),
+        ((1, 0, 1), 50.0, 15.42, 84.57),
     ],
-    ids=["three_of_24", "none_of_8", "one_of_1"],
+    ids=["many_for_pole_1", "two_for_pole_2", "one_each"],
 )
-def test_interval_is_wilson(n_pole_2: int, n_sided: int, low: float, high: float) -> None:
-    assert T.calc_interval(n_pole_2, n_sided) == (pytest.approx(low, abs=5e-5), pytest.approx(high, abs=5e-5))
+def test_position_is_the_posterior_under_a_uniform_prior(
+    counts: tuple[int, int, int], mean: float, low: float, high: float
+) -> None:
+    assert T.calc_position(*counts, seed=T.SEED) == (
+        pytest.approx(mean, abs=1e-9),
+        pytest.approx(low, abs=0.3),
+        pytest.approx(high, abs=0.3),
+    )
+
+
+def test_the_interval_comes_from_the_seed_given() -> None:
+    assert T.calc_position(4, 2, 2, seed=1) == T.calc_position(4, 2, 2, seed=1)
+    assert T.calc_position(4, 2, 2, seed=1) != T.calc_position(4, 2, 2, seed=2)
+
+
+def test_an_answer_not_placed_on_the_scale_is_an_error() -> None:
+    with pytest.raises(ValueError, match="no_ending"):
+        T.make_row("MT-A1", pd.Series(["pole_1", "no_ending"]), seed=T.SEED)
 
 
 @pytest.mark.parametrize(
@@ -210,7 +220,7 @@ def test_run_writes_the_counts_of_the_readme_and_the_pairs(tmp_path: Path) -> No
     # coded: tt1, Arc A, Arc B, tt3, tt4 (tt5 never coded); staging: tt1, Arc A, Arc B, tt3 (not rated); pairs: 6
     assert "- 4 of 5 storylines stage a moral tension" in readme
     assert "1 of them not rated for portrayal" in readme
-    assert "6 storyline-tension pairs" in readme
+    assert "7 storyline-tension pairs" in readme
     assert "1 storyline of works whose conflicts were never coded left out" in readme
     assert "1 answers a tension in different ways" in readme
     assert (
@@ -219,32 +229,78 @@ def test_run_writes_the_counts_of_the_readme_and_the_pairs(tmp_path: Path) -> No
     )
     pairs = (out / "tension_storylines.csv").read_text(encoding="utf-8").splitlines()
     assert pairs[0] == "imdb_id,unit,code,answer"
-    assert len(pairs) == 7
-    svg = (out / "tension_sides.svg").read_text(encoding="utf-8")
+    assert len(pairs) == 8
+    assert "seeded with 20261222" in readme
+    assert "2 of 2 storylines for pole 2 would show 70" in readme  # exact under Dirichlet(1, 1, 1)
+    assert "not weighted by the two samples of works" in readme
+    svg = (out / "tension_balance.svg").read_text(encoding="utf-8")
     assert "4 of 5 storylines stage a tension" in svg
 
 
-def test_dots_sit_at_the_share_in_the_colour_of_their_side(tmp_path: Path) -> None:
-    pairs = _pairs(_tiny(tmp_path))
-    svg = T.format_chart_svg(T.count_sides(pairs), n_staging=4, n_storylines=5)
-    # MT-A1: 2 pole_1, 0 pole_2: at the left end, blue; MT-E3: all pole_2: at the right end, orange
-    assert "<circle cx='330.0' cy='148' r='7' fill='#257de0'" in svg  # first row: 2 sided, 4 in all
-    assert "<circle cx='700.0' cy='200' r='7' fill='#c8511a'" in svg
+def _svg(tmp_path: Path) -> str:
+    return T.format_chart_svg(
+        T.count_sides(_pairs(_tiny(tmp_path)), seed=T.SEED), n_staging=4, n_storylines=5
+    )
+
+
+def test_bars_are_centred_on_the_undecided_and_dots_sit_at_the_mean(tmp_path: Path) -> None:
+    svg = _svg(tmp_path)
+    # The axis: centre 520, all of a tension's storylines 190 wide; a segment starts 1 in and is 2 narrower.
+    # Row 1, MT-A1 (4 storylines): 2 pole_1, 2 undecided (differs, tragic), 0 pole_2. Blue from -(0.25 + 0.5)
+    # to -0.25: x 377.5; grey from -0.25 to +0.25: x 472.5.
+    assert "<rect x='378.5' y='160' width='93.0' height='22' fill='#257de0'/>" in svg
+    assert "<rect x='473.5' y='160' width='93.0' height='22' fill='#c9c8c4'/>" in svg
+    # posterior mean (50·3 + 100·1)/7 = 35.71: x = 520 + (35.71 - 50)/50 · 190 = 465.7
+    assert "<circle cx='465.7' cy='171.0'" in svg
+    # Row 2, MT-E3 (2 storylines): 0 pole_1, 1 undecided, 1 pole_2. Grey from -0.25 to +0.25, orange from +0.25
+    # to +0.75: x 567.5.
+    assert "<rect x='473.5' y='216' width='93.0' height='22' fill='#c9c8c4'/>" in svg
+    assert "<rect x='568.5' y='216' width='93.0' height='22' fill='#c8511a'/>" in svg
+    # posterior mean (50·2 + 100·2)/5 = 60: x = 558.0
+    assert "<circle cx='558.0' cy='227.0'" in svg
+
+
+def test_the_whisker_spans_the_credible_interval(tmp_path: Path) -> None:
+    svg = _svg(tmp_path)
+    # MT-E3, 0 · 1 · 1: interval 28.05 to 87.74 (400,000 draws of stdlib random.gammavariate, seed 7), so the
+    # whisker runs from x = 520 + (28.05 - 50)/50 · 190 = 436.6 to 520 + (87.74 - 50)/50 · 190 = 663.4
+    whisker = re.search(r"mean position 60 .*?<line x1='([0-9.]+)' x2='([0-9.]+)' y1='227.0'", svg)
+    assert whisker is not None
+    assert (float(whisker[1]), float(whisker[2])) == (
+        pytest.approx(436.6, abs=1),
+        pytest.approx(663.4, abs=1),
+    )
+
+
+def test_the_left_hand_good_is_pole_1(tmp_path: Path) -> None:
+    svg = _svg(tmp_path)
+    # MT-A1: pole 1 "the order of things" left of the bar, pole 2 "what the making brings" right of it
+    assert (
+        "<text x='320' y='176' font-size='11.5' text-anchor='end' fill='#5c5c5c'>the order of things</text>"
+        in svg
+    )
+    assert "<text x='720' y='176' font-size='11.5' fill='#5c5c5c'>what the making brings</text>" in svg
+    assert ">2 · 2 · 0<" in svg  # pole 1 · undecided · pole 2
+    legend = re.findall(
+        r"fill='(#[0-9a-f]{6})'/><text x='[0-9.]+' y='[0-9]+' font-size='12' fill='#1a1a1a'>([^<]+)<", svg
+    )
+    assert legend == [
+        ("#257de0", "sides with the left-hand good"),
+        ("#c9c8c4", "undecided: compromise, open, tragic, or both ways"),
+        ("#c8511a", "sides with the right-hand good"),
+    ]
 
 
 def test_no_row_is_faded(tmp_path: Path) -> None:
-    """The curator, 2026-12-22: no tension is drawn faded; the only opacity is the whiskers'."""
+    """The curator, 2026-12-22: no tension is drawn faded."""
     pairs = _pairs(_tiny(tmp_path))
-    svg = T.format_chart_svg(T.count_sides(pairs), n_staging=4, n_storylines=5)
-    assert set(re.findall(r"opacity='([0-9.]+)'", svg)) == {"0.35"}
-    assert svg.count("stroke-width='4' stroke-linecap='round' opacity='0.35'") == len(
-        re.findall(r"opacity=", svg)
-    )
+    svg = T.format_chart_svg(T.count_sides(pairs, seed=T.SEED), n_staging=4, n_storylines=5)
+    assert "opacity" not in svg
 
 
 def test_the_chart_names_every_tension_staged(tmp_path: Path) -> None:
     pairs = _pairs(_tiny(tmp_path))
-    svg = T.format_chart_svg(T.count_sides(pairs), n_staging=4, n_storylines=5)
+    svg = T.format_chart_svg(T.count_sides(pairs, seed=T.SEED), n_staging=4, n_storylines=5)
     for title in (
         "The natural order against the creation",
         "Punishment against mercy",

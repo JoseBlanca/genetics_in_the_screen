@@ -1,5 +1,5 @@
-"""Which good the stories side with: one line per moral tension, its two goods at the ends, a dot at the
-share of the storylines that take a side which take the right-hand good.
+"""How much the stories favour one good of each moral tension, or stay undecided: a bar centred on the
+undecided middle, and a dot at the mean position with its credible interval (the curator, 2026-12-22).
 
 The tensions are the conflicts entries MT-* and WK (conflicts sheet, §5). Pole 1, at the left, is always
 the good that limits or is owed; pole 2 at the right. `answer` is the side the work endorses, not who wins
@@ -8,14 +8,22 @@ the good that limits or is owed; pole 2 at the right. `answer` is the side the w
 takes a side does not hang on its rating); the storylines of works whose conflicts were never coded
 (`what_makes_us` `not_coded` in works.csv, as in `nature_by_period`) are left out and counted. A
 storyline that stages a tension in several entries (several conflicts, sheet P9) counts once: with their
-answer when all agree, as `differs` when they do not. Central and secondary entries alike. Not ranked:
-compromise, open, tragic and differs; they do not move the dot and are counted beside it. Whisker: the 95%
-Wilson interval of the share (statsmodels), kept by the curator on seeing it (2026-12-22). No row is drawn
-faded (the curator, 2026-12-22). Plain counts, not weighted by the draws.
+answer when all agree, as `differs` when they do not. Central and secondary entries alike.
+
+The bar: the storylines siding with pole 1 to the left of the centre, the undecided (compromise, open,
+tragic and differs, all at the middle: the curator, 2026-12-22) across it, those siding with pole 2 to the
+right; every bar is all the storylines of its tension. The dot: the mean position on a scale pole 1 = 0,
+undecided = 50, pole 2 = 100, drawn on the bars' axis (where the share for pole 2 minus the share for pole
+1 falls). It is the posterior mean under a uniform Dirichlet(1, 1, 1) prior on the three shares (chosen by
+the session, 2026-12-22: every split equally likely before the data), so a thin tension is pulled toward
+the middle; the whisker is the 95% credible interval, from simulated draws with a fixed seed. The curator chose
+this over a distribution of latent positions per storyline, which one answer per storyline cannot measure
+(2026-12-22). Rows sorted by storylines. Plain counts, not weighted by the two samples of works.
 
 Reads `works.csv`, `units.csv` and `conflicts.csv` of the codings tables. Writes:
-- `tension_sides.svg`: the lines and dots;
-- `tension_counts.csv`: per tension, the storylines by answer, the share of pole 2 and its interval;
+- `tension_balance.svg`: the bars and dots;
+- `tension_counts.csv`: per tension, the storylines by answer, the observed mean position, the posterior
+  mean and its credible interval;
 - `tension_storylines.csv`: each storyline-tension pair and its answer, sorted by work, unit and code;
 - `README.md`.
 
@@ -28,21 +36,30 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import pandas as pd
-from statsmodels.stats.proportion import proportion_confint
+from scipy.stats import dirichlet, scoreatpercentile
 
 import storyline_portrayal
 
-NA = "not_applicable"
 NOT_RATED = "not_rated"
 NOT_CODED = "not_coded"  # works.csv what_makes_us: a work not rated whose conflicts were never coded
 POLE_1, POLE_2 = "pole_1", "pole_2"
 DIFFERS = "differs"  # a storyline whose entries of one tension answer it in different ways
-UNRANKED = ("compromise", "open", "tragic", DIFFERS)  # in the order of the table's columns
+UNDECIDED = (
+    "compromise",
+    "open",
+    "tragic",
+    DIFFERS,
+)  # all at the middle; in the order of the table's columns
 # `no_ending` is a value of the sheet that no tension has yet; where it goes is the curator's to decide.
 ANSWERS = frozenset({POLE_1, POLE_2, "compromise", "open", "tragic"})
-CONFIDENCE = 0.95  # the interval the curator saw and kept (2026-12-22)
 KEY = ("imdb_id", "unit")
 PAIR_COLUMNS = ("imdb_id", "unit", "code", "answer")
+# The position scale (the curator, 2026-12-22): pole 1 = 0, undecided = 50, pole 2 = 100.
+POSITION_UNDECIDED, POSITION_POLE_2 = 50, 100
+PRIOR = 1.0  # Dirichlet(1, 1, 1): every split of the three shares equally likely (the session, 2026-12-22)
+CREDIBLE = 0.95  # the level of the old figure's interval, kept (the session, 2026-12-22)
+SEED = 20261222  # of the simulated posterior draws
+DRAWS = 1_000_000  # the interval's ends vary by about 0.03 points (one SD) from one seed to another
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -158,142 +175,201 @@ def count_not_rated(pairs: pd.DataFrame, storylines: pd.DataFrame) -> int:
     return int((staging["portrayal"] == NOT_RATED).sum())
 
 
-def calc_interval(n_pole_2: int, n_sided: int) -> tuple[float, float]:
-    """The Wilson interval of the share of pole 2."""
-    low, high = proportion_confint(n_pole_2, n_sided, alpha=1 - CONFIDENCE, method="wilson")
-    return float(low), float(high)
+def calc_position(n_pole_1: int, n_undecided: int, n_pole_2: int, *, seed: int) -> tuple[float, float, float]:
+    """The posterior mean of the mean position and its credible interval, under the Dirichlet prior on the
+    three shares (pole 1, undecided, pole 2). The mean is exact; the interval's ends are quantiles of draws
+    seeded with `seed`, so the same counts and seed always give the same interval."""
+    alpha = [n_pole_1 + PRIOR, n_undecided + PRIOR, n_pole_2 + PRIOR]
+    mean = (POSITION_UNDECIDED * alpha[1] + POSITION_POLE_2 * alpha[2]) / sum(alpha)
+    shares = dirichlet.rvs(alpha, size=DRAWS, random_state=seed)
+    positions = POSITION_UNDECIDED * shares[:, 1] + POSITION_POLE_2 * shares[:, 2]
+    low = scoreatpercentile(positions, 100 * (1 - CREDIBLE) / 2)
+    high = scoreatpercentile(positions, 100 * (1 + CREDIBLE) / 2)
+    return float(mean), float(low), float(high)
 
 
-def _count_tension(code: str, answers: pd.Series) -> dict[str, str | int]:
-    n_by_answer = {answer: int((answers == answer).sum()) for answer in (POLE_1, POLE_2, *UNRANKED)}
-    n_sided = n_by_answer[POLE_1] + n_by_answer[POLE_2]
-    if n_sided:
-        low, high = calc_interval(n_by_answer[POLE_2], n_sided)
-        share, low_text, high_text = f"{n_by_answer[POLE_2] / n_sided:.3f}", f"{low:.3f}", f"{high:.3f}"
-    else:
-        share, low_text, high_text = NA, NA, NA
+def make_row(code: str, answers: pd.Series, *, seed: int) -> dict[str, str | int]:
+    """The row of a tension: its storylines by answer, the observed mean position, the posterior mean and its
+    credible interval. An answer that is neither a pole nor undecided is an error."""
+    n_by_answer = {answer: int((answers == answer).sum()) for answer in (POLE_1, POLE_2, *UNDECIDED)}
+    n_undecided = sum(n_by_answer[answer] for answer in UNDECIDED)
+    if sum(n_by_answer.values()) != len(answers):
+        unplaced = sorted(set(answers) - set(n_by_answer))
+        msg = f"{code}: answers not placed on the scale: {unplaced}"
+        raise ValueError(msg)
+    observed = (POSITION_UNDECIDED * n_undecided + POSITION_POLE_2 * n_by_answer[POLE_2]) / len(answers)
+    mean, low, high = calc_position(n_by_answer[POLE_1], n_undecided, n_by_answer[POLE_2], seed=seed)
     return {
         "code": code,
         "n_pole_1": n_by_answer[POLE_1],
+        "n_undecided": n_undecided,
         "n_pole_2": n_by_answer[POLE_2],
-        "n_sided": n_sided,
-        **{f"n_{answer}": n_by_answer[answer] for answer in UNRANKED},
-        "n_unranked": sum(n_by_answer[answer] for answer in UNRANKED),
+        **{f"n_{answer}": n_by_answer[answer] for answer in UNDECIDED},
         "n_storylines": len(answers),
-        "share_pole_2": share,
-        "low": low_text,
-        "high": high_text,
+        "observed_position": f"{observed:.1f}",
+        "posterior_mean": f"{mean:.1f}",
+        "low": f"{low:.1f}",
+        "high": f"{high:.1f}",
     }
 
 
-def count_sides(pairs: pd.DataFrame) -> pd.DataFrame:
-    """One row per tension staged: the storylines by answer, the share of pole 2 among those that take a
-    side and its interval, three decimals (`not_applicable` when none does). Sorted by storylines that take
-    a side, then by all storylines, then by code."""
+def count_sides(pairs: pd.DataFrame, *, seed: int) -> pd.DataFrame:
+    """One row per tension staged: the storylines by answer, the observed mean position, its posterior mean
+    and credible interval, one decimal. Sorted by storylines, then by code."""
     table = pd.DataFrame(
-        [_count_tension(str(code), of_code["answer"]) for code, of_code in pairs.groupby("code", sort=True)]
+        [
+            make_row(str(code), of_code["answer"], seed=seed)
+            for code, of_code in pairs.groupby("code", sort=True)
+        ]
     )
-    return table.sort_values(
-        ["n_sided", "n_storylines", "code"], ascending=[False, False, True], ignore_index=True
-    )
+    return table.sort_values(["n_storylines", "code"], ascending=[False, True], ignore_index=True)
 
 
 # ---- drawing ----
 
 FONT = "font-family='system-ui, -apple-system, Segoe UI, sans-serif'"
-WIDTH, TOP, ROW = 980, 130, 52
-LINE_LEFT, LINE_RIGHT = 330, 700  # the line from pole 1 (0%) to pole 2 (100%)
-COUNTS_X = LINE_RIGHT + 140
-MIDPOINT = 0.5  # a tie between the two goods
-BLUE, ORANGE, GREY = "#257de0", "#c8511a", "#8a8985"  # pole 1, pole 2, a tie (the nature figure's)
+WIDTH, TOP, ROW = 1000, 150, 56
+CENTRE, HALF = 520, 190  # the centre of the axis, and the length of all of a tension's storylines
+COUNTS_X = WIDTH - 30
+BAR = 22
+BLUE, GREY, ORANGE = "#257de0", "#c9c8c4", "#c8511a"  # pole 1, undecided, pole 2 (the nature figure's)
 INK, MUTED, FAINT = "#1a1a1a", "#5c5c5c", "#6b6b6b"
-INTERVAL = f"{CONFIDENCE:.0%} interval"
+LEGEND = (
+    (BLUE, "sides with the left-hand good"),
+    (GREY, "undecided: compromise, open, tragic, or both ways"),
+    (ORANGE, "sides with the right-hand good"),
+)
+LEGEND_CHAR = 6.6  # pixels per character of a legend label, guessed for the font at 12px
 
 
-def _x(share: float) -> float:
-    return LINE_LEFT + share * (LINE_RIGHT - LINE_LEFT)
+def _calc_x_of_share(share: float) -> float:
+    """A share of a tension's storylines, from -1 (all of them, to the left) to 1 (to the right)."""
+    return CENTRE + share * HALF
 
 
-def _format_grid(height: int) -> list[str]:
+def _calc_x_of_position(position: float) -> float:
+    """A position on the scale, 0 at the left end, 50 at the centre, 100 at the right end."""
+    return _calc_x_of_share((position - POSITION_UNDECIDED) / POSITION_UNDECIDED)
+
+
+def _format_axis(height: int) -> list[str]:
     parts = []
-    for share in (0, MIDPOINT, 1):
-        style = "stroke='#c9c8c4' stroke-dasharray='3 3'" if share == MIDPOINT else "stroke='#ececec'"
+    x = 20.0
+    for colour, label in LEGEND:
         parts.append(
-            f"<line x1='{_x(share)}' x2='{_x(share)}' y1='{TOP - 22}' y2='{height - 50}' {style}/>"
-            f"<text x='{_x(share)}' y='{TOP - 28}' font-size='11' text-anchor='middle' fill='{FAINT}'>{share:.0%}</text>"
+            f"<rect x='{x:.1f}' y='{TOP - 62}' width='14' height='14' rx='2' fill='{colour}'/>"
+            f"<text x='{x + 20:.1f}' y='{TOP - 51}' font-size='12' fill='{INK}'>{label}</text>"
+        )
+        x += 20 + LEGEND_CHAR * len(label) + 26
+    for position, label in (
+        (0, "0: all for the left good"),
+        (POSITION_UNDECIDED, "50: undecided"),
+        (POSITION_POLE_2, "100: all for the right good"),
+    ):
+        x = _calc_x_of_position(position)
+        style = (
+            "stroke='#c9c8c4' stroke-dasharray='3 3'"
+            if position == POSITION_UNDECIDED
+            else "stroke='#ececec'"
+        )
+        parts.append(
+            f"<line x1='{x}' x2='{x}' y1='{TOP - 22}' y2='{height - 58}' {style}/>"
+            f"<text x='{x}' y='{TOP - 28}' font-size='11' text-anchor='middle' fill='{FAINT}'>{label}</text>"
         )
     parts.append(
-        f"<text x='{COUNTS_X}' y='{TOP - 42}' font-size='11' fill='{FAINT}'>storylines</text>"
-        f"<text x='{COUNTS_X}' y='{TOP - 28}' font-size='11' fill='{FAINT}'>sided · not ranked</text>"
+        f"<text x='{COUNTS_X}' y='{TOP - 42}' font-size='11' text-anchor='end' fill='{FAINT}'>storylines</text>"
+        f"<text x='{COUNTS_X}' y='{TOP - 28}' font-size='11' text-anchor='end' fill='{FAINT}'>left · undecided · right</text>"
     )
     return parts
 
 
-def _format_dot(row: pd.Series, tension: Tension, y: int) -> list[str]:
-    if row["share_pole_2"] == NA:
-        return []
-    share, low, high = (float(row[column]) for column in ("share_pole_2", "low", "high"))
-    colour = BLUE if share < MIDPOINT else ORANGE if share > MIDPOINT else GREY
-    tip = (
-        f"{tension.title}: {row['n_pole_1']} side with {tension.pole_1}, {row['n_pole_2']} with {tension.pole_2}, "
-        f"{row['n_unranked']} rank neither ({share:.0%} with {tension.pole_2}; {INTERVAL} {low:.0%}-{high:.0%})"
+def _format_bar(row: pd.Series, tension: Tension, y: int) -> list[str]:
+    n_storylines = int(row["n_storylines"])
+    left, middle, right = (
+        int(row[column]) / n_storylines for column in ("n_pole_1", "n_undecided", "n_pole_2")
+    )
+    segments = (
+        (-middle / 2 - left, left, BLUE, f"side with {tension.pole_1}", int(row["n_pole_1"])),
+        (-middle / 2, middle, GREY, "are undecided", int(row["n_undecided"])),
+        (middle / 2, right, ORANGE, f"side with {tension.pole_2}", int(row["n_pole_2"])),
     )
     return [
-        (
-            f"<g><title>{tip}</title>"
-            f"<line x1='{_x(low):.1f}' x2='{_x(high):.1f}' y1='{y + 18}' y2='{y + 18}' stroke='{colour}' "
-            "stroke-width='4' stroke-linecap='round' opacity='0.35'/>"
-            f"<circle cx='{_x(share):.1f}' cy='{y + 18}' r='7' fill='{colour}' stroke='#ffffff' stroke-width='2'/></g>"
-        )
+        f"<g><title>{tension.title}: {n} of {n_storylines} storylines {what} ({width:.0%})</title>"
+        f"<rect x='{_calc_x_of_share(start) + 1:.1f}' y='{y}' width='{max(width * HALF - 2, 1):.1f}' height='{BAR}' "
+        f"fill='{colour}'/></g>"
+        for start, width, colour, what, n in segments
+        if n
     ]
+
+
+def _format_dot(row: pd.Series, tension: Tension, y: int) -> str:
+    mean, low, high = (float(row[column]) for column in ("posterior_mean", "low", "high"))
+    centre_y = y + BAR / 2
+    x_low, x_high = _calc_x_of_position(low), _calc_x_of_position(high)
+    return (
+        f"<g><title>{tension.title}: mean position {mean:.0f} ({CREDIBLE:.0%} credible interval {low:.0f}-{high:.0f}; "
+        f"observed {float(row['observed_position']):.0f})</title>"
+        f"<line x1='{x_low:.1f}' x2='{x_high:.1f}' y1='{centre_y}' y2='{centre_y}' stroke='{INK}' stroke-width='2'/>"
+        f"<line x1='{x_low:.1f}' x2='{x_low:.1f}' y1='{centre_y - 5}' y2='{centre_y + 5}' stroke='{INK}' stroke-width='2'/>"
+        f"<line x1='{x_high:.1f}' x2='{x_high:.1f}' y1='{centre_y - 5}' y2='{centre_y + 5}' stroke='{INK}' stroke-width='2'/>"
+        f"<circle cx='{_calc_x_of_position(mean):.1f}' cy='{centre_y}' r='6.5' fill='{INK}' stroke='#ffffff' stroke-width='2'/></g>"
+    )
 
 
 def _format_row(row: pd.Series, y: int) -> list[str]:
     tension = TENSIONS[row["code"]]
+    bar_y = y + 10
     return [
         (
             f"<text x='20' y='{y + 4}' font-size='13' font-weight='600' fill='{INK}'>{tension.title}</text>"
-            f"<text x='{LINE_LEFT - 10}' y='{y + 22}' font-size='11.5' text-anchor='end' fill='{MUTED}'>{tension.pole_1}</text>"
-            f"<text x='{LINE_RIGHT + 10}' y='{y + 22}' font-size='11.5' fill='{MUTED}'>{tension.pole_2}</text>"
-            f"<line x1='{LINE_LEFT}' x2='{LINE_RIGHT}' y1='{y + 18}' y2='{y + 18}' stroke='#d6d5d1' stroke-width='2'/>"
+            f"<text x='{_calc_x_of_share(-1) - 10}' y='{y + 26}' font-size='11.5' text-anchor='end' fill='{MUTED}'>{tension.pole_1}</text>"
+            f"<text x='{_calc_x_of_share(1) + 10}' y='{y + 26}' font-size='11.5' fill='{MUTED}'>{tension.pole_2}</text>"
+            f"<line x1='{_calc_x_of_share(-1)}' x2='{_calc_x_of_share(1)}' y1='{bar_y + BAR / 2}' y2='{bar_y + BAR / 2}' "
+            "stroke='#ececec' stroke-width='2'/>"
         ),
-        *_format_dot(row, tension, y),
+        *_format_bar(row, tension, bar_y),
+        _format_dot(row, tension, bar_y),
         (
-            f"<text x='{COUNTS_X}' y='{y + 22}' font-size='12' fill='{INK}'><tspan font-weight='600'>{row['n_sided']}</tspan>"
-            f"<tspan fill='{MUTED}'> · {row['n_unranked']}</tspan></text>"
+            f"<text x='{COUNTS_X}' y='{y + 26}' font-size='12' text-anchor='end' fill='{INK}'>"
+            f"{row['n_pole_1']} · {row['n_undecided']} · {row['n_pole_2']}"
+            f"<tspan fill='{MUTED}'>  ({row['n_storylines']})</tspan></text>"
         ),
     ]
 
 
 def format_chart_svg(table: pd.DataFrame, *, n_staging: int, n_storylines: int) -> str:
-    """The lines, dots, counts and notes."""
-    height = TOP + ROW * len(table) + 60
+    """The bars, dots, counts and notes."""
+    height = TOP + ROW * len(table) + 70
     head = [
         f"<svg xmlns='http://www.w3.org/2000/svg' width='{WIDTH}' height='{height}' viewBox='0 0 {WIDTH} {height}' {FONT}>",
         f"<rect width='{WIDTH}' height='{height}' fill='#ffffff'/>",
-        f"<text x='20' y='32' font-size='19' font-weight='600' fill='{INK}'>Which good the stories side with</text>",
         (
-            f"<text x='20' y='54' font-size='12' fill='{MUTED}'>Each line runs between a tension's two goods; the dot is the "
-            "share of the storylines that take a side which take the right-hand good.</text>"
+            f"<text x='20' y='32' font-size='19' font-weight='600' fill='{INK}'>How much the stories favour one good, or stay "
+            "undecided</text>"
         ),
         (
-            f"<text x='20' y='70' font-size='12' fill='{MUTED}'>Whisker: {INTERVAL} (wide when few storylines take a side). "
-            "Left: the good that limits or is owed.</text>"
+            f"<text x='20' y='54' font-size='12' fill='{MUTED}'>Bar: the storylines of each tension, those siding with the "
+            "left-hand good to the left, the undecided across the centre, those siding with the right-hand good to the "
+            "right.</text>"
+        ),
+        (
+            f"<text x='20' y='70' font-size='12' fill='{MUTED}'>Dot: the mean position, from 0 (all for the left good) through "
+            f"50 (undecided) to 100 (all for the right good); whisker: its {CREDIBLE:.0%} credible interval.</text>"
         ),
     ]
     records = table.to_dict("records")
     rows = [part for i, row in enumerate(records) for part in _format_row(pd.Series(row), TOP + i * ROW)]
     foot = [
         (
-            f"<text x='20' y='{height - 26}' font-size='11' fill='{MUTED}'>Not ranked: compromise, left open, tragic, or "
-            "answered differently in two conflicts of the same storyline. A storyline counts once under each tension.</text>"
+            f"<text x='20' y='{height - 30}' font-size='11' fill='{MUTED}'>The dot is the posterior mean under a uniform prior "
+            "on the three shares, so a tension with few storylines is pulled toward the middle and its interval is wide.</text>"
         ),
         (
-            f"<text x='20' y='{height - 10}' font-size='11' fill='{MUTED}'>{n_staging} of {n_storylines} storylines stage a "
-            "tension, rated for portrayal or not. Central and secondary tensions. Plain counts.</text>"
+            f"<text x='20' y='{height - 14}' font-size='11' fill='{MUTED}'>{n_staging} of {n_storylines} storylines stage a "
+            "tension, rated for portrayal or not; central and secondary tensions. Plain counts.</text>"
         ),
     ]
-    return "\n".join([*head, *_format_grid(height), *rows, *foot, "</svg>"]) + "\n"
+    return "\n".join([*head, *_format_axis(height), *rows, *foot, "</svg>"]) + "\n"
 
 
 # ---- writing ----
@@ -317,47 +393,51 @@ def format_readme(
     not_staged_line = (
         f"Not staged by any storyline: {', '.join(not_staged)}."
         if not_staged
-        else ("Every tension of the sheet is staged by some storyline.")
+        else "Every tension of the sheet is staged by some storyline."
     )
     lines = [
-        "# Which good the stories side with",
+        "# How much the stories favour one good, or stay undecided",
         "",
         "Written by `code/analysis/tension_sides.py`; do not edit. Inputs: `../inputs/codings/works.csv`, `units.csv`",
         "and `conflicts.csv`; their runs and rules versions are in `../README.md`.",
         "",
         (
-            f"- {n_staging} of {n_storylines} storylines stage a moral tension (conflicts MT-* and WK), {n_not_rated} of "
-            "them not rated for portrayal (they count: the curator, 2026-12-22), in "
+            f"- {n_staging} of {n_storylines} storylines stage a moral tension (conflicts MT-* and WK), {n_not_rated} of them "
+            "not rated for portrayal (they count: the curator, 2026-12-22), in "
             f"{_plural(n_pairs, 'storyline-tension pair', 'storyline-tension pairs')}: a storyline counts once under each "
             "tension it stages, so the rows add up to more than the storylines. "
             f"{_plural(n_not_coded, 'storyline', 'storylines')} of works whose conflicts were never coded left out."
         ),
         f"- {not_staged_line}",
-        "- One line per tension: pole 1, the good that limits or is owed, at the left; pole 2 at the right. The dot is",
-        "  the share of the storylines that take a side (the work endorses pole 1 or pole 2, not who wins) which take",
-        f"  pole 2; the whisker its {INTERVAL} (Wilson). Compromise, open, tragic and differs are not ranked:",
-        "  counted beside the line, they do not move the dot.",
+        "- One row per tension: pole 1, the good that limits or is owed, at the left; pole 2 at the right. The bar is",
+        "  all the tension's storylines: siding with pole 1 (the work endorses it, not who wins) to the left, undecided",
+        "  across the centre, siding with pole 2 to the right (the curator, 2026-12-22).",
+        "- Undecided: compromise, open, tragic and differs, all at the middle of the scale (the curator, 2026-12-22).",
         (
-            f"- Of the pairs, {n_differs} {'answers' if n_differs == 1 else 'answer'} a tension in different ways in "
-            "different entries (two conflicts of the same storyline) and count as not ranked (`differs`). Central and"
+            f"  Of the pairs, {n_differs} {'answers' if n_differs == 1 else 'answer'} a tension in different ways in "
+            "different entries (two conflicts of the same storyline): `differs`."
         ),
-        "  secondary entries alike.",
+        "- The dot is the mean position, pole 1 = 0, undecided = 50, pole 2 = 100 (the curator, 2026-12-22), as the",
+        f"  posterior mean under a uniform Dirichlet({PRIOR:g}, {PRIOR:g}, {PRIOR:g}) prior on the three shares; the",
+        f"  whisker its {CREDIBLE:.0%} credible interval, from {DRAWS:,} simulated draws seeded with {SEED}. A",
+        "  tension with few storylines is pulled toward the middle: 2 of 2 storylines for pole 2 would show 70, not",
+        "  100. `observed_position` in the table is the plain mean.",
         "- The names of the tensions and goods are plain words for the sheet's table (conflicts sheet, §5).",
-        "- Plain counts, not weighted by the draws (the curator, 2026-12-22).",
-        "- `tension_counts.csv`: one row per tension staged, in the order of the figure (storylines that take a side,",
-        "  then all, then code). `tension_storylines.csv`: the pairs behind it, sorted by work, unit and code.",
+        "- Plain counts, not weighted by the two samples of works (the curator, 2026-12-22).",
+        "- `tension_counts.csv`: one row per tension staged, in the order of the figure (storylines, then code).",
+        "  `tension_storylines.csv`: the pairs behind it, sorted by work, unit and code.",
     ]
     return "\n".join(lines) + "\n"
 
 
 def run(*, codings: Path, out: Path) -> None:
-    """Make the pairs, count the sides, write the figure, the tables and the README."""
+    """Make the pairs, count the answers, write the figure, the tables and the README."""
     storylines, n_not_coded = make_storylines(codings)
     pairs = make_pairs(read_tensions(codings / "conflicts.csv"), storylines)
     if pairs.empty:
         msg = f"{codings}: no storyline stages a tension"
         raise ValueError(msg)
-    table = count_sides(pairs)
+    table = count_sides(pairs, seed=SEED)
     n_staging = len(pairs[list(KEY)].drop_duplicates())
     readme = format_readme(
         n_staging=n_staging,
@@ -369,7 +449,7 @@ def run(*, codings: Path, out: Path) -> None:
         not_staged=sorted(set(TENSIONS) - set(table["code"])),
     )
     out.mkdir(parents=True, exist_ok=True)
-    (out / "tension_sides.svg").write_text(
+    (out / "tension_balance.svg").write_text(
         format_chart_svg(table, n_staging=n_staging, n_storylines=len(storylines)), encoding="utf-8"
     )
     table.to_csv(out / "tension_counts.csv", index=False, lineterminator="\n")
