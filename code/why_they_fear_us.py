@@ -7,11 +7,13 @@ states, and a v2 starts only when an analysis changes meaning or the curator fre
 
 Reads:
 - `works/codings/<id>/` (the settled codings), turned into tables by `code/codings_tables.py`;
-- the draws' `works.json` (each work's inclusion probability in its draw, the works each draw left out).
+- the draws' `works.json` (each work's inclusion probability in its draw, the works each draw left out);
+- the IMDb votes (`source_data/success/imdb_ratings.tsv`), for the examples some analyses name.
 
 Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot);
 - `inputs/draws/<draw>.json`: copies of the draws;
+- `inputs/votes.tsv`: the coded works' IMDb votes;
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -44,6 +46,11 @@ DRAWS = {
     "trial": ROOT / "runs" / "archive" / "codification_trial100" / "works.json",
     "batch2": ROOT / "runs" / "codification" / "batch2" / "works.json",
 }
+# IMDb votes (source_data/success/, collected by code/collect_success.py); the coded works' rows are
+# copied into the inputs, as `votes.tsv`.
+VOTES = ROOT / "source_data" / "success" / "imdb_ratings.tsv"
+VOTES_COLUMNS = ("imdb_id", "num_votes", "dataset_date")
+DRAWS_DIR, VOTES_FILE = "draws", "votes.tsv"  # inside the build's inputs/
 SUBPROCESS_TIMEOUT = 600  # seconds; the slowest step, the codings tables, takes a few seconds
 
 log = logging.getLogger(__name__)
@@ -51,16 +58,24 @@ log = logging.getLogger(__name__)
 
 @dataclass(frozen=True, slots=True)
 class Analysis:
-    """One kept analysis: a script that takes `--codings DIR --out DIR`."""
+    """One kept analysis: a script that takes `--codings DIR --out DIR`, and for each of `inputs`
+    (flag, path inside the build's `inputs/`) that flag with that path."""
 
     name: str
     script: Path
+    inputs: tuple[tuple[str, str], ...] = ()
 
 
 # The analyses every run regenerates, in order. Added one at a time, each reviewed (the curator, 2026-12-22).
 ANALYSES: tuple[Analysis, ...] = (
     # How the storylines portray genetics, with a ring of some negative (the curator, 2026-12-22).
     Analysis(name="portrayal", script=Path("code/analysis/storyline_portrayal.py")),
+    # What the storylines fear: the fears, their warnings, examples (the curator, 2026-12-22).
+    Analysis(
+        name="fears",
+        script=Path("code/analysis/fear_wheel.py"),
+        inputs=(("--draws", DRAWS_DIR), ("--votes", VOTES_FILE)),
+    ),
 )
 
 
@@ -134,7 +149,8 @@ def format_index(build: Build) -> str:
         f"({build.code_state.value}). Do not edit: the next run replaces this folder."
     )
     where = (
-        "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`; "
+        "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
+        "IMDb votes (with the date they were taken) in `inputs/votes.tsv`; "
         "`manifest.json` has the sha256 of each."
     )
     lines = [
@@ -186,6 +202,51 @@ def _get_code_state() -> tuple[str, CodeState]:
     return commit, CodeState.CHANGED if changed else CodeState.COMMITTED
 
 
+def select_votes(
+    rows: Sequence[Mapping[str, str]], imdb_ids: Iterable[str], path: Path
+) -> tuple[tuple[str, str, str], ...]:
+    """(imdb_id, num_votes, dataset_date) of the given works, sorted. A missing column, a work listed
+    twice or a given work with no row is an error naming `path`."""
+    missing_columns = [c for c in VOTES_COLUMNS if rows and c not in rows[0]]
+    if missing_columns:
+        msg = f"{path}: missing columns {missing_columns}"
+        raise ValueError(msg)
+    twice = sorted(i for i, n in Counter(row["imdb_id"] for row in rows).items() if n > 1)
+    if twice:
+        msg = f"{path}: works listed twice: {twice}"
+        raise ValueError(msg)
+    votes = {row["imdb_id"]: (row["num_votes"], row["dataset_date"]) for row in rows}
+    missing = sorted(set(imdb_ids) - set(votes))
+    if missing:
+        msg = f"{path}: works with no IMDb votes row: {missing}"
+        raise ValueError(msg)
+    return tuple((imdb_id, *votes[imdb_id]) for imdb_id in sorted(set(imdb_ids)))
+
+
+def format_votes(votes: Iterable[tuple[str, str, str]]) -> str:
+    return "\t".join(VOTES_COLUMNS) + "\n" + "".join("\t".join(row) + "\n" for row in votes)
+
+
+def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ...]:
+    """The command that runs an analysis on a build: its codings tables, its extra inputs, its folder."""
+    extra = (part for flag, path in analysis.inputs for part in (flag, str(built / "inputs" / path)))
+    return (
+        "uv",
+        "run",
+        str(analysis.script),
+        "--codings",
+        str(tables),
+        *extra,
+        "--out",
+        str(built / analysis.name),
+    )
+
+
+def _read_votes(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
+
+
 def _read_works(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
@@ -194,15 +255,17 @@ def _read_works(path: Path) -> list[dict[str, str]]:
 def _build(codings: Path, built: Path) -> None:
     tables = built / "inputs" / "codings"
     _run_command(["uv", "run", "code/codings_tables.py", "--codings", str(codings), "--out", str(tables)])
-    draws = built / "inputs" / "draws"
+    draws = built / "inputs" / DRAWS_DIR
     draws.mkdir(parents=True)
     for name, path in DRAWS.items():
         shutil.copyfile(path, draws / f"{name}.json")
+    works = _read_works(tables / "works.csv")
+    (built / "inputs" / VOTES_FILE).write_text(
+        format_votes(select_votes(_read_votes(VOTES), {w["imdb_id"] for w in works}, VOTES)), encoding="utf-8"
+    )
     for analysis in ANALYSES:
         log.info("analysis %s", analysis.name)
-        _run_command(
-            ["uv", "run", str(analysis.script), "--codings", str(tables), "--out", str(built / analysis.name)]
-        )
+        _run_command(make_command(analysis, tables, built))
     commit, code_state = _get_code_state()
     inputs = tuple(
         InputFile(path=str(f.relative_to(built)), sha256=calc_digest(f))
@@ -213,7 +276,7 @@ def _build(codings: Path, built: Path) -> None:
         code_state=code_state,
         generated=datetime.datetime.now().replace(microsecond=0).isoformat(),
         inputs=inputs,
-        runs=count_works_by_run(_read_works(tables / "works.csv")),
+        runs=count_works_by_run(works),
         analyses=tuple(a.name for a in ANALYSES),
     )
     (built / "manifest.json").write_text(

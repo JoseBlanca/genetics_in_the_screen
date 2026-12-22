@@ -110,3 +110,58 @@ def test_every_kept_analysis_has_its_script_and_a_name_of_its_own() -> None:
     names = [a.name for a in W.ANALYSES]
     assert len(names) == len(set(names))
     assert all((W.ROOT / a.script).is_file() for a in W.ANALYSES)
+
+
+def test_votes_are_kept_for_the_coded_works_only_sorted_with_their_date() -> None:
+    rows = [
+        {"imdb_id": "tt3", "num_votes": "9", "dataset_date": "2026-12-18"},
+        {"imdb_id": "tt1", "num_votes": "not_found", "dataset_date": "2026-12-18"},
+        {"imdb_id": "tt2", "num_votes": "4", "dataset_date": "2026-12-18"},
+    ]
+    votes = W.select_votes(rows, ["tt3", "tt1"], Path("v.tsv"))
+    assert votes == (("tt1", "not_found", "2026-12-18"), ("tt3", "9", "2026-12-18"))
+    assert W.format_votes(votes) == (
+        "imdb_id\tnum_votes\tdataset_date\ntt1\tnot_found\t2026-12-18\ntt3\t9\t2026-12-18\n"
+    )
+
+
+@pytest.mark.parametrize(
+    ("rows", "message"),
+    [
+        ([{"imdb_id": "tt1", "num_votes": "3", "dataset_date": "d"}], "tt9"),
+        (
+            [{"imdb_id": "tt1", "num_votes": "3", "dataset_date": "d"}] * 2
+            + [{"imdb_id": "tt9", "num_votes": "1", "dataset_date": "d"}],
+            "twice",
+        ),
+        ([{"imdb_id": "tt1", "num_votes": "3"}, {"imdb_id": "tt9", "num_votes": "1"}], "dataset_date"),
+    ],
+    ids=["a coded work without votes", "a work twice", "a missing column"],
+)
+def test_bad_votes_sources_raise_naming_the_file(rows: list[dict[str, str]], message: str) -> None:
+    with pytest.raises(ValueError, match=message) as error:
+        W.select_votes(rows, ["tt1", "tt9"], Path("source/v.tsv"))
+    assert "source/v.tsv" in str(error.value)
+
+
+def test_an_analysis_command_passes_its_inputs_inside_the_build() -> None:
+    analysis = W.Analysis(
+        name="fears", script=Path("code/a.py"), inputs=(("--draws", "draws"), ("--votes", "votes.tsv"))
+    )
+    assert W.make_command(analysis, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/a.py",
+        "--codings",
+        "/b/inputs/codings",
+        "--draws",
+        "/b/inputs/draws",
+        "--votes",
+        "/b/inputs/votes.tsv",
+        "--out",
+        "/b/fears",
+    )
+
+
+def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
+    assert all(path in {W.DRAWS_DIR, W.VOTES_FILE} for analysis in W.ANALYSES for _, path in analysis.inputs)
