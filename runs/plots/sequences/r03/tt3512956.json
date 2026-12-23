@@ -1,0 +1,123 @@
+{
+ "imdb_id": "tt3512956",
+ "title": "Spermicide",
+ "retelling": "A man who once sold his seed is told that he carries an inherited bent for violence. His daughter finds the many children born of his donations, and the two set out to visit them. He kills one on impulse and she kills another, and they decide to judge whether each makes the world better or worse. They spare a kind one, but another of his children, who has been following them, kills her. He declares himself a killer like his father and tries to kill him.",
+ "cast": [
+  {
+   "role": "PARENT",
+   "who": "Glen, former sperm donor diagnosed as a sociopath",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_SUSPECT",
+   "who": "Glen's donor children: Tyler, the bride, Annie and Isaac",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Polly, Glen's daughter",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "PARENT",
+ "events": [
+  {
+   "agent": "PARENT",
+   "verb": "breeds",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "Glen sells his sperm for years and many donor children are born."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "learns_origin",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A doctor tells Glen that he has a genetic predisposition to violence, which his daughter probably has too."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "learns_origin",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Polly finds Glen's donor children in a registry and they set out to visit them."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "kills",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Glen strangles his donor son Tyler on impulse."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "kills",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Polly kills a donor half-sister who wants to pass on the best genes."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Glen and Polly agree to judge whether each donor child makes the world better or worse."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "recognises",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Glen finds Annie kind and refuses to kill her."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "kills",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Isaac, a donor son who has been following them, kills Annie himself."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "reveals",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Isaac tells Glen that he is his son, a sperm donor too and very much like him."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "kills",
+   "patient": "PARENT",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Isaac turns on them and tries to drown Glen."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "begets",
+   "why": "Donating sperm for money creates children without anyone planning who is born; breeds is only the closest verb."
+  }
+ ],
+ "notes": "Glen could also be BORN_SUSPECT, since he is the one diagnosed; PARENT is chosen because he acts as the father who made and judges the others. The end is unclear: a body is buried after the fight and the dossier does not settle whose, so no death is coded; the drowning is marked tried because the dossier says 'tries' and a fight follows. Isaac's killing of Annie rests on 'took care of her myself'. Left out: a doubt, left open, whether Polly is Glen's child."
+}

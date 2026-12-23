@@ -1,0 +1,150 @@
+{
+ "imdb_id": "tt0562872",
+ "title": "Doctor Who (1963): Resurrection of the Daleks",
+ "retelling": "A conquering army is dying of a virus made by its enemies, and it frees the imprisoned scientist who created it, so that he finds a cure. It also makes obedient copies of people, and one of them lures a traveller into its hands. The army tries to copy the traveller to murder the rulers of his world, but the copy recovers his own will and frees him. The scientist plots to rule the army himself, and both he and the traveller turn the virus against it. The copy gives his life to destroy the army's ship.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Davros, creator of the Daleks",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "the Supreme Dalek and its forces, with Commander Lytton",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the Movellan virus",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "the people taken and replaced by duplicates",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Stien and the other duplicates",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the Doctor",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_stated",
+   "key": false,
+   "what": "Davros created the Daleks."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A virus made by the Movellans attacks the Daleks, who lose the war."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "The Daleks make conditioned duplicates of captured humans, Stien among them, to serve as their agents."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "frees",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Daleks and Lytton take the prison station and release Davros to find a cure for the virus."
+  },
+  {
+   "agent": "COPY",
+   "verb": "betrays",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Stien, who has won the Doctor's trust, reveals that he is a Dalek agent and hands him over."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "copies",
+   "patient": "HERO",
+   "tried": true,
+   "why": "power",
+   "key": true,
+   "what": "The Daleks begin to duplicate the Doctor, to have his copy assassinate the High Council of his world."
+  },
+  {
+   "agent": "COPY",
+   "verb": "disobeys",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Urged by the Doctor, Stien breaks his conditioning, stops the process and frees him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Doctor goes to kill Davros but does not do it, and loses his chance."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Davros, who wants to lead the Daleks himself, kills with the virus those sent to exterminate him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Doctor opens a canister of the virus among the Daleks fighting in the warehouse, and they die."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Preparing to flee, Davros begins to suffer from the virus himself."
+  },
+  {
+   "agent": "COPY",
+   "verb": "defeats",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Stien, shot while doing it, sets off the self-destruct that destroys the station and the Dalek ship, and dies."
+  }
+ ],
+ "missing": [],
+ "notes": "The Daleks were made by Davros, but they do the copying in the central conflict, so they are STATE_MAKER by the rule; event 1 therefore has a maker making a maker. The Daleks won over by Davros have no role of their own. The Doctor would be ORIGINAL in event 6 but keeps HERO. Whether Davros dies is left open. Stien's death is part of event 12: he sacrifices himself but is also shot. Tegan's decision to leave the Doctor at the end is left out as a subplot."
+}

@@ -1,0 +1,168 @@
+{
+ "imdb_id": "tt0466391",
+ "title": "Painkiller Jane",
+ "retelling": "A scientist makes a germ meant to enhance people, and a military unit is exposed to it. All die but one woman, whose body changes the germ and is changed by it, gaining great powers. The army locks her up and tests her, and she escapes. The scientist, under false names, blames her commander, who tells her the truth. The scientist uses what he took from her to remake the germ, enhances a killer with it, and abducts her. She breaks free and leaves him for dead, but he has survived and offers the germ to buyers.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Peter Erfan, alias Dr. Graham Knight and Captain Lucas Insley",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Captain Jane Browning; also the enhanced assassin",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the enhancement virus",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Colonel Watts and the military",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Nick Pierce, the thief who helps her",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the rest of Jane's unit",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Erfan creates a virus that alters people's DNA to enhance them."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jane's unit is exposed on a mission, and all the others die."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jane survives; the virus and her body change each other, and she gains powers."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "experiments_on",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The military locks Jane up and tests her."
+  },
+  {
+   "agent": "HERO",
+   "verb": "helps",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Nick helps Jane to get away and shelters her."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "escapes",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jane escapes before she can be sent to Alaska."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "hides_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Erfan, posing as Knight and then Insley, tells Jane that Watts is behind the virus."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "harvests",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Erfan takes material from Jane's body, with which he remakes the virus."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Watts tells Jane that Insley is Erfan, the maker of the virus."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jane takes a bullet meant for Watts."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "Erfan has given the remade virus to an assassin, who rises after being shot."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "confines",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Erfan takes Jane away in handcuffs in a helicopter."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jane frees herself and jumps using Erfan as a cushion; he is believed dead but survives."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "displays",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Erfan, alive, shows the virus to buyers in a laboratory."
+  }
+ ],
+ "missing": [],
+ "notes": "The unit was exposed and then shot by men in protective suits; the dossier gives both causes for the deaths. Who exposed the unit is not stated. Insley and Watts accuse each other; Watts's version is followed because Insley admits it. That Erfan took the virus himself is only implied and is not coded. The harvesting comes to light only when Jane meets Erfan again; its place as event 8 is inferred. The assassin shares CHANGED with Jane."
+}

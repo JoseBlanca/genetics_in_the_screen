@@ -1,0 +1,125 @@
+{
+ "imdb_id": "tt7968066",
+ "title": "Origin \"God's Grandeur\"",
+ "retelling": "A scientist who treats inherited diseases is recruited by a state to do the opposite: a virus that sets off a ruler's dormant hereditary disease and passes for natural death. It works and the ruler dies; the scientist is praised, but the grief of the dead man's family leaves him with lasting guilt. Later, among a stranded group, he finds that a parasite is taking control of its members. When the controlled man attacks him, he locks him in with an innocent woman and lets both die for the sake of the rest. He is left saying that she did not deserve it.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Henri Gasana",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Laura Kassman, for the South African government",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_ILL",
+   "who": "Jokonya, the ruler, carrier of a hereditary brain tumour",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the brain-based virus that sets off the tumour",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the alien parasite on the ship, acting through Eric",
+   "from_event": 5
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the passengers, among them Taylor, Eric and Venisha",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "SCIENTIST_MAKER",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Laura recruits Henri to build an untraceable genetic weapon for the state."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "After failed trials on mice, Henri makes a virus that triggers the hereditary brain tumour in Jokonya."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The weapon is used and Jokonya dies of what is reported as a hereditary tumour."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "condemns",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Henri sees the suffering of Jokonya's wife and children and is left with guilt, though Laura calls him a hero."
+  },
+  {
+   "agent": "GERM",
+   "verb": "commands",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "On the ship a parasite attached to the brain takes over passengers, first Taylor and then Eric."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Henri opens the dead Taylor's skull and finds the parasite that controlled him."
+  },
+  {
+   "agent": "GERM",
+   "verb": "attacks",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The controlled Eric uses Venisha to find Henri and attacks him."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Henri shuts Eric and the innocent Venisha in a compartment and opens the airlock."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "recruits",
+   "why": "Laura hires and persuades Henri; commands is stronger than what happens."
+  },
+  {
+   "event": 4,
+   "wanted": "regrets",
+   "why": "Guilt over one's own act has no verb."
+  }
+ ],
+ "notes": "Two separate strands, joined only by the scientist and the choice of sacrificing few for many. The virus and the parasite are both GERM, though they are different things. A bloody handprint suggests that Eric survived the airlock; this is left open, so the event is not marked as tried. Who delivers the virus is not said; the state is given as the agent of the killing because it decides it. The locking of Shun and Lana in the morgue is left out."
+}

@@ -1,0 +1,120 @@
+{
+ "imdb_id": "tt0649381",
+ "title": "Mission: Impossible: Deadly Harvest",
+ "retelling": "A scientist, backed by a minister of his state, develops a germ that can destroy another nation's food. The colleague who helped him without knowing the purpose finds out, and is killed. A team of agents takes the places of both scientists and enters the minister's compound. They replace the infected material with harmless copies and erase the research. The minister has them arrested, but in the trial they make him appear to be the traitor.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Jared, and the geneticist Laurel Taylor, his unsuspecting helper",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Jouseff K., minister of Orambaq, who sponsors the virus",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the wheat virus and the seeds that carry it",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "Jared's research records",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the IMF team: Phelps, Nicholas, Shannon, Max and Grant",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Jared develops for Jouseff a virus that can destroy a nation's wheat, with Laurel's unsuspecting help."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Laurel overhears Jared and realises that their work was never meant for the university."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jared kills Laurel in a struggle and is burned."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hides_secret",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Nicholas and Shannon enter the compound in Orambaq pretending to be Jared and Laurel."
+  },
+  {
+   "agent": "HERO",
+   "verb": "steals",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The team swaps the contaminated seeds for fakes."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The team erases Jared's research."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jouseff suspects treason and has the false Jared and Laurel arrested."
+  },
+  {
+   "agent": "HERO",
+   "verb": "ruins",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "At the trial Nicholas falsely confesses that Jouseff ordered the destruction, and Jouseff is denounced as the conspirator."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "impersonates",
+   "why": "Agents take the places of two other people; hides_secret does not show that they pass as someone."
+  },
+  {
+   "event": 8,
+   "wanted": "falsely accuses",
+   "why": "The enemy is brought down by a lie told in court."
+  }
+ ],
+ "notes": "Laurel shares the role SCIENTIST_MAKER with Jared because she did part of the making, though unaware; so event 3 is a murder, not a suicide. The order of the swap and the erasing is not certain."
+}

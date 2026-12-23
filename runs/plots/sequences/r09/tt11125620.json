@@ -1,0 +1,165 @@
+{
+ "imdb_id": "tt11125620",
+ "title": "The Addams Family 2",
+ "retelling": "A gifted girl uses animal genes on her uncle to improve him, and he slowly begins to change. A scientist who wants her method makes her believe that she is his daughter, exchanged at birth. A test seems to confirm it and she leaves her family for him. When he captures her family to experiment on them, she refuses to help. He is turned into a monster by his own formula and admits that he lied. The uncle, now fully transformed, defeats him, and the girl restores her uncle and returns to her family.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Wednesday Addams",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Uncle Fester",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Cyrus Strange, with his lawyer Mustela",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Gomez and Morticia, with the rest of the captive family",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Lurch, helped by Pongo",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "SCIENTIST_MAKER",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Wednesday uses her octopus's DNA on Uncle Fester to show how humans can be improved."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "hides_origin",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Cyrus, who wants her formula, falsely claims through his lawyer and then himself that Wednesday is his daughter."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "tests",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Wednesday tests Gomez's hair and concludes that she is not his daughter."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "abandons",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wednesday leaves her family and goes to Cyrus."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "confines",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cyrus captures the Addams family to test on them."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "disobeys",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Wednesday refuses to use the machine on them, because they are still her family."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "frees",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lurch and Pongo, old friends, free the family."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cyrus touches his own formula and turns into a hybrid monster."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cyrus admits that he lied and that Wednesday is not his daughter."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Fester turns completely into an octopus monster."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "defeats",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Fester fights Cyrus, who falls off a cliff."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "heals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Wednesday turns Fester back with the family's blood from her necklace."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "loves",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wednesday accepts being an Addams and returns to her family."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "deceives (tells a false origin)",
+   "why": "The lie is an invented origin, not only the concealment of a true one."
+  },
+  {
+   "event": 13,
+   "wanted": "returns to, is reconciled with",
+   "why": "`loves` does not show that a broken bond is mended."
+  }
+ ],
+ "notes": "Wednesday is both the maker of the uncle's change and the one whose blood is doubted; SCIENTIST_MAKER was chosen over BORN_SUSPECT, since it is her method that the rival wants. Cyrus also makes hybrids, but his part in the conflict is to get her and her formula, so RIVAL. The hair test misleads because Gomez's hair is not his own (dialogue); the English summary says the results were faked. Sources disagree on whether Cyrus dies. The pig-born daughter is left out as a subplot."
+}

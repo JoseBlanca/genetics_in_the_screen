@@ -1,0 +1,175 @@
+{
+ "imdb_id": "tt3314228",
+ "title": "The Lottery",
+ "retelling": "A state secretly develops a virus to sterilise people, and an accident releases it, so that no more children are born. Years later a scientist manages to create embryos. The state takes them from her and holds a lottery to choose the women who will bear them, while rebels try to seize them. Searching for what the donors have in common, she discovers that the state itself caused the disaster. The ruler confesses and is murdered by his own circle, and the new government takes possession of the chosen women and their children. The scientist goes into hiding with the donor, his son and a new embryo.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the U.S. government: President Westwood, Darius Hayes and the DOH, the front company Heliogenics",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the sterilising virus",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "humanity, and the women of the lottery",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Alison Lennon, with Dr. James Lynch",
+   "from_event": 1
+  },
+  {
+   "role": "BRED",
+   "who": "the 100 embryos",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "the donors Brooke Ashton and Kyle Walker",
+   "from_event": 1
+  },
+  {
+   "role": "GROUP_POWER",
+   "who": "the MayTwos",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "SCIENTIST_MAKER",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "The government secretly develops a virus to sterilise people and check overpopulation."
+  },
+  {
+   "agent": "GERM",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The plane that carries the virus crashes and it gets loose."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The virus makes humanity sterile and no more children are born."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "BRED",
+   "tried": false,
+   "why": "cure",
+   "key": true,
+   "what": "Alison and James fertilise 100 eggs and obtain viable embryos."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "steals",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Darius Hayes takes over the embryos as government property and removes Alison."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "breeds",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "The President holds a lottery to choose the 100 women who will bear them."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Darius murders the egg donor Brooke when Alison has traced her."
+  },
+  {
+   "agent": "GROUP_POWER",
+   "verb": "steals",
+   "patient": "BRED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The MayTwos try to seize the embryos."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Alison and James discover that a government project lies behind the infertility."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "reveals",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The President confesses that he authorised the sterilisation project."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The President is assassinated in a plot of his wife, the Vice President and Darius."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The new president makes the lottery winners and their children government property."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Alison goes into hiding with Kyle, Elvis and a newly fertilised egg."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "sterilises (by a germ)",
+   "why": "`infects` hides that the harm is the end of births; `bars_birth` reads as a decision about someone."
+  },
+  {
+   "event": 12,
+   "wanted": "takes possession of",
+   "why": "People are declared property of the state; `confines` is the closest."
+  }
+ ],
+ "notes": "A whole series of ten episodes reduced to its main arc. The state is one role, both as maker of the virus and as the authority over the embryos, so its inner fights read STATE_MAKER kills STATE_MAKER. The embryos are BRED for want of a better term: they come from in vitro fertilisation, with no selection. Control of population has no value of its own in `why`: coded `other`. Left out: the dead Dr. Kessler, who inoculated the donors, the custody of the donor's son, and the wealthy backer's island. The new egg is joined to the last event."
+}

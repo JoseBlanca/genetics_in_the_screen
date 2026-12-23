@@ -1,0 +1,106 @@
+{
+ "imdb_id": "tt0557346",
+ "title": "Degrassi: The Next Generation \"Fight for Your Right\"",
+ "retelling": "A young protester asks the head of an institution to stop serving genetically modified food, warning that nobody knows if it is safe. He answers that it has not been proven harmful and lets it stay. She urges everyone not to eat it, and he confiscates her leaflets. She gives up for a moment, then goes on, and her protest ends in a brawl. Offered the choice of apologising or being punished, she publicly refuses, saying that the point is now her right to speak, and is suspended.",
+ "cast": [
+  {
+   "role": "HERO",
+   "who": "Emma Nelson, the student protester",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Mr. Raditch, the school principal",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "the genetically modified food served in the cafeteria",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the students",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "HERO",
+   "verb": "warns",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Emma shows Raditch a modified tomato and asks him to stop buying such food, since nobody knows what it does."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "recognises",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Raditch says the food has not been proven harmful, dismisses the protest and keeps it."
+  },
+  {
+   "agent": "HERO",
+   "verb": "warns",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Emma hands out flyers telling students not to eat at the cafeteria."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "defeats",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Raditch confiscates the flyers as propaganda, and Emma says that he wins."
+  },
+  {
+   "agent": "HERO",
+   "verb": "disobeys",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Emma takes up the protest again in the cafeteria, and it sets off a food fight."
+  },
+  {
+   "agent": "HERO",
+   "verb": "disobeys",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Told to apologise or be suspended, Emma uses the morning announcements to refuse and to claim her right to speak."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "condemns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Raditch suspends Emma."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "dismisses",
+   "why": "The warning is heard and set aside; the closest verb describes accepting the food instead."
+  },
+  {
+   "event": 4,
+   "wanted": "silences",
+   "why": "Stopping someone from speaking has no verb of its own."
+  }
+ ],
+ "notes": "The school and its principal are coded STATE_POWER as the closest institution that did not make the thing. The modified food is ENGINEERED, though it is a product and not a character. The subplot of the stolen music player is left out."
+}

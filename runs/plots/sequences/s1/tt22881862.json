@@ -1,0 +1,125 @@
+{
+ "imdb_id": "tt22881862",
+ "title": "NCIS: Los Angeles: Survival of the Fittest",
+ "retelling": "A seller makes homemade treatments for people who want to be stronger. His assistant, who judges himself and others like him to be defective, secretly turns them into a weapon to eliminate the inferior. The seller finds out and is killed. A customer falls gravely ill and investigators trace the cause to the assistant. He sets out to contaminate a medicine that sick people depend on. The investigators stop him, and the customer recovers.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Nicholas Embry, the assistant",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Xander Yost, who makes and sells the gene therapies",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the homemade gene therapies",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the altered adenovirus vector",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Hanson and the other customers, and the diabetics",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the NCIS team",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "profit",
+   "key": false,
+   "what": "Yost makes homemade gene therapies for muscle growth and sells them."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Embry tampers with the therapies so that the virus that carries them provokes a dangerous immune response."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Hanson, a young Marine who bought the therapy, falls gravely ill."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yost finds out what Embry has done."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Embry kills Yost and takes his stock."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The team finds Embry's notes on exterminating genetic inferiority."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Embry tries to contaminate the insulin made by the community lab."
+  },
+  {
+   "agent": "HERO",
+   "verb": "confines",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The agents stop the delivery van and arrest Embry, who is holding a hostage."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "sickens",
+   "why": "The altered vector harms those who take it but does not spread, and nobody is said to die of it."
+  },
+  {
+   "event": 2,
+   "wanted": "tampers with / sabotages",
+   "why": "He turns another person's product into a weapon rather than making one from nothing."
+  }
+ ],
+ "notes": "Embry is also a man who judges himself defective, but he does the harmful making, so he is SCIENTIST_MAKER. His self-condemnation is in the retelling only. Yost is COMPANY_MAKER as a seller for profit; SCIENTIST_MAKER is possible. The customers are PEOPLE by the germ rule, though the therapy was meant to alter them. The order of Hanson's illness and Yost's murder is not clear. Deeks's home life is left out."
+}

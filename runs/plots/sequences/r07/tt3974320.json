@@ -1,0 +1,110 @@
+{
+ "imdb_id": "tt3974320",
+ "title": "Origin",
+ "retelling": "Student researchers are close to a method that makes cells age more slowly when one of them turns out to be dying. His partner uses the untested method on him to save him. The disease is destroyed and he gains more than human powers, but his body begins to attack the new genes, and he becomes feverish and violent. To save himself he builds a virus to carry the change, believing that it means eternal life. She confronts him, fearing that it would be the end of everyone, and the outcome is left open.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Julia, with Rebecca",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the students' method against the ageing of cells",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Erik, student researcher and Julia's partner",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the reprogrammed H5N1 virus",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "SCIENTIST_MAKER",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "knowledge",
+   "key": false,
+   "what": "The students find a way to modify cells so that they go on dividing."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Julia learns that Erik has been hiding a fatal cancer."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "love",
+   "key": true,
+   "what": "Julia uses the untested serum on Erik to save his life."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "heals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The modified genes destroy his cancer."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Erik gains strength and senses beyond the human."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "His immune system attacks the new genes and he turns feverish and violent."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "cure",
+   "key": true,
+   "what": "Erik reprograms a flu virus to carry the modification past his immune system."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "warns",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Julia confronts Erik: the mutated virus would be the end of everything."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "falls ill (an illness nobody caused)",
+   "why": "The disease that starts the story has no verb: `decays` is only for the result of what was done."
+  }
+ ],
+ "notes": "Erik is also one of the researchers, but his part in the conflict is that of the one altered; he makes the virus in a single act, so he stays CHANGED. Rebecca also takes the serum and has the side effects, at a moment the dossier does not fix; it is left out. The dossier contradicts itself on whether Julia took it. Whether Julia stops Erik, and whether the virus gets out, is left open. The purpose of the virus is coded `cure`, though he also speaks of eternal life."
+}

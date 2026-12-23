@@ -1,0 +1,175 @@
+{
+ "imdb_id": "tt3560430",
+ "title": "Cordon",
+ "retelling": "A scientist secretly brings a man-made germ into his institute, and by carelessness it gets loose. The authorities seal off the area with thousands inside, and blame an outsider for the outbreak. Investigators find that the germ came from the institute itself, and one of them saves a boy who is naturally immune. A company takes the boy's blood to the limit to make a cure, which is kept for the rich and powerful. In the end the scientist confesses publicly, and a vaccine from a milder natural form of the germ is announced for all.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr Walter Cannaerts, director of the institute",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the man-made mutated avian flu",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the minister Sabine Lommers and the authorities",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "the company TradiPharma",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "Tyl, the immune boy",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the police officers Jokke and Lex Faes, and the Horseman, a journalist",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the cure NeoTyline",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people inside the cordon",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "frees",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A trainee carelessly opens the package of mutated flu that Cannaerts had brought in secretly against protocol."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The virus spreads and kills."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The authorities seal off the district with some 5,000 people inside."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "hides_origin",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lommers covers up that the virus came from the institute, and an Afghan immigrant is blamed."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Lex and the Horseman discover that the virus most likely came from the institute."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jokke rescues Tyl from criminals who sell his blood as a cure, and brings him to the institute."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cannaerts confesses to the dying Jokke that he had the virus brought in."
+  },
+  {
+   "agent": "HERO",
+   "verb": "attacks",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jokke deliberately infects Cannaerts."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "experiments_on",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cannaerts gives Jokke untested antiviral cocktails."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "harvests",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "TradiPharma keeps Tyl isolated and takes his blood daily to make NeoTyline."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "hides_secret",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The company denies that the cure exists and keeps it for the wealthy and powerful."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Cannaerts confesses on camera the lab origin of the virus, the cover-up and the hidden cure."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "heals",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "A mass vaccine from a natural mild variant of the virus is announced and goes into production."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "infects on purpose",
+   "why": "'infects' is for the germ that spreads; here a person infects another as revenge."
+  }
+ ],
+ "notes": "Two seasons in one sequence. Cannaerts did not make the virus: he had it sent for his research on mutations. He is coded as the maker because he is the scientist answerable for it, and no 'makes' event is written; who made it is not stated. TradiPharma makes the cure, not the being or the germ, so it is COMPANY_POWER. The order of events 12 and 13 is not certain, and the vaccine is only announced and in production. Season 1 after its third episode rests on short summaries."
+}

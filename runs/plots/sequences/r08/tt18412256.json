@@ -1,0 +1,170 @@
+{
+ "imdb_id": "tt18412256",
+ "title": "Alien: Romulus",
+ "retelling": "A company's scientists make parasites from a deadly creature, to extract a substance that would improve humanity, and are killed by it. Young workers held to the company by contract come to the abandoned laboratory to steal the means to flee, and let the creatures loose. The creatures kill several, while the surviving scientist uses the heroine's adoptive brother to secure the substance. She saves her brother and a pregnant friend and gets away. The friend has injected herself with the substance and bears a monstrous child that kills her, and the heroine destroys it.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Rook, science officer, and the scientists of the Renaissance station",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Weyland-Yutani",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "the facehuggers and the Xenomorphs",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Rain",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Andy, her adoptive brother, an android",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Rain's companions: Tyler, Kay, Bjorn, Navarro",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Kay's child, the hybrid",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Rook and the station's scientists bioengineer facehuggers from a recovered Xenomorph, to obtain Z-01."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Xenomorph kills the station's crew."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "commands",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The company extends Rain's contract by force, so she joins the others' plan to flee."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "frees",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Tyler, Bjorn and Andy, scavenging in the station, release the facehuggers by accident."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The creatures kill Navarro and Bjorn."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "commands",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Through his chip in Andy, Rook has him serve the company and secure Z-01."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "abandons",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Andy refuses to open the door to Kay, and she is taken."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Rain and Tyler rescue Kay from the nest; Tyler dies protecting them."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "cure",
+   "key": true,
+   "what": "Kay, wounded and pregnant, injects herself with Z-01, which changes her unborn child."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Rain goes back for Andy and removes the chip."
+  },
+  {
+   "agent": "HERO",
+   "verb": "escapes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Rain shoots the creatures without gravity and gets away with Andy and Kay as the station is destroyed."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kay gives birth to a hybrid, which kills her."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Rain throws the hybrid out into space."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "a role for an artificial person",
+   "why": "Andy and Rook are androids: their roles come from kinship and work, and their being made is lost."
+  }
+ ],
+ "notes": "The Xenomorph that kills the scientists was found, not made; it shares ENGINEERED with the facehuggers bred from it. Kay makes the change in a single act meant to heal herself, so she stays PEOPLE. The hybrid is CHANGED, an unborn child altered by the substance; ENGINEERED would also be defensible. The place of event 9 among 7 to 11 is inferred."
+}

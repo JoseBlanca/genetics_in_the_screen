@@ -1,0 +1,111 @@
+{
+ "imdb_id": "tt0750229",
+ "title": "Wonder Woman: Anschluss '77",
+ "retelling": "A secret group plans to take power again under its dead leader. A scientist of the group copies him from preserved cells, and the copy calls his followers to war. Two agents who investigate the group discover that he is a copy. One of them forces the scientist to reverse the process. The copy vanishes and the laboratory is destroyed.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Heinrich Von Klemper, alias Dr. Stern",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Fritz Gerlich and his secret network",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Adolf Hitler, dead, whose cells were kept",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "the clone of Hitler",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Diana Prince (Wonder Woman) and Steve Trevor",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the cloning laboratory",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "In Dr. Stern's house Diana finds papers showing that he works on cloning."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Von Klemper clones Hitler from preserved cells to lead a Fourth Reich."
+  },
+  {
+   "agent": "COPY",
+   "verb": "commands",
+   "patient": "STATE_MAKER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The clone orders his followers to go back to their cells and start a world war, which is prevented."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Steve and Wonder Woman understand that the Hitler they saw is a clone."
+  },
+  {
+   "agent": "HERO",
+   "verb": "commands",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wonder Woman uses her lasso to force Von Klemper to start the reversal process."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The clone is uncloned and disappears."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The laboratory blows up."
+  }
+ ],
+ "missing": [
+  {
+   "event": 6,
+   "wanted": "unmakes",
+   "why": "The copy is undone by reversing the process that made it, which is neither quite a killing nor a healing."
+  }
+ ],
+ "notes": "Doubt whether the network is STATE_MAKER (secret group that has the copy made) or GROUP_POWER; the first is chosen because the cloning is its plan. The clone gives his orders, but the war does not follow, so the event is marked tried. The dossier does not say who causes the explosion; it is given to HERO because it follows from her intervention."
+}

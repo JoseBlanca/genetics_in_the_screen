@@ -1,0 +1,134 @@
+{
+ "imdb_id": "tt4600952",
+ "title": "Guardians (Zashchitniki)",
+ "retelling": "An envious scientist steals a colleague's research and alters people into beings with great powers. When he is stopped he destroys the laboratory, is himself changed by the explosion, and later makes an army of copies. An officer finds the altered people and persuades them to fight him. He attacks a city and tries to take control of everything. His creations defeat him and he dies. The officer tells them that they made themselves.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Kuratov",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the four Guardians: Arsus, Khan, Ler and Xenia",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Kuratov's clone army",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "Dovenravov's research and the Patriot laboratory",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Major Elena Larina, who revives Patriot",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the city and its people",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kuratov, jealous of Dovenravov, steals his research."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Kuratov experiments on people and gives them superhuman powers."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kuratov flees and bombs the Patriot laboratory."
+  },
+  {
+   "agent": "CHANCE",
+   "verb": "alters",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "accident",
+   "key": false,
+   "what": "The chemicals released in the explosion change Kuratov's body and give him enormous strength."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "COPY",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "Kuratov creates an army of clones."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "helps",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Larina finds the four Guardians and they join her against Kuratov."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Kuratov invades Moscow with his army and prepares to control all technology."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "defeats",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Guardians destroy his tower and he falls to his death."
+  },
+  {
+   "agent": "HERO",
+   "verb": "recognises",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Larina tells the Guardians that Kuratov did not create them: they created themselves."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "why: glory",
+   "why": "Kuratov wants to outdo a rival and be seen as a great scientist."
+  },
+  {
+   "event": 6,
+   "wanted": "recruits",
+   "why": "The turn is that the officer finds and wins over the altered people; no verb has the recruiter as agent."
+  }
+ ],
+ "notes": "The sources disagree on who made the heroes: Wikipedia says the state organisation Patriot, the film's dub and a review say Kuratov. The dub is followed; otherwise event 2 would have STATE_MAKER. Kuratov is altered but remains the maker. COPY is used because the soldiers are called clones; whose copies they are is not said. Kuratov's death is part of event 8."
+}

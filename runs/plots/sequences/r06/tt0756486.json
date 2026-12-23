@@ -1,0 +1,142 @@
+{
+ "imdb_id": "tt0756486",
+ "title": "Get Ed",
+ "retelling": "A man cheated out of his business by his partner builds a boy from instructions of unknown origin, because the boy is meant to save two worlds. The boy lives and works with a group of friends, and his maker tells him only little by little what he is. The former partner hunts the boy for the power in his genes and captures him, but the friends rescue him. The enemy then splices the boy's genes into himself, becomes his equal and overpowers the group. In the last fight the maker throws himself at the enemy to protect the boy, and both vanish.",
+ "cast": [
+  {
+   "role": "ENGINEERED",
+   "who": "Ed",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Ol' Skool, Ed's maker and mentor",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Mr. Bedlam, industrialist",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Mr. Bedlam, with Ed's DNA spliced into him",
+   "from_event": 8
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "the Dojo crew: Burn, Deets, Fizz, Loogie",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ENGINEERED",
+ "events": [
+  {
+   "agent": "RIVAL",
+   "verb": "betrays",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bedlam cheats his partner Ol' Skool out of their business."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Ol' Skool builds Ed from the instructions of an alien artifact, brought to him so that Ed will save both worlds."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "hides_origin",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ol' Skool lets Ed know that he knows more about him than he will say."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "hunts",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Bedlam scans for Ed and sends his clones and robots to capture him for his DNA."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "reveals",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ol' Skool tells Ed that he is linked to the device buried under the city."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "confines",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bedlam has Ed in his power."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "saves",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Dojo crew rescue Ed from Bedlam."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Bedlam goes into a gene splicer and gives himself Ed's DNA."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "confines",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bedlam, now another Ed, beats the Dojo and captures Ol' Skool."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "attacks",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "At the alien Machine the power is split between them, and Bedlam fights Ed."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "saves",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Ol' Skool leaps at Bedlam to stop him, and both vanish with the Machine."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "takes on another's genes or power",
+   "why": "He makes himself a second version of the being; alters does not say that the change is taken from the being."
+  }
+ ],
+ "notes": "A series of 26 episodes, coded as its main arc; the villain's clone couriers, the crew's own stories and the scientist sent from the future are left out as subplots. The Caretaker, who brought the instructions, has no fitting role and is only mentioned in event 2. Ol' Skool is no scientist by profession, but he builds Ed himself, so SCIENTIST_MAKER was chosen over FAMILY_MAKER. The order of events 1 and 2 is not stated. Event 6 is inferred from the rescue. The ending is a cliffhanger."
+}

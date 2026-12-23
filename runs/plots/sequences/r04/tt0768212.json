@@ -1,0 +1,134 @@
+{
+ "imdb_id": "tt0768212",
+ "title": "The Last Mimzy",
+ "retelling": "In a future where pollution has damaged everyone's genes, a scientist sends artificial creatures into the past to find what could repair them. The last one is found by two children, who gain extraordinary powers from it. The authorities hold the family. The creature, which is failing, explains through the girl that people of the future are broken and need sound genes. The children escape, the girl gives a tear, and the boy opens the way back. The creature returns, and humanity is restored.",
+ "cast": [
+  {
+   "role": "PEOPLE",
+   "who": "the humanity whose pollution damaged the genes",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the people of the future, with damaged DNA",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the scientist of the future",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "Mimzy, the artificial rabbit",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Emma Wilder, whose DNA is used, with her brother Noah",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the FBI",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ORIGINAL",
+ "events": [
+  {
+   "agent": "PEOPLE",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "accident",
+   "key": true,
+   "what": "Pollution and ecological catastrophes damage human DNA, and the people of the future inherit it."
+  },
+  {
+   "agent": "HERO",
+   "verb": "commands",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "A scientist of the future sends Mimzy, the last of many, into the past to find what can save humanity."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "alters",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Noah and Emma find Mimzy and the other devices, and gain genius and psionic powers."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "confines",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "After Noah causes a great power cut, the FBI holds the family."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Mimzy is deteriorating and will soon be unable to return."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "reveals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Through Emma, Mimzy tells that the people of the future are broken in their genes and need uncorrupted DNA."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "escapes",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The children escape from the FBI."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "helps",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Emma gives a tear with her DNA, and Noah builds the portal through which Mimzy returns."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "heals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Mimzy brings back the genetic information, and humanity is restored."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "sends",
+   "why": "Sending a messenger or envoy has no verb; 'commands' suggests coercion."
+  },
+  {
+   "event": 8,
+   "wanted": "gives (cells, genes)",
+   "why": "The free gift of genes has no verb; 'harvests' is taking them."
+  }
+ ],
+ "notes": "The scientist seeks a cure for what others caused, and the dossier says he sends the devices, not that he made them, so HERO and not SCIENTIST_MAKER; if he counts as the maker, an event 'makes ENGINEERED (cure)' would be added. No separate role is given to Noah: he shares ORIGINAL with Emma although only her DNA is used. The children are altered in event 3 but keep ORIGINAL, their part in the central conflict. The purpose of altering them is not explicit ('other': so that they can help). Events 1 and 2 happen in the future; they come first because they cause the rest."
+}

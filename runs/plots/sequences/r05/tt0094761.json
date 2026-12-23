@@ -1,0 +1,164 @@
+{
+ "imdb_id": "tt0094761",
+ "title": "The Blob",
+ "retelling": "A secret state programme creates a living weapon and sends it away because it is too dangerous. It changes, grows into a predator, comes back and starts devouring the people of a town. The makers arrive, hide what it is, and lock up the town and the two young people who had seen it. One of them escapes, learns the truth, and finds that the makers value the weapon above the townspeople. He rescues the other and exposes the makers, whose leader is devoured by his own weapon. The two young people stop it with cold, but a townsman secretly keeps a living piece.",
+ "cast": [
+  {
+   "role": "HERO",
+   "who": "Brian Flagg and Meg Penny",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Dr. Meddows and the government's military team",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "the Blob",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the townspeople, with Meg's brother Kevin and Reverend Meeker",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The government creates an organism as a biological warfare experiment."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Launched into space because it is too dangerous, the organism mutates and grows into a predator."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "It brings the satellite down and gets loose near the town."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Blob devours the vagabond, Paul and more and more townspeople."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Meddows quarantines the town and takes Meg and Brian into custody."
+  },
+  {
+   "agent": "HERO",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Brian gets away from the transport."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Brian overhears that the Blob is not alien but a man-made weapon."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "betrays",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Meddows decides to use Meg and the children as bait, and holds the townspeople expendable."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Brian rides into the sewers and rescues Meg."
+  },
+  {
+   "agent": "HERO",
+   "verb": "reveals",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Brian tells the townspeople what the government has done."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Meddows claims that Brian is infected and tries to shoot him."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Blob drags Meddows into the sewer and consumes him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "As the Blob attacks the town, Meg and Brian freeze it with liquid nitrogen."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "hides_secret",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Reverend Meeker keeps a living piece of the Blob in a jar."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "sacrifices / uses as bait",
+   "why": "Putting people in danger on purpose to get the being has no term; 'betrays' is only the closest."
+  }
+ ],
+ "notes": "The weapon is called a virus and a germ, but it acts as a predatory being and not as a disease, so it is ENGINEERED and not GERM. The sources differ on whether it mutated or fed on mutated bacteria. Brian and Meg share HERO, so event 9 has the same role twice."
+}

@@ -1,0 +1,164 @@
+{
+ "imdb_id": "tt0934706",
+ "title": "Superman: Doomsday",
+ "retelling": "A company's diggers release a living weapon, which goes on a rampage. A protector stops it but falls, and is mourned as dead. The company's head keeps his body and makes a copy, which he controls and presents as the protector returned. The copy begins to kill, breaks free of its maker, and destroys the other copies he was growing as an army. The true protector is healed, returns and fights the copy, which dies asking him to look after the people.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Lex Luthor, head of LexCorp",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Superman",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "the Superman clone, and the unawakened clones",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "Doomsday",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Lois Lane",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the robot of the Fortress of Solitude",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the victims of Doomsday; Toyman",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ORIGINAL",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "frees",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Luthor's workers unearth Doomsday's ship and let it loose."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Doomsday rampages towards Metropolis."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "defeats",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Superman stops Doomsday."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "kills",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Superman falls from the fight and is taken for dead."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Luthor keeps the body and grows a clone from Superman's blood."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "commands",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Luthor programmes the clone and controls it with a kryptonite pellet in its brain."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The clone turns violent and kills Toyman."
+  },
+  {
+   "agent": "COPY",
+   "verb": "disobeys",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The clone removes the pellet and frees itself of Luthor."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lois finds the laboratory and learns that this Superman is a clone and that Luthor is growing an army."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The clone destroys the facility and the unawakened clones."
+  },
+  {
+   "agent": "COPY",
+   "verb": "attacks",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The clone injures Luthor badly."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Fortress robot recovers Superman and restores him to health."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Superman fights the clone, who dies asking him to protect the people."
+  }
+ ],
+ "missing": [],
+ "notes": "Superman is mourned as dead but the robot finds him still alive; event 4 is coded as a killing because the plot treats it as one, though 'tried' would also be defensible. Luthor's killing of his assistant is left out. Who made Doomsday is not shown, so its making is not coded. The relative order of events 8 to 12 is partly inferred. Luthor both heads the company and does the cloning: COMPANY_MAKER."
+}

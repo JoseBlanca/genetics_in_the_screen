@@ -1,0 +1,129 @@
+{
+ "imdb_id": "tt0064285",
+ "title": "The Wild Child",
+ "retelling": "A boy abandoned as a small child grows up alone, without speech, until he is hunted down and captured. The head of an institution judges him inferior by birth and wants him in an asylum. A doctor believes that only isolation made him so, takes him into his home and teaches him with exercises, rewards and punishments. Progress is slow and the institution insists that nothing can be hoped for, but the boy learns, and protests against an unjust punishment. He runs away, and comes back by himself to the house that has become his home.",
+ "cast": [
+  {
+   "role": "BORN_SUSPECT",
+   "who": "Victor, the boy found in the forest",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "his unknown parents",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the hunters and villagers",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Professor Pinel, speaking for the institute and the asylum",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Dr. Itard",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "PARENT",
+   "verb": "abandons",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The boy's parents leave him in the forest, apparently after trying to cut his throat."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "confines",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Hunters chase the boy with dogs, smoke him out and capture him."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Pinel judges him an inferior being and an idiot, fit for the asylum."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Itard keeps him from the asylum and takes him into his house."
+  },
+  {
+   "agent": "HERO",
+   "verb": "experiments_on",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Itard teaches and studies him with exercises, rewards and punishments."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Pinel persuades the administration that nothing can be hoped from his education."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "defies_fate",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Victor learns, and rebels against an unjust punishment, which proves his moral sense."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "escapes",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Victor runs away through a window."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "loves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Victor comes back by himself to Itard and Madame Guérin."
+  }
+ ],
+ "missing": [
+  {
+   "event": 5,
+   "wanted": "teaches / raises",
+   "why": "The centre of the story is an education; `experiments_on` covers only the study."
+  },
+  {
+   "event": 9,
+   "wanted": "returns_to",
+   "why": "He comes back of his own will; `loves` is the closest."
+  }
+ ],
+ "notes": "Event 1 is what the two doctors deduce from a scar; they dispute whether he was left because he was abnormal or illegitimate. Itard is HERO: he makes nothing in the sense of the definitions, though he shapes the boy. The government's support for Itard has no clear place in time and is left out."
+}

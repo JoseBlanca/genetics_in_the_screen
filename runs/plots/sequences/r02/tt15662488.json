@@ -1,0 +1,157 @@
+{
+ "imdb_id": "tt15662488",
+ "title": "Silent Witness: History, Part Six",
+ "retelling": "A businessman and a government adviser use their hold over a scientist's husband to make her fabricate biological evidence. They use it to blame innocent people for murders they ordered. Investigators discover that such evidence can be faked, and prove that a young man was framed. One of them learns the method and fabricates evidence against the adviser to protect herself. The adviser's assassin is stopped, and the adviser is spared so that he can face justice. The research is allowed to go on, now with a test that tells false samples from true ones.",
+ "cast": [
+  {
+   "role": "HERO",
+   "who": "Nikki Alexander, Jack Hodgson, Simone Tyler and Sam Ryan",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Fiona Mashaba",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Ethan Daley, businessman",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Oscar Harris, government special adviser",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Tom Faulkner and Lewis Daley, whose DNA is fabricated",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the murder victims: the Health Secretary and Ethan's wife",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the fabricated DNA and the stem-cell research behind it",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the committee that decides on the research",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "commands",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ethan and Oscar use their hold over David Mashaba to make his wife Fiona work for them."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "Fiona makes blood samples that carry a chosen person's DNA."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Health Secretary is assassinated, and Oscar has Ethan's wife killed."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "ruins",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Tom, and then Lewis, are framed for the murders with fabricated DNA."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The team realises that fake DNA is being produced."
+  },
+  {
+   "agent": "HERO",
+   "verb": "tests",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Nikki checks Lewis's sample against his medical records and proves that he was framed."
+  },
+  {
+   "agent": "HERO",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "Sam learns Fiona's method and fabricates Oscar's DNA as insurance."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Oscar's assassin threatens Sam's side and is shot by Tom."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Nikki persuades Tom not to shoot Oscar."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Oscar and Ethan are arrested."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "recognises",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Fiona's stem-cell work may continue, with a test that tells fake samples from real ones."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "frames / plants evidence against",
+   "why": "The false accusation with someone's DNA is the core act; ruins is only its effect."
+  }
+ ],
+ "notes": "This is the last of six parts; the earlier parts are coded as backstory. Oscar is a state official acting for his own ends; coded STATE_MAKER because he has the samples made. Tom and Lewis are ORIGINAL because their DNA identity is used. The why of event 2 is taken from Tom's line that Oscar acted to line his pockets; Fiona herself was forced. Whom the assassin was aiming at is not explicit in the dossier (Sam says her death would release the samples). David Mashaba's shooting is left out because the dossier does not say who ordered it, nor is it explicit about who ordered the Health Secretary's. A last scene where Tom enters Oscar's cell is left open and not coded."
+}

@@ -1,0 +1,96 @@
+{
+ "imdb_id": "tt1622894",
+ "title": "Murdoch Mysteries, \"Future Imperfect\"",
+ "retelling": "A believer in selective breeding looks into the family of his daughter's fiancé, finds it inferior and demands that the engagement end. The fiancé kills him in the quarrel and gets rid of the body. A detective investigates among the followers of the doctrine, suspects first a patron and then an experimenter, and warns them where their ideas lead. He finally proves that the judgement on the young man's blood was the motive. The killer has come to believe that judgement, and asks to be executed so that his line will end.",
+ "cast": [
+  {
+   "role": "HERO",
+   "who": "Detective William Murdoch",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_SUSPECT",
+   "who": "Tobias Allan",
+   "from_event": 1
+  },
+  {
+   "role": "GROUP_POWER",
+   "who": "Linus Malling, and the eugenics society of James Pendrick",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "GROUP_POWER",
+   "verb": "learns_origin",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Malling searches the records of Allan's family and finds his stock wanting."
+  },
+  {
+   "agent": "GROUP_POWER",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Malling demands that Allan's engagement to his daughter Estelle end."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "kills",
+   "patient": "GROUP_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Allan kills Malling in the argument."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "hides_secret",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Allan dismembers the body and conceals his crime."
+  },
+  {
+   "agent": "HERO",
+   "verb": "warns",
+   "patient": "GROUP_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "While investigating the society, Murdoch warns that eugenics will lead to forced sterilisation and cruel experiments."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Murdoch shows that Allan is the killer and that the check on his bloodline was the motive."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Allan, believing himself unfit, asks to be hanged to put an end to his mongrel blood."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "forbids the union",
+   "why": "The demand is that a couple part because of blood; 'bars_birth' and 'breeds' are close, but 'condemns' loses the marriage."
+  }
+ ],
+ "notes": "Malling acts as the eugenicist who judges Allan, so he is GROUP_POWER, although he is one man, had resigned from the society, and is also the father of the fiancée; PARENT is defined as parent of the central being, which he is not. Left out: the false suspects Pendrick and Algar, Algar's experiments on dogs, and the subplot of Wells and Ruby. Told as an investigation; events 1 to 4 are found out at the end."
+}

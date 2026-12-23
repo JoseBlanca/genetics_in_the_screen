@@ -1,0 +1,128 @@
+{
+ "imdb_id": "tt11580602",
+ "title": "Coroner: CRISPR SISTR",
+ "retelling": "Two scientists, sisters who share an inherited fatal disease, secretly try an untested gene treatment on each other. They also press their assistant, who carries the same disease, into being a test subject. One sister gets worse because of the treatment. When the assistant threatens to expose them, he is killed, and one sister poses as the other to conceal it. An investigator finds that he was ill and had been experimented on, and then what the sisters have done. Both confess and are arrested.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Sue Pham and Dr. Ambrosia Pham, twin sisters",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_ILL",
+   "who": "Brad Morton, graduate student and lab assistant",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Jenny Cooper, coroner, with Detective McAvoy",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the police",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "cure",
+   "key": true,
+   "what": "The Pham twins, who both have Huntington's disease, inject each other with their experimental gene-editing treatment."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "experiments_on",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "They coerce Brad, who inherited the same disease, into secret human trials."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sue's symptoms worsen through an off-target effect of the treatment."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Brad threatens to expose the sisters."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "One of the twins kills Brad."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "hides_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ambrosia poses as Sue before the investigators and the human trials are concealed."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jenny has Brad tested and finds that he had Huntington's disease, inherited from his mother."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jenny finds out that the sisters are ill, ran human trials and changed places."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "reveals",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Each sister confesses to the killing."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "confines",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Both sisters are arrested and their laboratories are shut down."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "threatens",
+   "why": "He threatens to expose them and is killed; 'reveals (tried)' is the closest term."
+  }
+ ],
+ "notes": "The twins are also ill by inheritance and altered by the treatment; they are coded as makers because they do the making. Brad is BORN_ILL and not CHANGED: the dossier says he was a human subject but not what the treatment did to him. The order of events 1 to 3 is not stated. Which twin killed him is left open. The investigator's decision not to seek the treatment for her father is left out as a subplot."
+}

@@ -1,0 +1,119 @@
+{
+ "imdb_id": "tt1798194",
+ "title": "The Moon Child (La Permission de minuit)",
+ "retelling": "A boy lives from birth with a grave inherited illness, and his father has left. The doctor who has cared for him since infancy has become almost a father to him. The doctor accepts a post elsewhere and cannot bring himself to say so. The boy finds out by chance, feels betrayed and pushes him away. His illness worsens and he must be operated on. The doctor comes back to his side, and the boy expects to recover.",
+ "cast": [
+  {
+   "role": "BORN_ILL",
+   "who": "Romain",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "David, his doctor, bound to him almost as a father",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Romain's father",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Carlotta, David's successor, and the surgeons",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "BORN_ILL",
+ "events": [
+  {
+   "agent": "PARENT",
+   "verb": "abandons",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Romain's father leaves after the diagnosis."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "loves",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "David treats Romain from the age of two and becomes almost a father to him."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "hides_secret",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David accepts a post in Geneva and cannot bring himself to tell Romain."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "learns_secret",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Romain learns by chance that David is leaving."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "abandons",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Romain feels betrayed, pushes David away and takes risks."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "abandons",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David leaves for his new post."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Romain develops tumours and collapses."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "helps",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Called back, David returns to Romain and takes him out at night before the operation."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Romain is operated on and says he is expected to make it."
+  }
+ ],
+ "missing": [
+  {
+   "event": 7,
+   "wanted": "falls ill / worsens",
+   "why": "The decline comes from the inherited disease itself, not from something that was done."
+  }
+ ],
+ "notes": "David is OTHER_KIN because his part is the bond, not his gene therapy research, which stays in the background; HERO is possible. The illness is treated, not cured: event 9 is the operation, whose outcome is known only from Romain's words. The dossier is short on the middle of the story."
+}

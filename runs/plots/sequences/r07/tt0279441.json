@@ -1,0 +1,138 @@
+{
+ "imdb_id": "tt0279441",
+ "title": "Out of the Unknown: Stranger in the Family",
+ "retelling": "A young man born with the power to make anyone obey him is hidden by his parents, who move from place to place. A state scientist who collects others like him has him watched, and one of the watchers dies when the young man orders him away. He falls in love with a woman whose partner wants to use his gift to make money. Another watcher threatens him and is made to kill himself. The young man forces the woman to stab her partner. Exposed at last, he accepts what he is and says that he is ready to go.",
+ "cast": [
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "Charles 'Boy' Wilson",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "his father and mother",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Dr. Evans and his team, among them Hall and Brown",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Paula",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Sonny, Paula's agent and lover",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "BORN_DIFFERENT",
+ "events": [
+  {
+   "agent": "PARENT",
+   "verb": "hides_origin",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Boy's parents keep moving to hide that he is a mutant."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "hunts",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Evans's team follows Boy and watches him from the flat next door."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "kills",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Boy tells the man who follows him to go away, and he walks under a lorry."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "loves",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Boy falls in love with Paula."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "commands",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sonny puts Boy's power to work in advertising."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "warns",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The parents refuse to hand him over: he is a person, not a specimen."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "attacks",
+   "patient": "BORN_DIFFERENT",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Brown holds Boy at gunpoint and tries to drug him."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "kills",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Boy makes Brown kill himself."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "attacks",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Boy makes Paula stab Sonny."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "helps",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Boy accepts what he is and says he is ready to go."
+  }
+ ],
+ "missing": [
+  {
+   "event": 9,
+   "wanted": "compels (makes someone do it)",
+   "why": "The harm is done by another person under his command, which the agent alone does not show."
+  },
+  {
+   "event": 10,
+   "wanted": "surrenders / accepts himself",
+   "why": "He gives in and accepts what he is; `helps` in the sense of joining is the closest."
+  }
+ ],
+ "notes": "The order of events 5 to 8 is not clear in the dossier. The dossier says that Sonny is killed, the enrichment that this is not established: coded as `attacks`. Whether Boy goes with Evans is left open ('I'm ready to go now'). Brown acts against Evans's orders but is kept in STATE_POWER as one of the team."
+}

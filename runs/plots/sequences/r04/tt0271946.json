@@ -1,0 +1,170 @@
+{
+ "imdb_id": "tt0271946",
+ "title": "The Accidental Spy",
+ "retelling": "A scientist makes a deadlier form of a germ for sale, and it is tried out on a village. The villagers kill him to avenge their dead and to seize the germ, but it has already been passed on and hidden. A secret service draws an unsuspecting orphan into the search by telling him that a dying man may be his father. He finds the germ and gives it to a crime lord in exchange for an enslaved woman, but the crime lord has her killed. He wins the germ back and the crime lord dies. The service takes the germ and tells him that everything had been arranged.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "the unnamed biochemist who made Anthrax II",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "Anthrax II",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the Anatolian villagers and the gang there; Yong, the enslaved woman; the tanker driver and his son",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the CIA: Manny Liu, Carmen and Philip",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Lee Sang Zen, crime lord",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Buck Yuen",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "An American biochemist develops Anthrax II, a more dangerous anthrax, for interested buyers."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Anthrax II, tried out in Anatolia, kills many villagers."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Locals disguised as farmers kill the scientists, for revenge and to seize the toxin."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "hides_secret",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Manny Liu sends Yuen after the clues of the dying Mr. Park, who may be his father, without telling him that it is a CIA mission."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The gang takes Yuen to the village and beats him to learn where the weapon is."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yuen works out the last clue and finds the vials in a church basement."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yuen hands Anthrax II to Zen in exchange for Yong's freedom, in vain."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Zen breaks the bargain and gives Yong a fatal dose of drugs."
+  },
+  {
+   "agent": "HERO",
+   "verb": "steals",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Yuen chases Zen at the airport and gets Anthrax II back."
+  },
+  {
+   "agent": "CHANCE",
+   "verb": "kills",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Zen dies when his car, stuck to a burning tanker, explodes."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yuen rescues the tanker driver and his son and drives the tanker off a bridge."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "abandons",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Liu takes Anthrax II from the fallen Yuen and leaves him, apparently to die."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "reveals",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "In hospital, Liu tells Yuen that the whole adventure was a CIA mission arranged for him."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "deceives / recruits",
+   "why": "Drawing someone into a mission by a false story is not exactly concealing a truth about them."
+  },
+  {
+   "event": 7,
+   "wanted": "gives up / trades",
+   "why": "Handing the germ to an enemy as a ransom has no verb."
+  }
+ ],
+ "notes": "Coded from the version with Anthrax II; other cuts have an opium instead. The maker is known only from the dialogue in the enrichment, against the dossier's guess that Mr. Park made it. That the killed scientists include the maker is also from the dialogue. Mr. Park, the middleman, is left out of the cast because no term fits a go-between. Yong could be LOVER, but the dossier states no love story, so PEOPLE."
+}

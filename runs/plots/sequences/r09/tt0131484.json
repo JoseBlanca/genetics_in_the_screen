@@ -1,0 +1,156 @@
+{
+ "imdb_id": "tt0131484",
+ "title": "Misbegotten",
+ "retelling": "A killer who longs for a child murders a man, takes his identity and donates sperm in his name. A couple who cannot conceive choose that donor, and the woman becomes pregnant. The killer finds her, courts her as the father of her baby, and kills her husband. She learns who he is and rejects the child she carries. He takes her hostage and dies in the final struggle. A genetic test shows that the husband was the father after all, and she can accept the baby.",
+ "cast": [
+  {
+   "role": "RIVAL",
+   "who": "Billy Crapshoot, the killer who poses as the donor",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Conan Cornelius, the songwriter whose identity he takes",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "the fertility clinic and its doctors",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Caitlin Bourke and her husband Paul",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_SUSPECT",
+   "who": "the baby",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the police and the coroner",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "PARENT",
+ "events": [
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Billy abducts and murders the songwriter Conan Cornelius."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "hides_origin",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Billy passes himself off as Cornelius and is accepted as a sperm donor."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "breeds",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "The clinic inseminates Caitlin with the sperm of the donor whom she and Paul have chosen."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "hunts",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Billy tracks Caitlin down and courts her as the father of her child."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Billy kills a doctor of the clinic."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Billy kills Paul."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "learns_secret",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Caitlin learns that the man she met is not the songwriter but a killer."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "condemns",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Believing the baby to be the killer's, Caitlin says she cannot keep it and refuses to see it."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "confines",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Billy takes Caitlin hostage."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Billy dies in the final confrontation."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "tests",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "DNA testing shows that Paul was the baby's father."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "loves",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Caitlin's rejection of the baby is resolved."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "takes someone's identity",
+   "why": "`hides_origin` tells that he conceals who the donor is, not that he passes as another man."
+  }
+ ],
+ "notes": "The dossier rests on unlabelled captions. How Billy dies, and whether anyone kills him, is not told, so `dies` is used. The place of the doctor's death in the order is a guess. The purpose of the insemination, to have a child, has no value of its own: other. The couple choose the donor and might have been FAMILY_MAKER; they are coded PARENT because their part in the conflict is that of threatened parents. The last event rests on the dossier's statement that the test resolves her rejection."
+}

@@ -1,0 +1,119 @@
+{
+ "imdb_id": "tt2063243",
+ "title": "Priority of Life",
+ "retelling": "A company gives a tainted vaccine to a number of people and conceals the fault. A former employee falls gravely ill, blames the vaccine and is dismissed. He takes the company's scientists hostage and demands the proof. A stray shot wounds a rescuer and lets loose a deadly germ kept in the laboratory. The rescuers overhear the company's confession and tell him he was right about the vaccine. He lets the wounded rescuer out first, and she is saved.",
+ "cast": [
+  {
+   "role": "COMPANY_POWER",
+   "who": "RDA: Rose, its head Bergan, and the scientists Applewhite and Logan",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Xavier, the sick former employee, and the others given the vaccine",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "filiform, the weaponized anthrax strain",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the police Strategic Response Unit, with Jules",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Rose has a batch of vaccine known to be tainted distributed, and Xavier is among those who receive it."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "hides_secret",
+   "patient": "COMPANY_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Rose pays off the safety team that found the taint and conceals it."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "condemns",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The company calls Xavier's illness imaginary and dismisses him."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "confines",
+   "patient": "COMPANY_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Xavier takes hostages in the laboratory and demands the files that would prove his case."
+  },
+  {
+   "agent": "CHANCE",
+   "verb": "attacks",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "A gun goes off in the standoff and Jules is wounded."
+  },
+  {
+   "agent": "GERM",
+   "verb": "escapes",
+   "patient": "COMPANY_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The shot breaks the refrigeration unit and the anthrax spores fill the room."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "COMPANY_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The police overhear Rose admit to her boss that she distributed the tainted vaccine."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "frees",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Told of the confession, Xavier lets the wounded Jules leave first."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The venting is restored and Jules is taken to hospital."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "poisons / endangers",
+   "why": "A company knowingly gives people a harmful product; 'attacks' suggests an assault."
+  }
+ ],
+ "notes": "Whether the vaccine caused the illness is not settled; event 1 records the giving of a tainted product. Xavier is PEOPLE, not CHANGED: he is sickened, not altered in genes or nature. The company is COMPANY_POWER because it holds the germ but did not make it; COMPANY_MAKER is possible, since it makes the vaccine. Telling Xavier of the confession is put in event 8. The fate of Xavier and the other hostages is not stated in the dossier. Parker's suspension is left out as a subplot."
+}

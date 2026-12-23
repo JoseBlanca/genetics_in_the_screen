@@ -1,0 +1,111 @@
+{
+ "imdb_id": "tt0067669",
+ "title": "The Resurrection of Zachary Wheeler",
+ "retelling": "A secret group grows mindless copies of powerful people as a source of organs. A politician, badly injured in an accident, is saved with organs from his copy. He learns where they came from and is told the price: he must use his office as the group wishes. He refuses and threatens to expose them. A reporter who has followed his trail breaks into the place and takes away a copy, believing it is the politician. The two men finally meet and agree to expose the group, which is already expecting its next client.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "Fielding and the Committee",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Redding and Dr. Johnson",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Senator Zachary Wheeler",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "the somas of Wheeler",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Harry Walsh, reporter",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The Committee has bodies grown from Wheeler's own DNA."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "harvests",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The doctors take organs from a soma."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "heals",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The transplant saves Wheeler after his car accident."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wheeler learns that his organs came from bodies grown from his DNA."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "ORIGINAL",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Fielding demands Wheeler's political obedience as the fee, and he refuses."
+  },
+  {
+   "agent": "HERO",
+   "verb": "frees",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Walsh breaks a soma out of the hospital, taking it for the Senator."
+  },
+  {
+   "agent": "HERO",
+   "verb": "helps",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Walsh and Wheeler meet and agree to expose the Committee."
+  }
+ ],
+ "missing": [
+  {
+   "event": 5,
+   "wanted": "blackmails",
+   "why": "The pressure is a debt and a threat, not an order; `commands` is the closest."
+  },
+  {
+   "event": 7,
+   "wanted": "goes_on (the maker continues unpunished)",
+   "why": "The film ends with the group expecting a new client, and no verb says that the making continues."
+  }
+ ],
+ "notes": "No dialogue, and three sources that disagree on the ending: in one the two men agree to expose the group; in another a new VIP's arrival dissolves the threat; in the third Dr. Johnson betrays Wheeler when he tries to expose it, Walsh is apparently killed, and the survivor may be a copy. The first is followed. When the copies were grown is not stated; they are placed first. The purpose `power` is taken from the fee. Walsh's dismissal by his editor and the crash in which Dr. Johnson is hurt are left out. The story follows Walsh and Wheeler about equally."
+}

@@ -1,0 +1,161 @@
+{
+ "imdb_id": "tt2282917",
+ "title": "Platinum Data",
+ "retelling": "A scientist and a colleague build for the state a system that identifies and predicts people from their genes. The state secretly leaves the privileged out of it. The colleague is murdered, the system names the scientist as the culprit, and he flees while a detective looks into the case. He discovers the state's secret and that the killer is his own doctor, who had shaped his mind so that he would complete the system, wanting a world of selected people. He kills her, gives himself up and no longer believes that genes decide fate.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Kagura (also as Ryu) and his colleague Saki Tateshina with her brother",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Professor Minakami, Kagura's doctor",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "the police institute (Shiga) and the government behind the system",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the DNA profiling system and its database",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Detective Asama",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "SCIENTIST_MAKER",
+ "events": [
+  {
+   "agent": "RIVAL",
+   "verb": "alters",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "better_people",
+   "key": false,
+   "what": "Minakami uses hypnosis to make the alternate personality, Kagura, dominant, so that he can complete the system with Saki."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Kagura and Saki build the DNA profiling system for the police."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "hides_secret",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The authorities have the DNA of officials, the privileged and their families return no match."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Minakami shoots Saki, who was close to the truth, and her brother."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "tests",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The analysis of skin under Saki's nails returns Kagura's own profile."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "hunts",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Kagura flees and the institute tracks him through its surveillance."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Asama learns of Kagura's split personality."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Kagura finds, through the Tateshinas' program, that the database protects the privileged."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "learns_secret",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kagura learns that Minakami is the killer, and what she did to him and why."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Ryu shoots Minakami."
+  },
+  {
+   "agent": "HERO",
+   "verb": "reveals",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ordered to forget the case, Asama sends evidence of the cover-up to the media."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "renounces",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kagura gives himself up and writes that fate does not belong to genetics but to self-determination."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "manipulates",
+   "why": "Hypnosis shapes his mind, not his genes or biology; alters is only the closest term."
+  },
+  {
+   "event": 12,
+   "wanted": "changes_belief",
+   "why": "He gives up his faith that genes are everything, rather than the work itself."
+  },
+  {
+   "event": 6,
+   "wanted": "accuses",
+   "why": "He is wrongly accused on genetic evidence, which hunts does not say."
+  }
+ ],
+ "notes": "Minakami is RIVAL because what is made in the central conflict is the system, which she wants for her own ends; SCIENTIST_MAKER was possible, since she shaped Kagura and wants to combine his genes with Saki's (a plan, not coded). Kagura and Saki share a role, so event 4 is the killing of Saki, not of Kagura. Kagura's two personalities are one character. The place of event 11 in the order is not clear in the dossier."
+}

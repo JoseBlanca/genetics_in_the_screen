@@ -1,0 +1,147 @@
+{
+ "imdb_id": "tt0111301",
+ "title": "Street Fighter (1994)",
+ "retelling": "A ruler takes hostages for ransom and picks one of them to be turned into the first of an army of altered soldiers. The scientist forced to work on him secretly preserves his humanity. The captive's friend, an officer, goes after the ruler and attacks against his superiors' orders. He finds his friend disfigured and nearly kills him out of mercy, but the scientist stops him. The officer defeats the ruler and the hostages are freed. The altered man and the scientist refuse to leave the collapsing base.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "General M. Bison, his soldiers and loyal scientists",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Dhalsim",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Carlos 'Charlie' Blanka",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Colonel Guile and his allies",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the Allied Nations authorities",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the hostages",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Bison captures relief workers and soldiers and demands a huge ransom."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Guile refuses the demand, vows to track Bison down and has two men infiltrate his organisation."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Bison has Charlie disfigured and programmed in his laboratory as the first of his genetic supersoldiers."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "disobeys",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Dhalsim secretly changes Charlie's programming so that he stays human."
+  },
+  {
+   "agent": "HERO",
+   "verb": "disobeys",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Allied Nations decide to pay the ransom, but Guile and his troops go ahead with the assault."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Dhalsim's deception is discovered, and Charlie kills the guard to protect him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Guile finds Charlie and is about to shoot him to end his suffering, but Dhalsim stops him."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bison calls up Charlie to kill the hostages, but Guile emerges instead."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Guile beats Bison in a duel and kicks him into an exploding wall of monitors."
+  },
+  {
+   "agent": "HERO",
+   "verb": "frees",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The hostages are rescued."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Guile asks Charlie and Dhalsim to leave with him, but they stay in the exploding base, Dhalsim to atone."
+  }
+ ],
+ "missing": [
+  {
+   "event": 11,
+   "wanted": "atones (a verb)",
+   "why": "Dhalsim stays to pay for his part in the alteration, and no verb says this."
+  }
+ ],
+ "notes": "Dhalsim is a coerced maker; in the dialogue he says that Bison's scientists warped the body and that he preserved the mind, so event 3 takes Bison, who decides it. defeats rather than kills in event 9, because Bison is only apparently killed and revives after the credits. The deaths of Dhalsim and Charlie are not stated. Chun-Li's failed revenge and the fights with Sagat were left out as subplots."
+}

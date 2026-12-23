@@ -1,0 +1,114 @@
+{
+ "imdb_id": "tt22881862",
+ "title": "NCIS: Los Angeles S14E7 \"Survival of the Fittest\"",
+ "retelling": "A seller makes and sells home-made gene treatments that promise strength. His assistant, who has an illness himself and believes that people he calls defective should not live, secretly turns the treatments into a weapon, and buyers fall gravely ill. When the seller finds out, the assistant kills him. Investigators trace the treatments, find the assistant's writings and understand his purpose. He sets out to poison a medicine that people with his own illness depend on. They stop him in time and arrest him, and the victim recovers.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Nicholas Embry, the assistant who tampers with the therapies",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Xander Yost, maker and seller of home-made gene therapies",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the home-made gene therapies",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the altered adenovirus carrying CRISPR",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "PFC Hanson, his roommate Williams and the users of the insulin",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the NCIS agents",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "profit",
+   "key": false,
+   "what": "Yost makes gene therapies for muscle growth and sells them on the dark web."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Embry tampers with Yost's therapies so that their viral vector becomes a weapon against those he deems inferior."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Hanson, who took the therapy to be a better Marine, falls gravely ill from the altered virus."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yost finds out what Embry has done."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Embry kills Yost."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The agents find Embry's eugenic notes and understand that he is behind the attack."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Embry tries to contaminate the insulin that diabetics like himself use."
+  },
+  {
+   "agent": "HERO",
+   "verb": "confines",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The agents stop the delivery van, where Embry holds a hostage, and arrest him."
+  }
+ ],
+ "missing": [],
+ "notes": "Embry also has type 1 diabetes and counts himself among the defective, which his maker role does not show. Yost is coded COMPANY_MAKER as the head of a one-man business, to keep him apart from Embry. The Marines took a gene therapy, but the plot shows only that the virus sickens them, so PEOPLE and not CHANGED. The killing of people he deems inferior is given the purpose better_people. The order of the first illness and the murder is not certain. Hanson's recovery is in the retelling only."
+}

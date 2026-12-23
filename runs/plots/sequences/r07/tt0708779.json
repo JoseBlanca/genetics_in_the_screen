@@ -1,0 +1,143 @@
+{
+ "imdb_id": "tt0708779",
+ "title": "Star Trek: The Next Generation - Suddenly Human",
+ "retelling": "A boy whose parents were killed in a war is adopted by a captain of the people who killed them, and grows up as one of them. Years later an officer of his parents' people rescues him, and his genes show whose child he is. The officer keeps him and tries to win him back to his origin, while the adoptive father demands him and threatens war. Torn between the two, the boy stabs the officer, expecting to be executed. The officer understands that he has been imposing his own will, and lets the boy go back to the father who raised him.",
+ "cast": [
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "Jono, born Jeremiah Rossa, a human raised by Talarians",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Captain Endar, his adoptive father",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "the Rossas, his family by birth: his dead parents and his grandmother",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the Talarian forces",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Captain Picard and his crew",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "BORN_DIFFERENT",
+ "events": [
+  {
+   "agent": "STATE_POWER",
+   "verb": "kills",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Talarians kill Jono's parents when they conquer Galen IV."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "loves",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Endar adopts the orphan as his son, in place of the one he lost."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Picard's crew rescues Jono from a craft with a radiation leak."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A DNA match shows that Jono is Jeremiah Rossa."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "warns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Endar demands his son back and threatens war."
+  },
+  {
+   "agent": "HERO",
+   "verb": "confines",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Picard keeps Jono on board although he has said that he wants to go back with Endar."
+  },
+  {
+   "agent": "HERO",
+   "verb": "loves",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Picard takes on a father's part and the two grow close."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "attacks",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jono stabs Picard in his sleep, expecting to be executed for it."
+  },
+  {
+   "agent": "HERO",
+   "verb": "recognises",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Picard accepts that Jono belongs with Endar and lets him go."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "loves",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jono goes back to Endar, the father who raised him."
+  }
+ ],
+ "missing": [
+  {
+   "event": 5,
+   "wanted": "claims / demands",
+   "why": "A father claims a child as his; `warns` only covers the threat."
+  },
+  {
+   "event": 6,
+   "wanted": "keeps / refuses to give back",
+   "why": "`confines` is too strong: he is a guest who is not allowed to leave."
+  },
+  {
+   "event": 10,
+   "wanted": "returns_to",
+   "why": "Going back to someone is the end of the story and has no verb."
+  }
+ ],
+ "notes": "BORN_DIFFERENT is used for a child of another lineage than those who raise him; his difference is only of origin. The adoptive father is PARENT, so the parents by birth went under OTHER_KIN. Whether the boy was abused is left open and is not coded. Event 9 could be `frees`."
+}

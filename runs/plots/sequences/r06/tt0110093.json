@@ -1,0 +1,142 @@
+{
+ "imdb_id": "tt0110093",
+ "title": "I Love Trouble",
+ "retelling": "A scientist develops a genetically engineered product for a company that has staked its future on it. The tests show that it causes cancer, and the head of the company hides this. The scientist refuses to go along and is killed, and his son dies while carrying the true results. Two rival reporters follow the trail, are hunted by the company's killer and fall in love. They find out the truth, one of their colleagues turns out to work for the company, and after the guilty are dead they publish the story.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Wilson (Willy) Chess, head of Chess Chemical, with his accomplice Sam/Vargas and the hitman",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Beekman, with his colleague Hervey",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "LDF, the engineered cattle hormone, and its test results",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Beekman's son",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "the reporters Peter Brackett and Sabrina Peterson",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "Beekman and Hervey develop the engineered hormone LDF for Chess Chemical."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hides_secret",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Chess conceals that LDF causes cancer in laboratory animals."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "disobeys",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Beekman refuses to go along, leaves the company and sends the true results to his son."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Beekman dies in a fire at his home, killed because he was going to speak out."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Beekman's son dies in a train crash while carrying the results."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hunts",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "A hitman pursues the two rival reporters who follow the trail."
+  },
+  {
+   "agent": "HERO",
+   "verb": "loves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Peter and Sabrina marry, first as a pretence and then for real."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "betrays",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Their colleague Sam turns out to be Chess's accomplice."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sabrina learns at Chess that LDF causes cancer and that Beekman was a whistle-blower."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Chess and his accomplices are killed."
+  },
+  {
+   "agent": "HERO",
+   "verb": "reveals",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Both newspapers publish that Chess knowingly sold a product that causes cancer."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "blows the whistle (tried)",
+   "why": "He tries to make the truth public and is stopped; disobeys gives only the refusal."
+  }
+ ],
+ "notes": "The two reporters share the role HERO, so event 7 has the same role twice. The dossier does not say who kills the villains (event 10 uses defeats), nor whether the train crash was caused (event 5 uses dies). Beekman's murder is implied by the fire, Chess's stated motive and the dossier's words on the murders."
+}

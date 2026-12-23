@@ -1,0 +1,157 @@
+{
+ "imdb_id": "tt0093066",
+ "title": "G.I. Joe: The Movie",
+ "retelling": "The ruler of a hidden people has made spores that turn humans into mindless beasts, to take the world back from humanity. He has used one of his own to raise an army, and when that man failed he inspired a scientist to make a better leader from the genes of great rulers. He punishes the failed man with the spores, which turn him slowly into an animal. The made leader's army steals the device needed to ripen the spores, and they are launched. A band of soldiers storms the hidden realm, turns the device against the spores and burns them.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "Golobulus, ruler of Cobra-La",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the mutating spores",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Cobra Commander, turned into a snake",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Doctor Mindbender",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "Serpentor",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Lt. Falcon and the Joes",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "humanity",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the Broadcast Energy Transmitter",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Over centuries Cobra-La creates spores that degrade every organism they touch."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Golobulus sends Cobra Commander out to conquer the Earth, and he fails."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "Mindbender, inspired by Golobulus, engineers Serpentor from the DNA of history's great leaders."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Golobulus enlists Serpentor to get the energy transmitter from G.I. Joe."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "reveals",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Golobulus tells Serpentor that it was he who had him created."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Golobulus punishes Cobra Commander for his failures by exposing him to the spores."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cobra Commander slowly turns into a snake and loses his mind."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Serpentor's Cobra steals the transmitter."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "alters",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "power",
+   "key": true,
+   "what": "Golobulus launches the spore pods into space, to be hatched over the Earth and turn all humans into beasts."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Falcon and the Joes storm Cobra-La, which is destroyed, while Golobulus escapes."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Falcon resets the transmitter so that it burns the spore pods in space."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "a role for a weapon or device that is not the research",
+   "why": "The transmitter belongs to the opponents and is only the means of hatching the spores; WORK is the closest."
+  }
+ ],
+ "notes": "The spores are not a disease but turn people into something else; GERM is the closest role. Event 9 could be GERM infects PEOPLE; alters was chosen because the aim is to change them, and PEOPLE because nobody is changed in the end. Cobra Commander has one role throughout. The plot summary is short: the order of events 10 and 11 is uncertain, and the first, failed attempt on the transmitter is folded into event 4."
+}

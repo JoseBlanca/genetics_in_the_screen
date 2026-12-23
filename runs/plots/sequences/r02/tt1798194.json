@@ -1,0 +1,124 @@
+{
+ "imdb_id": "tt1798194",
+ "title": "The Moon Child",
+ "retelling": "A boy with a severe inherited illness grows up without his father, who left after the diagnosis. The doctor who has treated him since infancy becomes almost a father to him. The doctor accepts a post far away and cannot bring himself to tell the boy, who finds out by chance. Feeling betrayed, the boy pushes him away and takes risks, and after the doctor has gone his illness worsens until he collapses. The doctor is called back and stands by him before a dangerous operation. The boy comes through it and is told he will make it.",
+ "cast": [
+  {
+   "role": "BORN_ILL",
+   "who": "Romain",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "David Assoland, his doctor, almost a father to him",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Romain's father",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Carlotta Granié, David's successor, and the surgical team",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "BORN_ILL",
+ "events": [
+  {
+   "agent": "PARENT",
+   "verb": "abandons",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Romain's father leaves the family after the diagnosis."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "loves",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "David treats Romain from the age of two and becomes almost a father to him."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "hides_secret",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David takes a post in Geneva and cannot bring himself to tell Romain."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "learns_secret",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Romain learns by chance that David is leaving."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "abandons",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Romain feels betrayed, pushes David away and takes risks with his health."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "abandons",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "David leaves for Geneva."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Tumours develop in the following months and Romain collapses."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "helps",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Called by Granié, David returns and takes Romain out at night before the operation."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Granié and the team operate on Romain, who says he is told he will make it."
+  }
+ ],
+ "missing": [
+  {
+   "event": 7,
+   "wanted": "falls ill / worsens",
+   "why": "decays is for the result of what was done to someone; here an inherited illness takes its own course."
+  },
+  {
+   "event": 8,
+   "wanted": "returns to / is reconciled with",
+   "why": "The reunion after a broken bond has no term; helps loses the reconciliation."
+  }
+ ],
+ "notes": "David is OTHER_KIN (friend taken as family), not HERO, because the central conflict is the bond and its breaking, not his medical work or his gene-therapy research, which stays in the background. The operation removes tumours and does not cure the inherited disease; its success rests on one line of dialogue."
+}
