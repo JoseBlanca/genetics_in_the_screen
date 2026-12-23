@@ -88,6 +88,21 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Recently done
 
+- **When each topic was talked about, 2026-12-23.** The curator's idea: the fears about applied genetics entered and
+  left public attention at different times. Counting discussion is enough for now (no coding of articles).
+  - **Kept in v1:** `results/why_they_fear_us/v1/books_and_films/` (`code/analysis/topics_books_films.py`): nine topics,
+    each with its share in US books, in fiction books and in our films, scaled to its own peak. The book data are Google
+    Ngram: `source_data/ngram/` (`words.csv` is written by hand, `shares.csv` comes from `code/collect_ngram.py`). The
+    themes chart now marks cloning with 1971 (Watson's article) and 1997 (Dolly) instead of 1978.
+  - **Exploration only:** `runs/explore/public_interest/`: twelve topics in US books, the two waves of cloning, body
+    versus procedure (fiction gives more attention to fears about bodies than about procedures; the timing is not clearly
+    supported), and the UK Parliament counts (`hansard_uk.csv`, 1900-2024). In Parliament most topics nearly vanish after
+    their peak, while books keep using their words. No chart of the Parliament counts yet: `figure.py` there is
+    unfinished and not in git.
+  - **Not used:** the NYT and Guardian APIs (they need free keys) and opinion polls (probably not continuous).
+- **Audience and production data, collected 2026-12-18/19:** `code/collect_success.py` writes `source_data/success/`
+  (its README describes the files). v1 reads the IMDb votes from it. `pageviews.tsv` (89 MB) is not in git;
+  `uv run code/collect_success.py pageviews` collects it again.
 - **Batch 2 coded, 2026-12-21/22.** 94 more works (main run 91 settled: 86 full, 5 tags only; fresh check 3), every
   coder blind as a separate headless session (`runs/codification/batch2/launch_agent.sh`, `run_waves.sh`,
   `usage_now.sh`). The coding store `works/codings/` holds 192 works (pilot 98 + batch 2 94); `results/codings/`
