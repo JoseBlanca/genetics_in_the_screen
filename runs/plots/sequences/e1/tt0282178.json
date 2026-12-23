@@ -1,0 +1,124 @@
+{
+ "imdb_id": "tt0282178",
+ "title": "Earth vs. the Spider",
+ "retelling": "A company develops a serum meant to give humans the traits of an animal. A shy guard who dreams of being a hero loses his job there after his partner is killed, and injects himself with it. He grows strong and saves a neighbour, but he goes on changing into something monstrous and begins to kill. An investigator learns what the laboratory was working on. The changed man carries off the neighbour he had saved, begs to be killed, and the investigator shoots him.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "BiochemCo and its manager",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Quentin Kemmer",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Detective Grillo",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the neighbour Stephanie, and the victims",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the spider serum",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "BiochemCo develops an experimental serum from spiders in its military research."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "condemns",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Quentin is fired after his partner is killed in a robbery at the laboratory."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Quentin injects himself with the serum."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "With his new strength Quentin saves Stephanie from an attacker."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Quentin becomes more and more like a spider."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Quentin kills people and sucks them dry, among them Grillo's wife."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Grillo learns from the laboratory of the work on passing spider traits to humans."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Quentin, now a mixture of man and spider, kidnaps Stephanie."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Quentin begs Grillo to kill him, and Grillo shoots him when he lunges at Stephanie."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "why: to become more than he is",
+   "why": "He wants to be a superhero; none of the values of why fits a wish for one's own powers."
+  }
+ ],
+ "notes": "Thin dossier. Sources disagree on whether the injection was a choice, a moment of grief or an accident; coded as his act, why other. The dialogue has the manager deny that the laboratory got as far as humans. Stephanie is PEOPLE because the dossier calls her only a neighbour; LOVER would need more support. Quentin is CHANGED from the start, although he is an ordinary guard until event 3."
+}

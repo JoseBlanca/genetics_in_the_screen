@@ -1,0 +1,159 @@
+{
+ "imdb_id": "tt8589698",
+ "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+ "retelling": "A lonely scientist changes animals to have a family and is killed by a company that wants his work. His substance is lost and by accident changes some young animals and an older one, who raises them hidden from people who reject them. The first of the scientist's creatures, bitter against people, steals technology to change all animals and rule. The company captures the young ones for their blood, and they are freed. They destroy the bitter creature's machine, and when he turns into a giant and attacks the city, they undo his change. People, who feared them, accept them.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Baxter Stockman"
+  },
+  {
+   "role": "CHANGED",
+   "who": "the four Turtles, and Splinter, the rat who raises them"
+  },
+  {
+   "role": "RIVAL",
+   "who": "Superfly, Stockman's mutant housefly, leader of a mutant gang"
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "Cynthia Utrom and TCRI"
+  },
+  {
+   "role": "HERO",
+   "who": "April O'Neil"
+  },
+  {
+   "role": "WORK",
+   "who": "the ooze and the machine built to spread it"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people of the city"
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "Stockman uses his ooze on a housefly and other animals to make himself a family."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Utrom's strike force raids Stockman's laboratory and he dies in the explosion."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "accident",
+   "key": true,
+   "what": "Stockman's ooze ends up in the sewers and turns four baby turtles and a rat into humanoid mutants."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "loves",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Splinter adopts the Turtles and raises them as his sons."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "condemns",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Splinter and the Turtles are chased away when they go to the surface, and live in hiding."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Superfly steals TCRI technology to build a machine that will turn all animals into mutants and let them rule."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "harvests",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Utrom captures the Turtles and extracts mutagen from their blood to create super soldiers."
+  },
+  {
+   "agent": "HERO",
+   "verb": "frees",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "April arrives with Splinter and rescues the Turtles."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Turtles and Splinter win over the other mutants, and together they destroy Superfly's machine."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The spilt ooze merges Superfly with other animals into a giant that attacks the city."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "heals",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "With the citizens' help, the Turtles drop retro-mutagen into Superfly, who turns back into normal animals."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "recognises",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The city celebrates the Turtles and the mutants, and the Turtles go to school."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "a role for a made being who is also the parent of the others",
+   "why": "Splinter is MADE before KIN by the order of roles, so the adoption reads CHANGED loves CHANGED."
+  },
+  {
+   "event": 11,
+   "wanted": "a verb for undoing a change to defeat someone",
+   "why": "'heals' reads as help, but here it is how the enemy is beaten."
+  }
+ ],
+ "notes": "Superfly is a made being too, but opposes the Turtles, so RIVAL. TCRI is COMPANY_POWER because Stockman made the ooze after going rogue; he had been its scientist. The sources differ on how the ooze reached the sewers (the raid, or Stockman poured it down the drain). Left out to stay within 12 events: the meeting with April, the Turtles' bond with Superfly and what he tells them of their origin, April's broadcast."
+}

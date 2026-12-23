@@ -1,0 +1,142 @@
+{
+ "imdb_id": "tt0065761",
+ "title": "The Cat o' Nine Tails",
+ "retelling": "A scientist is found to carry a trait that his own institute links to crime. Fearing ruin, he swaps his test result for a clean one. A colleague who knows tries to blackmail him, and he kills him. Two outsiders look into the death, and he goes on killing to stay hidden. They trace him while he holds a child hostage, and he confesses what his test showed. One of them sends him to his death.",
+ "cast": [
+  {
+   "role": "BORN_SUSPECT",
+   "who": "Dr. Casoni"
+  },
+  {
+   "role": "WORK",
+   "who": "the Terzi Institute and its XYY study"
+  },
+  {
+   "role": "RIVAL",
+   "who": "Dr. Calabresi, the blackmailer"
+  },
+  {
+   "role": "HERO",
+   "who": "Carlo Giordani and Franco Arnò"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Calabresi's fiancée, the other victims and Franco's niece Lori"
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "WORK",
+   "verb": "tests",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The institute tests its own staff for XYY, and Casoni is positive."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "hides_origin",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Casoni breaks into the institute and replaces his result with a negative one."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "learns_origin",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Calabresi knows of Casoni's result and that he was the intruder."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "betrays",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Calabresi tries to blackmail Casoni."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "kills",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Casoni pushes Calabresi under a train."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Carlo and Franco investigate the break-in and the murder."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The killer strangles Calabresi's fiancée and kills others."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Carlo and Franco trace the killer to the institute and find that he is Casoni."
+  },
+  {
+   "agent": "BORN_SUSPECT",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Casoni holds Lori hostage."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Casoni confesses that he killed to hide that he is XYY."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Franco sends Casoni down an elevator shaft to his death."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "blackmails",
+   "why": "Using a secret to extort someone has no verb; 'betrays' supposes a trust that the dossier does not show."
+  },
+  {
+   "event": 6,
+   "wanted": "investigates",
+   "why": "'hunts' is a pursuit, and here the heroes do not yet know whom they are looking for."
+  }
+ ],
+ "notes": "The order follows the story's world; on screen the test result is known only at the end. BORN_SUSPECT rather than BORN_DIFFERENT, because the trait matters as a mark of criminality. The dossier does not say when Calabresi learned the result. WORK is the agent of the test for want of a named tester."
+}

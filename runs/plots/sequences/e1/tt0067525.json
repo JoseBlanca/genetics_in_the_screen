@@ -1,0 +1,188 @@
+{
+ "imdb_id": "tt0067525",
+ "title": "The Omega Man",
+ "retelling": "A germ released in a war kills most people and turns others into changed beings who shun the light. A scientist who made himself immune hunts them, and they capture him and condemn him for his science. A group of healthy survivors rescues him; he cures one of them with his blood and finds love with another. He refuses to cure the changed, and the cured youth goes to offer them the cure and is killed. His lover changes too and lets the enemy in. He is mortally wounded, but hands his curing blood to the survivors, who leave.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the states at war",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the plague",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Robert Neville",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the Family, led by Matthias",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "humanity, and the survivors Dutch, Richie and the others",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Lisa",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Lisa, once she has turned",
+   "from_event": 13
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "frees",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Biological weapons are used in the war between China and the Soviet Union."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The plague kills most of humanity."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Some survivors turn into albino mutants who cannot bear light, and form the Family."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Neville injects himself with an experimental vaccine and becomes immune."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Neville patrols the city and kills members of the Family."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "condemns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Family captures Neville, tries him for heresy and sentences him to burn."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa and Dutch rescue Neville from the stake."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Neville cures the dying Richie with a serum from his own blood."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "loves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa and Neville become lovers."
+  },
+  {
+   "agent": "HERO",
+   "verb": "condemns",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Richie pleads for the Family, but Neville refuses to give them the cure."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Richie goes to offer the Family the serum, and Matthias has him executed."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa succumbs to the disease."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "betrays",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa lets the Family into Neville's home, which they burn with his equipment."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Matthias wounds Neville mortally with a spear."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Before dying Neville hands Dutch the serum, and the survivors leave the city."
+  }
+ ],
+ "missing": [
+  {
+   "event": 10,
+   "wanted": "refuses help or cure",
+   "why": "Withholding a cure from an enemy is only roughly 'condemns'."
+  }
+ ],
+ "notes": "Lisa is LOVER although she takes part in the rescue of event 7 with the survivors; when she turns she joins the Family, and her role changes to CHANGED. The germ was made as a weapon, but the dossier tells only its use, so there is no making event. The romance and the cure of Richie overlap in time. The burning of Neville's home and equipment is folded into event 13 to stay within 15 events."
+}

@@ -1,0 +1,189 @@
+{
+ "imdb_id": "tt13634792",
+ "title": "Mouse",
+ "retelling": "A geneticist finds a way to detect before birth a gene said to make murderers, and a law to abort its carriers is rejected. An official secretly has carriers watched from birth, hoping they will kill and prove the law right. One becomes a serial killer unknown to all, while another, who does not, is taken for the culprit. After a secret operation gives the killer part of the innocent one's brain, he recovers his memory, feels guilt, and learns that he was an experimental subject. The geneticist exposes the official, but the public votes the law through. The killer confesses, kills his murderous father and dies in prison.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "the geneticist Dr. Daniel Lee",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "the official Choi Young-shin and her secret organisation OZ",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_SUSPECT",
+   "who": "Sung Yo-han, and the other carriers of the gene, born and unborn",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the test for the psychopath gene",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Detective Ko Moo-chi",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the victims and the voting public",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "Jung Ba-reum, born with the gene, the killer",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Jung Ba-reum, after the brain transplant",
+   "from_event": 6
+  },
+  {
+   "role": "PARENT",
+   "who": "Ba-reum's birth parents: Han Seo-joon, surgeon and serial killer, and Sung Ji-eun",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "WORK",
+   "tried": false,
+   "why": "better_people",
+   "key": false,
+   "what": "Lee develops a test that detects a psychopath gene in a fetus; a bill to abort carriers is rejected."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "experiments_on",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Choi gets Lee's list of carriers and has Ba-reum and Yo-han secretly watched from birth, to prove the bill was needed."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "hides_origin",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sung Ji-eun and another mother secretly swap their babies, so that Yo-han passes for the serial killer's son."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Ba-reum grows up to be a serial killer without being suspected."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yo-han, believed to be the son of a serial killer, is pursued for the murders."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "Choi arranges for Han to transplant Yo-han's brain into the gravely injured Ba-reum."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "learns_secret",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ba-reum's memories return and he discovers that he was the killer."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "commands",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lee directs Ba-reum to atone by killing other carriers of the gene."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "learns_origin",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Ba-reum learns that he is the tested fetus, Han's son, and was a laboratory mouse all his life."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "reveals",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lee testifies on television about Choi's experiment, and she is arrested."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "reveals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ba-reum confesses in public to the murders and is sentenced to death."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "bars_birth",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The public votes for the law to abort fetuses with the gene."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "In prison, Ba-reum kills his father, Han."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Ba-reum dies of his illness, praying to be born an ordinary human being."
+  }
+ ],
+ "missing": [
+  {
+   "event": 12,
+   "wanted": "forbids the birth of",
+   "why": "'bars_birth' means stopping someone having children; here the carriers themselves are kept from being born."
+  }
+ ],
+ "notes": "Ba-reum is BORN_DIFFERENT (he carries the gene) until the transplant, then CHANGED. BORN_SUSPECT was the other option for him, but he is not suspected; Yo-han is. Yo-han also carries the gene, and his brain goes into Ba-reum, which would make him ORIGINAL from event 6; no later event has him as a character, so he keeps one role. Han performs the transplant and could be SCIENTIST_MAKER; his part in the conflict is the father's, so PARENT, and Choi, who arranges it, is the agent of event 6. The why of the transplant is 'other': to keep the experiment's subject alive, inferred from the dossier. The baby swap is told in the dossier of the last episode, which was also consulted. The vote is placed before the two deaths, as in the enrichment; the order of the confession and the broadcast is not certain."
+}

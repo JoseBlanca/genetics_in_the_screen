@@ -1,0 +1,151 @@
+{
+ "imdb_id": "tt0253754",
+ "title": "Star Trek: Nemesis",
+ "retelling": "A state copies an enemy officer to replace him with a spy, then drops the plan and sends the young copy to die in slavery. The copy survives, takes power by killing the rulers and lures the original to him. The original learns what he is, and that he is dying of the way he was made and needs the original's blood. The copy captures him, but a companion rescues him. The copy sets out to destroy the original's people; the original kills him, and the companion gives his own life to save the original.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the Romulan government",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Shinzon",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Captain Jean-Luc Picard",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Data and Dr. Beverly Crusher",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people of Earth",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ORIGINAL",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The Romulans clone Picard to put a spy in his place in Starfleet."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "abandons",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A new government drops the plan and sends the boy Shinzon to the mines of Remus to die."
+  },
+  {
+   "agent": "COPY",
+   "verb": "defeats",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon overthrows the Romulan rulers, having the Senate killed, and takes power."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Picard meets Shinzon, who says he is his clone, and Crusher's blood analysis confirms it."
+  },
+  {
+   "agent": "COPY",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon's cells are breaking down because of the way he was cloned."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Crusher finds that Shinzon is dying and that only Picard's blood can save him."
+  },
+  {
+   "agent": "COPY",
+   "verb": "harvests",
+   "patient": "ORIGINAL",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Shinzon kidnaps Picard for his blood, but does not get it."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Data, who has taken B-4's place, rescues Picard."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon heads for Earth to wipe out its life with his radiation weapon, and is stopped on the way."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Picard boards Shinzon's ship and kills him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Data sends Picard to safety."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Data destroys the weapon and the ship, and himself with them."
+  }
+ ],
+ "missing": [
+  {
+   "event": 12,
+   "wanted": "sacrifices",
+   "why": "Data gives his life to save others; 'kills' with the same role twice reads as a suicide."
+  }
+ ],
+ "notes": "The Senate overthrown by Shinzon is a later government than the one that made him; both are coded STATE_MAKER. Data and Crusher are HERO; Data could be OTHER_KIN as a friend. The android double B-4, a parallel to the clone, is left out as a subplot. The attack on Earth is only begun: Shinzon is stopped on the way; it is coded as tried because he activates the weapon. Shinzon himself tells Picard that he is his clone; written as learns_origin because Picard's discovery, confirmed by the blood analysis, is what matters."
+}

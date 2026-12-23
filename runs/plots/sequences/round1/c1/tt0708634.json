@@ -1,0 +1,129 @@
+{
+ "imdb_id": "tt0708634",
+ "title": "Star Trek: Deep Space Nine \"The Quickening\"",
+ "retelling": "A power punishes a people for resisting by giving them a deadly disease that all are born with. A local healer offers the dying a quick death and distrusts promises of a cure. A visiting doctor, sure of himself, tries to cure them, but his instruments make the germ change and his patients die in agony. Humbled, he stays with a pregnant patient. She dies after the birth, but her child is born free of the disease thanks to the treatment. The healer takes on giving it to the others, so the next generation will be spared.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the Dominion"
+  },
+  {
+   "role": "GERM",
+   "who": "the blight"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the Teplans: the healer Trevean, the pregnant Ekoria and her son, Epran and other patients"
+  },
+  {
+   "role": "HERO",
+   "who": "Dr. Julian Bashir, helped by Jadzia Dax"
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The Dominion brings the blight upon the Teplans to punish their resistance."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "For two centuries every Teplan has been born with the blight, and most die young."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Trevean gives poison to those whose disease has quickened, at their request, to spare them pain."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "warns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Trevean warns Bashir against giving false hope of a cure."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Bashir isolates the virus and gives volunteers an antigen, which does not cure them."
+  },
+  {
+   "agent": "HERO",
+   "verb": "alters",
+   "patient": "GERM",
+   "tried": false,
+   "why": "accident",
+   "key": true,
+   "what": "The fields of Bashir's instruments make the virus mutate, and his patients die in agony."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "condemns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "After the deaths the townspeople turn against Bashir."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Bashir stays with Ekoria, and her son is born without the blight because the antigen passed to him in the womb."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ekoria dies of the blight soon after the birth."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "recognises",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Trevean asks to learn to make the vaccine and takes on giving it to pregnant women."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "a verb for a merciful death",
+   "why": "'kills' puts the healer's euthanasia with murder."
+  },
+  {
+   "event": 8,
+   "wanted": "a verb for preventing a disease",
+   "why": "The child is protected before birth, neither cured nor rescued."
+  }
+ ],
+ "notes": "The dossier does not say how the Dominion made the blight, only that it brought it. The Teplans are PEOPLE rather than BORN_ILL: they are born with a virus, not with an inherited disease. PEOPLE hides three different parts (healer, mother, patients). Bashir makes a vaccine but is an outsider to the making of the germ, so HERO. The dossier's order for Ekoria's antigen is corrected by the enrichment: she received it with the others, before she fell ill."
+}

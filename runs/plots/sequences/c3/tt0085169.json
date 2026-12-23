@@ -1,0 +1,138 @@
+{
+ "imdb_id": "tt0085169",
+ "title": "Anna to the Infinite Power",
+ "retelling": "After a brilliant scientist dies, an organisation has her copied several times to recover her lost invention. One copy, a gifted and difficult girl, is raised by a mother who hides what she is. She sees her double, learns the truth, and begins to become a person of her own instead of a duplicate. The project's head locks her up for evaluation, declares the experiment failed and arranges to have the copies killed. The woman who has been watching over her turns out to be the first copy, and offers him the invention in exchange for the lives of all of them; he has not yet answered.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Jelliff, with Dr. Barrett",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Albacore, the organisation behind the project",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Anna Hart and the other Annas; Michaela Dupont, who is Anna Parkhurst, the first clone",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Anna Zimmerman",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Sarah and Graham Hart; also Anna Parkhurst's murdered parents",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "COPY",
+ "events": [
+  {
+   "agent": "ORIGINAL",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The scientist Anna Zimmerman dies in a laboratory accident before finishing the replicator."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "Albacore has its scientists clone Zimmerman several times to get the replicator."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jelliff has the first clone's parents murdered when they will not say where she is hidden."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "hides_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sarah Hart, who volunteered for the project, does not tell Anna that she is a clone."
+  },
+  {
+   "agent": "COPY",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Anna sees her double on the news, investigates and learns that she is a clone of Zimmerman."
+  },
+  {
+   "agent": "COPY",
+   "verb": "defies_fate",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Anna becomes a distinct person instead of a second Zimmerman, against the project's expectations."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "confines",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Anna is locked in at the island facility where she was taken for evaluation."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "condemns",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jelliff decides that the individualised Annas and their families must be killed."
+  },
+  {
+   "agent": "COPY",
+   "verb": "reveals",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Michaela tells Jelliff that she is Anna Parkhurst, his first clone."
+  },
+  {
+   "agent": "COPY",
+   "verb": "saves",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Michaela offers Jelliff the replicator plans in exchange for the safety of all the Annas."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "orders the death of",
+   "why": "The killing is ordered but not attempted, so kills (tried) would be wrong and condemns is weak."
+  },
+  {
+   "event": 10,
+   "wanted": "bargains with",
+   "why": "The ending is an offer to the maker, still unanswered; saves overstates it."
+  }
+ ],
+ "notes": "Open ending: Jelliff has not answered the offer in event 10, so whether it saves the clones is unknown. The first clone and the later ones share COPY, so events 9 and 10 hide that a different clone acts. The copying is given to Albacore, which wants the invention, and the other acts to Jelliff, who does them; that Albacore is a company is inferred from its wish for power and profit, as Michaela puts it. PARENT covers two families. The sources disagree on whether Zimmerman began the cloning; the enrichment's dialogue, where it starts after her death, is followed. Sarah volunteered for the project but is coded PARENT, not maker. The brother Rowan helps Anna but his part is left out."
+}

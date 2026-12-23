@@ -1,0 +1,155 @@
+{
+ "imdb_id": "tt0067525",
+ "title": "The Omega Man",
+ "retelling": "A war fought with germs kills most people and turns the rest into light-fearing fanatics who reject science. A scientist made immune by an untried vaccine lives alone and hunts them. They capture and condemn him, and a small band of young survivors rescues him. He falls in love with one of them and cures her brother with his own blood, but refuses the cure to his enemies; the boy goes to them with the offer and is killed. The woman turns and lets the enemies in, and their leader wounds him fatally. Dying, he hands on the serum, and the survivors leave.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the warring states, China and the Soviet Union"
+  },
+  {
+   "role": "GERM",
+   "who": "the plague of the biological war"
+  },
+  {
+   "role": "HERO",
+   "who": "Colonel Robert Neville, scientist"
+  },
+  {
+   "role": "CHANGED",
+   "who": "Matthias and the Family, mutated by the plague"
+  },
+  {
+   "role": "LOVER",
+   "who": "Lisa"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "humanity, and the young survivors Dutch and Richie"
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "The warring states bring biological weapons into use."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The plague kills most people and turns the survivors into light-fearing mutants."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Neville, about to succumb, injects himself with an experimental vaccine and becomes immune."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Neville spends his days searching the city for the Family and killing them."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "condemns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Family captures Neville, tries him and sentences him to burn."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa and Dutch rescue him."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Neville cures Lisa's brother Richie with serum from his own blood."
+  },
+  {
+   "agent": "HERO",
+   "verb": "condemns",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Neville refuses Richie's plea to give the cure to the Family."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Richie goes to the Family to offer them the cure, and Matthias has him tortured and executed."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "betrays",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lisa succumbs to the disease and lets the Family into Neville's home."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Matthias wounds Neville fatally with a spear."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Before dying, Neville hands the serum to Dutch, who leaves the city with Lisa and the other survivors."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "a verb for a germ that changes people",
+   "why": "The plague both kills and turns people into the enemy group; infects says only the first."
+  },
+  {
+   "event": 8,
+   "wanted": "refuses to help",
+   "why": "condemns is the nearest to withholding the cure."
+  }
+ ],
+ "notes": "The immune scientist is coded HERO and not MAKER: he makes a cure, not a being or germ, and the verb heals covers it; under a strict reading of the order of roles he could be SCIENTIST_MAKER. The dossier says that germ weapons were used, not who made them; event 1 rests on that and on a line about other doctors inventing the diseases. The love story and Lisa's own turning have no event of their own for lack of space. The mutants are CHANGED, though altered by a weapon and not by a maker's direct act."
+}

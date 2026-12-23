@@ -1,0 +1,156 @@
+{
+ "imdb_id": "tt0253754",
+ "title": "Star Trek: Nemesis",
+ "retelling": "A state secretly copies an officer of its enemy to use the copy as a spy, then drops the plan and sends the child to die as a slave. Grown up, the copy overthrows that state and shows himself to the man he was copied from. The way he was made is killing him, and only the original's blood can save him, so he captures the original, who is rescued by his companion. The copy pursues him and tries to use a weapon of mass death. The original kills the copy, and the companion saves the original at the cost of his own life.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the Romulan government",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Shinzon",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Jean-Luc Picard",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Data, with Crusher and the crew",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people of Earth and the Enterprise",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ORIGINAL",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The Romulans clone Picard to plant a spy in Starfleet."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "abandons",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "A new government drops the plan and sends the child Shinzon to the mines to die."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon's coup kills the Praetor and the Senate, and he takes power."
+  },
+  {
+   "agent": "COPY",
+   "verb": "reveals",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon tells Picard that he is his clone."
+  },
+  {
+   "agent": "COPY",
+   "verb": "decays",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon is dying from the way he was made, as Crusher finds, and only Picard's blood can save him."
+  },
+  {
+   "agent": "COPY",
+   "verb": "confines",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Shinzon kidnaps Picard for his blood."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Data, who has taken B-4's place, gets Picard off Shinzon's ship."
+  },
+  {
+   "agent": "COPY",
+   "verb": "hunts",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon ambushes the Enterprise on its way home."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Shinzon activates the radiation weapon he meant for Earth."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Picard boards the ship and impales Shinzon."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Data sends Picard back to safety with the only emergency transporter."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Data destroys the weapon and the ship, and himself with them."
+  }
+ ],
+ "missing": [
+  {
+   "event": 12,
+   "wanted": "sacrifices_self",
+   "why": "Dying on purpose to save others can only be written as a suicide or as a rescue."
+  },
+  {
+   "event": 12,
+   "wanted": "destroys a weapon",
+   "why": "What is destroyed is a weapon that is neither the being, the germ nor the work."
+  }
+ ],
+ "notes": "The android B-4, used as a lure and later given Data's memories, is left out as a subplot. The government that made Shinzon, the one that dropped him and the Senate he kills are all the same state, so all are STATE_MAKER. Shinzon's dying is one turn, coded as decays and not also as learns_secret. The attack on Earth is only planned; the tried event is the activation of the weapon against the Enterprise."
+}

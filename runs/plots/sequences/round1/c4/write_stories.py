@@ -1,0 +1,173 @@
+"""Write the eight coded stories of folder c4 as JSON."""
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def write(imdb_id, title, retelling, cast, whose, events, missing, notes):
+    # An event is (agent, verb, patient, marks, what); marks holds "*", "tried" and the why.
+    rows = []
+    for agent, verb, patient, marks, what in events:
+        words = marks.split()
+        why = [w for w in words if w not in ("*", "tried")]
+        rows.append({"agent": agent, "verb": verb, "patient": patient, "tried": "tried" in words,
+                     "why": why[0] if why else "not_applicable", "key": "*" in words, "what": what})
+    story = {"imdb_id": imdb_id, "title": title, "retelling": retelling,
+             "cast": [{"role": r, "who": w} for r, w in cast], "whose_story": whose, "events": rows,
+             "missing": [{"event": n, "wanted": w, "why": y} for n, w, y in missing], "notes": notes}
+    (HERE / f"{imdb_id}.json").write_text(json.dumps(story, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+write("tt0100904", "Watchers II",
+  "A scientist makes a killing creature as a weapon, linked in mind to an animal of raised intelligence. His employer ends the project and orders both destroyed, but they get loose during a break-in that he allowed. A fugitive takes in the clever animal and seeks out the woman who had taught it, while the creature tracks them and kills those in its way. They learn what the two beings are. The maker, who has gone on tending the creature as his own, demands the animal from them and is refused, and his creature turns on him.",
+  [("SCIENTIST_MAKER", "Dr. Steve Malceno (Maleno), director at Anodyne"), ("COMPANY_MAKER", "Anodyne Laboratories, through his superior Dr. Doris Glatman"),
+   ("ENGINEERED", "AE74, the Outsider"), ("HERO", "Paul Ferguson, Barbara White and the dog Einstein"),
+   ("STATE_POWER", "the military police and authorities after Paul"), ("PEOPLE", "the victims, among them Paul's ex-wife Sarah")],
+  "HERO",
+  [("SCIENTIST_MAKER", "makes", "ENGINEERED", "power *", "Malceno creates AE74, a hybrid assassin, in a project that also produces the clever dog Einstein."),
+   ("COMPANY_MAKER", "condemns", "ENGINEERED", "", "Glatman ends the project and orders all its subjects destroyed."),
+   ("ENGINEERED", "escapes", "COMPANY_MAKER", "*", "AE74 gets loose when the activists Malceno let in go down to the lower level."),
+   ("HERO", "escapes", "STATE_POWER", "", "Paul gets away from his military escort when Einstein causes a crash, and takes the dog with him."),
+   ("ENGINEERED", "hunts", "HERO", "*", "AE74 tracks Einstein, to whom it is linked, and those who are with him."),
+   ("ENGINEERED", "kills", "PEOPLE", "*", "AE74 kills people on its way, among them Sarah."),
+   ("HERO", "learns_origin", "ENGINEERED", "", "Paul and Barbara learn from a promotional tape that the dog and AE74 were engineered as spy and assassin."),
+   ("SCIENTIST_MAKER", "loves", "ENGINEERED", "", "Malceno keeps and tends AE74, saying that he is the only one who cares about it."),
+   ("HERO", "disobeys", "SCIENTIST_MAKER", "", "Barbara refuses to hand Einstein over to Malceno."),
+   ("ENGINEERED", "attacks", "SCIENTIST_MAKER", "*", "AE74 turns on Malceno as he reminds it that he created it.")],
+  [(1, "a second MADE role for a being on the other side", "The clever dog is also engineered, but had to be placed under HERO, so its making and its origin disappear.")],
+  "Two beings on opposite sides: AE74 is ENGINEERED because it drives the conflict, and the dog goes with the HERO group; the opposite choice (dog ENGINEERED, AE74 RIVAL) is defensible. The dossier does not tell the ending: a creature's death is mentioned only in passing and is not coded, and it is unclear whether Malceno dies or is only injured. The order of events 7 and 8 is inferred.")
+
+write("tt0825283", "Maximum Ride",
+  "A secret state laboratory creates children with powers. One of its doctors takes them out and raises them in a hidden house, then disappears. The laboratory's enforcers seize the youngest, and when the others set out to rescue her they are caught too. The doctor turns out to be still working there, and tells them that their free life was part of the experiment. They break out, reject him, and leave to find where they come from.",
+  [("STATE_MAKER", "the School, a secret government laboratory, with its Erasers led by Ari"), ("SCIENTIST_MAKER", "Dr. Jeb Batchelder"),
+   ("ENGINEERED", "Max and the Flock"), ("PEOPLE", "Ella and her mother, a doctor")],
+  "ENGINEERED",
+  [("STATE_MAKER", "makes", "ENGINEERED", "power *", "The School creates six winged children."),
+   ("SCIENTIST_MAKER", "frees", "ENGINEERED", "*", "Jeb takes the children out of the School and brings them to a remote house."),
+   ("SCIENTIST_MAKER", "abandons", "ENGINEERED", "", "Jeb leaves them to live on their own, without telling them why."),
+   ("STATE_MAKER", "confines", "ENGINEERED", "", "The Erasers seize Angel and take her to the School."),
+   ("ENGINEERED", "saves", "PEOPLE", "", "On the way to rescue Angel, Max stops to defend Ella and is shot."),
+   ("STATE_MAKER", "confines", "ENGINEERED", "*", "Ari and the Erasers capture the rest of the Flock and cage them."),
+   ("ENGINEERED", "learns_secret", "SCIENTIST_MAKER", "*", "Max learns that Jeb is alive, works at the School, and that their life in the house was part of the experiment."),
+   ("ENGINEERED", "learns_origin", "ENGINEERED", "", "The files suggest that one of the children has a mother, with an address in New York."),
+   ("ENGINEERED", "escapes", "STATE_MAKER", "*", "Max steals Ari's key card, opens the cages, and the Flock breaks out with Angel."),
+   ("ENGINEERED", "abandons", "SCIENTIST_MAKER", "", "Max tells the pleading Jeb that the experiment is over and leaves.")],
+  [],
+  "The purpose of the making is disputed: the doctor says to help and save the world, his superior calls them weapons; coded as power. The dossier does not say whether Jeb did the genetic work himself; he is SCIENTIST_MAKER as a doctor of the programme. Ari, the doctor's son turned enforcer, is on the other side and acts for the School, so he is counted with STATE_MAKER. The place of event 8 relative to 7 is inferred.")
+
+write("tt0635180", "Lois & Clark: The New Adventures of Superman: \"Seconds\"",
+  "A man obsessed with a woman has her copied, puts the copy in her place at her wedding and keeps the real woman, who has lost her memory. The copy, who had tried to kill the original, falls in love with the husband and helps him search. The maker seizes the copy; hoping he will prolong her short life, she gives away the husband's secret, and learns that she has two days left. The maker fails to make the original kill her husband and tries it himself. The copy stops him and both die, and the husband recovers his wife, whose memory is gone.",
+  [("FAMILY_MAKER", "Lex Luthor, who had the clone made by Dr. Mamba"), ("COPY", "the Lois clone"), ("ORIGINAL", "Lois Lane"), ("LOVER", "Clark Kent, Superman")],
+  "COPY",
+  [("FAMILY_MAKER", "copies", "ORIGINAL", "other *", "Lex has Lois cloned, and the clone takes her place at the wedding."),
+   ("FAMILY_MAKER", "confines", "ORIGINAL", "*", "Lex keeps the amnesiac Lois with him, posing as the love interest of the heroine she believes she is."),
+   ("COPY", "kills", "ORIGINAL", "tried", "The clone tries to kill Lois, for which she later apologises."),
+   ("COPY", "loves", "LOVER", "*", "The clone falls in love with Clark and helps him look for Lois."),
+   ("FAMILY_MAKER", "confines", "COPY", "", "Lex kidnaps the clone."),
+   ("COPY", "betrays", "LOVER", "", "Hoping that Lex will prolong her life, the clone tells him that Clark is Superman."),
+   ("COPY", "learns_origin", "COPY", "", "The clone learns that she was designed with a two-week life span and has two days left."),
+   ("ORIGINAL", "kills", "LOVER", "tried", "Lex tries to make Lois kill Clark with a special weapon, but she cannot do it."),
+   ("COPY", "saves", "LOVER", "*", "The clone stops Lex when he tries to kill Clark."),
+   ("COPY", "dies", "-", "", "The clone dies in the collapse of the hideout."),
+   ("FAMILY_MAKER", "dies", "-", "", "Lex dies in the same collapse."),
+   ("LOVER", "saves", "ORIGINAL", "*", "Clark rescues Lois, who is struck on the head and wakes with total amnesia.")],
+  [(1, "a maker who is a rejected or obsessive suitor", "Lex is neither a scientist nor really her lover; FAMILY_MAKER is the closest."),
+   (4, "helps", "The copy's help in the search has no verb of its own; it is folded into loves."),
+   (12, "loses memory", "The loss of memory that ends the story cannot be written.")],
+  "Third part of a longer arc: events 1 to 3 come from the earlier episodes as backstory, and the order of 2 and 3 is approximate. Why the clone was made is not stated outright; coded as other (to take the original away). The dossier does not say exactly how the maker and the copy die: she stops him and both die, and the hideout collapses. The planned transfer of souls into new cloned bodies is left out because it is not carried out. The order of events 6 and 7 is taken from the synopsis: he kidnaps her and tells her of the two days, then she talks, then he says it cannot be changed; event 7 is placed at that last answer.")
+
+write("tt2166226", "A Brand New You",
+  "A widower cannot bear the death of his wife and tries to kill himself, but is stopped. He finds out that his housemate is a scientist fired for forbidden experiments in copying living beings, and the two set out to copy the dead wife. A third housemate, short of money, reluctantly agrees to carry the copy. Another scientist tries to undermine the work, and the scheme comes close to collapse. The outcome is not known.",
+  [("FAMILY_MAKER", "Santiago Morales, the widower"), ("SCIENTIST_MAKER", "Murray, a disgraced geneticist"), ("ORIGINAL", "Viviana, the dead wife"),
+   ("PEOPLE", "Laura, housemate and surrogate"), ("RIVAL", "another scientist"), ("COMPANY_POWER", "Murray's former employer"), ("WORK", "the cloning scheme and its home laboratory")],
+  "FAMILY_MAKER",
+  [("COMPANY_POWER", "condemns", "SCIENTIST_MAKER", "", "Murray is fired after being caught in illegal cloning experiments."),
+   ("ORIGINAL", "dies", "-", "*", "Viviana dies of cancer."),
+   ("FAMILY_MAKER", "kills", "FAMILY_MAKER", "tried", "Santiago tries to kill himself and is stopped by his roommate."),
+   ("FAMILY_MAKER", "learns_secret", "SCIENTIST_MAKER", "", "Santiago discovers that Murray is a disgraced geneticist who worked on cloning."),
+   ("FAMILY_MAKER", "copies", "ORIGINAL", "love *", "Santiago and Murray set out to clone Viviana."),
+   ("SCIENTIST_MAKER", "experiments_on", "PEOPLE", "", "Laura, in need of money, agrees to be the surrogate for the clone."),
+   ("RIVAL", "destroys", "WORK", "tried *", "Another scientist tries to undermine Murray's work, and the scheme risks falling apart.")],
+  [(6, "a role for the surrogate and a verb for bearing a child for others", "Laura agrees, for money, to carry the copy; experiments_on and PEOPLE lose this."),],
+  "Thin dossier: the ending is unknown, and so is whether a clone is conceived or born; event 5 is the undertaking and is not marked as tried because its failure is not stated. The rival's attempt is marked as tried because the sources speak only of obstacles and danger. The employer is implied by the firing.")
+
+write("tt0067525", "The Omega Man",
+  "A war fought with germs kills most people and turns the rest into light-fearing fanatics who reject science. A scientist made immune by an untried vaccine lives alone and hunts them. They capture and condemn him, and a small band of young survivors rescues him. He falls in love with one of them and cures her brother with his own blood, but refuses the cure to his enemies; the boy goes to them with the offer and is killed. The woman turns and lets the enemies in, and their leader wounds him fatally. Dying, he hands on the serum, and the survivors leave.",
+  [("STATE_MAKER", "the warring states, China and the Soviet Union"), ("GERM", "the plague of the biological war"), ("HERO", "Colonel Robert Neville, scientist"),
+   ("CHANGED", "Matthias and the Family, mutated by the plague"), ("LOVER", "Lisa"), ("PEOPLE", "humanity, and the young survivors Dutch and Richie")],
+  "HERO",
+  [("STATE_MAKER", "makes", "GERM", "power", "The warring states bring biological weapons into use."),
+   ("GERM", "infects", "PEOPLE", "*", "The plague kills most people and turns the survivors into light-fearing mutants."),
+   ("HERO", "heals", "HERO", "", "Neville, about to succumb, injects himself with an experimental vaccine and becomes immune."),
+   ("HERO", "hunts", "CHANGED", "*", "Neville spends his days searching the city for the Family and killing them."),
+   ("CHANGED", "condemns", "HERO", "", "The Family captures Neville, tries him and sentences him to burn."),
+   ("PEOPLE", "saves", "HERO", "", "Lisa and Dutch rescue him."),
+   ("HERO", "heals", "PEOPLE", "*", "Neville cures Lisa's brother Richie with serum from his own blood."),
+   ("HERO", "condemns", "CHANGED", "", "Neville refuses Richie's plea to give the cure to the Family."),
+   ("CHANGED", "kills", "PEOPLE", "", "Richie goes to the Family to offer them the cure, and Matthias has him tortured and executed."),
+   ("LOVER", "betrays", "HERO", "", "Lisa succumbs to the disease and lets the Family into Neville's home."),
+   ("CHANGED", "kills", "HERO", "*", "Matthias wounds Neville fatally with a spear."),
+   ("HERO", "saves", "PEOPLE", "*", "Before dying, Neville hands the serum to Dutch, who leaves the city with Lisa and the other survivors.")],
+  [(2, "a verb for a germ that changes people", "The plague both kills and turns people into the enemy group; infects says only the first."),
+   (8, "refuses to help", "condemns is the nearest to withholding the cure.")],
+  "The immune scientist is coded HERO and not MAKER: he makes a cure, not a being or germ, and the verb heals covers it; under a strict reading of the order of roles he could be SCIENTIST_MAKER. The dossier says that germ weapons were used, not who made them; event 1 rests on that and on a line about other doctors inventing the diseases. The love story and Lisa's own turning have no event of their own for lack of space. The mutants are CHANGED, though altered by a weapon and not by a maker's direct act.")
+
+write("tt14169960", "All of Us Are Dead",
+  "A scientist makes a germ to give his bullied son the strength to defend himself, and the son turns into a violent creature. The father locks him up and seeks a cure, but the germ gets loose in a school and then in the city. A group of students is trapped among the infected, and some of the bitten keep their minds. The authorities, fearing hidden carriers, call off the rescue. When the maker's records say that no cure is possible, they bomb the city, and the surviving students get out on their own.",
+  [("SCIENTIST_MAKER", "Lee Byeong-chan, science teacher and father of Jin-su"), ("CHANGED", "his son Jin-su, and the half-infected such as Nam-ra"),
+   ("GERM", "the Jonas Virus"), ("PEOPLE", "the students of the school and the people of Hyosan"), ("HERO", "detective Song Jae-ik"), ("STATE_POWER", "the army under Jin Seon-moo, and the health agency")],
+  "PEOPLE",
+  [("PEOPLE", "attacks", "CHANGED", "", "Schoolmates bully Jin-su until he tries to kill himself, and the school protects them."),
+   ("SCIENTIST_MAKER", "makes", "GERM", "love *", "Byeong-chan creates the virus so that his son can stand up to his tormentors."),
+   ("SCIENTIST_MAKER", "alters", "CHANGED", "love", "He injects it into Jin-su."),
+   ("CHANGED", "transforms", "-", "", "Jin-su becomes a feral, violent creature and bites his mother."),
+   ("SCIENTIST_MAKER", "confines", "CHANGED", "", "Byeong-chan locks up his son and wife while he looks for a cure."),
+   ("GERM", "escapes", "SCIENTIST_MAKER", "*", "An infected hamster in his school laboratory bites a student, who gets away and bites the nurse."),
+   ("GERM", "infects", "PEOPLE", "*", "The virus spreads through the school and the city, and the students are trapped."),
+   ("SCIENTIST_MAKER", "saves", "HERO", "", "Bitten at the police station, Byeong-chan tells the detective where his research is and holds off the horde so that he can escape."),
+   ("CHANGED", "transforms", "-", "", "Some of the bitten, among them the class president Nam-ra, become half-infected and keep their minds."),
+   ("STATE_POWER", "abandons", "PEOPLE", "*", "Fearing carriers without symptoms, the army calls off the rescue of the students."),
+   ("STATE_POWER", "kills", "PEOPLE", "*", "Told that there is no cure, the commander has the city bombed with the infected in it."),
+   ("PEOPLE", "escapes", "GERM", "", "A group of students survives the outbreak and the bombing.")],
+  [(9, "a being changed by the germ, not by the maker", "The half-infected share the role CHANGED with the maker's son, though nobody altered them on purpose.")],
+  "Covers season 1; season 2 has not been released according to the enrichment, so the dossier's lines on it are not used. The dossier tells the maker's story in detail and the students' story, which the series follows, only thinly; how they escape is not told, so event 12 is general, and Nam-ra's part among her friends is not coded beyond event 9.")
+
+write("tt0087182", "Dune",
+  "A secret order has bred people for centuries to produce a superior being whom it would control. A woman of the order disobeys and bears a son instead of a daughter. Enemies backed by the ruler destroy his family and kill his father, and he flees with his mother to a desert people, who take him as their awaited leader. He leads them against the ruler, learns that his mother is the daughter of his enemy, and gains his full powers in a dangerous rite. He defeats the enemies and the ruler and is declared the superior being, under nobody's control.",
+  [("STATE_MAKER", "the Bene Gesserit, a secret sisterhood, through Reverend Mother Mohiam"), ("BRED", "Paul Atreides"), ("PARENT", "Lady Jessica and Duke Leto"),
+   ("GROUP_POWER", "House Harkonnen: the Baron, Feyd-Rautha and their agent Yueh"), ("STATE_POWER", "Emperor Shaddam IV, pressed by the Spacing Guild"), ("PEOPLE", "the Fremen"), ("OTHER_KIN", "his sister Alia")],
+  "BRED",
+  [("STATE_MAKER", "breeds", "BRED", "power *", "The sisterhood runs a centuries-long breeding programme to produce a superbeing for its own use."),
+   ("PARENT", "disobeys", "STATE_MAKER", "", "Jessica, ordered to bear a daughter, bears a son, Paul, for love of Leto."),
+   ("STATE_MAKER", "tests", "BRED", "", "Mohiam puts Paul through a deadly test of pain and self-control, and he passes."),
+   ("GROUP_POWER", "kills", "PARENT", "*", "The Harkonnens, aided by the Emperor's troops and a traitor, attack the family and capture Leto, who dies."),
+   ("BRED", "escapes", "GROUP_POWER", "", "Paul and Jessica escape into the desert."),
+   ("PEOPLE", "recognises", "BRED", "*", "The Fremen give them sanctuary and take Paul as their messiah."),
+   ("BRED", "attacks", "STATE_POWER", "", "Paul leads the Fremen against spice mining and nearly halts it."),
+   ("BRED", "transforms", "-", "*", "Paul drinks the Water of Life and gains psychic powers and control of the sandworms."),
+   ("BRED", "learns_origin", "PARENT", "", "Paul learns that Jessica is the Baron's daughter, born of the breeding programme."),
+   ("OTHER_KIN", "kills", "GROUP_POWER", "", "In the final attack Alia kills the Baron."),
+   ("BRED", "attacks", "STATE_POWER", "*", "Paul's army defeats the Emperor's legions, and he kills Feyd-Rautha in a duel."),
+   ("OTHER_KIN", "recognises", "BRED", "", "Alia declares Paul the awaited superbeing after he makes it rain.")],
+  [(3, "tests someone's worth or self-control", "tests is defined for genes or kinship only."),
+   (11, "defeats or overthrows", "attacks says that a ruler is assaulted, not that he is beaten and replaced.")],
+  "Paul is BRED although he was born against the plan: he is a product of the programme. The sisterhood is STATE_MAKER, whose meaning includes a secret group. The enrichment ties the discovery of the enemy's blood to the Water of Life, so event 9 follows event 8; from memory the film places it earlier, soon after the flight, and the dossier was followed. The father dies in a failed attempt to kill the Baron with a poison tooth; coded as killed by his captors.")
+
+write("tt10367074", "Red Sandra (Save Sandra)",
+  "A young girl is found to have a fatal disease inherited from both her parents. A trial of a new drug turns her down, and the company will not give it for free, so the parents raise the huge sum it costs. The drug is then sold to another company and withdrawn from sale, while the girl gets worse and her father is praised and attacked in public. Her grandmother asks whether it is still worth fighting. In the end a hospital offers another treatment, and the girl lives for eight more years.",
+  [("BORN_ILL", "Sandra Massart"), ("PARENT", "William and Olga Massart"), ("COMPANY_POWER", "the drug companies Zymatox (Dr Nissen) and Shadler"),
+   ("OTHER_KIN", "William's mother"), ("PEOPLE", "the public and the internet trolls"), ("HERO", "Nicole Berck's foundation and the hospital in North Carolina")],
+  "PARENT",
+  [("PARENT", "learns_origin", "BORN_ILL", "*", "William and Olga learn that Sandra has MLD, a fatal disease inherited from both of them."),
+   ("COMPANY_POWER", "condemns", "BORN_ILL", "*", "Zymatox's trial rejects Sandra as too old, and its head refuses to give the drug for free."),
+   ("PARENT", "heals", "BORN_ILL", "tried *", "The parents raise the money to buy the drug, but never obtain it."),
+   ("COMPANY_POWER", "abandons", "BORN_ILL", "*", "After a takeover by Shadler the drug is no longer for sale."),
+   ("BORN_ILL", "decays", "-", "", "Sandra gets worse, needs a wheelchair and loses her voice."),
+   ("PEOPLE", "condemns", "PARENT", "", "William, a popular hero one day, is attacked by internet trolls the next."),
+   ("OTHER_KIN", "warns", "PARENT", "", "William's mother asks whether it is still worth fighting and suggests having another child without the mutation."),
+   ("HERO", "heals", "BORN_ILL", "*", "A foundation offers a stem cell therapy, and Sandra is treated."),
+   ("BORN_ILL", "dies", "-", "", "Sandra dies of pneumonia at 15, eight years after the operation.")],
+  [(2, "refuses to help", "The company excludes her from a treatment; condemns is stronger than what happens."),
+   (5, "falls ill or gets worse from a natural disease", "decays is defined as the result of what was done to someone.")],
+  "The treatment is coded as heals because it prolongs her life by years, though the dossier does not say that she was cured. The death is told only in a closing caption. The order of events 5 to 7 is approximate.")

@@ -1,0 +1,143 @@
+{
+ "imdb_id": "tt0708634",
+ "title": "Star Trek: Deep Space Nine \"The Quickening\"",
+ "retelling": "A power punishes a rebellious people with an incurable disease that all of them carry from birth. A local healer can only offer the dying a painless death, and warns against false hope. A confident visiting doctor tries to cure them, but his own instruments make the germ worse and his patients die in agony. Humbled, he stays with a pregnant patient. She dies, but the treatment that failed on her has protected her child, born healthy. The healer agrees to give it to all pregnant women, so the next generation will be free of the disease.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "the Dominion and its Jem'Hadar"
+  },
+  {
+   "role": "GERM",
+   "who": "the Blight"
+  },
+  {
+   "role": "BORN_ILL",
+   "who": "the Teplans with the Blight, among them Epran and Ekoria"
+  },
+  {
+   "role": "HERO",
+   "who": "Dr. Bashir, helped by Dax"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Trevean, the local healer"
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Ekoria's son"
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The Dominion brings the Blight on the Teplans as a punishment for their defiance."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "All Teplans are born with the Blight and die of it, most of them young."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "kills",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Trevean gives poison to those who have quickened, at their request, so that they die without pain."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "warns",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Trevean warns Bashir against giving the people false hope."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "BORN_ILL",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Bashir isolates the virus and gives volunteers an antigen, but it does not cure them."
+  },
+  {
+   "agent": "GERM",
+   "verb": "kills",
+   "patient": "BORN_ILL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The fields of Bashir's instruments make the virus mutate, and Epran and other patients die in agony."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The antigen given to Ekoria has passed to her unborn son, who is born without the Blight."
+  },
+  {
+   "agent": "BORN_ILL",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Ekoria dies shortly after giving birth."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "recognises",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Trevean accepts the vaccine and takes on giving it to all pregnant women."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "why: punishment",
+   "why": "The disease is a punishment and a warning to others; power is the closest value."
+  },
+  {
+   "event": 3,
+   "wanted": "ends suffering at the person's request",
+   "why": "kills does not tell a mercy killing from a murder."
+  },
+  {
+   "event": 6,
+   "wanted": "harms without meaning to",
+   "why": "The doctor's own instruments cause the deaths, and no term says so without making him a killer."
+  },
+  {
+   "event": 7,
+   "wanted": "immunises",
+   "why": "The child is protected before falling ill: neither healed nor rescued."
+  },
+  {
+   "event": 9,
+   "wanted": "helps / joins",
+   "why": "The healer who distrusted the doctor becomes his ally."
+  }
+ ],
+ "notes": "The Blight is a virus carried from birth, not a genetic disease; the Teplans are BORN_ILL because all are born with it, but PEOPLE was possible. The sources do not say how the Dominion made the Blight, or outright that it did, only that it brought it. Bashir makes the antigen, but he is an outsider to the making of the germ, so he is HERO and not a maker. Trevean also has the Blight; he is PEOPLE so that the healer and the patients stay apart."
+}

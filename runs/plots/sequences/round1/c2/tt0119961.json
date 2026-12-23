@@ -1,0 +1,119 @@
+{
+ "imdb_id": "tt0119961",
+ "title": "Body Armor",
+ "retelling": "The head of a company secretly creates diseases, releases them and gets rich on the cures, testing them on people who do not know it. In public he is a benefactor. When one of his scientists disappears, a hired protector investigates, and the maker infects him with the deadliest germ. With little time to live, he reaches the maker's laboratory and finds the victims and the truth. The maker's partner, who wants the company for herself, gives him the cure. The maker dies as his laboratory is destroyed.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "Dr. Ramsey Krago, virologist and head of Krago Industries"
+  },
+  {
+   "role": "GERM",
+   "who": "Ferris and the other viruses he creates"
+  },
+  {
+   "role": "HERO",
+   "who": "Ken Conway, with Marisa"
+  },
+  {
+   "role": "RIVAL",
+   "who": "Sloane Matthews, Krago's partner"
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people infected, the test subjects and Dr. Erhardt"
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "profit",
+   "key": true,
+   "what": "Krago creates new viruses together with their vaccines, to sell the vaccines."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The viruses are released and kill people."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "experiments_on",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Krago tests his diseases on people who are not told what they are injected with."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hides_secret",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Krago poses as a benefactor who fights the diseases he has made."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hunts",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Krago orders his men to find and kill Dr. Erhardt, who is fleeing the laboratory."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "infects",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Krago infects Conway, who is looking for Erhardt, with Ferris through a handshake."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "In the island laboratory Conway finds the bodies of the test subjects, and Krago admits that he created the diseases."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "heals",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sloane gives Conway the vaccine."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Krago dies in the explosions that end the fight with Conway."
+  }
+ ],
+ "missing": [
+  {
+   "event": 6,
+   "wanted": "infects on purpose",
+   "why": "'infects' is defined with a germ as the agent; here a person uses the germ as a weapon."
+  }
+ ],
+ "notes": "Krago fits SCIENTIST_MAKER as well; COMPANY_MAKER was chosen because he heads the company and works for profit. The dossier does not say exactly how Krago dies, nor that Conway causes the explosion. Whether Erhardt is caught and killed is not stated. The order of the confession and the cure is not certain."
+}

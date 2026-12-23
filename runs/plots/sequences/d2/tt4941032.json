@@ -1,0 +1,138 @@
+{
+ "imdb_id": "tt4941032",
+ "title": "Oxalis",
+ "retelling": "A couple's small son is murdered and nobody knows by whom. In their grief they turn to a scientist to have the child copied, but the father secretly hands over the killer's cells, so that the copy will grow up with the killer's face. The mother bears the child, feels that he is not her son, and at last learns whose copy he is. The killer confesses. The father kills his wife and himself. The copy, grown up and alone, knows what he comes from and thinks of himself as an abomination.",
+ "cast": [
+  {
+   "role": "FAMILY_MAKER",
+   "who": "John Ives, who orders the cloning and supplies the sample",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "the geneticist (perhaps Shepard), who clones the sample for John",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Nick, the clone",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Dean Ruster, the killer, whose DNA is used",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Selene Ives, who bears Nick",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Ethan, the murdered son",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "FAMILY_MAKER",
+ "events": [
+  {
+   "agent": "ORIGINAL",
+   "verb": "kills",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Dean Ruster kills the Ives' son Ethan and his nanny."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "John gives the geneticist the killer's DNA instead of Ethan's, and the clone, Nick, is born to Selene."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "hides_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "John assures Selene that Nick is the same person as Ethan."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Selene learns from the geneticist that Nick is a clone of the killer."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "condemns",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Selene tells John that what he did was unnatural and that Nick is not natural."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "reveals",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Dean Ruster confesses in a letter to the Ives that he is the murderer and will turn himself in."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "kills",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "John murders Selene."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "kills",
+   "patient": "FAMILY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "John kills himself."
+  },
+  {
+   "agent": "COPY",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The adult Nick knows that his body is that of the killer, and wonders whether he is only a copy."
+  },
+  {
+   "agent": "COPY",
+   "verb": "condemns",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Nick calls himself an abomination."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "why: to find a culprit",
+   "why": "The clone is made to identify the murderer; no value of why covers it."
+  }
+ ],
+ "notes": "The dossier is thin on the second half and the film jumps in time, so the order of events 5 to 9 is uncertain. The deaths of Selene and John rest on one line of the adult Nick ('raised by a man who murdered his wife and then killed himself'), taken to mean John. How Nick learns his origin is not told, and the killer's meeting with the family is only mentioned, so it is not coded. John and the geneticist are both makers; John decides what is cloned, so he is the agent of event 2, and the geneticist has no event of his own. Event 4 is written from Selene's side, though it is the geneticist who tells her. Selene asked for the cloning too; she is PARENT and not a second FAMILY_MAKER because her part in the conflict is that of the deceived mother. Whose story could also be PARENT or COPY."
+}

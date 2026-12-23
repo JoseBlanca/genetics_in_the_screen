@@ -1,0 +1,125 @@
+{
+ "imdb_id": "tt17079354",
+ "title": "Star Trek: Lower Decks \"Twovix\"",
+ "retelling": "An accident merges two crew members into one new being. The captain promises not to undo him by force, since an earlier being of the same kind was killed that way. On learning of that death, he takes a hostage and merges more and more of the crew so as to have allies. Two junior scientists capture the merged beings, who have become a single mindless mass. A first attempt to separate them fails, and a second gives everyone back their own body.",
+ "cast": [
+  {
+   "role": "CHANCE",
+   "who": "the transporter accident with the orchid",
+   "from_event": 1
+  },
+  {
+   "role": "ENGINEERED",
+   "who": "T'Illups, and the hybrids he makes",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "T'Ana, Billups, Migleemo and the rest of the crew who are merged",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Captain Freeman, who decides what is done with T'Illups, and the captain of the earlier case",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Captain Freeman, once she is merged",
+   "from_event": 5
+  },
+  {
+   "role": "HERO",
+   "who": "Tendi and T'Lyn",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ENGINEERED",
+ "events": [
+  {
+   "agent": "CHANCE",
+   "verb": "makes",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "accident",
+   "key": true,
+   "what": "An orchid in the transporter merges T'Ana and Billups into T'Illups."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "recognises",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Freeman promises not to separate T'Illups as Janeway did with Tuvix."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "learns_secret",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "T'Illups reads that an earlier captain killed Tuvix by separating him, and fears the same end."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "confines",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "T'Illups shuts himself in his quarters and takes Migleemo hostage."
+  },
+  {
+   "agent": "ENGINEERED",
+   "verb": "alters",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "T'Illups uses the flower and the transporter to merge the captain and much of the crew into hybrids."
+  },
+  {
+   "agent": "HERO",
+   "verb": "confines",
+   "patient": "ENGINEERED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "T'Lyn takes over the transporters and beams the hybrids to the brig, where they form one mass."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "ORIGINAL",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "T'Lyn tries to split the mass with the old method, which cannot tell so many people apart."
+  },
+  {
+   "agent": "HERO",
+   "verb": "heals",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Tendi and T'Lyn isolate each person's genetic code and personality and bring everyone back."
+  }
+ ],
+ "missing": [
+  {
+   "event": 5,
+   "wanted": "merges",
+   "why": "'alters' does not say that several people are joined into one."
+  },
+  {
+   "event": 8,
+   "wanted": "undoes the being",
+   "why": "The act that heals the crew also ends the hybrid, and one verb shows only one side of it."
+  }
+ ],
+ "notes": "Everyone who is merged is ORIGINAL, also those merged later by T'Illups; that act is written as 'alters' them, though 'makes ENGINEERED' is possible. Freeman changes from STATE_POWER to ORIGINAL when she is merged. Tendi's objection to ending his life is left out because she makes it only to T'Lyn. The parallel plot with the macrovirus and the holograms is a subplot and is left out."
+}

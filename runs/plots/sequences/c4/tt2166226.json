@@ -1,0 +1,121 @@
+{
+ "imdb_id": "tt2166226",
+ "title": "A Brand New You",
+ "retelling": "A widower cannot bear the death of his wife and tries to kill himself, but is stopped. He finds out that his housemate is a scientist fired for forbidden experiments in copying living beings, and the two set out to copy the dead wife. A third housemate, short of money, reluctantly agrees to carry the copy. Another scientist tries to undermine the work, and the scheme comes close to collapse. The outcome is not known.",
+ "cast": [
+  {
+   "role": "FAMILY_MAKER",
+   "who": "Santiago Morales, the widower",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Murray, a disgraced geneticist",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Viviana, the dead wife",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Laura, housemate and surrogate",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "another scientist",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "Murray's former employer",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the cloning scheme and its home laboratory",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "FAMILY_MAKER",
+ "events": [
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "condemns",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Murray is fired after being caught in illegal cloning experiments."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Viviana dies of cancer."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "kills",
+   "patient": "FAMILY_MAKER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Santiago tries to kill himself and is stopped by his roommate."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Santiago discovers that Murray is a disgraced geneticist who worked on cloning."
+  },
+  {
+   "agent": "FAMILY_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "love",
+   "key": true,
+   "what": "Santiago and Murray set out to clone Viviana."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "helps",
+   "patient": "FAMILY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Laura, in need of money, reluctantly agrees to be the surrogate for the clone."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "attacks",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Another scientist tries to undermine Murray's work, and the scheme risks falling apart."
+  }
+ ],
+ "missing": [
+  {
+   "event": 6,
+   "wanted": "a role for the surrogate and a verb for bearing a child for others",
+   "why": "Laura agrees, for money, to carry the copy; PEOPLE and helps lose this."
+  },
+  {
+   "event": 7,
+   "wanted": "hinders or undermines",
+   "why": "The rival gets in the way of the work; attacks is the closest verb that does not say that the work ended."
+  }
+ ],
+ "notes": "Thin dossier: the ending is unknown, and so is whether a clone is conceived or born; event 5 is the undertaking and is not marked as tried because its failure is not stated. The rival's interference has no known outcome, so it is neither tried nor coded as destroys. The employer is implied by the firing."
+}

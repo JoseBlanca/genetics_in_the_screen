@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Plot parts graph</title>
+<meta name="claude:search" content="A node-and-arrow graph of plots in films and TV about genetics. Boxes are plot parts, such as a being is made or it gets loose; arrows join parts that follow each other, thicker when more stories share them. Pick one of nine common plots to light up its route and list its stories.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#191919,#f3eeec);--mute:light-dark(#5f5f5f,#b0a5a0);--edge:light-dark(#8c8c8c,#8a7f7a);--line:light-dark(#d4d4d4,#4a403c);--box:light-dark(#fff,#1f1815);--hot:light-dark(#e63c0a,#ff5a2e);--hotbg:light-dark(#ffe9e2,#43190c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1280px;margin:auto;padding:28px 20px 48px}
+h1{font:800 clamp(32px,4.4vw,50px)/1.05 "Sofia Sans Condensed","Arial Narrow",sans-serif;margin:0 0 10px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 4px}p{max-width:75ch;margin:0 0 12px}.mute{color:var(--mute);font-size:14px}
+#pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+button{font:500 15px/1.2 inherit;font-family:inherit;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--box);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,.n:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.scroll{overflow-x:auto}svg{display:block;width:100%;min-width:1000px;height:auto}
+svg text{font:500 14px "Instrument Sans",system-ui,sans-serif;fill:var(--ink)}
+.n rect{fill:var(--box);stroke:var(--ink);stroke-width:1.3}.n.end rect{fill:var(--ink)}.n.end text{fill:var(--bg)}
+.n.on rect{fill:var(--hotbg);stroke:var(--hot);stroke-width:2.2}.n.end.on rect{fill:var(--hot)}.n.end.on text{fill:light-dark(#fff,#120d0b)}
+.n.off{opacity:.22}
+.e path.v{fill:none;stroke:var(--edge)}.e.one path.v{stroke:var(--line)}.e.on path.v{stroke:var(--hot)}.e.off{opacity:.13}
+.e path.h{fill:none;stroke:transparent;stroke-width:16}.e polygon{fill:var(--edge)}.e.one polygon{fill:var(--line)}.e.on polygon{fill:var(--hot)}
+.e:hover path.v{stroke:var(--hot)}.e:hover polygon{fill:var(--hot)}
+svg text.c{font-weight:600;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:5px}
+#tip{position:fixed;z-index:3;pointer-events:none;max-width:320px;background:var(--box);color:var(--ink);border:1px solid var(--ink);border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.4}#tip b{display:block}#tip[hidden]{display:none}
+ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-top:1px solid var(--line)}li b{display:block}
+</style></head><body><main>
+<h1>Nine common plots, built from shared parts</h1>
+<p>Each box is a part of a plot. An arrow joins two parts that follow each other, and it is thicker when more stories make that step. Rounded boxes on the right are endings. Choose a plot to see its route.</p>
+<div id="pick" role="group" aria-label="Choose a plot"></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Graph, scrolls sideways on small screens"><svg id="g" viewBox="0 0 1240 830" role="group" aria-label="Graph of plot parts. The list below gives the same routes as text."></svg></div>
+<p class="mute">Numbers on arrows are stories, shown from two up; pale arrows are single stories. Parts a story has outside its plot's outline are skipped, so an arrow means "next among these parts", not "immediately after".</p>
+<h2 id="lt"></h2><p class="mute" id="ls"></p><ul id="list"></ul>
+<h2>How to read it with care</h2>
+<p>The 40 stories in this test were chosen for variety, so thickness does not show how common a plot is in the whole collection. Of the 40, 29 fit at least one plot and are drawn; 11 fit none. Eight of the 29 fit more than one plot; each counts once per arrow.</p>
+<p>People born different are kept apart from beings that people made, so the bad-blood plot shares only its endings with the others by rule, not by discovery. "Left open" means that the last two events do not settle what becomes of the central being.</p>
+</main><div id="tip" hidden></div>
+<script>{
+const D={"nodes": {"death": {"x": 0, "y": 0, "t": ["Someone dies"]}, "made": {"x": 0, "y": 2, "t": ["A being is made"]}, "altered": {"x": 0, "y": 4, "t": ["A person or animal", "is altered"]}, "germ": {"x": 0, "y": 6, "t": ["A germ is made"]}, "plan": {"x": 0, "y": 7.2, "t": ["Someone plans", "who will be born"]}, "suspect": {"x": 0, "y": 8.4, "t": ["Bad blood", "is suspected"]}, "copied": {"x": 1.35, "y": 0, "t": ["A person", "is copied"]}, "rejected": {"x": 1.5, "y": 1.05, "t": ["It is rejected", "or hunted"]}, "loose": {"x": 1.75, "y": 3.2, "t": ["It gets loose"]}, "transforms": {"x": 1.4, "y": 4.35, "t": ["It transforms"]}, "proves": {"x": 2.75, "y": 0, "t": ["It saves others"]}, "used": {"x": 2.0, "y": 2.1, "t": ["It is used", "or locked up"]}, "infects": {"x": 2.7, "y": 5.5, "t": ["A germ infects", "people"]}, "loved": {"x": 3.3, "y": 1.05, "t": ["Someone loves it", "or takes it in"]}, "attacks": {"x": 3.3, "y": 3.15, "t": ["It attacks people"]}, "hidden": {"x": 4.1, "y": 0, "t": ["Its origin", "is hidden"]}, "learns": {"x": 5.1, "y": 0.7, "t": ["It learns", "the truth"]}, "found": {"x": 4.45, "y": 4.6, "t": ["Others find out", "the truth"]}, "turns": {"x": 5.5, "y": 2.6, "t": ["It turns against", "its makers"]}, "cure": {"x": 5.4, "y": 5.75, "t": ["A cure is found"]}, "love": {"x": 2.2, "y": 7.2, "t": ["Love between", "two people"]}, "defied": {"x": 4.4, "y": 7.2, "t": ["The plan is defied", "or given up"]}, "bkills": {"x": 1.35, "y": 8.4, "t": ["They kill"]}, "bfound": {"x": 2.7, "y": 8.4, "t": ["They are", "found out"]}, "bkills2": {"x": 4.05, "y": 8.4, "t": ["They strike", "again"]}, "bstopped": {"x": 5.4, "y": 8.4, "t": ["They are", "stopped"]}, "end_rejected": {"x": 7, "y": 0.1, "t": ["Rejected"]}, "end_accepted": {"x": 7, "y": 1.2, "t": ["Accepted"]}, "end_free": {"x": 7, "y": 2.3, "t": ["Free"]}, "end_destroyed": {"x": 7, "y": 3.5, "t": ["Destroyed"]}, "end_open": {"x": 7, "y": 4.8, "t": ["Left open"]}, "end_healed": {"x": 7, "y": 5.9, "t": ["Healed"]}, "end_captive": {"x": 7, "y": 8.4, "t": ["Locked up"]}}, "paths": [{"p": "The creature gets loose", "s": "The Killer Shrews (1959)", "n": ["made", "loose", "hidden", "attacks", "turns", "end_open"]}, {"p": "The creature gets loose", "s": "Piranha (1978)", "n": ["made", "attacks", "loose", "turns", "end_destroyed"]}, {"p": "The creature gets loose", "s": "Space Seed (1967)", "n": ["made", "loose", "found", "attacks", "end_rejected"]}, {"p": "The creature gets loose", "s": "The Kindred (1987)", "n": ["made", "attacks", "found", "loose", "turns", "end_open"]}, {"p": "The creature gets loose", "s": "The Fly II (1989)", "n": ["altered", "loose", "attacks", "end_healed"]}, {"p": "The creature gets loose", "s": "Watchers II (1990)", "n": ["made", "loose", "attacks", "found", "turns", "end_open"]}, {"p": "The creature gets loose", "s": "Rabid (1977)", "n": ["altered", "attacks", "loose", "found", "end_destroyed"]}, {"p": "The creature gets loose", "s": "Proteus (1995)", "n": ["made", "loose", "attacks", "found", "turns", "end_free"]}, {"p": "The made germ", "s": "The Quickening (1996)", "n": ["germ", "infects", "cure", "end_open"]}, {"p": "The made germ", "s": "Body Armor (1997)", "n": ["germ", "infects", "found", "cure", "end_healed"]}, {"p": "The made germ", "s": "The Omega Man (1971)", "n": ["germ", "infects", "cure", "end_open"]}, {"p": "The made germ", "s": "Virus (1980)", "n": ["germ", "loose", "infects", "found", "cure", "end_healed"]}, {"p": "The child who doesn't know", "s": "First Born (1988)", "n": ["made", "loved", "hidden", "learns", "end_destroyed"]}, {"p": "The child who doesn't know", "s": "A Number (2008)", "n": ["copied", "loved", "hidden", "learns", "turns", "end_accepted"]}, {"p": "The child who doesn't know", "s": "The Fly II (1989)", "n": ["altered", "hidden", "loved", "learns", "end_healed"]}, {"p": "The dead person copied", "s": "Anna to the Infinite Power (1983)", "n": ["death", "copied", "found", "end_open"]}, {"p": "The dead person copied", "s": "A Brand New You (2014)", "n": ["death", "copied", "end_open"]}, {"p": "The dead person copied", "s": "No Ordinary Baby (2001)", "n": ["death", "copied", "found", "rejected", "end_destroyed"]}, {"p": "The dead person copied", "s": "Seobok (2021)", "n": ["death", "copied", "end_destroyed"]}, {"p": "Changed into a menace", "s": "Earth vs. the Spider (2001)", "n": ["altered", "transforms", "attacks", "found", "end_destroyed"]}, {"p": "Changed into a menace", "s": "The Fly II (1989)", "n": ["altered", "transforms", "attacks", "end_healed"]}, {"p": "Changed into a menace", "s": "The Omega Man (1971)", "n": ["altered", "transforms", "attacks", "end_open"]}, {"p": "Changed into a menace", "s": "All of Us Are Dead (2022)", "n": ["altered", "transforms", "infects", "attacks", "found", "end_destroyed"]}, {"p": "Changed into a menace", "s": "Rabid (1977)", "n": ["altered", "transforms", "attacks", "infects", "found", "end_destroyed"]}, {"p": "The killer with bad blood", "s": "Twisted Nerve (1968)", "n": ["suspect", "bkills", "bfound", "bkills2", "bstopped", "end_captive"]}, {"p": "The killer with bad blood", "s": "The Cat o' Nine Tails (1971)", "n": ["suspect", "bkills", "bfound", "bkills2", "bstopped", "end_destroyed"]}, {"p": "Made for a purpose, and rebels", "s": "The Fly II (1989)", "n": ["altered", "used", "learns", "turns", "end_healed"]}, {"p": "Made for a purpose, and rebels", "s": "Rupture (2016)", "n": ["used", "altered", "turns", "end_open"]}, {"p": "Made for a purpose, and rebels", "s": "Seobok (2021)", "n": ["copied", "used", "turns", "end_destroyed"]}, {"p": "Made for a purpose, and rebels", "s": "The Red Virgin (2024)", "n": ["made", "used", "learns", "turns", "end_destroyed"]}, {"p": "The creature taken in", "s": "Teenage Mutant Ninja Turtles: Mutant Mayhem (2023)", "n": ["altered", "rejected", "proves", "loved", "end_accepted"]}, {"p": "The creature taken in", "s": "First Born (1988)", "n": ["made", "rejected", "loved", "end_destroyed"]}, {"p": "The creature taken in", "s": "Space Seed (1967)", "n": ["made", "rejected", "loved", "end_rejected"]}, {"p": "The creature taken in", "s": "Zardoz (1974)", "n": ["made", "rejected", "loved", "end_destroyed"]}, {"p": "The creature taken in", "s": "Watchers II (1990)", "n": ["made", "rejected", "loved", "end_open"]}, {"p": "The breeding plan defied", "s": "Picnic on the Grass (1959)", "n": ["plan", "love", "defied", "end_open"]}, {"p": "The breeding plan defied", "s": "Dune (1984)", "n": ["plan", "defied", "love", "end_accepted"]}, {"p": "The breeding plan defied", "s": "The Very Idea (1929)", "n": ["plan", "love", "defied", "end_open"]}, {"p": "The breeding plan defied", "s": "The Red Virgin (2024)", "n": ["plan", "love", "defied", "end_destroyed"]}]},$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const el=(t,a,p,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;p.append(e);return e};
+const X=c=>78+c*154,Y=r=>36+r*88,w=n=>n.end?96:138,h=46,uniq=a=>[...new Set(a)];
+const N=D.nodes;for(const k in N){const n=N[k];n.end=k.startsWith('end_');n.cx=X(n.x);n.cy=Y(n.y);n.label=n.t.join(' ')}
+const edges={};D.paths.forEach(r=>r.n.slice(1).forEach((b,i)=>{const k=r.n[i]+'>'+b;(edges[k]??={a:r.n[i],b,r:[]}).r.push(r)}));
+const plots=uniq(D.paths.map(r=>r.p)),tot=p=>uniq(D.paths.filter(r=>!p||r.p===p).map(r=>r.s)).length;
+let cur='';const svg=$('g'),ge=el('g',{},svg),gn=el('g',{},svg),gc=el('g',{},svg);
+function geo(e){const a=N[e.a],b=N[e.b],wa=w(a)/2,wb=w(b)/2;let d;
+ if(b.cx-wb-a.cx-wa>8){const x1=a.cx+wa,x2=b.cx-wb-9,m=Math.max(24,(x2-x1)*.45);
+  // a long flat arrow bows round the boxes that stand on its line
+  let bow=0;if(Math.abs(a.cy-b.cy)<30)for(const k in N){const n=N[k];if(n!==a&&n!==b&&n.cx>x1&&n.cx<x2&&Math.abs(n.cy-a.cy)<40)bow=-58}
+  d=[x1,a.cy,x1+m,a.cy+bow,x2-m,b.cy+bow,x2,b.cy]}
+ else{const s=b.cy>a.cy?1:-1,y1=a.cy+s*h/2,y2=b.cy-s*(h/2+9),o=e.b+'>'+e.a in edges?(b.cx<a.cx?-26:26):0,m=Math.max(14,Math.abs(y2-y1)*.45);
+  d=[a.cx+o,y1,a.cx+o,y1+s*m,b.cx+o,y2-s*m,b.cx+o,y2]}
+ return d}
+// the clearest place for a number: off the boxes and away from the other numbers
+let taken=[];function spot(v){const l=v.getTotalLength();let best,top=-1;for(const t of[.42,.5,.35,.58,.28,.66,.2,.74,.82]){const q=v.getPointAtLength(l*t);let m=30;
+ for(const k in N){const n=N[k];m=Math.min(m,Math.max(Math.abs(q.x-n.cx)-w(n)/2,Math.abs(q.y-n.cy)-h/2))}for(const o of taken)m=Math.min(m,Math.hypot(q.x-o.x,q.y-o.y)-8);
+ m=Math.min(m,12);if(m>top+.5||!best){top=m;best=q}}taken.push(best);return best}
+function tip(o,t,rs){const show=ev=>{const T=$('tip');T.replaceChildren();const b=document.createElement('b');b.textContent=t;const v=uniq((cur?rs.filter(r=>r.p===cur):rs).map(r=>r.s));T.append(b,v.length+(v.length===1?' story: ':' stories: ')+v.join('; '));T.hidden=false;
+  const q=o.getBoundingClientRect(),x=ev.clientX??q.left,y=ev.clientY??q.bottom;T.style.left=Math.max(8,Math.min(x+14,innerWidth-T.offsetWidth-8))+'px';T.style.top=(y+18+T.offsetHeight>innerHeight?Math.max(8,y-T.offsetHeight-14):y+18)+'px'};
+ o.addEventListener('pointermove',show);o.addEventListener('focus',show);for(const q of['pointerleave','blur'])o.addEventListener(q,()=>$('tip').hidden=true)}
+function draw(){ge.replaceChildren();gn.replaceChildren();gc.replaceChildren();taken=[];const on=new Set();
+ D.paths.filter(r=>r.p===cur).forEach(r=>r.n.forEach(x=>on.add(x)));
+ const L=Object.values(edges).map(e=>({e,hit:e.r.filter(r=>!cur||r.p===cur)})).sort((a,b)=>(cur?!!a.hit.length-!!b.hit.length:0)||uniq(a.e.r.map(r=>r.s)).length-uniq(b.e.r.map(r=>r.s)).length);
+ for(const{e,hit}of L){const c=uniq((hit.length?hit:e.r).map(r=>r.s)).length,d=geo(e),cls=cur?(hit.length?'on':'off'):c===1?'one':'';
+  const g=el('g',{class:'e '+cls},ge),p=`M${d[0]} ${d[1]}C${d.slice(2).join(' ')}`,sw=c===1?1.5:c*2;
+  const v=el('path',{class:'v',d:p,'stroke-width':sw},g),[x,y]=d.slice(6),dn=d[4]===x?Math.sign(y-d[5]):0,s=5+sw*.45;
+  el('polygon',{points:dn?`${x-s},${y-dn} ${x+s},${y-dn} ${x},${y+dn*9}`:`${x-1},${y-s} ${x-1},${y+s} ${x+9},${y}`},g);
+  if(!cur||hit.length){el('path',{class:'h',d:p},g);tip(g,N[e.a].label+' → '+N[e.b].label,e.r);
+   if(c>1){const q=spot(v);el('text',{class:'c',x:q.x,y:q.y+4.5,'text-anchor':'middle'},gc,c)}}}
+ for(const k in N){const n=N[k],W=w(n),g=el('g',{class:'n'+(n.end?' end':'')+(cur?on.has(k)?' on':' off':''),tabindex:0,role:'img','aria-label':n.label},gn);
+  el('rect',{x:n.cx-W/2,y:n.cy-h/2,width:W,height:h,rx:n.end?23:7},g);n.t.forEach((t,i)=>el('text',{x:n.cx,y:n.cy+5+(i-(n.t.length-1)/2)*17,'text-anchor':'middle'},g,t));
+  if(!cur||on.has(k))tip(g,n.label,D.paths.filter(r=>r.n.includes(k)))}
+ for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.p===cur);
+ const R=D.paths.filter(r=>!cur||r.p===cur);$('lt').textContent=cur||'All the routes';
+ $('ls').textContent=cur?tot(cur)+' stories':tot()+' stories. A story appears once for each plot it fits.';
+ $('list').replaceChildren(...R.map(r=>{const l=document.createElement('li'),b=document.createElement('b');b.textContent=r.s;l.append(b,(cur?'':r.p+': ')+r.n.map(x=>N[x].label).join(' → '));return l}))}
+for(const p of['',...plots]){const b=document.createElement('button');b.type='button';b.dataset.p=p;b.textContent=(p||'All plots')+' ('+tot(p)+')';b.onclick=()=>{cur=p;draw()};$('pick').append(b)}
+draw();
+}</script></body></html>

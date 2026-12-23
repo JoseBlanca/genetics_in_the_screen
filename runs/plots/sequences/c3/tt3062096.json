@@ -1,0 +1,147 @@
+{
+ "imdb_id": "tt3062096",
+ "title": "Inferno",
+ "retelling": "A scientist who thinks humanity is too numerous makes a germ meant to kill half of it, and kills himself when he is cornered. An expert with no memory of the last days is drawn into following the clues to where it is hidden, helped by a doctor. Others chase the same germ, one of them to sell it. The doctor turns out to be the dead man's lover, who has deceived the expert and means to release it. She sets off the release, but the health authority and the expert contain the germ in time.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Bertrand Zobrist",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the Inferno virus",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Robert Langdon; Elizabeth Sinskey, head of the World Health Organization",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Sienna Brooks, Zobrist's lover",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "Harry Sims and his security firm",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Christoph Bouchard",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "other",
+   "key": true,
+   "what": "Zobrist creates a plague virus to halve the world's population."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sinskey's agents track Zobrist down and chase him."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Cornered, Zobrist jumps from a tower and leaves a trail of clues to the virus."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Hired by Sienna, Sims's firm kidnaps Langdon, drugs him into amnesia and stages his stay in hospital."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "hides_secret",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sienna poses as Langdon's doctor and ally and conceals that she was Zobrist's lover."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hunts",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Langdon follows the clues from city to city to find the virus."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "steals",
+   "patient": "GERM",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bouchard lies to Langdon and tries to get the virus for himself to sell it."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "betrays",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sienna abandons Langdon and reveals that she will release the virus for Zobrist."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sims, who has changed sides, kills Bouchard and rescues Langdon."
+  },
+  {
+   "agent": "LOVER",
+   "verb": "frees",
+   "patient": "GERM",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sienna sets off the underwater blast that should spread the virus."
+  },
+  {
+   "agent": "HERO",
+   "verb": "confines",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sinskey, with Langdon, traps the virus in a containment unit."
+  }
+ ],
+ "missing": [
+  {
+   "event": 6,
+   "wanted": "searches for",
+   "why": "The plot is a search for a hidden thing; hunts means pursuing someone."
+  }
+ ],
+ "notes": "Sienna is LOVER, not RIVAL, because she wants the germ released for the maker's ends and not her own. Sinskey is HERO as a main character who hunts and fights, although she also heads an institution; Langdon and Sinskey therefore share the role, Sinskey acting in event 2 and mainly in 11. Sims changes sides before event 9 but keeps COMPANY_POWER. Why = other: to reduce the population. The dossier says Sienna is killed; the enrichment corrects this, and her fate is not coded."
+}
