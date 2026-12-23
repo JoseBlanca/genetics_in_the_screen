@@ -12,5 +12,5 @@ snapshot of every entry of the database (see `../manifest.json`).
   2026-12-22). A work can carry several themes, so the panels do not add up.
 - The whole database, not the coded sample: what the collection holds, not all fiction ever made.
 - Periods: the decades, those before 1960 merged; periods of fewer than 20 works, drawn hollow: before 1960 (18), 1960s (17).
-- Events (the curator, 2026-12-22), each on the point of its period: Eugenics or nature vs nurture: 1946-47 Nuremberg Doctors' Trial; Mutants: 1952 first H-bomb test; Cloning: 1978 first test-tube baby; Genetic engineering: 1975 Asilomar: recombinant DNA reaches the news.
+- Events (the curator, 2026-12-22; cloning's 2026-12-23), each on the point of its period: Eugenics or nature vs nurture: 1946-47 Nuremberg Doctors' Trial; Mutants: 1952 first H-bomb test; Cloning: 1971 Watson: “Moving Toward the Clonal Man”, 1997 Dolly the sheep announced; Genetic engineering: 1975 Asilomar: recombinant DNA reaches the news.
 - `themes_by_period.csv`: one row per period and theme, in the order of the chart. Plain counts.
