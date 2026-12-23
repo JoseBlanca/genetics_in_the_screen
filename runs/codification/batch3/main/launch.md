@@ -1,0 +1,70 @@
+# Launch log: batch3/main
+
+Before the scope check: the dialogue of the series episodes was extracted from the corpus (158 new files; none in it for tt0374407 and tt1596029).
+
+| agent | model | date | result | tokens |
+|---|---|---|---|---|
+| scope-b03-c1 | opus (headless) | 2026-12-23 11:38 | done, blind | 73930 |
+| scope-b02-c1 | opus (headless) | 2026-12-23 11:38 | done, blind | 82934 |
+| scope-b01-c2 | opus (headless) | 2026-12-23 11:38 | done, blind | 71732 |
+| scope-b01-c1 | opus (headless) | 2026-12-23 11:38 | done, blind | 80777 |
+| scope-b02-c2 | opus (headless) | 2026-12-23 11:38 | done, blind | 95608 |
+| scope-b04-c1 | opus (headless) | 2026-12-23 11:40 | done, blind | 75546 |
+| scope-b05-c1 | opus (headless) | 2026-12-23 11:40 | done, blind | 74049 |
+| scope-b04-c2 | opus (headless) | 2026-12-23 11:40 | done, blind | 76750 |
+| scope-b03-c2 | opus (headless) | 2026-12-23 11:40 | done, blind | 98005 |
+| scope-b05-c2 | opus (headless) | 2026-12-23 11:40 | done, blind | 93458 |
+| scope-b08-c1 | opus (headless) | 2026-12-23 11:42 | done, blind | 84437 |
+| scope-b06-c2 | opus (headless) | 2026-12-23 11:42 | done, blind | 74251 |
+| scope-b07-c2 | opus (headless) | 2026-12-23 11:42 | done, blind | 89183 |
+| scope-b06-c1 | opus (headless) | 2026-12-23 11:42 | done, blind | 75363 |
+| scope-b07-c1 | opus (headless) | 2026-12-23 11:42 | done, blind | 77957 |
+| scope-b08-c2 | opus (headless) | 2026-12-23 11:44 | done, blind | 76908 |
+| scope-b09-c1 | opus (headless) | 2026-12-23 11:44 | done, blind | 76133 |
+| scope-b09-c2 | opus (headless) | 2026-12-23 11:44 | done, blind | 67405 |
+| scope-b10-c1 | opus (headless) | 2026-12-23 11:44 | done, blind | 85067 |
+| scope-b10-c2 | opus (headless) | 2026-12-23 11:44 | done, blind | 86386 |
+| scope-b13-c1 | opus (headless) | 2026-12-23 11:46 | done, blind | 71516 |
+| scope-b11-c2 | opus (headless) | 2026-12-23 11:46 | done, blind | 74591 |
+| scope-b12-c1 | opus (headless) | 2026-12-23 11:46 | done, blind | 80427 |
+| scope-b12-c2 | opus (headless) | 2026-12-23 11:46 | done, blind | 89715 |
+| scope-b11-c1 | opus (headless) | 2026-12-23 11:46 | done, blind | 67197 |
+| scope-b13-c2 | opus (headless) | 2026-12-23 11:47 | done, blind | 61752 |
+| scope-b14-c2 | opus (headless) | 2026-12-23 11:47 | done, blind | 84112 |
+| scope-b14-c1 | opus (headless) | 2026-12-23 11:47 | done, blind | 87607 |
+| scope-b15-c1 | opus (headless) | 2026-12-23 11:47 | done, blind | 68220 |
+| scope-b15-c2 | opus (headless) | 2026-12-23 11:47 | done, blind | 90666 |
+| scope-b18-c1 | opus (headless) | 2026-12-23 11:49 | done, blind | 54068 |
+| scope-b17-c1 | opus (headless) | 2026-12-23 11:49 | done, blind | 95016 |
+| scope-b16-c2 | opus (headless) | 2026-12-23 11:49 | done, blind | 67941 |
+| scope-b16-c1 | opus (headless) | 2026-12-23 11:49 | done, blind | 70632 |
+| scope-b17-c2 | opus (headless) | 2026-12-23 11:49 | done, blind | 88188 |
+| scope-b20-c2 | opus (headless) | 2026-12-23 11:50 | done, blind | 56001 |
+| scope-b19-c2 | opus (headless) | 2026-12-23 11:50 | done, blind | 41941 |
+| scope-b20-c1 | opus (headless) | 2026-12-23 11:50 | done, blind | 45841 |
+| scope-b19-c1 | opus (headless) | 2026-12-23 11:50 | done, blind | 46895 |
+| scope-b18-c2 | opus (headless) | 2026-12-23 11:50 | done, blind | 49696 |
+| scope-b23-c1 | opus (headless) | 2026-12-23 11:51 | done, blind | 38286 |
+| scope-b22-c1 | opus (headless) | 2026-12-23 11:51 | done, blind | 49105 |
+| scope-b22-c2 | opus (headless) | 2026-12-23 11:51 | done, blind | 59328 |
+| scope-b21-c1 | opus (headless) | 2026-12-23 11:51 | done, blind | 58101 |
+| scope-b21-c2 | opus (headless) | 2026-12-23 11:51 | done, blind | 70127 |
+| scope-b23-c2 | opus (headless) | 2026-12-23 11:53 | done, blind | 37633 |
+| scope-b24-c2 | opus (headless) | 2026-12-23 11:53 | done, blind | 77240 |
+| scope-b24-c1 | opus (headless) | 2026-12-23 11:53 | done, blind | 92606 |
+| scope-b25-c2 | opus (headless) | 2026-12-23 11:53 | done, blind | 61810 |
+| scope-b25-c1 | opus (headless) | 2026-12-23 11:53 | done, blind | 74424 |
+| scope-b27-c1 | opus (headless) | 2026-12-23 11:54 | done, blind | 37267 |
+| scope-b27-c2 | opus (headless) | 2026-12-23 11:54 | done, blind | 37802 |
+| scope-b28-c1 | opus (headless) | 2026-12-23 11:54 | done, blind | 47513 |
+| scope-b26-c1 | opus (headless) | 2026-12-23 11:54 | done, blind | 83887 |
+| scope-b26-c2 | opus (headless) | 2026-12-23 11:54 | done, blind | 61256 |
+| scope-b28-c2 | opus (headless) | 2026-12-23 11:55 | done, blind | 48996 |
+| scope-b29-c1 | opus (headless) | 2026-12-23 11:55 | done, blind | 53672 |
+| scope-b29-c2 | opus (headless) | 2026-12-23 11:55 | done, blind | 63345 |
+| scope-b30-c1 | opus (headless) | 2026-12-23 11:55 | done, blind | 79451 |
+| scope-b30-c2 | opus (headless) | 2026-12-23 11:55 | done, blind | 90765 |
+| scope-b31-c2 | opus (headless) | 2026-12-23 11:57 | done, blind | 58995 |
+| scope-b32-c2 | opus (headless) | 2026-12-23 11:57 | done, blind | 65561 |
+| scope-b32-c1 | opus (headless) | 2026-12-23 11:57 | done, blind | 68697 |
+| scope-b31-c1 | opus (headless) | 2026-12-23 11:57 | done, blind | 59973 |

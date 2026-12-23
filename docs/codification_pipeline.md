@@ -73,9 +73,10 @@ dialogue, blind to the entry and to each other, and answer:
 entry's groups and stance (and the entry's prominence does not contradict their relevance); every
 other work goes to `<run>/scope/questions.md`, with both answers, their reasons, evidence and doubts.
 The curator rules on those in the usual review (one work at a time, plot context, plain language);
-the rulings go in `<run>/scope/rulings.json` (`{id: {groups, relevance, nature_nurture, note}}`), and
+the rulings go in `<run>/scope/rulings.json` (`{id: {groups, relevance, nature_nurture, storylines, note, decided_by}}`, `decided_by` being
+`curator`, or `session` for the ones the curator delegates), and
 `scope-settle` writes the settled scope to `<run>/scope/settled/` and to the entry (through
-`update_entry`, with the relevance; a ruled scope as curator-reviewed). The entry's `scope.relevance`
+`update_entry`, with the relevance; a scope the curator ruled as curator-reviewed, one the session decided not). The entry's `scope.relevance`
 is optional until every entry has been through the scope check, so that the discovery runs, which
 write whole scopes, keep working.
 

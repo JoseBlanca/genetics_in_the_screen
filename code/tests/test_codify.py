@@ -55,6 +55,30 @@ def test_new_entry_scope():
     assert s["prominence"] == "not_applicable" and s["origin"] == "ai"
 
 
+def test_session_ruling_is_never_recorded_as_the_curators():
+    old = {**entry(["eugenics"], "not_applicable", "not_applicable")["scope"], "origin": "curator", "reviewed": "yes"}
+    ruling = {"groups": ["genetics"], "relevance": "mention", "nature_nurture": "not_applicable",
+              "decided_by": "session", "note": "a passing remark."}
+    assert K.ruled_entry_scope(old, ruling, "2026-12-23") == {
+        "groups": ["genetics"], "prominence": "mention", "nature_nurture": "not_applicable", "relevance": "mention",
+        "rationale": "Scope check (2026-12-23), decided by the session on the curator's delegation: a passing remark.",
+        "origin": "ai", "reviewed": "no"}
+
+
+def test_curator_ruling_is_recorded_as_reviewed():
+    ruling = {"groups": ["eugenics"], "relevance": "central", "nature_nurture": "not_applicable",
+              "decided_by": "curator", "note": "the breeding is the story."}
+    s = K.ruled_entry_scope(entry(["genetics"], "mention", "not_applicable")["scope"], ruling, "2026-12-23")
+    assert s["rationale"] == "Curator ruling (2026-12-23): the breeding is the story."
+    assert (s["origin"], s["reviewed"]) == ("curator", "yes")
+
+
+def test_ruling_must_say_who_decided():
+    ruling = {"groups": [], "relevance": "not_applicable", "nature_nurture": "not_applicable", "note": "out."}
+    with pytest.raises(KeyError):
+        K.ruled_entry_scope("pending", ruling, "2026-12-23")
+
+
 # ------------------------------------------------- batch 2: split, double coding, warnings (2026-12-21)
 
 import json  # noqa: E402

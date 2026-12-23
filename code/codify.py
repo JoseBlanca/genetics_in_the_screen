@@ -639,6 +639,16 @@ def new_entry_scope(old, groups, relevance, stance, rationale=None, curator=Fals
     return out
 
 
+def ruled_entry_scope(old, ruling: dict, day: str) -> dict:
+    """The entry's scope after a ruling. Only the curator's own rulings are recorded as reviewed by the
+    curator; those the session decides on the curator's delegation (2026-12-23) are not."""
+    prefix = {"curator": f"Curator ruling ({day})",
+              "session": f"Scope check ({day}), decided by the session on the curator's delegation"}[ruling["decided_by"]]
+    scope = new_entry_scope(old, ruling["groups"], ruling["relevance"], ruling["nature_nurture"],
+                            rationale=f"{prefix}: {ruling['note']}", curator=ruling["decided_by"] == "curator")
+    return scope if ruling["decided_by"] == "curator" else {**scope, "origin": "ai", "reviewed": "no"}
+
+
 def cmd_scope_settle(run, rulings_path=None, dry_run=False):
     from update_entry import update_entry
     cmp = load_json(run.path / "scope/compare.json")
@@ -649,8 +659,8 @@ def cmd_scope_settle(run, rulings_path=None, dry_run=False):
     for i in run.ids():
         if i in rulings:
             r = rulings[i]
-            source, groups, relv, stance = "curator", r["groups"], r["relevance"], r["nature_nurture"]
-            storylines, note = r.get("storylines", []), r.get("note", "")
+            source, groups, relv, stance = r["decided_by"], r["groups"], r["relevance"], r["nature_nurture"]
+            storylines, note = r["storylines"], r["note"]
         elif i in cmp["agreed"]:
             A = load_json(run.output(run.agent_for("scope", i, "coder", 1), i))
             source, groups, relv, stance = "agreed", A["groups"], A["relevance"], A["nature_nurture"]
@@ -661,9 +671,8 @@ def cmd_scope_settle(run, rulings_path=None, dry_run=False):
                    "storylines": storylines, "source": source, "note": note,
                    "checkers": [rel(run.output(run.agent_for("scope", i, "coder", k), i)) for k in (1, 2)]}
         e = entry(i)
-        scope = new_entry_scope(e["scope"], groups, relv, stance,
-                                rationale=(f"Curator ruling ({date.today()}): {note}" if source == "curator" and note
-                                           else None), curator=source == "curator")
+        scope = (ruled_entry_scope(e["scope"], rulings[i], str(date.today())) if i in rulings
+                 else new_entry_scope(e["scope"], groups, relv, stance))
         changes = {"scope": scope}
         rated = ("genetics" in groups and scope["prominence"] == "plot_theme") or "eugenics" in groups
         ev = e["evaluation"]

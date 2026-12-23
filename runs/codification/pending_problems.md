@@ -269,3 +269,10 @@ conflicts, judgements, practitioners_warnings). Decided so far:
 - **NV source `made`** (curator 2026-12-22): a made threat with no maker shown; `B/conflicts.md`. No code reads NV `source` yet.
 - **Warnings, rescue harm** (curator 2026-12-22): a harm the work presents as a rescue is not entered (W6b). Batch 2 kept (Daleks tt0562872 and others may hold such entries).
 - **Nature-nurture works get facts and conflicts** (curator 2026-12-22): the `tags_only` track (nature versus nurture only, decision 32) now also runs the facts and conflicts stages, for its AC-H1 answer (what makes us); still no judgements, practitioners, warnings or portrayal. `code/codify.py` (STAGES, settle). Batch 2's five such works, coded with tags only, are coded in `runs/codification/nn_batch2/`. The pilot coded its six through conflicts already.
+
+## From batch 3 (2026-12-23)
+
+- **Mislabelled subtitle file.** `tt0708447` (*Star Trek* "Space Seed", not in this batch): the corpus dialogue is another episode's
+  (Khan is never named). Do not quote it.
+- **Khan** (curator 2026-12-23): eugenics wherever he appears, since he was created to improve the human being; the rule's example stands as written.
+- **Primal Rage** (curator 2026-12-23): genetics, although the film blames a synthetic protein: from its makers' perspective it is genetics.
