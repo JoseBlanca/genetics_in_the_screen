@@ -1,0 +1,128 @@
+{
+ "imdb_id": "tt1659343",
+ "title": "Universal Soldier: Day of Reckoning",
+ "retelling": "Soldiers made by a state break away and form a rebel group. The state makes a copied man and gives him false memories of a murdered family, so that he will hunt the rebels' leader. On the way he kills others of his kind, among them his own double. Among the rebels he learns that he was made weeks ago and that his family never existed, and an attempt to free him of those memories drives him mad. He kills the rebels and their leader, who accepts him as a successor. Then he kills the agent who sent him, and seems to take over the rebels and the making of copies.",
+ "cast": [
+  {
+   "role": "COPY",
+   "who": "John, the copied soldier; also the duplicate John and Magnus, other clones",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "the government's UniSol programme and Agent Gorman, who runs it",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Luc Deveraux, Andrew Scott and the rebel UniSols",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Su, former scientist of the programme, now with the rebels",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "COPY",
+ "events": [
+  {
+   "agent": "CHANGED",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Deveraux and other UniSols break from government control and form a separatist group."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "COPY",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "The programme produces John in a laboratory to kill Deveraux."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "hides_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Gorman and the programme give John false memories of a wife and daughter killed by Deveraux."
+  },
+  {
+   "agent": "COPY",
+   "verb": "hunts",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "John sets out to find Deveraux and avenge his family."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "John kills Magnus, who attacks him, and then his own duplicate, who tried to kill Sarah."
+  },
+  {
+   "agent": "COPY",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "At the rebels' headquarters Dr. Su tells John that he was made weeks ago and his family never existed."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "heals",
+   "patient": "COPY",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Dr. Su tries to remove John's bond to the false memories, and the pain drives him insane."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "John kills the rebel UniSols, Scott, and finally Deveraux, who lets him do it as a worthy successor."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "John shoots Gorman, who admits that he put John on Deveraux's trail."
+  },
+  {
+   "agent": "COPY",
+   "verb": "copies",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "A clone of Gorman comes out of John's van: John has taken over the cloning and the group."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "implants false memories",
+   "why": "The false past is more than concealing an origin: it is the means to command him."
+  }
+ ],
+ "notes": "Deveraux and Scott are CHANGED as altered soldiers, but the dossier does not say how they were made; some UniSols are clones. Event 2 is 'makes', not 'copies', because no original is identified. The duplicate says he is the original John, but Gorman speaks of him as an earlier John sent on the same mission, so he is COPY. Event 10 is only hinted by the work; its patient is the person copied, kept as STATE_MAKER, and its purpose is inferred. Event 7 could be an alteration, but it undoes what was done to John."
+}

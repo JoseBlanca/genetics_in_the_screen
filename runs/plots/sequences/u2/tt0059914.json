@@ -1,0 +1,129 @@
+{
+ "imdb_id": "tt0059914",
+ "title": "Wild, Wild Planet",
+ "retelling": "A scientist who wants to create a perfect race has people abducted, shrunk and carried to a secret station as subjects. An officer who dislikes the scientist's experiments investigates the disappearances and confronts the scientist. The officer's superiors lock the officer up, but comrades free them. Meanwhile the scientist wins over the officer's lover and takes them away, to fuse the lover's body with their own. The officer uncovers the scheme, reaches the station and rescues the lover.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Professor Nurmi, of the company CBM, with his agents",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the people who disappear",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the abducted people, shrunk to doll size",
+   "from_event": 2
+  },
+  {
+   "role": "HERO",
+   "who": "Commander Mike Halstead, with Lieutenants Jake and Ken",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "Halstead's superiors, General Maitland",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Lieutenant Connie Gomez, Halstead's girlfriend",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Nurmi's agents abduct people on Earth."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "better_people",
+   "key": false,
+   "what": "The victims are shrunk to doll size and sent to Delphos for Nurmi's plan of a perfect race."
+  },
+  {
+   "agent": "HERO",
+   "verb": "warns",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Halstead objects to Nurmi's experiments and confronts him with his suspicions."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Halstead's superiors confine him to quarters."
+  },
+  {
+   "agent": "HERO",
+   "verb": "frees",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jake and Ken free Halstead."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "confines",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Nurmi charms Connie and takes her to Delphos."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Halstead uncovers the abductions and the shrinking of people."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "LOVER",
+   "tried": true,
+   "why": "better_people",
+   "key": false,
+   "what": "Nurmi means to fuse Connie's body with his own to begin his perfect race."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Halstead reaches Delphos and rescues Connie."
+  }
+ ],
+ "missing": [
+  {
+   "event": 6,
+   "wanted": "seduces / lures",
+   "why": "Connie goes with Nurmi because he charms her; 'confines' says only that he holds her."
+  }
+ ],
+ "notes": "The dossier is thin on the ending: how the rescue happens and what becomes of Nurmi are not stated. Event 8 is coded as tried because the rescue prevents it; how far he got is not said. The sources do not say who made the four-armed androids and the strong women, so their making is not an event and they are counted among Nurmi's agents. The order of events 6 and 7 is uncertain. Nurmi heads or serves the company CBM; one role is used for both."
+}

@@ -1,0 +1,151 @@
+{
+ "imdb_id": "tt1220634",
+ "title": "Resident Evil: Afterlife (2010)",
+ "retelling": "A company makes a germ that kills most of humanity and turns the dead into monsters; one woman bonds with it and gains powers. She attacks the company, but its head strips her of her powers and gets away. She looks for a promised refuge, frees a friend from the company's control and joins a group besieged by the monsters. The few who get out find that the refuge is a trap where the company keeps people for its tests. They free the captives, and the head of the company, who is losing his body to the germ, tries to consume the woman to master it. She defeats him, but the company's forces close in.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "The Umbrella Corporation and its chairman Albert Wesker",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "The T-virus",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Alice; also the undead and the Axeman",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Claire and Chris Redfield",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "The survivors in the prison and the captives on the Arcadia",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "Umbrella develops the T-virus as a weapon."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The virus escapes and turns most of humanity into the undead; Alice bonds with it and gains powers."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "attacks",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Alice and her clones storm Umbrella's headquarters and kill everyone there but Wesker."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "heals",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wesker injects Alice with a serum that takes away her powers."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Umbrella lures survivors to the Arcadia with a false promise of safety and holds them as test subjects."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Alice removes the device that controls Claire."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The undead break into the prison where Alice and Claire have found survivors, and most of them die."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "On board the Arcadia, Claire remembers that it is an Umbrella trap."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "frees",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Alice and the Redfields release the captives on the ship."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "harvests",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wesker tries to consume Alice, whose DNA he believes will let him control the virus in his body."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "defeats",
+   "patient": "COMPANY_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Alice overcomes Wesker and blows up his plane with his own bomb."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hunts",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "An Umbrella squadron led by Jill Valentine approaches the ship."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "a verb for taking away someone's powers against their will",
+   "why": "heals covers undoing a change but reads as a kindness, and here it is an attack."
+  }
+ ],
+ "notes": "CHANGED covers two sides: Alice (events 3, 4, 6, 9 to 12) and the undead (event 7). Alice keeps the role after losing her powers. Wesker is altered by the virus too but acts as the head of the company. The clones have no part after the opening and get no role. How Alice was changed is not told in the dossier, so it is not an event of its own. Wesker survives, which is why event 11 is defeats. No usable dialogue file."
+}

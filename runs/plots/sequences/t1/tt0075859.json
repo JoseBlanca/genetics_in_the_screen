@@ -1,0 +1,152 @@
+{
+ "imdb_id": "tt0075859",
+ "title": "The Clones of Bruce Lee",
+ "retelling": "A celebrated fighter dies, and a state agency has a scientist make three copies of him. The copies are trained and sent to eliminate criminals, among them another scientist who turns men into metal to conquer the world. They succeed, but their maker feels poorly rewarded and uses his control over them to make them fight one another. His assistants break the control, and the copies refuse him. He sends his men against them and one copy is killed. The others defeat his men and he is arrested.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Professor Lucas, with his henchmen",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Colonel Colin and the Special Branch of Investigations",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "Bruce Lee 1, 2 and 3",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "the dead Bruce Lee",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Ngai, maker of the bronze men",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Ngai's bronze men",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Nancy and Cathy, the professor's assistants",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "COPY",
+ "events": [
+  {
+   "agent": "ORIGINAL",
+   "verb": "dies",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bruce Lee dies."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "At Colonel Colin's request, Lucas uses tissue from the dead man's brain to make three clones."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "commands",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The agency sends the trained clones on missions against criminals."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "Dr. Ngai injects men with a formula that turns them into metal, as an army to conquer the world."
+  },
+  {
+   "agent": "COPY",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The clones defeat the bronze men and kill Dr. Ngai."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "commands",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Lucas, resentful at his poor reward, makes the clones fight one another."
+  },
+  {
+   "agent": "HERO",
+   "verb": "frees",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The professor's assistants cut the control wires and stop the fight."
+  },
+  {
+   "agent": "COPY",
+   "verb": "disobeys",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The clones refuse Lucas's control and tell him he has abused his power."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lucas sends his men against the clones, and Bruce Lee 3 is killed."
+  },
+  {
+   "agent": "COPY",
+   "verb": "defeats",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The two remaining clones defeat Lucas's henchmen and his bodyguard."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lucas is arrested."
+  }
+ ],
+ "missing": [
+  {
+   "event": 5,
+   "wanted": "a role for an enemy who is a maker of something else",
+   "why": "Ngai is SCIENTIST_MAKER by what he does, but this puts him under the same role as the clones' own maker."
+  }
+ ],
+ "notes": "Two characters are SCIENTIST_MAKER: Lucas (events 2, 6, 8, 9, 10, 11) and Ngai (events 4 and 5). The mission of Bruce Lee 1 against a gold-smuggling film producer is folded into event 3. The dossier does not say who arrests Lucas; the agency is assumed. Crime fighting is coded as why: power. The two missions run in parallel. The exact order of events 7 to 9 follows the dossier's summary."
+}

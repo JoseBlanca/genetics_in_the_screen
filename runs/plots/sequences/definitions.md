@@ -32,7 +32,9 @@ derives the other two codings and nothing is coded again. MADE and BORN stay apa
   people; an enemy becomes the lover; a maker changes himself). The character then has two entries in the
   cast, the second with the event it starts from. Without such a turn, one role for the whole story.
 - **MADE** is anyone made or altered by people, whichever side they are on: two made beings on opposite sides
-  are both MADE, and a made being who makes others stays MADE. Whoever inherits a change that people made in a
+  are both MADE. **But whoever does the making in the central conflict is a MAKER, even if they were made or altered
+  themselves** (the curator, 2026-12-23): altered people who abduct someone and alter them are the maker, and the one
+  they alter is MADE. A made being who makes or alters someone in a single act, or alters itself, stays MADE. Whoever inherits a change that people made in a
   parent is MADE (CHANGED), not BORN (the curator, 2026-12-20).
 - **A germ**: those it only sickens or kills are PEOPLE, also when it is passed on at birth. Those it turns into
   something else are MADE (CHANGED).

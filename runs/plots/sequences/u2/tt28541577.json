@@ -1,0 +1,170 @@
+{
+ "imdb_id": "tt28541577",
+ "title": "Sardar 2",
+ "retelling": "A germ weapon infects a village, and a young agent brings the antidote but loses half of it, so that many die. The agent's superiors keep the weapon in secret and tell the agent it was destroyed. A child saved from the village grows up to lead a secret group and creates a new germ to be set off with the old weapon, so that mass death will force humanity to change. The group kills the guardians of the weapon and seizes it, although the agent and the agent's child try to keep it from them. The agent learns that the enemy is the child once saved. The two agents stop the weapon, the enemy is killed, and the state clears the agent's name.",
+ "cast": [
+  {
+   "role": "GERM",
+   "who": "Doku, the bio-weapon, and the superbug made to activate it",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the villagers of 1981 and the threatened public",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Sardar (Bose), his son Viji, and Faiza",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "RAW and the defence service: Walrus, Zara, Tiger (Michael Poyyamozhi) and Chief Bommai",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "Yogi, leader of the mercenary group Black Dagger, once a boy of the village",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Doku infects an Indian village in 1981."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Young Sardar brings the antidote, but half is lost when he saves a soldier, and only some villagers survive."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "hides_secret",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Walrus, Zara and Tiger keep Doku in secret and tell Sardar it was destroyed."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Yogi creates a new superbug from poultry to activate Doku."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Black Dagger hunts down Walrus, who dies after giving Viji his key to Doku."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Viji finds the tape that shows Doku was never destroyed."
+  },
+  {
+   "agent": "HERO",
+   "verb": "steals",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Viji and Faiza take Doku's core from the weapons depot."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "reveals",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sardar learns, face to face with Yogi, that he is the boy he saved in the village."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "steals",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Yogi traps Sardar and takes Doku's core from Viji."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yogi shoots Zara after she reveals the speed that controls Doku."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sardar and Viji intercept the cable car and Viji makes Doku harmless."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Sardar kills Yogi."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "recognises",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The government clears Sardar and takes him back into the service."
+  }
+ ],
+ "missing": [
+  {
+   "event": 2,
+   "wanted": "fails / saves only in part",
+   "why": "The loss of half the antidote, which creates the enemy, cannot be shown: 'tried' would say nobody was saved."
+  },
+  {
+   "event": 4,
+   "wanted": "a maker who leads a gang or armed group",
+   "why": "Yogi leads mercenaries; STATE_MAKER is the closest because it includes secret groups."
+  },
+  {
+   "event": 11,
+   "wanted": "disarms",
+   "why": "The weapon is made harmless; 'destroys' is defined for the work."
+  }
+ ],
+ "notes": "The dossier is confusing in places. The first makers of Doku (Japan, in the war) are left out because STATE_MAKER is taken by Yogi. Yogi's reason is to kill many so that the rest change; coded 'power' because the germ is a weapon, though 'other' is possible. Sardar, Viji and Faiza share one role. Viji is said to have 'sacrificed' himself, but his death is not stated outright, so it is not an event. Event 8: how Sardar learns it is not clear."
+}

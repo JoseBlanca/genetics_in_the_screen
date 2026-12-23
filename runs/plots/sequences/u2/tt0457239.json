@@ -1,0 +1,179 @@
+{
+ "imdb_id": "tt0457239",
+ "title": "The Fugitives",
+ "retelling": "A company secretly copies a scientist's gifted child as part of a plan to produce perfect children. The child overhears that the company is interested in them, takes the files of the work and runs away with a friend, pursued by the company's agents. They find the copies, and the child learns that they are the original from which the copies were made. The company forces the parent to work for it and gets the files back by leaving the child's sibling injured until they are handed over. One copy gives an organ to save the sibling. The friend shows the copies to the backers and the press, the head of the company slips away, and the family takes in the copy.",
+ "cast": [
+  {
+   "role": "COMPANY_MAKER",
+   "who": "EmbroGen: its head Salko, the operatives Lomas and Boyer, and Uncle Harry, who works with them",
+   "from_event": 1
+  },
+  {
+   "role": "ORIGINAL",
+   "who": "Jay Keaton",
+   "from_event": 1
+  },
+  {
+   "role": "COPY",
+   "who": "J2 and the other clones of Jay",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Mel Banks, Jay's friend, and Maggie Wych",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Marshall Keaton, Jay's father (with Lorraine, his mother)",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Fleecey, Jay's sister",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the files on the memory stick and the Eden II project",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "ORIGINAL",
+ "events": [
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "copies",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "EmbroGen clones Jay as part of its project to create perfect children."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jay overhears his father discussing him with EmbroGen's operatives, copies the files onto a memory stick and runs away."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "hunts",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lomas and Boyer pursue Jay and Mel."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Lomas takes Mel to EmbroGen's underground laboratory."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Mel sees Jay's face at the cell windows and finds that EmbroGen has cloned him."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "frees",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jay gets into the laboratory disguised as a clone and gets Mel out."
+  },
+  {
+   "agent": "ORIGINAL",
+   "verb": "learns_origin",
+   "patient": "ORIGINAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Jay learns from Harry that he is not a clone but the original blueprint, and a chimera."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "commands",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Salko makes Marshall work on the project."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Fleecey is hit by the operatives' car, and Lomas takes the memory stick from Jay in exchange for calling an ambulance."
+  },
+  {
+   "agent": "COPY",
+   "verb": "saves",
+   "patient": "OTHER_KIN",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "J2 gives one of his kidneys to Fleecey."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Marshall tries to sabotage the computer system of Eden II."
+  },
+  {
+   "agent": "HERO",
+   "verb": "reveals",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Mel leads the clones in front of the backers and the press during Salko's presentation."
+  },
+  {
+   "agent": "COMPANY_MAKER",
+   "verb": "escapes",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Salko is driven away by police officers who are Lomas and Boyer in disguise."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "loves",
+   "patient": "COPY",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Keatons take J2 into the family, and Maggie takes in nine other clones."
+  }
+ ],
+ "missing": [
+  {
+   "event": 9,
+   "wanted": "extorts",
+   "why": "The files are obtained by withholding help from an injured child; 'steals' loses the threat."
+  }
+ ],
+ "notes": "Marshall's original part in the making is not stated (the enrichment corrects the dossier on this), so he is PARENT and not SCIENTIST_MAKER. Jay is also a chimera, but nobody is said to have made him one, so he is ORIGINAL. Event 11: the sources call it an attempt, thwarted, but later speak of the system as sabotaged; whether Eden II is finished is open, and it is coded as tried. Event 10: the offer comes before the exposure and the recovery after it. Event 1: the purpose is that given for the Eden project as a whole."
+}

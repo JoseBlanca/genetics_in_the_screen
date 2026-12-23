@@ -1,0 +1,179 @@
+{
+ "imdb_id": "tt1136608",
+ "title": "District 9",
+ "retelling": "A stranded people is confined in a camp, and a company is hired to move them out. The employee who leads the eviction is accidentally exposed to a fluid of theirs and starts turning into one of them. His employer tests him and orders his body cut up for its value, and he escapes and is hunted. One of the confined shelters him and promises a cure in return for help. He first betrays his ally out of impatience, then goes back to save him and lets him leave. He is left fully transformed, hoping for the cure and for his wife.",
+ "cast": [
+  {
+   "role": "STATE_POWER",
+   "who": "the government",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "the aliens, above all Christopher Johnson and his son",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "MNU, its director Piet Smit and its mercenaries",
+   "from_event": 1
+  },
+  {
+   "role": "COMPANY_POWER",
+   "who": "Wikus van de Merwe, as MNU's agent",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Wikus, turning into an alien",
+   "from_event": 3
+  },
+  {
+   "role": "WORK",
+   "who": "the alien fuel held in MNU's laboratory",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "STATE_POWER",
+   "verb": "confines",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The government confines the stranded aliens in the camp District 9."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "condemns",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "MNU, with Wikus in charge, starts evicting the aliens to a camp outside the city."
+  },
+  {
+   "agent": "CHANCE",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "accident",
+   "key": true,
+   "what": "Wikus accidentally sprays himself with the aliens' black fluid and starts turning into one of them."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "experiments_on",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "MNU's laboratory tests Wikus and finds that his hybrid DNA lets him fire alien weapons."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "harvests",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Smit orders Wikus's organs and tissues taken, knowing that he will not survive, but he gets away."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "escapes",
+   "patient": "COMPANY_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wikus overpowers the laboratory staff and flees to District 9."
+  },
+  {
+   "agent": "COMPANY_POWER",
+   "verb": "hunts",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "MNU spreads a false story about a contagious disease and pursues him."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "helps",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Christopher takes him in and offers a cure on the mothership if the fuel is recovered."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Wikus and Christopher raid MNU's headquarters and take back the fuel."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "betrays",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Told that his cure must wait three years, Wikus knocks Christopher out and tries to fly off alone."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wikus comes back to rescue Christopher from the mercenaries and holds them off."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "saves",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Several aliens kill the mercenary Venter as he is about to execute Wikus."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "escapes",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Christopher and his son reach the mothership and leave, with a promise to return and cure Wikus."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Wikus becomes fully alien and makes metal flowers for his wife."
+  }
+ ],
+ "missing": [
+  {
+   "event": 1,
+   "wanted": "a role for a people of another kind",
+   "why": "The aliens are not a variant among humans; BORN_DIFFERENT is the closest term for a group set apart by birth."
+  },
+  {
+   "event": 8,
+   "wanted": "promises or bargains",
+   "why": "The help is an exchange: the fuel for a cure."
+  }
+ ],
+ "notes": "CHANGED or BORN_DIFFERENT for Wikus: the fluid is an alien product and the exposure an accident; he is an existing person altered, so CHANGED, with CHANCE as the agent. The aliens who made the fluid did not mean it to alter anyone, so they are not makers. Left out: the gang that wants to eat his arm, the capture by the mercenaries, and the later exposure of MNU's experiments."
+}

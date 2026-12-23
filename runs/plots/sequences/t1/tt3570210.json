@@ -1,0 +1,153 @@
+{
+ "imdb_id": "tt3570210",
+ "title": "The Last Chance",
+ "retelling": "Scientists seeking a perfect vaccine create a germ that turns the vaccinated into violent, altered beings, and the healthy survive in hiding. A researcher says he has found an object that cures the infected, but the altered have taken it. A soldier leads a party to recover it, while the researcher conceals that he has stopped taking the drug that protects him. He turns into one of the altered, now more intelligent, and leads them, declaring that humanity must pay for what it made. The soldier overcomes him, and the survivors leave their refuge.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "the scientists of the past who made the vaccine",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "the Scavenger virus",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the Scavs, people turned by the vaccine and the virus",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the survivors in the bunkers",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the crystal and the cure sought from it",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Sergeant Kelly and his squad",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Dr. Reinold, who seeks a cure",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Dr. Reinold, turned into a Scav leader",
+   "from_event": 6
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "cure",
+   "key": true,
+   "what": "Scientists combine viruses with DNA to make a perfect vaccine and create the Scavenger virus."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The vaccinated and the infected turn into the violent Scavs, and the healthy hide underground."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "steals",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The Scavs overrun Reinold's bunker and take the crystal that he says was curing his patients."
+  },
+  {
+   "agent": "HERO",
+   "verb": "helps",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Kelly's squad takes Reinold on an expedition to recover the crystal."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hides_secret",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Reinold says he has taken his protective serum, but he has stopped injecting it."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Reinold turns into a Scav."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Kelly learns that Reinold's serum vials are full and that he was not taking his doses."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "condemns",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Leading the more intelligent Scavs, Reinold declares that humans created the virus and must pay the price."
+  },
+  {
+   "agent": "HERO",
+   "verb": "defeats",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Kelly overcomes Reinold in the last fight."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "escapes",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The bunker is closed for good and its people leave for the surface."
+  }
+ ],
+ "missing": [
+  {
+   "event": 4,
+   "wanted": "seeks",
+   "why": "The party sets out to find and bring back a thing; 'helps' only says that the soldiers join the scientist."
+  },
+  {
+   "event": 10,
+   "wanted": "returns or starts again",
+   "why": "The people leave their refuge to live outside again, which is not getting away from a captor."
+  }
+ ],
+ "notes": "Thin on the order of the middle: the dossier does not say whether the full vials are found before or after Reinold turns, nor whether the crystal is recovered and what becomes of it, nor whether Reinold dies. Reinold is HERO while he seeks a cure and CHANGED from event 6. The crystal is coded as WORK. The vaccinated could also be coded as 'SCIENTIST_MAKER alters CHANGED'; the making of the germ was chosen so as to write that turn once."
+}

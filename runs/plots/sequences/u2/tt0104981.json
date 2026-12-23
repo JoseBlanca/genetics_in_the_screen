@@ -1,0 +1,167 @@
+{
+ "imdb_id": "tt0104981",
+ "title": "Neon City",
+ "retelling": "A scientist's work has damaged the world and left many people changed. The authorities take away a couple's child, judged defective, who dies, and sterilise the mother; the couple breaks up. Years later the father, escorting a prisoner, travels with a group that includes his former wife and the scientist in disguise. They survive attacks by the changed, helped by the scientist. A murderer in the group kills the former wife, and the father kills the murderer. At the end of the journey he confronts the official who took his child, but the prisoner calms him and they leave together.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Xander, travelling as Wing",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "the mutants, among them the raiders",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the Authority and Jenkins, once its genetic prosecutor, now police captain",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_SUSPECT",
+   "who": "the son of Stark and Sandy, judged a mutant",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Harry Stark, the boy's father",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Sandy, Stark's ex-wife and the boy's mother",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the passengers of the transport",
+   "from_event": 1
+  },
+  {
+   "role": "RIVAL",
+   "who": "Tom, a serial killer who passes as a doctor",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Reno, Stark's prisoner",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "PARENT",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "other",
+   "key": false,
+   "what": "Xander's experiments damage the environment, and people become mutants."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "kills",
+   "patient": "BORN_SUSPECT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Authority judges the couple's son a mutant and takes him away, and he dies."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "bars_birth",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Authority sterilises Sandy."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "abandons",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Stark, who suspects that Sandy falsified her medical papers, breaks with her."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Mutant raiders attack the transport to Neon City."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Bulk, a passenger, realises that Wing is Dr. Xander."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Xander improvises a weapon that saves the transport."
+  },
+  {
+   "agent": "RIVAL",
+   "verb": "kills",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Tom gives Sandy a fatal overdose."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "kills",
+   "patient": "RIVAL",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Stark kills Tom."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "attacks",
+   "patient": "STATE_POWER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Stark faces Jenkins to make him pay for his son's death."
+  },
+  {
+   "agent": "HERO",
+   "verb": "helps",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Reno calms Stark and they leave together."
+  }
+ ],
+ "missing": [
+  {
+   "event": 8,
+   "wanted": "a role for a villain with no link to the being or the work",
+   "why": "The killer is no one's rival; RIVAL is the closest."
+  },
+  {
+   "event": 11,
+   "wanted": "calms / talks someone out of revenge",
+   "why": "'helps' does not say that a revenge is given up."
+  }
+ ],
+ "notes": "The story is mostly a journey; the conflict with the authority is told in dialogue as backstory and closes the film. Stark could also be HERO; he is PARENT because his quarrel with Jenkins is about his son. Sandy is LOVER to keep the two parents apart. Event 2: the son was taken away and Stark found his grave; how he died is not stated, and 'kills' follows Stark's words. Event 4: that Stark ended the marriage is inferred from 'ex-wife' and his suspicion. Event 1: Xander says he wanted to solve the world's problems or end the war, so 'other'; the link from his work to the mutants goes through the ecological damage. Event 6 may overlap with the raids in time."
+}

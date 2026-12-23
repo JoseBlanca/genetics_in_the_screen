@@ -1,0 +1,175 @@
+{
+ "imdb_id": "tt0109791",
+ "title": "Felidae (1994)",
+ "retelling": "A researcher tests a product on captives, who die in agony, until one survivor kills him. The survivor learns the laws of heredity and secretly breeds a pure, ancient stock meant to replace the present one and wipe out its masters, killing whoever does not fit the plan. A newcomer investigates the murders, is chased by a sect that worships the survivor as a martyr, and uncovers the old laboratory and the breeding. He discovers that a learned elder who has been helping him is the killer. The killer, near death, wants him as his heir, but he erases the records and kills him in a fight. The newcomer saves a companion from the fire that destroys the rest.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Professor Preterius, the head of the laboratory",
+   "from_event": 1
+  },
+  {
+   "role": "BORN_DIFFERENT",
+   "who": "Claudandus, the test subject whose genes let him survive",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Claudandus, known as Pascal, now the breeder",
+   "from_event": 3
+  },
+  {
+   "role": "BRED",
+   "who": "The new breed with ancient traits",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "The cats of the district: the victims, and Bluebeard",
+   "from_event": 1
+  },
+  {
+   "role": "GROUP_POWER",
+   "who": "Joker and the Claudandus sect",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Francis",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "The breeding programme and its computer records",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "experiments_on",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Preterius tests a tissue glue on stray cats; Claudandus alone survives."
+  },
+  {
+   "agent": "BORN_DIFFERENT",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Claudandus kills Preterius, and the laboratory closes."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "breeds",
+   "patient": "BRED",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "Claudandus learns Mendel's laws and breeds cats back towards their wild ancestor, to do away with humanity."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Claudandus kills hundreds of cats who are unfit for his programme or will not comply."
+  },
+  {
+   "agent": "GROUP_POWER",
+   "verb": "hunts",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Francis spies on the sect that worships Claudandus and is chased over the rooftops."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "BORN_DIFFERENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Francis finds a recording that shows what was done to Claudandus in the laboratory."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Francis works out from Mendel's laws that cats are being bred back to their original form."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "GROUP_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Claudandus kills Joker, his helper, so that he cannot talk."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Francis confronts Pascal, who admits that he is Claudandus and the killer."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "commands",
+   "patient": "HERO",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Claudandus, dying of cancer, names Francis his successor, and Francis refuses."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Francis deletes the records of the breeding programme."
+  },
+  {
+   "agent": "HERO",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Francis kills Claudandus in a fight that sets the house on fire."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Francis rescues the injured Bluebeard from the flames."
+  }
+ ],
+ "missing": [
+  {
+   "event": 10,
+   "wanted": "a verb for tempting or naming an heir",
+   "why": "Claudandus offers his work rather than giving an order; commands is only the closest."
+  }
+ ],
+ "notes": "SCIENTIST_MAKER is Preterius in events 1 and 2 and Claudandus from event 3. Preterius is given it because he ran a breeding programme for his test animals, although he did not make the new breed. Claudandus begins as BORN_DIFFERENT because the recording calls him a mutation; CHANGED by the experiments is the other reading. The why of event 3 could also be power, since the breed is meant to wipe out humanity. Sources differ on Joker's death: killed to silence him, for refusing, or with his consent. The order of events 7 and 8 is not certain."
+}

@@ -1,0 +1,157 @@
+{
+ "imdb_id": "tt1160419",
+ "title": "Dune",
+ "retelling": "A secret order has crossed bloodlines for centuries to produce a guiding superior being. One of its members disobeys it and bears a son, who is tested and learns that he is a product of the plan. His father is sent to rule a hostile land as a trap; a member of the household betrays them, and rival rulers destroy the family. The son and his mother escape, and a loyal protector dies to save them. He wins a duel to the death and is taken in by the local people.",
+ "cast": [
+  {
+   "role": "BRED",
+   "who": "Paul Atreides",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_MAKER",
+   "who": "the Bene Gesserit and Reverend Mother Mohiam",
+   "from_event": 1
+  },
+  {
+   "role": "PARENT",
+   "who": "Lady Jessica and Duke Leto",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the Emperor, Baron Harkonnen and their troops",
+   "from_event": 1
+  },
+  {
+   "role": "OTHER_KIN",
+   "who": "Dr Yueh, the household's doctor and friend",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "Duncan Idaho",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the Fremen, among them Jamis and Stilgar",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "BRED",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "breeds",
+   "patient": "BRED",
+   "tried": false,
+   "why": "better_people",
+   "key": true,
+   "what": "The Bene Gesserit cross bloodlines for centuries to bring forth the Kwisatz Haderach."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "disobeys",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Jessica, told to bear a daughter, bears a son, Paul."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "experiments_on",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Mohiam puts Paul through a test that would kill him if he failed, and he passes."
+  },
+  {
+   "agent": "BRED",
+   "verb": "learns_origin",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Paul learns from Jessica that the order has crossed bloodlines to produce someone like him."
+  },
+  {
+   "agent": "OTHER_KIN",
+   "verb": "betrays",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Yueh lowers the shields and hands Leto over to the Harkonnens."
+  },
+  {
+   "agent": "STATE_POWER",
+   "verb": "defeats",
+   "patient": "PARENT",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Harkonnens and the Emperor's troops destroy House Atreides."
+  },
+  {
+   "agent": "PARENT",
+   "verb": "kills",
+   "patient": "STATE_POWER",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The captive Leto releases poison gas and dies, but the Baron survives."
+  },
+  {
+   "agent": "BRED",
+   "verb": "escapes",
+   "patient": "STATE_POWER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Paul and Jessica, sent to die in the desert, overpower their captors and get away."
+  },
+  {
+   "agent": "HERO",
+   "verb": "saves",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Duncan dies holding back the soldiers so that Paul and Jessica can flee."
+  },
+  {
+   "agent": "BRED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Paul accepts Jamis's challenge and kills him in the duel."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "recognises",
+   "patient": "BRED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Fremen let Paul and Jessica join them."
+  }
+ ],
+ "missing": [
+  {
+   "event": 3,
+   "wanted": "puts to a trial",
+   "why": "The ordeal tests character, not genes, and is not research; tests and experiments_on both miss it."
+  },
+  {
+   "event": 5,
+   "wanted": "a role for a servant or ally who turns traitor",
+   "why": "Yueh is no kin; OTHER_KIN is the closest."
+  }
+ ],
+ "notes": "Jessica is coded PARENT, although she takes part in the plan and hoped to bear the chosen one (FAMILY_MAKER was the alternative). The Bene Gesserit are a secret group that makes, so STATE_MAKER. The programme is the thread of genetics, but the feud of the houses has as much weight in the plot. Whether Paul is the being they wanted is left open. Paul's visions of a war in his name are not coded: no term fits a foreseen future."
+}

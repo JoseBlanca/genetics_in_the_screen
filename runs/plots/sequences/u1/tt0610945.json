@@ -1,0 +1,128 @@
+{
+ "imdb_id": "tt0610945",
+ "title": "The Incredible Hulk: Man to Man, Beast to Beast",
+ "retelling": "A scientist experiments on himself and is changed into a beast, more and more often. A man with the same affliction comes to him for a cure and discovers his secret. The scientist tries to cure them both, but the attempt fails and he becomes a beast for good. He attacks the other man, and a child is put in danger; the other changed man saves the child, and is accepted by the child's father. The scientist, ashamed, goes away to live alone.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Walter Langkowski",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Bruce Banner, the Hulk",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "Walter Langkowski as Sasquatch",
+   "from_event": 2
+  },
+  {
+   "role": "PEOPLE",
+   "who": "the boy Taylor, his father and the townspeople",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "CHANGED",
+ "events": [
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "alters",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "knowledge",
+   "key": true,
+   "what": "Walter exposes himself to gamma rays to make a breakthrough and is mutated."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Walter turns into Sasquatch, more often and more severely each time."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "attacks",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The townspeople attack the Hulk, taking him for the Sasquatch."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "learns_secret",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Banner, who came to Walter for a cure, finds his video journal and learns that he is a beast too."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "heals",
+   "patient": "CHANGED",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Walter tries to cure himself and Banner, and the machine overloads and explodes."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "transforms",
+   "patient": "-",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Walter becomes Sasquatch for ever."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "attacks",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Sasquatch blames the Hulk and fights him, and the boy Taylor is hurt."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "saves",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Hulk saves Taylor from the Sasquatch."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "recognises",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Taylor's father sees that the Hulk protected his son."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "abandons",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Walter, sorry for hurting the child, exiles himself to the wilderness."
+  }
+ ],
+ "missing": [
+  {
+   "event": 10,
+   "wanted": "exiles himself",
+   "why": "'abandons' needs someone who is left; here he withdraws from everybody out of guilt."
+  }
+ ],
+ "notes": "Banner and the changed Walter are both CHANGED, so many events read CHANGED verb CHANGED. Walter still acts as a scientist in event 5, but his role changed at event 2. Event 4 could be 'learns_origin', but Banner learns what Walter did and hid, not his blood or genes. How Banner was changed is not in the dossier and is not coded. Who destroys the machine is disputed between the sources. The place of event 3 follows the enrichment."
+}

@@ -1,0 +1,164 @@
+{
+ "imdb_id": "tt0069895",
+ "title": "The Crazies (1973)",
+ "retelling": "An army makes a germ as a weapon, and an accident lets it loose on a community. Those it infects die or turn into mad killers. The army shuts everyone in and shoots those who try to leave, while one man flees with his pregnant lover and some friends. The friends and the lover turn and are killed one by one, and he gives himself up, hiding that he is immune. One of the germ's makers, brought in by force, believes he has found a cure, but he dies in the chaos and his samples are lost. The germ appears in another place.",
+ "cast": [
+  {
+   "role": "STATE_MAKER",
+   "who": "The U.S. Army and government: Colonel Peckem, Major Ryder and the soldiers",
+   "from_event": 1
+  },
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr. Watts, one of the developers of Trixie",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "The virus Trixie",
+   "from_event": 1
+  },
+  {
+   "role": "CHANGED",
+   "who": "The infected who go mad, among them the arsonist and Clank",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "The townspeople",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "David",
+   "from_event": 1
+  },
+  {
+   "role": "LOVER",
+   "who": "Judy, David's pregnant girlfriend",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": false,
+   "what": "The army has Watts's team develop the virus Trixie as a weapon."
+  },
+  {
+   "agent": "GERM",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "An Army plane carrying Trixie crashes near Evans City and the virus gets into the water."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The townspeople catch the virus, which kills them or drives them mad."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The infected turn homicidal; one man kills his wife and burns down his house."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Soldiers quarantine the town, herd the people into the high school and shoot those who try to leave."
+  },
+  {
+   "agent": "HERO",
+   "verb": "escapes",
+   "patient": "STATE_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David, Judy, Clank, Kathy and Artie slip past the soldiers through the woods."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "kills",
+   "patient": "CHANGED",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Soldiers kill the infected Kathy, and then Clank, who holds them off so that David and Judy can get away."
+  },
+  {
+   "agent": "PEOPLE",
+   "verb": "kills",
+   "patient": "LOVER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Armed civilians kill Judy, who is by now visibly infected."
+  },
+  {
+   "agent": "STATE_MAKER",
+   "verb": "confines",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David surrenders and is taken into custody."
+  },
+  {
+   "agent": "HERO",
+   "verb": "hides_secret",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "David realises that he is immune and tells no one."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "heals",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Watts believes he has found a cure, but it never reaches anyone."
+  },
+  {
+   "agent": "CHANGED",
+   "verb": "kills",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Watts dies and his samples are destroyed in a stampede of infected people breaking out of quarantine."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Symptoms are reported in Louisville, and Peckem is sent there."
+  }
+ ],
+ "missing": [],
+ "notes": "The mad infected are coded CHANGED, because the germ turns them into killers; they could be PEOPLE if this is read as mere sickness. Judy is infected too but stays LOVER. Sources differ on Watts's death: a stampede of the infected (followed here), or soldiers who take him for infected and a fall on the stairs. Whether his cure would have worked is never tested; it is marked tried because it is lost. The order of David's discovery and Watts's death is not certain."
+}

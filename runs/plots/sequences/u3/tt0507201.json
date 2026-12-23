@@ -1,0 +1,147 @@
+{
+ "imdb_id": "tt0507201",
+ "title": "X-Virus",
+ "retelling": "A doctor whose drug was rejected and whose licence was taken fakes his own death and works in secret. He makes a deadly germ and the only protection against it, so that the world will have to recognise him. He kills a businessman who wants to hand the work to the government. The victim's son and a friend find that the germ was made by someone, and the trail leads to the maker, who captures the friend and experiments on him. The friend's team burns the laboratory and destroys the last sample as the maker threatens a crowd with it.",
+ "cast": [
+  {
+   "role": "SCIENTIST_MAKER",
+   "who": "Dr Saunders",
+   "from_event": 1
+  },
+  {
+   "role": "GERM",
+   "who": "Virus X",
+   "from_event": 1
+  },
+  {
+   "role": "HERO",
+   "who": "St. John Hawke and the Airwolf crew; Tim Shimizu, the victim's son and a doctor",
+   "from_event": 1
+  },
+  {
+   "role": "PEOPLE",
+   "who": "Shimizu senior, the businessman; the crowd on the waterfront",
+   "from_event": 1
+  },
+  {
+   "role": "STATE_POWER",
+   "who": "the government that took Saunders' licence",
+   "from_event": 1
+  },
+  {
+   "role": "WORK",
+   "who": "the hidden laboratory",
+   "from_event": 1
+  }
+ ],
+ "whose_story": "HERO",
+ "events": [
+  {
+   "agent": "STATE_POWER",
+   "verb": "condemns",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "The government takes Saunders' licence after his drug destroys the test animals' minds."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "hides_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Saunders fakes his suicide and goes on working in a hidden laboratory."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "makes",
+   "patient": "GERM",
+   "tried": false,
+   "why": "power",
+   "key": true,
+   "what": "Saunders engineers a deadly virus, and its only vaccine, to be recognised and demand what he wants."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "kills",
+   "patient": "PEOPLE",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Saunders kills Shimizu, who wants to take the serum to the government."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_origin",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Tim examines his father's blood and finds that the virus was genetically engineered."
+  },
+  {
+   "agent": "GERM",
+   "verb": "infects",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Tim is infected in the laboratory and quarantined."
+  },
+  {
+   "agent": "HERO",
+   "verb": "learns_secret",
+   "patient": "SCIENTIST_MAKER",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The investigation finds that Saunders is alive and is behind the virus."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "experiments_on",
+   "patient": "HERO",
+   "tried": false,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Saunders holds St. John captive and uses him as a test subject."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "WORK",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "The Airwolf crew burn the laboratory."
+  },
+  {
+   "agent": "SCIENTIST_MAKER",
+   "verb": "attacks",
+   "patient": "PEOPLE",
+   "tried": true,
+   "why": "not_applicable",
+   "key": false,
+   "what": "Saunders threatens a crowd on the waterfront with the last thawing vial."
+  },
+  {
+   "agent": "HERO",
+   "verb": "destroys",
+   "patient": "GERM",
+   "tried": false,
+   "why": "not_applicable",
+   "key": true,
+   "what": "Airwolf's laser destroys the vial."
+  }
+ ],
+ "missing": [
+  {
+   "event": 10,
+   "wanted": "threatens",
+   "why": "He holds the vial over the crowd; attacks (tried) says more than the dossier does."
+  }
+ ],
+ "notes": "Thin dossier: an episode-guide paragraph and unlabelled dialogue. The exact order of events 5 to 8 is inferred. What happens to Saunders and how Tim recovers are not stated. The motive is recognition and revenge as much as power. The closing irony, that the vaccine works against malaria, is left out as an epilogue."
+}
