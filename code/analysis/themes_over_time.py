@@ -1,14 +1,14 @@
 """Themes of genetics fiction over time: the number of works per period, and the share of each period's
-works that carry four themes, one panel per theme on a shared time axis, each with an event.
+works that carry four themes, one panel per theme on a shared time axis, each with its events.
 
 Population: every entry of the database in the scope of the draws (not a documentary; in the genetics
 group with genetics as the plot's theme, or in the eugenics or nature-nurture group), coded or not.
 Unit: the work; a series and its episodes are one work (as in the draws), dated by the earliest year
 among them and carrying the union of their tags. Themes: the entries' thematic tags (AI-assigned, about
 a third double-coded, none reviewed by the curator); "eugenics or nature vs nurture" is a work with
-either tag (the curator, 2026-12-22). The themes are shown in the order of their peaks, each with an
-event placed on the point of the period that contains it (the curator's choices, 2026-12-22). Plain
-counts.
+either tag (the curator, 2026-12-22). The themes are shown in the order of their peaks, each with its
+events placed on the point of the period that contains them (the curator's choices, 2026-12-22; cloning's
+2026-12-23). Plain counts.
 
 Reads the population snapshot (`inputs/population.csv`, one row per entry). Writes:
 - `themes_over_time.svg`: the chart;
@@ -86,55 +86,63 @@ PERIODS: tuple[tuple[str, int], ...] = (
     ("2010s", 2010),
     ("2020s", 2020),
 )
+EVENT_LINE = 13  # px between the labels of two events of a panel
 SMALL_PERIOD = 20  # works; a period with fewer is drawn hollow (guessed, not measured)
+
+
+@dataclass(frozen=True, slots=True)
+class Event:
+    """Something that happened in the world, marked on a theme's panel."""
+
+    year: int
+    label: str
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Theme:
-    """A theme: the tags that give it, its colour, and the event marked on its panel."""
+    """A theme: the tags that give it, its colour, and the events marked on its panel, in time order."""
 
     key: str
     name: str
     tags: frozenset[str]
     colour: str
-    event_year: int
-    event: str
+    events: tuple[Event, ...]
 
 
-# In the order of their peaks, with their events (the curator, 2026-12-22). Colours: the dataviz
-# palette's categorical slots.
+# In the order of their peaks, with their events (the curator, 2026-12-22). Cloning's events replace the
+# first test-tube baby of 1978, which most of the decade's cloning works precede (the curator, 2026-12-23).
+# Colours: the dataviz palette's categorical slots.
 THEMES: tuple[Theme, ...] = (
     Theme(
         key="eugenics_or_nature_nurture",
         name="Eugenics or nature vs nurture",
         tags=frozenset({"eugenics", "nature_nurture"}),
         colour="#257de0",
-        event_year=1946,
-        event="1946-47 Nuremberg Doctors' Trial",
+        events=(Event(1946, "1946-47 Nuremberg Doctors' Trial"),),
     ),
     Theme(
         key="mutants",
         name="Mutants",
         tags=frozenset({"mutants"}),
         colour="#f2a600",
-        event_year=1952,
-        event="1952 first H-bomb test",
+        events=(Event(1952, "1952 first H-bomb test"),),
     ),
     Theme(
         key="cloning",
         name="Cloning",
         tags=frozenset({"cloning"}),
         colour="#00b894",
-        event_year=1978,
-        event="1978 first test-tube baby",
+        events=(
+            Event(1971, "1971 Watson: “Moving Toward the Clonal Man”"),
+            Event(1997, "1997 Dolly the sheep announced"),
+        ),
     ),
     Theme(
         key="genetic_engineering",
         name="Genetic engineering",
         tags=frozenset({"genetic_engineering"}),
         colour="#f47230",
-        event_year=1975,
-        event="1975 Asilomar: recombinant DNA reaches the news",
+        events=(Event(1975, "1975 Asilomar: recombinant DNA reaches the news"),),
     ),
 )
 
@@ -356,25 +364,27 @@ def _format_panel(
     return parts, ys
 
 
-def _format_event(y0: float, ys: Sequence[float], theme: Theme) -> list[str]:
+def _format_event(y0: float, ys: Sequence[float], event: Event, n_later: int) -> list[str]:
     """A dashed arrow onto the point of the event's period, its label beside it; from below when the
-    point is near the panel's top."""
-    j = [name for name, _ in PERIODS].index(get_period(theme.event_year))
+    point is near the panel's top. The label is raised a line for each later event of the panel, to
+    stay clear of its label."""
+    j = [name for name, _ in PERIODS].index(get_period(event.year))
     x, y_point = _calc_xs()[j], ys[j]
+    raised = n_later * EVENT_LINE
     dash = "stroke='#3d3d3d' stroke-width='1.3' stroke-dasharray='3 2'"
     head = "fill='none' stroke='#3d3d3d' stroke-width='1.5'"
-    label = f"font-size='11' font-style='italic' fill='#3d3d3d'>{theme.event}</text>"
+    label = f"font-size='11' font-style='italic' fill='#3d3d3d'>{event.label}</text>"
     if y_point - y0 < ROOM_ABOVE:
         bottom = y0 + PANEL
         return [
             f"<path d='M {x:.1f} {bottom:.1f} L {x:.1f} {y_point + 18:.1f}' {dash}/>",
             f"<path d='M {x - 4:.1f} {y_point + 22:.1f} L {x:.1f} {y_point + 15:.1f} L {x + 4:.1f} {y_point + 22:.1f}' {head}/>",
-            f"<text x='{x + 6:.1f}' y='{bottom - 6:.1f}' {label}",
+            f"<text x='{x + 6:.1f}' y='{bottom - 6 - raised:.1f}' {label}",
         ]
     return [
-        f"<path d='M {x:.1f} {y0:.1f} L {x:.1f} {y_point - 20:.1f}' {dash}/>",
+        f"<path d='M {x:.1f} {y0 - raised:.1f} L {x:.1f} {y_point - 20:.1f}' {dash}/>",
         f"<path d='M {x - 4:.1f} {y_point - 24:.1f} L {x:.1f} {y_point - 17:.1f} L {x + 4:.1f} {y_point - 24:.1f}' {head}/>",
-        f"<text x='{x + 6:.1f}' y='{y0 - 2:.1f}' {label}",
+        f"<text x='{x + 6:.1f}' y='{y0 - 2 - raised:.1f}' {label}",
     ]
 
 
@@ -386,7 +396,7 @@ def _get_n_period(table: pd.DataFrame) -> list[int]:
 
 
 def _format_theme_panels(table: pd.DataFrame, n_period: Sequence[int]) -> tuple[list[str], float]:
-    """The theme panels under the works panel, each with its event; and the bottom of the last."""
+    """The theme panels under the works panel, each with its events; and the bottom of the last."""
     periods = [name for name, _ in PERIODS]
     hollow = [n < SMALL_PERIOD for n in n_period]
     parts: list[str] = []
@@ -415,7 +425,9 @@ def _format_theme_panels(table: pd.DataFrame, n_period: Sequence[int]) -> tuple[
             ticks=[(0, "0%"), (SHARE_MAX / 2, f"{SHARE_MAX / 2:.0%}"), (SHARE_MAX, f"{SHARE_MAX:.0%}")],
             hollow=hollow,
         )
-        parts += panel + _format_event(y0, ys, theme)
+        parts += panel
+        for n_later, event in enumerate(reversed(theme.events)):
+            parts += _format_event(y0, ys, event, n_later)
     return parts, y0 + PANEL
 
 
@@ -505,8 +517,8 @@ def format_readme(*, n_entries: int, left_out: dict[str, int], n_works: int, n_p
         "  2026-12-22). A work can carry several themes, so the panels do not add up.",
         "- The whole database, not the coded sample: what the collection holds, not all fiction ever made.",
         "- Periods: the decades, those before 1960 merged" + (f"; {small}." if small else "."),
-        "- Events (the curator, 2026-12-22), each on the point of its period: "
-        + "; ".join(f"{theme.name}: {theme.event}" for theme in THEMES)
+        "- Events (the curator, 2026-12-22; cloning's 2026-12-23), each on the point of its period: "
+        + "; ".join(f"{theme.name}: {', '.join(event.label for event in theme.events)}" for theme in THEMES)
         + ".",
         "- `themes_by_period.csv`: one row per period and theme, in the order of the chart. Plain counts.",
     ]

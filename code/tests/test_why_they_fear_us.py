@@ -164,7 +164,7 @@ def test_an_analysis_command_passes_its_inputs_inside_the_build() -> None:
 
 
 def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
-    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE}
+    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE, W.NGRAM_FILE}
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
 
 
@@ -223,3 +223,18 @@ def test_an_entry_without_a_proper_scope_or_series_raises_naming_it() -> None:
         W.make_population([entry])
     with pytest.raises(TypeError, match="tt8"):
         W.make_population([{**entry, "imdb_id": "tt8", "type": "film", "scope": "pending"}])
+
+
+def test_the_topics_in_books_and_films_get_the_population_and_the_shares() -> None:
+    books = next(analysis for analysis in W.ANALYSES if analysis.name == "books_and_films")
+    assert W.make_command(books, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/analysis/topics_books_films.py",
+        "--population",
+        "/b/inputs/population.csv",
+        "--shares",
+        "/b/inputs/ngram.csv",
+        "--out",
+        "/b/books_and_films",
+    )

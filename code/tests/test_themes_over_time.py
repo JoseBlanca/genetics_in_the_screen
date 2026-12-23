@@ -123,11 +123,11 @@ def test_the_themes_are_in_the_order_of_their_peaks_with_their_events() -> None:
         "cloning",
         "genetic_engineering",
     ]
-    assert [(theme.event_year, T.get_period(theme.event_year)) for theme in T.THEMES] == [
-        (1946, "before 1960"),
-        (1952, "before 1960"),
-        (1978, "1970s"),
-        (1975, "1970s"),
+    assert [[(event.year, T.get_period(event.year)) for event in theme.events] for theme in T.THEMES] == [
+        [(1946, "before 1960")],
+        [(1952, "before 1960")],
+        [(1971, "1970s"), (1997, "1990s")],
+        [(1975, "1970s")],
     ]
 
 
@@ -184,7 +184,11 @@ def test_run_writes_the_chart_the_table_and_the_readme(tmp_path: Path) -> None:
     # events on the point of their period: from below when the point is near the top, else from above
     assert "M 278.0 348.0 L 278.0 306.0" in svg  # Nuremberg, eugenics panel, from below
     assert "M 278.0 388.0 L 278.0 464.0" in svg  # H-bomb, mutants panel at 0%, from above
-    assert "M 402.0 620.0 L 402.0 558.0" in svg  # test-tube baby, cloning at 67%, from below
+    assert "M 402.0 620.0 L 402.0 558.0" in svg  # Watson, cloning at 67%, from below
+    # the label of the first of two events sits a line (13) higher, clear of the second's
+    assert "<text x='408.0' y='601.0' font-size='11' font-style='italic' fill='#3d3d3d'>1971 Watson" in svg
+    assert "M 526.0 524.0 L 526.0 600.0" in svg  # Dolly, cloning at 0% in the 1990s, from above
+    assert "<text x='532.0' y='522.0' font-size='11' font-style='italic' fill='#3d3d3d'>1997 Dolly" in svg
     assert "M 402.0 660.0 L 402.0 696.0" in svg  # Asilomar, genetic engineering at 33%, from above
     readme = (out / "README.md").read_text(encoding="utf-8")
     assert "5 works from 6 entries in scope" in readme
@@ -194,6 +198,22 @@ def test_run_writes_the_chart_the_table_and_the_readme(tmp_path: Path) -> None:
     )
     assert "several themes" in readme
     assert "before 1960 (2)" in readme
+
+
+def test_two_events_from_above_have_their_labels_a_line_apart(tmp_path: Path) -> None:
+    # As on the real data: cloning low in both periods (1 work of 4), both arrows from above.
+    years = [1975, 1995] * 3
+    rows = [f"tt{i},film,{year},no,genetics,plot_theme,{NA},heredity" for i, year in enumerate(years)]
+    rows += [f"tt{year},film,{year},no,genetics,plot_theme,{NA},cloning" for year in (1975, 1995)]
+    T.run(population=_write(tmp_path / "in", [HEADER, *rows]), out=tmp_path / "out")
+    svg = (tmp_path / "out" / "themes_over_time.svg").read_text(encoding="utf-8")
+    # the panel's top is at y 524, 25% at 590: the arrows end 20 above it
+    assert "M 402.0 511.0 L 402.0 570.0" in svg
+    assert "<text x='408.0' y='509.0' font-size='11' font-style='italic' fill='#3d3d3d'>1971 Watson" in svg
+    assert "M 526.0 524.0 L 526.0 570.0" in svg
+    assert "<text x='532.0' y='522.0' font-size='11' font-style='italic' fill='#3d3d3d'>1997 Dolly" in svg
+    readme = (tmp_path / "out" / "README.md").read_text(encoding="utf-8")
+    assert "Cloning: 1971 Watson: “Moving Toward the Clonal Man”, 1997 Dolly the sheep announced" in readme
 
 
 def test_a_share_above_the_scale_is_an_error() -> None:
