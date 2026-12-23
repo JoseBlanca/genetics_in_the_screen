@@ -276,3 +276,9 @@ conflicts, judgements, practitioners_warnings). Decided so far:
   (Khan is never named). Do not quote it.
 - **Khan** (curator 2026-12-23): eugenics wherever he appears, since he was created to improve the human being; the rule's example stands as written.
 - **Primal Rage** (curator 2026-12-23): genetics, although the film blames a synthetic protein: from its makers' perspective it is genetics.
+- **Facts, consent of someone changed by a germ, a bite or an accident.** The two coders of the double-coded works split between
+  `no_one` and `unaware` (sometimes `not_applicable`) when no person acts on the patient (*Primal Rage*, *Prophecy*, *The Amazing Spider-Man*,
+  *The Cassandra Crossing*); they also split between `not_stated` and `overridden` or `coerced` in *Sanctuary*. Agreement on the consent of
+  the main acts: alpha 0.64 (94 cells, 19 works), against 0.86 to 0.90 in batch 2 (47 cells, 14 works); 0.69 with the first confusion
+  merged. The other facts agree as in batch 2 or better, but for `social_axis` (0.57 against 0.90; 16 of 19 works agree). Figures:
+  `runs/codification/batch3/compare_double.py`. The rule to clarify, after the batch: facts.md §5.6. Open.
