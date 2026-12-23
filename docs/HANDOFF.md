@@ -120,7 +120,7 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Ongoing: subtitle discovery (continue here)
 
-Finding new titles by reading the dialogue of the OPUS corpus titles in `runs/subtitle_discovery/`. Nothing of it is committed yet.
+Finding new titles by reading the dialogue of the OPUS corpus titles in `runs/subtitle_discovery/`. The entries and dossiers it added are all committed (the last 237 on 2026-12-23); the run's latest batch folders are not.
 
 **Pipeline.**
 1. `reading_order.txt`: 25,536 new fiction titles with prefilter score >= 3, in descending score order (from `scores.tsv`).

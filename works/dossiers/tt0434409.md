@@ -1,0 +1,18 @@
+<!-- dossier: tt0434409; model: claude-opus; sources: https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29, https://es.wikipedia.org/wiki/V_for_Vendetta_%28pel%C3%ADcula%29 -->
+# V for Vendetta (2005)
+
+## Synopsis
+In a near-future Britain ruled by the fascist Norsefire party under High Chancellor Adam Sutler, a masked vigilante known as V blows up the Old Bailey and calls on the people to rise against the regime on 5 November of the following year [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29]. He takes in Evey Hammond, a television employee, after she helps him escape, and kills three figures linked to Norsefire's rise: the propagandist Lewis Prothero, Bishop Anthony Lilliman and the remorseful researcher Dr. Delia Surridge [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29]. Chief Inspector Eric Finch, assigned to catch V, uses Surridge's journal and information from a former operative to learn the regime's secret history [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29]. The film is an adaptation of the graphic novel by Alan Moore and David Lloyd, directed by James McTeigue and written by the Wachowskis [https://es.wikipedia.org/wiki/V_for_Vendetta_%28pel%C3%ADcula%29].
+
+## Genetic content
+Two decades earlier, Surridge led Norsefire's biological research on political prisoners at the Larkhill Detention Facility to create a weaponised virus; most subjects died, but the prisoner in cell "V" developed enhanced physical attributes and amnesia, then escaped and destroyed the facility [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29]. The head of the secret police, Peter Creedy, released the virus in staged terrorist attacks, and the ensuing panic put Norsefire in power and enriched party officials who sold the cure [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29]. The lab-developed bioweapon is the backstory that creates both V and the regime; Surridge's journal describes the effect on V as "mutations" in his blood cells [dialogue]. V's campaign avenges the Larkhill victims [https://en.wikipedia.org/wiki/V_for_Vendetta_%28film%29].
+
+## Dialogue
+Surridge's journal, read as Finch studies it [dialogue]:
+- "My first batch of subjects arrived today and I have to admit that I'm very excited. This could be the dawn of a new age. Nuclear power is meaningless in a world where a virus can kill an entire population and leave its wealth intact."
+- "Of the original four dozen, over 75 percent are now deceased. No controllable pattern has yet emerged."
+- "He exhibits none of the immune-system pathologies the other subjects developed. I've discovered cellular anomalies in his blood that I've been unable to categorize. The mutations seem to have triggered the abnormal development of basic kinesthesia and reflexes."
+
+Finch to his partner [dialogue]: "What if the worst the most horrifying biological attack in this country's history was not the work of religious extremists? ... If our own government was responsible for what happened at St. Mary's and Three Waters ... the deaths of almost 100,000 people would you really wanna know?"
+
+V, posing as Rookwood, tells Finch the story [dialogue]: "At first it's believed to be a search for biological weapons ... However, the true goal of this project is power. ... a new ability to wage war is born from the blood of one of the victims. Imagine a virus, the most terrifying virus you can and then imagine that you and you alone have the cure." He adds that after the attacks "a miracle" cure came from "a pharmaceutical company controlled by certain party members that made them all obscenely rich."

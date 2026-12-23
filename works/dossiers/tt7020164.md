@@ -1,0 +1,16 @@
+<!-- dossier: tt7020164; model: claude-opus; sources: https://www.tvmaze.com/shows/24517/the-fatal-mission, https://zh.wikipedia.org/wiki/%E6%80%92%E6%B1%9F%E4%B9%8B%E6%88%98 -->
+# The Fatal Mission (怒江之战, 2016)
+
+## Synopsis
+A 43-episode Chinese war series, adapted from the novel of the same name by Nanpai Sanshu and Qian Kun, first shown on Tencent Video on 17 June 2016 [https://zh.wikipedia.org/wiki/%E6%80%92%E6%B1%9F%E4%B9%8B%E6%88%98]. In 1942 the Chinese Expeditionary Force suffers heavy losses in Burma; a year later the Chinese receive intelligence that the Japanese may be developing a biological weapon, and send a small specialised squad, led by Liao Yifang, to stop the plot: it must cross the Nujiang river and the Savage Mountain and infiltrate the Japanese camp undetected [https://www.tvmaze.com/shows/24517/the-fatal-mission] [https://zh.wikipedia.org/wiki/%E6%80%92%E6%B1%9F%E4%B9%8B%E6%88%98].
+
+## Genetic content
+The Japanese germ-warfare programme is the premise and a running thread of the series. The subtitles of several episodes show it recurring: a cholera epidemic around Baoshan that a doctor suspects is not natural (episode 4); a squad member's account of Japanese troops handing villagers white mice, after which the village dies, and the discovery that the Japanese, supplied by Unit 731, breed germs in mice and experiment on villagers (episode 5); the order to deliver "completed plague bacillus" to Lashio (episode 8); the commander Ichiro Kamio relocating the germ-warfare equipment after Director Bian exposes the Tengchong experiments (episode 35); and a "new type of weapon" combining a biological toxic bomb with a poison-gas shell (episode 41) [dialogue]. A pathogen deployed as a weapon counts under the curator's pathogen rule; nothing in the dialogue frames it in terms of genes.
+
+## Dialogue
+- Episode 4: "In my view, it doesn't appear to be a natural epidemic." / "If the Japanese really became enraged enough to engage in germ warfare, we have to find concrete evidence and disclose this to the world." [dialogue]
+- Episode 5, An Zi: "He said that the Japs gave them some kind of white mouse. They claimed that it could kill the local mice and told villagers to raise them in their homes. But the people in the village started dying." Director Bian: "The Japanese is already geared up with disease germs and are already conducting experiments on humans. They plan to initiate germ warfare in the area west of Yunnan." [dialogue]
+- Episode 5, a Japanese soldier: "Captain, the number of mice we use to cultivate the germs are about to run out." Officer: "Contact Unit 731 to expedite its supply of more." A newspaper caption: "Japanese are conducting germ warfare experiments on live human subjects in Tengchong." [dialogue]
+- Episode 8: "Also, deliver the completed plague bacillus to Lashio in Burma." [dialogue]
+- Episode 35: "After Director Bian exposed the Japanese's experiment with germ warfare in Tengchong ... Ichiro Kamio will relocate all the materials and equipment for the experiments on germ warfare." / "Don't forget to clean up all the Chinese we used for experiments after we leave." [dialogue]
+- Episode 41: "It's a combination of a biological toxic bomb with a poisonous gas infused shell." [dialogue]

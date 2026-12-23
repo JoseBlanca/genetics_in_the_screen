@@ -1,0 +1,13 @@
+<!-- dossier: tt1663662; model: claude-opus; sources: https://en.wikipedia.org/wiki/Pacific_Rim_%28film%29 -->
+# Pacific Rim (2013)
+
+## Synopsis
+Directed by Guillermo del Toro. In 2013 colossal creatures called Kaiju emerge from an interdimensional portal, the Breach, at the bottom of the Pacific and attack coastal cities; humanity builds giant mecha, Jaegers, each co-piloted by two people linked mentally through the "Drift" [https://en.wikipedia.org/wiki/Pacific_Rim_%28film%29]. After his brother is killed, pilot Raleigh Becket quits, but five years later Marshal Stacker Pentecost recruits him to the last Jaegers in Hong Kong for a plan to destroy the Breach with a nuclear bomb; Raleigh is paired with Mako Mori, Pentecost's adopted daughter [wikipedia]. Pentecost consults the Kaiju scientists Newton Geiszler and Hermann Gottlieb. Newton drifts with a Kaiju brain and learns that the Kaiju are bioweapons created by an alien race to colonise Earth; later Newton and Hermann drift with the brain of an infant Kaiju and discover that the Breach only opens if it detects Kaiju DNA [wikipedia]. In the final battle Gipsy Danger rides a Kaiju corpse into the Breach and Raleigh detonates the Jaeger's reactor, sealing it [wikipedia].
+
+## Genetic content
+The Kaiju are engineered alien bioweapons: Newton's DNA analysis shows that Kaiju killed years apart in different cities have identical DNA, so they are clones "grown" by their makers [dialogue]; his drift reveals the makers as colonists [wikipedia; dialogue]. The plan's success depends on genetics: the Breach "genetically reads" each Kaiju like a barcode, so the Jaeger must enter it carrying a Kaiju corpse [wikipedia; dialogue]. Wikipedia's production section notes del Toro called the Kaiju "weapons", designed with shared elements "to suggest that they are connected and were designed for a similar purpose", and that they lack scars because they are "engineered creations rather than the result of an evolutionary system" [wikipedia].
+
+## Dialogue
+- Newton, showing samples to Pentecost: "This one here was harvested in Sydney. And this was harvested in Manila. 6 years ago. They have the same exact DNA. They're clones." [dialogue]
+- Newton after his drift: "These beings, these masters, they're colonists. They overtake worlds... See, the reason that I found the identical DNA in the two separate Kaiju organs is because they are grown!" [dialogue]
+- Hermann, during the final assault: "The Breach genetically reads the Kaiju like a barcode at the supermarket and then lets them pass... The throat will then read the Kaiju's genetic code and let you pass." [dialogue]
