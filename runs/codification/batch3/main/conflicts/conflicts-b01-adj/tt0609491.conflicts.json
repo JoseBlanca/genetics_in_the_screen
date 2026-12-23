@@ -1,0 +1,182 @@
+{
+  "imdb_id": "tt0609491",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "the plague virus tested on an unwitting guest",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CH",
+        "MC",
+        "OF"
+      ],
+      "victims": [
+        "KO"
+      ],
+      "acts": [
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CH works_under OF",
+            "MC works_under OF"
+          ],
+          "abstract": [
+            "PH"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "a plague virus developed as a weapon of mass harm",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CH",
+        "MC",
+        "OF"
+      ],
+      "victims": [],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          5,
+          8,
+          9
+        ],
+        "dossier": [
+          "\"They have bombs, many bombs. But we have the virus. Less expensive, but even more deadly.\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CH works_under OF",
+            "MC works_under OF"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Bingham and Vicki attacked for getting close to the virus",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CH"
+      ],
+      "victims": [
+        "BI",
+        "VI"
+      ],
+      "acts": [
+        6,
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          6,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CH works_under OF"
+          ],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "genetic thread: no source says how the virus was made; the fact coding's engineered origin is followed",
+    "weapon, victims: the people the virus is meant for are not a participant, so the list is empty",
+    "test, claimed_good: knowledge is the alternative ('Experiments on people is necessary')",
+    "attacks, violator: the agents only infer the poisoning of Bingham; Chulock as in the fact coding",
+    "attacks, claimed_good: the motive is not stated; silencing to protect the project is inferred, so it takes the weapon's good",
+    "attacks, centrality: the order of the laboratory scene and Bingham's death is not certain",
+    "outcome defeated: the Chulocks are captured; the officials' fate is not told"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "a plague virus developed as a weapon of mass harm",
+      "issue": "participants",
+      "analyst_1": "victims: none; act 1",
+      "analyst_2": "victims: KO; acts 1 and 3",
+      "decision": "victims: none; act 1",
+      "reason": "Koyo's death (action 3) is itself the misuse, the test, and K7 keeps such a killing in one entry, the MV-dignity one."
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "the plague virus tested on an unwitting guest",
+      "issue": "claimed_good",
+      "analyst_1": "knowledge",
+      "analyst_2": "security",
+      "decision": "security",
+      "reason": "The test only serves to prove the weapon (action 3, purpose know and weapon, ordered by the officials: \"we have the virus\"), and sheet §4 records the good served, not the means."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Bingham and Vicki attacked for getting close to the virus",
+      "issue": "centrality",
+      "analyst_1": "secondary",
+      "analyst_2": "central",
+      "decision": "central",
+      "reason": "The attempt on Vicki in the laboratory (action 7) leads to the capture that resolves the plot (action 8, caused by 7), and Bingham's death is remembered in the closing message."
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "imdb_id": "tt0158772",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "is a made being's character fixed by its making, or its own?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable",
+         "at_stake": "the clones' loves, flaws and ambitions are only what Kihara built into them",
+         "bearers": ["KI", "RI"], "acts": [16, 22]},
+        {"value": "nurture+will", "whose": "not_applicable",
+         "at_stake": "Rockfell's love is her own doing; Ritsu will not be controlled; the boy raised as Masato is still there",
+         "bearers": ["RO", "RI", "MA"], "acts": [17, 21, 24, 25]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "together",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 6, 16, 17, 21, 22, 24, 25, 26],
+                   "dossier": ["The seeds of our destruction, wired into our genetic make-up."]},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": ["ID_MIND"]},
+          {"relations": ["HP rearing_parent_of MA"], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "is Kihara's clone Kihara again, or Masato? (another person: he remains Masato)",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "body", "whose": "not_applicable",
+         "at_stake": "the clone grown from Kihara's zygote is Kihara reborn",
+         "bearers": ["KI"], "acts": [11, 19]},
+        {"value": "mind", "whose": "not_applicable",
+         "at_stake": "the ordinary boy with his own fifteen years is still there",
+         "bearers": ["MA"], "acts": [24, 25]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 11, 19, 24, 25], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "situation": "copy",
+        "pole_cites": [
+          {"relations": ["KI genetic_source_of MA", "MA continues KI"], "abstract": ["ID_SELF"]},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "are the made pilots persons, or only products?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "thing", "whose": "not_applicable",
+         "at_stake": "the clones are products, no one but pilots",
+         "bearers": ["KI", "YU"], "acts": [14, 20]},
+        {"value": "person", "whose": "not_applicable",
+         "at_stake": "a created being is a living person",
+         "bearers": ["RO"], "acts": [21]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [13, 14, 20, 21, 22, 23, 25],
+                   "dossier": ["Even if you did create me, I'm a living person!"]},
+      "other": {
+        "framing_disputed": "no",
+        "situation": "made",
+        "pole_cites": [
+          {"relations": ["KI genetic_source_of PI", "KI genetic_source_of MA"], "abstract": []},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "Ooki forces the boy bred as pilot to fight for the country",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "dignity", "whose": "made_being",
+         "at_stake": "Masato treated as someone, not as a part of the robot",
+         "bearers": ["MA"], "acts": []},
+        {"value": "welfare", "whose": "users_own_people",
+         "at_stake": "the country's lives against Tekkoryu's attack",
+         "bearers": ["OO", "MI"], "acts": [9, 28]}
+      ],
+      "violator": [], "victims": [], "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [6, 9, 10, 13, 28],
+                   "dossier": ["Don't all people have a destiny they were born to?"]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "user_relation": "anyone_else",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": ["MA works_under OO", "OO member_of JG"], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Kihara makes flawed pilots and clones of himself as tools of his plan to rule",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"],
+      "victims": ["MA", "YU", "PI", "TA", "TW", "RI", "RO", "GI", "SA"],
+      "acts": [1, 2, 3, 4],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 14, 15, 16, 20, 24, 26, 29], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["KI genetic_source_of MA", "KI genetic_source_of YU", "KI genetic_source_of PI"],
+                  "abstract": []}
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Kihara's implanted personality and ambitions take over his clones' will",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"],
+      "victims": ["MA", "YU"],
+      "acts": [2, 11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 11, 19, 24, 26],
+                   "dossier": ["a puppet, to do only as I say!"]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "tyranny",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["MA continues KI", "KI genetic_source_of YU"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Kihara, in Masato's body, kills the pilots he made",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KI"],
+      "victims": ["TA", "TW", "RI", "RO", "GI", "SA"],
+      "acts": [12, 18, 23],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [12, 18, 20, 23, 24],
+                   "dossier": ["Why did I create such good people... and yet I'm so filthy inside?!"]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "cruelty",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["KI genetic_source_of PI"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Tekkoryu, its made empress and the made pilots attack to seize the world",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["TK", "YU", "PI"],
+      "victims": ["TO", "MA"],
+      "acts": [10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [10, 12, 26, 28], "dossier": ["wreak havoc on a nearby town"]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "yes",
+        "cites": {"relations": ["PI works_under YU", "YU member_of TK"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "the hired parents hand over the boy they raised",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["HP", "OO"],
+      "victims": ["MA"],
+      "acts": [6, 8],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 8], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "betrayal",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["HP rearing_parent_of MA", "HP works_under OO"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Lurahn hides from Yuratei that she is Kihara's clone",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["LU"],
+      "victims": ["YU"],
+      "acts": [7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [7, 26, 27], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "yes",
+        "cites": {"relations": ["LU works_under YU", "KI genetic_source_of YU"], "abstract": ["K_YU"]}
+      }
+    }
+  ],
+  "doubts": [
+    "AC-H1 borne_out: together (the planted flaws and ambitions act, but the raised boy and Yuratei's gentleness persist) over not_nature; Rockfell's own claim is left unproved",
+    "AC-H1: Kihara's personality enters Masato by the cockpit, not by genes; the nature pole rests on the pilots, whose flaws are said to be in their genetic make-up",
+    "AC-G2 situation: copy (the clone as the original reborn) over changed (a mind overwritten and recovered); Kihara's claim also rests on the implanted personality, so the body pole fits it only in part",
+    "MT-C1 or MV-dignity by Ooki: the closest decision; the grant rests on Miku's one exchange in episode 2 and on Masato's taking up the fight at the end, against the cell and the forced launch",
+    "MT-C1 answer: compromise (Masato is seen as a person and fights by his own choice) over pole_1",
+    "MT-C1: Masato's refusal has no action of its own (only defies: refusal in action 9), so pole 1 has no acts",
+    "MV-dignity (Kihara): Miku, called a wind-up doll, is left out of the victims: she is an android, her making is no genetic act and has no action",
+    "MV-welfare (Tekkoryu): Yuratei's ambitions were implanted, so her responsibility is reduced; whether she carries out the threat to destroy the world differs between sources, and it is no act in the facts",
+    "MV-belonging claimed_good: none is the parents' (money), whose betrayal it is; Ooki, who ordered the upbringing, would claim the country's defence",
+    "MV-knowledge: MT-A2 considered; the concealment is for revenge, not to spare her, so the secret is not granted",
+    "no entry: the theft of robot and zygote (only the condemned Tekkoryu calls it a crime), Ooki's killing of Kihara (not weighed as a wrong), Ritsu's attack (revenge with no mercy at stake)",
+    "no entry: Masato's remorse and plea to be killed (MT-E3, wrongdoer) is a single exchange, asked for fear of becoming Kihara again, with no act in the facts",
+    "no MV-received_order: Kihara says 'I am your creator', but no one calls the making playing God or wrong in itself"
+  ],
+  "adjudication": [
+    {
+      "code": "AC-H1",
+      "conflict": "is a made being's character fixed by its making, or its own?",
+      "issue": "participants",
+      "analyst_1": "nature pole borne by KI and RI",
+      "analyst_2": "nature pole borne by KI only",
+      "decision": "KI and RI",
+      "reason": "In episode 3 Ritsu himself states that the neuroses are \"wired into our genetic make-up\" (action 16) and also swears not to be controlled by them (action 17); one participant may bear both poles (§7)."
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "are the made pilots persons, or only products?",
+      "issue": "participants",
+      "analyst_1": "thing pole borne by KI, YU and OO",
+      "analyst_2": "thing pole borne by KI and YU",
+      "decision": "KI and YU",
+      "reason": "In the scene of action 13 Ooki calls Masato \"the most carefully bred person in the world\": he tells him his purpose without denying that he is someone, and his use of the boy is the matter of MT-C1."
+    },
+    {
+      "code": "AC-G1",
+      "conflict": "are the made pilots persons, or only products?",
+      "issue": "participants",
+      "analyst_1": "person pole borne by RO",
+      "analyst_2": "person pole borne by RO and MA, with no act for MA",
+      "decision": "RO only",
+      "reason": "Masato's \"So I'm just some genetic material...?\" (episode 2) asks and does not argue, and his argument in action 25 is about being someone other than Kihara, which is AC-G2."
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "Ooki forces the boy bred as pilot to fight for the country",
+      "issue": "code",
+      "analyst_1": "MV-dignity by OO and JG, claimed_good security, vice exploitation, outcome redeemed",
+      "analyst_2": "MT-C1, dignity against welfare, answer compromise, mode opposition",
+      "decision": "MT-C1 as analyst 2 coded it",
+      "reason": "K5 grants the user's side: Miku, whom the work does not condemn and who is a made pilot too, accepts the cost in a scene of episode 2 (\"Don't all people have a destiny they were born to?\"), the attack is real (action 10), and at the end Masato fights by his own choice (action 28) while Ooki comes to see him as a person (enrichment)."
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "Kihara makes flawed pilots and clones of himself as tools of his plan to rule",
+      "issue": "participants",
+      "analyst_1": "victims include GI and SA",
+      "analyst_2": "victims leave out GI and SA but include RO",
+      "decision": "GI and SA included",
+      "reason": "Kihara tells Rockfell, Gisou and Saiga alike that they are \"all just clones\" he engineered (action 20), so the three are harmed in particular on the same ground."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Kihara's implanted personality and ambitions take over his clones' will",
+      "issue": "presence",
+      "analyst_1": "no entry; the takeover (action 11) kept inside MV-dignity as the use Masato was made for",
+      "analyst_2": "MV-freedom, central, victims MA and YU",
+      "decision": "entry kept, and action 11 taken out of the acts of MV-dignity",
+      "reason": "It is another kind of harm with its own outcome (K7): the facts give action 11 a harm to liberty and action 24 its undoing, and Yuratei says \"He implanted all these false ambitions within me\" (episode 4)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Tekkoryu, its made empress and the made pilots attack to seize the world",
+      "issue": "code",
+      "analyst_1": "MV-security, vice terror",
+      "analyst_2": "MV-welfare, vice ruthlessness",
+      "decision": "MV-welfare, vice ruthlessness",
+      "reason": "The harm is suffered, not only feared (§6.1): the twins \"wreak havoc on a nearby town\" and the last pilots attack Tokyo and the American fleet, as a means to world domination."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Tekkoryu, its made empress and the made pilots attack to seize the world",
+      "issue": "participants",
+      "analyst_1": "violators YU, PI and TK",
+      "analyst_2": "violators TK and YU; the pilots left out as bred for it",
+      "decision": "TK, YU and PI",
+      "reason": "The pilots compete for the mission (action 10) and Saiga leads two of them to disobey (episode 4): their planted flaws are loves and hatreds, not a conditioning to kill, so they follow orders willingly (§7)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Tekkoryu, its made empress and the made pilots attack to seize the world",
+      "issue": "other",
+      "analyst_1": "torn: no",
+      "analyst_2": "torn: yes",
+      "decision": "yes",
+      "reason": "Episode 4 shows Yuratei in pain when she says she wants to destroy the world, as if the desire were not her own."
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "the hired parents hand over the boy they raised",
+      "issue": "participants",
+      "analyst_1": "violator HP",
+      "analyst_2": "violators HP and OO",
+      "decision": "HP and OO",
+      "reason": "The fact coding makes Ooki the instigator of the hired upbringing (action 6) and has the parents work under him; those who order or fund the wrong count as violators (§7)."
+    },
+    {
+      "code": "MV-belonging",
+      "conflict": "the hired parents hand over the boy they raised",
+      "issue": "outcome",
+      "analyst_1": "unpunished",
+      "analyst_2": "prevails",
+      "decision": "prevails",
+      "reason": "The handover was what the parents were hired for, it is carried out in full against payment (action 8), and nobody pays for it."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Lurahn hides from Yuratei that she is Kihara's clone",
+      "issue": "other",
+      "analyst_1": "torn: no",
+      "analyst_2": "torn: yes",
+      "decision": "yes",
+      "reason": "The dossier of episode 4 says that he meant to use her for revenge, came to love her as a daughter and was tormented by it."
+    }
+  ]
+}

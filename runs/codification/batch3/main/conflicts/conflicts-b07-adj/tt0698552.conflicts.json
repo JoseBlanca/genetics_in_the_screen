@@ -1,0 +1,165 @@
+{
+  "imdb_id": "tt0698552",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Poe steals the virus and looses it on humanity",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "POE"
+      ],
+      "victims": [
+        "HUM",
+        "PARKER",
+        "OLGA",
+        "FORS"
+      ],
+      "acts": [
+        2,
+        9,
+        11
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          5,
+          9,
+          11,
+          12,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "received_order",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "POE member_of LAB"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-received_order",
+      "conflict": "the Army laboratory engineers what God never meant people to touch",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "FORS",
+        "LAB"
+      ],
+      "victims": [],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "yes",
+        "claimed_good": "welfare",
+        "vice": "hubris",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "FORS member_of LAB"
+          ],
+          "abstract": [
+            "ID_GOD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the laboratory puts up a decoy director and denies the danger",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "LAB",
+        "HARR",
+        "FORS"
+      ],
+      "victims": [
+        "PARKER",
+        "OLGA"
+      ],
+      "acts": [
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          7
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "HARR works_under FORS"
+          ],
+          "abstract": [
+            "K_LAB"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "Poe's claimed_good: received_order, from his scripture about plagues and his line on what God never meant; his wish to be saved himself would give welfare",
+    "Poe's outcome: defeated because the release is contained in the second timeline; his own fate is not stated",
+    "MV-received_order: coded by the rule that one line naming the making as against God is enough, whoever says it; but the speaker is a fanatic the work condemns, so the ground rule on discredited voices would give no entry; hence framing_disputed yes",
+    "MV-received_order, victims []: no one is shown harmed by the making itself; humanity's deaths belong to Poe's release",
+    "no MV-welfare by the laboratory: it works towards cures and the work puts the blame on Poe; the failed boast of state-of-the-art containment is not dwelt on as recklessness",
+    "MV-knowledge rather than MT-A2: the secrecy is for precaution and could be granted, but it is one scene, Parker exposes it and Forsythe apologises",
+    "MV-knowledge, outcome: redeemed rests on Forsythe's apology as the enrichment reports it"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-received_order",
+      "conflict": "the Army laboratory engineers what God never meant people to touch",
+      "issue": "participants",
+      "analyst_1": "victims HUM",
+      "analyst_2": "victims []",
+      "decision": "victims []",
+      "reason": "Humanity dies of Poe's theft and release (action 2), already counted in his MV-welfare; the sheet makes a disaster the welfare harm, apart from the wrong of the making, and no source says outright that the stolen strain was made there (fact coding, doubt on action 1)."
+    }
+  ]
+}

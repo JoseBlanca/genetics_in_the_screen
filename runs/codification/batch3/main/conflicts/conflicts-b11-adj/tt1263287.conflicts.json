@@ -1,0 +1,142 @@
+{
+  "imdb_id": "tt1263287",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "the inherited stomach cancer of the Shelley family",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "TR",
+        "MN",
+        "MI",
+        "MO"
+      ],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          7,
+          8,
+          9,
+          10
+        ],
+        "dossier": [
+          "Our family tree is down to a branch."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "survived_at_cost",
+        "cites": {
+          "relations": [
+            "MO genetic_parent_of TR",
+            "MO genetic_parent_of MN",
+            "MO genetic_parent_of MI"
+          ],
+          "abstract": [
+            "KG"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Tricia presses Michael to have the preventive stomach removal he refuses",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Michael's life, threatened by the inherited cancer",
+          "bearers": [
+            "TR"
+          ],
+          "acts": [
+            5,
+            11
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "his own choice over his body and his normal life",
+          "bearers": [
+            "MI"
+          ],
+          "acts": [
+            4,
+            10
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          3,
+          4,
+          5,
+          8,
+          10,
+          11
+        ],
+        "dossier": [
+          "If I don't want to butcher myself, she can't make me."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "TR genetic_sibling_of MI"
+            ],
+            "abstract": [
+              "PR",
+              "ID"
+            ]
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MT-D2 answer: pole_1, against open: Michael still refuses at the end, Megan proves clear and Meredith asks what happens if he wants to be left alone",
+    "MT-D2 against MT-D3: the siblings' pact is a family claim, but what Tricia argues is Michael's own life, so protection against freedom",
+    "MT-D2 whose: own on both poles, seen from Michael, who chooses; kin on pole 1 if seen from Tricia",
+    "NV outcome: survived_at_cost for the two operated sisters; the mother died before the story and Michael's risk stays open",
+    "No AC-H1: heredity here decides an illness, not who someone is",
+    "The quarrel between Bailey and Webber is off the genetic thread"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D2",
+      "conflict": "Tricia presses Michael to have the preventive stomach removal he refuses",
+      "issue": "answer",
+      "analyst_1": "open (remainder not_applicable)",
+      "analyst_2": "pole_1 (remainder no)",
+      "decision": "pole_1, remainder no",
+      "reason": "The answer is the work's ranking, not the outcome: Tricia's operation finds a cancer an endoscopy months earlier had not shown and 'saved your sister's life' (dossier; action 7), Megan then agrees (action 9), and Tricia has the last word, 'my fear is what's gonna save his life' (enrichment); no loss of Michael's freedom is shown, so no remainder."
+    }
+  ]
+}

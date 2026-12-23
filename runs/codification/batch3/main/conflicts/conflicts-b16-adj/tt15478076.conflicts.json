@@ -1,0 +1,162 @@
+{
+  "imdb_id": "tt15478076",
+  "entries": [
+    {
+      "code": "MV-freedom",
+      "conflict": "Frank kidnaps Carrie and Beck to force the treatment of his son",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "FZ",
+        "RH"
+      ],
+      "victims": [
+        "CA",
+        "SB"
+      ],
+      "acts": [
+        6,
+        9
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          9,
+          10,
+          11,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "FZ genetic_parent_of SZ",
+            "RH works_under FZ"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Sam's inherited thalassaemia",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "SZ",
+        "FZ"
+      ],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          5,
+          11,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "FZ genetic_parent_of SZ"
+          ],
+          "abstract": [
+            "KI"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Frank kills the hired kidnapper",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "FZ"
+      ],
+      "victims": [
+        "RH"
+      ],
+      "acts": [
+        12
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          12,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "not_stated",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "RH works_under FZ"
+          ],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MV-freedom or MT-B1 (his son against strangers): Frank is shown with sympathy, but nobody the work does not condemn accepts the kidnapping as the price of the cure",
+    "MV-freedom: Harlock's part rests on his being the hired kidnapper; the fact coding names only Frank as agent of action 6",
+    "MV-welfare (killing): the sources do not say why Frank kills Harlock, so claimed_good and vice are not_stated; ruthlessness was possible",
+    "no entry for Sam's exclusion from the trial (action 5): it launches the plot, but the work does not condemn Beck or the rule; MV-welfare by neglect was the alternative",
+    "no entry for embryo editing (actions 7 and 8): debate only, answered by the bare law",
+    "no entry for whether a carrier should have a child (action 14): a single exchange that sets no loss against another"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the trial's rule leaves the sick boy out",
+      "issue": "presence",
+      "analyst_1": "no entry (named in doubts)",
+      "analyst_2": "central, violator SB, vice neglect, by omission",
+      "decision": "dropped",
+      "reason": "The work does not condemn the exclusion: it had grounds (Sam's age and chemotherapy, enrichment), Beck is shown as principled, and the forced treatment makes the boy flatline (action 11); his 'datapoints' line alone does not make it a wrong (sheet K6)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Frank kills the hired kidnapper",
+      "issue": "presence",
+      "analyst_1": "no entry (named in doubts)",
+      "analyst_2": "secondary, violator FZ, victim RH, vice ruthlessness, claimed_good not_stated",
+      "decision": "kept, secondary, with vice not_stated",
+      "reason": "Sheet K7 keeps a killing as its own entry beside a wrong already coded, and action 12 follows from the kidnapping (caused_by 6); as no source gives Frank's reason, the vice takes its sentinel."
+    }
+  ]
+}

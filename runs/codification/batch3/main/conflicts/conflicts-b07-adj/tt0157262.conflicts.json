@@ -1,0 +1,192 @@
+{
+  "imdb_id": "tt0157262",
+  "entries": [
+    {
+      "code": "MV-security",
+      "conflict": "the plotters put an obedient clone in the President's place to rule Earth",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "PLOT",
+        "PRATT",
+        "OSG",
+        "KUN"
+      ],
+      "victims": [
+        "PRES"
+      ],
+      "acts": [
+        2,
+        3,
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          5,
+          6,
+          11,
+          15,
+          16,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "sedition",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "PRES genetic_source_of CLONE"
+          ],
+          "abstract": [
+            "K_CLONE"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the President, Menage and Dix held captive on the Moon base",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "PLOT",
+        "PRATT"
+      ],
+      "victims": [
+        "PRES",
+        "MENAGE",
+        "DIX"
+      ],
+      "acts": [
+        1,
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          8,
+          9,
+          16
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "PRATT member_of PLOT"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "which of two identical men is the President: the clone is another, told apart by his memories",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "body",
+          "whose": "not_applicable",
+          "at_stake": "the clone has the President's body, birthmark included, and holds his place",
+          "bearers": [
+            "CLONE"
+          ],
+          "acts": [
+            13
+          ]
+        },
+        {
+          "value": "mind",
+          "whose": "not_applicable",
+          "at_stake": "only the original has lived and remembers what came after the cloning",
+          "bearers": [
+            "PRES"
+          ],
+          "acts": [
+            12
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          10,
+          11,
+          12,
+          13,
+          17
+        ],
+        "dossier": [
+          "He remembers everything about my life till the time he was cloned... but nothing afterward."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "CLONE shares_genome_with PRES"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ],
+        "situation": "copy"
+      }
+    }
+  ],
+  "doubts": [
+    "the work is a farce: the two violations are coded because the whole plot sets out to undo them as wrongs, not because their harm is weighed gravely",
+    "MV-security rather than MV-dignity (the President's DNA taken and copied by force): the taking is only a step towards seizing his office; the public ruled by the clone is no participant, so only the President is listed as victim",
+    "MV-security, violators: the clone is left out though the facts make him an agent of the substitution: he was made to follow orders; Künstler is in as a member of the plot who hides it, her part in making this clone is not stated",
+    "MV-security, claimed_good: none (power and Earth's silicon); Pratt's 'rid the world of idiots' is a gag of uncertain attribution",
+    "MV-freedom kept apart from the substitution because the captivity has its own outcome, the escape",
+    "AC-G2: the film uses the likeness as a mix-up gag and hardly argues identity; coded because the birthmark fails as proof and the memory gap tells the two apart; the alternative is no entry",
+    "AC-G2: the memory line is attributed to the President by inference, and the sources do not make clear which president ends up where",
+    "no MT-A1 or MV-received_order: that cloning humans is 'not allowed' is a spy's joke, and no one calls it wrong in itself"
+  ],
+  "adjudication": [
+    {
+      "code": "AC-G2",
+      "conflict": "which of two identical men is the President: the clone is another, told apart by his memories",
+      "issue": "participants",
+      "analyst_1": "body pole borne by CLONE (action 13)",
+      "analyst_2": "body pole with no bearer",
+      "decision": "CLONE, action 13",
+      "reason": "The clone fights the President on stage for the place his likeness gave him (action 13), the same kind of act by which both analysts make the President bearer of the other pole (action 12)."
+    }
+  ]
+}

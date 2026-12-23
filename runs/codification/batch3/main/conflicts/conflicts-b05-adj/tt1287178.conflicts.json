@@ -1,0 +1,61 @@
+{
+  "imdb_id": "tt1287178",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "the copy with improved genes is the better dancer, player and father",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "abilities and temper come from the genes: improve them and the man improves", "bearers": ["OR", "GE"], "acts": [2, 5, 11]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 5, 10, 11], "dossier": ["You asked for the gene improvement."]},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [{"relations": [], "abstract": ["ID"]}, {"relations": [], "abstract": []}]
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "George gives up his place to the better copy for his family's sake",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "welfare", "whose": "kin", "at_stake": "the family's better father and husband, the 'Super-dad'", "bearers": ["GE"], "acts": [5, 6]},
+        {"value": "belonging", "whose": "own", "at_stake": "George's own place in his family", "bearers": ["GE", "DG", "FA"], "acts": [4, 9, 10]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [3, 4, 5, 6, 9, 10], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [{"relations": [], "abstract": ["ID"]}, {"relations": [], "abstract": []}]
+      }
+    }
+  ],
+  "doubts": [
+    "AC-H1: the upgraded genes give the skills and nothing contests it; the family's preference for the old George judges his worth to them, not what made him; the last line may be ironic (alternative: open)",
+    "MT-D3 or MT-B2 (George against the copy for one place): D3, because without George's own loss the conflict disappears",
+    "MT-D3, remainder no: the copy enlists expecting to dissolve, but nobody is shown bearing it as a loss",
+    "the spray meant to make the copy vanish (action 4) is not MV-welfare: comic, failed, regretted, and no harm is weighed",
+    "AC-G2 dropped: 'just a George-come-lately' touches the question, but the evidence does not say whether the family knows of the copy, and nobody asks whether he is George"
+  ],
+  "adjudication": [
+    {"code": "AC-G2", "conflict": "can the improved copy stand in as George?", "issue": "presence", "analyst_1": "not coded (doubt)", "analyst_2": "central, borne_out pole_2, situation copy", "decision": "dropped", "reason": "The story tests whether the better George is preferred, not whether the copy is George: the family asks George 'to be his old, less perfect self' (dossier), and no scene argues body or shared history as the ground of identity."},
+    {"code": "MT-D3", "conflict": "George gives up his place to the better copy for his family's sake", "issue": "code", "analyst_1": "MT-D3", "analyst_2": "MT-D1", "decision": "MT-D3", "reason": "The claim that makes George leave is his family's own good, 'I made a Super-dad for them' (fact action 5), which M6 sends to D3; it is not a claim of the copy or of other people."},
+    {"code": "MT-D3", "conflict": "George gives up his place to the better copy for his family's sake", "issue": "poles", "analyst_1": "pole 1: welfare of kin, borne by GE", "analyst_2": "pole 1: welfare of the made being, borne by DG and GE", "decision": "pole 1: welfare of kin, borne by GE", "reason": "Nobody argues or acts for the copy keeping his life in the family: the copy himself gives the place back (fact action 9), while George speaks and leaves for the family's sake (actions 5 and 6)."},
+    {"code": "MT-D3", "conflict": "George gives up his place to the better copy for his family's sake", "issue": "mode", "analyst_1": "dilemma", "analyst_2": "opposition", "decision": "dilemma", "reason": "George decides and holds both poles: he tries to remove the copy to keep his place (fact action 4), then regrets it and is about to leave for the family's sake (actions 5 and 6)."}
+  ]
+}

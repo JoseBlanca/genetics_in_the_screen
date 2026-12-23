@@ -1,0 +1,216 @@
+{
+  "imdb_id": "tt0075035",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the germ-warfare experiment carried on despite its known risks",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SC",
+        "GV",
+        "CC",
+        "MI",
+        "AD"
+      ],
+      "victims": [
+        "AD",
+        "VC",
+        "MI",
+        "TW"
+      ],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          5,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "SC member_of GV",
+            "AD member_of CC",
+            "MI member_of CC"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "plan Q: destroying the town to contain the virus",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SC",
+        "GV"
+      ],
+      "victims": [
+        "TW"
+      ],
+      "acts": [
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          8,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "SC member_of GV"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the company hides the risk of contamination",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "MI"
+      ],
+      "victims": [
+        "TW"
+      ],
+      "acts": [
+        4
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          6
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "MI member_of CC"
+          ],
+          "abstract": [
+            "KV"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-B3",
+      "conflict": "curing Adams or killing him to save the town",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "one_person",
+          "at_stake": "Adams's life, with an antidote at hand",
+          "bearers": [
+            "JA"
+          ],
+          "acts": [
+            11
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "many_people",
+          "at_stake": "the lives of the people of Newton",
+          "bearers": [
+            "KI"
+          ],
+          "acts": [
+            12
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          5,
+          8,
+          11,
+          12
+        ],
+        "dossier": [
+          "Adams, transformed, pleads \"Help me. I don't want to die.\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {
+            "relations": [
+              "JA works_under AD"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "experiment, violators: Adams is included as maker of the virus, though the work blames above all the officials and the company and shows him also as a victim",
+    "experiment, outcome: defeated because Milton and Adams are killed by their own creation; the fate of Sir Charles and the government is not told",
+    "experiment, claimed_good: security, from the military purpose and 'we still had to carry out the experiment'; the motive itself is not stated",
+    "plan Q, MV-welfare or MT-B3 (the town against the spread): MV, because only the official who orders it defends it and the colonel objects to the killing of everyone",
+    "cover-up, claimed_good: security by the rule that a cover-up takes the good of the wrong it protects; Milton's own interest would give welfare",
+    "MT-B3, answer: pole_2 because the hero's killing saves the town; remainder yes rests on Adams's plea and Jane's attempt",
+    "the quarantine (action 7) not coded: one line, no one shown contesting it",
+    "Adams's killings (action 5) are evidence of the first entry, not a wrong of his own: he acts by altered instinct"
+  ]
+}

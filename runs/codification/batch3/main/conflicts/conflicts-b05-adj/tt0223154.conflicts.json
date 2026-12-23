@@ -1,0 +1,113 @@
+{
+  "imdb_id": "tt0223154",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "did the ancestor's inherited madness make the young man a murderer?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the ancestor's memories and perversion pass by blood and drive him to kill", "bearers": ["WA", "MA"], "acts": [8, 9, 10]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "the doctors' manipulation: someone showed him the scroll, bodies were swapped", "bearers": [], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "open",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 7, 8, 9, 10], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["AN genetic_parent_of KU", "YM member_of KU"], "abstract": ["ID"]},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "the inherited madness kills Chiseko and Moyoko",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": ["CS", "MO", "YM"],
+      "acts": [2, 3, 5],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 5, 10], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "lost",
+        "cites": {"relations": ["AN genetic_parent_of KU", "YM member_of KU"], "abstract": ["ID"]}
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "the professors use the young man to prove a theory of heredity",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MA", "WA"],
+      "victims": ["YM"],
+      "acts": [7],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [7, 11, 12, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "knowledge",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["MA rival_of WA"], "abstract": ["PC", "ID"]}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the professors lie to the young man about who he is and what happened",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MA", "WA"],
+      "victims": ["YM"],
+      "acts": [6, 11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 8, 11], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "knowledge",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["YM member_of KU"], "abstract": ["KN", "KM"]}
+      }
+    }
+  ],
+  "doubts": [
+    "the narrators are unreliable and the film settles nothing; the entries on the killings rest on the doctors' accounts",
+    "AC-H1, pole 2: nurture is the nearest value for human manipulation (circumstances); nobody argues it as what made him, so it has no bearers",
+    "NV or MV-welfare for the deaths: who showed him the scroll is never settled, so no violator can be named; if a professor did, they are deaths from a misuse",
+    "NV: that Ichiro killed his mother and that Moyoko is dead are claims inside the story (Masaki says the body was swapped)",
+    "MV-dignity: the coded experiment is Masaki's alone; Wakabayashi is included because the two fought over the case and the young man accuses both",
+    "MV-knowledge kept apart from the experiment, although Masaki lies to test him: his search for who he is gives it its own weight; Wakabayashi's part rests on an accusation",
+    "outcomes prevails: Masaki's suicide is asserted and denied, so it is not counted as paying (alternative: no_ending)",
+    "AC-G2 not coded: the double raises who he is as a question of fact; no ground of body or mind is argued"
+  ],
+  "adjudication": [
+    {"code": "AC-H1", "conflict": "did the ancestor's inherited madness make the young man a murderer?", "issue": "poles", "analyst_1": "pole 2 without bearers", "analyst_2": "pole 2 borne by YM (action 12)", "decision": "pole 2 without bearers", "reason": "In fact action 12 the young man condemns experimenting on people (topic PC, 'Is anything allowable in the name of science?'); he does not claim that the doctors made him a killer."},
+    {"code": "NV", "conflict": "the inherited madness kills Chiseko and Moyoko", "issue": "other", "analyst_1": "source: unknown", "analyst_2": "source: natural", "decision": "source: natural", "reason": "The force that harms is a madness passed by descent (fact action 2, natural_reproduction); what stays unknown is who triggered it with the scroll (action 4), not where it comes from."},
+    {"code": "MV-dignity", "conflict": "the professors use the young man to prove a theory of heredity", "issue": "outcome", "analyst_1": "prevails", "analyst_2": "no_ending", "decision": "prevails", "reason": "The experiment is done and said to have succeeded (fact action 7, achieved) and nobody is shown paying; what the film leaves open is the truth of the case, not whether the use took place."},
+    {"code": "MV-knowledge", "conflict": "the professors lie to the young man about who he is and what happened", "issue": "outcome", "analyst_1": "prevails", "analyst_2": "no_ending", "decision": "prevails", "reason": "The lies are told, Masaki admits them without regret ('I was testing you', fact action 11), the young man never gets a settled truth and nobody is shown paying."}
+  ]
+}
