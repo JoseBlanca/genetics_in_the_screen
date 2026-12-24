@@ -1,0 +1,234 @@
+{
+ "imdb_id": "tt1816768",
+ "analyst": "judgements-b09-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Odd takes Kiwi into the scanner against the warning and fuses them"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-D1",
+     "conflict": "Odd helps Aelita at the risk of staying a dog forever"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-D1",
+     "conflict": "Odd helps Aelita at the risk of staying a dog forever"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-D1",
+     "conflict": "Odd helps Aelita at the risk of staying a dog forever"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the separation restores both Odd and Kiwi (5) and is the episode's rescue, not a losing good",
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "OD",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Odd takes Kiwi into the scanner against the warning and fuses them"
+    },
+    {
+     "code": "MT-D1",
+     "conflict": "Odd helps Aelita at the risk of staying a dog forever"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "yes",
+   "minimum_set": "yes",
+   "reason": "MV-welfare 'Odd takes Kiwi into the scanner against the warning and fuses them' (condemned) against MT-D1 'Odd helps Aelita at the risk of staying a dog forever' (endorsed): the hero whose prank costs him, but who risks himself for a friend and is restored",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "JE",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-D1",
+     "conflict": "Odd helps Aelita at the risk of staying a dog forever"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "his refusal was right, his diagnosis is right and his work saves both (2, 3, 5)",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "a pet smuggled along on a trip; the genetic fusion is an unforeseen accident nobody sought"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "tells the diagnosis and warns a friend; no view on the practice"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "helps a friend in a fight"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "a genetic technique that separates two fused beings, shown as the rescue"
+  },
+  {
+   "element": "participant",
+   "ref": "JE",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "carries out the DNA separation"
+  }
+ ],
+ "fates": [],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "JE",
+   "unit": "not_applicable",
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "scientist",
+    "engineer"
+   ],
+   "description": "Jeremie Belpois is a student who runs the supercomputer, called \"Einstein\" by Odd [dialogue] and in the series a \"technical and a scientific genius\", kind and somewhat naive [enrich_2]. He refuses to let the dog go to Lyoko [enrich_1], and when Odd disobeys he diagnoses that Odd absorbed Kiwi [dialogue]. He works out how to restore the two DNA sequences, concentrated and joking: \"It's complicated. So don't distract me.\" [dialogue]. A first load fails because he did not delete the old DNA from memory, and he warns Odd that leaving early would make him a dog forever [dialogue]. He finishes just in time and both come back, with only a trace of the dog's sense of smell left in Odd [enrich_1] [dialogue].",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "mixed",
+  "reason": "the scanner fuses a boy and his dog, a harm to both, and the DNA separation then restores them"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "positive",
+   "reason": "The genetic work the episode is about is Jeremie's: he reads the fusion, rebuilds the two DNA sequences and brings boy and dog back, a careful friend's rescue in a happy ending. The fusion itself comes from Odd's disobedience of a sensible refusal, and the story lays it at his door and not at the technique's."
+  }
+ ],
+ "doubts": [
+  "OD not read as a practitioner: he smuggles his dog into a scanner and seeks no genetic change, though the facts code act 1 as modify",
+  "act 1: direction 1 (a modification) is the alternative to 0; it would make the elements mixed",
+  "portrayal: the cure repairs a harm the same scanners caused, which points to mixed; kept positive because the accident is laid to Odd and there is no practice shown as bad",
+  "OD: contested is the alternative, since two entries clash",
+  "MT-D1: Jeremie's side is hardly a losing good, as he finishes in time; this led to two overrides"
+ ],
+ "proposals": []
+}
