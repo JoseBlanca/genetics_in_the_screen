@@ -1,0 +1,212 @@
+{
+ "imdb_id": "tt0389912",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "a new alien strain made in secret as a weapon consumes the laboratory",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "HR",
+    "LA"
+   ],
+   "victims": [
+    "ST",
+    "TM",
+    "SA",
+    "OB",
+    "LA",
+    "TR",
+    "CO"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     6,
+     10,
+     12,
+     14,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "mixed",
+    "outcomes": {
+     "HR": "unpunished",
+     "LA": "defeated"
+    },
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "LA works_under HR"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret strain is hidden from Cole",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "HR",
+    "LA"
+   ],
+   "victims": [
+    "CO"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "LA works_under HR"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "Cole shoots the infected O'Brien to keep the others safe",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "O'Brien's life",
+     "bearers": [
+      "TR"
+     ],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "many_people",
+     "at_stake": "the lives of the rest of the team",
+     "bearers": [
+      "CO"
+     ],
+     "acts": [
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     6,
+     9
+    ],
+    "dossier": [
+     "Trainor accuses her: \"You fucking killed her.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare: how the strain got out is never said (action 5 has no agent); the wrong is making it in secret as a weapon (action 3)",
+  "MV-welfare: VE and GV commissioned the first cloning, as a countermeasure; only Harrison and Lang answer for the strain that kills, so they are not listed",
+  "MV-welfare, claimed_good: security is the leader's, Harrison's, read from the programme's stated aim, since he never names his own; Lang's is esteem (the Nobel)",
+  "MV-welfare, victims: the enrichment is not sure that it is Trainor who arms the bomb",
+  "MV-knowledge, outcome: defeated by a confession without regret; no punishment is shown",
+  "MT-B3: Trainor's reproach has no action in the facts; it rests on the quoted line",
+  "no MT-A1 or MV-received_order: nobody calls the cloning wrong in itself, only its military use and danger",
+  "no AC-G2 for the survivor who passes for Lang: a closing twist, nobody asks whether he is still Lang"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "a new alien strain made in secret as a weapon consumes the laboratory",
+   "issue": "claimed_good",
+   "analyst_1": "security",
+   "analyst_2": "esteem",
+   "decision": "security",
+   "reason": "With several violators the leader's good is coded: Harrison ordered the strain (facts, action 3, instigator HR), within a programme meant to counter the alien (dossier, Cole's briefing); the Nobel is only Lang's aim."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "a new alien strain made in secret as a weapon consumes the laboratory",
+   "issue": "participants",
+   "analyst_1": "victims include TR",
+   "analyst_2": "victims without TR",
+   "decision": "TR included",
+   "reason": "The dossier has Trainor stay behind to arm the bomb by hand, a harm to a team member in particular (facts, action 15)."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the secret strain is hidden from Cole",
+   "issue": "claimed_good",
+   "analyst_1": "security",
+   "analyst_2": "esteem",
+   "decision": "security",
+   "reason": "A cover-up takes the claimed good of the wrong it protects, here the MV-welfare's security; the enrichment has Harrison defend the secrecy in the name of the biologicals programme."
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "Cole shoots the infected O'Brien to keep the others safe",
+   "issue": "other",
+   "analyst_1": "only O'Brien's killing",
+   "analyst_2": "the killings of Sara and O'Brien",
+   "decision": "only O'Brien's killing",
+   "reason": "Trainor's reproach, the only thing that grants the one's side, answers O'Brien's death (enrichment, Cole); Sara is shot while trying to kill everyone (facts, actions 7 and 8) and nobody pleads for her."
+  }
+ ]
+}

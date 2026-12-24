@@ -1,0 +1,214 @@
+{
+ "imdb_id": "tt2975590",
+ "entries": [
+  {
+   "code": "MV-received_order",
+   "conflict": "making the forbidden Kryptonian deformity",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "LX"
+   ],
+   "victims": [
+    "SU",
+    "BA",
+    "LX"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "hubris",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "ZD genetic_source_of DD",
+      "LX genetic_source_of DD"
+     ],
+     "abstract": [
+      "I1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "a monster made to kill Superman",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "LX"
+   ],
+   "victims": [
+    "SU",
+    "BA",
+    "LX"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "LX rival_of SU"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Superman gives his life to stop the monster",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the lives Doomsday threatens",
+     "bearers": [
+      "SU",
+      "BA",
+      "WW"
+     ],
+     "acts": [
+      6,
+      8
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "Superman's own life",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8
+    ],
+    "dossier": [
+     "A memorial is held for Superman."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-received_order against MV-security (a broken ban): the decree's ground is a deformity 'hateful to sight and memory', not danger; one entry",
+  "claimed_good security: from his call for a deterrent and 'if man won't kill God, the devil will do it'; esteem or none (rivalry, hatred) is the alternative",
+  "outcome defeated although Superman dies, as intended: Luthor is imprisoned",
+  "MT-D1: no line has Superman weigh his life before acting; coded because he acts for the others and the work mourns the loss"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-received_order",
+   "conflict": "making the forbidden Kryptonian deformity",
+   "issue": "participants",
+   "analyst_1": "victims ZD",
+   "analyst_2": "victims SU, BA",
+   "decision": "victims SU, BA, LX",
+   "reason": "Zod is a corpse whose use nobody in the dossier weighs as a harm to him; those the forbidden creature attacks are Luthor, Batman and Superman (actions 4, 7, 8), the same victims as in the welfare entry."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "a monster made to kill Superman",
+   "issue": "participants",
+   "analyst_1": "victims SU, BA, LX",
+   "analyst_2": "victims SU, BA",
+   "decision": "victims SU, BA, LX",
+   "reason": "Doomsday turns on its maker and only Superman stops it (actions 4, 5), and the sheet counts people put under threat, the wrongdoer hurt by their own creation included."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Superman gives his life to stop the monster",
+   "issue": "poles",
+   "analyst_1": "pole 1 welfare",
+   "analyst_2": "pole 1 security",
+   "decision": "pole 1 welfare",
+   "reason": "The creature is already attacking (action 7), so what is kept is lives spared now, which the sheet's test calls welfare, not confidence against a future harm."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Superman gives his life to stop the monster",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose many_people",
+   "analyst_2": "pole 1 whose community",
+   "decision": "pole 1 whose community",
+   "reason": "Superman lives among those he saves (Clark Kent of the Daily Planet), and the work never sets a count of lives against his."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Superman gives his life to stop the monster",
+   "issue": "participants",
+   "analyst_1": "pole 1 bearer SU",
+   "analyst_2": "pole 1 bearers SU, BA, WW",
+   "decision": "pole 1 bearers SU, BA, WW",
+   "reason": "Batman and Wonder Woman fight the creature beside Superman in the climax (action 8), so they act for the pole in a scene."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# tt0172086 A come Andromeda
+
+Entries both coders made:
+- not_applicable: A8 (Scientists make living cells and then a woman from genetic instructions in an alien message, without seeing that she is the first step of a superior intelligence's plan to take power on Earth, which would leave humanity ruled or replaced; the plan is stopped in time.)
+- not_applicable: A7 (The woman grown from the alien genetic design serves the computer and not the people who made her: she hands her maker Dawnay the formula of a supposed healing enzyme that is a poison and kills her, and she tries to kill the physicist Fleming.)
+- not_applicable: B6 (The computer draws the young microbiologist Christine to its terminals in a trance and electrocutes her while taking in the full data of her body, which it then uses to have a living copy of her made.)
+- not_applicable: B4 (The made woman is designed as an organ of the computer and is then taken over by the military and the government as an asset for missiles and industry; bound to the machine, she is burned by it and, once it is destroyed, dies.)
+- not_applicable: D1 (Fleming, afraid of what the alien design has made, demands that the first living cell and then the newborn woman be killed because she is a machine's copy and not a human being; the others refuse, and he later tries to save her.)
+
+## tt0172086-3: unit not_applicable, B6
+Differ in: **sufferers**: individuals | subjects
+- coder 1:
+  - sentence: The computer draws the young microbiologist Christine to its terminals in a trance and electrocutes her while taking in the full data of her body, which it then uses to have a living copy of her made.
+  - sufferers: individuals, weight: central, how: shown, stance: endorsed, framing: genetic
+  - acts [5, 7], agents ['CO']
+  - evidence: In a trance she "takes hold of the terminals with both hands and is electrocuted"; the computer takes in "a complete biological analysis" [dialogue: tt1553436; wikipedia_it] / "Don't you understand that the machine has taken a human being and made a copy?" [dialogue: tt1553437]
+- coder 2:
+  - sentence: The computer draws a young microbiologist to its terminals in a trance and takes in her whole biology, which electrocutes her, and a living copy of her is then grown from the data without her ever having known.
+  - sufferers: subjects, weight: central, how: shown, stance: endorsed, framing: genetic
+  - acts [5, 7], agents ['CO']
+  - evidence: The computer takes in Christine's biology as she is electrocuted, "a complete biological analysis", and returns instructions for a human cell [wikipedia_it] / Fleming: "Don't you understand that the machine has taken a human being and made a copy?" [dialogue: tt1553437]
+
+Doubts of coder 1: ['A8, how: voiced, because the taking of power never happens; the deaths of Christine and Dawnay on the way are coded under B6 and A7 (alternative: both).', 'A7: the poison is designed by the computer, which is not a genetic product, and whether Andromeda knew it was a poison when she delivered it is not stated; kept as shown because she is its instrument and her attack on Fleming is her own.', "B6, not also B5: Fleming says the machine experimented on Christine, but the experiment and the taking of her biology are one act with one harm (W7), although section 3 says 'both when both happen'.", 'B4, not B3: she designs missiles for the military but is not herself made into a weapon or soldier.', 'D1, stance: open, because he comes to care for her and she grows more human, yet the danger he feared was real (alternative: endorsed); weight passing, though the dispute runs through episode 4.', "A6 left out: she is 'born imperfect' and may have begun to die when the computer was destroyed, but this is one uncertain line and her death is a fall into the sea.", 'C2 left out: she is a copy of Christine and is called an extension of the machine, but nobody takes her for Christine, and her being an instrument is covered by B4.']
+
+Doubts of coder 2: ['A8, how: voiced, because the takeover never happens; the deaths of Christine and Dawnay on the way are entered under B6 and A7, so both was not used.', 'A8, stance: endorsed as a real danger stopped in time; open was close, because Fleming also calls the computer only a machine, programmed to react.', "A7: the poison is the computer's, and whether Andromeda knew it was one when she delivered it is not stated; kept as A7 because she tries to kill Fleming herself and Dawnay is her maker.", 'B6 or B5: Fleming says that the machine experimented on Christine; it is one act and one harm, so only B6, the taking and copying of her biology, is entered.', 'B4 or B3: Andromeda is used to design a missile but is not herself made into a weapon or soldier, so B4.', 'B4, weight: central was chosen because her use by machine and state fills episodes 4 and 5; passing was considered.', "D1: Fleming's motive is as much fear of the plan behind her as her making; entered because he argues from what she is. Stance open: she does try to kill, but the series also mourns her as a human being.", 'A6 left out: she is called born imperfect and said to have begun to die when the computer was destroyed, but her death is told mainly as letting herself fall into the sea.']
+
