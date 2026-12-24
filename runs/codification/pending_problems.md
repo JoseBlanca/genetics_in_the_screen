@@ -282,3 +282,10 @@ conflicts, judgements, practitioners_warnings). Decided so far:
   the main acts: alpha 0.64 (94 cells, 19 works), against 0.86 to 0.90 in batch 2 (47 cells, 14 works); 0.69 with the first confusion
   merged. The other facts agree as in batch 2 or better, but for `social_axis` (0.57 against 0.90; 16 of 19 works agree). Figures:
   `runs/codification/batch3/compare_double.py`. The rule to clarify, after the batch: facts.md §5.6. Open.
+
+## From batch 6 (2026-12-24)
+
+- **Facts, a change of `narrative_role` in a series coded in units.** Both coders of *Utopia* wrote its value as `[{"unit", "value"}]`, as the
+  trait itself is written, and `codify.py check` lets it through, but `derive_common.narrative_roles` fails on it (a list in a set). The
+  session changed the two values to the plain `antagonist` (`facts-b28-c1`, `facts-d08-c2`). After the batches: say it in
+  `facts_format.md` and make the check refuse it.

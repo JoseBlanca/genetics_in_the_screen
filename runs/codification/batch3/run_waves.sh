@@ -12,17 +12,20 @@ if [[ ${CLAUDE_CONFIG_DIR:-} != */film_and_genetics/.claude ]]; then
 fi
 export CLAUDE_CODE_DISABLE_AUTO_MEMORY=1   # coders must not load the session's memory
 run=$1 stage=$2 model=$3; shift 3
-wave=${WAVE:-5} max_five_hour=${MAX_FIVE_HOUR:-92} max_week=${MAX_WEEK:-95}
+wave=${WAVE:-5} max_five_hour=${MAX_FIVE_HOUR:-92} max_week=${MAX_WEEK:-97}
 wait_for_room() {
   local u five week reset nap
   while true; do
     if ! u=$(runs/codification/batch3/usage_now.sh); then print "usage unknown; asking again in 3 minutes"; sleep 180; continue; fi
     five=$(jq '.five_hour.used_percentage' <<< $u); week=$(jq '.seven_day.used_percentage' <<< $u)
-    if (( week >= max_week )); then print "stopped: week at $week%"; exit 4; fi
+    if (( week >= max_week )); then
+      print "week at $week%: waiting until the curator resets it (asking every 10 minutes, $(date +%H:%M))"
+      sleep 600; continue
+    fi
     if (( five < max_five_hour )); then print "usage before wave: 5h $five%, week $week%"; return; fi
     reset=$(jq '.five_hour.resets_at' <<< $u); nap=$(( reset - $(date +%s) + 60 ))
     print "usage 5h $five%, week $week%: waiting for the reset at $(date -r $reset +%H:%M)"
-    sleep $(( nap > 60 ? nap : 60 ))
+    sleep $(( nap > 900 ? 900 : nap > 60 ? nap : 60 ))   # a reset by hand may come earlier: ask again
   done
 }
 is_done() { grep -qF "| $1 | $model (headless) |" $run/launch.md && grep -F "| $1 |" $run/launch.md | tail -1 | grep -q "done, blind"; }
