@@ -1,0 +1,55 @@
+{
+  "imdb_id": "tt0482856",
+  "agent": "scope-b24-c1",
+  "in_scope": "yes",
+  "groups": ["genetics"],
+  "relevance": "central",
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {
+      "label": "C2, Carl's clone",
+      "episodes": [
+        "tt0773345", "tt0773351", "tt0773354", "tt0773355", "tt0773350", "tt0773349", "tt0773357", "tt0773346",
+        "tt0773356", "tt0773353", "tt0773344", "tt0773347", "tt0773352", "tt0773348", "tt4385588", "tt4385596",
+        "tt11923056", "tt11923058", "tt1065690", "tt11923076", "tt11923086", "tt1065692", "tt1065693", "tt11923122",
+        "tt11923126", "tt11923164", "tt1065691", "tt19165388",
+        "tt1742693", "tt1743412", "tt1743407", "tt1743405", "tt1743396", "tt1743402", "tt1743403", "tt1743399",
+        "tt1743411", "tt1743401", "tt1743398", "tt1743395", "tt1743404",
+        "tt1742696", "tt1742694", "tt1742695", "tt1742698", "tt1742697", "tt1743408", "tt1743397", "tt1743394",
+        "tt1743393", "tt1743400", "tt1743409", "tt1743410", "tt1743406"
+      ],
+      "relevance": "central",
+      "content": "An online cloning company makes an exact clone of Carl from a fingerprint, a photo and a scabby bandage; the clone lives hidden in his home and takes his place"
+    },
+    {
+      "label": "Rex's DNA in C2",
+      "episodes": [],
+      "relevance": "relevant",
+      "content": "C2's DNA was contaminated with that of the family dog, which gives him dog-like tastes and behaviour"
+    }
+  ],
+  "reason": "The series is about a teenager and the clone of himself that he orders from an online cloning company, so it is genetics by the cloning rule. The clone is the co-protagonist through the whole run and his existence, secrecy and use as a stand-in drive the comedy: without him there is no story, hence central. The clone also carries some of the dog's DNA, which explains his dog-like behaviour. Clone and original differ in character, but the dossier shows no explicit question of genes against upbringing, so nature_nurture is not added.",
+  "evidence": [
+    "Dossier, Synopsis: \"An online cloning company sends Carl an exact clone of himself in a box [wikipedia_en].\"",
+    "Dossier, Synopsis: \"The series follows the daily adventures of Carl and C2, mixing biological studies with normal teenage life [wikipedia_en].\"",
+    "Dossier, Genetic elements: \"C2's DNA was contaminated with that of Carl's dog, Rex, during creation [wikipedia_en]. This results in C2 having 5% of Rex's DNA and 95% of Carl's DNA [wikipedia_es].\"",
+    "Dossier, Framing and tone: \"The concept explores what would happen if a teenager had a clone [wikipedia_en].\""
+  ],
+  "doubts": [
+    {
+      "question": "Is it also nature_nurture, since the clone has a character opposite to Carl's?",
+      "scenes": "C2 is \"more ambitious, hard-working, and charming\" than Carl although an exact clone; his dog-like behaviour is put down to Rex's DNA",
+      "chose": "No: the contrast is a comic premise, and nothing in the dossier shows the story asking explicitly whether genes or upbringing make the person. There is no dialogue to check it."
+    },
+    {
+      "question": "Which episodes belong to each storyline?",
+      "scenes": "There are no episode dossiers and no dialogue; enrich_context.py lists 54 episodes, while the dossier counts 65",
+      "chose": "The clone storyline lists all 54 known episodes, because the dossier presents C2 as co-protagonist of the whole series, not because each episode was checked. The dog DNA storyline has an empty list: its episodes are not named, and titles alone do not settle it."
+    },
+    {
+      "question": "Is the dog DNA relevant or a mention?",
+      "scenes": "C2 catches Frisbees in his mouth, eats dog treats, plays with Rex and is made sick by chocolate",
+      "chose": "relevant, as a recurring trait of a main character; its weight in any single plot is not documented"
+    }
+  ]
+}
