@@ -1,0 +1,263 @@
+{
+ "imdb_id": "tt10662348",
+ "analyst": "judgements-b14-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a comic snub to an insufferable boy that sets the plot off; the episode does not weigh it",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Melvin clones the campers to replace them and makes a monster"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Combotato attacks its makers in revenge"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the campers and Melvin work together to undo the monster, and everyone is safe",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ME",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Melvin clones the campers to replace them and makes a monster"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "CA",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the heroes of the comedy, who lure the monster away and win",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "CO",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Combotato attacks its makers in revenge"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "a quarrel among children"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "clones people from stolen DNA, altered to admire him"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "the act of a product"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "direction": -1,
+   "reason": "undoes the made monster to end the threat its making brought"
+  },
+  {
+   "element": "participant",
+   "ref": "ME",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "the maker of the cloning machine and the monster"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "CO",
+   "unit": "not_applicable",
+   "ending_action": 5,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Melvin clones the campers to replace them and makes a monster"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the Combotato attacks its makers in revenge"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "ME",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "scientist",
+    "engineer"
+   ],
+   "description": "Melvin Sneedly is a camper and boy inventor, whom a fan wiki calls \"the main antagonist and occasional anti-hero\" of the series [enrich_4]. Swapped for a stunt double by the others, he builds a machine to replace them with \"clones who will celebrate me\", so as to \"finally get the respect I deserve\" [dialogue]. He takes their DNA in secret from toothbrushes, a bunk and a lock of Erica's hair, which the narrator finds \"still creepy\" [dialogue]. When the machine makes a potato monster he blames the campers: \"until you ruined everything!\" [dialogue]. He agrees to undo it only to save himself, extracts the DNA while the others distract the monster, and answers their thanks with \"No thanks to you\" [dialogue].",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "negative",
+  "reason": "the cloning makes only a vengeful monster that attacks the camp and has to be undone"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "negative",
+   "reason": "Cloning is a slighted boy's scheme to replace his fellow campers with admirers, with DNA taken behind their backs, and it goes wrong at once. Extracting the DNA from the monster only repairs what the same machine caused. The tone is light and nobody is hurt for long, but the episode shows no good use of it."
+  }
+ ],
+ "doubts": [
+  "action 5, direction: undone by a genetic technique, which could be read as science as rescuer (1); taken as -1 because it destroys the maker's own product and cures no one",
+  "ME: carried condemned; he helps in the end only to save himself and shows no regret, so no change is recorded",
+  "action 1: contested is the alternative, if Melvin's being left out is read as the campers' fault",
+  "CO, fate_just: the monster complains fairly of how it was made, but the work celebrates its defeat",
+  "Dr. Cons Tuber, the mad scientist of the campers' tale, is not in the facts and is not judged"
+ ],
+ "proposals": [],
+ "adjudication": []
+}
