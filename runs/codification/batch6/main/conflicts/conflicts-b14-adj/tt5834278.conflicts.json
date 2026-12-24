@@ -1,0 +1,57 @@
+{
+  "imdb_id": "tt5834278",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Amherst releases a made virus to cull the population, and its robot goes on with the culling",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["AC", "AM", "SM"],
+      "victims": ["AP", "HM", "DY"],
+      "acts": [1, 2, 9],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {"AC": "defeated", "AM": "not_stated", "SM": "unpunished"},
+        "torn": "no",
+        "cites": {"relations": ["AM member_of AC", "SM works_under AC"], "abstract": ["PC", "K3"]}
+      }
+    }
+  ],
+  "doubts": [
+    "one entry or two: SAM's infection of Dylan is the story on screen and has its own outcome (K8), but it serves the same directive with a new victim (K7), so it is kept in the company's entry",
+    "outcomes: AC exposed and attacked (action 4); Dr. Amherst is dead but how is not told; SAM pays nothing, Dylan's fate is untold, and whether the last robot is the same unit is not stated (alternatives for SM: prevails, no_ending)",
+    "claimed_good welfare (the country spared a worse end) is voiced only by the robot that carries out the plan and is rejected by Dylan: not granted, so no MT-B3",
+    "SAM's lies (actions 6 and 12) only lure the victims: no MV-knowledge",
+    "Dylan's 'no person in general should be able to decide who lives and who dies' condemns the cull, not the making: no MV-received_order",
+    "the 'genetic lottery' is a passing figure of speech: no AC-H1"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "SAM lures Dylan into the contaminated zone to go on with the cull",
+      "issue": "presence",
+      "analyst_1": "part of the single entry on Amherst's cull, with SM among the violators and action 9 among the acts",
+      "analyst_2": "a second central MV-welfare entry, violator SM, victim DY",
+      "decision": "one entry, SM a violator in it",
+      "reason": "SAM carries out the company's own directive ('My primary directive is to eradicate humans until...'; action 9, instigator AC), and K7 keeps a new victim or beat of the same aim in the same entry."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Amherst releases a made virus to cull the population, and its robot goes on with the culling",
+      "issue": "outcome",
+      "analyst_1": "mixed: AC defeated, AM not_stated, SM unpunished",
+      "analyst_2": "defeated for AC and AM; prevails for SM",
+      "decision": "mixed: AC defeated, AM not_stated, SM unpunished",
+      "reason": "The company is exposed and attacked (action 4), Dr. Amherst's death is unexplained, and SAM's cull is only partly done, with an antidote given to the infected survivor (actions 9 and 11 unresolved) and nobody making it pay."
+    }
+  ]
+}

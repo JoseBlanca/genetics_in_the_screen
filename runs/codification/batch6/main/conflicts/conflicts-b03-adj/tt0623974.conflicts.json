@@ -1,0 +1,177 @@
+{
+ "imdb_id": "tt0623974",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Guidell sells a deadly virus to the highest bidder",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "GU"
+   ],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     11
+    ],
+    "dossier": [
+     "He's preparing a ship of X 99 to sell to the highest bidder overseas."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "GU member_of BI"
+     ],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Guidell has the two scientists who would talk killed",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "GU"
+   ],
+   "victims": [
+    "MU",
+    "AB"
+   ],
+   "acts": [
+    2,
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "MU member_of BI",
+      "AB member_of BI"
+     ],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Guidell covers up the sale by silencing the witnesses",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "GU"
+   ],
+   "victims": [
+    "CM",
+    "AU"
+   ],
+   "acts": [
+    2,
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "genetic thread: no line says X 99 was engineered; taken as on the thread because the dossier and the fact coding count it as a made pathogen",
+  "MV-welfare (sale) against MV-security: the danger never comes about and the arrest names treason and espionage",
+  "MV-welfare (sale): the sale is no action in the facts, so acts is empty and the quote carries it; those at risk are a population that is not a participant, so victims is empty",
+  "MV-knowledge: Guidell's concealment has no action of its own in the facts; the killings that silence the witnesses are cited",
+  "General Logan classifying the case against the detectives: no entry",
+  "the alien DNA theory is comic and says nothing of what makes a person: no account"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Guidell sells a deadly virus to the highest bidder",
+   "issue": "code",
+   "analyst_1": "MV-security",
+   "analyst_2": "MV-welfare",
+   "decision": "MV-welfare",
+   "reason": "The sheet places a made threat of mass harm, a laboratory virus included, under welfare even when never released (K6, §6.2), and the lines are about lives: \"it can wipe out entire cities\"."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Guidell covers up the sale by silencing the witnesses",
+   "issue": "presence",
+   "analyst_1": "no entry (doubt)",
+   "analyst_2": "secondary entry",
+   "decision": "kept, secondary",
+   "reason": "The sheet's own case, a cover-up that kills a witness, gives both entries (§6.1); Guidell orders that Abrams never reach the authorities (action 4)."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "the military's secrecy against the detectives' wish to know what X 99 is",
+   "issue": "presence",
+   "analyst_1": "no entry (doubt)",
+   "analyst_2": "secondary entry, answer open",
+   "decision": "dropped",
+   "reason": "The knowledge side is the alien DNA theory, which the dossier says is played for comedy, so it is not granted; Logan's purpose in concealing is not stated (action 6)."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+  "imdb_id": "tt3829266",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "the enhanced Predator takes Rory as genetic material for hybridization",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["P2"],
+      "victims": ["RO", "QM"],
+      "acts": [14],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [14, 15, 16], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["P2 member_of PR", "SP genetic_source_of PR"], "abstract": ["ID", "K2"]}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the enhanced Predator hunts and kills the fugitive, the soldiers and the veterans",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["P2"],
+      "victims": ["P1", "LO", "SO", "QM", "RO", "CB"],
+      "acts": [7, 12],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [7, 12, 15, 16], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "possession",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["P2 works_under PR"], "abstract": []}
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "Rory's autism as the next step of human evolution, in his nature",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "nature",
+          "whose": "not_applicable",
+          "at_stake": "Rory's gift is an evolutionary advance in him, not a disorder",
+          "bearers": ["CB", "P2"],
+          "acts": [10, 14]
+        },
+        {
+          "value": "not_applicable",
+          "whose": "not_applicable",
+          "at_stake": "not_applicable",
+          "bearers": [],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [10, 14],
+        "dossier": ["\"The next step in the evolutionary chain. / Not you. / Your son.\""]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": ["ID"]},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-dignity: the Predators as a people (PR) collect DNA, but no order to take the boy is shown, so only P2 is the violator; claimed_good welfare is read from the upgrading, the facts give the motive as not_stated",
+    "MV-welfare (Predator): on the thread because the killer's engineered powers do the harm; for the veterans the hunt is closer to sport (vice cruelty the alternative)",
+    "Traeger's killings are left out as off the genetic thread; the alternative is a secondary MV-welfare, as killings that protect a secret project studying the hybrid creature",
+    "AC-H1: the idea's borne_out (yes) is itself doubted in the facts; nothing in the film contests the claim"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-dignity",
+      "conflict": "the enhanced Predator takes Rory as genetic material for hybridization",
+      "issue": "vice",
+      "analyst_1": "exploitation",
+      "analyst_2": "objectification",
+      "decision": "exploitation",
+      "reason": "The boy is taken for what his genes can give the Predators (action 14, purpose enhance and material), which is use for another's gain."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the enhanced Predator hunts and kills the fugitive, the soldiers and the veterans",
+      "issue": "participants",
+      "analyst_1": "victims P1, LO, SO",
+      "analyst_2": "victims P1, LO, SO, QM, RO, CB",
+      "decision": "victims P1, LO, SO, QM, RO, CB",
+      "reason": "Sheet §7 counts people put under threat, and the dossier has the Predator 'hunting the group' and announcing that he will hunt them."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the enhanced Predator hunts and kills the fugitive, the soldiers and the veterans",
+      "issue": "vice",
+      "analyst_1": "cruelty",
+      "analyst_2": "ruthlessness",
+      "decision": "ruthlessness",
+      "reason": "He was sent to stop the traitor and hunts the group 'to retrieve lost technology' (action 7, purpose acquire and punish), so the killing is a means and not sought for its own sake (§4)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Traeger orders the scientist and the veterans killed to keep his project's prize",
+      "issue": "presence",
+      "analyst_1": "secondary MV-welfare, violators TR and SG",
+      "analyst_2": "no entry (in doubts)",
+      "decision": "dropped",
+      "reason": "What he kills for is the ship ('I want that fucking ship'), and no source says the orders protect a genetic secret, so genetics is only the setting (§3, genetic thread)."
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "Rory's autism as the next step of human evolution, in his nature",
+      "issue": "participants",
+      "analyst_1": "bearers CB, P2",
+      "analyst_2": "bearer CB",
+      "decision": "bearers CB, P2",
+      "reason": "The Predator acts for the claim in a scene of its own: he takes Rory 'viewing his autism as an evolutionary advancement' (action 14)."
+    }
+  ]
+}

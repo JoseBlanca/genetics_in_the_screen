@@ -1,0 +1,187 @@
+{
+  "imdb_id": "tt0112634",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "dinosaurs recreated and their eggs stored, which hatch and kill",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "MQ",
+        "GV",
+        "BF"
+      ],
+      "victims": [
+        "WK",
+        "JE",
+        "TM",
+        "MO",
+        "GA",
+        "KA",
+        "RA",
+        "MB",
+        "RD",
+        "MQ"
+      ],
+      "acts": [
+        1,
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4,
+          6,
+          9,
+          10,
+          11,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "MQ member_of GV"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "McQuade hides the dinosaurs from the team he leads in",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "MQ"
+      ],
+      "victims": [
+        "TM",
+        "MO",
+        "GA",
+        "KA"
+      ],
+      "acts": [
+        5
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          6,
+          7
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "TM works_under MQ"
+          ],
+          "abstract": [
+            "KN"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "McQuade locks in the team members who want to blow up the facility",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "MQ"
+      ],
+      "victims": [
+        "TM"
+      ],
+      "acts": [
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          8,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "TM works_under MQ"
+          ],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "Welfare entry: the firm is off screen and only reported by McQuade; it is a violator as maker of the threat, though the story dwells on the storing and hiding.",
+    "Welfare entry, outcome: McQuade dies killing the raptors beside Monk, which could be read as redeemed, but no source reports regret.",
+    "Claimed good security rests on the purpose 'contain'; research (knowledge) as McQuade's aim is told only by the Spanish source, unreliable on the origin.",
+    "No MT-A1 or MV-received_order: no source reports anyone calling the recreation wrong in itself."
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "dinosaurs recreated and their eggs stored, which hatch and kill",
+      "issue": "participants",
+      "analyst_1": "victims include McQuade, not Reed",
+      "analyst_2": "victims include Reed, not McQuade",
+      "decision": "both included",
+      "reason": "McQuade is a wrongdoer killed because of what he stored (action 10), whom the sheet counts as a victim (§7), and Reed is harmed in particular: he falls in the flight and narrowly escapes the Tyrannosaurus (dossier, Synopsis)."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "McQuade hides the dinosaurs from the team he leads in",
+      "issue": "participants",
+      "analyst_1": "victims TM, MO, GA, KA",
+      "analyst_2": "victims TM",
+      "decision": "TM, MO, GA, KA",
+      "reason": "Moses, Galloway and Kahane are killed (action 6) before McQuade tells the truth (action 7), so the concealment harms them in particular."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "McQuade locks in the team members who want to blow up the facility",
+      "issue": "claimed_good",
+      "analyst_1": "security",
+      "analyst_2": "knowledge",
+      "decision": "security",
+      "reason": "Saving the dinosaurs for research comes only from the Spanish source, whose account the enrichment doubts, while McQuade answers the plan to blow up the plant by revealing the warheads and the leak (dossier, Synopsis)."
+    }
+  ]
+}

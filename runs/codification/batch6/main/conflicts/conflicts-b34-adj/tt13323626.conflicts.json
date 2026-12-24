@@ -1,0 +1,175 @@
+{
+  "imdb_id": "tt13323626",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "Sun-9, a manufactured protein bound by accident to COVID, turns the bitten into violent, mindless attackers",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": ["IN", "PE", "BR", "HB", "LS", "BO", "RB", "LL", "CY", "ZD"],
+      "acts": [4, 5, 23, 24],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [4, 5, 8, 9, 10, 11, 17, 18, 20, 22, 23, 24, 25, 26],
+        "dossier": ["he screams and the broadcast ends"]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "made",
+        "outcome": "no_ending",
+        "cites": {"relations": ["CV genetic_source_of SN"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the officials hide the new strain behind a soothing name and a shrimp story",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["WG", "ZD", "CY"],
+      "victims": ["PE"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [6, 15, 22],
+        "dossier": ["\"I'm the leaker.\" (to Zach, under white noise)"]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {"WG": "defeated", "ZD": "redeemed", "CY": "redeemed"},
+        "torn": "yes",
+        "cites": {"relations": ["ZD works_under WG", "CY member_of WG"], "abstract": ["KN"]}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the officials leave the public exposed to Sun-9 (reopening, herd immunity)",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["WG"],
+      "victims": ["PE", "ZD"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [5, 6, 15],
+        "dossier": ["The Deputy Surgeon General is herself infected, and so may be everyone who was at a Rose Garden speech."]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["ZD works_under WG"], "abstract": ["HI", "KN"]}
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Lily gives up her escape and infects herself so that the cure can be found",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "welfare", "whose": "many_people", "at_stake": "Rachel's life, and a cure for the world", "bearers": ["LL"], "acts": [25, 26]},
+        {"value": "welfare", "whose": "own", "at_stake": "Lily's own life and safety (the place on the helicopter)", "bearers": ["BC"], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [22, 25, 26],
+        "dossier": ["He asks Lily to leave with him by helicopter for his compound on Saint Lucia"]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [{"relations": [], "abstract": ["KT"]}, {"relations": [], "abstract": []}]
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Rachel spares her infected lover until she must kill him to live",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "partner", "at_stake": "Brian's life and possible cure", "bearers": ["RB"], "acts": [8]},
+        {"value": "welfare", "whose": "own", "at_stake": "Rachel's life when he attacks", "bearers": ["RB"], "acts": [20]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [4, 8, 20],
+        "dossier": ["When he attacks she begs him not to make her do it, kills him, and repeats that she is sorry"]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [{"relations": ["BR partner_of RB"], "abstract": []}, {"relations": [], "abstract": []}]
+      }
+    }
+  ],
+  "doubts": [
+    "Sun-9: NV with source made, not MV-welfare by C.C. Cellular (vice recklessness): the company is named, but it made a cosmetic protein, the binding to COVID is an accident in nature and no scene blames the company",
+    "genetic thread: only the patent's 'genetically based' ties the protein to genetics, and Rachel calls it cosmetics; the fact coding's reading (a made protein altering a virus) is followed",
+    "no MV-received_order or MT-A1: 'Nature has a way of magnifying our mistakes' speaks of a mistake and its consequences, not of the making as wrong in itself",
+    "cover-up: ZD and CY read as redeemed by acts (refusal, leaks, broadcast), not by stated regret; WG as defeated because its head is infected by what the group played down, which the story does not call a punishment",
+    "MV-welfare of the officials: the facts have no act for the reopening or for the herd immunity statement; action 6 stands for them",
+    "MV-welfare of the officials: the threats of arrest and a black site against Zach are kept inside it, as a step to impose the statement; a separate MV-freedom is possible",
+    "Lily's self-infection: pole 2 is borne by Baccarin through an offer that has no action; many_people joins a friend and the world",
+    "Brian: his request to be killed, which Rachel cannot grant, is kept as a beat of the same conflict",
+    "fact coding: action 24 gives Zach no outcome, although he is attacked and screams; whether he survives is not stated",
+    "Bio Defense Armor: no MV-dignity, since no soldier is shown harmed and it proves a false lead",
+    "the trial on the Supreme Court justices ('like mice'): a joke with no harm weighed, no entry",
+    "AC-G1 lost not coded: no scene asks whether the infected are still persons"
+  ],
+  "adjudication": [
+    {
+      "code": "NV",
+      "conflict": "Sun-9 turns the bitten into violent, mindless attackers",
+      "issue": "participants",
+      "analyst_1": "victims without LL and ZD",
+      "analyst_2": "victims include LL and ZD",
+      "decision": "LL and ZD are victims",
+      "reason": "Both are shown harmed or endangered by the infection: the infected cat attacks Lily (S1E3) and she ends infected, with bodily harm in action 25, and the changed Cyndi attacks Zach, who screams as the broadcast ends (action 24, S1E6)."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the officials hide the new strain behind a soothing name and a shrimp story",
+      "issue": "participants",
+      "analyst_1": "victims PE",
+      "analyst_2": "victims PE and RB",
+      "decision": "victims PE only",
+      "reason": "The deceit is addressed to the public (action 6), and no scene shows Rachel misled by it or harmed in particular: Zach hints to her that he cannot speak (enrichment, S1E2) and she finds the truth herself (actions 9, 18)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the officials leave the public exposed to Sun-9 (reopening, herd immunity)",
+      "issue": "participants",
+      "analyst_1": "victims PE",
+      "analyst_2": "victims PE and ZD",
+      "decision": "victims PE and ZD",
+      "reason": "Zach does more than oppose the policy: he is threatened with arrest for refusing the herd immunity statement (action 15) and with a black site (enrichment, S1E5), and the sheet counts people put under threat as victims."
+    }
+  ]
+}

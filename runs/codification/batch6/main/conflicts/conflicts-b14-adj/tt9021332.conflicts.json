@@ -1,0 +1,108 @@
+{
+  "imdb_id": "tt9021332",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "is Gari's disability in his genes or from his birth?",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "nature",
+          "whose": "not_applicable",
+          "at_stake": "Gari's disability is genetic and may pass to the child",
+          "bearers": ["MA"],
+          "acts": [2]
+        },
+        {
+          "value": "nurture",
+          "whose": "not_applicable",
+          "at_stake": "it came from lack of oxygen at birth",
+          "bearers": ["GA"],
+          "acts": [8]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 4, 7, 8], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": ["ID"]},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "whether María goes on with a pregnancy that may bring a disabled child",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "belonging",
+          "whose": "kin",
+          "at_stake": "the child, and Gari's fatherhood",
+          "bearers": ["MA", "GA"],
+          "acts": [10]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "María's life, if the child is disabled",
+          "bearers": ["MA", "ES"],
+          "acts": [2, 5]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [2, 3, 4, 5, 7, 9, 10],
+        "dossier": ["with her decision about the pregnancy waiting on it"]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {"relations": ["MA genetic_parent_of FE", "GA genetic_parent_of FE"], "abstract": []},
+          {"relations": [], "abstract": ["PA", "PT"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "AC-H1: an injury at birth is coded nurture (circumstances, as the fact coding's decided_by), not luck, since the episode does not answer 'chance'; Gari's account is checked by nobody",
+    "MT-D3: the nearest code; alternatives MT-A1 (selection of births, but nobody argues the unchosen child) or no tension (a prudential choice)",
+    "MT-D3, answer: the good result removes the dilemma before the work ranks the sides; alternative pole_1, since she tells Gari the baby is healthy and a boy",
+    "MT-D3, pole 1: no action shows María defending the child; she asks to meet the mother of a girl with Down syndrome",
+    "Gari's father against his wish to be a father (action 6) is left out as off the genetic thread; the alternative is a secondary MT-D2"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D3",
+      "conflict": "whether María goes on with a pregnancy that may bring a disabled child",
+      "issue": "participants",
+      "analyst_1": "pole 1 bearer MA",
+      "analyst_2": "pole 1 bearers MA, GA",
+      "decision": "pole 1 bearers MA, GA",
+      "reason": "Gari speaks for having the child in a scene the dossier describes ('I wanna be a father', action 10), while María alone decides, so the mode stays dilemma."
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Gari's father holds that fatherhood is too much for him",
+      "issue": "presence",
+      "analyst_1": "secondary MT-D2, answer pole_2",
+      "analyst_2": "no entry (in doubts)",
+      "decision": "dropped",
+      "reason": "The father argues only from Gari's capacity ('It's too much for you', action 6), not from heredity or the test, so genetics is not at stake in this dispute (§3, genetic thread)."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "imdb_id": "tt11946300",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "sharks engineered for intelligence as a step to a human treatment",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "received_order",
+          "whose": "nature",
+          "at_stake": "sharks and the ocean as they were",
+          "bearers": ["EC"],
+          "acts": [7, 15]
+        },
+        {
+          "value": "welfare",
+          "whose": "many_people",
+          "at_stake": "treating Alzheimer's and raising human intelligence",
+          "bearers": ["RL"],
+          "acts": [8]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [1, 2, 4, 7, 8, 9, 11, 15],
+        "dossier": ["\"Those sharks have been altered engineered, they're not sharks, Richard!\""]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["PE"]}
+        ]
+      }
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "the captured shark as a subject: torture or progress",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "dignity",
+          "whose": "made_being",
+          "at_stake": "the sharks not treated as material",
+          "bearers": ["EC"],
+          "acts": [7]
+        },
+        {
+          "value": "welfare",
+          "whose": "the_many",
+          "at_stake": "people helped by studying the shark's brain",
+          "bearers": ["RL"],
+          "acts": [5, 8]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [5, 7, 8], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "user_relation": "scientist",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["PE"]}
+        ]
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the engineered sharks' makers leave killers in the ocean",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DU", "AK"],
+      "victims": ["BR", "BA", "NA", "RL", "EA", "SP", "SH", "EC", "WS"],
+      "acts": [1],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 4, 11, 13, 15], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["AK works_under DU", "BE genetic_parent_of BS"], "abstract": ["PE"]}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Lucas tries to kill everyone and leave with the captured shark",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["LU", "GL"],
+      "victims": ["EC", "RL", "SH", "SP", "NA"],
+      "acts": [10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [10, 12, 14], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["LU works_under GL"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Richard lies to Emma about what the sharks are",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["RL"],
+      "victims": ["EC"],
+      "acts": [3],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [3, 6], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "lying",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["RL works_under GL"], "abstract": ["K1"]}
+      }
+    }
+  ],
+  "doubts": [
+    "MT-A1 and MT-C1 rest on K5: Richard, whom the work redeems, defends the aim in a scene of his own; read as condemned, they become MV-received_order and MV-dignity",
+    "MT-A1 and MT-C1 share actions 7 and 8: the fact coding has one argument for both the engineering and the use of the captive; MT-C1 is the weaker entry",
+    "MV-welfare (makers): Durant went down with his facility, told and not shown; the fate of the other researchers is not given",
+    "MV-welfare (Lucas): GL is listed because he acts for its patents, though Richard says the orders did not include murder; Earls and Schill follow willingly, but Earls has no act of his own and Schill is no participant",
+    "Miya, attacked and presumed dead, is not a participant in the facts, so she is missing from the victims",
+    "MV-knowledge: redeemed is the alternative, since he later changes sides and dies for it",
+    "no AC entry: the sharks are not treated as persons; 'more human than you' is an insult to the mercenaries"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-A1",
+      "conflict": "sharks engineered for intelligence as a step to a human treatment",
+      "issue": "participants",
+      "analyst_1": "pole 2 bearers RL, AK",
+      "analyst_2": "pole 2 bearer RL",
+      "decision": "pole 2 bearer RL",
+      "reason": "A bearer argues or acts in a scene the dossier describes (§7), and the Akheilos researchers are only told of as backstory (action 1), while Richard defends the aim on screen (action 8)."
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "the captured shark as a subject: torture or progress",
+      "issue": "poles",
+      "analyst_1": "pole 2 whose: others",
+      "analyst_2": "pole 2 whose: the_many",
+      "decision": "the_many",
+      "reason": "Richard speaks of helping people and humanity at large (action 8, beneficiary HM, a population), not of particular others."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the engineered sharks' makers leave killers in the ocean",
+      "issue": "participants",
+      "analyst_1": "victims without WS",
+      "analyst_2": "victims with WS",
+      "decision": "victims with WS",
+      "reason": "Emma finds the three great whites devoured by the bulls (action 4, life harm to WS), and the film, whose heroine protects such sharks, shows it as a harm."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Richard lies to Emma about what the sharks are",
+      "issue": "vice",
+      "analyst_1": "deceit",
+      "analyst_2": "lying",
+      "decision": "lying",
+      "reason": "He tells her a false story and the work names it so: Emma says 'You lied to me!' (enrichment, action 3)."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Richard lies to Emma about what the sharks are",
+      "issue": "outcome",
+      "analyst_1": "redeemed",
+      "analyst_2": "defeated",
+      "decision": "defeated",
+      "reason": "He is found out and justifies the lie ('because I knew you would never approve'), and redeemed needs regret about this wrong (§7); his change of side answers Lucas's killings."
+    }
+  ]
+}

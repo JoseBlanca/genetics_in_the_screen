@@ -1,0 +1,133 @@
+{
+  "imdb_id": "tt13323626",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "Sun-9, a manufactured protein bound by accident to COVID, turns the bitten into killers",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": ["IN", "PE", "RB", "BR", "HB", "CY", "BO", "LS"],
+      "acts": [4, 5, 23, 24],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 9, 11, 17, 18, 22, 23, 24, 26], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "source": "made",
+        "outcome": "no_ending",
+        "cites": {"relations": ["CV genetic_source_of SN"], "abstract": []}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the officials hide the new strain behind a soothing name and a shrimp story",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["WG", "ZD", "CY"],
+      "victims": ["PE"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [6, 15, 22], "dossier": ["The Deputy Surgeon General is herself infected"]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {"WG": "defeated", "ZD": "redeemed", "CY": "redeemed"},
+        "torn": "yes",
+        "cites": {"relations": ["ZD works_under WG", "CY member_of WG"], "abstract": ["KN"]}
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the officials leave the public exposed to Sun-9 (reopening, herd immunity)",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["WG"],
+      "victims": ["PE"],
+      "acts": [6],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 15], "dossier": ["At the CDC the working group plans to continue reopening."]},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["ZD works_under WG"], "abstract": ["HI"]}
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Lily infects herself to find the cure instead of escaping by helicopter",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "welfare", "whose": "many_people", "at_stake": "Rachel's life and a cure for the world", "bearers": ["LL"], "acts": [25]},
+        {"value": "welfare", "whose": "own", "at_stake": "Lily's life (safety with Baccarin)", "bearers": ["BC"], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [22, 25, 26], "dossier": ["He asks Lily to leave with him by helicopter for his compound on Saint Lucia"]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [{"relations": [], "abstract": ["KT"]}, {"relations": [], "abstract": []}]
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Rachel spares her infected lover until she must kill him to live",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "partner", "at_stake": "Brian's life", "bearers": ["RB"], "acts": [8]},
+        {"value": "welfare", "whose": "own", "at_stake": "Rachel's life", "bearers": ["RB"], "acts": [20]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [4, 8, 20], "dossier": ["When he attacks she begs him not to make her do it, kills him, and repeats that she is sorry"]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [{"relations": ["BR partner_of RB"], "abstract": []}, {"relations": [], "abstract": []}]
+      }
+    }
+  ],
+  "doubts": [
+    "Sun-9: NV with source made, not MV-welfare by C.C. Cellular: the company is named, but no maker of the protein is shown, the binding to COVID is an accident in nature and no scene blames the company; the alternative is MV-welfare, vice recklessness",
+    "Sun-9: outcome no_ending because the series stops before showing whether either syringe works",
+    "MV-received_order not coded: 'Nature has a way of magnifying our mistakes' speaks of a mistake and its consequences and does not call the making wrong in itself; MT-A1 not coded because nobody argues for the cosmetic protein",
+    "cover-up: ZD and CY give the false explanation willingly at first, so they are violators; read as redeemed by the leak (CY), the refusal to read the statement and the broadcast (ZD), although neither is reported to regret the shrimp story in words",
+    "cover-up: WG defeated rests on the infection of the Deputy Surgeon General and perhaps of the Rose Garden guests; no formal exposure is told",
+    "cover-up: taken as on the genetic thread because what is hidden is the strain born of the made protein, although the officials do not know its origin",
+    "MV-welfare of the officials: the facts have no act for the reopening or for the herd immunity statement; action 6 is cited as the nearest act, and action 15 is Zach's refusal",
+    "MV-welfare of the officials: a second kind of harm by the violators of the cover-up (K7), thin and secondary; it could be left inside the cover-up",
+    "Lily's self-infection: pole 2 is borne by Baccarin, who offers the escape; whether the work grants him or only mocks him is a judgement; pole 1 joins a friend (Rachel) and the world under many_people",
+    "Brian: coded as his life against Rachel's; his request to be killed, which she cannot grant, could be a separate MT-D2, but it has no action in the facts and is a single beat",
+    "Bio Defense Armor: no MV-dignity, because it is told as backstory, no soldier is shown harmed and it proves not to be the source",
+    "the trial on the Supreme Court justices ('like mice'): a joke, no harm weighed, no entry",
+    "Boyd's amputation: played with jokes and done for his own good, with no side shown arguing against it before the act, no entry",
+    "AC-G1 lost not coded: Rachel tests Brian's memory, but nobody asks whether the infected are still persons"
+  ]
+}

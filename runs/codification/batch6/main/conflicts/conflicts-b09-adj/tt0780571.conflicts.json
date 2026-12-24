@@ -1,0 +1,189 @@
+{
+ "imdb_id": "tt0780571",
+ "entries": [
+  {
+   "code": "AC-H1",
+   "conflict": "Jane has inherited her father's urge to kill",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "Jane has what her father has",
+     "bearers": [
+      "EB",
+      "MA"
+     ],
+     "acts": [
+      4
+     ]
+    },
+    {
+     "value": "not_applicable",
+     "whose": "not_applicable",
+     "at_stake": "not_applicable",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nature",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "EB genetic_parent_of JB"
+      ],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Jane kills in her dorm out of the inherited urge",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "JB"
+   ],
+   "victims": [
+    "V1"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "EB genetic_parent_of JB"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Brooks kills a stranger to give Jane an alibi",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "EB"
+   ],
+   "victims": [
+    "V2"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5
+    ],
+    "dossier": [
+     "Initially considering letting her be caught to \"save\" her from becoming like him, he changes his mind"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "belonging",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "yes",
+    "cites": {
+     "relations": [
+      "EB genetic_parent_of JB"
+     ],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "AC-H1: pole 2 not_applicable; Marshall's 'It's not your fault' disputes the guilt, not the inheritance, and Brooks's attempts to stop concern the addiction, not what made Jane",
+  "AC-H1, borne_out nature: Jane's guilt rests on Brooks's and Marshall's reading, which nothing in the work contests",
+  "MV-welfare (Jane): NV is the alternative if the urge is beyond her will; MV because Marshall says she did it for pleasure",
+  "MV-welfare (alibi): MT-B1 is the alternative, the father's love being sympathetic",
+  "MV-welfare (alibi), claimed_good: belonging from the motive love; welfare (keeping her out of prison) is close",
+  "MV-welfare (alibi), torn: yes, though he wavers for Jane's own sake (being caught might save her), not for the stranger",
+  "Smith's murder and the DNA that frames him are left out: DNA there is only a forensic tool"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Brooks kills a stranger to give Jane an alibi",
+   "issue": "code",
+   "analyst_1": "MT-B1 (mode implicit, answer open)",
+   "analyst_2": "MV-welfare (EB; claimed_good belonging, outcome prevails, torn yes)",
+   "decision": "MV-welfare, as analyst 2",
+   "reason": "K5 asks for someone the work does not condemn who accepts the cost; the only one to accept a stranger's death for Jane is Brooks himself, the serial killer who does it (facts, action 5), so his love is a claimed good and not a granted pole."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Jane kills in her dorm out of the inherited urge",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "The dorm murder launches the heredity plot (facts, action 3: Brooks discovers what she has from it) and comes back in the alibi murder (action 5)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Jane kills in her dorm out of the inherited urge",
+   "issue": "participants",
+   "analyst_1": "victims V1",
+   "analyst_2": "victims V1, EB",
+   "decision": "victims V1",
+   "reason": "What distresses Brooks is that she has what he has (enrichment: \"I've been afraid of this since before she was born.\"), the matter of the AC-H1 entry, and not the dorm victim's death; the facts tie his harm to the discovery (3), not to the killing (2)."
+  }
+ ]
+}
