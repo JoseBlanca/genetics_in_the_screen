@@ -1,8 +1,8 @@
 # Why they fear us: v1
 
-Built 2026-12-23T10:50:38 by `uv run code/why_they_fear_us.py` from the code at 58187f2f (changed since the commit). Do not edit: the next run replaces this folder.
+Built 2026-12-25T15:34:23 by `uv run code/why_they_fear_us.py` from the code at 064205c4 (as committed). Do not edit: the next run replaces this folder.
 
-## The works: 192 works
+## The works: 584 works
 
 | run | rules version | works |
 |---|---|---|
@@ -13,6 +13,11 @@ Built 2026-12-23T10:50:38 by `uv run code/why_they_fear_us.py` from the code at 
 | runs/codification/batch2/main | 90e3104e 2026-12-21 | 60 |
 | runs/codification/batch2/main | facts and conflicts coded 2026-12-22 in runs/codification/nn_batch2 (tags_only track gains them); 90e3104e 2026-12-21 | 5 |
 | runs/codification/batch2/main | revision of 2026-12-22 (AC-H1 restated, portrayal cure rule, W6b, carry-over, trait origin) applied; 90e3104e 2026-12-21 | 26 |
+| runs/codification/batch3/main | 755ff635 2026-12-22 | 99 |
+| runs/codification/batch4/main | 755ff635 2026-12-22 | 98 |
+| runs/codification/batch5/fresh | 755ff635 2026-12-22 | 1 |
+| runs/codification/batch5/main | 755ff635 2026-12-22 | 97 |
+| runs/codification/batch6/main | 755ff635 2026-12-22 | 97 |
 
 The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`; `manifest.json` has the sha256 of each.
 
@@ -25,3 +30,4 @@ The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/d
 - `violations/`
 - `themes/`
 - `books_and_films/`
+- `deeds/`

@@ -3,7 +3,7 @@
 Written by `code/analysis/themes_over_time.py`; do not edit. Its input is `../inputs/population.csv`, a
 snapshot of every entry of the database (see `../manifest.json`).
 
-- 1315 works from 1600 entries in scope, the draws' scope (353 entries out of scope: 16 documentaries, 263 with genetics only mentioned, 74 in no group of the site).
+- 1304 works from 1588 entries in scope, the draws' scope (365 entries out of scope: 16 documentaries, 268 with genetics only mentioned, 81 in no group of the site).
 - The scope is applied to each entry, as in the draws; then a series and its episodes in scope are one
   work, dated by the earliest year among them, with the union of their tags. An episode out of scope
   neither dates its series nor adds its tags.

@@ -12,8 +12,8 @@ Ngram, collected by `code/collect_ngram.py`) and `../inputs/population.csv`, a s
   The US books are all books, technical ones too; the fiction corpus is all English, not only US, and has some criticism.
 - The words differ between the corpora, because novels do not use the debate's phrases, so part of a lead of
   fiction can come from the choice of words.
-- Films and series: 1315 works from 1600 entries in scope, the draws' scope
-  (left out: 16 documentaries, 263 with genetics only mentioned, 74 in no group of the site),
+- Films and series: 1304 works from 1588 entries in scope, the draws' scope
+  (left out: 16 documentaries, 268 with genetics only mentioned, 81 in no group of the site),
   counted as in `../themes/`: a series and its episodes are one work, dated by the earliest. A share is of our
   works of the period, not of all fiction. A work with several tags counts under each of its topics, so the
   shares do not add up.
