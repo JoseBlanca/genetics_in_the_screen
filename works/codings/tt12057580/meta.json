@@ -1,0 +1,140 @@
+{
+ "imdb_id": "tt12057580",
+ "run": "runs/codification/batch6/main",
+ "settled": "2026-12-25",
+ "track": "full",
+ "rules_version": "755ff635 2026-12-22",
+ "sources": {
+  "scope": "runs/codification/batch6/main/scope/settled/tt12057580.scope.json",
+  "tags": "runs/codification/batch6/main/tags_adj/tagadj-b06/tt12057580.tags.json",
+  "facts": "runs/codification/batch6/main/facts/facts-b15-c1/tt12057580.facts.json",
+  "conflicts": "runs/codification/batch6/main/conflicts/conflicts-b15-adj/tt12057580.conflicts.json",
+  "judgements": "runs/codification/batch6/main/judgements/judgements-b14-adj/tt12057580.judgements.json",
+  "derived": "runs/codification/batch6/main/derived/tt12057580.derived.json",
+  "practitioners": "runs/codification/batch6/main/practitioners/practitioners-b14-adj/tt12057580.practitioners.json",
+  "warnings": "runs/codification/batch6/main/warnings/settled/tt12057580.warnings.json"
+ },
+ "agents": {
+  "scope": [
+   {
+    "name": "scope-b15-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "scope-b15-c2",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "enrich": [
+   {
+    "name": "enrich-b15-c1",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ],
+  "facts": [
+   {
+    "name": "facts-b15-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "facts-d03-c2",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "conflicts": [
+   {
+    "name": "conflicts-b15-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b15-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b15-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "judgements": [
+   {
+    "name": "judgements-b14-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "judgements-b14-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "judgements-b14-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "tags": [
+   {
+    "name": "tags-b08-c1",
+    "role": "coder",
+    "model": "sonnet"
+   },
+   {
+    "name": "tags-d02-c2",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ],
+  "tags_adj": [
+   {
+    "name": "tagadj-b06",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "practitioners": [
+   {
+    "name": "practitioners-b14-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "practitioners-b14-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "practitioners-b14-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "warnings": [
+   {
+    "name": "warnings-b14-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "warnings-b14-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "warnings-b14-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ]
+ },
+ "errors": [],
+ "curator": [],
+ "confidence": "high"
+}

@@ -1,0 +1,375 @@
+{
+ "imdb_id": "tt2500634",
+ "analyst": "judgements-b11-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Warden looses thousands of violent clones"
+    },
+    {
+     "code": "MV-received_order",
+     "conflict": "the Warden plays God with the cloning machine"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the warning is borne out: the clones are as violent as the readouts say",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the killing of the clones is a gag that clears them away; no verdict is given",
+   "evidence": {
+    "actions": [
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a comic ending: the baby gains a father who groans at it",
+   "evidence": {
+    "actions": [
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a closing escape the episode does not weigh",
+   "evidence": {
+    "actions": [
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "WA",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Warden looses thousands of violent clones"
+    },
+    {
+     "code": "MV-received_order",
+     "conflict": "the Warden plays God with the cloning machine"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "shown as a violent horde that wrecks the prison and runs amok",
+   "evidence": {
+    "actions": [
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": [
+     "Sir, this is a disaster! They're destroying each other and Superjail!"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the story bears it out: the copies share Jackknife's violence",
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "clones a man to make a parent"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "direction": -1,
+   "reason": "argues against the cloning"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "direction": -1,
+   "reason": "destroys the clones to end the threat they are"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "fatherhood assigned because of a genetic tie"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "an escape from prison"
+  },
+  {
+   "element": "participant",
+   "ref": "WA",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "orders and runs the cloning"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "a claim about what heredity decides, not a practice"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "CL",
+   "unit": "not_applicable",
+   "ending_action": 9,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Warden looses thousands of violent clones"
+    },
+    {
+     "code": "MV-received_order",
+     "conflict": "the Warden plays God with the cloning machine"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     7,
+     8,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "BA",
+   "unit": "not_applicable",
+   "ending_action": 10,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "JK",
+   "unit": "not_applicable",
+   "ending_action": 11,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "WA",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The proprietor of Superjail, who orders the DNA test and then runs the new cloning machine himself [dialogue] [enrich_1]. He wants the baby to have a father, because \"paternal bonding\" will overcome its \"murderous tendencies\", but he is above all eager to play: \"I've been waiting all week to try out our new clone-amajig!\" [dialogue]. He brushes off the Doctor's readouts with \"It's called 'playing God' for a reason, doctor!\" [dialogue]. While the thousands of clones wreck the prison he sees only \"an even greater pool of potential papas\" and natural selection at work [dialogue]. Across the series he is described as cheerful and friendly but \"a severely deranged and violent sociopath\" [enrich_4]. He pays nothing for the disaster and ends by congratulating Jackknife on claiming the baby [dialogue].",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "DO",
+   "unit": "not_applicable",
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "negative",
+  "reason": "the cloning yields thousands of violent copies that wreck the prison, run amok and are killed; no father comes of it"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "negative",
+   "reason": "Cloning is a mad gadget used on a whim: against the only informed warning, it turns out thousands of brutal copies, a riot and a massacre, and fails at its aim. The register is comic and nobody is punished, but the joke is on the maker who plays God. The DNA test that finds the father only identifies him and does not weigh."
+  }
+ ],
+ "doubts": [
+  "The episode is a gag cartoon: the condemned values are carried from entries the adjudicators coded in a comic register.",
+  "DO is not taken as a practitioner here: he runs a test only to identify the father and opposes the cloning; his gruesome experiments are series-wide and not in this episode.",
+  "Act 5: the facts give it the idea of heredity as topic (which points 0), but its purpose is to stop the cloning, hence -1.",
+  "ID endorsed rests on the clones alone: the episode does not develop the idea, and the baby's future is not shown.",
+  "CL condemned: unmarked is the alternative, as the clones are also victims of the Warden's act."
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "judgement",
+   "ref": "7",
+   "issue": "presence",
+   "analyst_1": "not recorded",
+   "analyst_2": "condemned, judged",
+   "decision": "dropped",
+   "reason": "The fact coding gives the riot no harm to another participant, only to the clones themselves, so it is outside the minimum set; the disaster Jared names is already judged in the cloning (6) and in the clones."
+  },
+  {
+   "item": "direction",
+   "ref": "7",
+   "issue": "presence",
+   "analyst_1": "not recorded",
+   "analyst_2": "0",
+   "decision": "dropped",
+   "reason": "The action is not judged, so it takes no direction (sheet §9)."
+  }
+ ]
+}

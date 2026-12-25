@@ -1,0 +1,1 @@
+- tt0201391, NIC, Royal Four, fate_as: coder 1 `punishment`, coder 2 `neither`, settled `neither`: the harvest is destroyed by Courtney, of a rival faction with aims of its own; that he was threatening the four at the time does not show the work presenting the loss as following from his deeds, which the sheet asks for `punishment`.

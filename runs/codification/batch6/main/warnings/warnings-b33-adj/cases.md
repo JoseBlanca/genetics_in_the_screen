@@ -1,0 +1,29 @@
+# tt12809988 Sweet Tooth
+
+Entries both coders made:
+- not_applicable: A2 (A laboratory grows modified microbes from Arctic ice in hens' eggs to end disease and ageing; its head injects herself with one culture, the germ gets out, and most of humanity dies.)
+- not_applicable: A8 (After the germ spreads, every child is born part animal and immune to it; no more humans are born, and in time humanity dies out and the hybrids inherit the Earth.)
+- not_applicable: B5 (Doctors looking for a cure experiment on captive hybrid children, and one of them drugs the boy Gus and forces him back through his memories to find who made him, though he wants to stop.)
+- not_applicable: B6 (Because a treatment for the plague can be made from the glands and bone marrow stem cells of living hybrids, hybrid children are captured, cut open and killed for doses.)
+- not_applicable: B9 (A warlord who wants fully human children and a human heir gathers pregnant women on a ranch, and holds the captive Becky to be made pregnant for the programme before she escapes.)
+- not_applicable: C4 (A boy made in a laboratory is separated from the scientist who made him and raised without the truth; when he finds his file he believes he has no mother or father, and runs away.)
+- not_applicable: D1 (Children are born part animal as a plague spreads; people blame and fear them, and a militia hunts, cages and kills them.)
+- not_applicable: D2 (Families turn from their own hybrid children: Jepperd flees his newborn son and loses him, Zhang has her wolf grandsons raised as animals, and a farmer binds one son's wings and tries to cut off the baby's tail and ears.)
+
+## tt12809988-2: unit not_applicable, A8
+Differ in: **how**: both | shown
+- coder 1:
+  - sentence: After the germ spreads, every child is born part animal and immune to it; no more humans are born, and in time humanity dies out and the hybrids inherit the Earth.
+  - sufferers: humanity, weight: central, how: both, stance: open, framing: genetic
+  - acts [14, 49, 50, 57], agents []
+  - evidence: In time human beings die out and the hybrids inherit the Earth [tt27665495 enrich_1; tt27665495 enrich_3; enrich_5] / Abbot: "They're a mutation, an invasive pest."; Aimee: "They're better than us." [dialogue: tt12810004]
+- coder 2:
+  - sentence: Once the virus is loose every child is born part animal and no human children come any more, so that ordinary humanity dies out and the hybrids inherit the Earth.
+  - sufferers: humanity, weight: central, how: shown, stance: open, framing: genetic
+  - acts [14, 57], agents ['GI', 'BI', 'FS']
+  - evidence: No more humans will be born; in time human beings die out and the hybrids inherit the Earth [tt27665495 enrich_1; tt27665495 enrich_3; enrich_5] / Abbot: "They're a mutation, an invasive pest." Aimee: "They're better than us." [dialogue: tt12810004]
+
+Doubts of coder 1: ['A2: season 3 puts the source of the Sick in a natural or supernatural cave (1911); the germ grown at Fort Smith from modified microbes, which starts the modern pandemic, was followed.', 'A8, stance: open rather than endorsed or rejected; humanity really is replaced, but the work presents the hybrids as good and does not mourn their succession as a danger.', 'B5 and B6: both entered because both happen (trials and the drugged memory session; taking glands and stem cells), though the cure work mixes them; B5 could be passing if only the session and the device test are counted.', 'B6 rather than B4: the hybrids are used as raw material, but nobody made them for that purpose.', 'B9, how: voiced, because Becky escapes before anything is done and no file says what is done to the women at the ranch or whether they are there by force.', "B2 not entered: Zhang's wish to end hybrid births is covered by B9 (the programme), and the attempt to kill Gus for it rests on a vision, not on genetics.", 'C4, sufferers: made_beings (Gus) rather than family.', "D2, weight: central because Jepperd's flight from his son drives his arc; the Zhang and Ven cases alone would be side stories.", 'D2 rather than B10 for Ven: he acts partly to protect his children, but by cutting and binding, not by genetics.', 'B7 not entered: a law requires hospitals to test for hybrids and parents resist, but no harm from the test is told.']
+
+Doubts of coder 2: ['A2: season 3 gives the same illness an older, natural or supernatural source (Thacker, 1911); the laboratory germ of seasons 1 and 2, which causes the pandemic, was followed.', "A8, stance: 'open' rather than 'endorsed', because humanity does die out but the ending treats the succession as renewal as much as loss, and Gus still chooses to save the living humans; 'rejected' was the other alternative.", 'A8, agents: nobody intends the succession; the makers of the culture that let loose the virus are given.', "B5 and B6: both entered because both happen (sheet, §3); the killing for tissue is in B6, the experiments and the drugged search of Gus's memory in B5, and actions 20 and 45 are in both.", "B9, how: 'voiced' because Becky escapes before the plan is carried out and what is done to the women on the ranch is not stated; 'both' was close.", 'C4 or D1: Gus is parted from Birdie to save him from those who would dissect him, but the confusion comes from his being made and from the secret kept about it.', 'D2 or B10, Ven: he wants his children to look human, partly to protect them, but by cutting and binding, not by genetics, so he is under D2.', 'D1 or B2, Zhang: her wish to end hybrid births is read as hostility to the hybrids (D1), not as a separate entry about who is fit to be born.', "A5 not entered: the hybrids are feared as not human, but the harm is people's reaction, already in D1 and D2.", "B8 not entered: the secrecy at Fort Smith and Singh's hiding that his cure failed are told, but no one is shown to suffer from the hiding itself."]
+

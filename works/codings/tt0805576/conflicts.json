@@ -1,0 +1,202 @@
+{
+ "imdb_id": "tt0805576",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "inherited neurofibromatosis kills Auður and then Kola",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "AU",
+    "KL",
+    "OR",
+    "KT"
+   ],
+   "acts": [
+    2,
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     7,
+     10,
+     14
+    ],
+    "dossier": [
+     "Sings his dying daughter a lullaby"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [
+      "HO genetic_parent_of AU",
+      "HO genetic_parent_of OR",
+      "OR genetic_parent_of KL"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Örn kills Holberg, the unknown father who passed on the disease",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "OR"
+   ],
+   "victims": [
+    "HO"
+   ],
+   "acts": [
+    12
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HO genetic_parent_of OR"
+     ],
+     "abstract": [
+      "KN",
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "a people's hereditary secrets against the database that opens them",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "freedom+welfare",
+     "whose": "community",
+     "at_stake": "the privacy and peace of families with old secrets",
+     "bearers": [
+      "ER"
+     ],
+     "acts": [
+      16
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "a_people",
+     "at_stake": "knowing who carries and passes on disease, for cures and to know one's origin",
+     "bearers": [
+      "CO",
+      "OR"
+     ],
+     "acts": [
+      6,
+      8,
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     6,
+     8,
+     9,
+     12,
+     15,
+     16
+    ],
+    "dossier": [
+     "But is it ethical to use personal information this way?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "DB",
+       "KN"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "NV: the transmission to Örn (action 4) carries no harm outcome in the facts, so it is evidence and not an act of the force",
+  "NV: Örn blames Holberg for the disease, but the work shows the transmission as unwilled (symptom-free carriers), so it is not an MV",
+  "MV-welfare, vice: no listed vice fits an unplanned killing out of grief and redress",
+  "MV-welfare, outcome: defeated (found out, then dead); 'I didn't plan it this way' and the suicide may be regret, but no source gives his reason",
+  "MT-A2 against MT-D1 (others' cures against my privacy): what is contested is opening the family secrets",
+  "MT-A2, pole 1: the welfare half rests on what the opened secrets bring (Katrín's 'I killed Kola', the killing), less argued than privacy",
+  "Holberg's rape of Auður's mother: grave and condemned, but its harm is not genetic; the disease that follows is in the NV",
+  "Auður's brain kept in the collection: no named agent and no recoil in the sources, so no entry",
+  "AC-H1 considered ('Deviations', 'What are you if you're not yourself?'): two lines with no stance on what makes a person"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-A2",
+   "conflict": "a people's hereditary secrets against the database that opens them",
+   "issue": "poles",
+   "analyst_1": "pole 1 value: freedom",
+   "analyst_2": "pole 1 value: freedom+welfare",
+   "decision": "freedom+welfare",
+   "reason": "The sheet lists every good the work gives for the veil: beside privacy (the opening question of ethics), the opened secrets wreck Katrín's peace ('Oh my God, what have I done? I killed Kola') and lead to the killing (actions 9, 12)."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "a people's hereditary secrets against the database that opens them",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose: many_people",
+   "analyst_2": "pole 1 whose: community",
+   "decision": "community",
+   "reason": "The secrets are those of the whole population of Iceland, the people Erlendur and the company live among (action 6), and no count of unrelated people decides anything."
+  }
+ ]
+}
