@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+import framing_bars as B
 import scientist_deeds as S
 
 NA = "not_applicable"
@@ -320,7 +321,7 @@ def test_a_work_has_one_vote_and_those_not_judged_are_counted_apart() -> None:
         _case("tt2", "A", "villain"),
         _case("tt3", "A", NA),
     ]
-    bar = S.count_bar("all", S.Deed.CREATE, cases)
+    bar = S.count_bar("all", S.Deed.CREATE, cases).tally
     assert (bar.n_cases, bar.n_judged, bar.n_people, bar.n_works) == (6, 5, 4, 2)
     # tt1: a quarter villain, three quarters hero; tt2: villain
     assert bar.shares == {"villain": 0.625, "ambivalent": 0, "neutral": 0, "hero": 0.375}
@@ -332,7 +333,7 @@ def test_the_aims_are_counted_only_where_it_costs_nothing() -> None:
         _case("tt2", "A", "villain", cost=S.Cost.INJURY),
         _case("tt3", "A", "hero", aim=S.Aim.HEALTH),
     ]
-    n_cases = {bar.row: bar.n_cases for bar in S.count_bars(cases) if bar.deed is S.Deed.CREATE}
+    n_cases = {bar.row: bar.tally.n_cases for bar in S.count_bars(cases) if bar.deed is S.Deed.CREATE}
     assert n_cases == {
         "all": 3,
         "cost:nothing": 2,
@@ -440,7 +441,7 @@ def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp
         "- 4: coded;",
         "- 3: with a practitioner;",
         "- 3: with a case;",
-        "- 2: with a case the story judges;",
+        "- 2: with a case judged in the coding;",
     ):
         assert line in readme
 
@@ -524,13 +525,14 @@ def test_cases_are_sorted_by_work_unit_and_participant(tmp_path: Path) -> None:
 def _bar(row: str, deed: S.Deed, villain: float, n_works: int) -> S.Bar:
     shares = frozendict(
         {
-            S.Framing.VILLAIN: villain,
-            S.Framing.AMBIVALENT: 0.0,
-            S.Framing.NEUTRAL: 0.0,
-            S.Framing.HERO: 1 - villain,
+            B.Framing.VILLAIN: villain,
+            B.Framing.AMBIVALENT: 0.0,
+            B.Framing.NEUTRAL: 0.0,
+            B.Framing.HERO: 1 - villain,
         }
     )
-    return S.Bar(row=row, deed=deed, n_cases=30, n_judged=20, n_people=20, n_works=n_works, shares=shares)
+    tally = B.Tally(n_cases=30, n_judged=20, n_people=20, n_works=n_works, shares=shares)
+    return S.Bar(row=row, deed=deed, tally=tally)
 
 
 ROWS = tuple(dict.fromkeys(bar.row for bar in S.count_bars([])))

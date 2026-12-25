@@ -130,6 +130,8 @@ ANALYSES: tuple[Analysis, ...] = (
     ),
     # Scientists as heroes or villains, by what they do to a being, its cost and its aim (the curator, 2026-12-25).
     Analysis(name="deeds", script=Path("code/analysis/scientist_deeds.py")),
+    # Scientists as heroes or villains, by who they work for and where they stand (the curator, 2026-12-25).
+    Analysis(name="institutions", script=Path("code/analysis/scientist_institutions.py")),
 )
 
 

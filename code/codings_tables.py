@@ -1,5 +1,6 @@
 """Build analysis tables from the settled codings in works/codings/ (the JSON files are the source;
-these tables can be rebuilt at any time and are never edited).
+these tables can be rebuilt at any time and are never edited). The practitioners sheets of the pilot's
+works are read from runs/codification/practitioners_trial2/settled/.
 
 Usage: uv run code/codings_tables.py [--codings works/codings] [--out results/codings]
 
@@ -15,7 +16,11 @@ Writes one CSV per table (UTF-8, one row per item; lists joined with "|"):
     conflicts.csv      the settled conflict entries
     judgements.csv     element judgements, with their direction where there is one
     scientists.csv     the scientist records of the judgements
-    practitioners.csv  the derivation's practitioners (per unit where coded in units)
+    practitioners.csv  the derivation's practitioners (per unit where coded in units); `framing` is from the
+                       starting judgement, `framing_end` from the last one in the story
+    traits.csv         the practitioners sheet's records, one row per person and unit (some are not in
+                       practitioners.csv, and works without a sheet have none): each trait before any
+                       change, and `changes`, each `trait:new value` in the order of the story
     warnings.csv       the warnings step's entries, one per warning and unit, `other` included (works.csv
                        `n_warning_entries` counts them per work, 0 included, or says `not_coded`)
     tags.csv           one row per work and tag
@@ -37,6 +42,8 @@ import validate_coding as vc  # noqa: E402
 import derive_common  # noqa: E402
 
 NA = "not_applicable"
+# The pilot's practitioner codings, settled in their own folder; the later batches' are in works/codings/<id>/.
+PILOT_TRAITS = ROOT / "runs" / "codification" / "practitioners_trial2" / "settled"
 NOT_CODED = "not_coded"  # a work not rated whose conflicts were never coded (tags only)
 
 
@@ -82,9 +89,29 @@ def patient_cells(patient):
             "outcomes": [f"{o['domain']}:{o['valence']}" for o in patient["outcomes"]] or "none"}
 
 
+def framing_end(judgements, participant, unit, framing):
+    """The framing by the last value of the participant's judgement in the unit; `framing` when it never changes
+    or was not judged (the curator, 2026-12-25)."""
+    values = [c["value"] for c in judgements.get("changes", []) if (c["participant"], c["unit"]) == (participant, unit)]
+    return derive_common.FRAMING[values[-1]] if values and framing != NA else framing
+
+
+def trait_rows(coding):
+    """The rows of traits.csv of one work's practitioners file."""
+    return [{"imdb_id": coding["imdb_id"], "unit": x["unit"], "participant": x["participant"], **x["traits"],
+             "changes": [f"{c['trait']}:{c['to']}" for c in x["changes"]] or "none"} for x in coding["records"]]
+
+
+def find_traits(folder, pilot):
+    """The work's practitioners file: in its codings folder, else in the pilot's; [] when it has none."""
+    return [p for p in (folder / "practitioners.json", pilot / f"{folder.name}.practitioners.json") if p.exists()][:1]
+
+
 def build(codings: Path) -> dict[str, list[dict]]:
+    if not PILOT_TRAITS.is_dir():
+        raise FileNotFoundError(f"{PILOT_TRAITS}: the folder of the pilot's practitioners sheets is missing")
     T = {k: [] for k in ("works", "units", "storylines", "actions", "patients", "participants", "conflicts",
-                         "judgements", "scientists", "practitioners", "warnings", "tags")}
+                         "judgements", "scientists", "practitioners", "traits", "warnings", "tags")}
     for d in sorted(p for p in codings.iterdir() if p.is_dir()):
         i = d.name
         meta = load(d / "meta.json")
@@ -153,7 +180,10 @@ def build(codings: Path) -> dict[str, list[dict]]:
         for unit, src in [(NA, der)] + [(u["unit"], u) for u in der.get("by_unit", [])]:
             for p in src.get("practitioners", []) or []:
                 T["practitioners"].append({"imdb_id": i, "unit": unit, **{k: p.get(k, NA) for k in (
-                    "participant", "central", "role", "research_purpose", "purpose_valence", "framing", "affiliation")}})
+                    "participant", "central", "role", "research_purpose", "purpose_valence", "framing", "affiliation")},
+                    "framing_end": framing_end(jud, p["participant"], unit, p.get("framing", NA))})
+        for path in find_traits(d, PILOT_TRAITS):
+            T["traits"].extend(trait_rows(load(path)))
         for w in warn.get("entries", []):
             T["warnings"].append({"imdb_id": i, **{k: w[k] for k in (
                 "unit", "warning", "other_warning", "sufferers", "weight", "how", "stance", "framing",
@@ -171,7 +201,10 @@ def main(argv=None):
     a = ap.parse_args(argv)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    for name, rows in build(Path(a.codings)).items():
+    tables = build(Path(a.codings))
+    n_no_sheet = len({r["imdb_id"] for r in tables["works"]} - {r["imdb_id"] for r in tables["traits"]})
+    print(f"works with no row in traits: {n_no_sheet}")
+    for name, rows in tables.items():
         cols = list(dict.fromkeys(k for r in rows for k in r)) or ["imdb_id"]
         with open(out / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=cols)

@@ -17,7 +17,7 @@ or about (`SUBJECT_ROLES`: not those only told), other than themselves.
   the subject, nor what happens to anyone else.
 - What it is for, from the purposes of those genetic acts, the first that applies: a tool > to heal or
   protect > a child or a copy > other (`AIMS`), those with no purpose stated among the other.
-- How they are shown: `framing` of the practitioners table. Cases the story does not judge
+- How they are shown: `framing` of the practitioners table. Cases not judged in the coding
   (`not_applicable`) are left out of the shares, and counted.
 
 Left out, by reason, and counted: see `LeftOut`. The panel leaves out the cases whose strongest act is `use`.
@@ -40,12 +40,13 @@ from collections import Counter
 from collections.abc import Collection, Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass
 from enum import StrEnum
-from html import escape
 from pathlib import Path
 
 import pandas as pd
 
-NA = "not_applicable"
+import framing_bars as bars_of
+from framing_bars import MUTED, NA, RULE, Framing, Style, format_text
+
 YES = "yes"
 KEY = ("imdb_id", "unit", "participant")
 SCIENTISTS = frozenset({"scientist", "clinician"})
@@ -159,15 +160,6 @@ class Aim(StrEnum):
     OTHER = "other"
 
 
-class Framing(StrEnum):
-    """How the story shows them, in the order of the bar."""
-
-    VILLAIN = "villain"
-    AMBIVALENT = "ambivalent"
-    NEUTRAL = "neutral"
-    HERO = "hero"
-
-
 class LeftOut(StrEnum):
     """Why a row of the practitioners table is not a case, in the order the reasons are asked."""
 
@@ -248,7 +240,7 @@ class Case:
 # ---- reading ----
 
 
-def _read_table(path: Path, columns: Sequence[str], key: Sequence[str]) -> pd.DataFrame:
+def read_table(path: Path, columns: Sequence[str], key: Sequence[str]) -> pd.DataFrame:
     """The columns asked for, every cell as written; one row per key."""
     table = pd.read_csv(path, dtype=str, keep_default_na=False)
     missing = [column for column in columns if column not in table.columns]
@@ -262,7 +254,7 @@ def _read_table(path: Path, columns: Sequence[str], key: Sequence[str]) -> pd.Da
     return table[list(columns)]
 
 
-def _check_values(values: Iterable[str], allowed: Collection[str], where: str) -> None:
+def check_values(values: Iterable[str], allowed: Collection[str], where: str) -> None:
     unknown = sorted(set(values) - set(allowed))
     if unknown:
         msg = f"{where}: {unknown} not in {sorted(allowed)}"
@@ -278,20 +270,20 @@ def _parse_outcomes(text: str, where: str) -> tuple[Outcome, ...]:
         if valence not in VALENCES:
             msg = f"{where}: outcome {part!r} is not domain:valence with a valence in {sorted(VALENCES)}"
             raise ValueError(msg)
-        _check_values([domain], DOMAINS, f"{where}: outcome {part!r}")
+        check_values([domain], DOMAINS, f"{where}: outcome {part!r}")
         outcomes.append(Outcome(domain, valence))
     return tuple(outcomes)
 
 
 def read_patients(path: Path) -> frozendict[tuple[str, str], tuple[Patient, ...]]:
     """The patients of each action, by work and order."""
-    table = _read_table(
+    table = read_table(
         path, ("imdb_id", "order", "patient", "role", "outcomes"), ("imdb_id", "order", "patient")
     )
     patients: dict[tuple[str, str], tuple[Patient, ...]] = {}
     for imdb_id, order, participant, role, outcomes in table.itertuples(index=False):
         where = f"{path}: {imdb_id}, action {order}, {participant}"
-        _check_values([role], ROLES, f"{where}: role")
+        check_values([role], ROLES, f"{where}: role")
         parsed = _parse_outcomes(outcomes, where)
         patient = Patient(participant=participant, role=role, outcomes=parsed)
         patients[imdb_id, order] = (*patients.get((imdb_id, order), ()), patient)
@@ -304,13 +296,13 @@ def read_actions(folder: Path) -> frozendict[str, tuple[Action, ...]]:
     path = folder / "actions.csv"
     columns = ("imdb_id", "order", "unit", "act", "genetic", "success", "purpose", "agents", "patients")
     actions: dict[str, list[Action]] = {}
-    for row in _read_table(path, columns, ("imdb_id", "order")).itertuples(index=False):
+    for row in read_table(path, columns, ("imdb_id", "order")).itertuples(index=False):
         imdb_id, order, unit, act, genetic, success, purpose, agents, listed = row
         where = f"{path}: {imdb_id}, action {order}"
-        _check_values([act], ACTS, f"{where}: act")
-        _check_values([genetic], GENETIC, f"{where}: genetic")
-        _check_values([success], SUCCESSES, f"{where}: success")
-        _check_values(purpose.split("|"), PURPOSES, f"{where}: purpose")
+        check_values([act], ACTS, f"{where}: act")
+        check_values([genetic], GENETIC, f"{where}: genetic")
+        check_values([success], SUCCESSES, f"{where}: success")
+        check_values(purpose.split("|"), PURPOSES, f"{where}: purpose")
         of_action = patients.pop((imdb_id, order), ())
         if "|".join(patient.participant for patient in of_action) != listed:
             msg = f"{where}: its patients {listed!r} are not those of patients.csv"
@@ -335,13 +327,13 @@ def read_actions(folder: Path) -> frozendict[str, tuple[Action, ...]]:
 def read_practitioners(folder: Path) -> pd.DataFrame:
     """One row per practitioner and unit, with their expertise, name and whether they are one person."""
     path = folder / "practitioners.csv"
-    practitioners = _read_table(path, (*KEY, "framing"), KEY)
+    practitioners = read_table(path, (*KEY, "framing"), KEY)
     bad = practitioners[~practitioners["framing"].isin([*Framing, NA])]
     if not bad.empty:
         msg = f"{path}: {bad.iloc[0].to_list()}: framing not in {[*map(str, Framing), NA]}"
         raise ValueError(msg)
-    scientists = _read_table(folder / "scientists.csv", (*KEY, "expertise"), KEY)
-    people = _read_table(
+    scientists = read_table(folder / "scientists.csv", (*KEY, "expertise"), KEY)
+    people = read_table(
         folder / "participants.csv", ("imdb_id", "id", "name", "collectivity"), ("imdb_id", "id")
     ).rename(columns={"id": "participant"})
     joined = practitioners.merge(scientists, on=list(KEY), how="left", validate="one_to_one").merge(
@@ -353,22 +345,22 @@ def read_practitioners(folder: Path) -> pd.DataFrame:
         raise ValueError(msg)
     for row in joined.to_dict("records"):
         where = f"{folder}: {row['imdb_id']}, {row['unit']}, {row['participant']}"
-        _check_values(_split_expertise(row["expertise"]), EXPERTISE, f"{where}: expertise")
-        _check_values([row["collectivity"]], COLLECTIVITIES, f"{where}: collectivity")
+        check_values(_split_expertise(row["expertise"]), EXPERTISE, f"{where}: expertise")
+        check_values([row["collectivity"]], COLLECTIVITIES, f"{where}: collectivity")
     return joined
 
 
 def read_coded_works(path: Path) -> frozenset[str]:
-    return frozenset(_read_table(path, ("imdb_id",), ("imdb_id",))["imdb_id"])
+    return frozenset(read_table(path, ("imdb_id",), ("imdb_id",))["imdb_id"])
 
 
 def read_beings(path: Path) -> frozenset[tuple[str, str]]:
     """The participants (work, id) that are beings."""
-    table = _read_table(path, ("imdb_id", "id", "kind"), ("imdb_id", "id"))
+    table = read_table(path, ("imdb_id", "id", "kind"), ("imdb_id", "id"))
     beings = []
     for imdb_id, participant, kind in table.itertuples(index=False):
         kinds = set(kind.split("|"))
-        _check_values(kinds, KINDS, f"{path}: {imdb_id}, {participant}: kind")
+        check_values(kinds, KINDS, f"{path}: {imdb_id}, {participant}: kind")
         if BEING_KINDS & kinds:
             beings.append((imdb_id, participant))
     return frozenset(beings)
@@ -514,34 +506,17 @@ def make_cases(
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Bar:
-    """The cases of one bar: all of them, those the story judges, and of these the people, the works and
-    the shares, one vote per work."""
-
     row: str
     deed: Deed
-    n_cases: int
-    n_judged: int
-    n_people: int
-    n_works: int
-    shares: frozendict[Framing, float]
+    tally: bars_of.Tally
 
 
 def count_bar(row: str, deed: Deed, cases: Collection[Case]) -> Bar:
-    judged = [case for case in cases if case.framing != NA]
-    cases_of_work = Counter(case.imdb_id for case in judged)
-    votes = dict.fromkeys(Framing, 0.0)
-    for case in judged:
-        votes[Framing(case.framing)] += 1 / cases_of_work[case.imdb_id]
-    n_works = len(cases_of_work)
-    return Bar(
-        row=row,
-        deed=deed,
-        n_cases=len(cases),
-        n_judged=len(judged),
-        n_people=len({(case.imdb_id, case.participant) for case in judged}),
-        n_works=n_works,
-        shares=frozendict({framing: vote / n_works for framing, vote in votes.items()} if n_works else {}),
-    )
+    judged = [
+        bars_of.Judged(imdb_id=case.imdb_id, participant=case.participant, framing=case.framing)
+        for case in cases
+    ]
+    return Bar(row=row, deed=deed, tally=bars_of.count_tally(judged))
 
 
 ALL_CASES = "all"
@@ -567,21 +542,10 @@ def count_bars(cases: Collection[Case]) -> tuple[Bar, ...]:
 
 # ---- drawing ----
 
-FONT = "font-family='system-ui, -apple-system, Segoe UI, sans-serif'"
-INK, MUTED, RULE = "#1d1f23", "#5c5e63", "#dcdcd8"
 LEFT, BAR_WIDTH, GAP, BAR_HEIGHT, ROW = 250, 220, 28, 22, 50
 WIDTH = LEFT + 3 * BAR_WIDTH + 2 * GAP + 24
 FIRST_ROW = 134
-MIN_WORKS, FEW = 5, 15  # not drawn below the first, pale below the second; guessed, not measured
-PALE = 0.45
 COLUMNS = ((Deed.OBSERVE, "Observes"), (Deed.ALTER, "Alters"), (Deed.CREATE, "Creates"))
-# The colours of the portrayal figure (storyline_portrayal): negative, mixed, neutral, positive.
-FRAMINGS = (
-    (Framing.VILLAIN, "Villain", "#e34948"),
-    (Framing.AMBIVALENT, "Ambivalent", "#eda100"),
-    (Framing.NEUTRAL, "Neutral", "#8a8984"),
-    (Framing.HERO, "Hero", "#008300"),
-)
 BLOCKS: tuple[tuple[str, tuple[tuple[str, str], ...]], ...] = (
     ("", ((ALL_CASES, "All cases"),)),
     (
@@ -604,137 +568,70 @@ BLOCKS: tuple[tuple[str, tuple[tuple[str, str], ...]], ...] = (
 )
 
 
-@dataclass(frozen=True, slots=True, kw_only=True)
-class Style:
-    size: int = 13
-    colour: str = INK
-    weight: int = 400
-    anchor: str = "start"
-
-
-PLAIN = Style()
 HEADING = Style(size=15, weight=600)
-
-
-def _plural(n: int, one: str, many: str) -> str:
-    return f"{n} {one if n == 1 else many}"
-
-
-def _format_text(x: float, y: float, words: str, style: Style = PLAIN) -> str:
-    return (
-        f"<text x='{x:.1f}' y='{y:.1f}' font-size='{style.size}' fill='{style.colour}' "
-        f"font-weight='{style.weight}' text-anchor='{style.anchor}'>{escape(words)}</text>"
-    )
 
 
 def _format_bar(bar: Bar, x: float, y: float, where: str) -> list[str]:
     """The bar, with the villains' share under its left end and the heroes' under its right."""
-    counted = f"{_plural(bar.n_judged, 'case', 'cases')}, {_plural(bar.n_works, 'work', 'works')}"
-    if bar.n_works < MIN_WORKS:
-        words = f"too few ({counted})" if bar.n_judged else "none"
-        return [_format_text(x, y + 15, words, Style(size=12, colour=MUTED))]
-    parts = [f"<g opacity='{PALE if bar.n_works < FEW else 1}'>"]
-    start = x
-    for framing, label, colour in FRAMINGS:
-        width = bar.shares[framing] * BAR_WIDTH
-        if width:
-            tip = escape(f"{where}: {label} {bar.shares[framing]:.0%} ({counted})")
-            parts.append(
-                f"<rect x='{start:.1f}' y='{y}' width='{max(width - 2, 0.5):.1f}' height='{BAR_HEIGHT}' "
-                f"fill='{colour}'><title>{tip}</title></rect>"
-            )
-        start += width
+    tally = bar.tally
+    if tally.n_works < bars_of.MIN_WORKS:
+        return [bars_of.format_too_few(tally, x, y + 15)]
     under = y + BAR_HEIGHT + 14
-    strong = Style(size=12, weight=600)
     return [
-        *parts,
-        "</g>",
-        _format_text(x, under, f"{bar.shares[Framing.VILLAIN]:.0%}", strong),
-        _format_text(x + BAR_WIDTH / 2, under, counted, Style(size=11, colour=MUTED, anchor="middle")),
-        _format_text(
+        *bars_of.format_segments(tally, bars_of.Box(x=x, y=y, width=BAR_WIDTH, height=BAR_HEIGHT), where),
+        format_text(x, under, f"{tally.shares[Framing.VILLAIN]:.0%}", Style(size=12, weight=600)),
+        format_text(
+            x + BAR_WIDTH / 2,
+            under,
+            bars_of.format_counted(tally),
+            Style(size=11, colour=MUTED, anchor="middle"),
+        ),
+        format_text(
             x + BAR_WIDTH - 2,
             under,
-            f"{bar.shares[Framing.HERO]:.0%}",
+            f"{tally.shares[Framing.HERO]:.0%}",
             Style(size=12, weight=600, anchor="end"),
         ),
     ]
-
-
-def _format_head() -> list[str]:
-    parts = [
-        _format_text(
-            20,
-            32,
-            "Heroes or villains? What scientists do to a being, what it costs, and what it is for",
-            Style(size=18, weight=600),
-        ),
-        _format_text(
-            20,
-            54,
-            "Scientists and clinicians in films and series about genetics; a case is one of them in one storyline. "
-            "Each bar adds up to 100%.",
-            Style(colour=MUTED),
-        ),
-    ]
-    x = 20
-    for _, label, colour in FRAMINGS:
-        parts.append(f"<rect x='{x}' y='72' width='13' height='13' rx='2' fill='{colour}'/>")
-        parts.append(_format_text(x + 19, 83, label))
-        x += 40 + 8 * len(label)
-    note = f"Under each bar: villains at the left, heroes at the right. Pale: fewer than {FEW} works."
-    parts.append(_format_text(x + 8, 83, note, Style(size=12, colour=MUTED)))
-    return parts
 
 
 def format_panel_svg(bars: Iterable[Bar]) -> str:
     """The panel: what they do in the columns; everyone, the costs and the aims in the rows."""
     by_place = {(bar.row, bar.deed): bar for bar in bars}
     lefts = [LEFT + i * (BAR_WIDTH + GAP) for i in range(len(COLUMNS))]
-    parts = _format_head()
-    parts += [_format_text(x, 120, name, HEADING) for x, (_, name) in zip(lefts, COLUMNS, strict=True)]
+    parts = bars_of.format_head(
+        "Heroes or villains? What scientists do to a being, what it costs, and what it is for",
+        "Under each bar: villains at the left, heroes at the right.",
+    )
+    parts += [format_text(x, 120, name, HEADING) for x, (_, name) in zip(lefts, COLUMNS, strict=True)]
     y = FIRST_ROW
     for heading, rows in BLOCKS:
         parts.append(f"<line x1='20' x2='{WIDTH - 24}' y1='{y}' y2='{y}' stroke='{RULE}'/>")
         if heading:
             y += 22
-            parts.append(_format_text(20, y, heading, Style(size=14, weight=600)))
+            parts.append(format_text(20, y, heading, Style(size=14, weight=600)))
         y += 14
         for row, label in rows:
-            parts.append(_format_text(20, y + 16, label))
+            parts.append(format_text(20, y + 16, label))
             for x, (deed, name) in zip(lefts, COLUMNS, strict=True):
                 parts += _format_bar(by_place[row, deed], x, y, f"{name}, {label.lower()}")
             y += ROW
         y += 4
     foot = (
-        "One vote per work in each bar, over the cases the story judges; it often does not judge minor characters. "
+        "One vote per work in each bar, over the cases judged, by the verdict at the start; minor characters are often not judged. "
         "Those whose strongest act is to use a being are left out."
     )
-    parts.append(_format_text(20, y + 14, foot, Style(size=11, colour=MUTED)))
-    height = y + 30
-    return (
-        "\n".join(
-            [
-                f"<svg xmlns='http://www.w3.org/2000/svg' width='{WIDTH}' height='{height}' viewBox='0 0 {WIDTH} {height}' {FONT}>",
-                f"<rect width='{WIDTH}' height='{height}' fill='#ffffff'/>",
-                *parts,
-                "</svg>",
-            ]
-        )
-        + "\n"
-    )
+    parts.append(format_text(20, y + 14, foot, Style(size=11, colour=MUTED)))
+    return bars_of.format_svg(parts, width=WIDTH, height=y + 30)
 
 
 # ---- writing ----
 
 
 def format_shares(bars: Iterable[Bar]) -> str:
-    """The table of the bars; the shares with three decimals, `not_applicable` where no case is judged."""
-    header = ("row", "deed", "n_cases", "n_judged", "n_people", "n_works", *Framing)
-    lines = [",".join(header)]
-    for bar in bars:
-        shares = [f"{bar.shares[framing]:.3f}" if bar.n_judged else NA for framing in Framing]
-        counts = (bar.n_cases, bar.n_judged, bar.n_people, bar.n_works)
-        lines.append(",".join([bar.row, bar.deed, *map(str, counts), *shares]))
+    """The table of the bars."""
+    lines = [",".join(("row", "deed", *bars_of.TALLY_COLUMNS))]
+    lines += [",".join((bar.row, bar.deed, *bars_of.format_tally_cells(bar.tally))) for bar in bars]
     return "\n".join(lines) + "\n"
 
 
@@ -748,16 +645,18 @@ def format_cases(cases: Iterable[Case]) -> str:
     return pd.DataFrame(rows).to_csv(index=False, lineterminator="\n")
 
 
-def count_works(coded: Collection[str], practitioners: pd.DataFrame, cases: Collection[Case]) -> list[str]:
-    """The works left at each step, from those coded to those with a case the story judges, as README lines."""
+def count_works(
+    coded: Collection[str], practitioners: pd.DataFrame, cases: Iterable[str], judged: Iterable[str]
+) -> list[str]:
+    """The works left at each step, from those coded to those of the cases and of the cases judged, as README lines."""
     scientists = practitioners[practitioners["expertise"].map(is_scientist)]
     steps = (
         (coded, "coded"),
         (practitioners["imdb_id"], "with a practitioner"),
         (scientists["imdb_id"], "with a scientist or clinician among them"),
         (scientists.loc[scientists["collectivity"] == SINGLE, "imdb_id"], "with a single person among these"),
-        ([case.imdb_id for case in cases], "with a case"),
-        ([case.imdb_id for case in cases if case.framing != NA], "with a case the story judges"),
+        (cases, "with a case"),
+        (judged, "with a case judged in the coding"),
     )
     return [f"  - {len(set(works))}: {what};" for works, what in steps]
 
@@ -780,7 +679,8 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         "versions are in `../README.md`.",
         "",
         f"- A case is one scientist or clinician in one storyline: {len(cases)} cases, {n_people} people.",
-        f"  {n_not_judged} cases are not judged by the story: counted, not in the shares.",
+        f"  {n_not_judged} cases are not judged in the coding (often minor characters): counted, not in the shares.",
+        "- How they are shown is the story's verdict at the start; a later change of verdict is not in the shares.",
         "- The works at each step:",
         *works,
         f"- Of the {len(cases) + sum(left_out.values())} rows of the practitioners table, left out by the first reason that applies:",
@@ -802,7 +702,7 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         f"  `other`: the rest, with {n_no_purpose} cases that state no purpose.",
         "- Shares: one vote per work in each bar, shared among its cases there. Not weighted by the draws. A work can be in",
         "  several bars, so the works of the bars add up to more than the works.",
-        f"- Bars of fewer than {MIN_WORKS} works are not drawn, and those of fewer than {FEW} are pale (guessed, not measured).",
+        f"- Bars of fewer than {bars_of.MIN_WORKS} works are not drawn, and those of fewer than {bars_of.FEW} are pale (guessed, not measured).",
         "- The curator asked for the three questions (2026-12-25) and chose this panel from a draft. The groups of acts,",
         "  costs and aims are the session's.",
         "",
@@ -832,7 +732,12 @@ def run(*, codings: Path, out: Path) -> None:
     (out / "deeds_panel.svg").write_text(format_panel_svg(bars), encoding="utf-8")
     (out / "deed_shares.csv").write_text(format_shares(bars), encoding="utf-8")
     (out / "deed_cases.csv").write_text(format_cases(cases), encoding="utf-8")
-    works = count_works(read_coded_works(codings / "works.csv"), practitioners, cases)
+    works = count_works(
+        read_coded_works(codings / "works.csv"),
+        practitioners,
+        [case.imdb_id for case in cases],
+        [case.imdb_id for case in cases if case.framing != NA],
+    )
     (out / "README.md").write_text(format_readme(cases, left_out, works), encoding="utf-8")
     print(f"deeds: {len(cases)} cases of {len(practitioners)} practitioner rows; {left_out.total()} left out")
 
