@@ -1,4 +1,4 @@
-"""What the panels of heroes and villains share (scientist_deeds, scientist_institutions): the shares of how the
+"""What the panels of heroes and villains share (scientist_deeds, scientist_institutions, scientist_creation): the shares of how the
 story shows a group of cases, one vote per work, and the bar that draws them."""
 
 from collections import Counter
@@ -6,6 +6,7 @@ from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from enum import StrEnum
 from html import escape
+from typing import Protocol
 
 NA = "not_applicable"  # a case not judged in the coding
 
@@ -17,6 +18,18 @@ class Framing(StrEnum):
     AMBIVALENT = "ambivalent"
     NEUTRAL = "neutral"
     HERO = "hero"
+
+
+class HasFraming(Protocol):
+    """What a case needs to be counted: its work, its person and how the story shows them (`framing`, or
+    `not_applicable`)."""
+
+    @property
+    def imdb_id(self) -> str: ...
+    @property
+    def participant(self) -> str: ...
+    @property
+    def framing(self) -> str: ...
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -40,7 +53,7 @@ class Tally:
     shares: frozendict[Framing, float]
 
 
-def count_tally(cases: Sequence[Judged]) -> Tally:
+def count_tally(cases: Sequence[HasFraming]) -> Tally:
     judged = [case for case in cases if case.framing != NA]
     cases_of_work = Counter(case.imdb_id for case in judged)
     votes = dict.fromkeys(Framing, 0.0)
