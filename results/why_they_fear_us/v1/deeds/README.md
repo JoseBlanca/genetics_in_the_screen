@@ -5,14 +5,15 @@ Written by `code/analysis/scientist_deeds.py`; do not edit. Inputs: `works.csv`,
 versions are in `../README.md`.
 
 - A case is one scientist or clinician in one storyline: 720 cases, 643 people.
-  51 cases are not judged by the story: counted, not in the shares.
+  51 cases are not judged in the coding (often minor characters): counted, not in the shares.
+- How they are shown is the story's verdict at the start; a later change of verdict is not in the shares.
 - The works at each step:
   - 584: coded;
   - 540: with a practitioner;
   - 500: with a scientist or clinician among them;
   - 432: with a single person among these;
   - 361: with a case;
-  - 349: with a case the story judges;
+  - 349: with a case judged in the coding;
 - Of the 2373 rows of the practitioners table, left out by the first reason that applies:
   - 959: neither a scientist nor a clinician;
   - 413: a group, a population or an organisation;
