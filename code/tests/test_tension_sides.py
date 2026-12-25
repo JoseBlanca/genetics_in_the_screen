@@ -182,7 +182,7 @@ def test_an_answer_not_placed_on_the_scale_is_an_error() -> None:
 @pytest.mark.parametrize(
     ("conflict", "message"),
     [
-        (f"tt1,{NA},MT-A1,x,central,no_ending", "answer 'no_ending'"),
+        (f"tt1,{NA},MT-A1,x,central,maybe", "answer 'maybe'"),
         (f"tt1,{NA},MT-Z9,x,central,pole_1", "code 'MT-Z9'"),
         ("tt1,Arc Z,MT-A1,x,central,pole_1", "not a storyline"),
     ],
@@ -232,7 +232,7 @@ def test_run_writes_the_counts_of_the_readme_and_the_pairs(tmp_path: Path) -> No
     assert len(pairs) == 8
     assert "seeded with 20261222" in readme
     assert "2 of 2 storylines for pole 2 would show 70" in readme  # exact under Dirichlet(1, 1, 1)
-    assert "not weighted by the two samples of works" in readme
+    assert "not weighted by the samples of works" in readme
     svg = (out / "tension_balance.svg").read_text(encoding="utf-8")
     assert "4 of 5 storylines stage a tension" in svg
 
@@ -332,3 +332,21 @@ def test_the_chart_names_every_tension_staged(tmp_path: Path) -> None:
         "Two ways of knowing",
     ):
         assert title in svg
+
+
+def test_a_tension_the_story_stops_before_answering_is_left_out_and_counted(tmp_path: Path) -> None:
+    # The curator, 2026-12-25.
+    codings = _codings(
+        tmp_path / "codings",
+        ["tt1,full,negative,none", "tt2,full,negative,none"],
+        [],
+        [
+            f"tt1,{NA},MT-C1,x,secondary,no_ending",
+            f"tt2,{NA},MT-C1,x,central,no_ending",  # answered in another entry: that answer stands
+            f"tt2,{NA},MT-C1,y,central,pole_1",
+        ],
+    )
+    T.run(codings=codings, out=tmp_path / "out")
+    rows = (tmp_path / "out" / "tension_storylines.csv").read_text(encoding="utf-8").splitlines()
+    assert rows == ["imdb_id,unit,code,answer", f"tt2,{NA},MT-C1,pole_1"]
+    assert "1 pair left out: the story stops" in (tmp_path / "out" / "README.md").read_text(encoding="utf-8")

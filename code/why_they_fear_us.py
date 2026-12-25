@@ -47,10 +47,14 @@ from typing import cast
 ROOT = Path(__file__).resolve().parent.parent
 CODINGS = ROOT / "works" / "codings"
 OUT = ROOT / "results" / "why_they_fear_us" / "v1"
-# The draws of the coded works: the trial (seed 20261216) and batch 2 (seed 20261221).
+# The draws of the coded works: the trial (seed 20261216) and batches 2 to 6 (seeds in their works.json).
 DRAWS = {
     "trial": ROOT / "runs" / "archive" / "codification_trial100" / "works.json",
     "batch2": ROOT / "runs" / "codification" / "batch2" / "works.json",
+    "batch3": ROOT / "runs" / "codification" / "batch3" / "works.json",
+    "batch4": ROOT / "runs" / "codification" / "batch4" / "works.json",
+    "batch5": ROOT / "runs" / "codification" / "batch5" / "works.json",
+    "batch6": ROOT / "runs" / "codification" / "batch6" / "works.json",
 }
 # IMDb votes (source_data/success/, collected by code/collect_success.py); the coded works' rows are
 # copied into the inputs, as `votes.tsv`.
@@ -124,6 +128,8 @@ ANALYSES: tuple[Analysis, ...] = (
         codings=Codings.NOT_READ,
         inputs=(("--population", POPULATION_FILE), ("--shares", NGRAM_FILE)),
     ),
+    # Scientists as heroes or villains, by what they do to a being, its cost and its aim (the curator, 2026-12-25).
+    Analysis(name="deeds", script=Path("code/analysis/scientist_deeds.py")),
 )
 
 

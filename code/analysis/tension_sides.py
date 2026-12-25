@@ -8,7 +8,8 @@ the good that limits or is owed; pole 2 at the right. `answer` is the side the w
 takes a side does not hang on its rating); the storylines of works whose conflicts were never coded
 (`what_makes_us` `not_coded` in works.csv, as in `nature_by_period`) are left out and counted. A
 storyline that stages a tension in several entries (several conflicts, sheet P9) counts once: with their
-answer when all agree, as `differs` when they do not. Central and secondary entries alike.
+answer when all agree, as `differs` when they do not. An entry the story stops before answering
+(`no_ending`) is left out, and the pairs with no other entry are counted (the curator, 2026-12-25). Central and secondary entries alike.
 
 The bar: the storylines siding with pole 1 to the left of the centre, the undecided (compromise, open,
 tragic and differs, all at the middle: the curator, 2026-12-22) across it, those siding with pole 2 to the
@@ -18,7 +19,7 @@ undecided = 50, pole 2 = 100, drawn on the bars' axis (where the share for pole 
 the session, 2026-12-22: every split equally likely before the data), so a thin tension is pulled toward
 the middle; the whisker is the 95% credible interval, from simulated draws with a fixed seed. The curator chose
 this over a distribution of latent positions per storyline, which one answer per storyline cannot measure
-(2026-12-22). Rows sorted by storylines. Plain counts, not weighted by the two samples of works.
+(2026-12-22). Rows sorted by storylines. Plain counts, not weighted by the samples of works.
 
 Reads `works.csv`, `units.csv` and `conflicts.csv` of the codings tables. Writes:
 - `tension_balance.svg`: the bars and dots;
@@ -50,8 +51,9 @@ UNDECIDED = (
     "tragic",
     DIFFERS,
 )  # all at the middle; in the order of the table's columns
-# `no_ending` is a value of the sheet that no tension has yet; where it goes is the curator's to decide.
-ANSWERS = frozenset({POLE_1, POLE_2, "compromise", "open", "tragic"})
+# The story stops before answering: not placed on the scale, left out and counted (the curator, 2026-12-25).
+NO_ENDING = "no_ending"
+ANSWERS = frozenset({POLE_1, POLE_2, "compromise", "open", "tragic", NO_ENDING})
 KEY = ("imdb_id", "unit")
 PAIR_COLUMNS = ("imdb_id", "unit", "code", "answer")
 # The position scale (the curator, 2026-12-22): pole 1 = 0, undecided = 50, pole 2 = 100.
@@ -167,6 +169,15 @@ def make_pairs(tensions: pd.DataFrame, storylines: pd.DataFrame) -> pd.DataFrame
         .reset_index()
     )
     return pairs[list(PAIR_COLUMNS)]
+
+
+def select_answered(tensions: pd.DataFrame) -> tuple[pd.DataFrame, int]:
+    """The entries the story answers, and the number of storyline-tension pairs left out because every entry
+    of theirs is `no_ending`."""
+    answered = tensions[tensions["answer"] != NO_ENDING]
+    pair = [*KEY, "code"]
+    n_pairs, n_answered = (len(entries[pair].drop_duplicates()) for entries in (tensions, answered))
+    return answered.reset_index(drop=True), n_pairs - n_answered
 
 
 def count_not_rated(pairs: pd.DataFrame, storylines: pd.DataFrame) -> int:
@@ -404,6 +415,7 @@ def format_readme(
     n_pairs: int,
     n_not_coded: int,
     n_differs: int,
+    n_no_ending: int,
     not_staged: Sequence[str],
 ) -> str:
     """The README of the analysis folder."""
@@ -425,6 +437,10 @@ def format_readme(
             "tension it stages, so the rows add up to more than the storylines. "
             f"{_plural(n_not_coded, 'storyline', 'storylines')} of works whose conflicts were never coded left out."
         ),
+        (
+            f"- {_plural(n_no_ending, 'pair', 'pairs')} left out: the story stops before answering the tension "
+            "(`no_ending`; the curator, 2026-12-25)."
+        ),
         f"- {not_staged_line}",
         "- One row per tension: pole 1, the good that limits or is owed, at the left; pole 2 at the right. The bar is",
         "  all the tension's storylines: siding with pole 1 (the work endorses it, not who wins) to the left, undecided",
@@ -440,7 +456,7 @@ def format_readme(
         "  tension with few storylines is pulled toward the middle: 2 of 2 storylines for pole 2 would show 70, not",
         "  100. `observed_position` in the table is the plain mean.",
         "- The names of the tensions and goods are plain words for the sheet's table (conflicts sheet, §5).",
-        "- Plain counts, not weighted by the two samples of works (the curator, 2026-12-22).",
+        "- Plain counts, not weighted by the samples of works (the curator, 2026-12-22).",
         "- `tension_counts.csv`: one row per tension staged, in the order of the figure (storylines, then code).",
         "  `tension_storylines.csv`: the pairs behind it, sorted by work, unit and code.",
     ]
@@ -450,7 +466,8 @@ def format_readme(
 def run(*, codings: Path, out: Path) -> None:
     """Make the pairs, count the answers, write the figure, the tables and the README."""
     storylines, n_not_coded = make_storylines(codings)
-    pairs = make_pairs(read_tensions(codings / "conflicts.csv"), storylines)
+    tensions, n_no_ending = select_answered(read_tensions(codings / "conflicts.csv"))
+    pairs = make_pairs(tensions, storylines)
     if pairs.empty:
         msg = f"{codings}: no storyline stages a tension"
         raise ValueError(msg)
@@ -463,6 +480,7 @@ def run(*, codings: Path, out: Path) -> None:
         n_pairs=len(pairs),
         n_not_coded=n_not_coded,
         n_differs=int((pairs["answer"] == DIFFERS).sum()),
+        n_no_ending=n_no_ending,
         not_staged=sorted(set(TENSIONS) - set(table["code"])),
     )
     out.mkdir(parents=True, exist_ok=True)

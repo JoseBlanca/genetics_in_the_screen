@@ -8,6 +8,8 @@ Writes one CSV per table (UTF-8, one row per item; lists joined with "|"):
     units.csv          one row per storyline of a series coded in units
     storylines.csv     the scope check's storylines (series) with their relevance
     actions.csv        the fact coding's actions, with `genetic` (the validator's is_genetic)
+    patients.csv       one row per action and patient: its role, its consent and its outcomes, each
+                       `domain:valence` ("none" when the act changes nothing for it)
     participants.csv   the fact coding's participants; `origin` is at the start, `origin_end` after the
                        last change, `origin_changed_at` the actions after which it changes (or none)
     conflicts.csv      the settled conflict entries
@@ -74,8 +76,14 @@ def origin_change(participant):
     return changes[-1]["value"], "|".join(str(c["after"]) for c in changes)
 
 
+def patient_cells(patient):
+    """An action's patient for patients.csv: its outcomes as `domain:valence`, or "none"."""
+    return {"patient": patient["id"], "role": patient["role"], "consent": patient["consent"],
+            "outcomes": [f"{o['domain']}:{o['valence']}" for o in patient["outcomes"]] or "none"}
+
+
 def build(codings: Path) -> dict[str, list[dict]]:
-    T = {k: [] for k in ("works", "units", "storylines", "actions", "participants", "conflicts",
+    T = {k: [] for k in ("works", "units", "storylines", "actions", "patients", "participants", "conflicts",
                          "judgements", "scientists", "practitioners", "warnings", "tags")}
     for d in sorted(p for p in codings.iterdir() if p.is_dir()):
         i = d.name
@@ -121,9 +129,11 @@ def build(codings: Path) -> dict[str, list[dict]]:
                                                                   "instigator", "agency", "by_heredity", "experimental",
                                                                   "success", "backstory", "revealed_late", "stance")},
                                      "patients": [p["id"] for p in a.get("patients", [])]})
+                for p in a.get("patients", []):
+                    T["patients"].append({"imdb_id": i, "order": a["order"], **patient_cells(p)})
             for p in F["participants"]:
                 T["participants"].append({"imdb_id": i, **{k: p.get(k, NA) for k in (
-                    "id", "name", "kind", "abstract", "expertise", "affiliation", "narrative_role", "origin",
+                    "id", "name", "kind", "collectivity", "abstract", "expertise", "affiliation", "narrative_role", "origin",
                     "genetic_status", "gender", "life_stage", "story_end", "units")},
                     **dict(zip(("origin_end", "origin_changed_at"), origin_change(p)))})
         if (d / "conflicts.json").exists():

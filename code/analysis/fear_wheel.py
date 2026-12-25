@@ -14,7 +14,7 @@ plot_theme) with a central entry of the warning that the work endorses, the one 
 votes, ties to the lower id; each work is used once, the warnings with fewest candidates first;
 `other` gets none.
 
-Reads `works.csv`, `units.csv`, `warnings.csv` of the codings tables, the two draws, and the IMDb
+Reads `works.csv`, `units.csv`, `warnings.csv` of the codings tables, the draws, and the IMDb
 votes (`imdb_id`, `num_votes`; `not_found` ranks last). Writes to the output folder:
 
 - `fear_wheel.svg`: pictograms of the large fears inside, a ring of the fears, a ring of their
@@ -656,7 +656,7 @@ def format_readme(
         "  science and the other warnings have none, and no name on their segment (the curator, 2026-12-22).",
         "- `fear_counts.csv` is in the order of the fears below; `warning_counts.csv` is sorted by code as text;",
         "  its `example` is `none` when no work qualifies and `not_applicable` for `other`.",
-        "- Plain counts, not weighted by the draws (how to combine the two draws is not decided).",
+        "- Plain counts, not weighted by the draws (how to combine the draws is not decided).",
         "",
         "| fear | storylines |",
         "|---|---|",

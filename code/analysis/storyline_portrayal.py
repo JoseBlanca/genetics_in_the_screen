@@ -143,7 +143,7 @@ def format_readme(*, n_storylines: int, n_works: int, n_not_rated: int, n_series
                 "  split counts once, even where the scope check lists several storylines in it (the split step",
                 "  is still pending).",
                 "- The ring puts mixed and negative together as some negative (the curator, 2026-12-22).",
-                "- Plain counts, not weighted by the draws (how to combine the two draws is not decided).",
+                "- Plain counts, not weighted by the draws (how to combine the draws is not decided).",
                 "",
                 "Files: `portrayal.svg`; `portrayal_counts.csv` and `portrayal_ring_counts.csv` (storylines by",
                 "value and by ring group; the not-rated row counts works, each one storyline); `storylines.csv`.",
