@@ -1,0 +1,16 @@
+# uv run --locked ty check --project runs/shared/code
+[environment]
+python-version = "3.15"
+python = "../../../.venv"
+extra-paths = [".", "codification"]
+
+[src]
+include = ["*.py", "tests", "codification"]
+exclude = [
+    "codification/derive_common.py", "codification/derive_portrayal.py", "codification/derive_tags.py",
+    "codify.py", "enrich_context.py", "tests/test_codify.py", "tests/test_validate_coding.py",
+    "validate_coding.py",
+]
+
+[rules]
+all = "error"

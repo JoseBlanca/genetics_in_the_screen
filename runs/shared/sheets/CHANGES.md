@@ -1,0 +1,184 @@
+# Shared sheets: what changed, what is open, how the scripts read them
+
+The sheets and prompts here were written from `runs/medical/rules/shared_rules.md` (approved
+2026-12-24) and the curator's later rulings (§3). The originals in `docs/agent_docs/` are untouched.
+Coders do not read this file.
+
+Each copy is built from its original by the scripts in `runs/shared/sheets_build/` (`facts.py`,
+`facts2.py`, `conflicts.py`, `judg.py`, `judg2.py`, `rest.py`, `prompts.py`). The scope sheet and the
+enrichment brief are built by `new.py` from `scope_check.source.md` and `enrich_dossiers.source.md`.
+`rulings.py` holds the wording of two rulings that several sheets repeat. Run them from `runs/shared`,
+in this order: `for s in facts facts2 conflicts judg judg2 rest new prompts; do uv run python
+sheets_build/$s.py; done`. To change a sheet, edit
+the script and run it again: a change made directly in the sheet is lost at the next build.
+
+Left out of the copy: the `A/` sheets, `B/notes.md` and `facts_notes.md`, which no prompt uses.
+Copied unchanged: `B/conflicts_format.md`, `B/conflicts_appendix_mt.md`,
+`B/conflicts_appendix_wk_ac.md`, `B/tags_format.md`, `B/tag_list.json`,
+`practitioners/practitioners_format.md`.
+
+## 1. Changes to slots and values
+
+Field ids, everywhere: `genetic` · `reproductive` · `medical` · `psychiatric` · `psychological` ·
+`mind_not_stated` · `veterinary`, and `none`.
+
+### Facts
+
+| Where | Slot | Values |
+|---|---|---|
+| top level | `fields`, new, required | list of `{"field", "unit", "relevance": central · relevant · mention, "identification": yes · no}` |
+| person or group | `profession`, new list | `doctor` · `nurse_midwife` · `psychiatrist` · `psychologist` · `therapist_not_stated` · `vet` · `healer` · `other`; `not_applicable` unless `expertise` has `clinician` (the default) |
+| abstract participant | `field`, new list | field ids, or `none` |
+| idea | `claim`, one new value | `practice`: a field's practice does what it claims, or may be used so |
+| action | `field`, new list, required | field ids, or `none` |
+| action | `technique_reproduction`, new list | `ivf` · `insemination` · `donation` · `surrogacy` · `freezing` · `embryo_choice` · `artificial_womb` · `none` · `not_stated`; default `not_applicable` |
+| action | `technique_care`, new list | `surgery` · `transplant` · `drug` · `vaccine` · `examination` · `nursing` · `device` · `reanimation` · `putting_down` · `other` · `none` · `not_stated`; default `not_applicable` |
+| action | `technique_mind`, new list | `talking_therapy` · `hypnosis` · `drug` · `shock` · `brain_surgery` · `confinement` · `assessment` · `experiment` · `other` · `none` · `not_stated`; default `not_applicable` |
+| action | `practice_status`, new | `established` · `new` · `unheard_of` · `not_stated`; default `not_applicable` |
+| action | `animal_experiment`, new | `yes` · `no` (default) |
+| context | `regime`, `access`, `realism` | one value as before, or a list of `{"field", "value"}` when several fields drive the story (with `society` where societies differ) |
+
+Unchanged: `technique` is still the genetic technique and still what marks an action as genetic;
+`trait` is still genetic only.
+
+### Judgements
+
+| Slot | Change |
+|---|---|
+| `directions[]` | new `field`; one direction per judged element **and driving field** |
+| `scientists[]` | new `fields` (list, or `["none"]`) |
+| `intervention_outcome` | was one object, now a list of `{"field", "value", "reason"}` |
+| `portrayal[]` | new `field`; one per driving field (and unit); `field: none` with `not_applicable` only when no field drives |
+| derived file | new `by_field`; `practitioners[]` gets `field`, one row per person and field; the values at the top stay those of `genetic` |
+
+### Warnings
+
+New `field` (list) in each entry. `framing` gains `not_applicable`, for entries not about genetics.
+No code was added, removed or renumbered. B5, B8, B9, B10, C4, C5 and the three headings are worded
+for all fields; dangers that fit none go under `other` with a free sentence.
+
+### No change of slots or values
+
+Conflicts (only which conflicts belong to the story's thread), practitioners (only "the genetic
+work" → "the work of the field") and tags (only the introduction, one heading and the wording of
+`human_experimentation` and `real_science`).
+
+## 2. Points the approved rules leave open
+
+Each is already written in the sheets as recommended, or as the curator ruled; changing one means
+editing its build script.
+
+1. **Profession of those who treat.** The rules need psychiatrists, psychologists, doctors and vets
+   told apart, and the facts only had `clinician`. *Recommended:* the new `profession` slot.
+2. **Ideas about a practice.** The list of claims covered heredity only; "minds can be cured by force"
+   had no place. *Recommended:* the new claim `practice`. The alternative, `natural_order`, would mix
+   two different ideas.
+3. **A treatment that harms.** *Recommended:* `care` with a harm as its outcome when it was meant to
+   help; `damage` or `confine` when it was done to punish or subdue. Whether the work blames the
+   practice is settled later, in the judgements. *Confirmed.*
+4. **Harm by neglect or arrogance.** The rules say violations do not change, but the table that says
+   where to find a wrong against welfare in the facts did not list a `care` that harms. *Recommended:*
+   one added line, for the fields other than genetics only.
+5. **A new drug developed.** *Recommended:* `create`, as for a vaccine, never genetic because of that.
+6. **The dead brought back.** *Ruled by the curator:* see §3.1.
+7. **Donors.** *Recommended:* `use` of the donor, with their consent coded; the conception is a
+   separate `create`. Surrogates: *ruled*, §3.4.
+8. **Arguments.** An `argue` has never been genetic. *Recommended:* `field: none` for every argument;
+   the idea it voices carries the field.
+9. **A person working in two fields.** *Recommended:* one description of the person per storyline, with
+   both fields listed, not one per field. Someone who is a different person in each field cannot
+   be shown; the trial will tell whether that happens.
+10. **Patients.** Someone who only seeks or accepts care does not count as doing the field's work;
+    someone who has another person committed, or commissions a child by technical means, does.
+    *Recommended:* so, in the fields other than genetics; genetics keeps its present rule.
+11. **A patient's refusal.** The rules say when it counts against the field. *Recommended:* direction
+    `-1` when the work faults the treatment or those who press it, else `0`. *Confirmed*, with the
+    default readings of §3.3.
+12. **DNA identification.** It counts as the subject in one sample only, and coders must not know the
+    sample. *Recommended:* the settled scope sets `identification: yes` and the prompt lists it with the
+    fields. Coders will see the flag, but nothing says why it is there.
+13. **Tags.** The 24 themes are nearly all about genetics, so many works of the other fields will have
+    few. *Recommended:* leave the list alone and collect missing themes in the trial, as with the dangers.
+14. **Length.** The facts sheet grew from 6,418 to 8,020 words and judgements from 5,124 to 5,853.
+    *Recommended:* keep both for the trial, then cut the rows nobody needed.
+
+## 3. The curator's rulings after the first draft (2026-12-24)
+
+All are in the sheets.
+
+1. **Making a being from corpses, or raising the dead, is not medical**, unless the person is trying to
+   cure a patient: reviving someone who has just died, as a doctor does, stays medical. Frankenstein
+   stories stay genetic, as they are coded now. Their scientist has no `profession: doctor` unless the
+   story shows them treating patients.
+2. **A treatment that harms:** point 3 of §2, confirmed.
+3. **A patient's refusal:** point 11 of §2, confirmed. When the work has no clear view: a death with
+   dignity that was asked for is favourable, one against the person's wishes is not; treating a patient
+   against their wishes for their own good is not by itself unfavourable. The work's own view, when it
+   has one, decides.
+4. **Surrogacy belongs to no field.** `technique_reproduction: surrogacy` only marks that a surrogate
+   appears, on any act. IVF or another technique that drives the story still counts beside it.
+5. **Cloning is genetic only**, never `reproductive`, also with a pregnancy or an artificial womb.
+   Impregnation by an alien or a supernatural being belongs to no field, unless a human doctor or
+   laboratory uses the technique.
+6. **The technique decides, never its purpose or outcome:** insemination in a cruel experiment is
+   `reproductive`. Artificial wombs and hatcheries without cloning are `reproductive`.
+
+Later the same day (`runs/medical/decisions.md`):
+
+7. **Relevance for every field**, with the genetics definitions reworded for any field (scope sheet §3).
+   It is given once, in each `fields` record; there is no separate "drives". A field drives the story
+   when it is `central` or `relevant`. The work's genetic `relevance` in the settled scope is derived
+   from the genetic record: the same value as before, and `not_applicable` outside the genetics and
+   eugenics groups. One case could differ: a nature-versus-nurture work whose genetics is only a
+   mention, since heredity then drives it. No work checked so far is one.
+8. **A series by one episode.** Only the episode is coded. Its enrichment has a section "The series",
+   marked as context; the prompts say so beside the work.
+9. **Works with no dossier.** The enrichment agent finds the sources, reads the dialogue in full and
+   writes the dossier first. The run then starts with the enrichment (`--first-stage enrich`).
+10. **A series coded for its stories on one field** (`stories` in the works file): the agent looks for
+    those episodes, starting from the `leads`, and only episodes with a dossier are coded.
+
+## 4. The scripts, in `runs/shared/code/`
+
+Copies of those in `code/`, which are untouched. Settled codings go to `runs/shared/codings/`; nothing
+is written to `works/`.
+
+**Done**
+- `validate_coding.py`: the new slots, their values, defaults and the rules that tie them together.
+  `medical` beside `reproductive` or a field of the mind on one act is a warning, not an error.
+- `warning_coding.py`, `warning_adjudication.py`: `field`, limited to the driving fields of the unit;
+  `framing: not_applicable` exactly when `field` lacks `genetic`.
+- `practitioners.py`: each person's `fields`. The rule for who is listed is unchanged.
+- `derive_portrayal.py`: one direction per element and field, outcomes by field, `by_field`. The top
+  values are those of `genetic`, and `not_applicable` when genetics does not drive the story: read that
+  as "not asked", never as neutral.
+- `codify.py`: folders as settings of the run (`works.json`, see `run_settings.py`); works from a file,
+  with no entry needed; enrichment or scope check first; scope settled with `fields`, inside the run only; the settled fields listed in
+  the prompts; the facts checked against them.
+- `enrich_context.py --run RUN ID`: title, year, type and dossiers from the run.
+- `check_old_codings.py RUN`: derives the genetics-only codings of a batch again, with the new slots at
+  their defaults, and reports every difference.
+
+Prompts have two new placeholders, `{SHEETS}` and `{DOSSIERS}`, filled from the settings.
+
+**The session's part, for each run:** a works file with `imdb_id`, `title`, `type`, `year` and
+`stories`, `leads` and `double_coded` (any other key is dropped, so why a work was chosen never reaches a coder); and the
+dossiers copied to `<run>/dossiers/`, with those of episodes in `episodes/`. A copied enrichment made
+with the genetic brief is reported as unfinished until its new section is written. No run or folder
+name may say why a work was chosen.
+
+**Not done**
+- `codings_tables.py` and the agreement scripts read `portrayal` and `intervention_outcome` without
+  their field.
+- Works already coded lack the new slots. They can be read as `field: genetic` for genetic actions
+  (`widen_coding.py`); the other new questions come from the extra pass of shared rules §7.
+
+## 5. "Genetic" where it remains
+
+- The field's own id, its definition, and the rules that define a genetic action, technique, trait and
+  practitioner: their meaning must not change.
+- Rows marked as holding for genetics only: the thread row in conflicts, near misses and section C1 of
+  the directions, `framing`, and the top values of the derived file.
+- Names and definitions of tags (`genetic_engineering`, `genetic_discrimination`), and warnings that are
+  about genetics.
+- Values and examples about genetic stories in the unchanged appendices and the worked films.

@@ -1,0 +1,167 @@
+{
+  "imdb_id": "tt1743847",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Stark dismisses Drew's pain and does not answer",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "ST"
+      ],
+      "victims": [
+        "DR",
+        "MO"
+      ],
+      "acts": [
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          6,
+          7,
+          9,
+          11,
+          12
+        ],
+        "dossier": [
+          "Stark does not answer, and Alex decides to operate without an attending"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "neglect",
+        "by_omission": "yes",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "ME works_under ST",
+            "AL works_under ST"
+          ],
+          "abstract": [
+            "KD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Drew's perforated ulcer",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "DR",
+        "MO"
+      ],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          7,
+          9
+        ],
+        "dossier": [
+          "Drew gets worse; his mother phones the chief, Webber, at home."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "overcome",
+        "cites": {
+          "relations": [
+            "MO genetic_parent_of DR"
+          ],
+          "abstract": [
+            "KD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "two brothers hit by a train",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "RE",
+        "LU",
+        "PA"
+      ],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "made",
+        "outcome": "survived_at_cost",
+        "cites": {
+          "relations": [
+            "PA genetic_parent_of RE",
+            "PA genetic_parent_of LU",
+            "LU genetic_sibling_of RE"
+          ],
+          "abstract": [
+            "KR"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "the operation without an attending (MT-D1) is not an entry: the hierarchy has only Stark's formal line; if Meredith's unexplained hesitation is read as voicing the risk to the boy, its side would be partly granted",
+    "Stark, claimed_good: welfare is his own ease (called back from dinner); the medical rule he states is the alternative",
+    "Stark's unanswered pages have no action in the facts; they rest on the dossier line and carry by_omission",
+    "Stark, outcome: the residents save the boy, so the harm is only partly done, and he pays nothing: unpunished",
+    "the brothers, source: made, as the sheet places an accident no one is blamed for; how the car came to be hit is not told",
+    "misleading the mother about Stark's coming (action 8) left out: nothing in the work weighs it as a wrong",
+    "the glued teenagers left out: a passing case"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D1",
+      "conflict": "operating without an attending",
+      "issue": "presence",
+      "analyst_1": "central entry: security (hierarchy) against integrity, answer pole_2",
+      "analyst_2": "no entry; the hierarchy's side is not granted",
+      "decision": "dropped",
+      "reason": "K5 excludes an opponent's formal line, and the hierarchy is defended only by Stark, the antagonist, after the fact ('Medicine has a hierarchy for a reason', action 11); the enrichment gives Meredith's hesitation no reason, so the wrong is his neglect, already coded."
+    },
+    {
+      "code": "NV",
+      "conflict": "two brothers hit by a train",
+      "issue": "other",
+      "analyst_1": "source made",
+      "analyst_2": "source natural",
+      "decision": "source made",
+      "reason": "The dossier has their 'car hit by a train' with nobody blamed, and the sheet's §7 puts 'an accident no one is blamed for' under made."
+    }
+  ]
+}

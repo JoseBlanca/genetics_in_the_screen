@@ -1,0 +1,28 @@
+{
+  "imdb_id": "tt1195935",
+  "agent": "split-b04-c2",
+  "basis": "whole",
+  "storylines": [],
+  "left_out": [
+    {
+      "story": "Cleveland's forgotten vasectomy, the reversal he abandons, and Donna's feigned pregnancy (4.5 \"A Vas Deferens Between Men & Women\", tt2533190)",
+      "why": "no episode dossier, and only the episodes with a dossier are coded; the enrichment files it as medical (contraception), outside the reproductive field it was limited to"
+    },
+    {
+      "story": "Joke on a \"nature vasectomy\" after testicular cancer (1.2 \"Da Doggone Daddy-Daughter Dinner Dance\", tt1479951)",
+      "why": "only a mention: a joke, and no episode dossier"
+    }
+  ],
+  "doubts": [
+    {
+      "question": "Which basis fits a series with a single stand-alone episode on a field (2.18 \"The Essence of Cleveland\", tt1641172)? Units needs more than one story on a field, but whole is worded for a series whose story on its fields is one continuing story.",
+      "chose": "whole: there is one story on a field, Patty's theft of Cleveland's sperm and the insemination he and Donna try to stop, all of it in tt1641172; the check also requires whole for one story",
+      "alternative": "units, with that episode as the only storyline (kind episode), which would keep its episode id in the split"
+    },
+    {
+      "question": "Is the vasectomy episode (4.5, tt2533190) a storyline? By the enrichment's summary, a vasectomy and its attempted reversal, which are medical acts, appear to drive its plot.",
+      "chose": "left out, because it has no episode dossier and this series is coded only for episodes that have one",
+      "alternative": "a second stand-alone storyline on the medical field, if a dossier is written for it; the basis would then be units"
+    }
+  ]
+}

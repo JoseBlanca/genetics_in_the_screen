@@ -1,0 +1,422 @@
+{
+ "imdb_id": "tt6194850",
+ "analyst": "judgements-b06-c1",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Gintaras keeps the wounded leader from hospital"
+    },
+    {
+     "code": "MV-knowledge",
+     "conflict": "the leader's state is hidden from press, police and wife"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     3,
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the veterinarian says what the man needs, is overruled, and the man is dead the next day",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the wounded leader is drugged to perform for the camera"
+    },
+    {
+     "code": "MV-knowledge",
+     "conflict": "the leader's state is hidden from press, police and wife"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a death with no agent and no stated cause; the work judges the acts before it",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the satire's last irony: the man who kept his leader from hospital takes his place and joins the party they called corrupt",
+   "evidence": {
+    "actions": [
+     3,
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "EI",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "satirised as a politician who decries corruption while his side squeezes a businessman for money to buy the proof",
+   "evidence": {
+    "actions": [
+     2,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": [
+     "the opposition leader, who is losing, is ready to do anything to pay the highest price"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "GI",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Gintaras keeps the wounded leader from hospital"
+    },
+    {
+     "code": "MV-dignity",
+     "conflict": "the wounded leader is drugged to perform for the camera"
+    },
+    {
+     "code": "MV-knowledge",
+     "conflict": "the leader's state is hidden from press, police and wife"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "SA",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "he says repeatedly that surgeons are needed, and still drugs the man when ordered; mocked as a vet out of his place",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": -1,
+   "reason": "care refused to a wounded man, to keep his state hidden"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "calls for surgeons and a hospital"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "drugs given to a wounded man, for the campaign's use"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a death whose cause is not told"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a political deal"
+  },
+  {
+   "element": "participant",
+   "ref": "GI",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": -1,
+   "reason": "keeps the wounded man from hospital; the drugs he orders serve the camera and not care"
+  },
+  {
+   "element": "participant",
+   "ref": "SA",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "examines and drugs the patient, and argues for surgery"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "EI",
+   "unit": "not_applicable",
+   "ending_action": 7,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "Eimantas is maimed in the car crash"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "Gintaras keeps the wounded leader from hospital"
+    },
+    {
+     "code": "MV-dignity",
+     "conflict": "the wounded leader is drugged to perform for the camera"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "GI",
+   "unit": "not_applicable",
+   "ending_action": 8,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Gintaras keeps the wounded leader from hospital"
+    },
+    {
+     "code": "MV-dignity",
+     "conflict": "the wounded leader is drugged to perform for the camera"
+    },
+    {
+     "code": "MV-knowledge",
+     "conflict": "the leader's state is hidden from press, police and wife"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "SA",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "Saulius is called as the party's \"medic\" and turns out to be a veterinarian, to the others' alarm [dialogue]. He is comic at first: asked for painkillers and ice, he brings ice cream, and he asks \"Dog, cat?\" before learning that the patient is a man [dialogue]. He tells the wounded Eimantas \"I'll be gentle\", and says more than once that he must go to surgeons and that animal drugs will not help [dialogue]. Gintaras orders him to give drugs all the same, so that the man can be filmed; Eimantas is made to snort something not named [dialogue]. The patient is reported dead the next day; what becomes of Saulius is not shown [dialogue].",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "He says more than once that Eimantas must go to surgeons or an ambulance, and that the drugs will not help"
+    ]
+   }
+  },
+  {
+   "participant": "GI",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "Gintaras is the deputy of the opposition party, no man of medicine, who takes charge of what is done to his wounded leader [dialogue]. He forbids an ambulance because the press, the police and the wife would find out, and has the man taken to a garage [dialogue]. He overrides the veterinarian's advice and orders drugs so that Eimantas can be filmed before a flag saying he is alive [dialogue]. Meanwhile he takes the leader's place on the live show [dialogue]. After the death he leads the opposition and signs a coalition with the ruling party; nobody calls him to account [dialogue].",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "ME",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The medic at the rehearsal has no name, and only the trade is stated [dialogue]. Called when the refugee dancer is hurt, the medic says he must go to hospital with a possible concussion and insists that \"it could be serious\" [dialogue]. The advice costs Vytenis his dancer; the sources hold nothing else about the medic.",
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "negative",
+   "reason": "what is done to the wounded man is a drugging for the camera that does not help him, and he dies (6, 7); keeping him from hospital is Gintaras's doing, not medicine's"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "mixed",
+   "reason": "Medicine appears as what the wounded man needs and is denied: the veterinarian is right that surgeons are wanted, and the wrong is the politician's. The medicine actually shown is a farce, a vet with drugs for pigs who gives in and drugs a dying man for a campaign video. The satire aims at politics, so neither side makes the field itself good or bad."
+  }
+ ],
+ "doubts": [
+  "EI: no act of his own is coded, so his value rests on the dossier; contested is the alternative, since he is also the victim",
+  "GI, direction: he both refuses care (-1) and orders the drugging (1); the refusal is taken as his main bearing on medicine",
+  "action 6: MV-dignity carries it as condemned although Saulius, its agent, is no violator; the judgement falls on the order",
+  "medical portrayal: neutral is the alternative, since the satire is about politics",
+  "LI: asks for an ambulance for his chief, read as someone who only seeks care for another and not as a practitioner",
+  "EI, fate_just: his death is a line of comic news and the sources do not show how the film weighs it"
+ ],
+ "proposals": []
+}

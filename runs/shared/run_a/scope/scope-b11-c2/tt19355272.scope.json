@@ -1,0 +1,55 @@
+{
+  "imdb_id": "tt19355272",
+  "agent": "scope-b11-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no",
+     "content": "IVF in both coded episodes: the business of Spermaa and its founder's pregnancy with a donor, and the IVF of the Vermas at Plan Your Baby; without it the second case does not exist and the first loses its company and the pregnancy that decides it"},
+    {"field": "genetic", "relevance": "relevant", "identification": "no",
+     "content": "Genetic testing of embryos for X-linked disorders, used as a covert way of telling clients the sex, and a child born with Duchenne muscular dystrophy; without it the case of episode 8 does not exist, while episode 4 stands"},
+    {"field": "medical", "relevance": "mention", "identification": "no",
+     "content": "The diagnosis and prognosis of Amit's muscular dystrophy, told by his parents in episode 8; no treatment is shown or argued over, and the case turns on the embryo, not on his care"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "Spermaa", "episodes": ["tt19359336"],
+     "fields": [
+       {"field": "reproductive", "relevance": "relevant", "identification": "no",
+        "content": "An IVF company, a sperm test gone wrong, and the founder's pregnancy at her third IVF attempt with a donor; without them there could still be a dismissal for pregnancy, but not this company, nor the scandal of a child without a father"}
+     ],
+     "content": "Lata Jha, founder of an IVF company, is dismissed while pregnant by IVF as a single woman, sues, and gets her post back"},
+    {"label": "Plan Your Baby", "episodes": ["tt19359352"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no",
+        "content": "The Vermas' IVF, the choice of the embryo implanted and the clinic's 643 successful IVF cases; without IVF there is no case"},
+       {"field": "genetic", "relevance": "central", "identification": "no",
+        "content": "Embryos tested only for X-linked disorders, with the warning of a risk used as a code for a male embryo, and a son born with a genetic disease; without it there is neither injury nor discovery"},
+       {"field": "medical", "relevance": "mention", "identification": "no",
+        "content": "The parents tell of their son's diagnosis and prognosis; the case does not turn on his care"}
+     ],
+     "content": "A couple sue an IVF clinic over their son's genetic disease, and their lawyers find that its embryo testing hides illegal sex selection"}
+  ],
+  "reason": "Only episodes 4 and 8 are coded, so they are judged as the whole run. IVF is present in both, as the business and the pregnancy at issue in one and as the origin of the case in the other, so reproductive is central. Genetic testing of embryos and an X-linked disease are the core of episode 8 only, so genetic is relevant for the series and the group is genetics. Choosing boys is a preference for a sex, not an aim to improve a line's heredity, so eugenics is not listed; the diagnosis of the child is only told, so medical is a mention.",
+  "evidence": [
+    "\"It was my third IVF attempt, and this time, it was successful.\" [dialogue: tt19359336]",
+    "\"When you decided to fire Lata Jha... did you know that she was pregnant?\" [dialogue: tt19359336]",
+    "\"DMD. Duchenne Muscular Dystrophy... what Amit has. It's genetic.\" [dialogue: tt19359352]",
+    "\"So effectively what you're doing is running a sex-determination racket in the garb of illegal genetic testing.\" [dialogue: tt19359352]",
+    "\"Because that was your code word to tell them that this is a male embryo.\" [dialogue: tt19359352]"
+  ],
+  "doubts": [
+    {"question": "Is choosing male embryos eugenics?",
+     "scenes": "Episode 8: 546 of 643 births are boys, and the clinic's warning of a risk is a code for a male embryo; it controls who is born",
+     "chose": "No: the aim is a son, not improving a line's heredity or ridding it of a heritable trait; the tests for disorders are presented as a cover. genetics only"},
+    {"question": "Is reproductive central or relevant in episode 4?",
+     "scenes": "Lata is dismissed because she is pregnant, and her side argues from the Maternity Benefit Act; the court case would be much the same with a pregnancy without IVF",
+     "chose": "relevant for the storyline; central for the series, since IVF is present in both coded episodes and central in episode 8"},
+    {"question": "Is genetic central or relevant for the series?",
+     "scenes": "It is the core of episode 8 and absent from episode 4, one of the two coded episodes",
+     "chose": "relevant, as it belongs to one storyline"},
+    {"question": "Do the DNA tests of episode 7 and the abortion argued over in episode 1 count?",
+     "scenes": "The series dossier tells that DNA tests match buried labourers with relatives (tt19359346) and that a past abortion is argued in the rape trial (tt19359324)",
+     "chose": "Not counted: those episodes have no dossier and are not coded, so forensics is not listed"}
+  ]
+}

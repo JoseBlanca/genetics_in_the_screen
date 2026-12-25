@@ -1,0 +1,216 @@
+{
+  "imdb_id": "tt1726378",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "the patient's schizophrenia and the side effects of its drug",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "MA"
+      ],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          5,
+          8,
+          11,
+          12,
+          13
+        ],
+        "dossier": [
+          "She begins to hallucinate and speak incoherently [dialogue]."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "survived_at_cost",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KS",
+            "KC"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "hiding her schizophrenia from her husband",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "belonging",
+          "whose": "partner",
+          "at_stake": "what the marriage asks: Billy knowing whom he married",
+          "bearers": [
+            "HO",
+            "MA"
+          ],
+          "acts": [
+            14
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "her privacy about her illness, and the life built on the secret",
+          "bearers": [
+            "MA"
+          ],
+          "acts": [
+            2,
+            6
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          2,
+          6,
+          12,
+          14,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "BI partner_of MA"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Billy staying with his ill wife",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "belonging",
+          "whose": "partner",
+          "at_stake": "his wife not left alone with her illness",
+          "bearers": [
+            "BI"
+          ],
+          "acts": [
+            15
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "his own life, spared the hardship of her illness",
+          "bearers": [
+            "BI"
+          ],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [
+          14,
+          15
+        ],
+        "dossier": [
+          "The husband doubts he can stay with her and asks House how hard it will be medically [dialogue]."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "BI partner_of MA"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "NV: the bodily harm comes from a properly prescribed drug (action 1), unforeseen and blamed on nobody, so it stays with the illness; acts [] because no onset is coded",
+    "the secret: MV-knowledge is the alternative (her lies mislead the team and get Billy hurt), but the work does not condemn her; MT-A2 does not fit, since nothing says she hides it to spare him",
+    "the secret, pole 2: her motive is not stated; freedom names what the secret is (privacy), not why she keeps it",
+    "the secret, pole 1: House bears it as instigator of action 14, not as its agent",
+    "Billy's choice: his doubt has no action in the facts; it rests on the dossier line",
+    "AC-G2 left out: 'This is not who I married' / 'Of course she is. You just didn't know it' is about not having been told",
+    "Billy's attack on Carl left out: ordinary violence off the threads"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D3",
+      "conflict": "hiding her schizophrenia from her husband",
+      "issue": "poles",
+      "analyst_1": "pole 2 welfare (her peace of mind and new life)",
+      "analyst_2": "pole 2 freedom (her privacy)",
+      "decision": "pole 2 freedom",
+      "reason": "The facts give her concealment (actions 2, 6) no motive, so welfare would be supplied by us, while the sheet's §4 places privacy under freedom and the dossier has it overridden: 'House makes her tell him.'"
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "hiding her schizophrenia from her husband",
+      "issue": "participants",
+      "analyst_1": "pole 1 bearers HO, MA",
+      "analyst_2": "pole 1 bearers HO, BI, MA",
+      "decision": "HO, MA",
+      "reason": "Billy is only the addressee of actions 2, 6 and 14 in the facts and suffers the loss; the dossier shows him doubting whether to stay, not asking for the truth."
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Billy staying with his ill wife",
+      "issue": "poles",
+      "analyst_1": "pole 1 belonging+welfare",
+      "analyst_2": "pole 1 belonging",
+      "decision": "pole 1 belonging",
+      "reason": "What he does for that side is embrace her (action 15: accept, purpose bond, motive love); her welfare is not weighed separately in the dossier."
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Billy staying with his ill wife",
+      "issue": "other",
+      "analyst_1": "remainder no",
+      "analyst_2": "remainder yes",
+      "decision": "remainder no",
+      "reason": "House only foretells the cost ('It's too hard. It's always hard.', enrichment); the episode ends on the embrace and shows no loss borne by Billy."
+    }
+  ]
+}

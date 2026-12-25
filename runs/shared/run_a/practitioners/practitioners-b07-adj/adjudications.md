@@ -1,0 +1,1 @@
+- tt0101226, RH, not_applicable, method: coder 1 `not_shown`, coder 2 `rigorous`, settled `not_shown`: "I couldn't figure it out 'til I realized that he wasn't the donor" tells that he solved a puzzle, not that he was patient or held back a claim until he had the evidence; the ordinary value needs its own evidence (P3).

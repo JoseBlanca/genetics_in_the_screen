@@ -1,0 +1,53 @@
+{
+  "imdb_id": "tt0101226",
+  "agent": "scope-b07-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no",
+     "content": "The head of a fertility clinic inseminates Noel, and by the nurse's account dozens of other women, with his own sperm in place of the husband's; without it there is no evidence to hide, no murder and no case."},
+    {"field": "genetic", "relevance": "relevant", "identification": "yes",
+     "content": "The clinic's technician finds from an RH conflict and further genetic matches that the doctor is the real donor; without this the nurse would have no evidence, nobody would be killed for it and Noel would not know."},
+    {"field": "medical", "relevance": "mention", "identification": "no",
+     "content": "A line at the end: Cameron says he tried to undo what a 'butcher' had done to his wife; the plot stands without it."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "The fertility doctor who used his own sperm", "episodes": ["tt0714392"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no",
+        "content": "Insemination of patients with the doctor's own sperm; it is the crime the whole episode uncovers."},
+       {"field": "genetic", "relevance": "relevant", "identification": "yes",
+        "content": "Laboratory work and genetic matches identify the doctor as the donor; they start the nurse's inquiry and lead to her murder."},
+       {"field": "medical", "relevance": "mention", "identification": "no",
+        "content": "A line on the doctor's failed attempt to undo what a 'butcher' had done to his wife."}
+     ],
+     "content": "A private detective protects a former patient who holds evidence that the head of a fertility clinic inseminated women with his own sperm, after the nurse who found out is drowned."}
+  ],
+  "reason": "Only 'Massage in a Bottle' (3.22) is coded, so it is judged as if it were the whole run. Its crime, its evidence and its murder all come from a doctor inseminating patients with his own sperm, so reproductive is central. The substitution is discovered by laboratory work and genetic matches that show who the donor was, which sets off the nurse's inquiry and her murder: genetic is relevant, as identification by DNA. There is no other genetics that counts for a group, so the work is in none.",
+  "evidence": [
+    "He artificially inseminated me with what he said was my husband's sperm. [dialogue: tt0714392]",
+    "she had evidence that Dr. Cameron had used his own sperm to impregnate me and that he had done it with dozens of other women. [dialogue: tt0714392]",
+    "It was an RH conflict. I did the lab work myself on the donor. I couldn't figure it out 'til I realized that he wasn't the donor. [dialogue: tt0714392]",
+    "that's when I told Grace and we started watching him, and found more genetic matches. [dialogue: tt0714392]",
+    "Kids born through the clinic compared to your genetic material, I believe they call it. [dialogue: tt0714392]",
+    "I couldn't undo what that butcher did to you. I tried my damndest. [dialogue: tt0714392]"
+  ],
+  "doubts": [
+    {"question": "Is the genetic field relevant with identification, or only a mention?",
+     "scenes": "Hollister tells Nick of the RH conflict and the genetic matches; Nick, disguised, proposes comparing the clinic's children with Cameron. The tests are told, not shown, and the comparison Nick proposes is never reported as done.",
+     "chose": "relevant, identification yes: the discovery comes before the story but creates it, since the nurse is killed for the evidence."},
+    {"question": "Does the discovery count as identification by DNA, when it begins with a blood group and DNA is never named?",
+     "scenes": "Hollister: 'It was an RH conflict' and then 'found more genetic matches'.",
+     "chose": "yes: the story itself speaks of genetic matches, genetic tests and genetic material to establish who the father is."},
+    {"question": "Do the genetic tests at the clinic put the work in the group genetics?",
+     "scenes": "Cameron: 'I still got some genetic test results to look over'; the matches found by Hollister and Grace.",
+     "chose": "no group: Cameron's line is a passing remark and the rest only identifies the father (sheet 4.2 and 4.5)."},
+    {"question": "Is there a medical act?",
+     "scenes": "Noel's miscarriage and the damage it left are told with no care described; Cameron says he tried to undo what a 'butcher' did to his wife, without saying what it was.",
+     "chose": "mention, for Cameron's line only; it may have been fertility treatment instead."},
+    {"question": "Do DNA matches in other episodes count?",
+     "scenes": "'Party Girl' (tt0767487) and 'Mafia Mistress' (tt0714389), seen in passing in the enrichment file; they have no dossier.",
+     "chose": "not counted: only episodes with a dossier are coded."}
+  ]
+}

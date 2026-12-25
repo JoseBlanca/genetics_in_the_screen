@@ -1,0 +1,16 @@
+# The project's rules (../../../pyproject.toml) on these copies. Not a pyproject.toml: uv would take
+# this folder for a project of its own and run the scripts without the project's packages.
+#   uv run --locked ruff format --check runs/shared/code; uv run --locked ruff check runs/shared/code
+extend = "../../../pyproject.toml"
+src = [".", "codification"]
+include = ["**/*.py"]
+force-exclude = true
+# As in the project's own list: written before the rules, changed in their own style.
+extend-exclude = [
+    "codification/derive_common.py", "codification/derive_portrayal.py", "codification/derive_tags.py",
+    "codify.py", "enrich_context.py", "tests/test_codify.py", "tests/test_validate_coding.py",
+    "validate_coding.py",
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["PLR2004", "FBT"]

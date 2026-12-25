@@ -1,0 +1,74 @@
+{
+  "imdb_id": "tt11570202",
+  "agent": "scope-b07-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no",
+     "content": "Researchers at Balhae Station cloned girls and altered them by cell fusion and genetic recombination to survive lunar water, a virus-like agent held in the laboratory; without this there is no attacker, no secret to uncover, no closure of the station and no final conflict over Luna."},
+    {"field": "medical", "relevance": "relevant", "identification": "no",
+     "content": "Doc Hong treats Soochan, who drowns from within, and looks for the cause with Dr. Song; she also attends Mr. Hwang, operates on E2, and a hospital doctor treats Captain Han's daughter. Without these acts the nature of lunar water would not be found in this way and Han would lose his motive for the mission."},
+    {"field": "psychological", "relevance": "mention", "identification": "no",
+     "content": "An automated programme questions Dr. Song in numbered psychotherapy sessions before the mission; without the scene the plot stands."},
+    {"field": "veterinary", "relevance": "mention", "identification": "no",
+     "content": "A news report says that the government offers free euthanasia for illegally kept pets; without the line the plot stands."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "Luna",
+     "episodes": ["tt14642858", "tt14642862", "tt14642860", "tt14642904", "tt14642908", "tt14642906", "tt14642910"],
+     "fields": [
+       {"field": "genetic", "relevance": "central", "identification": "no",
+        "content": "Human clones, all named Luna, were made and altered to survive lunar water; the first 72 died in the tests and the 73rd lived. Without the cloning there is no Luna, no secret and no storyline."}
+     ],
+     "content": "Dr. Song follows her dead sister's message to find Luna, discovers that the attacker is the surviving clone of illegal experiments, and tries to save her from being studied for life."},
+    {"label": "The lunar water infection",
+     "episodes": ["tt14642858", "tt14642862", "tt14642860", "tt14642910"],
+     "fields": [
+       {"field": "medical", "relevance": "central", "identification": "no",
+        "content": "Doc Hong treats Soochan in vain and, with Dr. Song, looks for the cause of the infection; later she explains Dr. Song's recovery. Without the treating and the inquiry the storyline would be only a series of deaths."},
+       {"field": "genetic", "relevance": "relevant", "identification": "no",
+        "content": "The infectious agent is a virus-like sample held in the station's laboratory, and Dr. Song's recovery is laid to Luna's DNA; without it the end of the storyline changes."}
+     ],
+     "content": "Lunar water infects Soochan and drowns him from within; the two women find that it multiplies in a living host like a virus, and Dr. Song is infected and recovers."},
+    {"label": "Captain Han's daughter",
+     "episodes": ["tt14642860", "tt14642908", "tt14642910"],
+     "fields": [
+       {"field": "medical", "relevance": "relevant", "identification": "no",
+        "content": "A hospital doctor says that little can be done for the girl with her father's water grade; without the treatment that is out of reach, Han would lose his personal reason to complete the mission."}
+     ],
+     "content": "Han's sick daughter needs a higher water grade for her treatment, and he holds to the mission for her sake."}
+  ],
+  "reason": "The mystery of the series is what was done at Balhae Station, and the answer is genetic: human clones altered by cell fusion and genetic recombination to survive lunar water. The surviving clone is the attacker, the key to the water and the object of the final conflict, so the genetic field is central and the group is genetics; the aim is to let people survive a substance, not to improve the heredity of a people or a line, so it is not eugenics. Medicine drives the infection storyline and Captain Han's motive, but not the whole plot, so it is relevant. The psychotherapy sessions and the euthanasia of pets are background.",
+  "evidence": [
+    "\"These researchers... at Balhae Station, studied cell fusion and genetic recombination as ways to make humans survive lunar water.\" / \"And the organism they created as a result is named Luna.\" / \"Human experiments and human cloning, both illegal.\" [dialogue: tt14642910]",
+    "\"I think... possibly, Luna's DNA, it acts like a sort of antibody.\" [dialogue: tt14642910]",
+    "\"She may have been born with antibodies for it, or it may be a special case of genetic mutation caused by different environmental factors.\" [dialogue: tt14642908]",
+    "\"And we aren't completely sure, but it seems to act a lot like a virus.\" [dialogue: tt14642860]",
+    "Doc Hong sends the others out, opens Soochan's neck to drain the water and cannot save him (E3) [enrichment, from enrich_8]",
+    "\"You'll need a higher water grade to mitigate the effects of her condition.\" / \"There isn't much we can do, unfortunately, given your current water class.\" [dialogue: tt14642860]",
+    "\"The only choice that I can make is completing this mission for my daughter.\" [dialogue: tt14642910]",
+    "\"5TH PSYCHOTHERAPY SESSION [automated voice] And how are you feeling today?\" [dialogue: tt14642908]",
+    "\"The government has offered to waive fines and provide free euthanasia during this amnesty period\" [dialogue: tt13053240]"
+  ],
+  "doubts": [
+    {"question": "Is medical relevant or only a mention?",
+     "scenes": "Soochan's treatment and the search for the cause (E3, E4); Han's daughter (E4, E6, E8); Mr. Hwang (E1); the operation on E2 (E5). The treatments mostly fail and much of the inquiry is autopsy and laboratory work.",
+     "chose": "relevant: the inquiry into the infection is a storyline and a turning point, and the daughter's treatment is Han's motive"},
+    {"question": "Do the automated sessions belong to psychological or to mind_not_stated?",
+     "scenes": "The 5th and 10th psychotherapy sessions, E6; a machine voice, with no human professional.",
+     "chose": "psychological, as the caption makes it therapy and nothing points to psychiatry; the profession behind the programme is not stated"},
+    {"question": "Is making people who can survive lunar water, to save the human race, eugenics?",
+     "scenes": "The tests of Luna 001 to 073 and Wonkyung's recording (E7); the explanation (E8).",
+     "chose": "no: test subjects are altered, with no aim stated for the heredity of a people or a line"},
+    {"question": "Is lunar water a laboratory-held pathogen, and so genetic by itself?",
+     "scenes": "It multiplies like a virus in a living host and is stored in capsules at the station (E4, E5).",
+     "chose": "yes, as a virus-like agent held and studied in a laboratory; the work's coding does not depend on it, as the cloning is enough"},
+    {"question": "Does a news line on free euthanasia for pets bring in veterinary?",
+     "scenes": "News report, E1; no vet and no animal put down in the story.",
+     "chose": "mention, as a passing reference"},
+    {"question": "Should Mr. Hwang's death and the operation on E2 be storylines?",
+     "scenes": "E1; E5 and E6.",
+     "chose": "no: care given on the way, and the two men die all the same; counted under the work's medical field"}
+  ]
+}

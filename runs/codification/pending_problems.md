@@ -289,3 +289,6 @@ conflicts, judgements, practitioners_warnings). Decided so far:
   trait itself is written, and `codify.py check` lets it through, but `derive_common.narrative_roles` fails on it (a list in a set). The
   session changed the two values to the plain `antagonist` (`facts-b28-c1`, `facts-d08-c2`). After the batches: say it in
   `facts_format.md` and make the check refuse it.
+- **Judgements sheet, §3 against §4 (batch 6, 24 Dec):** the reviser of the derivation errors reports that the two sections disagree on whether
+  the acts and relations a WK entry cites carry a value; it caused three of the four errors of the batch (*ReGenesis*, *Grain*). Not checked
+  against the sheet yet. Report: `batch6/main/revise/rev-r1-b01/feedback.md`.

@@ -1,0 +1,50 @@
+{
+  "imdb_id": "tt0112173",
+  "agent": "split-b01-c2",
+  "basis": "units",
+  "storylines": [
+    {"label": "In Vitroes", "kind": "arc",
+     "episodes": ["tt0706368", "tt0706365", "tt0706362", "tt0706380", "tt0706361"],
+     "conflict": "People engineered and gestated in tanks to fight and labour for the natural-born are free in law but despised, used and held suspect, and Hawkes and McQueen struggle to be treated as human and to find where they belong."},
+    {"label": "Ep 10 \"Stay with the Dead\"", "kind": "episode", "episodes": ["tt0706372"],
+     "conflict": "A ship's doctor means to cure West's war trauma with a brain procedure that will destroy his memory, while West insists that his squadron is alive and that only his memory can save it."},
+    {"label": "Ep 13 \"Level of Necessity\"", "kind": "episode", "episodes": ["tt0706364"],
+     "conflict": "A Psi Ops colonel convinced that Damphousse can foresee death tests her to exhaustion and sends her squadron back into danger to prove it, against her will and her disbelief."},
+    {"label": "Ep 15 \"The Angriest Angel\"", "kind": "episode", "episodes": ["tt0706374"],
+     "conflict": "McQueen, grounded by an inner-ear injury, has the implant that keeps him well removed so that he can fly against the enemy ace, though his commander judges him unfit."},
+    {"label": "Ep 19 \"R & R\"", "kind": "episode", "episodes": ["tt0706369"],
+     "conflict": "Hawkes, given a painkiller that In Vitroes should not receive, becomes addicted and fails his squadron, and must give up the drug to stay in it."}
+  ],
+  "left_out": [
+    {"story": "Hawkes conditioned to kill during a loyalty test", "why": "not a storyline of its own: the conditioning is done under cover of a test imposed on all In Vitroes and is a move in the arc's struggle; its episode (tt0706362) is in the arc \"In Vitroes\", where its acts are to be coded"},
+    {"story": "West's wounds and his care aboard ship", "why": "not a storyline of its own: part of the episode storyline \"Stay with the Dead\" (tt0706372)"},
+    {"story": "Damphousse's eyes injured and treated", "why": "a passing case in \"Dear Earth\" (tt0706361): the treatment is not described and does not drive the plot"},
+    {"story": "Vansen's infected wound, treated on the retreat with ampicillin", "why": "only a passing scene in \"Pearly\"; no episode dossier"},
+    {"story": "An enemy light that turns fear into phobia, acting on the amygdala", "why": "an enemy weapon in \"The Enemy\", with no assessment, treatment or experiment on the mind reported; no episode dossier"},
+    {"story": "Silicates break Wang by torture; two prisoners watched for their loyalty", "why": "torture and captivity by the enemy in \"Choice or Chance\", with no practitioner of a field; no episode dossier"},
+    {"story": "The enemy's life came from Earth", "why": "a claim about common origin and evolution in the last two episodes; no gene, comparison of DNA or genetic act is reported; no episode dossier"},
+    {"story": "In Vitro gestation, 27 per cent success", "why": "only a mention: a line in \"The Dark Side of the Sun\""},
+    {"story": "A colonist kept isolated in a dark room and told that he will be \"re-educated\"", "why": "only a mention, by a company director, in \"The Farthest Man from Home\""},
+    {"story": "McQueen on why he fights: for every In Vitro", "why": "only a mention: a line in \"Choice or Chance\""},
+    {"story": "Passing references to In Vitroes", "why": "only a mention, in four episodes"},
+    {"story": "Hawkes's detoxification recalled; a rumour of animals filled with an infectious disease", "why": "only a mention, in \"Stardust\""},
+    {"story": "Field first aid and morphine", "why": "passing cases in combat scenes; they drive no plot"}
+  ],
+  "doubts": [
+    {"question": "Is Hawkes's conditioning in \"Eyes\" (tt0706362) a storyline of its own, as the list of fields in the prompt has it?",
+     "chose": "no: it is coded in the arc, because the loyalty test imposed on In Vitroes is its means and an In Vitro is again used as a weapon; the arc then also carries mind_not_stated",
+     "alternative": "a stand-alone storyline on mind_not_stated, with the episode listed in both, because the conspiracy against Chaput begins and ends in this episode"},
+    {"question": "Does \"Dear Earth\" (tt0706361) belong to the arc, when its dossier reports no genetic act or claim?",
+     "chose": "yes: the documentary that denies the prejudice is a move in the struggle over the In Vitroes' status",
+     "alternative": "leave the episode out as setting only"},
+    {"question": "Does \"R & R\" (tt0706369) belong to the arc, since the drug harms In Vitroes in particular?",
+     "chose": "a stand-alone storyline: its conflict is the addiction caused by a medical act and it is settled in the episode; that discrimination is the cause is said only by a review",
+     "alternative": "an episode of the arc \"In Vitroes\""},
+    {"question": "Does the ear operation drive \"The Angriest Angel\" (tt0706374), or is it one step in the hunt for the ace?",
+     "chose": "it drives it: McQueen's fitness to fly is the obstacle and the operation is what he does about it",
+     "alternative": "leave it out: he is judged unfit after the operation and flies against that judgement"},
+    {"question": "Are the Psi Ops tests of \"Level of Necessity\" (tt0706364) on a field, when their object is a psychic power and Burke is not said to be a psychologist?",
+     "chose": "yes, as an experiment on a person's mind, following the fields in the prompt (psychological)",
+     "alternative": "leave it out, or mind_not_stated"}
+  ]
+}

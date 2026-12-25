@@ -223,7 +223,7 @@ Ordinary IVF (fertilising eggs to make embryos, with no selection, gene test or 
 the struggle over IVF embryos is judged as a response to whatever made people need them, direction
 `0` [R 2026-12-18]. A ministry that funds a lab's embryo engineering is one; so is a character who argues for a eugenic
 programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting an
-engineered serum, releasing an engineered virus on people); ordinary medicine (a vaccine, serum,
+engineered serum, releasing an engineered virus on people), and so does developing, holding or deploying a germ as a weapon, natural germs included, even when no gene is mentioned (facts sheet §5.4) [R 2026-12-22]; ordinary medicine (a vaccine, serum,
 transfusion or stem cells the story does not make genetic) does not, and points neither way
 [R 2026-12-18]. Not practitioners: someone who only uses a made
 being in other ways (rides, keeps, fights beside it), or frees, hunts, destroys or stops a product

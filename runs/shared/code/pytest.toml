@@ -1,0 +1,8 @@
+# uv run --locked pytest -c runs/shared/code/pytest.toml runs/shared/code/tests
+[pytest]
+minversion = "9.0"
+testpaths = ["tests"]
+pythonpath = [".", "codification"]
+addopts = ["-ra", "--import-mode=importlib", "--durations=5"]
+strict = true
+filterwarnings = ["error"]

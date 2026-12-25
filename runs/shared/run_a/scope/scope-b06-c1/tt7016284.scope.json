@@ -1,0 +1,27 @@
+{
+  "imdb_id": "tt7016284",
+  "agent": "scope-b06-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychiatric", "relevance": "central", "identification": "no", "content": "William, an alienist, treats the shackled Harold's delusion with talk and a staged trial; without it the title story would go, and with it Robert's introduction to Lady Campbell and Caroline's taste for disguise"},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "John puts a patient to sleep with his ether device and sells a liniment as a cure; Robert operates and offers his surgery to a patron; without them the debt and patronage storylines would change"},
+    {"field": "veterinary", "relevance": "mention", "identification": "no", "content": "The surgeon Dupont is said to have been called to operate on the Queen's leopard; one line, which only explains his absence"}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The title story is an alienist's experimental treatment of a deluded patient by a mock trial, which brings the four main characters together and sets off two of the other storylines. Medicine runs through the rest: John's anaesthesia and quack remedies, Robert's surgery and search for a patron, and Caroline's exclusion from medical lectures. The question of whether Harold is a noble is a delusion to be treated, not a question of heredity, so there is no genetic field and no group.",
+  "evidence": [
+    "[dialogue] \"He has extreme monomania. Now, my idea is to stage the trial and acquit him, thus liberating his mind of this delusion.\"",
+    "[dialogue] \"A radical new treatment I've devised for a patient of mine.\"",
+    "[enrich_2] William Agar is \"an alienist (an early psychiatrist)\"",
+    "[dialogue] \"I've created a device for the inhalation of ether.\"",
+    "[dialogue] \"Will this cure Molly's tuberculosis? Yes. Yes, it will.\"",
+    "[dialogue] \"having been urgently summoned to the palace to perform surgery on the Queen's leopard\""
+  ],
+  "doubts": [
+    {"question": "Is psychiatric central or relevant, being one of several storylines?", "scenes": "The talk with Harold in shackles, the request for help, the mock trial and its aftermath; the last part of the episode is about the patron and the disguise", "chose": "central: it is the title story and the longest sequence, and the other storylines lean on it"},
+    {"question": "Is medical relevant or central?", "scenes": "Ether, amputation, liniment, the lectures and the patron", "chose": "relevant: medicine is present throughout, but much of it is talk, ambition or selling, and few acts on patients move the plot"},
+    {"question": "Is an alienist psychiatric or mind_not_stated?", "scenes": "Harold: \"I thought you were a doctor.\" William: \"Yes, I'm both.\"", "chose": "psychiatric: he is a doctor treating a confined patient for his mind, and the dossier's source calls him an early psychiatrist"}
+  ]
+}

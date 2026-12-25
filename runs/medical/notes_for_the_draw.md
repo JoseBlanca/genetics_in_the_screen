@@ -1,0 +1,8 @@
+# Notes for the medicine draw (from the second session, 2026-12-24)
+
+1. **Rulings that change what counts as a medical act**, after the pilot was read: making a being from corpses or raising the dead is not medical, unless someone is trying to cure a patient; autopsies and police doctors are out; abortion, contraception and ordinary births are medical; psychiatry and psychology are not medicine; assisted reproduction (IVF, insemination, donors) alone is not medicine; surrogacy belongs to no field. Full text: `runs/shared/sheets/scope_check.md` §2 and `runs/medical/rules/shared_rules.md` §8. The pilot's reading prompt (`selection/pilot/prompt_acts.md`) was written before some of them: check it against that text.
+2. **Blind readers.** The agent that wrote the plan and read the pilot was launched from this session and had received the curator's messages, hypotheses included. So had its reviews in `reviewed.tsv`. Use the headless launcher (`runs/codification/batch2/launch_agent.sh`) for the readers of the draw and for the second reading of 40 pilot works.
+3. **Decision 1 (central and relevant enter) and the pilot.** The pilot's "borderline" mark was not made with the genetics definitions of relevance. The estimates of `plan.md` for clear cases do not apply; those counting borderline works are the nearer ones.
+4. **Decision 4 (genetic medical acts stay)** changes the reading: a work whose driving medical act is itself genetic now qualifies.
+5. The scripts in `selection/scripts/` were not run through ruff, ty or pytest, and the script that makes the draw is not written.
+6. Leave out the ids of `runs/medical/trial_works.json`.

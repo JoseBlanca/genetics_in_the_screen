@@ -1,0 +1,55 @@
+{
+  "imdb_id": "tt7948998",
+  "agent": "scope-b13-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no",
+     "content": "Julia has her last IVF embryo implanted without telling her husband, and Ali has treatment to freeze her eggs before chemotherapy; without them the main case of S2E12, the family dispute of S2E13 and Ali's meeting with Emily in S2E14 disappear"},
+    {"field": "medical", "relevance": "relevant", "identification": "no",
+     "content": "Ali's breast cancer is diagnosed by biopsy, chemotherapy is advised at once and she decides to postpone it; without this Ali's storyline would not exist, but the cases of Julia, Lulu and Zack would stand"},
+    {"field": "genetic", "relevance": "mention", "identification": "no",
+     "content": "A genetic test finds markers indicating that Ali's cancer should respond to chemotherapy; one scene, without which the plot stands"}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "Julia's last embryo", "episodes": ["tt11530444"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no",
+        "content": "Two years of IVF, and the last embryo implanted without the husband's knowledge; without it there is no pregnancy to hide and no break between the friends"}
+     ],
+     "content": "Julia, who is divorcing Sam after failed IVF, is pregnant from their last embryo, implanted in secret; Miles helps them to save their friendship"},
+    {"label": "Ali's cancer and egg freezing", "episodes": ["tt11530444", "tt11597372", "tt11746296"],
+     "fields": [
+       {"field": "medical", "relevance": "central", "identification": "no",
+        "content": "Biopsy, diagnosis, the doctor's advice of immediate chemotherapy and the patient's decision to delay it; without them there is no storyline"},
+       {"field": "reproductive", "relevance": "central", "identification": "no",
+        "content": "Ali decides to freeze her eggs and has the hormone treatment; without it there is no dispute over the delay and no meeting with Emily at the clinic"},
+       {"field": "genetic", "relevance": "mention", "identification": "no",
+        "content": "The genetic test whose markers support the choice of chemotherapy; without it the advice and the dispute would stand"}
+     ],
+     "content": "Miles's sister Ali learns that she has breast cancer and delays chemotherapy to freeze her eggs, against the advice of her doctor and her family"}
+  ],
+  "reason": "Only the three episodes with a dossier are judged. Assisted reproduction is present in all three: it is the main case of S2E12 and drives Ali's storyline in S2E13 and S2E14, so it is central. Medicine is relevant because it moves one character's storyline, Ali's cancer. The genetic test is a single scene that changes nothing in the plot, so it is a mention and the work is in no group.",
+  "evidence": [
+    "\"after two years of going through IVF, we only ended up with three viable embryos.\" [dialogue: tt11530444]",
+    "\"The biopsy came back positive. You have a ductal carcinoma in your left breast.\" [dialogue: tt11530444]",
+    "\"So I was considering freezing my eggs before treatment, just in case.\" [dialogue: tt11597372]",
+    "\"Based on the genetic testing, we were able to identify specific markers that indicate your type of cancer should respond well to chemo.\" [dialogue: tt11597372]",
+    "\"The hormone treatments are working, so I'm on track to have the procedure in about a week.\" [dialogue: tt11746296]"
+  ],
+  "doubts": [
+    {"question": "Is the reproductive field central or relevant for the series?",
+     "scenes": "It is the main case only in S2E12; in S2E13 and S2E14 the main cases are Lulu and Zack, and the egg freezing is the secondary story",
+     "chose": "central: the coded episodes are judged as the whole run, the field is present in all of them and drives two storylines of two characters"},
+    {"question": "Is the medical field central or relevant for the series?",
+     "scenes": "Ali's cancer appears in the three episodes, but always as the secondary story: the diagnosis in S2E12, the treatment plan in S2E13, the treatment put off in S2E14",
+     "chose": "relevant: it belongs to one storyline and one character"},
+    {"question": "Does the genetic test bring in the group genetics?",
+     "scenes": "S2E13: Dr. Chang gives the result in one line; Ali's mother was also ill and had chemotherapy, but the dialogue found does not present Ali's cancer as inherited",
+     "chose": "mention, no group: the test does not move the plot, and no hereditary disease is presented as such"},
+    {"question": "Do the DNA test of the adopted Lauren (S2E4), the free clinic (S2E5) and the kidney case (S2E10) count?",
+     "scenes": "Named in the series dossier and enrichment, in episodes without a dossier",
+     "chose": "left out: only the episodes with a dossier are coded"}
+  ]
+}
