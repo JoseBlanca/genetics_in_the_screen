@@ -25,7 +25,7 @@ WEIGHTS = {"naturalist": 2, "biologist": 1, "study": 1, "specimen": 1, "watching
 CUTS = (8, 6, 4, 2.5, 1.5)  # group 1 from a score of 8 up, ... group 6 below 1.5
 RATES = {1: 1.0, 2: 0.8, 3: 0.5, 4: 0.2, 5: 0.05, 6: 0.002}
 FIRST = {"before 1960": 40, "1960-1989": 140, "1990-2009": 160, "2010 on": 160}
-READ_AHEAD = 30
+READ_AHEAD = 60  # 30 until 2026-12-25; the order is the same, only more of it is written
 
 
 def calc_score(row: dict[str, str]) -> float:

@@ -7,19 +7,19 @@ Coders do not read this file.
 Each copy is built from its original by the scripts in `runs/shared/sheets_build/` (`facts.py`,
 `facts2.py`, `conflicts.py`, `judg.py`, `judg2.py`, `rest.py`, `prompts.py`). The scope sheet and the
 enrichment brief are built by `new.py` from `scope_check.source.md` and `enrich_dossiers.source.md`.
-`rulings.py` holds the wording of two rulings that several sheets repeat. Run them from `runs/shared`,
+`rulings.py` holds the wording of the rulings that several sheets repeat; `rest.py` also builds `B/tag_list.json`. Run them from `runs/shared`,
 in this order: `for s in facts facts2 conflicts judg judg2 rest new prompts; do uv run python
 sheets_build/$s.py; done`. To change a sheet, edit
 the script and run it again: a change made directly in the sheet is lost at the next build.
 
 Left out of the copy: the `A/` sheets, `B/notes.md` and `facts_notes.md`, which no prompt uses.
 Copied unchanged: `B/conflicts_format.md`, `B/conflicts_appendix_mt.md`,
-`B/conflicts_appendix_wk_ac.md`, `B/tags_format.md`, `B/tag_list.json`,
+`B/conflicts_appendix_wk_ac.md`, `B/tags_format.md`,
 `practitioners/practitioners_format.md`.
 
 ## 1. Changes to slots and values
 
-Field ids, everywhere: `genetic` · `reproductive` · `medical` · `psychiatric` · `psychological` ·
+Field ids, everywhere: `genetic` · `reproductive` · `medical` · `medical_research` (since §6) · `psychiatric` · `psychological` ·
 `mind_not_stated` · `veterinary`, and `none`.
 
 ### Facts
@@ -169,7 +169,8 @@ name may say why a work was chosen.
 
 **Not done**
 - `codings_tables.py` and the agreement scripts read `portrayal` and `intervention_outcome` without
-  their field.
+  their field. It also writes `scientists.csv` and `practitioners.csv` without the field: a person with two
+  records (§6) would give two rows that cannot be told apart. To mend before the analysis.
 - Works already coded lack the new slots. They can be read as `field: genetic` for genetic actions
   (`widen_coding.py`); the other new questions come from the extra pass of shared rules §7.
 
@@ -182,3 +183,30 @@ name may say why a work was chosen.
 - Names and definitions of tags (`genetic_engineering`, `genetic_discrimination`), and warnings that are
   about genetics.
 - Values and examples about genetic stories in the unchanged appendices and the worked films.
+
+## 6. The correction after the trial (2026-12-26)
+
+The curator's answers are decision 13 of `runs/medical/decisions.md`; the coders' doubts are in
+`runs/shared/trial/feedback/`. Tried on six trial works again (`runs/shared/run_g`) before freezing.
+
+- **New field `medical_research`** beside `medical`, which now means treating. Portrayal, outcome,
+  directions and warnings, being per field, are so given apart. An act that does both has both fields; a
+  person who does both has two `scientists` records in the judgements, only for this pair, each with how
+  the work presents them in it (`presented`); ethics and `framing` are derived from each. The traits of the
+  practitioners step are of the person as a whole: never compare them between treating and research.
+- **For the analysis:** blameless harm and treatment against someone's wishes are judged more mildly in
+  `medical` than in genetics, and lay people count as practitioners in genetics only; `medical_research`
+  keeps the genetics rule on harm.
+- Harm of proper care with nobody at fault, good care without comment, and treatment against
+  someone's wishes for their own good: rows in judgements §6 and §10; the last one is a tension (MT-D2).
+- Lay people are not practitioners of medicine, medical research, the mind or the care of animals.
+  Genetics and assisted reproduction keep their rule (parents who commission a child).
+- Warnings E1-E5; eight themes (tags), coded by hand, not derived. Works coded before have neither.
+- `profession` gains `paramedic`, `student`; `technique_care` gains `emergency`, `isolation`; a gene therapy
+  given to a patient makes its author a `deployer`.
+- Tag rules shown as guidance: unequal access makes a dystopia only for genetics; an untested treatment is
+  an experiment on people, outside genetics, only when learning is an aim.
+- **Not changed:** what counts as genetic, the group `genetics` for a mere mention, the germ held in a laboratory.
+- The genetics codings derive the same as before (`check_old_codings.py`, same output on all runs).
+- The 56 trial codings in `runs/shared/codings/` were made before this correction: their `medical` joins
+  treating and research.

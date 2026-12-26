@@ -36,7 +36,7 @@ escapes: `cloning`, `engineered_creatures`, `dinosaurs`, `escape`). Never add, r
 | G6 Own judgement | Every tag is set by your own judgement on the dossier. Tags marked **cal** also have a derivation rule; in production it is shown to you as a guideline, and where your value differs from it an adjudicator looks again. Never follow the rule against what the story shows. | [PS4] [R 2026-12-18] |
 | G8 Blindness | Read only the dossier; never `works/entries/` or another coder's output. | [F-Ev] |
 
-## 3. Themes (24)
+## 3. Themes (32)
 
 | Tag | cal | Yes | Not (most likely confusion) | Src |
 |---|---|---|---|---|
@@ -61,9 +61,17 @@ escapes: `cloning`, `engineered_creatures`, `dinosaurs`, `escape`). Never add, r
 | `pandemic` | | an epidemic or outbreak spreading through a population, natural or not (*Contagion*, *Outbreak*) | one or a few people infected, no spread → `no` | [TR] |
 | `gmo` | | engineered crops, animals or organisms made for food, farming, industry or the environment (seeds engineered to absorb toxins) | creatures made for research, war or show → `engineered_creatures` only | [TR] |
 | `evolution` | cal | evolution, natural or accelerated, as a plot element or subject | a single mutation in one being → `mutants` | [TR] |
-| `human_experimentation` | cal | research on people without valid consent (captive, deceived, coerced subjects): tested, changed or watched to learn something, a weapon tried on unwitting people included; captives held with no study → `no` (curator, 2026-12-22); in any field: a drug, an operation or a psychological test tried on people who did not agree to it counts | a scientist experimenting on himself willingly (*The Fly*, *Junior*) → `no` | [TR] [PS4] |
+| `human_experimentation` | cal | research on people without valid consent (captive, deceived, coerced subjects): tested, changed or watched to learn something, a weapon tried on unwitting people included; captives held with no study → `no` (curator, 2026-12-22); in any field: a drug, an operation or a psychological test tried on people who did not agree to it counts, when it is done to learn or to test it; an untested cure tried only to save the patient does not | a scientist experimenting on himself willingly (*The Fly*, *Junior*) → `no` | [TR] [PS4] |
 | `animal_experimentation` | cal | cruel or ethically questioned experiments on animals (*The Island of Dr. Moreau*) | animal research the work shows as routine and unquestioned → `no` | [TR] [PS4] |
 | `real_science` | | a biography, documentary or dramatisation of real research or real scientists, doctors included when it is about their science (*Life Story*, *Lorenzo's Oil*) | a true story not about the science → `based_on_true_story` only; fiction with real names in a real frame (*The Boys from Brazil*) → `no` | [TR] |
+| `help_to_die` | | someone asks for help to die, or is helped to; a mercy killing; the right to end or refuse treatment at the end of life, as an issue | a murder → `no`; a patient who dies of the illness → `no` | [curator 2026-12-26] |
+| `medical_error` | | a wrong diagnosis, a mistake or neglect by those who treat harms a patient or moves the plot | a side effect or a death that proper care could not prevent → `no`; harm done knowingly → `medical_fraud` or `forced_treatment` | [curator 2026-12-26] |
+| `care_refused` | | someone with power over the care (a doctor, an official, a relative, a captor) refuses, withholds or blocks it for a person who needs it | the patient declines it → `no`; money, insurance, waiting lists or shortage → `health_system` | [curator 2026-12-26] |
+| `health_system` | | someone is not treated, or is treated late or badly, because of how health care is organised or paid for: no money or insurance, waiting lists, no hospital or medicine within reach, rules of who is entitled | one person's decision against this patient → `care_refused` (both when that person applies the system's rule) | [curator 2026-12-26] |
+| `transplant` | | an organ or tissue transplant, or the search for a donor | a transfusion → `no` | [curator 2026-12-26] |
+| `mental_illness` | | a mental illness, or its treatment, drives the plot or is its subject | a villain merely called mad → `no` | [curator 2026-12-26] |
+| `forced_treatment` | | treatment or confinement for a condition imposed on someone against their will, for their good or to control them | an experiment on unwilling people → `human_experimentation`; a captivity with no treatment → `no` | [curator 2026-12-26] |
+| `medical_fraud` | | those who treat, or pass for it, deceive for gain or advantage: false cures, invented illnesses, false credentials, secret use of a patient's body | an honest mistake → `medical_error` | [curator 2026-12-26] |
 
 ## 4. Content (22)
 
@@ -104,4 +112,6 @@ None coded here: `anthology` and the six metadata tags are derived.
 | `bioweapon` / `pandemic` | *Outbreak*: the virus spreads and the army holds it as a weapon → both | *Contagion*: a natural virus spreads, no one makes or wields it → `pandemic` only |
 | `real_science` / `based_on_true_story` | *Life Story*: the race for DNA's structure → `real_science` (and `based_on_true_story`) | a dramatised real crime solved by DNA → `based_on_true_story` only |
 | `engineered_creatures` / `human_enhancement` | *Species*: human and alien DNA spliced into a new being → `engineered_creatures` | a soldier given engineered strength stays a person → `human_enhancement` |
+| `medical_error` / `medical_fraud` | a surgeon misreads a test and operates for nothing → `medical_error` | he knew it was needless and wanted the fee → `medical_fraud`: he deceives |
+| `care_refused` / `health_system` | a doctor or an official turns a dying child away → `care_refused` | the child is not treated because the parents cannot pay or the list is too long → `health_system` |
 | `twins` / `cloning` | natural twins separated at birth → `twins` | *The 6th Day*: the hero meets his same-age clone → `cloning`, not `twins` |

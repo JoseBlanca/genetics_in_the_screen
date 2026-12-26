@@ -128,3 +128,35 @@ def test_an_element_cited_on_both_poles_carries_nothing_when_the_work_decides() 
 def test_a_bearer_of_both_poles_stays_contested_when_the_work_decides() -> None:
     assert derive_common.carried_value(_mt("pole_1"), "participant", "CH", "B") == "contested"
     assert derive_common.carried_value(_mt("pole_1"), "participant", "AB", "B") == "endorsed"
+
+
+def test_a_change_of_narrative_role_may_be_given_per_unit() -> None:
+    change = {
+        "trait": "narrative_role",
+        "value": [{"unit": "A", "value": "protagonist"}],
+        "after": 1,
+        "because_of": [1],
+    }
+    roles = [{"unit": "A", "value": "minor"}, {"unit": "B", "value": "supporting"}]
+    facts = derive_common.Facts(
+        {
+            "participants": [{"id": "WK", "narrative_role": roles, "changes": [change]}],
+            "actions": [{"order": 1, "act": "use", "unit": "A"}],
+        }
+    )
+    assert facts.narrative_roles("WK", "A") == {"minor", "protagonist"}
+    assert facts.narrative_roles("WK", "B") == {"supporting"}
+    assert facts.narrative_roles("WK") == {"minor", "supporting", "protagonist"}
+
+
+def test_a_plain_change_of_narrative_role_stays_in_the_unit_of_its_act() -> None:
+    change = {"trait": "narrative_role", "value": "protagonist", "after": 1, "because_of": [1]}
+    roles = [{"unit": "A", "value": "minor"}, {"unit": "B", "value": "supporting"}]
+    facts = derive_common.Facts(
+        {
+            "participants": [{"id": "WK", "narrative_role": roles, "changes": [change]}],
+            "actions": [{"order": 1, "act": "use", "unit": "A"}],
+        }
+    )
+    assert facts.narrative_roles("WK", "A") == {"minor", "protagonist"}
+    assert facts.narrative_roles("WK", "B") == {"supporting"}

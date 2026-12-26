@@ -1,7 +1,7 @@
 # Warnings sheet (draft 3, 2026-12-21; draft 2 after the 12-work test, draft 3 after the 98-work trial; rules confirmed by the curator)
 
 You record **the dangers the work attaches to the fields that drive its story** (genetics, assisted
-reproduction, medicine, psychiatry, psychology, the care of animals: the fact coding's `fields`): the
+reproduction, medicine, medical research, psychiatry, psychology, the care of animals: the fact coding's `fields`): the
 harms its story traces to what people do with a field, learn from it or believe about it or about
 heredity, and the harm people do to others because of their genes, their making or their treatment. Each danger is a case of one general warning of the list in §4. You
 write `<imdb_id>.warnings.json` as `warnings_format.md` says.
@@ -10,10 +10,10 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 
 | # | Rule |
 |---|---|
-| W1 | **Any serious harm the story traces to a field that drives it**, whether or not the work makes a point of it. A harm that would be there without the field's element (a robbery, an unrelated murder) does not count. |
+| W1 | **Any serious harm the story traces to a field that drives it**, whether or not the work makes a point of it. Only a field that is `central` or `relevant` drives the story: one that is a `mention` takes no entry. A harm that would be there without the field's element (a robbery, an unrelated murder) does not count. |
 | W2 | **Genetics is wide:** making, changing, cloning, breeding or selecting living things; laboratory-made, altered or weaponised microbes; tests and other knowledge of genes; beliefs about what is inherited; laws and programmes built on them. Biotechnology the work never puts in genetic terms (a serum, a graft, a germ weapon whose making is not described) counts too: `framing` records that it is not named as genetics. |
 | W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, and the institutions that do them [shared §2]. |
-| W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it. A treatment, an error, neglect or arrogance that harms a patient counts [shared §5]. Likewise **an inherited illness, condition or tendency is not in itself a harm done by genetics**, and is not entered; if anything it is something for geneticists to treat. What people do to others because of it, or because they believe in it, counts, and so does the fear a genetic label or test puts in people. A new kind of being that arises by mutation, or the fear of it, counts even if nobody made it. |
+| W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it; but care kept from a patient counts, whoever keeps it (E2). A treatment, an error, neglect or arrogance that harms a patient counts; a side effect or an accident of proper care with nobody at fault does not, unless the work blames the practice or asks whether the treatment is worth its cost (E5) [shared §5]. Likewise **an inherited illness, condition or tendency is not in itself a harm done by genetics**, and is not entered; if anything it is something for geneticists to treat. What people do to others because of it, or because they believe in it, counts, and so does the fear a genetic label or test puts in people. A new kind of being that arises by mutation, or the fear of it, counts even if nobody made it. |
 | W4 | **Not when the field is only a prize:** leave out harms where it is something valuable that people steal, sell or fight over, and any other trade secret or fortune would do as well, and disputes over the price of a drug or access to it. |
 | W5 | **Not fear of contagion:** people shunned or abandoned because they may carry an infection are not a reaction to genes or to treatment (a germ's making and escape may still count). |
 | W6 | **A harmful plan counts** even when the character who proposes it calls it a benefit (`how: voiced` if it never happens). |
@@ -29,7 +29,7 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 |---|---|
 | `warning` | a code of §4, or `other` |
 | `other_warning` | for `other`: the general warning in one sentence that would fit many stories ("Genetics will...", "Doctors will...", "People will..."); else `not_applicable` |
-| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` [shared §5] |
+| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` [shared §5] |
 | `sentence` | the story's chain in one plain sentence: what the field does or finds -> what goes wrong -> who suffers, understandable to someone who has not seen the work |
 | `sufferers` | who suffers, the largest that fits: `humanity` (all or most people) · `population` (a city, a people, an ethnic or social group, the poor) · `made_beings` (the beings made or altered, clones included, and new kinds of being that arose by mutation; a person whose genes or biology were changed is here even when the change was an experiment on them) · `subjects` (people tested, treated, experimented on or used without being changed; women made to bear children) · `family` (parents, children, partners) · `individuals` (other particular people). Who suffers the harm the warning names: for A5 the people changed; for A1, A7, A9 and B3 those attacked [R 2026-12-22] |
 | `weight` | `central`: the main story, or a whole arc, depends on it. `passing`: a side story, a scene or a remark. In a series coded in units, judge against the unit, not the whole series |
@@ -83,13 +83,23 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
     their powers; never both for the same person;
   - experiments without consent are B5, taking genes or bodies B6; both when both happen;
   - a cover-up is B8 only when someone suffers from the hiding.
+- **A6, E1.** Harm from an untested treatment or a trial is A6; from accepted care, by error, haste or
+  neglect, E1.
+- **B5, E3, E4.** Tested or experimented on without consent: B5, also when they were lied to. Treated or
+  confined, not to learn from them: E3 when it is forced on them, E4 when they are deceived about what is
+  done or why (a doctor who secretly uses his own sperm: E4, B9 only when the aim is that she bear the child).
+  Consent never stated: none of the three. A trial without consent that also injures: B5 and A6.
+- **E2** needs someone who suffers for want of care that was refused, withheld, sold to others or out of
+  reach; a dispute over prices with no patient harmed is still W4.
+- **Sufferers in medicine:** a patient, or a person kept from care, is `subjects`; `made_beings` only when
+  the change makes them a different being.
 - **A8 also covers** the powerful remaking their own kind with human genes into a master species.
 
 ## 4. The warnings
 
 Those that name genetics are for the `genetic` field; those that do not hold for every field, with the
-same code. A danger of another field that no general warning states goes under `other`, in your own
-sentence: do not stretch a genetic warning to it [shared §5].
+same code. E is for the fields other than genetics. A danger of another field that no general warning
+states goes under `other`, in your own sentence: do not stretch a genetic warning to it [shared §5].
 
 **A. What is made or done will harm us**
 
@@ -138,5 +148,15 @@ sentence: do not stretch a genetic warning to it [shared §5].
 | D1 | People will hate, hunt, lock up or kill those whose genes are made, altered or different |
 | D2 | People will reject a child, a relative or a family for how they were made or what they carry |
 | D3 | People will turn on scientists and science (laws that punish the scientists included) |
+
+**E. Care will fail or be turned against those it is for** (curator, 2026-12-26)
+
+| Code | Warning |
+|---|---|
+| E1 | Those who treat will harm their patients by error, carelessness or neglect |
+| E2 | Care will be denied to those who need it, or sacrificed to what others want |
+| E3 | Treatment or confinement will be forced on people, to control or change them |
+| E4 | Those who treat will deceive their patients or abuse their trust |
+| E5 | Treatment will cost the patient too much, or will not know when to stop |
 
 `other`: a danger that fits none of these, with `other_warning` (§2).

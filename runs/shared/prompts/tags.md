@@ -12,7 +12,7 @@ Do not open any other file: not `works/entries/`, not `works/codings/`, not `sou
 
 **Write**, in `{OUTDIR}/` only:
 - one `<imdb_id>.tags.json` per work, exactly in the format of `tags_format.md` (every tag `yes` or `no`; an evidence line for each `yes`; no null); check that each file parses;
-- `feedback.md`: tags whose definition was unclear or overlapped another, with the works; minutes per work.
+- `feedback.md`: tags whose definition was unclear or overlapped another, with the works; a theme that matters in a work and has no tag; minutes per work.
 
 Helper files only in `{OUTDIR}/scratch/`. Edit no file outside your folder. Never commit.
 

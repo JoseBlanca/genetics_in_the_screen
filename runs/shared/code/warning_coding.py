@@ -79,6 +79,11 @@ class Code(enum.StrEnum):
     D1 = "D1"
     D2 = "D2"
     D3 = "D3"
+    E1 = "E1"  # E: medicine and the mind (the curator, 2026-12-26)
+    E2 = "E2"
+    E3 = "E3"
+    E4 = "E4"
+    E5 = "E5"
     OTHER = "other"
 
 

@@ -70,13 +70,15 @@ Facts, context and coding notes
 - based_on_true_story: [chosen] `based_on_real_events` = `dramatised_real` (`real_setting`,
   fiction in a real historical frame, is not a true story).
 - dystopia: [chosen] in any period, `regime` `normalised` with
-  `access` `unequal` or `imposed`, for at least one society (per-society lists are matched by
+  `access` `imposed`, or `unequal` when the field is genetics (ordinary care that some cannot get
+  is no dystopia by itself: the trial, 2026-12-26), for at least one society (per-society lists are matched by
   society). The spec's "regime imposed" is read as access `imposed` (regime has no such value).
 - anthology: `coding_basis` = `anthology`.
 
 Conflicts
 - nature_nurture: an `AC-H1` entry that sets two forces against each other (pole 2 not `not_applicable`).
-- human_experimentation: a research act (`experimental: yes`; in codings made before that slot:
+- human_experimentation: a research act (`experimental: yes`, and in the fields other than genetics and medical research
+  also purpose `know`: a last attempt to save a patient studies nobody, the trial, 2026-12-26; in codings made before that slot:
   a `use`, `modify` or `create` with purpose `know` (a test, a `discover`, is not research), or a `modify` or `use` with purpose `enhance` or `mastery`) with a person as
   `affected` or `source` patient whose consent is not `agreed` or `proxy`, or who is harmed. The
   work need not condemn it (curator, 2026-12-16).
@@ -102,7 +104,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from story_fields import pair_facets  # noqa: E402
+from story_fields import NO_FIELD, Field, is_driving, pair_facets  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
@@ -146,6 +148,14 @@ class Facts:
         self.by_order = {a.get("order"): a for a in self.actions}
         self.relations = [r for r in data.get("relations", []) if isinstance(r, dict)]
         self.context = data.get("context", {}) or {}
+
+    def list_all_driving_fields(self):
+        """Those of the work or of any of its units; genetics for a coding of the genetic sheets, whose acts
+        have no field."""
+        if "fields" not in self.data and not any("field" in a for a in self.actions):
+            return {Field.GENETIC}
+        records = self.data["fields"]
+        return {record["field"] for record in records if is_driving(record)}
 
     def kinds(self, pid):
         return self.values(pid, "kind")
@@ -339,7 +349,9 @@ def derive_from_facts(F: Facts, res: Result):
     time = ctx.get("time")
     hits = []
     for field, society, reg, acc in pair_facets(ctx.get("regime"), ctx.get("access")):
-        if reg == "normalised" and acc in ("unequal", "imposed"):
+        # ordinary medicine that some cannot get is no dystopia by itself (the trial, 2026-12-26)
+        of_genetics = Field.GENETIC in ({field} if field else F.list_all_driving_fields())
+        if reg == "normalised" and (acc == "imposed" or (acc == "unequal" and of_genetics)):
             where = ", ".join(x for x in (field, society) if x)
             hits.append(f"time {time}; regime normalised, access {acc}" + (f" ({where})" if where else ""))
     res.set("dystopia", hits, f"time {time}; regime {ctx.get('regime')}; access {ctx.get('access')}")
@@ -347,7 +359,10 @@ def derive_from_facts(F: Facts, res: Result):
     exp = {"human_experimentation": [], "animal_experimentation": []}
     for a in A:
         if "experimental" in a:
-            research = a.get("experimental") == "yes"
+            # in medicine an untested treatment given only to save the patient studies nobody (2026-12-26)
+            fields = set(as_list(a.get("field", []))) - {NO_FIELD}
+            studies = not fields or fields & {Field.GENETIC, Field.MEDICAL_RESEARCH} or F.has(a, "purpose", "know")
+            research = a.get("experimental") == "yes" and studies
         else:  # codings made before the facts sheet had the slot
             research = (a.get("act") in ("use", "modify", "create") and F.has(a, "purpose", "know")) or (
                 a.get("act") in ("modify", "use") and F.has(a, "purpose", "enhance", "mastery"))

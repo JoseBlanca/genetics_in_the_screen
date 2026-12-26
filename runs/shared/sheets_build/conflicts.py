@@ -10,4 +10,5 @@ edit("B/conflicts.md", [
 ("is carried on the genetic thread, visibly harmed,", "is carried on the thread, visibly harmed,"),
 ("the genetic thread's main plot (the fact coding's", "the main plot of the thread (the fact coding's"),
 ("then the counter-acts (diagnosis, treatment)", "then the counter-acts (diagnosis, treatment, also one that fails)"),
+("| two goods in one act |", "| someone treated or confined against their wishes, for their own good | a tension, MT-D2 (their welfare guarded by another · their freedom), when the work grants both sides; not a violation for that alone. Research done on someone against their wishes is not this: MV-dignity, when the work condemns it (curator, 2026-12-26) |\n| two goods in one act |"),
 ])

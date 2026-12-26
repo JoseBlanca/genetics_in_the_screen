@@ -254,3 +254,4 @@
 | warnings-b13-adj | opus (headless) | 2026-12-25 15:44 | done, blind | 24838 |
 | warnings-b11-adj | opus (headless) | 2026-12-25 15:44 | done, blind | 26387 |
 | warnings-b12-adj | opus (headless) | 2026-12-25 15:44 | done, blind | 29341 |
+| rev-r1-b01 | opus (headless) | 2026-12-26 06:22 | done, blind | 109262 |

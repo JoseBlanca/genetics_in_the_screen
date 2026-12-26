@@ -8,18 +8,23 @@ STORED: dict[str, Any] = {
     "imdb_id": "tt1",
     "overall_portrayal": "mixed",
     "practitioners": [{"participant": "DR", "role": "creator"}],
-    "by_unit": [{"unit": "A", "practitioners": [{"participant": "DR", "role": "creator"}]}],
+    "scientist_ethics": [{"participant": "DR", "value": "scrupulous"}],
+    "by_unit": [
+        {"unit": "A", "practitioners": [{"participant": "DR", "role": "creator"}], "scientist_ethics": []}
+    ],
 }
 NEW: dict[str, Any] = {
     "imdb_id": "tt1",
     "by_field": [{"field": "genetic"}],
     "overall_portrayal": "mixed",
     "practitioners": [{"participant": "DR", "field": "genetic", "role": "creator"}],
+    "scientist_ethics": [{"participant": "DR", "fields": ["genetic"], "value": "scrupulous"}],
     "by_unit": [
         {
             "unit": "A",
             "by_field": [],
             "practitioners": [{"participant": "DR", "field": "genetic", "role": "creator"}],
+            "scientist_ethics": [],
         }
     ],
 }

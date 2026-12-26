@@ -15,16 +15,19 @@ about.
 |---|---|
 | genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons; a being put together from dead bodies |
 | reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
-| medical | diagnosing, treating, operating on, nursing or testing treatments on a living patient, or deciding not to; developing a drug or vaccine; fighting a natural epidemic; reviving a patient who has just died, as a doctor does; abortion, contraception, ordinary births |
+| medical | {{MEDICAL}} |
+| medical_research | {{MEDICAL_RESEARCH}} |
 | psychiatric | a psychiatrist or a psychiatric institution assessing, treating or confining someone for their mind; brain surgery done to change the mind |
 | psychological | a psychologist, a psychoanalyst without a medical role, a therapist or a counsellor; experiments on people's minds or behaviour |
 | mind, not stated | the same, when the story does not say which profession it is |
 | veterinary | diagnosing, treating, operating on or putting down an animal as its carer |
 
+In medicine: {{TREAT_OR_STUDY}}.
+
 Cloning is genetic only, also when the story shows the pregnancy or an artificial womb. Not in any
 field: raising the dead for any end but curing a patient, impregnation by an
 alien or a supernatural being (unless a human doctor or laboratory uses the technique), surrogacy (say when a
-surrogate appears; the IVF that goes with it is reproductive), autopsies and police doctors, a psychologist who only helps the police catch
+surrogate appears; the IVF that goes with it is reproductive), {{NOT_MEDICINE}}, autopsies and police doctors, a psychologist who only helps the police catch
 someone, magic and prayer. A folk healer or a quack counts when the story presents the act as a
 treatment.
 
@@ -77,6 +80,7 @@ the characters' names and the words of the fields rather than reading them whole
 | genetic | `gene`, `DNA`, `clone`, `mutat`, `heredit`, `breed`, `inherit`, `virus`, `strain`, `hybrid` |
 | reproductive | `fertil`, `insemin`, `donor`, `sperm`, `embryo`, `surrogate`, `in vitro`, `test-tube`, `womb`, `pregnan` |
 | medical | `doctor`, `nurse`, `surg`, `operat`, `patient`, `diagnos`, `disease`, `cure`, `treatment`, `vaccine`, `serum`, `hospital`, `abortion`, `midwife`, `transplant`, `dose` |
+| medical_research | `experiment`, `trial`, `test subject`, `volunteer`, `laborator`, `research`, `cure`, `formula`, `serum`, `side effect`, `guinea pig` |
 | the mind | `psychiatr`, `psycholog`, `psychoanaly`, `therap`, `shrink`, `analyst`, `asylum`, `insane`, `committed`, `hypno`, `lobotom`, `electroshock`, `sedat`, `session` |
 | veterinary | `vet`, `put down`, `put to sleep`, `animal`, `rabies`, `calving` |
 | how usual the practice is | `experiment`, `never been done`, `first time`, `impossible`, `new method`, `routine`, `untested`, `risk`, `legal`, `forbidden` |
@@ -180,6 +184,7 @@ it out from what they do. Then what the sources and dialogue show of:
 - obsession or balance; state of mind (sound, disturbed); method (rigorous, intuitive);
 - life outside the work (family, friends, sacrificed for the work); their attitude to their own work
   (committed, doubting, regretful) and whether it changes;
+- when they both treat people and do research, what they are like in each;
 - how they treat those they work on: what they tell them, whether they ask, what happens when the
   person refuses;
 - how other characters speak of them, and how they speak of themselves and their work.

@@ -1,0 +1,197 @@
+{
+ "imdb_id": "tt0251474",
+ "entries": [
+  {
+   "code": "AC-H1",
+   "conflict": "is a mother made by blood or by raising the child?",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "Heather belongs with her blood relatives",
+     "bearers": [
+      "EV",
+      "FR",
+      "C1"
+     ],
+     "acts": [
+      11
+     ]
+    },
+    {
+     "value": "nurture",
+     "whose": "not_applicable",
+     "at_stake": "Janine, who raised her, is her mother",
+     "bearers": [
+      "JN",
+      "SA",
+      "C2"
+     ],
+     "acts": [
+      8,
+      14
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nurture",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     8,
+     11,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "EV genetic_parent_of SA",
+       "SA genetic_parent_of HE"
+      ],
+      "abstract": [
+       "IB"
+      ]
+     },
+     {
+      "relations": [
+       "JN rearing_parent_of HE"
+      ],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "the Cataldis and the first court take Heather from Janine",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "EV",
+    "FR",
+    "C1"
+   ],
+   "victims": [
+    "JN",
+    "HE"
+   ],
+   "acts": [
+    11
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     8,
+     11,
+     12,
+     14
+    ],
+    "dossier": [
+     "Her parents apply for custody and guardianship without telling Janine"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "belonging",
+    "vice": "betrayal",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "JN rearing_parent_of HE"
+     ],
+     "abstract": [
+      "IB"
+     ]
+    }
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "Sandy's lupus and death",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "SA",
+    "JN",
+    "HE"
+   ],
+   "acts": [
+    4,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [
+      "JN partner_of SA"
+     ],
+     "abstract": [
+      "KL"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "AC-H1 is about kinship rather than character; on the thread because Janine has no blood tie to a child conceived by donor insemination",
+  "custody as a tension (MT-B2) considered: Janine asks Evelyn to stay in Heather's life, but nobody the work does not condemn accepts taking Heather from Janine",
+  "MV-belonging, vice: betrayal rests on the parents acting behind Janine's back after supporting the union; it does not fit the court, which applies the law",
+  "Janine's breakdown is kept as a harm of the custody entry, not a separate NV",
+  "the altered birth certificate (possible MV-knowledge) has no action in the facts and is a step in the custody suit; not coded",
+  "the ban on adoption by homosexuals and the obituary that omits Janine do not come from an act of a field; not coded"
+ ],
+ "adjudication": [
+  {
+   "code": "AC-H1",
+   "conflict": "is a mother made by blood or by raising the child?",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers JN, SA",
+   "analyst_2": "pole 2 bearers SA, JN, C2",
+   "decision": "JN, SA, C2",
+   "reason": "The appeal judge finds a maternal bond and returns Heather to Janine (action 14), an act for the nurture pole in a scene, though the judge states support for the priority of blood."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Janine's parents reject the news of the child as not natural",
+   "issue": "presence",
+   "analyst_1": "secondary entry",
+   "analyst_2": "no entry",
+   "decision": "dropped",
+   "reason": "The dossier gives it one sentence (\"Janine's parents reject the news\") and one line of dialogue; nothing dwells on the harm or answers it, so it misses the MV threshold (§3)."
+  }
+ ]
+}

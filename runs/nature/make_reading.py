@@ -12,20 +12,11 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "medical/draw"))
+sys.path.insert(0, str(HERE.parent / "medical/draw"))  # its make_reading.py, not this file
 from make_reading import BATCH, ROOT, TEXTS, ZIP, lines_of  # noqa: E402
+from reading_rule import TENTH, find_reason  # noqa: E402
 
 RUN, SEED = ROOT / "runs/shared/run_f", 20270302
-
-
-def find_reason(answer: dict | None) -> str:
-    if answer is None:
-        return "not read by the local program"
-    if answer["relevance"] != "none":
-        return "study of nature seen"
-    if not answer["is_fiction"] or answer["readable"] == "no" or answer["file_matches_title"] == "no":
-        return "file or fiction in doubt"
-    return ""
 
 
 def main() -> None:
@@ -37,7 +28,7 @@ def main() -> None:
     why = {i: reason for i in rows if (reason := find_reason(local.get(i)))}
     rng = random.Random(SEED)
     rest = sorted(rows.keys() - why.keys())
-    why |= dict.fromkeys(rng.sample(rest, round(len(rest) / 10)), "random tenth of the rest")
+    why |= dict.fromkeys(rng.sample(rest, round(len(rest) / 10)), TENTH)
     ids = sorted(why)
     rng.shuffle(ids)
     print(dict(Counter(why.values())), "| to read:", len(ids), "| agents:", -(-len(ids) // BATCH))

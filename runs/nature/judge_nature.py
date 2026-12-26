@@ -49,12 +49,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ids", default="")
     parser.add_argument("--out", type=Path, default=HERE / "qwen_nature.jsonl")
+    parser.add_argument("--sample", type=Path, default=HERE / "sample.tsv")
     args = parser.parse_args()
     if args.ids:
         wanted = args.ids.split(",")
         rows = [r for r in read_scores() if r["imdb"] in wanted]
     else:
-        with (HERE / "sample.tsv").open(encoding="utf-8", newline="") as f:
+        with args.sample.open(encoding="utf-8", newline="") as f:
             rows = list(csv.DictReader(f, delimiter="\t"))
     done = {json.loads(line)["imdb"] for line in args.out.read_text(encoding="utf-8").splitlines()} if args.out.exists() else set()
     todo = [r for r in rows if r["imdb"] not in done]

@@ -1,0 +1,397 @@
+{
+ "imdb_id": "tt14229058",
+ "analyst": "judgements-b04-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "NU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital staff put off a gravely ill child"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital staff put off a gravely ill child"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the scene follows the father, his protest is just and it brings the doctor",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "main act of the field: the doctor treats the child as soon as she is told, but late, and tells the parents there is nothing to fear; no stance is clear",
+   "evidence": {
+    "actions": [
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the illness kills; no agent to judge",
+   "evidence": {
+    "actions": [
+     1,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the father voices it and the story makes its breach the outrage of the scene, though events do not bear it out",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "participant",
+   "ref": "NU",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "nurses and staff who decide who is treated"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the hospital's own people put off the treatment: a conduct of the practice, not a limit set on it from outside"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "demands that the hospital treat the child"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "examination, inhaler, injection and referral"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "the illness itself"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "proposes that whoever is in need be treated"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "GL",
+   "unit": "not_applicable",
+   "ending_action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "the girl's fever and asthma"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital staff put off a gravely ill child"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "the child is found not to respond, and the family wails"
+    ]
+   }
+  },
+  {
+   "participant": "FA",
+   "unit": "not_applicable",
+   "ending_action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "the girl's fever and asthma"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital staff put off a gravely ill child"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "the child is found not to respond, and the family wails"
+    ]
+   }
+  },
+  {
+   "participant": "MO",
+   "unit": "not_applicable",
+   "ending_action": 6,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "the girl's fever and asthma"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital staff put off a gravely ill child"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     6
+    ],
+    "relations": [],
+    "dossier": [
+     "the child is found not to respond, and the family wails"
+    ]
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "DR",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The doctor of the local hospital is a woman without a name, called \"Doctor\" and \"Madam\" [dialogue]. She is not in when the family arrives [dialogue]. Someone supposes that she will not be comfortable to check the child, but told that the family has been waiting and that the girl seems very sick she asks for gloves and examines her [dialogue]. She asks about the fever and the medicines given, says there is nothing to fear, and orders an inhaler and an injection [dialogue]. She sends the parents straight to a larger hospital without waiting for the ambulance and says it will be told ahead [dialogue]. The child does not survive the journey, and the doctor is not seen again in the sources [dialogue].",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "NU",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The nurses and staff of the local hospital meet the father at the door and tell him that the doctor is not in, that he should have given notice of a fever or cough, and that there are no facilities for serious cases [dialogue]. They say an ambulance will be called, shut a grille against him and threaten to call the police when he threatens to burn the place down [dialogue]. One of them pleads that his scene affects them too: \"I too have two kids at home\" [dialogue]. The father answers by asking why they have a board saying \"Hospital\" [dialogue]. In the end the doctor is told and the grille is opened; nothing happens to the staff for the delay [dialogue].",
+   "evidence": {
+    "actions": [
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "FA",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "The father first speaks of the girl's illness as a slight cough and cold, and leaves his work when his wife calls to say that the fever is worse [dialogue]. The parents had first given home remedies, the attacks being usual for the child in cold weather [dialogue]. At the hospital he is put off, asks why the board says \"Hospital\" and threatens to burn the place down [dialogue]. The scene follows him until the child no longer responds and the family wails [dialogue].",
+   "evidence": {
+    "actions": [
+     2,
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "MO",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "The mother calls the father at work when the child's fever worsens [dialogue]. The parents had first given home remedies, one of them saying that the asthma attacks are usual in cold weather [dialogue]. They take the child to the hospital and then on towards a larger one, and lose her [dialogue]. The subtitles do not say who speaks, and the sources hold nothing more on her.",
+   "evidence": {
+    "actions": [
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "negative",
+   "reason": "the staff put off a gravely ill child and the time is lost; the doctor's late treatment brings no benefit"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "negative",
+   "reason": "The hospital is shown through a desperate father: closed doors, demands for notice, no facilities and a threat of the police while his child struggles to breathe. The doctor does treat her with care once told, and the death is the illness's, but the scene lays the lost time at the door of the hospital's own people. The father's demand to be treated speaks for medicine as it should be, not for the practice shown, so the portrayal stays negative."
+  }
+ ],
+ "doubts": [
+  "Thin dossier: subtitles without speakers, no review of the hospital scene; the child's death is inferred from the wailing",
+  "Portrayal of medical: mixed was the alternative, for the doctor's prompt care once she is told; it is one short step in a scene about the refusal, and brings no benefit",
+  "No line makes the delay the cause of the death; if the friends' refusal to give way delayed the family's vehicle, part of the blame falls outside medicine",
+  "Action 3 points 1, as conduct of the hospital's own people; read by the appendix's row on care kept from a patient (-1), condemning it would count for the field",
+  "FA and MO are recorded as lay practitioners only because action 2 codes their home remedies as medical care; otherwise they are parents who seek care",
+  "The protagonists of the film, the five friends, are not in the facts, so the minimum set holds no protagonist or antagonist"
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "scientist",
+   "ref": "FA",
+   "issue": "presence",
+   "analyst_1": "not listed",
+   "analyst_2": "lay practitioner, not_shown",
+   "decision": "kept, description reworded",
+   "reason": "The fact coding makes him an agent of a medical act of care (action 2, home remedies), and sheet §9 counts a lay person who treats; he does more than seek or accept care."
+  },
+  {
+   "item": "scientist",
+   "ref": "MO",
+   "issue": "presence",
+   "analyst_1": "not listed",
+   "analyst_2": "lay practitioner, not_shown",
+   "decision": "kept, description reworded",
+   "reason": "As for the father: agent of the home remedies of action 2 (fact coding), so a lay practitioner by sheet §9."
+  }
+ ]
+}

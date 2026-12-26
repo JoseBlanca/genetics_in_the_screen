@@ -1,0 +1,301 @@
+{
+ "imdb_id": "tt14229058",
+ "analyst": "judgements-b01-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "NU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital puts off a child who cannot breathe"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "FR",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "reckless and spiteful on the road, and then haunted; the refusal to let a vehicle pass is repeated right after the child's death",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": [
+     "the answer is that they need to be taught a lesson"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital puts off a child who cannot breathe"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the scene stands with the father, and his protest gets the child seen",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "once she comes the doctor acts at once and properly; the care fails against the illness, too late",
+   "evidence": {
+    "actions": [
+     4,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "a spiteful act whose repetition after the death lays part of it at their door",
+   "evidence": {
+    "actions": [
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": [
+     "Right after this the subtitles repeat the friends' exchange about not moving aside"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the illness kills; no agent to judge",
+   "evidence": {
+    "actions": [
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "participant",
+   "ref": "NU",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the hospital's nurses and staff"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the practice's own people put off care"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "demands treatment"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "examination and treatment"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a quarrel on the road"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "the illness itself"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "GI",
+   "unit": "not_applicable",
+   "ending_action": 7,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "the girl's fever and asthma, and her death on the road"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hospital puts off a child who cannot breathe"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "DO",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The doctor of a small local hospital, addressed as \"Doctor\" and \"Madam\" and not named [dialogue]. She is not in when the parents arrive with the child [dialogue]. Told that they have been waiting and that the child seems very sick, she asks for gloves, though someone remarks that she will not be comfortable doing it [dialogue]. She examines the girl, says there is nothing to fear, orders an inhaler and an injection, and sends the family straight to a larger hospital without waiting for the ambulance [dialogue]. The child dies on the way or on arrival, as the wailing implies; nothing more is told of the doctor [dialogue].",
+   "evidence": {
+    "actions": [
+     4,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "NU",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The nurses and staff who receive the family at the hospital door [dialogue]. They say that the doctor is out, that a patient with fever or cough should have been announced and that there are no facilities for serious cases [dialogue]. They shut a grille against the father and threaten to call the police when he rages; one says that she too has two children at home [dialogue]. Once the doctor comes they help to treat the girl [dialogue]. Nobody calls them to account in what the sources tell.",
+   "evidence": {
+    "actions": [
+     2,
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "negative",
+   "reason": "the hospital puts off a child who cannot breathe, and the treatment that follows comes too late to help"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "negative",
+   "reason": "What the film shows of medicine is a hospital that meets a child who cannot breathe with rules, a shut grille and a threat of the police; the father's question, why it calls itself a hospital, sums it up. The doctor behaves well when she comes, but briefly, late and in vain, so she softens the picture without making it mixed. The death is the illness's; the delay is the hospital's."
+  }
+ ],
+ "doubts": [
+  "thin dossier: speakers unlabelled, the ending and the link between the two stories not stated",
+  "action 5: the facts give it no harm outcome; it is judged (minimum_set no) because the repeated exchange suggests that the friends blocked the sick child's vehicle",
+  "FR, condemned: an inference from action 5 and the haunting; unmarked is possible, since no source says why they are haunted",
+  "action 4: endorsed is a mild reading of competent care that nobody comments on; 'nothing to fear' could be read as an error of judgement",
+  "medical portrayal: mixed is possible if the doctor's conduct is given more weight than the staff's",
+  "ID (a hospital must treat whoever is brought to it) is left out: the facts leave it open, and action 3 already carries the father's side"
+ ],
+ "proposals": []
+}

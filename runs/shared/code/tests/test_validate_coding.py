@@ -632,3 +632,76 @@ def test_every_facet_by_field_needs_a_value_for_each_driving_field(key):
 ], ids=["access by society", "none anywhere", "society within a field", "each society its own"])
 def test_a_natural_regime_has_no_access_however_the_two_are_split(regime, access, wrong):
     assert vc.natural_with_access(regime, access) is wrong
+
+
+# ------------------------------------------------------------------ after the trial (2026-12-26)
+
+def test_an_act_may_both_treat_and_study():
+    d = load()
+    a = medical(d)
+    a.update(field=["medical", "medical_research"], technique_care=["drug"])
+    d["fields"].append({"field": "medical_research", "unit": vc.NA, "relevance": "mention", "identification": "no"})
+    rep = check(d)
+    assert not rep.errors and not any("beside medical" in w for w in rep.warnings)
+
+
+def test_research_on_the_mind_is_not_also_medical_research():
+    d = load()
+    a = medical(d)
+    a.update(field=["medical_research", "psychological"], technique_mind=["experiment"])
+    assert any("medical_research beside psychological" in w for w in check(d).warnings)
+
+
+@pytest.mark.parametrize("value", ["emergency", "isolation"])
+def test_the_new_kinds_of_care(value):
+    d = load()
+    medical(d)["technique_care"] = [value]
+    assert not check(d).errors
+
+
+@pytest.mark.parametrize(
+    ("act", "expertise", "allowed"),
+    [("discover", "legal", True), ("reject", "lay", True), ("damage", "lay", True), ("care", "lay", False),
+     ("discover", "clinician", False), ("damage", "scientist", False)])
+def test_practice_status_may_not_apply_to_an_outsiders_act(act, expertise, allowed):
+    a = {"act": act, "agency": "intentional", "field": ["medical"], "agents": ["DR"]}
+    assert vc.may_lack_practice_status(a, {"DR": {"expertise": [expertise]}}) is allowed
+
+
+def test_research_alone_takes_a_technique_of_care():
+    d = load()
+    a = medical(d)
+    d["fields"][-1]["field"] = "medical_research"
+    a.update(field=["medical_research"], technique_care=["drug"])
+    assert not check(d).errors
+
+
+@pytest.mark.parametrize("value", ["paramedic", "student"])
+def test_the_new_professions(value):
+    assert value in vc.V["profession"]
+
+
+@pytest.mark.parametrize(("act", "is_error"), [("damage", False), ("rule", False), ("use", True), ("care", True)])
+def test_an_outsiders_act_passes_the_check_without_practice_status(act, is_error):
+    d = load()
+    a = medical(d)
+    a.update(act=act, practice_status=vc.NA)
+    for x in a["agents"]:
+        next(p for p in d["participants"] if p["id"] == x).update(expertise=["lay"], profession=[vc.NA])
+    assert has(check(d), "practice_status: established") is is_error
+
+
+@pytest.mark.parametrize(
+    ("success", "field", "warned"),
+    [("failed", "reproductive", False), ("stopped", "reproductive", False), ("achieved", "reproductive", True)])
+def test_only_a_making_that_came_to_nothing_may_lack_a_product(success, field, warned):
+    d = load()
+    a = medical(d)
+    d["fields"][-1]["field"] = field
+    a.update(act="create", field=[field], technique_reproduction=["insemination"], technique_care=[vc.NA],
+             success=success, expression=vc.NA, trait=[vc.NONE])
+    warnings = check(d).warnings
+    assert any("a create with no product" in w for w in warnings) is warned
+    assert not any("expression not_applicable" in w for w in warnings)
+    a["trait"] = ["disease"]
+    assert any("expression not_applicable" in w for w in check(d).warnings)

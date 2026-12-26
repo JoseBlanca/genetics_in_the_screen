@@ -9,11 +9,11 @@ Traces: `[3 §n]` judgements document; `[F …]` foundations; `[6 §n]` conflict
 facts; `[R …]` rulings; `[S §n]` pipeline spec; `[shared §n]` the shared rules for all fields.
 
 **The fields.** The fact coding's `fields` says which fields drive the story (`genetic`, `reproductive`,
-`medical`, `psychiatric`, `psychological`, `mind_not_stated`, `veterinary`: facts `field`, per action).
+`medical` (treating people), `medical_research`, `psychiatric`, `psychological`, `mind_not_stated`, `veterinary`: facts `field`, per action).
 The fields are equals and every rule below holds for each. Directions, outcome and portrayal are
 given for every field that drives the story, never for one only in the background (with several
 fields, one value each: a cloning doctor who also runs a good hospital can be `negative` for
-`genetic` and `positive` for `medical`) [shared §1, §3, §5].
+`genetic` and `positive` for `medical`; a hospital can heal well and run a cruel trial) [shared §1, §3, §5].
 
 ## 0. Ground rules
 
@@ -123,7 +123,7 @@ below are examples, not a closed list.
 | Case | Override |
 |---|---|
 | an act of a tension's losing pole that the work condemns in itself (it shows the act bringing the harm) | `contested` → `condemned` [3 §9.3] [3 §14.3] |
-| a practitioner carried `endorsed` whose work in the field the story shows bringing disaster | → `contested` or `condemned`, never `endorsed`, whatever their intentions [3 §14.3] |
+| a practitioner carried `endorsed` whose work in the field the story shows bringing disaster (not proper care that harms with nobody at fault: §6) | → `contested` or `condemned`, never `endorsed`, whatever their intentions [3 §14.3] |
 | a practitioner of the endorsed pole whom the work shows as cruel; good science, bad scientist | → `condemned` or `contested` [3 §10] |
 | a bearer of both poles whom the work clearly endorses, cost shown | `contested` → `endorsed` [R last two points of §17] |
 | an act carrying out a `compromise` the work celebrates (the happy ending), and its agents | `contested` → `endorsed` [R 2026-12-22] |
@@ -179,7 +179,9 @@ Judged from the facts as well [3 §11]: a redeemed violator (J4), every clashing
 | a happy ending presented as artificial or dystopian; happiness on deception about identity shown as hollow | the acts and practice that make it `condemned` (*Replica*) | [3 §14.4] |
 | the same deception presented sincerely, its cost kept in view | `contested` (*Swan Song*) | [3 §14.4] |
 | the illness itself harms or kills, or a treatment properly done fails | the act by how the work presents the attempt (often `endorsed` or `unmarked`), not `condemned` for the death | [shared §5] |
-| a treatment, an error, neglect or arrogance harms the patient | the act `condemned` as far as the work lays the harm at the door of the practice; the practitioner as in the first row | [shared §5] |
+| neglect, arrogance, deceit or a blameworthy error harms the patient | the act `condemned` as far as the work lays the harm at the door of the practice; the practitioner as in the first row | [shared §5] |
+| a side effect, a rare accident or an honest error of proper, accepted care, with nobody at fault | not `condemned`, whatever the first row says, unless the work blames the practice: judge the attempt (`endorsed`, `unmarked`; `contested` when the work dwells on the harm as the cost of the practice) | [curator 2026-12-26] |
+| an experiment or a trial (`medical_research`) harms someone | the first row, as in genetics: the harm counts whatever the intention | [curator 2026-12-26] |
 | a good practitioner against a bad one | judge each by their own acts | [shared §5] |
 | an idea the story bears out | usually `endorsed`; where the work does not endorse it, it is a finding | [2 §1.2] |
 
@@ -227,9 +229,14 @@ redeemed, or a bearer who crosses to the other pole: the change cites the later 
 For **each field that drives the story**, give a direction, with one reason line (also for `0`), to **every judged action, every judged
 abstract participant (practice, knowledge, idea), and every judged practitioner**. A practitioner
 of a field is anyone, professional or lay, person or institution, who carries out, orders or pays for an
-intervention of that field, or clearly argues for one. In the fields other than genetics an intervention
+intervention of that field, or clearly argues for one. **In medicine, medical research, the mind and the
+care of animals lay people are not practitioners** (curator, 2026-12-26): only those the story shows doing
+this work as theirs (a doctor, nurse, researcher, healer, midwife or quack, trained or not, a student at
+work) and those who run, fund or command it (a hospital, its director, the company or army behind a
+trial). Not a relative, friend or fellow patient who nurses, advises, forces or forbids a treatment, nor
+a politician, a lawyer or a captor who does; their acts are still judged and given a direction. In the fields other than genetics an intervention
 is what the facts sheet §2.1 lists for the field: treating, operating, examining to diagnose, nursing,
-confining for the mind, conceiving by technical means, testing a treatment, or deciding to withhold one;
+confining for the mind, conceiving by technical means, studying a disease, testing a treatment, or deciding to withhold one;
 in assisted reproduction ordinary IVF is one. A genetic intervention is making, altering, selecting,
 breeding or cloning a living being, or testing someone's genes to classify, diagnose or treat them.
 Ordinary IVF (fertilising eggs to make embryos, with no selection, gene test or change) is not a genetic one;
@@ -238,15 +245,14 @@ them, direction `0` [R 2026-12-18]. A ministry that funds a lab's embryo enginee
 programme without carrying it out. Applying a product of genetics to a living being counts (giving a gene therapy, injecting an
 engineered serum, releasing an engineered virus on people), and so does developing, holding or deploying a germ as a weapon, natural germs included, even when no gene is mentioned (facts sheet §5.4) [R 2026-12-22]; ordinary medicine (a vaccine, serum,
 transfusion or stem cells the story does not make genetic) does not, and points neither way toward
-`genetic` [R 2026-12-18]; it is an intervention of `medical`. Not practitioners: someone who only uses a made
+`genetic` [R 2026-12-18]; it is an intervention of `medical` when it is given and of `medical_research` when it is developed or tried. Not practitioners: someone who only uses a made
 being in other ways (rides, keeps, fights beside it), or frees, hunts, destroys or stops a product
 or a programme; a made or altered being using the powers it was given; the
 parents of a natural conception; someone who runs or reports a test used only to identify (forensic,
 paternity), unless the fact coding marks `identification: yes`, when that test is the practice of the story; someone who only refuses a treatment, or only talks about the field or reveals a
 secret without pushing for an intervention; in the fields other than genetics, a patient, or the parent or
-owner of one, who only seeks or accepts care (but who has another person committed, sterilised or
-treated against their will orders it, and who commissions a child by IVF or insemination does too: both
-are practitioners). They may still be judged as participants. In other
+owner of one, who only seeks or accepts care (but who commissions a child by IVF or insemination is a practitioner of
+`reproductive`). They may still be judged as participants. In other
 cases, judge and give your reason. No direction for relations or other participants.
 
 > As the work shows it, does this element **advance** the field's practice (for genetics: genetic
@@ -265,6 +271,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D1 | Is the field in it only a plot device: no act of the practice and nobody acting on it as a product of science? (a MacGuffin with a maker, or acted on as a product, counts) [3 §14.2] | `0` |
 | D2 | Is it one of the "0 as a rule" cases: a product or victim as such; change with no human agent, natural or alien; the acts of a pathogen or product; toward `genetic`, therapy with a drug or chemical; kinship acts done because of a genetic tie; a test used only to identify (unless `identification: yes`)? The illness itself, and those who suffer it? [3 §14.4] [shared §5] | `0` |
 | D2b | Is it, in a field other than genetics, a patient's refusal of a treatment? [shared §5] | `-1` when the work faults the treatment or those who press it; else `0` |
+| D2c | Is it telling, hiding or finding a diagnosis, with nothing in it that urges or stops a treatment? | `0` |
 | D3 | Is it an `argue`, an idea (abstract participant), or a moral hesitation over an act of the field? [3 §14.4] | for `argue` and ideas, what the idea proposes × stance: doing or using intervention `1`, stopping or limiting it or "it cannot work" `-1`; ideas of identity or of heredity against upbringing `0` (they go to the stances); a hesitation over an act of the field points as an `argue` against it; over ending a programme or destroying its products `0`, unless the work shows it as a view for the science |
 | D4 | Is it an antagonist's act to seize, corrupt or exploit a practice the work endorses **apart from** the antagonist's acts? [3 §14.4] | `-1` (else the practice is only in villains' hands: `1`) |
 | D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure of a living being that the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`; returning reproduction or a population to its natural course is not a cure: `-1`); another end, touching it on the way `0` When several rules fit (a cover-up, an escape, self-defence), the act's coded `purpose` decides: hiding is `1` only when it lets the programme go on, a culprit hiding a past genetic accident or crime is `0` (*Cordon*'s lab-leak cover-up); an escape is `-1` only when leaving or ending the programme is its aim (curator, 2026-12-22). |
@@ -289,12 +296,12 @@ Sympathy for a practitioner as a person, or for a made being, never enters the d
 practitioner (§9), whatever their expertise; record `expertise` as the fact coding gives it (`scientist`, `clinician`, `lay`, …), so lay practitioners stay apart,
 record `fields` (the driving fields they are a practitioner of, or `none`), `weighs_people_first` (`yes`: the work shows them weighing people first, from their acts,
 consents obtained, foresight and motives in the facts; a choice shown, consent sought or a risk refused, not a kind aim alone · `no`: it shows them not doing so, by a coded act of theirs (even one only reported) that harms or overrides people with no hesitation shown ·
-`not_shown`: no such choice is shown (silence; harm to animals only, unless the field is `veterinary`, where the animal and its owner are those weighed); with a turn, the value before it [R 2026-12-22] · `not_applicable`: the participant is not a practitioner (§9) in this
+`not_shown`: no such choice is shown (silence; harm to animals only, unless the field is `veterinary`, where the animal and its owner are those weighed); with a turn, the value before it [R 2026-12-22]; someone who does both `medical` and `medical_research` gets **two records**, one for each, and only then: how they weigh those they treat, and those they study; each also has `presented`, how the work presents them in that activity (the values of §6: a loved doctor whose experiment is a crime is `endorsed` in one and `condemned` in the other), and its own `description` and `turn_after`. In `medical` and the fields of the mind, treating someone against their wishes for their own good is not a `no` by itself (curator, 2026-12-26): `yes` when the work shows them acting for that person, `no` when it serves another end or the work faults them for it; in `medical_research` overriding the person is `no`, as in genetics · `not_applicable`: the participant is not a practitioner (§9) in this
 unit), with evidence, and `turn_after`: the
 `order` of their act of repentance when they violate and then repent (an MV `redeemed`, or a later
 dilemma or regret), else `none`; and `description` (for each practitioner): three to six sentences on how the work presents them, as a person and as a scientist: what they do and why, how others and the story treat them, how it ends for them. Draw on the enrichment's section on how each person doing the work is presented and on the facts; cite the source labels. Use the work's own terms; never a label from a list. For a group or organisation, describe how the work presents it as an agent (what it does and why, how the story treats it, how it ends). When the sources hold less, write what they hold and say so. For a scientist or clinician who is not a practitioner: `not_applicable`. The script reads the entries for the rest.
 
-**`intervention_outcome`** (one per field that drives the story, with one line of reason) [3 §15.4] [R trial 2]: from the outcomes of the field's actions and of the actions on its thread that follow from them, including what the power the field gives leads people to do (even when stopped) and the harms done to or by the beings its acts made, when they come from the making: mainly benefits → `positive`; mainly harms → `negative`; substantial both, the smaller side at least a third of the weight → `mixed`; none notable → `neutral`; no action of the field → `not_applicable`. Weigh as the work does, not by counting outcomes. Count the harms and benefits the work lays at the door of the field's practice, including people barred or discriminated against because of their genes, even in a comic story; harms it lays at the door of others (a health system, an insurer, a law, a war, a prejudice, a separate treatment that fails) do not count against it, unless the work makes the practice part of them [judgements round 1] [shared §5]. The harm of the illness is not the treatment's, nor a death that proper care could not prevent.
+**`intervention_outcome`** (one per field that drives the story, with one line of reason) [3 §15.4] [R trial 2]: from the outcomes of the field's actions and of the actions on its thread that follow from them, including what the power the field gives leads people to do (even when stopped) and the harms done to or by the beings its acts made, when they come from the making: mainly benefits → `positive`; mainly harms → `negative`; substantial both, the smaller side at least a third of the weight → `mixed`; none notable → `neutral`; no action of the field → `not_applicable`. Weigh as the work does, not by counting outcomes. Count the harms and benefits the work lays at the door of the field's practice, including people barred or discriminated against because of their genes, even in a comic story; harms it lays at the door of others (a health system, an insurer, a law, a war, a prejudice, a separate treatment that fails) do not count against it, unless the work makes the practice part of them [judgements round 1] [shared §5]. The harm of the illness is not the treatment's, nor a death that proper care could not prevent, nor in `medical` a side effect or an accident of proper care with nobody at fault, unless the work blames the practice; in `medical_research` every harm of the experiment counts, whatever its intention [curator 2026-12-26].
 
 **`portrayal`** (required, one per field that drives the story, written last) [3 §14.6] [3 §14.4] [R portrayal judgement] [shared §5]: your judgement of how the work portrays the field as a science and a practice, as a whole and from its creators' view: `positive` · `negative` · `mixed` · `neutral` (`not_applicable`, with `field: none`, only for a work no field drives: no action of a field in the facts and no entry; say so in `doubts`), with two or three sentences of reason (what the work shows about the practice and those who do it, and what decides the value); per unit and for the whole entry in a series coded in units. Your element judgements and directions are its evidence; the worked readings guide it, as guidance and not rules; where your judgement departs from what the elements suggest, say why. A genetic test is no reason for `positive` because it settles a question or solves a mystery: weigh what the work does with it, whom it helps or harms and how it is used [R 2026-12-18]. A cure that only repairs what the same practice caused, or a good use in a side story with no result shown, does not by itself make the portrayal `mixed`: it stays `negative` unless the work presents a real benefit of its own (*The Fly II*, *Tekken*; curator, 2026-12-22). The same measure for every field [shared §5]:
 
@@ -302,13 +309,16 @@ dilemma or regret), else `none`; and `description` (for each practitioner): thre
 |---|---|
 | the illness itself harms or kills | not against the field |
 | a treatment properly done fails | not against it; what matters is how the work presents the attempt |
-| a treatment, an error, neglect or arrogance harms the patient | against it, as far as the work lays it at the door of the practice |
-| the harm comes from an insurer, a law, a war, a prejudice | not against it, unless the work makes the practice part of it |
+| proper, accepted care harms by a side effect, an accident or an honest error, with nobody at fault | not against it, unless the work blames the practice |
+| neglect, arrogance, deceit or a blameworthy error harms the patient | against it, as far as the work lays it at the door of the practice |
+| an experiment or a trial harms someone (`medical_research`) | against it, as in genetics, whatever the intention |
+| the harm comes from an insurer, a law, a war, a prejudice, a relative, a politician | not against it, unless the work makes the practice part of it |
 | a patient refuses treatment and the work agrees | against it only when the work faults the treatment or those who press it |
 | a death with dignity that the person asked for | for it, as a default reading; against it when it goes against their wishes |
-| a patient is treated against their wishes but for their own good (by a psychiatrist above all) | not by itself against it: weigh whom it serves and how the work presents it |
+| a patient is treated against their wishes but for their own good (also by a psychiatrist) | for it, as a default reading: the conflict with their wishes is coded as a tension, not here; against it when it serves someone else or the work faults it |
 | a good practitioner against a bad one | weigh both; the practice and the person can be judged differently |
-| the practice is shown at work with no weight given to its good or harm | `neutral` |
+| competent, considerate care that the work does not comment on | `positive` when scenes show it doing somebody good, even if the patient dies in the end: what is asked is how those who practise are shown |
+| the practice is only background, or shown at work with no good or harm to anyone | `neutral` |
 
 The rows on a person's wishes are for works that give no clear view; where the creators' view shows, it
 decides, as everywhere.

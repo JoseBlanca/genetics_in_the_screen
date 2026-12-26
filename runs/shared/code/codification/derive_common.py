@@ -221,19 +221,19 @@ class Facts:
         """Roles at the start and after changes. In a series coded in units the facts sheet gives
         `narrative_role` as a list of {"unit", "value"}: the unit's value, or every unit's."""
         p = self.parts.get(pid, {})
-        roles = set()
-        for r in as_list(p.get("narrative_role")):
-            if isinstance(r, dict):
-                if unit in (None, NA) or r.get("unit") == unit:
-                    roles.add(r.get("value"))
-            else:
-                roles.add(r)
+        given = list(as_list(p.get("narrative_role")))
         for c in as_list(p.get("changes")):
             if isinstance(c, dict) and c.get("trait") == "narrative_role":
                 # in a series in units, a change counts only in the unit of the act it follows
                 after = self.actions.get(c.get("after"), {})
                 if unit in (None, NA) or after.get("unit", NA) in (NA, unit):
-                    roles.add(c.get("value"))
+                    given += as_list(c.get("value"))
+        roles = set()
+        for r in given:
+            if not isinstance(r, dict):
+                roles.add(r)
+            elif unit in (None, NA) or r.get("unit") == unit:
+                roles.add(r.get("value"))
         return roles
 
     def minimum_set(self, unit):
@@ -563,12 +563,44 @@ def check_units(rep, data, facts):
     return [NA], {}
 
 
+def is_split_by_medicine(first, second):
+    """Whether two records of one person are the healer's and the researcher's: the only fields judged apart
+    in a person (the curator, 2026-12-26)."""
+    first, second = set(first), set(second)
+    return not first & second and any(
+        Field.MEDICAL in one and Field.MEDICAL_RESEARCH in other for one, other in ((first, second), (second, first)))
+
+
+def is_split_person(rows, pid, unit):
+    """Whether a person has two records in a unit, the healer's and the researcher's."""
+    return sum(isinstance(r, dict) and r.get("participant") == pid and r.get("unit", NA) == unit for r in rows) > 1
+
+
+def list_entries_of_activity(row, entries, facts, flags):
+    """The conflict entries that count for one of the two records of a person: those with an act of its fields. One
+    whose acts are neither treating nor research counts for both, and is flagged."""
+    kept, medicine = [], {Field.MEDICAL, Field.MEDICAL_RESEARCH}
+    pid = row.get("participant")
+    for e in entries:
+        acts = [*as_list(e.get("acts")), *(o for p in as_list(e.get("poles")) if isinstance(p, dict)
+                                           for o in as_list(p.get("acts")))]
+        fields = {f for o in acts for f in as_list(facts.actions.get(norm_ref("action", o), {}).get("field"))}
+        if fields & set(as_list(row.get("fields"))):
+            kept.append(e)
+        elif not fields & medicine:
+            kept.append(e)
+            if ethics_signals(pid, [e], "B"):
+                flags.append(f"scientist_ethics {pid}: {e.get('code')} ({e.get('conflict')}) has acts of neither "
+                             "treating nor research; counted for both")
+    return kept
+
+
 def check_scientists(rep, data, facts, units, key="repents_after"):
     sci = data.get("scientists", [])
     if not isinstance(sci, list):
         rep.err("scientists is not a list")
         return []
-    listed = set()
+    listed = {}
     rows = []
     for i, s in enumerate(sci):
         where = f"scientists[{i}]"
@@ -596,13 +628,22 @@ def check_scientists(rep, data, facts, units, key="repents_after"):
                 rep.err(f"{where}: {e}")
             if (fields == [NO_FIELD]) != (s.get("weighs_people_first") == NA):
                 rep.err(f"{where}: fields none goes with weighs_people_first not_applicable, and only with it")
+        both = {Field.MEDICAL, Field.MEDICAL_RESEARCH}
+        if both <= set(as_list(fields)):
+            rep.err(f"{where}: medical and medical_research go in two records")
+        if is_split_person(sci, pid, unit):
+            check_enum(rep, f"{where}.presented", s.get("presented"), JUDGEMENT_VALUES)
+        elif "presented" in s:
+            rep.err(f"{where}: presented is only for a person with two records")
         t = s.get(key)
         if t != "none" and norm_ref("action", t) not in facts.actions:
             rep.err(f"{where}.{key}: {t!r} is neither none nor an action order")
         check_evidence(rep, where, s.get("evidence", {}), facts)
-        if (pid, unit) in listed:
-            rep.err(f"{where}: {pid} twice in one unit (one record, with all its fields)")
-        listed.add((pid, unit))
+        before = listed.setdefault((pid, unit), [])
+        if before and not (len(before) == 1 and is_split_by_medicine(before[0], as_list(fields))):
+            rep.err(f"{where}: {pid} twice in one unit (one record, with all its fields; only medical and "
+                    "medical_research may be in two records, with no field in both)")
+        before.append(as_list(fields))
         rows.append(s)
     for pid, p in facts.parts.items():
         if set(facts.expertise(pid)) & {"scientist", "clinician"}:

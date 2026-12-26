@@ -55,3 +55,9 @@ def test_a_broken_field_record_is_reported(record: object, error: str) -> None:
 
 def test_a_right_field_record_has_no_errors() -> None:
     assert story_fields.check_field_record(_record("genetic", identification="yes"), "w") == ()
+
+
+def test_medical_research_is_a_field_beside_medicine() -> None:
+    # the curator, 2026-12-26: treating and research get one judgement each
+    records = [_record("medical_research"), _record("medical", "central")]
+    assert story_fields.format_fields(records) == "medical (central), medical_research (relevant)"

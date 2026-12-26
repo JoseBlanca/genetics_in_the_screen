@@ -21,7 +21,7 @@ genetics, C2 those of the other fields, and A, B and D hold for all.
 | Case | Reading |
 |---|---|
 | a maker, sponsor or practitioner | judged by how the work presents their work in the field, not by how likeable they are |
-| a well-meaning practitioner whose work brings disaster (not one whose proper care fails against the illness [shared §5]) | act `condemned`; scientist `contested` (Hammond) or `condemned`, never `endorsed` (the sympathetic maker of the virus in *Hobbs & Shaw*, meant for vaccines) |
+| a well-meaning practitioner whose work brings disaster (not one whose proper care fails against the illness, or harms with nobody at fault [shared §5]) | act `condemned`; scientist `contested` (Hammond) or `condemned`, never `endorsed` (the sympathetic maker of the virus in *Hobbs & Shaw*, meant for vaccines) |
 | a practitioner neither maker nor sponsor (a sympathetic geneticist or doctor whose work others misuse) | gets a direction when the work endorses or condemns their work in the field |
 | sympathy for them as a person, or for a made being | does not enter the portrayal; in a Frankenstein where the town loves the monster, the doctor is still a negative figure [R stage 2] |
 | a carried judgement against this rule | overridden (core §5) |
@@ -74,6 +74,11 @@ genetics, C2 those of the other fields, and A, B and D hold for all.
 | a patient refuses a treatment | `-1` when the work faults the treatment or those who press it; else `0` | a dying man who goes home to his family: `0` |
 | a doctor helps someone to die | `1`; when the work gives no clear view, `endorsed` if the person asked for it, `condemned` if it was against their wishes | |
 | treating or confining someone against their wishes but for their own good | `1`; not `condemned` for that alone: weigh whom it serves and how the work presents it | |
+| looking for the cause of a disease, a trial, an experiment, on patients, volunteers, oneself or animals | toward `medical_research`, `1`; toward `medical`, `1` only when it also treats the patient, else `0` | |
+| ordinary care in a story that also has research | toward `medical` `1`, toward `medical_research` `0` | |
+| the practice's own people refuse, stop or put off care, as a decision of their work | `1` | |
+| an outsider (a relative, a politician, a captor) keeps care from a patient | `-1` | |
+| a patient or relative postpones a treatment; a doctor leaves a post without rejecting the practice | `0` | |
 | surrogacy, medical or not | no direction toward `reproductive` because of it: `0`; the IVF that comes with it `1` | |
 | exposing a harmful practice, closing an institution, escaping from it, for that aim | `-1` | patients fleeing an asylum |
 | exposing or stopping a quack or a criminal practitioner, so that good practice goes on | the practice in good hands is endorsed: as in C1, the acts of whoever corrupts it `-1`; stopping them `1` | |

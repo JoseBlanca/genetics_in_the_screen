@@ -44,7 +44,10 @@ edit("facts_appendix_examples.md", [
 | a psychologist helps a boy who will not speak to say what he saw | `care`, `psychological`, {talking_therapy}, `achieved`; the telling a `reveal` by the boy |
 | a psychologist frightens volunteers to see how long they obey | `use`, `psychological`, {experiment}, `know`, `experimental: yes` |
 | a vet saves a farmer's cow, and puts down another | `care` {surgery}; `damage` {putting_down}, `relieve`, the owner `proxy`; both `veterinary` |
-| a laboratory gives monkeys a new vaccine to see if it works | `use`, `medical`, {vaccine}, `know`, `experimental: yes`, `animal_experiment: yes` |
+| a laboratory gives monkeys a new vaccine to see if it works | `use`, `medical_research`, {vaccine}, `know`, `experimental: yes`, `animal_experiment: yes` |
+| a doctor looks in a laboratory for the cause of a disease, with no patient | `discover`, `medical_research`, {examination}, `know` |
+| a doctor treats a sick man with a drug under trial, to cure him and to see if it works | `care`, `medical` and `medical_research`, {drug}, `heal` and `know`, `experimental: yes` |
+| an army doctor injects healthy soldiers to make them stronger | `use`, `medical_research`, {drug}, `enhance` and `know`, `experimental: yes` |
 | a doctor starts the heart of a patient who has just died on the table | `care`, `medical`, {reanimation}, `heal` |
 | a scientist puts a being together from corpses and brings it to life | `create`, `genetic`, technique `none`; not `medical`, and the scientist no `profession: doctor` because of it |
 | a scientist raises a dead man to prove that it can be done | `care`, field `none` (`genetic` when the story puts it in genetic terms) |

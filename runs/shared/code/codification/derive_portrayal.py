@@ -171,7 +171,7 @@ def validate(data, imdb_id, facts, conflicts):
 # D11: the acts that make a practitioner a creator, in genetics (True) and in the other fields, and a
 # deployer in the other fields (in genetics it depends on the patient and the technique)
 CREATOR_ACTS = {True: {"create", "modify"}, False: {"create"}}
-DEPLOYER_ACTS = {"care", "use", "confine", "damage", "prevent", "discover"}
+DEPLOYER_ACTS = {"care", "modify", "use", "confine", "damage", "prevent", "discover"}
 
 
 def practitioners_B(facts, entries, judged, unit, field, flags, recorded=None):
@@ -324,14 +324,21 @@ def derive_unit(unit, facts, conflicts, judged, sci, groups, flags):
                 flags.append(f"practitioner {pid} [{unit}]: acts in {f} but is recorded only for {', '.join(others)}")
     ethics = []
     for row in rows:
-        v, ch, fl = C.scientist_ethics(row, entries, "B", "turn_after", set().union(*recorded.values()))
+        own = entries
+        if C.is_split_person(rows, row.get("participant"), unit):
+            own = C.list_entries_of_activity(row, entries, facts, flags)
+        v, ch, fl = C.scientist_ethics(row, own, "B", "turn_after", set().union(*recorded.values()))
         flags.extend(f"[{unit}] {x}" for x in fl)
-        ethics.append({"participant": row.get("participant"), "value": v, "changes": ch})
+        ethics.append({"participant": row.get("participant"), "fields": row.get("fields"), "value": v, "changes": ch})
     counts, pract = {}, []
     for field, people in recorded.items():
         value, working, _, _ = C.portrayal([{**j, "direction": j["directions"].get(field)} for j in uj], facts)
         counts[field] = (value, working)
-        pract += practitioners_B(facts, entries, judged, unit, field, flags, people)
+        presented = {row["participant"]: row["presented"] for row in rows
+                     if field in C.as_list(row.get("fields")) and row.get("presented") in C.FRAMING}
+        # someone who both treats and does research is shown in each as that record says (2026-12-26)
+        pract += [{**p, "framing": C.FRAMING[presented[p["participant"]]]} if p["participant"] in presented else p
+                  for p in practitioners_B(facts, entries, judged, unit, field, flags, people)]
     return {"counts": counts, "what_makes_us": wmu, "identity_stance": ids, "scientist_ethics": ethics,
             "practitioners": pract, "nature_nurture": nature_nurture(wmu, groups, flags)}
 

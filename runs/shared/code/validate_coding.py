@@ -55,7 +55,7 @@ V = {
     "expertise": {"scientist", "clinician", "investigator", "authority", "operative", "legal",
                   "engineer", "lay"},
     "profession": {"doctor", "nurse_midwife", "psychiatrist", "psychologist", "therapist_not_stated", "vet",
-                   "healer", "other"},
+                   "healer", "paramedic", "student", "other"},
     "affiliation": {"independent", "family", "corporation", "military", "civil_government", "academia",
                     "medical_institution", "criminal", "religious", "community", "unknown"},
     "narrative_role": {"protagonist", "antagonist", "supporting", "minor"},
@@ -81,7 +81,7 @@ V = {
     "technique_reproduction": {"ivf", "insemination", "donation", "surrogacy", "freezing", "embryo_choice",
                                "artificial_womb"},
     "technique_care": {"surgery", "transplant", "drug", "vaccine", "examination", "nursing", "device",
-                       "reanimation", "putting_down", "other"},
+                       "reanimation", "emergency", "isolation", "putting_down", "other"},
     "technique_mind": {"talking_therapy", "hypnosis", "drug", "shock", "brain_surgery", "confinement",
                        "assessment", "experiment", "other"},
     "practice_status": {"established", "new", "unheard_of"},
@@ -136,11 +136,13 @@ LIST_SLOTS_P = ("kind", "genetic_status", "expertise", "profession")
 ORIGIN_ACTS = frozenset({"discover", "reveal", "conceal"})  # trait origin (curator, 2026-12-22)
 # the technique slot of each group of fields (§5.4); `technique` is the genetic one
 TECHNIQUE_FIELDS = {"technique_reproduction": {Field.REPRODUCTIVE},
-                    "technique_care": {Field.MEDICAL, Field.VETERINARY},
+                    "technique_care": {Field.MEDICAL, Field.MEDICAL_RESEARCH, Field.VETERINARY},
                     "technique_mind": {Field.PSYCHIATRIC, Field.PSYCHOLOGICAL, Field.MIND_NOT_STATED}}
 # marks that a surrogate carries the child, on an act of any field or none (curator, 2026-12-24)
 SURROGACY = "surrogacy"
 NOT_ALSO_MEDICAL = (Field.REPRODUCTIVE, Field.PSYCHIATRIC, Field.PSYCHOLOGICAL, Field.MIND_NOT_STATED)
+# §5.5: an outsider's inquiry, exclusion or attack (after the trial, 2026-12-26)
+OUTSIDER_ACTS = frozenset({"discover", "reject", "rule", "damage"})
 NO_STATUS_ACTS = {"reveal", "conceal", "argue", "transmit"}  # practice_status not_applicable (§5.5)
 FIELD_FACETS = ("regime", "access", "realism")  # one value per field when several drive the story (§7)
 LIST_SLOTS_A = ("field", *TECHNIQUE_FIELDS, "agents", "technique", "trait", "defies", "purpose", "motive", "instigator", "beneficiary",
@@ -223,6 +225,12 @@ def fields_of(a):
 def takes_practice_status(a):
     """§5.5: an act of a field, done with a will, other than telling, hiding, arguing or passing on."""
     return bool(fields_of(a)) and a.get("act") not in NO_STATUS_ACTS and a.get("agency") not in NO_WILL
+
+
+def may_lack_practice_status(a, parts):
+    """§5.5: finding out, shutting out or attacking, done by an outsider, carries out no practice."""
+    expertise = {e for x in as_list(a.get("agents", [])) for e in as_list(parts.get(x, {}).get("expertise", []))}
+    return a.get("act") in OUTSIDER_ACTS and not expertise & {"scientist", "clinician"}
 
 
 def fill_participant(p, rep, where):
@@ -467,10 +475,10 @@ def check_action_field(a, parts, rep, w):
         rep.err(w, "the field genetic on an action that is not genetic (technique not_applicable)")
     if "cloning" in as_list(a.get("technique", [])) and Field.REPRODUCTIVE in fields:
         rep.err(w, "cloning is never reproductive (genetic only)")  # curator, 2026-12-24
-    if Field.MEDICAL in fields:
+    for medicine in (Field.MEDICAL, Field.MEDICAL_RESEARCH):
         for f in NOT_ALSO_MEDICAL:
-            if f in fields:
-                rep.warn(w, f"medical beside {f}: right only when two acts are joined in one")
+            if {medicine, f} <= fields:
+                rep.warn(w, f"{medicine} beside {f}: right only when two acts are joined in one")
     for k, group in TECHNIQUE_FIELDS.items():
         if k not in a:
             rep.err(w, f"missing {k}: an act of the field {', '.join(sorted(fields & group))} needs it written")
@@ -495,7 +503,7 @@ def check_action_field(a, parts, rep, w):
     elif status != NA and not by_people:
         # aliens and androids practise too, and the sheet names only people: open question
         rep.warn(w, "practice_status is not_applicable on an act with no human agent")
-    elif takes_practice_status(a) and status == NA and by_people:
+    elif takes_practice_status(a) and status == NA and by_people and not may_lack_practice_status(a, parts):
         rep.err(w, "practice_status: established, new, unheard_of or not_stated on an act of a field")
 
 
@@ -596,7 +604,9 @@ def check_action(a, parts, actions, labels, rep):
     if act in GENETIC_ACTS:
         if set(as_list(a.get("technique", []))) <= {NA} and a.get("by_heredity") == "yes":
             rep.err(w, f"a {act} by_heredity is genetic: technique cannot be not_applicable")
-        if a.get("expression") == NA and a.get("agency") not in NO_WILL:  # a virus or instinct predicts nothing
+        no_trait = Field.GENETIC not in fields_of(a) and set(as_list(a.get("trait", []))) <= {NONE}
+        # a virus or instinct predicts nothing, nor does an ordinary insemination
+        if a.get("expression") == NA and a.get("agency") not in NO_WILL and not no_trait:
             rep.warn(w, f"expression not_applicable on a {act}: as_predicted, partly, contrary or not_shown?")
     if not is_genetic(a, parts) and act not in SPEECH:
         if [t for t in as_list(a.get("trait", [])) if t not in (NONE, NA)]:
@@ -660,7 +670,8 @@ def check_action(a, parts, actions, labels, rep):
                 rep.warn(ow, "a product's outcomes are built-in conditions, valence none unless shown suffered or welcomed")
     if act in SPEECH and topics != 1:
         rep.err(w, f"a {act} has exactly one topic (has {topics})")
-    if act in ("create", "transmit") and not any(isinstance(q, dict) and q.get("role") == "product" for q in pats):
+    came_to_nothing = act == "create" and a.get("success") in ("failed", "stopped")
+    if act in ("create", "transmit") and not came_to_nothing and not any(isinstance(q, dict) and q.get("role") == "product" for q in pats):
         rep.warn(w, f"a {act} with no product")
     if not isinstance(a.get("evidence"), str) or not a.get("evidence", "").strip():
         rep.err(w, "evidence must quote the dossier sentence")

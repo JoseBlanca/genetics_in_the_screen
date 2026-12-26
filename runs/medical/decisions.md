@@ -54,3 +54,31 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     - an animal that kills people counts for or against those who study it as the work shows it, as in the genetics works: no rule fixed beforehand.
     - what is an experiment, in every group: the researcher changes something to see what happens (tagging a bird is not one). It replaces the
       wording "uses an animal to learn from it" when the shared rules are corrected after the trial.
+11. **Order** (2026-12-25). The two medical lists, practitioners and scientists, are the next works to be coded; the naturalists come after them. Coding starts when the
+    lists are final and the shared rules have been corrected and frozen (decision 6).
+    How (proposed by the session, accepted by the curator the same day): every batch mixes works of both lists and the coders are not told which list a work comes
+    from, so that a difference between the lists cannot come from the coders; a work is coded once, also when it is in both lists or shows both activities, with
+    treating and research judged apart in the same coding; the works are split at random between the two sessions, half each.
+12. **Naturalists: as many central works as there are** (2026-12-25). The first 500 works gave 46 of the 61 central ones wanted. The curator: we make do with the ones we can
+    find. The session's reading of it: the 440 works already being read are the last extension; if central works are still missing, the list is shorter,
+    and the gap is not filled with relevant works, so that the two layers stay comparable with the other lists.
+    So that no central work is missed, where a period is short of them the works that a single reader called relevant, and unsure, get a second reader too
+    (2026-12-26, after the review of the selection script; the same rule of votes decides).
+    Outcome (2026-12-26): nothing is missing. The extension and the second readers gave the full 61 central + 39 relevant (`runs/nature/lists.md`); in 2010 on,
+    the 21 central works wanted are all those the 330 works looked at gave.
+13. **The rules after the trial** (2026-12-26). The curator's answers to the nine points the trial raised (`runs/shared/trial/feedback/`):
+    1. Treating and research get one judgement each. An untried treatment given only to save that patient is treating. An act that both treats and studies counts in both.
+    2. Research on a disease counts also without a patient, and so do drugs or operations on healthy people to change them. Learning or teaching medicine alone does not
+       (the session's recommendation, accepted with the rest).
+    3. Good care the story does not comment on is `positive` when scenes show it doing somebody good, `neutral` when it is only background: what is studied is the
+       portrayal of the practitioners.
+    4. Harm from proper care with nobody at fault does not count against medicine unless the story blames it. Experiments keep the genetics rule: the harm counts
+       whatever the intention.
+    5. Treating someone against their will for their own good: the portrayal stays positive; the conflict is recorded as one of the coded tensions. (The curator
+       did not take the recommendation, which made the person count as not putting people first.)
+    6. Five new warnings: error or neglect; care denied or sacrificed; forced treatment; deceit or abuse of trust; treatment that costs too much or does not stop.
+    7. Seven new themes (help to die, medical error, care refused or out of reach, transplants, mental illness, forced treatment, medical fraud), and an
+       eighth added by the curator: not getting treatment because of the health system.
+    8. A passing mention of genetics: the same rule as for the genetics works (`docs/agent_docs/evaluate_titles.md`): the work is in the group, marked as a
+       mention, and its portrayal is not judged. Nothing changes. A work in more than one list is no problem.
+    9. Lay people are not medical practitioners: they are not listed or judged as such.

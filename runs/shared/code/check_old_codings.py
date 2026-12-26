@@ -32,6 +32,9 @@ def _drop_new_keys(derived: Mapping[str, Any]) -> dict[str, Any]:
     kept["practitioners"] = [
         {key: value for key, value in row.items() if key != "field"} for row in derived["practitioners"]
     ]
+    kept["scientist_ethics"] = [
+        {key: value for key, value in row.items() if key != "fields"} for row in derived["scientist_ethics"]
+    ]
     if "by_unit" in derived:
         kept["by_unit"] = [_drop_new_keys(row) for row in derived["by_unit"]]
     return kept

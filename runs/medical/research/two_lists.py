@@ -6,25 +6,31 @@
 
 Each list has its own draw, and takes in each period the first works whose activity (treating for practitioners, research for
 scientists) is central, and the first whose activity is relevant, until the numbers of LAYERS. A work whose reader was unsure, or
-whose readers tie, gets another blind reader, but only if it comes before the point where the list is complete. The first round
-also gives a second reader to CHECKS works taken at random among the settled ones, to measure how far readers agree.
+whose readers tie, gets another blind reader, but only if it comes before the point where the list is complete. When both lists are
+complete, the works in them whose other activity or whose marks are still open get one too. The second round also gave a second
+reader to CHECKS works taken at random among the settled ones, to measure how far readers agree.
 
 The practitioners' works were first read for medicine as a whole; those answers also count as votes on treating when no reader finds
-that research drives the work, because then the two questions are the same one."""
+that research drives the work, because then the two questions are the same one.
+
+A work that the local program passed over is read only if it falls in a random tenth, so its chance is READ_SHARE of the others'. The
+unread ones count as not qualifying: the lists stand for the works that the local program flags."""
 
 import argparse
 import csv
 import json
+import math
 import random
 import sys
 import zipfile
 from collections import Counter
-from collections.abc import Callable, Mapping, Sequence
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import NamedTuple
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "draw"))
+sys.path[:0] = [str(HERE.parent / "draw"), str(HERE.parent / "selection/scripts")]
+from draw import get_period  # noqa: E402
 from make_reading import BATCH, ROOT, TEXTS, ZIP, lines_of  # noqa: E402
 from readings import DRIVING, LEVELS, MAX_READERS, decide, get_relevance, is_not_fiction, load_answers, load_reading, load_sample  # noqa: E402
 from select_works import LAYERS  # noqa: E402
@@ -32,7 +38,8 @@ from select_works import LAYERS  # noqa: E402
 RUN = ROOT / "runs/shared/run_e"
 SEED, CHECKS = 20270203, 40
 ACTIVITY = {"practitioners": "treating", "scientists": "research"}
-OUT, OPEN = "out", "open"  # out: not fiction, or no dialogue of its own; open: one more reader is needed
+OPEN, NO_FILE, NOT_FICTION = "open", "no right dialogue file", "not fiction"  # open: one more reader is needed
+READ_SHARE = 0.1  # the random tenth of make_reading.py and make_more_reading.py
 
 type Answers = Mapping[str, Sequence[dict]]
 
@@ -55,6 +62,16 @@ def settle(votes: Sequence[str], sure: bool) -> str:
     if len(best) > 1 and set(best) <= DRIVING and len(votes) < MAX_READERS:
         return OPEN
     return min(best, key=LEVELS.index)
+
+
+def calc_chance(rate: float, place: float, within: float, read_share: float) -> float:
+    """The chance of this very film or episode: `place` is that of the first work left out of its layer (see selection/scripts/draw.py)."""
+    return min(1.0, rate * place) * within * read_share
+
+
+def calc_weight(chance: float, files: int) -> float:
+    """For a film or series counting once, whatever its number of files."""
+    return 1 / (chance * files)
 
 
 def find_open(order: Sequence[str], states: Mapping[str, str], likely: Mapping[str, tuple[str, ...]], layer: str, quota: int) -> tuple[list[str], int, int]:
@@ -104,10 +121,19 @@ def get_votes(work: str, activity: str, answers: Answers, earlier: Answers) -> l
     return votes
 
 
+def get_likely(votes: Sequence[str], n_new: int) -> tuple[str, ...]:
+    """The values an open work may end with, the likeliest first: those of the medical reading, which come after the `n_new` answers on
+    the two activities, then those answers; and `relevant` too after a single unsure mention, which is what a second reader may change."""
+    values = (*votes[n_new:], *votes[:n_new])
+    return (*values, "relevant") if values == ("mention",) else values
+
+
 def get_state(work: str, activity: str, answers: Answers, earlier: Answers) -> str:
     given = answers[work]
-    if not given or 2 * sum(a["is_fiction"] == "no" for a in given) > len(given):
-        return OUT
+    if not given:
+        return NO_FILE
+    if 2 * sum(a["is_fiction"] == "no" for a in given) > len(given):
+        return NOT_FICTION
     return settle(get_votes(work, activity, answers, earlier), all(a["sure"] == "yes" for a in given))
 
 
@@ -131,15 +157,22 @@ def load() -> tuple[dict, dict, dict, dict, dict]:
             orders.setdefault((name, row["period"]), []).append(i)
             if i in answers:
                 states[name, i] = get_state(i, activity, answers, earlier)
-                votes = get_votes(i, activity, answers, earlier)
-                likely[name, i] = (*votes[len(answers[i]) :], *votes[: len(answers[i])])
+                likely[name, i] = get_likely(get_votes(i, activity, answers, earlier), len(answers[i]))
             elif name == "scientists" or i in added:
-                states[name, i] = "none"  # the local program saw no act; the random tenth read by agents had none either
+                # the local program saw no act; of the random tenth read by agents, 0 of 7 scientists' works and 1 of 6 added
+                # practitioners' works (number 219, far past the cut of its layer) had one that drives the story
+                states[name, i] = "none"
             else:  # not among the works driven by medicine, or driven and not yet asked about research
                 given = earlier.get(i, ())
-                decision = decide(given) if given and not is_not_fiction(given) else "none"
-                states[name, i] = OPEN if decision in DRIVING else "none"
-                likely[name, i] = (decision, "relevant")  # treating cannot matter more than medicine as a whole
+                if i in earlier and not given:
+                    states[name, i] = NO_FILE
+                elif is_not_fiction(given):
+                    states[name, i] = NOT_FICTION
+                else:
+                    decision = decide(given) if given else "none"
+                    states[name, i] = OPEN if decision in DRIVING else "none"
+                    # treating may turn out more or less important than medicine as a whole did: 4 of 59 went from relevant to central
+                    likely[name, i] = (decision, "central", "relevant")
     return reading, rows, orders, states, likely
 
 
@@ -153,6 +186,9 @@ def prepare(reading: dict, rows: dict, orders: dict, states: dict, likely: dict)
             ids |= set(waiting)
             settled |= {i for i in order[:end] if mine[i] in DRIVING or mine[i] == "mention"}
             print(f"{name}, {period}, {layer}: {found} of {quota + 1} at place {end} of {len(order)}, {len(waiting)} to read", file=sys.stderr)
+    if not ids:
+        ids = find_unsettled(rows, orders, states, likely)
+        print(f"both lists complete; {len(ids)} of their works have the other activity or a mark open", file=sys.stderr)
     number = len(reading["rounds"]) + 1
     rng = random.Random(SEED + number)
     # a work whose only file was wrong: another file of the same work, once
@@ -160,16 +196,16 @@ def prepare(reading: dict, rows: dict, orders: dict, states: dict, likely: dict)
     new_files, checks = {}, []
     if number == 2:  # noqa: PLR2004
         checks = rng.sample(sorted(settled - ids), CHECKS)
-        with zipfile.ZipFile(ZIP) as corpus:
-            names = corpus.namelist()
-            wrong = [i for i, given in read_answers(reading).items() if not given]
-            for i in wrong:
-                member = everything[i]["member"]
-                others = sorted(n for n in names if n.startswith(member.rsplit("/", 1)[0] + "/") and n != member and n.endswith(".xml"))
-                if others:
-                    new_files[i] = others[0]
-                    (TEXTS / f"{i}.txt").write_text("\n".join(lines_of(corpus.read(others[0]), others[0])), encoding="utf-8")
-            print(f"{len(wrong)} works with a wrong file, {len(new_files)} have another", file=sys.stderr)
+    wrong = [i for i, given in read_answers(reading).items() if not given and i not in reading["new_files"]]
+    with zipfile.ZipFile(ZIP) as corpus:
+        names = corpus.namelist()
+        for i in wrong:
+            member = everything[i]["member"]
+            others = sorted(n for n in names if n.startswith(member.rsplit("/", 1)[0] + "/") and n != member and n.endswith(".xml"))
+            if others:
+                new_files[i] = others[0]
+                (TEXTS / f"{i}.txt").write_text("\n".join(lines_of(corpus.read(others[0]), others[0])), encoding="utf-8")
+    print(f"{len(wrong)} works with a wrong file not replaced yet, {len(new_files)} have another", file=sys.stderr)
     work_ids = sorted(ids | set(checks) | set(new_files))
     if not work_ids:
         print("nothing left to read", file=sys.stderr)
@@ -198,46 +234,66 @@ def prepare(reading: dict, rows: dict, orders: dict, states: dict, likely: dict)
     print(len(work_ids), "works,", len(checks), "of them a check,", len(agents), "agents", file=sys.stderr)
 
 
-def majority(given: Sequence[dict], is_so: Callable[[dict], bool]) -> str:
-    return "yes" if 2 * sum(map(is_so, given)) >= len(given) else "no"
+def settle_mark(votes: Sequence[bool]) -> str:
+    """What most readers say; a tie is open until MAX_READERS, then no."""
+    if votes and 2 * sum(votes) == len(votes) and len(votes) < MAX_READERS:
+        return OPEN
+    return "yes" if 2 * sum(votes) > len(votes) else "no"
+
+
+def get_marks(work: str, answers: Answers, earlier: Answers) -> dict[str, str]:
+    """Both activities, and the marks. Those on research come from the readers who find that it drives the story."""
+    given = answers[work]
+    research = [a["research"] for a in given if a["research"]["relevance"] in DRIVING]
+    return {activity: get_state(work, activity, answers, earlier) for activity in ACTIVITY.values()} | {
+        "genetic_drives": settle_mark([a["genetic"] in DRIVING for a in given]),
+        "changes_healthy_people": settle_mark(["change_healthy_people" in x["aim"] for x in research]),
+        "on_people_or_oneself": settle_mark([bool({"people", "oneself"} & {*x["on"]}) for x in research])}
+
+
+def take_all(orders: dict, states: dict, likely: dict) -> dict[tuple[str, str, str], Kept]:
+    kept = {}
+    for (name, period), order in orders.items():
+        mine, guess = {i: states[name, i] for i in order}, {i: likely.get((name, i), ()) for i in order}
+        for layer, quota in LAYERS[period].items():
+            kept[name, period, layer] = take(order, mine, guess, layer, quota)
+    return kept
+
+
+def find_unsettled(rows: dict, orders: dict, states: dict, likely: dict) -> set[str]:
+    answers, earlier = read_answers(json.loads((HERE / "reading.json").read_text(encoding="utf-8"))), load_answers(load_reading())
+    works = {i for kept in take_all(orders, states, likely).values() for i in kept.works}
+    return {i for i in works if OPEN in get_marks(i, answers, earlier).values()}
 
 
 def select(reading: dict, rows: dict, orders: dict, states: dict, likely: dict) -> None:
     answers, earlier = read_answers(reading), load_answers(load_reading())
     episodes = json.loads((HERE.parent / "draw/episodes.json").read_text(encoding="utf-8"))
     episodes |= json.loads((HERE / "more/episodes.json").read_text(encoding="utf-8"))
-    lists, lines = {}, ["# The lists of medical practitioners and medical scientists", ""]
-    for name, activity in ACTIVITY.items():
-        lists[name] = []
-        for period, quotas in LAYERS.items():
-            order = orders[name, period]
-            mine = {i: states[name, i] for i in order}
-            guess = {i: likely.get((name, i), ()) for i in order}
-            for layer, quota in quotas.items():
-                kept = take(order, mine, guess, layer, quota)
-                place = float(rows[name][kept.first_left_out]["place"])
-                lines += [f"## {name.capitalize()}, {period}, {activity} {layer} ({quota})", ""]
-                for i in kept.works:
-                    row, given = rows[name][i], answers[i]
-                    chance = min(1.0, float(row["rate"]) * place) * float(row["chance_within"])
-                    files = int(row["files"]) if "files" in row else episodes[row["unit"]]
-                    both = {a: settle(get_votes(i, a, answers, earlier), sure=True) for a in ACTIVITY.values()}
-                    genetic = [a["genetic"] in DRIVING for a in given]
-                    research = [a for a in given if a["research"]["relevance"] in DRIVING]
-                    work = {
-                        "imdb_id": i, "title": row["title"], "year": int(row["year"]), "period": period,
-                        "type": "episode" if row["kind"] == "series" else "film", "series": row["series_title"] or "none",
-                        "series_id": row["unit"], "layer": layer, **both,
-                        "genetic_drives": "yes" if 2 * sum(genetic) >= len(genetic) else "no",
-                        "changes_healthy_people": majority(research, lambda a: "change_healthy_people" in a["research"]["aim"]) if research else "no",
-                        "on_people_or_oneself": majority(research, lambda a: bool({"people", "oneself"} & {*a["research"]["on"]})) if research else "no",
-                        "readers": len(given), "chance": f"{chance:.9g}", "weight": f"{1 / (chance * files):.9g}",
-                        "coded_for_genetics": "yes" if (ROOT / "works/codings" / i).is_dir() else "no",
-                        "member": reading["new_files"].get(i, row["member"])}
-                    lists[name].append(work)
-                    of = f", episode of {row['series_title']}" if row["series_title"] else ""
-                    lines.append(f"- {row['title']} ({row['year']}{of}), {i}; treating {both['treating']}, research {both['research']}. {given[0]['story']}")
-                lines.append("")
+    why = {"scientists": reading["why"], "practitioners": load_reading()["why"] | reading["more"]}
+    lists, lines = {name: [] for name in ACTIVITY}, ["# The lists of medical practitioners and medical scientists", ""]
+    for (name, period, layer), kept in take_all(orders, states, likely).items():
+        out, order = rows[name][kept.first_left_out], orders[name, period]
+        before = Counter(states[name, i] for i in order[: order.index(kept.first_left_out)])
+        lines += [f"## {name.capitalize()}, {period}, {ACTIVITY[name]} {layer} ({len(kept.works)})", "",
+                  f"First left out: {out['title']} ({out['imdb']}), number {out['number']}, place {out['place']}. Drawn before it: "
+                  f"{', '.join(f'{k} {n}' for k, n in sorted(before.items()))}.", ""]
+        for i in kept.works:
+            row, marks = rows[name][i], get_marks(i, answers, earlier)
+            share = READ_SHARE if "tenth" in why[name].get(i, "") else 1.0
+            chance = calc_chance(float(row["rate"]), float(out["place"]), float(row["chance_within"]), share)
+            files = int(row["files"]) if "files" in row else episodes[row["unit"]]
+            lists[name].append({
+                "imdb_id": i, "title": row["title"], "year": int(row["year"]), "period": period,
+                "type": "episode" if row["kind"] == "series" else "film", "series": row["series_title"] or "none",
+                "series_id": row["unit"], "layer": layer, **marks, "readers": len(answers[i]),
+                "number": int(row["number"]), "rate": row["rate"], "chance_within": row["chance_within"], "place_left_out": out["place"], "files": files,
+                "chance": f"{chance:.9g}", "weight": f"{calc_weight(chance, files):.9g}",
+                "coded_for_genetics": "yes" if (ROOT / "works/codings" / i).is_dir() else "no",
+                "member": reading["new_files"].get(i, row["member"])})
+            of = f", episode of {row['series_title']}" if row["series_title"] else ""
+            lines.append(f"- {row['title']} ({row['year']}{of}), {i}; treating {marks['treating']}, research {marks['research']}. {answers[i][0]['story']}")
+        lines.append("")
     (HERE / "lists.json").write_text(json.dumps(lists, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (HERE / "lists.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     for name, works in lists.items():
@@ -262,6 +318,16 @@ def test() -> None:
     assert find_open("abcdefg", states, likely, "relevant", 1) == (["b"], 6, 2)
     assert find_open("abcdefg", states, likely, "relevant", 2) == (["b", "g"], 7, 2)
     assert find_open("abcdefg", states, likely | {"b": ("mention", "relevant")}, "central", 1) == ([], 5, 2)
+    for waits_or_short in (("central", 1), ("relevant", 2)):  # b waits; f is the second and last relevant work
+        try:
+            take("abcdefg", states, likely, *waits_or_short)
+        except ValueError:
+            continue
+        raise AssertionError(waits_or_short)
+    # a lone unsure mention before the cut waits for a reader of the relevant layer
+    assert get_likely(["mention"], 1) == ("mention", "relevant")
+    assert find_open("abc", {"a": OPEN, "b": "relevant", "c": "relevant"}, {"a": get_likely(["mention"], 1)}, "relevant", 1) == (["a"], 3, 2)
+    assert get_likely(["relevant", "central"], 1) == ("central", "relevant")
     states["b"] = "mention"
     assert take("abcdefg", states, likely, "central", 1) == Kept(["a"], "e")
     treat = {"treating": {"relevance": "relevant"}, "research": {"relevance": "none"}, "sure": "yes", "is_fiction": "yes"}
@@ -269,6 +335,27 @@ def test() -> None:
     assert get_votes("w", "treating", {"w": [treat]}, {"w": [old]}) == ["relevant", "central"]
     treat = treat | {"research": {"relevance": "central"}}
     assert get_votes("w", "treating", {"w": [treat]}, {"w": [old]}) == ["relevant"]
+    assert get_votes("w", "research", {"w": [treat]}, {"w": [old]}) == ["central"]
+    # majorities within a side, five votes, six votes
+    assert settle(["central", "relevant", "mention"], sure=True) == OPEN
+    assert settle(["central", "relevant", "relevant", "none", "none"], sure=True) == "relevant"
+    assert settle(["central", "central", "none", "none"], sure=True) == OPEN
+    assert settle(["central", "central", "relevant", "none", "none", "none"], sure=True) == "none"
+    # the state of a work
+    unsure = treat | {"research": {"relevance": "relevant"}, "sure": "no"}
+    not_fiction = treat | {"is_fiction": "no"}
+    for given, state in (([], NO_FILE), ([not_fiction], NOT_FICTION), ([not_fiction, treat], "central"), ([not_fiction, not_fiction, treat], NOT_FICTION),
+                         ([treat], "central"), ([unsure], OPEN), ([unsure, unsure], "relevant")):
+        assert get_state("w", "research", {"w": given}, {}) == state, (state, get_state("w", "research", {"w": given}, {}))
+    assert [settle_mark(v) for v in ([], [True], [True, False], [True, False, False], [True, True, False])] == ["no", "yes", OPEN, "no", "yes"]
+    assert math.isclose(calc_chance(0.5, 0.4, 0.25, 1.0), 0.05)
+    assert math.isclose(calc_weight(0.05, 8), 2.5)
+    assert calc_chance(1.0, 3.0, 1.0, 1.0) == 1
+    assert math.isclose(calc_chance(1.0, 0.5, 1.0, 0.1), 0.05)
+    assert [sum(q[layer] for q in LAYERS.values()) for layer in ("central", "relevant")] == [61, 39]
+    assert [sum(q.values()) for q in LAYERS.values()] == [3, 27, 35, 35]
+    assert [get_period(y) for y in ("1959", "1960", "1989", "1990", "2009", "2010")] == [
+        "before 1960", "1960-1989", "1960-1989", "1990-2009", "1990-2009", "2010 on"]
     print("all tests pass")
 
 

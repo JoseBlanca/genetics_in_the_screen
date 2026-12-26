@@ -44,6 +44,7 @@ for f in sorted(O.glob("*.md")):
     if n=="scope":
         t=one(t,"in which groups, how relevant its genetics is to the plot, and which side it takes on nature versus nurture.","which fields its story has, how relevant each is to the plot, and, for genetics, in which groups, and which side the work takes on nature versus nurture.")
         t=t.replace("`docs/agent_docs/scope_check.md`","`runs/shared/sheets/scope_check.md`")
+    if n=="tags": t=one(t,"overlapped another, with the works;","overlapped another, with the works; a theme that matters in a work and has no tag;")
     if n=="enrich": t=t.replace("`docs/agent_docs/enrich_dossiers.md`","`runs/shared/sheets/enrich_dossiers.md`")
     if n=="scope":
         t=one(t,"2. in `docs/agent_docs/evaluate_titles.md`, only the section \"Scope: groups and prominence\" (from its heading to the next `##` heading);\n3. for each work","2. for each work")

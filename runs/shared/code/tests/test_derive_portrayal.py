@@ -310,7 +310,7 @@ def test_the_portrayal_is_the_analysts_judgement_and_the_count_a_check() -> None
         ("damage", "deployer"),
         ("prevent", "deployer"),
         ("discover", "deployer"),
-        ("modify", "flagged"),  # format D11 has no role for it outside genetics: a question for the curator
+        ("modify", "deployer"),  # a gene therapy given to a patient applies the practice (2026-12-26)
     ],
 )
 def test_the_role_of_a_medical_practitioner_follows_the_act(act: str, role: str) -> None:
@@ -338,7 +338,7 @@ def test_a_person_entered_twice_in_a_unit_is_an_error() -> None:
     judgements = _judgements()
     judgements["scientists"] = [_scientist(["genetic"]), _scientist(["medical"], "no")]
     errors = _derive(judgements, _facts(*BOTH))[1]
-    assert "scientists[1]: DR twice in one unit (one record, with all its fields)" in errors
+    assert any(error.startswith("scientists[1]: DR twice in one unit") for error in errors)
 
 
 @pytest.mark.parametrize(
@@ -358,3 +358,91 @@ def test_a_missing_outcome_is_flagged_and_an_error() -> None:
     assert errors
     assert derived["by_field"][1]["intervention_outcome"] == "flagged"
     assert "[medical] intervention_outcome: not recorded" in _flags(judgements, _facts(*BOTH))
+
+
+def _split_person() -> tuple[dict[str, Any], dict[str, Any]]:
+    """DR treats well (action 2) and does research without a thought for people (action 3)."""
+    judgements, facts = _medical_only()
+    facts["fields"].append(_record("medical_research"))
+    facts["actions"].append(_act(3, "use", "medical_research"))
+    judgements["directions"] += [{**row, "field": "medical_research"} for row in judgements["directions"]]
+    judgements["scientists"] = [
+        _scientist(["medical"]) | {"presented": "endorsed"},
+        _scientist(["medical_research"], "no") | {"presented": "condemned"},
+    ]
+    judgements["intervention_outcome"].append(
+        {"field": "medical_research", "value": "negative", "reason": "r"}
+    )
+    judgements["portrayal"].append(_portrayal("medical_research", "negative"))
+    return judgements, facts
+
+
+def test_one_person_is_judged_apart_as_healer_and_as_researcher() -> None:
+    derived, errors = _derive(*_split_person())
+    assert not [error for error in errors if "twice" in error]
+    assert [(row["field"], row["portrayal"]) for row in derived["by_field"]] == [
+        ("medical", "positive"),
+        ("medical_research", "negative"),
+    ]
+    assert [(row["participant"], row["fields"]) for row in derived["scientist_ethics"]] == [
+        ("DR", ["medical"]),
+        ("DR", ["medical_research"]),
+    ]
+
+
+def test_the_two_records_of_a_person_share_no_field() -> None:
+    judgements, facts = _split_person()
+    judgements["scientists"][1]["fields"] = ["medical", "medical_research"]
+    assert any("DR twice in one unit" in error for error in _derive(judgements, facts)[1])
+
+
+def _derive_with_conflict(acts: list[int]) -> dict[str, Any]:
+    judgements, facts = _split_person()
+    wrong = {
+        "code": "MV-dignity",
+        "conflict": "the trial",
+        "centrality": "central",
+        "violator": ["DR"],
+        "victims": ["PA"],
+        "acts": acts,
+        "other": {"torn": "no", "outcome": "defeated"},
+    }
+    return derive_portrayal.derive(
+        judgements, "tt1", derive_common.Facts(facts), derive_common.Conflicts({"entries": [wrong]}), []
+    )[0]
+
+
+def test_a_cruel_trial_does_not_mark_the_same_person_as_a_healer() -> None:
+    ethics = _derive_with_conflict([3])["scientist_ethics"]
+    assert [row["value"] for row in ethics] == ["scrupulous", "indifferent"]
+
+
+def test_a_wrong_of_neither_activity_counts_for_both_and_is_flagged() -> None:
+    derived = _derive_with_conflict([])
+    assert [row["value"] for row in derived["scientist_ethics"]] == ["indifferent", "indifferent"]
+    assert any("neither treating nor research" in flag for flag in derived["for_curator"]["flags"])
+
+
+def test_a_good_healer_may_be_a_villain_as_a_researcher() -> None:
+    derived, _ = _derive(*_split_person())
+    assert [(row["field"], row["framing"]) for row in derived["practitioners"]] == [
+        ("medical", "hero"),
+        ("medical_research", "villain"),
+    ]
+
+
+def test_treating_and_research_in_one_record_is_an_error() -> None:
+    judgements, facts = _split_person()
+    judgements["scientists"] = [_scientist(["medical", "medical_research"])]
+    assert "scientists[0]: medical and medical_research go in two records" in _derive(judgements, facts)[1]
+
+
+def test_presented_goes_with_the_two_records_only() -> None:
+    judgements, facts = _split_person()
+    del judgements["scientists"][0]["presented"]
+    assert any("scientists[0].presented" in error for error in _derive(judgements, facts)[1])
+    judgements = _judgements()
+    judgements["scientists"][0]["presented"] = "endorsed"
+    assert any(
+        "scientists[0]: presented is only for" in error for error in _derive(judgements, _facts(*BOTH))[1]
+    )

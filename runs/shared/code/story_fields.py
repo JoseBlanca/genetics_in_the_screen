@@ -12,7 +12,8 @@ class Field(enum.StrEnum):
 
     GENETIC = "genetic"
     REPRODUCTIVE = "reproductive"
-    MEDICAL = "medical"
+    MEDICAL = "medical"  # treating people
+    MEDICAL_RESEARCH = "medical_research"  # judged apart from treating (the curator, 2026-12-26)
     PSYCHIATRIC = "psychiatric"
     PSYCHOLOGICAL = "psychological"
     MIND_NOT_STATED = "mind_not_stated"

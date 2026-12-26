@@ -21,7 +21,7 @@ mainly about.
    hits. Quote what you use. Words: `gene`, `DNA`, `heredit`, `clone`, `blood`, `born`, `raised`;
    `fertil`, `donor`, `surrogate`, `embryo`; `doctor`, `surg`, `operat`, `patient`, `vaccine`;
    `psychiatr`, `psycholog`, `therap`, `analyst`, `asylum`; `vet`, `put down`.
-3. Go through the seven fields of §2 one by one. For each that has an act in the story, decide its
+3. Go through the eight fields of §2 one by one. For each that has an act in the story, decide its
    relevance (§3).
 4. Apply the genetic rules (§4): groups, nature versus nurture, identification.
 5. For a series, do the same for each storyline (an arc, or a single episode), then for the series
@@ -40,7 +40,8 @@ dinosaur clone is genetics.
 |---|---|
 | `genetic` | what §4.1 counts as genetic, eugenics (§4.2), and making a living being out of dead bodies |
 | `reproductive` | bringing about a pregnancy or a birth by technical means: IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
-| `medical` | diagnosing, treating, operating on, nursing or testing treatments on a living human patient, or deciding not to; developing a drug or vaccine; fighting a natural epidemic; reviving a patient who has just died, as a doctor does; abortion, contraception and ordinary births |
+| `medical` | {{MEDICAL}} |
+| `medical_research` | {{MEDICAL_RESEARCH}} |
 | `psychiatric` | a psychiatrist or a psychiatric institution assessing, treating or confining a person for their mind: therapy, drugs, shock treatment, commitment to an asylum; brain surgery done to change the mind |
 | `psychological` | a psychologist, a psychoanalyst without a medical role, a therapist or a counsellor assessing or treating a person's mind; an experiment on people's minds or behaviour |
 | `mind_not_stated` | as the two above, when the story does not say which of the two professions it is: never guess |
@@ -48,14 +49,16 @@ dinosaur clone is genetics.
 
 | Case | Rule |
 |---|---|
-| several fields in one act | choosing an embryo by its genes: `genetic` and `reproductive`; gene therapy: `genetic` and `medical` |
+| several fields in one act | choosing an embryo by its genes: `genetic` and `reproductive`; giving a gene therapy: `genetic` and `medical`; developing one: `genetic` and `medical_research` |
+| treating or studying | {{TREAT_OR_STUDY}}. Judge the relevance of each by itself (§3) |
+| learning medicine | {{NOT_MEDICINE}}: no field |
 | beings made from corpses, the dead raised | not `medical`, unless the person is trying to cure a patient (reviving someone who has just died, as a doctor does, is). Putting a being together from bodies is `genetic`; this alone puts the work in no group of §4.2, (surgery the story does not frame in genetic terms). Raising a dead person otherwise belongs to no field, unless the story puts it in genetic terms |
 | cloning | `genetic` only, never `reproductive`, also when the story shows the pregnancy or an artificial womb |
 | impregnation by an alien or a supernatural being | no field, unless a human doctor or laboratory uses the technique, even if aliens are involved |
 | assisted reproduction | ordinary IVF is `reproductive` only, never also `medical`, although doctors do it |
-| the mind | psychiatry and psychology are fields of their own, never also `medical` for the same treatment |
-| germs | a germ made, held or used as a weapon: `genetic` (§4.1); a natural epidemic: `medical`; a vaccine or cure is `medical`, and `genetic` too only when the story makes it so |
-| no living patient | autopsies and the work of police doctors belong to no field |
+| the mind | psychiatry and psychology are fields of their own, never also `medical` or `medical_research` for the same act. Which one: a profession the story states decides, also in the cast list; else a psychiatric institution, shock, brain surgery or drugs for the mind: `psychiatric`; else "therapist" or "counsellor", or an experiment on the mind: `psychological`; else `mind_not_stated` |
+| germs | a germ made, held or used as a weapon: `genetic` (§4.1); a natural epidemic: `medical` for treating and containing it, `medical_research` for finding its cause or a remedy; a vaccine or cure is not `genetic` unless the story makes it so |
+| no living patient | autopsies and the work of police doctors belong to no field, unless done to understand a disease (`medical_research`) |
 | profilers | a psychologist who only helps the police catch someone belongs to no field, unless they also treat or experiment on someone |
 | magic and prayer | no field. A folk healer or a quack counts when the story presents the act as a treatment |
 | surrogacy | no field, medical or not: a contested social practice, not assisted reproduction. A story driven by it does not have the field `reproductive` because of it. IVF or another technique that itself drives the story still counts when a surrogate also appears |
@@ -87,7 +90,8 @@ A field **drives** the story when it is `central` or `relevant`; a `mention` is 
   against the others.
 - An illness or an injury is not an act of a field. An illness story is `medical` when the
   diagnosing, treating, nursing or deciding not to treat moves it.
-- A field with no act in the story is not listed. One exception: §4.4.
+- A field with no act in the story is not listed: an illness nobody treats, someone's profession alone. An
+  act of the field that is only spoken of is a `mention`. One exception: §4.4.
 - **In scope.** A work is in scope when at least one field drives it, or when it is in at least one
   group of §4.2. Otherwise it is out; still list the fields it mentions.
 
@@ -211,7 +215,7 @@ DNA test that is only a line or a scene is `genetic`, `mention`, `no`.
   "agent": "<your agent name>",
   "in_scope": "yes" | "no",
   "fields": [                        // every field with an act in the story, each once; [] if none
-    {"field": "genetic" | "reproductive" | "medical" | "psychiatric" | "psychological" |
+    {"field": "genetic" | "reproductive" | "medical" | "medical_research" | "psychiatric" | "psychological" |
               "mind_not_stated" | "veterinary",
      "relevance": "central" | "relevant" | "mention",  // §3
      "identification": "yes" | "no",                 // yes only on genetic (§4.5)
