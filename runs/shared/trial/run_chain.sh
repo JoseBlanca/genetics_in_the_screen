@@ -2,6 +2,7 @@
 # Take a trial run from its settled storylines to the derived values, one stage after another, and stop at the
 # first stage with a failed agent or a file with problems. Stages already approved are skipped.
 #   runs/shared/trial/run_chain.sh runs/shared/run_a
+# RUNNER: the script that launches the agents, one per account (batch3/run_waves.sh, or batch4/run_waves.sh).
 set -eu
 cd /Users/jose/analyses/film_and_genetics
 run=$1
@@ -15,7 +16,7 @@ launch() {  # stage role
   local model=($(jq -r --arg s $1 --arg r $2 '[.agents[$s][] | select(.role == $r) | .model] | unique[]' $run/state.json))
   (( ${#model} == 1 )) || { print "stopped: $1 has more than one model: $model"; exit 1 }
   print "== $(date +%H:%M) $1, $2: ${#a} agents, $model"
-  runs/codification/batch3/run_waves.sh $run $1 $model $a >> $run/waves_$1.log 2>&1 || { print "stopped: an agent of $1 failed"; exit 1 }
+  ${RUNNER:-runs/codification/batch3/run_waves.sh} $run $1 $model $a >> $run/waves_$1.log 2>&1 || { print "stopped: an agent of $1 failed"; exit 1 }
 }
 approve() { code approve --stage $1 --note "checked by the program, $(date +%F)" | tail -1; print "== $(date +%H:%M) $1 approved" }
 one() {  # a stage of coders only
