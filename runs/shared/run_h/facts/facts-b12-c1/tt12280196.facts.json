@@ -1,0 +1,2004 @@
+{
+ "imdb_id": "tt12280196",
+ "title": "Labor, Lies and Murder",
+ "coder": "facts-b12-c1",
+ "central_conflict": "A woman who lost her baby and blames her doula for it infiltrates the life of a pregnant shop owner, turns her against the doula preparing her home birth and kills to take the newborn as her own.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 1",
+   "chosen": "care, failed",
+   "alternative": "care by_omission",
+   "why": "Riley could not arrive in time; Jade blames her, Hailey says nobody could have prevented it, so the loss is action 2 with agent none"
+  },
+  {
+   "where": "action 6",
+   "chosen": "coded, placed after the hiring of Bea",
+   "alternative": "left out as a passing scan",
+   "why": "the dossier does not place the scan in the story"
+  },
+  {
+   "where": "action 13, consent of HA",
+   "chosen": "agreed",
+   "alternative": "overridden",
+   "why": "Hailey asks for the hospital during labour and Bea says the baby is already coming; she had chosen the home birth"
+  },
+  {
+   "where": "action 14, act",
+   "chosen": "confine",
+   "alternative": "use",
+   "why": "a newborn abducted to be raised as the abductor's own: neither held as an end nor made to serve in the listed senses"
+  },
+  {
+   "where": "participants, RI profession",
+   "chosen": "other",
+   "alternative": "nurse_midwife",
+   "why": "a doula with no stated training; Bea says she is trained in nursing and midwifery"
+  },
+  {
+   "where": "fire in the shop, stolen jewellery, attack on Bea in the pool",
+   "chosen": "not coded",
+   "alternative": "damage by Jade",
+   "why": "the dossier does not state who did the attack or the fire in the Synopsis, and they follow at more than one step from a medical act"
+  },
+  {
+   "where": "relations, JO and MI",
+   "chosen": "partner_of HA only",
+   "alternative": "genetic_parent_of MI",
+   "why": "the files never say outright that Joe is the father"
+  }
+ ],
+ "fields": [
+  {
+   "field": "genetic",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  },
+  {
+   "field": "medical",
+   "unit": "not_applicable",
+   "relevance": "central",
+   "identification": "no"
+  },
+  {
+   "field": "psychological",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  }
+ ],
+ "participants": [
+  {
+   "id": "HA",
+   "name": "Hailey Kendricks",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "JO",
+   "name": "Joe",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "MI",
+   "name": "Mia, Hailey's daughter",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "sentient",
+   "life_stage": "unborn",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [
+    {
+     "trait": "life_stage",
+     "value": "child",
+     "after": 13,
+     "because_of": [
+      13
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "delivers the girl, Mia, at home"
+   ]
+  },
+  {
+   "id": "JA",
+   "name": "Jade Goddard",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "vet"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 17,
+     "fate": "captivity"
+    }
+   ],
+   "evidence": [
+    "says \"I'm a vet\" and delivers kittens and puppies"
+   ]
+  },
+  {
+   "id": "BE",
+   "name": "Bea Wexford",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "doula with her own business; says she graduated top of her class in nursing and midwifery"
+   ]
+  },
+  {
+   "id": "RI",
+   "name": "Riley Bishop",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 3,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "doula, run from the company \"Heavenly Sent\"; kept notes on her client"
+   ]
+  },
+  {
+   "id": "NI",
+   "name": "Nicole",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "CA",
+   "name": "Caleb",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "LI",
+   "name": "Lisa Young",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "death"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "LB",
+   "name": "the baby Jade lost",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "sentient",
+   "life_stage": "unborn",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 2,
+     "fate": "death"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "DR",
+   "name": "the scan doctor",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "KB",
+   "name": "the state of Hailey's baby",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KJ",
+   "name": "the truth about Jade: her lost baby, her false pregnancy and her crimes",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "ID",
+   "name": "a home birth with a doula is better than a hospital birth",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical"
+   ],
+   "abstract": "idea",
+   "claim": "practice",
+   "polarity": "asserts",
+   "borne_out": "yes",
+   "decided_by": [
+    "not_applicable"
+   ],
+   "built_to_test": "no"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "success": "failed",
+   "evidence": "a client's baby died when Riley could not arrive in time for an early labour",
+   "backstory": "yes",
+   "technique_care": [
+    "nursing"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "JA",
+    "LB"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Riley's earlier care of Jade, whose pregnancy ended in miscarriage"
+    }
+   ],
+   "caused_by": [],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "reproduction",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "success": "not_applicable",
+   "evidence": "Hailey answers that it was a miscarriage nobody could have prevented",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "revealed_late": "yes",
+   "caused_by": [],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Jade says she killed Riley, whom she blames for her miscarriage",
+   "backstory": "yes",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "revealed_late": "yes",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Riley's body and Joe's coffee hold pentobarbital, used to euthanise animals"
+    }
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "NI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Her sister Nicole urges a home birth with her own old doula, Riley, who does not answer",
+   "stance": "for",
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "beneficiary": [
+    "HA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "if you can avoid hospitals, you should."
+    }
+   ],
+   "caused_by": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "success": "partly",
+   "evidence": "birth preparation by Bea (breathing, pain training, a pain-relief device that gives Hailey a shock, breastfeeding)",
+   "caused_by": [
+    4
+   ],
+   "technique_care": [
+    "nursing",
+    "device"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "protect",
+    "relieve"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "beneficiary": [
+    "HA",
+    "MI"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "does the work \"to make a difference\" (Lionel)"
+    },
+    {
+     "slot": "success",
+     "quote": "She then finds her jewellery in Bea's bag and dismisses her"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "MI",
+     "role": "source",
+     "consent": "proxy",
+     "outcomes": []
+    },
+    {
+     "id": "KB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "A doctor shows Hailey and Joe a healthy baby",
+   "technique_care": [
+    "examination"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "HA",
+    "JO"
+   ],
+   "caused_by": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KJ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "At a yoga class she befriends Jade, also pregnant, who says she is a vet",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Lisa confronts Jade, discovers the pregnancy is false, and Jade kills her"
+    }
+   ],
+   "revealed_late": "yes",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "partly",
+   "evidence": "Isn't it time to stop with these witch doctors?",
+   "stance": "against",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Jade offers herself in Bea's place"
+    },
+    {
+     "slot": "stance",
+     "quote": "a doula's what? Two hours online for a certificate?"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "She then finds her jewellery in Bea's bag and dismisses her",
+   "caused_by": [
+    5,
+    8
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "practice_status": "not_applicable",
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "beneficiary": [
+    "HA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Lisa confronts Jade, discovers the pregnancy is false, and Jade kills her",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KJ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JA",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "finds at her veterinary clinic that she has been on \"maternity leave\", and reads Riley's notes on a patient: depression, fostered, abusive upbringing, possible PTSD, risk of postpartum illness, father \"Caleb\"",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "beneficiary": [
+    "HA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Jade drugs Joe's coffee and knocks him out with the flask as Hailey goes into early labour",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "reproduction",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "MI",
+     "role": "affected",
+     "consent": "proxy",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Bea, back at her side, says the baby is coming and delivers the girl, Mia, at home",
+   "caused_by": [
+    5
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "HA",
+    "MI"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MI",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "HA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "failed",
+   "evidence": "Jade attacks Bea, takes the baby, calls her Dawn and presents her to Caleb as theirs, planning to move to Texas",
+   "caused_by": [
+    2,
+    13
+   ],
+   "purpose": [
+    "bond",
+    "acquire"
+   ],
+   "beneficiary": [
+    "JA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KJ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Jade says she killed Riley, whom she blames for her miscarriage",
+   "stance": "not_applicable",
+   "caused_by": [
+    3,
+    14
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "revealed_late": "yes",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 16,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MI",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "HA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Hailey strikes her with a hammer and recovers the baby",
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "beneficiary": [
+    "MI",
+    "HA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 17,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Jade is also charged with Lisa's murder",
+   "caused_by": [
+    3,
+    10,
+    16
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Kills Riley and Lisa; caught."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "HA",
+   "relation": "genetic_parent_of",
+   "b": "MI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "delivers the girl, Mia, at home"
+  },
+  {
+   "a": "HA",
+   "relation": "genetic_sibling_of",
+   "b": "NI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Her sister Nicole urges a home birth"
+  },
+  {
+   "a": "HA",
+   "relation": "partner_of",
+   "b": "JO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "A doctor shows Hailey and Joe a healthy baby"
+  },
+  {
+   "a": "CA",
+   "relation": "partner_of",
+   "b": "LI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Caleb, Lisa's husband"
+  },
+  {
+   "a": "JA",
+   "relation": "genetic_parent_of",
+   "b": "LB",
+   "known_at_start": "secret_to_others",
+   "revealed_late": "yes",
+   "changes": [],
+   "evidence": "Riley's earlier care of Jade, whose pregnancy ended in miscarriage"
+  },
+  {
+   "a": "CA",
+   "relation": "genetic_parent_of",
+   "b": "LB",
+   "known_at_start": "secret_to_others",
+   "revealed_late": "yes",
+   "changes": [],
+   "evidence": "The man who got Jade pregnant after a single night is Caleb"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "normalised",
+  "access": "universal",
+  "realism": "real",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ }
+}

@@ -82,3 +82,16 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     8. A passing mention of genetics: the same rule as for the genetics works (`docs/agent_docs/evaluate_titles.md`): the work is in the group, marked as a
        mention, and its portrayal is not judged. Nothing changes. A work in more than one list is no problem.
     9. Lay people are not medical practitioners: they are not listed or judged as such.
+14. **After the first half** (2026-12-26). The curator's answers:
+    1. Experiments that are neither medicine nor genetics (*The Devil Bat*, *Biotherapy*): left out.
+    2. A cure that only undoes the harm of the same science: the rule stays. In *Return to the Underground* genetics is negative and medical research positive.
+    3. No coding is ever changed by hand, whatever the curator thinks of one work: a disagreement is a reason to rethink a rule. *Les libertines* stays as
+       coded (medicine negative).
+    4. **Rule to rethink, open:** whether a good practitioner who achieves nothing makes the portrayal mixed. The curator would call *Les libertines* mixed;
+       *Ankur Arora Murder Case* is a similar work. Not before both halves are settled, since the rules are frozen; it would have to hold for genetics too
+       (287 of its 512 negative portrayals have a scientist the work approves of; without batch 3, series counted by units).
+15. **Beings made from dead bodies** (2026-12-26, from *Young Frankenstein*). The curator: using corpses is not genetics. Making a being out of dead bodies is medical research when
+    somebody experiments to do it, and otherwise belongs to no field; it is genetic only if the story puts it in genetic terms. An exchange of minds in such an
+    experiment is not psychiatry (the rule on brain surgery to change the mind stays, for lobotomies and the like). *Young Frankenstein* and *Boltneck*: medical research,
+    central. The shared sheets were corrected once, with the curator's approval, before the facts of `run_i`; no work of `run_h` is affected. **Open:** the
+    genetics works coded with the old rule (*Flesh for Frankenstein*), whose sheets in `docs/agent_docs/` are unchanged.

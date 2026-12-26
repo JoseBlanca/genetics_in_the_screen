@@ -1,0 +1,55 @@
+{
+  "imdb_id": "tt1353097",
+  "agent": "scope-b13-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical_research",
+      "relevance": "central",
+      "identification": "no",
+      "content": "Holloway's clinic infects healthy people with HIV to try a firm's new vaccine; uncovering this is the mystery, and without it there is no story."
+    },
+    {
+      "field": "genetic",
+      "relevance": "central",
+      "identification": "no",
+      "content": "HIV is held at the clinic and deliberately injected into healthy people (a laboratory-held pathogen); the infections are the crime that Louise uncovers."
+    },
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "The clinic tests for HIV and cares for people with AIDS, and gives test results to people it has infected. Without it the trial has no cover and no subjects, and Henrik and Lucinda would not meet there."
+    }
+  ],
+  "groups": [
+    "genetics"
+  ],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A mother investigates her son's death and uncovers a secret vaccine trial on healthy Africans who are infected with HIV on purpose. The trial is the mystery and its solution, so medical_research is central. The virus kept at the clinic and injected counts as a laboratory-held pathogen, which puts the work in the genetics group although no one speaks of genes. The AIDS clinic's testing and care are the setting and cover of the crime, so medical is relevant.",
+  "evidence": [
+    "[dialogue] \"They injected them with HIV virus!\"",
+    "[dialogue] \"First they get the vaccine, and then they were infected with HIV virus to see if the vaccine worked!\"",
+    "[dialogue] \"There we can find both the vaccines and the virus.\"",
+    "[dialogue] \"Röprox makes vaccines and lately has been testing them on humans in Xai Xai.\"",
+    "[dialogue] \"This is for the mobile HIV testing.\""
+  ],
+  "doubts": [
+    {
+      "question": "Does HIV held for a vaccine trial count as genetic, when the story never speaks of genes?",
+      "scenes": "Lucinda explains the second injection; \"both the vaccines and the virus\" are at the clinic",
+      "chose": "yes: the sheet counts a virus held in a laboratory even when it is not said to be modified"
+    },
+    {
+      "question": "Is genetic central or relevant?",
+      "scenes": "The infections explain Umbi's positive result, and Louise believes Henrik was infected by the second injection too",
+      "chose": "central: uncovering the injected virus is the mystery's solution; relevant would fit if only the vaccine trial counted as the premise"
+    },
+    {
+      "question": "Is medical relevant or a mention?",
+      "scenes": "Mobile testing day, tour of the clinic, Umbi's result",
+      "chose": "relevant: the testing and care recruit the subjects and give Louise her main clue"
+    }
+  ]
+}

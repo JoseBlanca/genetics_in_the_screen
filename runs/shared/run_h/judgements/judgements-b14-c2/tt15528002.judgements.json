@@ -1,0 +1,323 @@
+{
+ "imdb_id": "tt15528002",
+ "analyst": "judgements-b14-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Parasuram tries to end the unborn Gayathri's life"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Parasuram gives his wife abortion pills without her knowledge"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PA",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "condemned over the secret pills, but the work endorses the later acts that change how it sees him (J4), so not pre-filled; see changes",
+   "evidence": {
+    "actions": [
+     1,
+     12,
+     14
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "TI",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the guide whose lessons the story proves right",
+   "evidence": {
+    "actions": [
+     4,
+     12
+    ],
+    "relations": [],
+    "dossier": [
+     "The child you wanted to kill has saved your dignity"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "Time speaks for the work and the story backs the lesson: the child he tried to abort is the one who helps him",
+   "evidence": {
+    "actions": [
+     1,
+     12
+    ],
+    "relations": [],
+    "dossier": [
+     "The child you wanted to kill has saved your dignity"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PB",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "spoken of only as an impulsive act that is regretted for life, by the figure the work proves right",
+   "evidence": {
+    "actions": [
+     1,
+     12
+    ],
+    "relations": [],
+    "dossier": [
+     "Aborting impulsively and then weeping lifelong"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the granted time runs out; no agent, and the death is accepted rather than judged",
+   "evidence": {
+    "actions": [
+     4,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the good that comes of his death, told in the closing text",
+   "evidence": {
+    "actions": [
+     14
+    ],
+    "relations": [],
+    "dossier": [
+     "5 people have been given a new lease of life"
+    ]
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "a drug is given to end a pregnancy: an act of the practice, though by a layman and in secret"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": -1,
+   "reason": "argues against abortion, a practice of the field"
+  },
+  {
+   "element": "participant",
+   "ref": "PB",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the practice itself"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a death with no agent and no act of medicine"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "organ transplant, an act of the practice"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "PA",
+   "unit": "not_applicable",
+   "ending_action": 13,
+   "fate_earned": "no",
+   "fate_just": "unmarked",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [
+  {
+   "participant": "PA",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "after": 12,
+   "because_of": [
+    12,
+    14,
+    "development"
+   ]
+  }
+ ],
+ "scientists": [
+  {
+   "participant": "D1",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "An unnamed doctor who attends Parasuram after the accident and had found all his vital signs down [dialogue]. When he gets up, the doctor cannot believe it and calls it \"definitely a miracle\" [dialogue]. The doctor proposes two days of observation and an MRI, which Parasuram declines [dialogue], and asks him not to discuss the matter outside because the hospital's reputation is at stake [dialogue]. The story treats the doctor as a passing figure whose knowledge cannot reach what Time has done. Manner, private life and what becomes of the doctor are not shown.",
+   "evidence": {
+    "actions": [
+     3,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "D2",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "An unnamed doctor who treats Easwari after her collapse [dialogue]. The doctor explains the findings (no clot, a fall from imbalance), asks about her medicines and diagnoses Parkinson's disease [dialogue]. The doctor names deep brain stimulation in the United States as the treatment, and warns that delay brings complications and that it is costly [dialogue]. Later the doctor reports her stable but liable to relapse and asks that she not be stressed [dialogue]. The family acts on the advice; whether the treatment is given is not shown. Manner and private life are not shown.",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "GH",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The government hospital to which Parasuram asks that his body be given, so that its organs can be used [dialogue]. After he is declared brain dead his organs are donated, and a closing text says five people got a new life [dialogue]. The story presents this as the good that comes of his death. No one of its staff is described in the sources, which say nothing more.",
+   "evidence": {
+    "actions": [
+     14
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "positive",
+   "reason": "the organs give five people a new life and Easwari is diagnosed and kept stable; the secret pills fail and their wrong is the husband's"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "positive",
+   "reason": "Doctors are shown as competent and attentive in small scenes: they examine, explain and advise a treatment the family acts on, and the closing text celebrates the organ donation that saves five people. Abortion is condemned, but through a husband who gives pills in secret, not through those who practise medicine. That thread is one lesson among several and does not outweigh the rest."
+  }
+ ],
+ "doubts": [
+  "PA: neither MV entry has outcome redeemed, though the work endorses his later acts (he accepts his daughter's marriage, confesses, gives his organs); J4 applied, condemned with a change to endorsed",
+  "PA, change: the acts of the turn (accepting Veena, breaking off the wedding, the confessions) are not coded, so it is placed after act 12, the last coded act before them",
+  "action 12 and PB: the condemnation of abortion rests on Time's lines about impulsive abortions; it could be read as aimed at the secrecy and impulse only",
+  "action 5: a declined MRI is coded as the patient's discover; left out, the work takes no view of it"
+ ],
+ "proposals": []
+}

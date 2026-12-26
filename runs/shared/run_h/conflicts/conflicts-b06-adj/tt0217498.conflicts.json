@@ -1,0 +1,196 @@
+{
+  "imdb_id": "tt0217498",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "early Alzheimer's takes Diane's and Albert's minds",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "DM",
+        "AL"
+      ],
+      "acts": [
+        1,
+        12
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "lost",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KD",
+            "KA"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "care in a facility against the patient's own life outside it",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "kin",
+          "at_stake": "the safety and care of a patient who no longer knows his family",
+          "bearers": [
+            "LI"
+          ],
+          "acts": [
+            13
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "Diane's life at home, not put away in a facility",
+          "bearers": [
+            "DM"
+          ],
+          "acts": [
+            15,
+            16
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "dossier": [
+          "You're planning to put me in a facility, aren't you?"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [
+              "LI genetic_sibling_of AL"
+            ],
+            "abstract": [
+              "CF"
+            ]
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "Diane with Alzheimer's is still Diane",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "body",
+          "whose": "not_applicable",
+          "at_stake": "she stays Diane whatever the illness takes",
+          "bearers": [
+            "DM"
+          ],
+          "acts": []
+        },
+        {
+          "value": "mind",
+          "whose": "not_applicable",
+          "at_stake": "she is lost with her memory and thoughts",
+          "bearers": [],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_1",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          12,
+          17
+        ],
+        "dossier": [
+          "Still Diane. Diane with Alzheimer's, but Diane."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ],
+        "situation": "changed"
+      }
+    }
+  ],
+  "doubts": [
+    "NV outcome: Diane is still herself at the end; survived_at_cost is arguable for her alone",
+    "MT-D2: Jack is only accused of planning the facility; the guarding side rests on Linda's placing of Albert, shown as an ordinary step",
+    "MT-D2: the family's objections to the Minneapolis trip (action 10) are reported without their grounds, so they carry nothing",
+    "AC-G2: the claim has no action or idea in the facts; at that point she still has much of her mind, so pole_2 is arguable",
+    "Diane hiding the diagnosis from Jack (action 5): no reason for the veil is given, no entry",
+    "Whether Jack will stand by her (actions 11, 17): no good of his is argued against it, no entry"
+  ],
+  "adjudication": [
+    {
+      "code": "NV",
+      "conflict": "early Alzheimer's takes Diane's and Albert's minds",
+      "issue": "outcome",
+      "analyst_1": "lost",
+      "analyst_2": "survived_at_cost",
+      "decision": "lost",
+      "reason": "The loss happens to Albert, who no longer knows his sister (action 12), and is stated as certain for Diane ('I'm going to die in a very degrading, horrible way'); the drug only relieves symptoms."
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "care in a facility against the patient's own life outside it",
+      "issue": "participants",
+      "analyst_1": "welfare borne by LI and FA",
+      "analyst_2": "welfare borne by LI",
+      "decision": "LI",
+      "reason": "Only Linda acts for the guarding side (action 13); the family's objections to the trip are given in one line without saying that they guard her welfare."
+    }
+  ]
+}

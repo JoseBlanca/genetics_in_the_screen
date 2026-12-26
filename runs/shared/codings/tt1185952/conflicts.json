@@ -1,0 +1,240 @@
+{
+ "imdb_id": "tt1185952",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Jill kills Auerbach as the study is about to end",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "JI"
+   ],
+   "victims": [
+    "AU"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     13
+    ],
+    "dossier": [
+     "My career was over."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "JI works_under AU"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the control rats killed to hide that the drug fails",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "JI"
+   ],
+   "victims": [
+    "BF"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     10,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "fraud",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "the janitor's son has a rare cancer",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "SO"
+   ],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     9,
+     11,
+     12
+    ],
+    "dossier": [
+     "their son, who has a rare cancer"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [
+      "AB genetic_parent_of SO"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "laboratory animals used to find a cancer drug",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "dignity",
+     "whose": "group",
+     "at_stake": "the animals' lives, not to be spent as tools",
+     "bearers": [
+      "DE"
+     ],
+     "acts": [
+      2
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "the_many",
+     "at_stake": "a drug for people with cancer",
+     "bearers": [
+      "AU",
+      "BF"
+     ],
+     "acts": [
+      1,
+      7
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     7
+    ],
+    "dossier": [
+     "care more about animals than humans"
+    ]
+   },
+   "other": {
+    "framing_disputed": "yes",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "PR",
+       "ID"
+      ]
+     }
+    ],
+    "user_relation": "scientist"
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare, claimed_good: esteem ('My career was over') or her own welfare (seven years' work wasted)",
+  "MV-knowledge, victims: that the owner did not know of the poor result is inferred; Jill also lets Betsy and the janitor take the blame, not coded apart",
+  "NV: the boy is hardly shown; the struggle is his father's (the pills, the false confession, the paper given up)",
+  "MT-C1 or no entry: both sides are argued only in talk with the detectives, and the case is solved without returning to the question",
+  "the end of the pills for the boy: no violation, since no agent is given and the judgement is only hinted ('Sometimes evidence gets misplaced')",
+  "Auerbach's cruelty and the harassment complaint are off the thread"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "the control rats killed to hide that the drug fails",
+   "issue": "participants",
+   "analyst_1": "victims BF, CR",
+   "analyst_2": "victims BF",
+   "decision": "victims BF",
+   "reason": "Crews is the one who sees through the killing of the control rats (action 10), not someone it harms; Brenford owns the study whose result is falsified."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the control rats killed to hide that the drug fails",
+   "issue": "vice",
+   "analyst_1": "cover-up",
+   "analyst_2": "fraud",
+   "decision": "fraud",
+   "reason": "What is hidden is not a wrong but a poor result, and the enrichment says the study's 'result is falsified by killing the control rats'."
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "laboratory animals used to find a cancer drug",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers AU, BF",
+   "analyst_2": "pole 2 bearers AU, JI, BF",
+   "decision": "pole 2 bearers AU, BF",
+   "reason": "Jill speaks of the study only as her career and her seven years (enrichment), never of the sick whose welfare the pole holds."
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "laboratory animals used to find a cancer drug",
+   "issue": "framing_disputed",
+   "analyst_1": "no",
+   "analyst_2": "yes",
+   "decision": "yes",
+   "reason": "The work stages the dispute itself: the activists call the lab 'a death camp' while a colleague calls Auerbach 'a hero' who tried to cure cancer (enrichment)."
+  }
+ ]
+}

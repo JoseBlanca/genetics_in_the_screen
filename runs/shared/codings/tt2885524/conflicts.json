@@ -1,0 +1,191 @@
+{
+ "imdb_id": "tt2885524",
+ "entries": [
+  {
+   "code": "MV-freedom",
+   "conflict": "Valerie tranquillised at the husband's urging, against Valerie's will",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "RT",
+    "HB",
+    "US"
+   ],
+   "victims": [
+    "VS"
+   ],
+   "acts": [
+    8,
+    9
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "dossier": [
+     "I don't want to relax!"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "coercion",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HB partner_of VS"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "The pills leave Valerie feeling nothing",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "RT",
+    "HB"
+   ],
+   "victims": [
+    "VS"
+   ],
+   "acts": [
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     8,
+     10
+    ],
+    "dossier": [
+     "I've been taking the pills you gave me and I... I don't feel anything at all..."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "neglect",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HB partner_of VS"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "Jean marries without telling Richard that there is no baby",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "belonging",
+     "whose": "partner",
+     "at_stake": "the honesty owed to her husband",
+     "bearers": [
+      "RT"
+     ],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "her marriage and her future",
+     "bearers": [
+      "JE",
+      "OP"
+     ],
+     "acts": [
+      3
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4
+    ],
+    "dossier": [
+     "He says they are married now and meant for each other, but is angry with Otto, who promises to show him one day why he did it"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [
+       "JE partner_of RT"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-freedom rather than MT-D2: the case for calming Valerie is voiced by the husband whose affair causes the distress, a doctor who says he is not a psychiatrist and a speaker who says women need to be tamed; not granted",
+  "both MV: what follows Valerie's last scene is not told (no_ending is the alternative outcome)",
+  "MT-D3: MV-knowledge (claimed good belonging) is the alternative, if Richard's anger is read as the work's condemnation",
+  "MT-D3: Richard's reproach is not an action in the facts, so pole 1 has a bearer and no act",
+  "the secret abortions against the law are only spoken of here (the argument is in the recap of episode 1): no entry",
+  "Valerie's attack on Jenny Gilbert, the affair and the inspector's blackmail are off the threads"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-freedom",
+   "conflict": "Valerie tranquillised at the husband's urging, against Valerie's will",
+   "issue": "outcome",
+   "analyst_1": "prevails",
+   "analyst_2": "unpunished",
+   "decision": "prevails",
+   "reason": "The harm to freedom is the overriding of Valerie's refusal, intended and done (action 8, consent overridden; Valerie takes the pills), and nobody pays; only the numbness is unintended."
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "Jean marries without telling Richard that there is no baby",
+   "issue": "code",
+   "analyst_1": "MV-knowledge (violators JE, OP; victim RT; claimed_good belonging; outcome defeated)",
+   "analyst_2": "MT-D3 (answer open, mode opposition)",
+   "decision": "MT-D3 as analyst 2 codes it",
+   "reason": "A secret kept for the keeper's own interest is MV-knowledge only when condemned (§6.3); here Richard is angry with Otto but says the two are meant for each other, and Otto promises to show him why (dossier)."
+  }
+ ]
+}

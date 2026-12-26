@@ -1,0 +1,201 @@
+{
+ "imdb_id": "tt0764037",
+ "entries": [
+  {
+   "code": "MV-dignity",
+   "conflict": "the army uses Bill in a secret drug experiment without telling him",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "US"
+   ],
+   "victims": [
+    "BI"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     6,
+     8
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BI member_of US"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the army lies to Bill about the shots and blacks out his chart",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "US"
+   ],
+   "victims": [
+    "BI"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BI member_of US"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "what made Bill what he is: the army's shots or himself",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "the shots put into his body took his looks, hair and confidence",
+     "bearers": [
+      "BI",
+      "HH"
+     ],
+     "acts": [
+      7
+     ]
+    },
+    {
+     "value": "will",
+     "whose": "not_applicable",
+     "at_stake": "his faults are his own doing",
+     "bearers": [
+      "BI"
+     ],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "will",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     7,
+     8
+    ],
+    "dossier": [
+     "Bill is crushed that he was not even worth experimenting on and that everything is his own fault"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KP"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-dignity: the ending turns the wrong into a joke (sugar water, 'the government never tested on you'); kept because Bill was injected for years under a lie and learning it drives the plot",
+  "MV-dignity, outcome unpunished: nobody pays, and with a placebo the use was only partly done",
+  "claimed_good security: the file's aim, commandos against a Communist invasion, told as absurd",
+  "MV-knowledge, outcome: the facts give the concealment success failed, since Dale reads the file; unpunished is the alternative",
+  "AC-H1, pole 1: a drug injected into the body is read as nature; nurture, as an outside circumstance, is the alternative",
+  "AC-H1, pole 2: acts empty because Bill's conclusion that it is his own fault has no action in the facts; the dossier line carries it",
+  "AC-H1, borne_out will: rests on Bill's conclusion, which nothing contests; not_nature is the alternative"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-dignity",
+   "conflict": "the army uses Bill in a secret drug experiment without telling him",
+   "issue": "framing_disputed",
+   "analyst_1": "yes",
+   "analyst_2": "no",
+   "decision": "no",
+   "reason": "Hank's 'they had a good reason' and 'it was a different time' (enrichment) are passing lines, and in the dossier he later blames the government himself, so no dispute is staged."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the army lies to Bill about the shots and blacks out his chart",
+   "issue": "outcome",
+   "analyst_1": "prevails",
+   "analyst_2": "unpunished",
+   "decision": "prevails",
+   "reason": "Bill was kept in ignorance from the shots of 1982-84 until Dale's break-in, so the intended deception was done, and the dossier shows no cost to the army from the exposure (sheet §7, outcome order)."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "what made Bill what he is: the army's shots or himself",
+   "issue": "poles",
+   "analyst_1": "pole 1 nurture",
+   "analyst_2": "pole 1 nature",
+   "decision": "pole 1 nature",
+   "reason": "Bill's claim in the dossier is that the shots took away his body, hair and confidence: a change put into the body, like the appendix's spider's bite, not an upbringing."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "what made Bill what he is: the army's shots or himself",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers BI, HH, DG",
+   "analyst_2": "pole 2 bearer BI",
+   "decision": "pole 2 bearer BI",
+   "reason": "In the dossier Dale and Hank only reveal and explain the placebo (action 8); that everything is his own fault is Bill's conclusion alone."
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+  "imdb_id": "tt11580602",
+  "entries": [
+    {
+      "code": "MV-dignity",
+      "conflict": "Sue coerces her student Brad into being a human subject of the secret gene-editing trial",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SU"
+      ],
+      "victims": [
+        "BR"
+      ],
+      "acts": [
+        4,
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          6,
+          12,
+          13,
+          14,
+          16,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "BR works_under SU"
+          ],
+          "abstract": [
+            "PR"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Brad is killed because he threatened to expose the sisters",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SU",
+        "AM"
+      ],
+      "victims": [
+        "BR"
+      ],
+      "acts": [
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          7,
+          13,
+          15,
+          16
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "BR works_under SU",
+            "SU genetic_sibling_of AM"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the sisters hide what the lab studies and on whom, and Ambrosia poses as Sue",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SU",
+        "AM"
+      ],
+      "victims": [
+        "KB",
+        "JE",
+        "MC"
+      ],
+      "acts": [
+        8,
+        9
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          8,
+          9,
+          13,
+          15,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "SU genetic_sibling_of AM"
+          ],
+          "abstract": [
+            "KN"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Huntington's disease is killing the twin sisters",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "SU",
+        "AM"
+      ],
+      "acts": [
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          5,
+          15
+        ],
+        "dossier": [
+          "I'm living a death sentence."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "SU shares_genome_with AM"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MT-A1",
+      "conflict": "Jenny's hope of cutting out the gene behind her father's dementia against keeping him as he is",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "received_order",
+          "whose": "nature",
+          "at_stake": "her father left as he is, 'flawed and intact'",
+          "bearers": [
+            "JE"
+          ],
+          "acts": [
+            18
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "kin",
+          "at_stake": "a gene-editing cure for his dementia",
+          "bearers": [
+            "JE",
+            "AM"
+          ],
+          "acts": [
+            10,
+            11
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [
+          10,
+          11,
+          15,
+          18
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {
+            "relations": [
+              "GO genetic_parent_of JE"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "GO genetic_parent_of JE"
+            ],
+            "abstract": [
+              "ID"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-dignity or MT-C1: the sisters' wish for a cure is shown with some sympathy, but nobody uncondemned accepts using Brad for it; coded as a violation",
+    "MV-dignity, violator: Ambrosia is only suspected of having paid for the human trial, so she is not listed",
+    "MV-welfare, violator: each sister confesses and the killer is not told; both are listed, as in the fact coding",
+    "MT-A1 or no entry: 'isn't guaranteed' is prudence about risk, but 'I'd rather have him flawed and intact' accepts the natural harm (K3a)",
+    "the sisters' injections into each other open no entry of their own: both agree, and the harm to Sue is evidence in the NV; an MV-welfare for recklessness was considered ('We should've run more animal trials')",
+    "no WK: a 'leap of faith' is set against more animal trials only in passing lines, with no bearer for the rigorous way",
+    "NV, outcome: no_ending because the death is foretold and the treatment ends with the arrest; lost was the alternative"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "imdb_id": "tt0620034",
+  "agent": "scope-b09-c2",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical_research",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Arthur, enrolled in a psoriasis drug trial, secretly puts the experimental pills in Veronica's coffee and watches her for side effects; without it the whole subplot goes, while the house plot stands."
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Spence recalls being rushed to the emergency room after a trial drug closed his windpipe; without it nothing changes."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The main plot, buying and reselling a dead neighbour's house, has no field. The episode's subplot is a drug trial: Arthur tries the experimental pills on an unknowing woman and collects her symptoms until she finds out. It is a full storyline, so medical_research is relevant.",
+  "evidence": [
+    "\"I signed up for a drug trial, but I can't seem to read the small print.\" [dialogue]",
+    "\"I was afraid of the side effects, so I've been putting the pills in your coffee.\" [dialogue]",
+    "\"To think I actually thought you cared about me, when all the time I was just your lab rat.\" [dialogue]"
+  ],
+  "doubts": [
+    {
+      "question": "Is a trial participant dosing someone else, for his own safety, medical_research?",
+      "scenes": "Arthur's coffees with Veronica, his questions about symptoms, the request for a stool sample and the confession.",
+      "chose": "Yes: an experimental drug is tried on a person to learn its effects; what is done decides, not the job title."
+    },
+    {
+      "question": "Does Spence's emergency visit count as a medical act?",
+      "scenes": "\"They had to rush me to the emergency room.\"",
+      "chose": "medical, mention: emergency care that is only spoken of."
+    }
+  ]
+}

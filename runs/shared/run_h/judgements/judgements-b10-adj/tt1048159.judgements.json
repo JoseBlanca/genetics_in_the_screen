@@ -1,0 +1,400 @@
+{
+ "imdb_id": "tt1048159",
+ "analyst": "judgements-b10-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-belonging",
+     "conflict": "Young-su, made well by Eun-hee's care, abandons her sick"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "YS",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "judged over the violating act, before his return (J4): once well, he leaves the sick woman who cared for him",
+   "evidence": {
+    "actions": [
+     11,
+     12
+    ],
+    "relations": [
+     "EH partner_of YS"
+    ],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "EH",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "loving and generous to the end, she makes him well and forgives him",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     13
+    ],
+    "relations": [],
+    "dossier": [
+     "She silently forgives him and dies."
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "death by illness, with no agent to judge",
+   "evidence": {
+    "actions": [
+     2,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "main act of the field: the regime under which both improve, and the place he goes back to when all is lost",
+   "evidence": {
+    "actions": [
+     4,
+     9,
+     14
+    ],
+    "relations": [],
+    "dossier": [
+     "Their health improves"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "care given out of love, which makes him better at a cost to herself",
+   "evidence": {
+    "actions": [
+     7,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "giving up the regime for drink is shown as his ruin",
+   "evidence": {
+    "actions": [
+     11,
+     12
+    ],
+    "relations": [],
+    "dossier": [
+     "his cirrhosis relapses"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "she is warned that a patient cannot give the help she needs; her care does make him well, but it does not last and he leaves her",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     7,
+     11,
+     12
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "nursing and treating the residents"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "nursing a sick man with herbs and a healthy life"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a patient gives up his treatment, and the work does not fault the treatment (D2b)"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "the end of a love affair, no act of the field"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "the illness itself (D2)"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "proposes caring for a patient by living together"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "EH",
+   "unit": "not_applicable",
+   "ending_action": 13,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "NV",
+     "conflict": "Eun-hee's lung disease"
+    },
+    {
+     "code": "MV-belonging",
+     "conflict": "Young-su, made well by Eun-hee's care, abandons her sick"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     7,
+     12,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "YS",
+   "unit": "not_applicable",
+   "ending_action": 13,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-belonging",
+     "conflict": "Young-su, made well by Eun-hee's care, abandons her sick"
+    },
+    {
+     "code": "NV",
+     "conflict": "Eun-hee's lung disease"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     11,
+     12,
+     13
+    ],
+    "relations": [],
+    "dossier": [
+     "Having lost everything, he returns to the countryside"
+    ]
+   }
+  }
+ ],
+ "changes": [
+  {
+   "participant": "YS",
+   "unit": "not_applicable",
+   "value": "contested",
+   "after": 13,
+   "because_of": [
+    13,
+    "development"
+   ]
+  }
+ ],
+ "scientists": [
+  {
+   "participant": "DI",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "description": "Those who run the \"House of Hope\", a rural sanatorium; the cast list has a \"director of a nursing home\", and which lines are theirs is not labelled [enrich_1][dialogue]. They lead the residents in exercise, vegetable growing, healthy food, breathing and group laughter, with no smoking or drinking, calling on the diseases to leave [dialogue]. The tone is cheerful: \"Smile for me. It's the greatest medicine.\" [dialogue]. The place is established, with residents of many years, and Young-su begins to recover there [dialogue][enrich_1]. A resident with lung cancer kills himself, and an unidentified voice calls someone \"a quack\", but the sources do not tie the insult to them [dialogue]. It is to them that Young-su returns alone at the end [enrich_1].",
+   "evidence": {
+    "actions": [
+     4,
+     14
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "DC",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "Whoever gives the check-up tells Young-su that his albumin is almost normal and Eun-hee that her scan shows she has not got worse [dialogue]. The advice is plain: \"Stay on the medication and do not drink.\" [dialogue]. Events prove it right, since he drinks again and relapses [enrich_1]. The facts also give these doctors the treatment of Eun-hee after her collapse, from which she recovers, but the sources do not say who treated her [dialogue]. Nothing else about them is shown.",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "positive",
+   "reason": "the sanatorium's regime, the medication and Eun-hee's care bring him almost to health and hold her illness for a time; the relapse comes from his drinking and her death from the disease"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "positive",
+   "reason": "The sanatorium's simple regime, the doctors' medication and the care the two patients give each other do them good: he nearly recovers and she does not get worse. He falls ill again only when he gives all this up, against the doctors' advice, and he goes back to the sanatorium at the end. Eun-hee dies of her disease and not of her care, and an angry cry of \"quack\" from an unidentified speaker is not taken up by the story."
+  }
+ ],
+ "doubts": [
+  "YS after the turn: contested against endorsed; the entry says redeemed, but no words of regret are reported and he ends alone",
+  "the return that begins the turn is not coded as an act of its own (it is told within action 13)",
+  "YS, fate_just: his loss comes from her natural illness; read as deserved because the work sets it after his abandonment and ruin",
+  "EH is not a practitioner: a fellow patient and lover who nurses is lay in medicine, though her care is the main treatment of the story",
+  "action 4: the suicide of the resident with lung cancer and the 'quack' outburst could weigh against the sanatorium; the sources tie neither to its care",
+  "action 13: whether his leaving hastens her death is not said in the sources"
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "judgement",
+   "ref": "ID",
+   "issue": "value",
+   "analyst_1": "contested",
+   "analyst_2": "endorsed",
+   "decision": "contested",
+   "reason": "The work shows both sides: a voice warns Eun-hee that another patient 'can't give you help that you need' (action 5), her care makes him well (action 7), then he relapses and leaves her (11, 12); the facts give the idea borne_out mixed."
+  },
+  {
+   "item": "judgement",
+   "ref": "DI",
+   "issue": "presence",
+   "analyst_1": "endorsed (direction 1)",
+   "analyst_2": "not listed",
+   "decision": "dropped",
+   "reason": "No central entry's acts nor the minimum set cite their acts, and the work's view of them as people is not clear: the enrichment cannot tell which lines are theirs and has a reviewer call sanatorium characters eccentric; their work is judged in action 4."
+  },
+  {
+   "item": "change",
+   "ref": "YS",
+   "issue": "evidence",
+   "analyst_1": "after 13, because of 13 and 14",
+   "analyst_2": "after 12, because of 11, 12 and development",
+   "decision": "after 13, because of 13 and development",
+   "reason": "The entry reads the redemption from his return and mourning, and the facts tell the return, her forgiveness and her death within action 13, the coded act that brings the change; action 14 comes after it."
+  }
+ ]
+}

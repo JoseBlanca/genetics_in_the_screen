@@ -1,0 +1,215 @@
+{
+  "imdb_id": "tt0277705",
+  "entries": [
+    {
+      "code": "MT-C1",
+      "conflict": "one man killed for the agent in his body, to stop an epidemic",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "dignity",
+          "whose": "one_person",
+          "at_stake": "Bill's life and his say over his own body",
+          "bearers": [
+            "AJ",
+            "BT"
+          ],
+          "acts": [
+            10,
+            13,
+            16
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "the_many",
+          "at_stake": "the lives of the sick, Ann's sister among them",
+          "bearers": [
+            "AJ",
+            "OF",
+            "MG",
+            "BT"
+          ],
+          "acts": [
+            12,
+            14,
+            17
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [
+          4,
+          6,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "dossier": [
+          "Let a thousand people die per day so a mentally deranged relic can live for another two weeks?"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "MY genetic_sibling_of AJ"
+            ],
+            "abstract": [
+              "IS"
+            ]
+          }
+        ],
+        "user_relation": "scientist"
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Bill is told he is deluded and kept from what he is held for",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "AJ",
+        "HD",
+        "IN"
+      ],
+      "victims": [
+        "BT"
+      ],
+      "acts": [
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          7,
+          9,
+          10,
+          13,
+          15,
+          16
+        ],
+        "dossier": [
+          "Left a few details out yesterday, didn't you?"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {
+          "AJ": "redeemed",
+          "HD": "prevails",
+          "IN": "prevails"
+        },
+        "torn": "yes",
+        "cites": {
+          "relations": [
+            "AJ member_of IN",
+            "HD member_of IN"
+          ],
+          "abstract": [
+            "KT",
+            "KB"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "the epidemic, in Ann's sister and the many",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "MY",
+        "PO"
+      ],
+      "acts": [
+        4
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          11
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "MY genetic_sibling_of AJ"
+          ],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MT-C1 answer: compromise is arguable, since he is told the truth and offers the agent as a present",
+    "MT-C1: MT-B3 considered as a second entry; the count is one line (a thousand deaths a day), while the film dwells on consent and on how he is used",
+    "MT-C1: Bill bears pole 2 by offering the agent, told in the dossier; the facts have no act of his for it (action 17 has Ann as its agent)",
+    "Confinement (action 6) and failed flight (action 10): a captivity kept only for the use, no MV-freedom entry (K7)",
+    "NV source: the origin of the 'environmental viral syndrome' is not told; unknown is arguable",
+    "Sherry consigning Bill to the cryogenics programme (action 3): the dossier shows no judgement of it, no entry"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-C1",
+      "conflict": "one man killed for the agent in his body, to stop an epidemic",
+      "issue": "answer",
+      "analyst_1": "compromise",
+      "analyst_2": "open",
+      "decision": "open",
+      "reason": "A compromise would keep his dignity, but he gives the agent as a captive told that consent can be forced (action 17: coerced), and Ann both gives the injection and says she thought of getting him out; the facts leave the idea (IS) open too."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Bill is told he is deluded and kept from what he is held for",
+      "issue": "outcome",
+      "analyst_1": "mixed: AJ redeemed, HD and IN unpunished",
+      "analyst_2": "mixed: AJ redeemed, HD and IN prevails",
+      "decision": "mixed: AJ redeemed, HD and IN prevails",
+      "reason": "The lie does the harm intended (he comes to say that he is crazy and that it is 1999) and lasts until the institution wants his consent; nobody pays, which the sheet's order makes prevails before unpunished."
+    },
+    {
+      "code": "NV",
+      "conflict": "the epidemic, in Ann's sister and the many",
+      "issue": "other",
+      "analyst_1": "source: natural",
+      "analyst_2": "source: unknown",
+      "decision": "source: natural",
+      "reason": "The story names the force, a viral syndrome, and nobody in it says or hints that it was made; unknown is for a harm with no agent the story knows."
+    }
+  ]
+}

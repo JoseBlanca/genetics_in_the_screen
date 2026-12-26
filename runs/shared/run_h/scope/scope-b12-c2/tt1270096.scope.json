@@ -1,0 +1,25 @@
+{
+  "imdb_id": "tt1270096",
+  "agent": "scope-b12-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "medical_research", "relevance": "central", "identification": "no", "content": "Griffin develops an invisibility serum, injects himself with it untested and stays invisible; without it there is no invisible man, no spying and no killings as told"},
+    {"field": "psychological", "relevance": "relevant", "identification": "no", "content": "Dr. Kemp hears Griffin in a session, judges that he has convinced himself he is invisible and proposes admitting him for observation; without it the frame of the story and its last killing would go"}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "Everything Griffin does follows from the serum he makes and tries on himself, a substance given to a healthy person to change him, so medical research is central. The whole story is told to Dr. Kemp in a session, and Kemp's judgement and offer of admission lead to the ending, so the field of the mind is relevant. The serum works by refractive index and electricity, with no genetic framing, so no group applies.",
+  "evidence": [
+    "dialogue (OPUS): \"I had started experimenting with an invisibility serum when I was in high school.\"",
+    "dialogue (OPUS): \"I knew that I would be the first living creature to try this out.\"",
+    "dialogue (OPUS): \"You skipped our last two sessions, Griffin.\"",
+    "dialogue (OPUS): \"I'd like to admit you to the hospital. It would just be overnight and it would strictly be for observation.\"",
+    "dossier [enrich_1]: \"a listing says psychologist\""
+  ],
+  "doubts": [
+    {"question": "Is Dr. Kemp's field psychological, psychiatric or mind_not_stated?", "scenes": "The opening and closing sessions; Kemp offers hospital admission; Jordan speaks of Griffin's \"shrink\"", "chose": "psychological: the dialogue never names the profession, but the film's listing [enrich_1] calls Kemp a psychologist. If a listing does not count as a stated profession, it should be mind_not_stated; the offer to admit him could also point to psychiatry"},
+    {"question": "Is a serum made as a physics thesis medical research?", "scenes": "The laboratory work on the orange and the self-injection", "chose": "yes: it is an experiment on oneself with a substance that changes a healthy body"},
+    {"question": "Is the field of the mind relevant or a mention?", "scenes": "The opening, the narration to Kemp, the closing session", "chose": "relevant: the killings would stand, but the frame and the ending depend on the session"}
+  ]
+}

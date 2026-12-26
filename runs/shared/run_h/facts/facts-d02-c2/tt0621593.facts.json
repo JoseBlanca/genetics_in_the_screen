@@ -1,0 +1,1215 @@
+{
+ "imdb_id": "tt0621593",
+ "title": "Blutrote Rosen",
+ "coder": "facts-d02-c2",
+ "central_conflict": "A biochemist kidnaps a cancer researcher and his family, after the researcher's two closest colleagues are murdered, to seize a new cancer drug and market it first without the usual tests, while the police try to free them.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 2, agents",
+   "chosen": "Dorner and Dr Hoffmann",
+   "alternative": "Dorner alone",
+   "why": "Hoffmann is a doctor of the ward where the drug is tested, but the files only say 'probably' of the lines on its results"
+  },
+  {
+   "where": "action 2, field",
+   "chosen": "medical and medical_research",
+   "alternative": "medical_research only",
+   "why": "the test patients are treated and studied in one act; medical is a settled mention"
+  },
+  {
+   "where": "actions 3 and 4, agent",
+   "chosen": "Malinovsky",
+   "alternative": "the two armed accomplices as a group, Malinovsky as instigator",
+   "why": "subordinates who only execute are not coded; that he ordered the murders is shown by their motive, never stated outright"
+  },
+  {
+   "where": "action 4, field",
+   "chosen": "none",
+   "alternative": "medical_research",
+   "why": "the kidnapping serves to take over a research project but carries out no practice of the field; the knowledge taken is action 5"
+  },
+  {
+   "where": "actions, the end of Malinovsky's project",
+   "chosen": "not coded; story_end of MV []",
+   "alternative": "halt of his plan by the police",
+   "why": "his plan to produce the drug was never carried out, and the dossier says his fate is not stated outright"
+  },
+  {
+   "where": "actions, the attempt to kill Dorner",
+   "chosen": "not coded",
+   "alternative": "damage failed",
+   "why": "one clause, with neither agent nor moment given, against a kidnapper who needs him alive"
+  },
+  {
+   "where": "DO, profession",
+   "chosen": "doctor",
+   "alternative": "not_applicable",
+   "why": "he is called a researcher, but patients on a ward are treated with his drug and thank him"
+  },
+  {
+   "where": "DO, affiliation",
+   "chosen": "unknown",
+   "alternative": "corporation",
+   "why": "the enrichment has only 'a man at the company gate or corridor'; his employer is not named"
+  }
+ ],
+ "fields": [
+  {
+   "field": "medical",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  },
+  {
+   "field": "medical_research",
+   "unit": "not_applicable",
+   "relevance": "central",
+   "identification": "no"
+  }
+ ],
+ "participants": [
+  {
+   "id": "DO",
+   "name": "Professor Dorner",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "freedom"
+    }
+   ],
+   "evidence": [
+    "Professor Dorner, a cancer researcher, is told that a patient has much improved",
+    "The dead are biochemists who worked for Dorner"
+   ]
+  },
+  {
+   "id": "KE",
+   "name": "the Kerns",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 3,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "**The Kerns**: biochemists, his \"closest colleagues\"; murdered"
+   ]
+  },
+  {
+   "id": "HF",
+   "name": "Dr Hoffmann",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "**Dr Hoffmann**: at the cancer ward; knows Dorner's work and whereabouts"
+   ]
+  },
+  {
+   "id": "PT",
+   "name": "the test patients",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "not_stated",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "**Test patients**, one of whom thanks Dorner"
+   ]
+  },
+  {
+   "id": "MV",
+   "name": "Vasily Malinovsky",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "his captor introduces himself as Vasily Malinovsky, a biochemist whose articles Dorner has read"
+   ]
+  },
+  {
+   "id": "FA",
+   "name": "Dorner's wife and daughter",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "not_stated",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "the other holds his wife and daughter"
+   ]
+  },
+  {
+   "id": "PO",
+   "name": "Moser, Böck and the police dog Rex",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human",
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "an Austrian police series about a police dog and the Vienna homicide unit"
+   ]
+  },
+  {
+   "id": "DR",
+   "name": "the new cancer drug",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "thing"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "development of a new cancer drug (a cytostatic) and its testing on patients"
+   ]
+  },
+  {
+   "id": "FO",
+   "name": "the formula and the working of the drug",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical_research"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "WH",
+   "name": "why the Kerns were killed and what Malinovsky wanted",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical_research"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "ID",
+   "name": "a new drug may be produced and sold without the usual tests",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical_research"
+   ],
+   "abstract": "idea",
+   "claim": "practice",
+   "polarity": "asserts",
+   "borne_out": "not_tested",
+   "decided_by": [
+    "not_applicable"
+   ],
+   "built_to_test": "no"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "yes",
+   "agents": [
+    "DO",
+    "KE"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "field": [
+    "medical_research"
+   ],
+   "patients": [
+    {
+     "id": "DR",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "expression": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "practice_status": "new",
+   "purpose": [
+    "heal"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "**The Kerns**: biochemists, his \"closest colleagues\""
+    },
+    {
+     "slot": "practice_status",
+     "quote": "The drug is new, in testing on patients and not yet on the market"
+    }
+   ],
+   "evidence": "leads the work on a new cancer drug",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 2,
+   "unit": "not_applicable",
+   "caused_by": [
+    1
+   ],
+   "backstory": "no",
+   "agents": [
+    "DO",
+    "HF"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical",
+    "medical_research"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "practice_status": "new",
+   "experimental": "yes",
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "experimental",
+     "quote": "He says the drug may reach the market in a year or a year and a half, after many more tests"
+    }
+   ],
+   "evidence": "cancer cells stopped multiplying in 96 per cent of test patients, and a patient thanks him for saving their life",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 3,
+   "unit": "not_applicable",
+   "caused_by": [
+    1
+   ],
+   "backstory": "no",
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MV"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Killers posing as flower deliverers shoot a married couple, the Kerns"
+    },
+    {
+     "slot": "motive",
+     "quote": "development \"costs billions\", he can produce it cheaper and faster without checks or government controls, and be the first"
+    }
+   ],
+   "evidence": "Dorner says the Kerns were killed so that they could not reconstruct the formula",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "unit": "not_applicable",
+   "caused_by": [
+    1
+   ],
+   "backstory": "no",
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "FA",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MV"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Malinovsky wants the drug, including the information that is only in Dorner's head and the formula"
+    }
+   ],
+   "evidence": "Two men seize Dorner's family at their weekend house. One drives off with the professor and the other holds his wife and daughter",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "unit": "not_applicable",
+   "caused_by": [
+    4
+   ],
+   "backstory": "no",
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "medical_research"
+   ],
+   "patients": [
+    {
+     "id": "MV",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "FO",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "stance": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "instigator": [
+    "MV"
+   ],
+   "beneficiary": [
+    "FA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Under threat he answers questions, then holds back: \"Find out the rest yourself.\""
+    },
+    {
+     "slot": "purpose",
+     "quote": "Works with an armed accomplice who holds the family, and threatens them"
+    }
+   ],
+   "evidence": "He questions him on side effects, remission rate and why the drug does not weaken the immune system",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "unit": "not_applicable",
+   "caused_by": [
+    4
+   ],
+   "backstory": "no",
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "stance": "for",
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MV"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "development \"costs billions\", he can produce it cheaper and faster without checks or government controls, and be the first"
+    }
+   ],
+   "evidence": "Malinovsky to Dorner: \"No security checks, no government controls...\"",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "unit": "not_applicable",
+   "caused_by": [
+    6
+   ],
+   "backstory": "no",
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MV",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "stance": "against",
+   "purpose": [
+    "protect"
+   ],
+   "success": "failed",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Persists when told to leave: \"I won't stop now!\""
+    }
+   ],
+   "evidence": "Dorner objects to making the drug without checks",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 8,
+   "unit": "not_applicable",
+   "caused_by": [
+    4
+   ],
+   "backstory": "no",
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FA"
+   ],
+   "evidence_extra": [],
+   "evidence": "Using a dog whistle they had practised with, they have Rex seize the gunman's weapon; a hand grenade is thrown, and the man, called Oleg, is arrested",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 9,
+   "unit": "not_applicable",
+   "caused_by": [
+    4
+   ],
+   "backstory": "no",
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DO"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Those inside are ordered out."
+    },
+    {
+     "slot": "outcomes",
+     "quote": "The detectives take him home"
+    }
+   ],
+   "evidence": "A knife, sweets and a city map with marked addresses lead the police to a building on the Handelskai, which they surround",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 10,
+   "unit": "not_applicable",
+   "caused_by": [
+    3,
+    9
+   ],
+   "backstory": "no",
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "medical_research"
+   ],
+   "patients": [
+    {
+     "id": "PO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "WH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "stance": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "evidence_extra": [],
+   "evidence": "Dorner says the Kerns were killed so that they could not reconstruct the formula, that there was also an attempt to kill him, and that Malinovsky wanted to market the drug first, without the usual tests",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "KE",
+   "relation": "works_under",
+   "b": "DO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "The dead are biochemists who worked for Dorner"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "exceptional",
+  "access": "not_applicable",
+  "realism": "real",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ }
+}

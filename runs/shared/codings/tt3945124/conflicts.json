@@ -1,0 +1,195 @@
+{
+ "imdb_id": "tt3945124",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Patricia's baby dies in the womb (welfare and belonging)",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "PT",
+    "BA"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [
+      "PT genetic_parent_of BA"
+     ],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "whether Patricia should hold her stillborn child",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "her peace of mind, guarded by the matron",
+     "bearers": [
+      "MB"
+     ],
+     "acts": [
+      9
+     ]
+    },
+    {
+     "value": "freedom",
+     "whose": "own",
+     "at_stake": "holding and naming her daughter",
+     "bearers": [
+      "PT"
+     ],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     8,
+     9
+    ],
+    "dossier": [
+     "one person objects that it is not healthy, another says it will help her"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "PT genetic_parent_of BA"
+      ],
+      "abstract": [
+       "HS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "a blood test makes Jim a father, and he is asked to be one",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "belonging",
+     "whose": "kin",
+     "at_stake": "the orphaned baby's claim to a father",
+     "bearers": [
+      "JO"
+     ],
+     "acts": [
+      1,
+      2
+     ]
+    },
+    {
+     "value": "freedom",
+     "whose": "own",
+     "at_stake": "his life without a child he never knew of",
+     "bearers": [
+      "JI"
+     ],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "dossier": [
+     "Jim says he would not know what to do with a child"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "JI genetic_parent_of GB"
+      ],
+      "abstract": [
+       "KP"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "the forged adoption signature (actions 3 and 7) gets no entry: adoption is not an act of a field; on a wider thread it would be MV-freedom by MB, or MT-D2 if her defence is granted",
+  "MT-D2: the objection is given to the matron from context only; who answers that holding the child will help is not labelled",
+  "MT-D3: on the thread only because the facts give the paternity blood test the field medical",
+  "MT-D3: pole_1 rests on Joan's sympathy and on Jim asking to see his son; whether he takes the child is not settled",
+  "Shirley and her premature son get no entry: a passing case, with her grief at stake"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-D2",
+   "conflict": "whether Patricia should hold her stillborn child",
+   "issue": "participants",
+   "analyst_1": "pole 2 borne by PT",
+   "analyst_2": "pole 2 borne by PT and ST",
+   "decision": "PT",
+   "reason": "The dossier says only that 'another says it will help her', without naming the speaker as staff; Patricia is the one who names and holds the child."
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "a blood test makes Jim a father, and he is asked to be one",
+   "issue": "poles",
+   "analyst_1": "pole 1 belonging",
+   "analyst_2": "pole 1 belonging+welfare",
+   "decision": "pole 1 belonging",
+   "reason": "What is asked of Jim is to be a father (Gail's letter, action 2); no scene weighs the baby's care or health apart from that."
+  }
+ ]
+}

@@ -1,0 +1,1862 @@
+{
+ "imdb_id": "tt1274586",
+ "title": "Dying of the Light",
+ "coder": "facts-b12-c1",
+ "central_conflict": "A CIA officer whose mind is failing from dementia defies his agency to hunt down the terrorist who once tortured him, and who is himself dying of a hereditary blood disease.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "Banir's torture of Lake, 22 years ago",
+   "chosen": "not coded, kept as rival_of",
+   "alternative": "a backstory damage",
+   "why": "no file ties the dementia to the blows, so it does not pass S1 although it drives the revenge"
+  },
+  {
+   "where": "action 2, field",
+   "chosen": "medical",
+   "alternative": "medical and medical_research",
+   "why": "the drugs are trial drugs from a research doctor, but he sends them for money and nothing says he studies the patient"
+  },
+  {
+   "where": "action 6, field",
+   "chosen": "genetic, although genetic is only a mention",
+   "alternative": "left out",
+   "why": "Banir's hereditary disease is the reason the orders point to him (S1 (b))"
+  },
+  {
+   "where": "action 10",
+   "chosen": "care declined by Lake",
+   "alternative": "care by Sanjar, stopped",
+   "why": "the sheet makes the decliner the agent; the refusal is read from his insult and resignation"
+  },
+  {
+   "where": "action 17, agency",
+   "chosen": "contested",
+   "alternative": "nonvolitional or intentional",
+   "why": "the dossier leaves open whether he drives into the truck on purpose or from blood loss and his disease"
+  },
+  {
+   "where": "context, regime",
+   "chosen": "normalised",
+   "alternative": "clandestine",
+   "why": "Lake's diagnosis is ordinary care; Banir's trial drugs reach him through intermediaries"
+  },
+  {
+   "where": "the therapist's session and Aasim's death",
+   "chosen": "not coded",
+   "alternative": "care; damage",
+   "why": "the mind is only a mention and the session moves nothing; Aasim's killing is at more than one step from a medical act"
+  }
+ ],
+ "fields": [
+  {
+   "field": "genetic",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  },
+  {
+   "field": "medical",
+   "unit": "not_applicable",
+   "relevance": "relevant",
+   "identification": "no"
+  },
+  {
+   "field": "medical_research",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  },
+  {
+   "field": "psychological",
+   "unit": "not_applicable",
+   "relevance": "mention",
+   "identification": "no"
+  }
+ ],
+ "participants": [
+  {
+   "id": "LA",
+   "name": "Evan Lake",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "changes": [
+    {
+     "trait": "affiliation",
+     "value": "not_applicable",
+     "after": 9,
+     "because_of": [
+      9
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 17,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "Lake insults the director, is escorted out and resigns"
+   ]
+  },
+  {
+   "id": "BA",
+   "name": "Muhammad Banir",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "inherited",
+   "knows_origin": "yes",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "Thalassemia is hereditary, Banir carries it and his father died of it"
+   ]
+  },
+  {
+   "id": "FB",
+   "name": "Banir's father",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "not_stated",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "SC",
+   "name": "Milton \"Milt\" Schultz",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative",
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "CL",
+   "name": "the diagnosing doctor, apparently Dr. Clayborne",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "DS",
+   "name": "Dr. Sanjar",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "CIA Office of Medical Services"
+   ]
+  },
+  {
+   "id": "DI",
+   "name": "the CIA director",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "CO",
+   "name": "Iulian Cornel",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "medical researcher at a University of Bucharest clinic, with a grant to develop treatments for beta-thalassemia"
+   ]
+  },
+  {
+   "id": "GU",
+   "name": "the gunmen at the hotel",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "CI",
+   "name": "the CIA",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority",
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "KL",
+   "name": "Lake's dementia",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KB",
+   "name": "who the thalassemia patient is and where he hides",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "genetic",
+    "medical"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KP",
+   "name": "Banir's prognosis",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "medical"
+   ],
+   "abstract": "knowledge"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "FB"
+   ],
+   "agency": "nonvolitional",
+   "act": "transmit",
+   "field": [
+    "genetic"
+   ],
+   "technique": [
+    "natural_reproduction"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "success": "not_applicable",
+   "evidence": "Thalassemia is hereditary, Banir carries it and his father died of it",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "expression": "as_predicted",
+   "caused_by": [],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "success": "failed",
+   "evidence": "The drugs, used for thalassemia, come from a research doctor at Bucharest University Hospital, Iulian Cornel, for an unnamed client",
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "practice_status": "new",
+   "experimental": "yes",
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "instigator": [
+    "BA"
+   ],
+   "beneficiary": [
+    "BA",
+    "CO"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "experimental",
+     "quote": "decitabine and azacitidine are said to be used only in clinical trials, and he sends them to a patient"
+    },
+    {
+     "slot": "motive",
+     "quote": "supplies drugs to Banir for money"
+    },
+    {
+     "slot": "success",
+     "quote": "In Kenya the ailing Banir sends his man Aasim to fetch Cornel"
+    }
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "all pointed that way, but only the PET scan made it sure; says the disease is not Alzheimer's",
+   "technique_care": [
+    "examination"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "caused_by": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "A doctor tells him that a PET scan shows frontotemporal dementia, not Alzheimer's, and more aggressive",
+   "caused_by": [
+    3
+   ],
+   "stance": "not_applicable",
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "success": "failed",
+   "evidence": "Lake's diagnosis by PET scan and tests, the advice on antidepressants and support, his medication, his sundowning",
+   "caused_by": [
+    3
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "says the drugs act on behaviour, not the disease"
+    },
+    {
+     "slot": "success",
+     "quote": "Lake has spells of confusion and gets lost"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "field": [
+    "genetic"
+   ],
+   "technique": [
+    "inference"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "KB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "A hereditary disease and family history identify who is ordering the drugs",
+   "caused_by": [
+    1,
+    2
+   ],
+   "by_heredity": "yes",
+   "practice_status": "not_applicable",
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "beneficiary": [
+    "LA",
+    "CI"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "a watch that Schultz had set years earlier on certain compounds (decitabine) flags it"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "failed",
+   "evidence": "the agency has learned of Lake's visits to a neurological clinic under a false name",
+   "caused_by": [
+    3
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "Dr. Clayborne forwarded your medical records",
+   "caused_by": [
+    3,
+    7
+   ],
+   "stance": "not_applicable",
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Sends the records to the CIA, which Lake had avoided by using a false name"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "foreseen"
+      },
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "offers him care and a retirement dinner, and calls him a liability. Lake insults the director, is escorted out and resigns",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "beneficiary": [
+    "CI"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "There is a concern that you could become a liability to the agency."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "stopped",
+   "evidence": "offers state-of-the-art care and says \"The CIA takes care of its own.\"",
+   "caused_by": [
+    8,
+    9
+   ],
+   "technique_care": [
+    "not_stated"
+   ],
+   "practice_status": "established",
+   "purpose": [
+    "relieve"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Lake insults the director, is escorted out and resigns"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "success": "not_applicable",
+   "evidence": "Lake has spells of confusion and gets lost",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
+   "caused_by": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "LA",
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "They take Cornel's money, drugs and passport",
+   "caused_by": [
+    2,
+    6
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CO",
+     "role": "source",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "A make-up specialist turns Lake into Cornel, and he flies to Mombasa",
+   "caused_by": [
+    2,
+    12
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "practice_status": "not_stated",
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "As \"Dr. Cornel\", Lake is driven to Banir"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "medical"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "success": "achieved",
+   "evidence": "tells Banir his chances are hopeless, that he is not a doctor, and who he is",
+   "caused_by": [
+    13
+   ],
+   "stance": "not_applicable",
+   "technique_care": [
+    "none"
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "He tells Schultz he heard Banir scream"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "GU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "failed",
+   "evidence": "The next day gunmen attack at the hotel; a young man beside them is shot and Schultz is wounded. Lake kills the gunmen, is shot twice",
+   "caused_by": [
+    14
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 16,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "success": "achieved",
+   "evidence": "drives back to Banir and kills him in a knife fight",
+   "caused_by": [
+    14,
+    15
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "beneficiary": [
+    "LA"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 17,
+   "agents": [
+    "LA"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "success": "not_applicable",
+   "evidence": "Driving back, losing blood and hearing voices, he appears to drive head-on into a truck",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
+   "caused_by": [
+    11,
+    15
+   ],
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "His grave at Arlington is shown"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  }
+ ],
+ "relations": [
+  {
+   "a": "FB",
+   "relation": "genetic_parent_of",
+   "b": "BA",
+   "known_at_start": "not_applicable",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Banir carries it and his father died of it"
+  },
+  {
+   "a": "LA",
+   "relation": "rival_of",
+   "b": "BA",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lake was captured by the terrorist Banir and tortured with blows to the head and the mutilation of an ear"
+  },
+  {
+   "a": "LA",
+   "relation": "member_of",
+   "b": "CI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [
+    {
+     "status": "ends",
+     "after": 9,
+     "because_of": [
+      9
+     ]
+    }
+   ],
+   "evidence": "with Nicolas Cage as CIA officer Evan Lake"
+  },
+  {
+   "a": "SC",
+   "relation": "member_of",
+   "b": "CI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lake and Schultz go to Romania"
+  },
+  {
+   "a": "DI",
+   "relation": "member_of",
+   "b": "CI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lake asks the CIA director to go after Banir"
+  },
+  {
+   "a": "DS",
+   "relation": "works_under",
+   "b": "DI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "The director brings in Dr. Sanjar of the Office of Medical Services"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "normalised",
+  "access": "universal",
+  "realism": "real",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ }
+}

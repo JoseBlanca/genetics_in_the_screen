@@ -1,0 +1,34 @@
+You are reviser rev-r1-b01 in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind and the care of animals (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Each work below has a settled coding (facts, conflict entries, judgements). The derivation's check reports errors in some judgements: they are listed with each work. Fix exactly these and nothing else; do not re-judge the work.
+
+**Read, and read only:**
+1. `runs/shared/sheets/B/judgements.md` (in full first, especially the carry-over tables) and `runs/shared/sheets/B/judgements_format.md`;
+2. for each work, the files listed with it; for a series, the episode dossiers in `runs/shared/run_h/dossiers/episodes/` that the enrichment file's table lists, when a fix turns on an episode (search them with `grep` rather than reading them whole).
+
+Do not open any other file: not `works/entries/`, not `works/codings/`, not `source_data/`, not `docs/theory/`, not `docs/rulings.md`, nothing in `docs/agent_docs/`, nothing in `runs/` outside your own folder, the sheets named above and the files this prompt names or lists. Do not search the web or download anything.
+
+**Your works (3), with the errors to fix:**
+- tt0031909 — The Secret of Dr. Kildare — dossier `runs/shared/run_h/dossiers/tt0031909.md`; enrichment `runs/shared/run_h/dossiers/tt0031909.enrichment.md`; facts `runs/shared/run_h/facts/facts-b01-c1/tt0031909.facts.json`; conflicts `runs/shared/run_h/conflicts/conflicts-b01-adj/tt0031909.conflicts.json`; judgements `runs/shared/run_h/judgements/judgements-b01-adj/tt0031909.judgements.json`
+    - fields: genetic (mention), medical (central), medical_research (relevant), mind_not_stated (mention)
+    - judgements[19] (participant K1): a named entry carries nothing to participant K1 by the table
+    - judgements[21] (participant I1): a named entry carries nothing to participant I1 by the table
+    - judgements[22] (participant I2): a named entry carries nothing to participant I2 by the table
+- tt0084673 — Shocktrauma — dossier `runs/shared/run_h/dossiers/tt0084673.md`; enrichment `runs/shared/run_h/dossiers/tt0084673.enrichment.md`; facts `runs/shared/run_h/facts/facts-b03-c1/tt0084673.facts.json`; conflicts `runs/shared/run_h/conflicts/conflicts-b03-adj/tt0084673.conflicts.json`; judgements `runs/shared/run_h/judgements/judgements-b03-adj/tt0084673.judgements.json`
+    - fields: medical (central), medical_research (relevant)
+    - judgements[27] (participant ID): a named entry carries nothing to participant ID by the table
+- tt13964142 — Well Played, Crackers — dossier `runs/shared/run_h/dossiers/tt13964142.md`; enrichment `runs/shared/run_h/dossiers/tt13964142.enrichment.md`; facts `runs/shared/run_h/facts/facts-b13-c1/tt13964142.facts.json`; conflicts `runs/shared/run_h/conflicts/conflicts-b13-adj/tt13964142.conflicts.json`; judgements `runs/shared/run_h/judgements/judgements-b13-adj/tt13964142.judgements.json`
+    - a single episode: only what happens in it is coded; what its enrichment says under "The series" is context, not evidence
+    - fields: medical (central), medical_research (relevant)
+    - judgements[11] (participant ID): a named entry carries nothing to participant ID by the table
+
+(A line "settled storylines" under a series gives its units, the fact coding's.)
+
+**How to fix:** an error that says a judgement's value cannot be carried by the entries it names means either the wrong entries are named (name the right ones, so that it is `carried`, or `overridden` with `carried_value` and a reason) or the value is the analyst's own judgement (`source: judged`, `entries: []`, `clash: no`, `carried_value: not_applicable`, a one-line `reason`, and `evidence` citing the actions or relations it rests on). Keep the value unless the evidence clearly contradicts it; if you change it, say why. For any other error, make the smallest change the sheet requires. Keep each element's direction consistent with your fix.
+
+**Write**, in `runs/shared/run_h/revise/rev-r1-b01/` only:
+- one `<imdb_id>.judgements.json` per work: the input judgements with your fixes (valid JSON, no null, every reference exists; keep `adjudication`; append to a list `revision` one record per change: `{"rule": "derivation check", "item": "judgement" | "direction" | …, "ref": "…", "unit": "…", "change": "field" | "added" | "dropped", "field": "…", "before": "…", "after": "…", "reason": "<one sentence>"}`);
+- check them: `uv run runs/shared/code/codify.py check-derivation --run runs/shared/run_h --files runs/shared/run_h/revise/rev-r1-b01` reports the errors left (none, when you are done);
+- `feedback.md`: per error, what you did and why (under 300 words).
+
+Helper files only in `runs/shared/run_h/revise/rev-r1-b01/scratch/`. Edit no file outside your folder. Never commit.
+
+**Final message:** in under 150 words: per work, the fixes, whether the check is clean, the files you wrote.

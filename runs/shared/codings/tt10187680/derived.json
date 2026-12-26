@@ -1,0 +1,215 @@
+{
+ "imdb_id": "tt10187680",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 4,
+    "neg": 0,
+    "elements": [
+     13,
+     14,
+     9,
+     12
+    ]
+   }
+  },
+  {
+   "field": "medical",
+   "count_check": "neutral",
+   "portrayal": "neutral",
+   "intervention_outcome": "neutral",
+   "working": {
+    "tier": "none",
+    "pos": 0,
+    "neg": 0,
+    "elements": []
+   }
+  },
+  {
+   "field": "psychiatric",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 2,
+    "elements": [
+     8,
+     11
+    ]
+   }
+  }
+ ],
+ "count_check": "positive",
+ "science_valence": "positive",
+ "overall_portrayal": "positive",
+ "working": {
+  "tier": 1,
+  "pos": 4,
+  "neg": 0,
+  "elements": [
+   13,
+   14,
+   9,
+   12
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "SA",
+   "fields": [
+    "genetic"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "SH",
+   "fields": [
+    "genetic"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "AW",
+   "fields": [
+    "genetic"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "AL",
+   "fields": [
+    "psychiatric"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "TD",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "PP",
+   "fields": [
+    "none"
+   ],
+   "value": "not_applicable",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "AW",
+   "field": "genetic",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    9,
+    "AW"
+   ]
+  },
+  {
+   "participant": "SA",
+   "field": "genetic",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    9,
+    12,
+    14,
+    "SA"
+   ]
+  },
+  {
+   "participant": "SH",
+   "field": "genetic",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    9,
+    "SH"
+   ]
+  },
+  {
+   "participant": "TD",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "unknown",
+   "rationale": [
+    3
+   ]
+  },
+  {
+   "participant": "AL",
+   "field": "psychiatric",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "unknown",
+   "rationale": [
+    "MV-dignity: Alphonse makes his former child patient the instrument of his crimes",
+    5,
+    8,
+    "AL"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner AL [not_applicable]: acts in genetic but is recorded only for psychiatric",
+   "practitioner AW [not_applicable]: role: its genetic acts as agent (['discover']) match no D11 clause",
+   "practitioner SA [not_applicable]: role: its genetic acts as agent (['discover', 'reveal']) match no D11 clause",
+   "practitioner SH [not_applicable]: role: its genetic acts as agent (['discover']) match no D11 clause"
+  ]
+ }
+}

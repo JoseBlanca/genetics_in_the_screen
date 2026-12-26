@@ -1,0 +1,37 @@
+{
+  "imdb_id": "tt11580602",
+  "agent": "scope-b11-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no",
+     "content": "Two twin scientists use CRISPR gene editing against hereditary Huntington's disease, which they and the victim have; without it there is no laboratory, no motive and no solution to the murder."},
+    {"field": "medical_research", "relevance": "central", "identification": "no",
+     "content": "The Pham laboratories test the treatment on bred rats, on the coerced student Brad and on the sisters themselves; without the secret human trial Brad would have nothing to expose and would not be killed."},
+    {"field": "medical", "relevance": "relevant", "identification": "no",
+     "content": "The twins inject each other with the untried treatment to save themselves, and one gets worse; without it the motive of saving a sister and the final confrontation change. Gordon's medical appointments are background."},
+    {"field": "psychiatric", "relevance": "mention", "identification": "no",
+     "content": "In the opening Jenny's therapist puts them on an SSRI, tapers off lorazepam and holds a session that they leave for work; the case and the rest of the plot stand without it."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The murder of a graduate student is solved by uncovering a secret human trial of a CRISPR treatment for Huntington's disease, presented as hereditary. Gene editing and the illegal trial are both the mystery and its solution, so genetic and medical_research are central. The twins also treat their own disease with it, which gives one of them the motive, so medical is relevant. The group is genetics; the remark that the twins share their DNA is passing, so there is no forensics or nature_nurture.",
+  "evidence": [
+    "\"We have the potential to eradicate the ills of humanity by clipping away the unwanted DNA.\" [dialogue]",
+    "\"Brad had Huntington Disease, like his mom.\" / \"It's hereditary.\" / \"So Brad wasn't just euthanizing rats, he was a lab rat.\" [dialogue]",
+    "\"We inject the treatment through the brain stem.\" / \"We should've run more animal trials.\" [dialogue]",
+    "\"I did it... to save her.\" / \"He threatened to expose us.\" [dialogue]",
+    "\"I'm putting you on an SSRI.\" / \"We'll taper off your Lorazepam.\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is Jenny's therapy psychiatric, psychological or mind_not_stated?",
+     "scenes": "The opening: the SSRI, the lorazepam and \"Stay with what you're feeling, Jenny.\" No profession is stated in the episode's sources.",
+     "chose": "psychiatric: with no profession stated, the sheet assigns drugs for the mind to psychiatric before \"therapist\" and mind_not_stated."},
+    {"question": "Is Jenny's therapy a mention or a relevant thread?",
+     "scenes": "The session at the opening, and a calming formula they repeat later.",
+     "chose": "mention: it takes up the opening only and changes nothing in this episode's plot, although it recurs in the series."},
+    {"question": "Do the twins' injections into each other also count as medical, beyond medical_research?",
+     "scenes": "The confrontation at Agamede: \"We were experimenting.\" and \"There's still a chance.\"",
+     "chose": "Both fields: the injections are an experiment and an attempt to treat their own disease; medical is relevant because it gives the motive."}
+  ]
+}

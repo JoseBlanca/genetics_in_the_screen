@@ -1,0 +1,66 @@
+{
+  "imdb_id": "tt1274586",
+  "agent": "scope-b13-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Lake is diagnosed with frontotemporal dementia and the CIA's medical office pushes him to retire; Banir is treated for thalassemia with drugs from Cornel, and Lake poses as that doctor. Without it Lake would not be cornered, and there would be no drug trail and no way into Banir's house."
+    },
+    {
+      "field": "genetic",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Banir's thalassemia, presented as hereditary and known from his father's death, links the drug orders to him. Without it Lake would not find him."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Cornel holds a grant to develop thalassemia agents and the drugs are used only in clinical trials; the research itself is only spoken of, and the plot needs only that he supplies the drugs."
+    },
+    {
+      "field": "psychological",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "One session in which a therapist (cast list) tells Lake to put Banir behind him if he wants to return to work; the plot stands without it."
+    }
+  ],
+  "groups": [
+    "genetics"
+  ],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A spy revenge story: a CIA officer with dementia hunts the terrorist who tortured him. The two illnesses and their diagnosis and treatment move the plot, but the story is about the hunt, so medical is relevant and not central. The hereditary disease is what identifies Banir and gives Lake access to him, so genetic is relevant and the work is in the genetics group. The therapist's session and Cornel's research are background.",
+  "evidence": [
+    "[dialogue] \"Thalassemia, which is hereditary, which we know Muhammad Banir carries\"; \"You know his father died of it.\"",
+    "[dialogue] \"Banir has a hereditary blood disease-- thalassemia.\"",
+    "[dialogue] \"How did you find me?\" \"Through the request for experimental thalassemia medication, decitabine. Your family medical history.\"",
+    "[dialogue] \"frontotemporal dementia is a separate disease.\" \"FTD is much more aggressive.\"",
+    "[dialogue] \"Grant to develop novel therapeutic agents: b-thalassemia.\""
+  ],
+  "doubts": [
+    {
+      "question": "Is the hereditary disease central enough for the genetics group?",
+      "scenes": "Schultz and Lake identify Banir by his thalassemia and family history; Lake enters his house as his doctor",
+      "chose": "genetics, with the field relevant: the disease is presented as inherited and the hunt runs on it, though the film is not about heredity"
+    },
+    {
+      "question": "Is medical central?",
+      "scenes": "Lake's diagnosis, Sanjar's offer of care and retirement, the false consultation with Banir",
+      "chose": "relevant: the story is about revenge, and the medical acts are turning points in it"
+    },
+    {
+      "question": "Does supplying trial drugs make medical_research relevant?",
+      "scenes": "Cornel's grant; decitabine used only for clinical trials, sent to Banir for money",
+      "chose": "mention: what he does for Banir is treat him at a distance; no trial or development is part of the plot"
+    },
+    {
+      "question": "Which mind field is the session?",
+      "scenes": "\"I would strongly suggest that you put the matter of Muhammad Banir behind you\"; the cast list says Therapist",
+      "chose": "psychological, since the sheet assigns a therapist to it when no psychiatric sign is given"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
  "imdb_id": "tt0063465",
- "analyst": "judgements-b01-adj",
+ "analyst": "judgements-b02-adj",
  "units": [],
  "judgements": [
   {
@@ -12,7 +12,7 @@
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -34,51 +34,7 @@
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "none",
-   "evidence": {
-    "actions": [],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 9,
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 10,
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -95,17 +51,17 @@
    "element": "action",
    "ref": 11,
    "unit": "not_applicable",
-   "value": "contested",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "no",
+   "minimum_set": "yes",
    "reason": "none",
    "evidence": {
     "actions": [],
@@ -122,29 +78,7 @@
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 13,
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -161,16 +95,46 @@
    "element": "action",
    "ref": 14,
    "unit": "not_applicable",
+   "value": "contested",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-C1",
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
+    }
+   ],
+   "carried_value": "endorsed",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the work does not back the forced session itself: Craig does not want the job, it goes past the limit Crowther set against brain damage (12), and it yields nothing; the way out comes by another route (15, 17)",
+   "evidence": {
+    "actions": [
+     12,
+     14,
+     15,
+     17
+    ],
+    "relations": [],
+    "dossier": [
+     "Dr. Crowther, I don't want this job."
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
    "value": "unmarked",
    "source": "judged",
    "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "yes",
-   "reason": "Arnold's new power kills Gallea; whether he means it is not told and no one weighs it",
+   "reason": "a nonvolitional killing by a power he does not know he has; the work weighs Gallea's treason, not this act",
    "evidence": {
     "actions": [
-     14
+     6,
+     13
     ],
     "relations": [],
     "dossier": []
@@ -186,15 +150,37 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the reading of the dead agent's brain uncovers the plague and makes the rescue possible",
+   "reason": "the slim chance that uncovers the plague and makes the rescue possible",
    "evidence": {
     "actions": [
      15,
+     17,
+     18
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 16,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "ordered in good faith, called off once he sees his mistake; nobody argues for those confined",
+   "evidence": {
+    "actions": [
      16,
      17
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "I'm really quite ashamed of myself."
+    ]
    }
   },
   {
@@ -207,13 +193,16 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the antitoxin saves Arnold and the West: the main medical act",
+   "reason": "the insight that there is still time, which saves the West",
    "evidence": {
     "actions": [
-     17
+     17,
+     18
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "Hagen Arnold was frozen."
+    ]
    }
   },
   {
@@ -225,21 +214,19 @@
    "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "yes",
-   "reason": "the new identity and the marriage are the happy ending, with no regret shown over the missing consent",
+   "minimum_set": "no",
+   "reason": "the antitoxin saves Arnold and the West; main act of medical research",
    "evidence": {
     "actions": [
      18
     ],
     "relations": [],
-    "dossier": [
-     "wakes up married to Karen Summers in a happy new future"
-    ]
+    "dossier": []
    }
   },
   {
-   "element": "participant",
-   "ref": "AR",
+   "element": "action",
+   "ref": 19,
    "unit": "not_applicable",
    "value": "endorsed",
    "source": "judged",
@@ -247,56 +234,27 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "yes",
-   "reason": "a responsible volunteer, victim of the plot, who is saved and rewarded",
+   "reason": "presented as a happy new future, his reward",
    "evidence": {
     "actions": [
-     7,
-     17,
-     18
+     19
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "It's perfectly legal."
+    ]
    }
   },
   {
    "element": "participant",
-   "ref": "CR",
-   "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "overridden",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
-   "carried_value": "contested",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "bears both poles, but the work clearly sides with Crowther: refuses to risk Arnold's brain and pays for it (11, 12), then finds the threat and the cure (15-17) and gives Arnold the happy ending (18)",
-   "evidence": {
-    "actions": [
-     11,
-     12,
-     15,
-     16,
-     17,
-     18
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "GA",
+   "ref": "SA",
    "unit": "not_applicable",
    "value": "condemned",
    "source": "carried",
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -318,7 +276,7 @@
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -333,22 +291,55 @@
   },
   {
    "element": "participant",
-   "ref": "PL",
+   "ref": "GA",
    "unit": "not_applicable",
-   "value": "unmarked",
-   "source": "judged",
-   "entries": [],
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
+    }
+   ],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "yes",
-   "reason": "a germ with no will; its maker, Sino-Asia, is judged in its place",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     5,
-     6
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-C1",
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "bearer of both poles whom the work clearly backs: he refuses to risk brain damage (12), is proved right, uncovers the plague (15, 17), saves the West (18) and gives Arnold a happy life (19)",
+   "evidence": {
+    "actions": [
+     11,
+     12,
+     15,
+     17,
+     18,
+     19
+    ],
+    "relations": [],
+    "dossier": [
+     "Can't risk brain damage."
+    ]
    }
   },
   {
@@ -356,67 +347,23 @@
    "ref": "HO",
    "unit": "not_applicable",
    "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "TV",
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "TM",
-   "unit": "not_applicable",
-   "value": "endorsed",
    "source": "overridden",
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
-   "carried_value": "contested",
+   "carried_value": "endorsed",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "agents of the rescue and of the happy ending the work celebrates (15, 17, 18)",
+   "reason": "his end, saving the West, is granted, but the session he forces past the limit yields nothing (14) and the scientist he removes is the one who finds the way out (12, 15, 17)",
    "evidence": {
     "actions": [
-     10,
+     12,
+     14,
      15,
-     17,
-     18
+     17
     ],
     "relations": [],
     "dossier": []
@@ -424,14 +371,14 @@
   },
   {
    "element": "participant",
-   "ref": "CG",
+   "ref": "VE",
    "unit": "not_applicable",
-   "value": "contested",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -446,14 +393,14 @@
   },
   {
    "element": "participant",
-   "ref": "ID",
+   "ref": "TA",
    "unit": "not_applicable",
-   "value": "contested",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
    "carried_value": "not_applicable",
@@ -464,6 +411,57 @@
     "actions": [],
     "relations": [],
     "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LC",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-C1",
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "IM",
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-C1",
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
+    }
+   ],
+   "carried_value": "endorsed",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the story shows the idea false (the facts: borne_out no): the sessions fail (11, 14) and the secret comes from elsewhere (15); the attempt is not mocked",
+   "evidence": {
+    "actions": [
+     10,
+     11,
+     14,
+     15
+    ],
+    "relations": [],
+    "dossier": [
+     "We have failed."
+    ]
    }
   },
   {
@@ -471,43 +469,50 @@
    "ref": "CR works_under HO",
    "unit": "not_applicable",
    "value": "contested",
-   "source": "carried",
+   "source": "overridden",
    "entries": [
     {
      "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
+     "conflict": "Arnold's blank mind deceived and probed to recover the secret that could save the West"
     }
    ],
-   "carried_value": "not_applicable",
+   "carried_value": "endorsed",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "none",
+   "reason": "the work does not back Holt's command over Crowther: Crowther refuses the order (12) and is proved right (17)",
    "evidence": {
-    "actions": [],
-    "relations": [],
+    "actions": [
+     12,
+     14,
+     17
+    ],
+    "relations": [
+     "CR works_under HO"
+    ],
     "dossier": []
    }
   },
   {
-   "element": "relation",
-   "ref": "CG works_under HO",
+   "element": "participant",
+   "ref": "HA",
    "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-C1",
-     "conflict": "Arnold's mind emptied, programmed and probed without telling him, to save the West"
-    }
-   ],
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
+   "minimum_set": "yes",
+   "reason": "the volunteer hero who risks his mind and is rewarded",
    "evidence": {
-    "actions": [],
+    "actions": [
+     3,
+     8,
+     19
+    ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "Volunteers after hearing the risk of memory loss: \"I'll go.\""
+    ]
    }
   }
  ],
@@ -518,23 +523,23 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "makes a plague culture as a weapon"
+   "reason": "scientists make a plague culture as a weapon"
   },
   {
    "element": "action",
    "ref": 5,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: makes a plague culture as a weapon"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 5,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 0,
-   "reason": "says nothing about this field: makes a plague culture as a weapon"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
@@ -542,71 +547,23 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "deploys the made plague by injecting it into a person"
+   "reason": "deploys the made germ on a person; the weapon is only in the enemy's hands"
   },
   {
    "element": "action",
    "ref": 6,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: deploys the made plague by injecting it into a person"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 6,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 0,
-   "reason": "says nothing about this field: deploys the made plague by injecting it into a person"
-  },
-  {
-   "element": "action",
-   "ref": 9,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "says nothing about this field: argues that an emptied mind can be programmed at will"
-  },
-  {
-   "element": "action",
-   "ref": 9,
-   "unit": "not_applicable",
-   "field": "medical",
-   "direction": 0,
-   "reason": "says nothing about this field: argues that an emptied mind can be programmed at will"
-  },
-  {
-   "element": "action",
-   "ref": 9,
-   "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": 1,
-   "reason": "argues that an emptied mind can be programmed at will"
-  },
-  {
-   "element": "action",
-   "ref": 10,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "says nothing about this field: implants a personality and stages a world to probe the mind"
-  },
-  {
-   "element": "action",
-   "ref": 10,
-   "unit": "not_applicable",
-   "field": "medical",
-   "direction": 0,
-   "reason": "says nothing about this field: implants a personality and stages a world to probe the mind"
-  },
-  {
-   "element": "action",
-   "ref": 10,
-   "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": 1,
-   "reason": "implants a personality and stages a world to probe the mind"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
@@ -614,71 +571,47 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: limits and refuses the probing for fear of brain damage"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 11,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: limits and refuses the probing for fear of brain damage"
+   "reason": "probing a mind for a state secret, no study of disease or treatment"
   },
   {
    "element": "action",
    "ref": 11,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": -1,
-   "reason": "limits and refuses the probing for fear of brain damage"
-  },
-  {
-   "element": "action",
-   "ref": 12,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "says nothing about this field: overrules the limit so that the probing goes on"
-  },
-  {
-   "element": "action",
-   "ref": 12,
-   "unit": "not_applicable",
-   "field": "medical",
-   "direction": 0,
-   "reason": "says nothing about this field: overrules the limit so that the probing goes on"
-  },
-  {
-   "element": "action",
-   "ref": 12,
-   "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "overrules the limit so that the probing goes on"
+   "reason": "implants a personality and probes the mind to bring memory back"
   },
   {
    "element": "action",
-   "ref": 13,
+   "ref": 12,
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: injects neural hormones to force the memory"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
-   "ref": 13,
+   "ref": 12,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: injects neural hormones to force the memory"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
-   "ref": 13,
+   "ref": 12,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "injects neural hormones to force the memory"
+   "reason": "the practice's own scientist limits a session as a decision of his work (appendix C2)"
   },
   {
    "element": "action",
@@ -686,23 +619,47 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "a killing by the power of the person treated, no act of any field"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 14,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "a killing by the power of the person treated, no act of any field"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 14,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "carries the probing of the mind on with neural hormones"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "genetic",
    "direction": 0,
-   "reason": "a killing by the power of the person treated, no act of any field"
+   "reason": "no act of the field"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 0,
+   "reason": "an unforeseen effect with only a theory to explain it, no act of the practice"
   },
   {
    "element": "action",
@@ -710,47 +667,71 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": -1,
-   "reason": "reads a dead man's mind, and so exposes the secret weapon in order to stop it"
+   "reason": "finds out the made germ in order to protect people from it"
   },
   {
    "element": "action",
    "ref": 15,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: reads a dead man's mind, and so exposes the secret weapon in order to stop it"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 15,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": 1,
-   "reason": "reads a dead man's mind, and so exposes the secret weapon in order to stop it"
+   "field": "psychological",
+   "direction": 0,
+   "reason": "reading a dead brain for intelligence, no work on a living mind"
+  },
+  {
+   "element": "action",
+   "ref": 16,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "a quarantine is ordinary medicine, neither way toward genetics"
+  },
+  {
+   "element": "action",
+   "ref": 16,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "containment, not research"
+  },
+  {
+   "element": "action",
+   "ref": 16,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 0,
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 17,
    "unit": "not_applicable",
    "field": "genetic",
-   "direction": 0,
-   "reason": "says nothing about this field: antitoxin and vaccines; ordinary medicine, which points neither way toward genetics"
+   "direction": -1,
+   "reason": "works out how the made germ can still be defeated"
   },
   {
    "element": "action",
    "ref": 17,
    "unit": "not_applicable",
-   "field": "medical",
-   "direction": 1,
-   "reason": "antitoxin and vaccines; ordinary medicine, which points neither way toward genetics"
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
    "ref": 17,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 0,
-   "reason": "says nothing about this field: antitoxin and vaccines; ordinary medicine, which points neither way toward genetics"
+   "reason": "says nothing about this field"
   },
   {
    "element": "action",
@@ -758,95 +739,71 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: gives the patient a new personality and life"
+   "reason": "antitoxins and vaccines are ordinary medicine, neither way toward genetics"
   },
   {
    "element": "action",
    "ref": 18,
    "unit": "not_applicable",
-   "field": "medical",
-   "direction": 0,
-   "reason": "says nothing about this field: gives the patient a new personality and life"
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "research that finds the antitoxin"
   },
   {
    "element": "action",
    "ref": 18,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": 1,
-   "reason": "gives the patient a new personality and life"
+   "field": "psychological",
+   "direction": 0,
+   "reason": "says nothing about this field"
   },
   {
-   "element": "participant",
-   "ref": "ID",
+   "element": "action",
+   "ref": 19,
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: the idea proposes emptying and programming minds"
+   "reason": "says nothing about this field"
   },
   {
-   "element": "participant",
-   "ref": "ID",
+   "element": "action",
+   "ref": 19,
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: the idea proposes emptying and programming minds"
+   "reason": "says nothing about this field"
   },
   {
-   "element": "participant",
-   "ref": "ID",
+   "element": "action",
+   "ref": 19,
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "the idea proposes emptying and programming minds"
+   "reason": "gives him a new mind and a new life by the same technique"
   },
   {
    "element": "participant",
-   "ref": "CR",
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "says nothing about this field: leads the work on Arnold's mind and orders the antitoxin"
-  },
-  {
-   "element": "participant",
-   "ref": "CR",
-   "unit": "not_applicable",
-   "field": "medical",
-   "direction": 1,
-   "reason": "leads the work on Arnold's mind and orders the antitoxin"
-  },
-  {
-   "element": "participant",
-   "ref": "CR",
-   "unit": "not_applicable",
-   "field": "mind_not_stated",
-   "direction": 1,
-   "reason": "leads the work on Arnold's mind and orders the antitoxin"
-  },
-  {
-   "element": "participant",
-   "ref": "GA",
+   "ref": "SA",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "injects the made plague"
+   "reason": "the state behind the made germ and the mass-produced boys"
   },
   {
    "element": "participant",
-   "ref": "GA",
+   "ref": "SA",
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: injects the made plague"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "GA",
+   "ref": "SA",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 0,
-   "reason": "says nothing about this field: injects the made plague"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
@@ -854,23 +811,71 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "makes the plague and has it deployed"
+   "reason": "the makers of the germ weapon"
   },
   {
    "element": "participant",
    "ref": "SI",
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: makes the plague and has it deployed"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
    "ref": "SI",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 0,
-   "reason": "says nothing about this field: makes the plague and has it deployed"
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "participant",
+   "ref": "GA",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "deploys the made germ"
+  },
+  {
+   "element": "participant",
+   "ref": "GA",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "participant",
+   "ref": "GA",
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 0,
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "he finds out and counters the germ, and practises no genetics"
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "leads the work on the serum and the antitoxin"
+  },
+  {
+   "element": "participant",
+   "ref": "CR",
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "leads the work on Arnold's mind"
   },
   {
    "element": "participant",
@@ -878,130 +883,140 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: orders the work on Arnold's mind"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
    "ref": "HO",
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: orders the work on Arnold's mind"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
    "ref": "HO",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "orders the work on Arnold's mind"
+   "reason": "commands the probing of the mind"
   },
   {
    "element": "participant",
-   "ref": "TV",
+   "ref": "VE",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: the behaviorist who devises how to hold Arnold's mind in place"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "TV",
+   "ref": "VE",
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: the behaviorist who devises how to hold Arnold's mind in place"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "TV",
+   "ref": "VE",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "the behaviorist who devises how to hold Arnold's mind in place"
+   "reason": "designs the fear that holds Arnold in place"
   },
   {
    "element": "participant",
-   "ref": "TM",
+   "ref": "TA",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: carries out the work on the mind, the freezing and the antitoxin"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "TM",
+   "ref": "TA",
    "unit": "not_applicable",
-   "field": "medical",
-   "direction": 1,
-   "reason": "carries out the work on the mind, the freezing and the antitoxin"
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "TM",
+   "ref": "TA",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "carries out the work on the mind, the freezing and the antitoxin"
+   "reason": "runs the hologram probing"
   },
   {
    "element": "participant",
-   "ref": "CG",
+   "ref": "LC",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "says nothing about this field: takes over the probing and injects the hormones"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "CG",
+   "ref": "LC",
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "direction": 0,
-   "reason": "says nothing about this field: takes over the probing and injects the hormones"
+   "reason": "says nothing about this field"
   },
   {
    "element": "participant",
-   "ref": "CG",
+   "ref": "LC",
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "direction": 1,
-   "reason": "takes over the probing and injects the hormones"
+   "reason": "carries out the last session"
+  },
+  {
+   "element": "participant",
+   "ref": "IM",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "participant",
+   "ref": "IM",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "says nothing about this field"
+  },
+  {
+   "element": "participant",
+   "ref": "IM",
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "proposes that science can bring an erased memory back"
   }
  ],
  "fates": [
   {
-   "participant": "AR",
+   "participant": "HA",
    "unit": "not_applicable",
-   "ending_action": 18,
-   "fate_earned": "no",
+   "ending_action": 19,
+   "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "evidence": {
     "actions": [
-     6,
-     17,
-     18
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "participant": "KA",
-   "unit": "not_applicable",
-   "ending_action": 18,
-   "fate_earned": "no",
-   "fate_just": "unmarked",
-   "entries": [],
-   "evidence": {
-    "actions": [
-     18
+     3,
+     8,
+     18,
+     19
     ],
     "relations": [],
     "dossier": []
@@ -1010,19 +1025,19 @@
   {
    "participant": "GA",
    "unit": "not_applicable",
-   "ending_action": 14,
+   "ending_action": 13,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "a made plague put into Arnold to destroy the West"
+     "conflict": "Sino-Asia's plague weapon, planted in Arnold to destroy the West"
     }
    ],
    "evidence": {
     "actions": [
      6,
-     14
+     13
     ],
     "relations": [],
     "dossier": []
@@ -1032,114 +1047,90 @@
  "changes": [],
  "scientists": [
   {
-   "participant": "AR",
-   "unit": "not_applicable",
-   "fields": [
-    "none"
-   ],
-   "weighs_people_first": "not_applicable",
-   "turn_after": "none",
-   "expertise": [
-    "scientist",
-    "operative"
-   ],
-   "description": "not_applicable",
-   "evidence": {
-    "actions": [
-     4,
-     7
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
    "participant": "CR",
    "unit": "not_applicable",
    "fields": [
-    "medical",
-    "mind_not_stated"
+    "medical_research",
+    "psychological"
    ],
    "weighs_people_first": "yes",
    "turn_after": "none",
    "expertise": [
     "scientist"
    ],
-   "description": "The lead scientist, who first says the order to recover Arnold's memory is impossible and then agrees to try [dialogue]. Crowther works methodically, warning that \"one mistake, one overlooked detail, one wrong word can wreck the matrix\", and has Arnold deceived and sedated without being told [dialogue]. Crowther keeps the hologram sessions to four minutes for fear of brain damage, refuses a colonel's order to go on and is relieved of duty; later Crowther is accused by Gallea and arrested by Holt [dialogue]. Others speak of \"one of the leading scientists in the West\" [dialogue]. Crowther reads the dead Gallea's brain, realises that the germ was inactive while Arnold was frozen, \"really quite ashamed\" of the oversight, and orders the antitoxin [dialogue], [wikipedia_en]. It ends well, with Arnold immunised and given a new identity, which Crowther calls \"perfectly legal\"; life outside work is not shown [wikipedia_en], [dialogue].",
+   "description": "Crowther leads the project and calls himself \"a scientist\"; Gallea calls him \"one of the leading scientists in the West\" [dialogue]. He made the serum that erases memory because Security asked for it, protests when ordered to undo it (\"you demand the impossible\") and then says \"We'll try.\" [dialogue]. He is methodical and has Arnold sedated and made to believe he is a criminal, with no consent shown, but limits the sessions (\"Can't risk brain damage.\"), refuses the order to go on and is relieved of duty [dialogue], [wikipedia_en]. Accused of betraying the West and arrested, he answers \"I'm a scientist. And what would I gain?\" [dialogue]. He proposes reading Gallea's dead brain, describes the coming deaths calmly when he believes everyone infected, then sees that Arnold was frozen and is \"really quite ashamed\" [dialogue]. He ends vindicated: the West is saved, and he presents Arnold's new mind, name and marriage as \"perfectly legal\" [dialogue]; no private life is shown.",
    "evidence": {
     "actions": [
-     10,
      11,
-     15,
-     16,
-     17,
-     18
+     12,
+     18,
+     19
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "Can't risk brain damage."
+    ]
    }
   },
   {
-   "participant": "CG",
+   "participant": "LC",
    "unit": "not_applicable",
    "fields": [
-    "mind_not_stated"
+    "psychological"
    ],
    "weighs_people_first": "not_shown",
    "turn_after": "none",
    "expertise": [
     "scientist"
    ],
-   "description": "A colleague of Crowther's whose profession is not stated [dialogue]. Craig takes over when ordered, saying \"Dr. Crowther, I don't want this job.\" [dialogue]. Craig injects neural hormones as the last thing not tried and admits that no more can be done [dialogue]. The attempt fails; the sources hold nothing on Craig as a person or on how it ends for Craig.",
+   "description": "Crowther's colleague, who takes over the sessions under order: \"Dr. Crowther, I don't want this job.\" [dialogue]. Craig injects neural hormones as the last untried thing and then says there is nothing else to do [dialogue]. The reluctance is shown, but Craig carries the order out. The sources say nothing of Craig's life or of how it ends for Craig.",
    "evidence": {
     "actions": [
-     13
+     14
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "TV",
+   "participant": "VE",
    "unit": "not_applicable",
    "fields": [
-    "mind_not_stated"
+    "psychological"
    ],
    "weighs_people_first": "no",
    "turn_after": "none",
    "expertise": [
-    "scientist"
+    "scientist",
+    "clinician"
    ],
-   "description": "\"A behaviorist who doesn't always behave\", as Crowther introduces Verity [dialogue]. Verity proposes keeping Arnold in place by \"a state of apprehension\", ideally by making Arnold believe in a crime of Arnold's own [dialogue]. The team carries out the scheme with a staged farm and crime, and no scruple of Verity's is recorded [dialogue]. The sources say nothing of Verity's life or of how it ends.",
+   "description": "Tony Verity is introduced with a joke as \"a behaviorist who doesn't always behave\" [dialogue]. He proposes to hold Arnold in place by creating apprehension, ideally by making him believe he committed a crime [dialogue]. The team follows the plan, and no scruple of his is shown. The sources tell nothing more about him, nor how it ends for him.",
    "evidence": {
     "actions": [
-     10
+     11
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "ideally making him believe he committed a crime"
+    ]
    }
   },
   {
-   "participant": "TM",
+   "participant": "TA",
    "unit": "not_applicable",
    "fields": [
-    "medical",
-    "mind_not_stated"
+    "psychological"
    ],
    "weighs_people_first": "no",
    "turn_after": "none",
    "expertise": [
-    "scientist"
+    "scientist",
+    "clinician"
    ],
-   "description": "The scientists and staff who work under Crowther for the government, among them the radiologist George Tarvin, said to know more about holograms than any man alive [dialogue]. They build the false 1960s around Arnold, implant the new personality, give him a sedative without telling him, and hold and question Karen [dialogue] [wikipedia_en]. They also keep the frozen dead until cures exist, in a routine way [dialogue]. The story follows them as people racing to save the West, and they share in the reading of Gallea's brain and in the antitoxin that resolves it [dialogue]. The project ends in success, with Arnold given a new life [wikipedia_en].",
+   "description": "George Tarvin is the team's radiologist, said to know more about holograms than any other man alive [dialogue]. He takes part in frightening, sedating and probing Arnold with holograms, and records a report on them [dialogue]. He is presented as a respected specialist; no doubt of his about the method is shown. The sources tell nothing of his life or of his end.",
    "evidence": {
     "actions": [
-     2,
-     8,
-     10,
-     15,
-     17,
-     18
+     11
     ],
     "relations": [],
     "dossier": []
@@ -1149,40 +1140,41 @@
    "participant": "HO",
    "unit": "not_applicable",
    "fields": [
-    "mind_not_stated"
+    "psychological"
    ],
    "weighs_people_first": "no",
    "turn_after": "none",
    "expertise": [
     "authority"
    ],
-   "description": "The head of Security, a colonel who orders the work on Arnold and is not a scientist [dialogue]. He demands results, forces the session past Crowther's limit, relieves him and later arrests him [dialogue]. He meets the scientists' account of the mind with scorn: 'Next you'll be talking about the id and the superego.' (unlabelled) [dialogue]. He says that it will be 'a cold day in hell' before he deals with scientists again (unlabelled, inferred) [dialogue]. How it ends for him is not told.",
+   "description": "Colonel Holt, head of Security, commands the project and wants the secret in time to save the West [dialogue]. He orders the session past the limit Crowther set, relieves him when he refuses, and later arrests him as a traitor [dialogue]. The forced session gives nothing, and a colonel taken to be Holt says \"It'll be a cold day in hell before I ever get involved with scientists again.\" [dialogue]. The story proves the scientist right and not him; no end of his own is told.",
    "evidence": {
     "actions": [
-     10,
+     11,
      12,
-     13
+     14
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "HI",
+   "participant": "SY",
    "unit": "not_applicable",
    "fields": [
-    "mind_not_stated"
+    "medical_research"
    ],
    "weighs_people_first": "yes",
    "turn_after": "none",
    "expertise": [
-    "authority"
+    "authority",
+    "operative"
    ],
-   "description": "An official of the Sino-Asia Division of the State Department who recruits Arnold for the mission as \"one of the world's leading geneticists\" [dialogue]. Hicks tells Arnold of the risk of losing the memory before Arnold volunteers for the serum [dialogue]. Who injects it is not shown [dialogue]. The sources say nothing more of Hicks as a person or of how it ends.",
+   "description": "The Western intelligence service, which asked scientists for a serum that would \"obliterate the memory\" and uses it on its agents [dialogue]. Those injected are volunteers: Arnold is told of the risk of losing his memory and says \"I'll go.\" [dialogue]. When he comes back it demands that the effect be undone, which had never been done [dialogue]. The story shows it as hard but on the right side, saved in the end by its scientists [dialogue], [wikipedia_en].",
    "evidence": {
     "actions": [
-     3,
-     4
+     2,
+     3
     ],
     "relations": [],
     "dossier": []
@@ -1197,17 +1189,38 @@
    "weighs_people_first": "no",
    "turn_after": "none",
    "expertise": [
-    "authority",
     "scientist"
    ],
-   "description": "The rival superpower, shown only as an enemy; its scientists never appear [dialogue]. It is reported to be 'mass-producing male children' and to have 'solved secret of chromatin in nucleus of cells' [dialogue]. It has also created a culture of all the plagues of the Middle Ages to destroy a West that no longer knows disease [dialogue]. Its spokesman Sen Chiu, whose profession is not stated, says 'Our scientists know as much as yours.' [dialogue]. The attack is defeated in time; what becomes of the country is not told [wikipedia_en].",
+   "description": "The Sinoese scientists never appear; they are known by report [dialogue]. They are said to be mass-producing male children, called a \"Scientific breakthrough\", and to have \"solved secret of chromatin in nucleus of cells\" [dialogue]. They have also created \"the least expected weapon in this age\", a culture combining the plagues of the Middle Ages, meant for a population that has never known sickness [dialogue]. The work grants their skill and makes them the enemy; their weapon is defeated in the end [wikipedia_en].",
    "evidence": {
     "actions": [
      1,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "SA",
+   "unit": "not_applicable",
+   "fields": [
+    "genetic"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The rival superpower for which the germ and the boys are made [dialogue], [wikipedia_en]. It means to destroy the West in fourteen days through an unwitting carrier [wikipedia_en]. The story gives it no reasons and presents it as the enemy; its plan fails [wikipedia_en].",
+   "evidence": {
+    "actions": [
      5,
      6
     ],
-    "relations": [],
+    "relations": [
+     "SI works_under SA"
+    ],
     "dossier": []
    }
   },
@@ -1222,12 +1235,53 @@
    "expertise": [
     "operative"
    ],
-   "description": "A Western agent, not a scientist, who was presumed dead on a mission in Sino-Asia [wikipedia_en]. To save himself ('Any life is better than having my mind destroyed.', speaker inferred) he injects Arnold with the made plague and tells him 'You're a living, breathing bomb of death.' [dialogue]. He returns to get the secret for himself and accuses Crowther of treason [wikipedia_en] [dialogue]. Arnold's mental power kills him, and his own brain, read after death, gives the plot away [wikipedia_en].",
+   "description": "Gallea is a Western agent, presumed dead, who has gone over to Sino-Asia; Arnold calls him \"A defector. A traitor.\" [dialogue]. He is no scientist: he injects Arnold with the plague culture and tells him \"You're a living, breathing bomb of death.\" [dialogue]. He excuses himself with \"Any life is better than having my mind destroyed.\" [dialogue]. He comes back for the secret, has Crowther accused of treason, and is killed by the power of Arnold's mind [wikipedia_en], [dialogue]. His preserved brain then gives the secret of the plague away [wikipedia_en].",
    "evidence": {
     "actions": [
      6,
-     14,
-     15
+     7,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "HA",
+   "unit": "not_applicable",
+   "fields": [
+    "none"
+   ],
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "scientist",
+    "operative"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "ST",
+   "unit": "not_applicable",
+   "fields": [
+    "none"
+   ],
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     16
     ],
     "relations": [],
     "dossier": []
@@ -1238,17 +1292,17 @@
   {
    "field": "genetic",
    "value": "negative",
-   "reason": "the made plague infects Arnold and threatens the whole West; the male babies have no outcome told"
+   "reason": "the only genetic act with an effect is the plague weapon, which threatens Arnold and the whole West and is stopped just in time"
   },
   {
-   "field": "medical",
+   "field": "medical_research",
    "value": "positive",
-   "reason": "freezing buys the time and the antitoxin saves Arnold and the West"
+   "reason": "the antitoxin saves Arnold and the West, outweighing the memory loss caused by the serum, a risk he accepted"
   },
   {
-   "field": "mind_not_stated",
+   "field": "psychological",
    "value": "mixed",
-   "reason": "Arnold loses memory and liberty and is deceived, but the work on the mind uncovers the threat and ends in a happy new life"
+   "reason": "the sessions deceive and frighten Arnold and recover nothing, but the same technique gives him a happy new life"
   }
  ],
  "portrayal": [
@@ -1256,86 +1310,59 @@
    "unit": "not_applicable",
    "field": "genetic",
    "value": "negative",
-   "reason": "Genetics in action belongs to the enemy: male babies in mass and above all a made plague meant to destroy the West. The good geneticist, Arnold, does none of it on screen, and the remark that the West will soon have \"the same capabilities\" is given no weight. The plague launches the plot and its defeat is the resolution, which decides the value."
+   "reason": "Genetics as something made is only in the enemy's hands: a laboratory plague meant to destroy the West, and boys produced in mass. No genetic work does any good, and the story is about finding the weapon out and defeating it. That the hero is a geneticist does not change this, since he only spies."
   },
   {
    "unit": "not_applicable",
-   "field": "medical",
+   "field": "medical_research",
    "value": "positive",
-   "reason": "Medicine has ended disease and keeps the incurable dead for a future cure. Its act in the plot, the antitoxin drawn from Arnold's blood, is the rescue, and nobody is harmed by it."
+   "reason": "The search for the antitoxin, led by the scientist the work backs, saves Arnold and the West and brings the happy ending. The memory serum costs Arnold his mind and hides the secret, but it was made for a need the work grants and he accepted the risk."
   },
   {
    "unit": "not_applicable",
-   "field": "mind_not_stated",
+   "field": "psychological",
    "value": "mixed",
-   "reason": "The film shows the emptying and programming of a mind as a power that can deceive, confine and damage, and dramatises the quarrel between Crowther's limit and Holt's haste. It also shows it finding the secret that saves the West and giving Arnold a happy ending under a scientist the story sides with. The harm and the good are both weighty and the work settles on a compromise."
+   "reason": "The work accepts the manipulation of Arnold's mind as needed to save the West and ends with a new mind presented as a happy future. It also shows the practice deceiving and frightening a man, risking brain damage, being pushed too far by the military and failing to recover the secret. The endorsed elements alone would give positive; the shown failure and Crowther's refusal weigh against it."
   }
  ],
  "doubts": [
-  "CR overridden to endorsed: contested is possible, since Crowther also leads the deception of Arnold (10) without hesitation",
-  "TM overridden to endorsed as agents of the happy ending: contested is possible, since they carry out the deception (10)",
-  "action 18: a life and a marriage given without consent could be read as contested; no cost, regret or irony is reported, so endorsed",
-  "action 11 toward mind_not_stated: 1 is possible if the limit is read as careful practice of the same probing",
-  "action 15 is coded genetic as well as of the mind: read toward genetic as exposing the weapon (-1); 0 is possible",
-  "HI as a practitioner rests on the facts naming Hicks agent of action 3; the enrichment says that who injects Arnold is not shown",
-  "AR is a geneticist whose own science is never shown: not a practitioner",
-  "CR, weighs_people_first: yes rests on the limit to the sessions (11), although Crowther also has Arnold deceived (10)"
+  "MT-C1: answer pole_2 carries endorsed to act 14, HO, IM and the relation CR works_under HO, all overridden: the forced session yields nothing and Crowther, who opposed it, is proved right; compromise, the near alternative named in the conflicts file, may fit better",
+  "MT-C1 cites IM on pole 2, though the facts say it is not borne out",
+  "VE and TA carried endorsed for holding the pole; the work says little of them as people",
+  "HA has expertise scientist and an action of the genetic field (4, spying), but he does no genetic intervention in the story: not recorded as a practitioner",
+  "CR is agent of two genetic discoveries (15, 17) that find out a weapon: not recorded as a practitioner of genetic",
+  "SY weighs_people_first yes rests on the volunteers being told the risk; what its colonel does later (14) points the other way",
+  "medical is only a mention in the facts: no direction, outcome or portrayal is given for it, act 16 included",
+  "SA is not the agent of any action; its judgement rests on the entry"
  ],
  "proposals": [],
  "adjudication": [
   {
    "item": "judgement",
-   "ref": "5",
-   "issue": "minimum_set",
-   "analyst_1": "yes",
-   "analyst_2": "no",
-   "decision": "no",
-   "reason": "Action 5 ends no story and records no harm outcome for another participant (fact coding), so §6 does not put it in the minimum set; it is judged because the MV-welfare entry carries it."
-  },
-  {
-   "item": "judgement",
-   "ref": "16",
-   "issue": "presence",
-   "analyst_1": "endorsed",
-   "analyst_2": "absent",
-   "decision": "dropped, with its three directions",
-   "reason": "Crowther's realisation that the germ was inactive only opens the way to the antitoxin; the work's stance falls on the rescue itself (action 17), and §6 leaves out an element with no stance of its own."
-  },
-  {
-   "item": "judgement",
-   "ref": "TM",
+   "ref": "IM",
    "issue": "value",
-   "analyst_1": "contested, carried",
-   "analyst_2": "endorsed, overridden",
-   "decision": "endorsed, overridden",
-   "reason": "The team are agents of the rescue (action 17) and of the happy ending (action 18), both endorsed by the two analysts, and §5 raises the agents of a celebrated compromise from contested to endorsed (MT-C1, answer compromise)."
-  },
-  {
-   "item": "direction",
-   "ref": "11, mind_not_stated",
-   "issue": "direction",
-   "analyst_1": "-1",
-   "analyst_2": "1",
-   "decision": "-1",
-   "reason": "What the coded act does is limit the probing and refuse the order to go on, with success 'stopped' (action 11), and it stands on the pole of dignity against the use of the mind (MT-C1)."
-  },
-  {
-   "item": "direction",
-   "ref": "17, genetic",
-   "issue": "direction",
-   "analyst_1": "0",
-   "analyst_2": "-1",
-   "decision": "0",
-   "reason": "The antitoxin and vaccines are ordinary medicine that the story does not make genetic (enrichment, medical row), which §9 says points neither way toward genetic."
+   "analyst_1": "unmarked (overridden from endorsed)",
+   "analyst_2": "contested (overridden from endorsed)",
+   "decision": "unmarked (overridden from endorsed)",
+   "reason": "The story settles the idea instead of leaving two sides open: the facts give borne_out no, both attempts fail (actions 11 and 14, \"We have failed.\") and the secret comes from Gallea's brain (action 15); nothing mocks or blames the attempt, so there is no condemnation either."
   },
   {
    "item": "fate",
-   "ref": "KA",
-   "issue": "fate_just",
+   "ref": "HA",
+   "issue": "fate_earned",
    "analyst_1": "yes",
-   "analyst_2": "unmarked",
-   "decision": "unmarked",
-   "reason": "The dossier only says that Arnold wakes up married to Karen in a happy future; nothing presents the marriage as something Karen deserves or does not."
+   "analyst_2": "no",
+   "decision": "yes",
+   "reason": "The fact coding gives the ending act (19) the purpose reward and Arnold as its beneficiary: the new life is what he gets for the mission he volunteered for (action 3, \"I'll go.\"), and a reward is yes in sheet §7; the rescue proper is act 18."
+  },
+  {
+   "item": "scientist",
+   "ref": "SA",
+   "issue": "description",
+   "analyst_1": "an unwitting carrier; the enemy, given no reasons",
+   "analyst_2": "the plague planted in a captured spy",
+   "decision": "analyst 1's description",
+   "reason": "Neither the dossier nor the enrichment says that Arnold was captured; they say only that Gallea injected him."
   }
  ]
 }

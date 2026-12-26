@@ -1,0 +1,147 @@
+{
+  "imdb_id": "tt0242424",
+  "entries": [
+    {
+      "code": "MV-freedom",
+      "conflict": "forcing out a child who refuses to be born",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "DO",
+        "CR",
+        "SI"
+      ],
+      "victims": [
+        "BB"
+      ],
+      "acts": [
+        3,
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "dossier": [
+          "In the baby's eyes, society is already guilty"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "BR"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the order to kill the unborn child",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "SU"
+      ],
+      "victims": [
+        "BB",
+        "PI"
+      ],
+      "acts": [
+        8,
+        9
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          8,
+          9
+        ],
+        "dossier": [
+          "No please, I beg you. Not a baby..."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "security",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "PI works_under SU"
+          ],
+          "abstract": [
+            "IK"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "thin basis: the fate of child and mother is not told; both outcomes are unpunished (nobody pays), no_ending is arguable",
+    "MV-freedom: MT-D2 considered (the child's welfare guarded by the doctors); the doctors are mocked throughout, so their side is not granted",
+    "MV-freedom: the threats to the child (action 4) have no named agent, so they are evidence only; claimed_good is the doctor's, the crowd's and Simon's are not stated",
+    "MV-freedom: Simon also defends the refusal (action 6); he is a violator only for joining the crowd (action 7)",
+    "MV-welfare: the security man objects and is threatened with dismissal, so he is a victim and not a violator; his act is cited as the one the superior ordered",
+    "MV-welfare claimed_good: security is read from the protest that the order answers; the superior states no motive"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-freedom",
+      "conflict": "forcing out a child who refuses to be born",
+      "issue": "participants",
+      "analyst_1": "violators: DO, ST, CR, SI",
+      "analyst_2": "violators: DO, CR, SI",
+      "decision": "DO, CR, SI",
+      "reason": "The violating acts are the doctor's (action 3) and the crowd's with Simon (action 7); the staff only run the routine delivery before the refusal is known and name the condition (actions 1, 5)."
+    },
+    {
+      "code": "MV-integrity",
+      "conflict": "the security man is made to act against his conscience or be fired",
+      "issue": "presence",
+      "analyst_1": "no entry (the security man is a victim of the MV-welfare entry)",
+      "analyst_2": "MV-integrity, secondary",
+      "decision": "no entry of its own",
+      "reason": "Forcing him is only the step by which the superior gets the child killed (action 8 leads to action 9), with no outcome of its own; K7 keeps such a step inside the other wrong, and his begging alone, a scene, is not enough."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the order to kill the unborn child",
+      "issue": "participants",
+      "analyst_1": "victims: BB, PI",
+      "analyst_2": "victims: BB",
+      "decision": "BB, PI",
+      "reason": "The security man begs not to do it and is told to do it or be fired (dossier): someone put under threat by the wrong is a victim (sheet §7)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the order to kill the unborn child",
+      "issue": "claimed_good",
+      "analyst_1": "security",
+      "analyst_2": "not_stated",
+      "decision": "security",
+      "reason": "The order answers his report of a protest at the birth block, with a crowd threatening to break the door (action 7 causes action 8), so ending the disorder is the aim shown; not_stated is for a motive never shown."
+    }
+  ]
+}

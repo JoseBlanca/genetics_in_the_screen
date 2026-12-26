@@ -1,0 +1,245 @@
+{
+  "imdb_id": "tt0608444",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Rabb kills Martinez with a drug he is allergic to, for Lockwood's money",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "RB",
+        "LO"
+      ],
+      "victims": [
+        "PM",
+        "GL"
+      ],
+      "acts": [
+        4
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          4,
+          10,
+          12,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "RB works_under LO",
+            "PM genetic_parent_of GL"
+          ],
+          "abstract": [
+            "KA"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Rabb kills Jan, who had found him out",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "RB"
+      ],
+      "victims": [
+        "JB",
+        "UN",
+        "MC"
+      ],
+      "acts": [
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          7,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "RB member_of TC",
+            "JB member_of TC"
+          ],
+          "abstract": [
+            "KM"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Rabb denies having been told of the allergy",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "RB"
+      ],
+      "victims": [
+        "GL"
+      ],
+      "acts": [
+        11
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          3,
+          10,
+          11,
+          12,
+          13
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KA"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-A2",
+      "conflict": "Jan's physician and the confidence owed to a dead patient",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "freedom",
+          "whose": "one_person",
+          "at_stake": "Jan's privacy about her pregnancy and its father",
+          "bearers": [
+            "SN"
+          ],
+          "acts": []
+        },
+        {
+          "value": "knowledge",
+          "whose": "one_person",
+          "at_stake": "who the father is, to find Jan's killer",
+          "bearers": [
+            "MC",
+            "SN"
+          ],
+          "acts": [
+            8,
+            9
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          8,
+          9
+        ],
+        "dossier": [
+          "Holds back on grounds of confidence, then helps when threatened with a subpoena and reminded that they both liked Jan"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": [
+              "KF"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "both killings rest on McCall's accusation, which the story follows; Rabb only answers that it cannot be proved",
+    "outcome defeated for Rabb and Lockwood: exposed by McCall, though the dossier does not tell their fate; alternative no_ending",
+    "Martinez: Lockwood is a violator on the payment traced to him; that he ordered the death is never said",
+    "Martinez: claimed_good none; the money was for Rabb's own emergency room, but no need it would serve is shown",
+    "Martinez: the ergot (action 2) has no known agent, so it is evidence and not an act of the violators",
+    "Stanton: a thin conflict; dilemma is the alternative mode, and compromise the alternative answer, as the father is left unnamed",
+    "Jones and Jan arguing over the child: no entry; a false lead, with no act of the field at stake"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Rabb kills Martinez with a drug he is allergic to, for Lockwood's money",
+      "issue": "vice",
+      "analyst_1": "ruthlessness",
+      "analyst_2": "greed",
+      "decision": "ruthlessness",
+      "reason": "Martinez would not sell the store that stood in the way of the development (dossier), and §4 gives ruthlessness for killing an obstacle as a means to one's own end; the money is already recorded by claimed_good none."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Rabb denies having been told of the allergy",
+      "issue": "participants",
+      "analyst_1": "victims GL",
+      "analyst_2": "victims GL and MC",
+      "decision": "victims GL",
+      "reason": "The denial (action 11) contradicts the warning Gloria says she gave about her father; McCall is the investigator who breaks it (action 13), and no harm to her from it is shown."
+    },
+    {
+      "code": "MT-A2",
+      "conflict": "Jan's physician and the confidence owed to a dead patient",
+      "issue": "mode",
+      "analyst_1": "dilemma",
+      "analyst_2": "opposition",
+      "decision": "opposition",
+      "reason": "The enrichment has Stanton hold back on grounds of confidence and then help 'when threatened with a subpoena and reminded that they both liked Jan': McCall presses for knowledge against the privacy Stanton guards, and Stanton yields to that pressure without being shown torn."
+    }
+  ]
+}

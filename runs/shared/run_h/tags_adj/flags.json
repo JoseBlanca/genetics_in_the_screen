@@ -1,0 +1,418 @@
+{
+ "tt0031909": [
+  {
+   "tag": "hereditary_disease",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 NO reveal{inference; disease} → NA,K1 | inform"
+  }
+ ],
+ "tt0049363": [
+  {
+   "tag": "human_enhancement",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no enhancement of a person, no engineered super-soldier"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 BR use{not_applicable; none} → LB | know: subject LB, consent no_one"
+  }
+ ],
+ "tt0057006": [
+  {
+   "tag": "eugenics",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 8 DP reveal{inference; disease,appearance} → AN,I1 | inform,shape_heredity; action 9 MA prevent{none; disease,appearance} → CH,MA | shape_heredity; action 10 AN care{unexplained; appearance} → CH | shape_heredity"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 MA use{not_applicable; none} → MA | know: subject MA, consent not_applicable"
+  }
+ ],
+ "tt0062193": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 SE use{not_applicable; none} → SE | know: subject SE, consent not_applicable"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 SP use{not_applicable; none} → CK | know: subject CK, consent no_one"
+  }
+ ],
+ "tt0063442": [
+  {
+   "tag": "evolution",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no action with technique evolution"
+  }
+ ],
+ "tt0063465": [
+  {
+   "tag": "genetic_engineering",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no action with technique engineering"
+  }
+ ],
+ "tt0065842": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 7 DE use{not_applicable; none} → DE,DY | not_stated: subject DE, consent unaware; action 14 DE use{not_applicable; none} → PK | evade,protect: subject PK, consent unaware"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 DE+IN use{biologic; disease} → CZ | know: subject CZ, consent no_one, harmed; action 7 DE use{not_applicable; none} → DE,DY | not_stated: subject DY, consent no_one"
+  }
+ ],
+ "tt0074851": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no research act on a person without valid consent or with harm"
+  }
+ ],
+ "tt0086978": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 4 ST care{not_applicable; none} → JN | heal,know: subject JN, consent agreed, harmed"
+  }
+ ],
+ "tt0094962": [
+  {
+   "tag": "genetic_engineering",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 11 MO+FR create{engineering; disease} → NS | heal,contain"
+  },
+  {
+   "tag": "hereditary_disease",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 11 MO+FR create{engineering; disease} → NS | heal,contain"
+  },
+  {
+   "tag": "gene_therapy",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 13 MO care{biologic; disease} → ME | heal,know; action 20 SA care{biologic; disease} → LM,HU | heal"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 7 MO+FR use{not_applicable; none} → ZO,VX | know: subject ZO, consent no_one, harmed; action 7 MO+FR use{not_applicable; none} → ZO,VX | know: subject VX, consent no_one, harmed; action 12 RA+KU use{not_applicable; none} → JA,JO | know: subject JA, consent no_one, harmed; action 12 RA+KU use{not_applicable; none} → JA,JO | know: subject JO, consent not_applicable, harmed; action 13 MO care{biologic; disease} → ME | heal,know: subject ME, consent not_stated, harmed; action 20 SA care{biologic; disease} → LM,HU | heal: subject LM, consent not_stated, harmed; action 20 SA care{biologic; disease} → LM,HU | heal: subject HU, consent not_applicable, harmed"
+  }
+ ],
+ "tt0098193": [
+  {
+   "tag": "predictive_testing",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 9 AR discover{molecular_test; whole_genome,lifespan} → AB,KC | identify,material"
+  }
+ ],
+ "tt0105215": [
+  {
+   "tag": "dystopia",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "time near_future; regime [{'society': 'ST', 'value': 'clandestine'}, {'society': 'SC', 'value': 'normalised'}]; access [{'society': 'ST', 'value': 'unequal'}, {'society': 'SC', 'value': 'universal'}]"
+  }
+ ],
+ "tt0119657": [
+  {
+   "tag": "dystopia",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "time contemporary; regime normalised; access unequal"
+  }
+ ],
+ "tt0167832": [
+  {
+   "tag": "hereditary_disease",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 RV discover{molecular_test; disease} → CA,OL,GK | know; action 3 OL transmit{natural_reproduction; disease} → FE | not_applicable; action 4 EC+VI use{none; disease} → CA,OL | heal,know; action 9 VI discover{molecular_test; disease} → FE,CR,FG | identify; action 12 EC discover{molecular_test; disease} → FE,CR,FG | identify; action 14 EC use{none; disease} → CR,FE | heal; action 15 LR+GA confine{none; disease} → CR,FE | acquire"
+  },
+  {
+   "tag": "predictive_testing",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 RV discover{molecular_test; disease} → CA,OL,GK | know; action 9 VI discover{molecular_test; disease} → FE,CR,FG | identify; action 12 EC discover{molecular_test; disease} → FE,CR,FG | identify"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 4 EC+VI use{none; disease} → CA,OL | heal,know: subject CA, consent not_stated; action 4 EC+VI use{none; disease} → CA,OL | heal,know: subject OL, consent not_stated"
+  }
+ ],
+ "tt0280593": [
+  {
+   "tag": "evolution",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 SA modify{evolution; behaviour,appearance} → SA | know; action 7 CA modify{evolution; behaviour,ability,appearance} → SV | know,enhance; action 14 CA modify{evolution; behaviour,ability,appearance} → SG | weapon,enhance; action 19 CA modify{evolution; ability,behaviour,appearance} → CA | know,enhance,mastery"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 16 CA use{not_applicable; none} → RB | know: subject RB, consent no_one"
+  }
+ ],
+ "tt0345177": [
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 DR use{not_applicable; none} → MI | know: subject MI, consent no_one, harmed; action 3 DR use{not_applicable; none} → MK | know: subject MK, consent no_one"
+  }
+ ],
+ "tt0480249": [
+  {
+   "tag": "gene_therapy",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no modify or care by engineering or biologic with purpose heal"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 8 NV use{not_applicable; none} → RT | know,heal: subject RT, consent no_one"
+  }
+ ],
+ "tt0484273": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 EN use{not_applicable; none} → PR | know,weapon: subject PR, consent overridden, harmed"
+  }
+ ],
+ "tt0621593": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 DO+HO care{not_applicable; none} → PT | heal,know: subject PT, consent not_stated"
+  }
+ ],
+ "tt0719102": [
+  {
+   "tag": "mutants",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no mutagenesis, spontaneous mutation, undesigned modify or new mutation"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 6 DON+BR modify{unexplained; appearance,behaviour} → SY | heal: subject SY, consent no_one"
+  }
+ ],
+ "tt0764037": [
+  {
+   "tag": "nature_nurture",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "AC-H1 'what made Bill what he is: the army's shots or himself'"
+  }
+ ],
+ "tt11580602": [
+  {
+   "tag": "predictive_testing",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 12 not_stated discover{molecular_test; disease} → KN,BR | know,identify"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 SU use{selection,engineering; disease} → RA | know: subject RA, consent no_one"
+  }
+ ],
+ "tt1174954": [
+  {
+   "tag": "human_enhancement",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 18 CU modify{contagion,biologic; ability,appearance,behaviour} → CU | weapon,enhance; action 18 CU modify{contagion,biologic; ability,appearance,behaviour} → CU | weapon,enhance (super-soldier)"
+  },
+  {
+   "tag": "mutants",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no mutagenesis, spontaneous mutation, undesigned modify or new mutation"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 6 WP use{not_applicable; none} → IN | know,protect: subject IN, consent not_stated"
+  }
+ ],
+ "tt1270096": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 GR use{not_applicable; none} → GR | know,enhance: subject GR, consent agreed, harmed"
+  }
+ ],
+ "tt12876244": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 6 DJ+LI+ER damage{not_applicable; none} → BU | acquire: subject BU, consent deceived, harmed; action 9 DJ use{not_applicable; none} → ER,DJ | bond,know: subject ER, consent agreed, harmed; action 9 DJ use{not_applicable; none} → ER,DJ | bond,know: subject DJ, consent not_applicable"
+  }
+ ],
+ "tt13964142": [
+  {
+   "tag": "human_enhancement",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 GO use{not_applicable; none} → CL | enhance,know"
+  }
+ ],
+ "tt15048078": [
+  {
+   "tag": "engineered_pathogens",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no made microbe that harms or is made to harm"
+  }
+ ],
+ "tt16252620": [
+  {
+   "tag": "genetic_discrimination",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "context social_axis minority_allegory"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 MT use{not_applicable; none} → MT | know,enhance: subject MT, consent agreed, harmed"
+  }
+ ],
+ "tt19766558": [
+  {
+   "tag": "genetic_discrimination",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 AG confine{none; behaviour,lifespan} → SU | weapon,preserve (by_heredity); action 5 AG+BX confine{none; behaviour,lifespan} → NO | weapon,preserve (by_heredity); action 15 FA confine{none; behaviour,lifespan} → BI,CH | acquire,weapon (by_heredity); action 22 BX confine{none; behaviour,lifespan} → MR,BX | preserve (by_heredity)"
+  }
+ ],
+ "tt2524674": [
+  {
+   "tag": "eugenics",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 not_stated prevent{none; behaviour} → HE,FC | shape_heredity"
+  }
+ ],
+ "tt2592614": [
+  {
+   "tag": "eugenics",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no shape_heredity, eugenic prevent or population selection on people"
+  },
+  {
+   "tag": "human_enhancement",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no enhancement of a person, no engineered super-soldier"
+  },
+  {
+   "tag": "mutants",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no mutagenesis, spontaneous mutation, undesigned modify or new mutation"
+  }
+ ],
+ "tt3164782": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 5 KA use{not_applicable; none} → KA | know: subject KA, consent agreed, harmed"
+  }
+ ],
+ "tt3644610": [
+  {
+   "tag": "human_enhancement",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 CP care{not_applicable; none} → GJ | enhance; action 5 KD care{not_applicable; none} → GJ | enhance; action 6 WS care{not_applicable; none} → WE | enhance; action 11 CP care{not_applicable; none} → GJ | enhance,spectacle; action 14 WS care{not_applicable; none} → WE | enhance; action 16 WD care{not_applicable; none} → WE | enhance; action 17 UC care{not_applicable; none} → WE | enhance"
+  }
+ ],
+ "tt3949936": [
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 KR+VE+ST use{not_applicable; none} → GP | know,weapon: subject GP, consent not_stated, harmed"
+  }
+ ],
+ "tt5481404": [
+  {
+   "tag": "human_enhancement",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no enhancement of a person, no engineered super-soldier"
+  },
+  {
+   "tag": "dystopia",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "time contemporary; regime normalised, access imposed (medical)"
+  }
+ ],
+ "tt5807050": [
+  {
+   "tag": "dystopia",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "time contemporary; regime normalised, access imposed"
+  }
+ ],
+ "tt6155546": [
+  {
+   "tag": "hereditary_disease",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "participant KYR genetic_status disease_variant"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 2 WIN use{not_applicable; none} → KYR,SUB | know,heal: subject KYR, consent not_stated; action 2 WIN use{not_applicable; none} → KYR,SUB | know,heal: subject SUB, consent not_stated"
+  }
+ ]
+}
