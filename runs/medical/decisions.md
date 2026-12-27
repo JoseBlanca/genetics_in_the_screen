@@ -93,5 +93,7 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
 15. **Beings made from dead bodies** (2026-12-26, from *Young Frankenstein*). The curator: using corpses is not genetics. Making a being out of dead bodies is medical research when
     somebody experiments to do it, and otherwise belongs to no field; it is genetic only if the story puts it in genetic terms. An exchange of minds in such an
     experiment is not psychiatry (the rule on brain surgery to change the mind stays, for lobotomies and the like). *Young Frankenstein* and *Boltneck*: medical research,
-    central. The shared sheets were corrected once, with the curator's approval, before the facts of `run_i`; no work of `run_h` is affected. **Open:** the
-    genetics works coded with the old rule (*Flesh for Frankenstein*), whose sheets in `docs/agent_docs/` are unchanged.
+    central. The shared sheets were corrected once, with the curator's approval, before the facts of `run_i`; no work of `run_h` is affected. **Genetics works** (2026-12-27): the curator asked
+    to recode those coded with the old rule. Checked: none of the settled codings in `works/codings/` depends on it, and *Flesh for Frankenstein* has no settled
+    coding (only archived trials; the genetics draws left out the works named in the sheets). The old lines of `docs/agent_docs/sheets/` wait in
+    `runs/codification/pending_problems.md`.

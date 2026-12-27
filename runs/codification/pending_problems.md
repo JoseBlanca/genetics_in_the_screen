@@ -292,3 +292,13 @@ conflicts, judgements, practitioners_warnings). Decided so far:
 - **Judgements sheet, §3 against §4 (batch 6, 24 Dec):** the reviser of the derivation errors reports that the two sections disagree on whether
   the acts and relations a WK entry cites carry a value; it caused three of the four errors of the batch (*ReGenesis*, *Grain*). Not checked
   against the sheet yet. Report: `batch6/main/revise/rev-r1-b01/feedback.md`.
+
+## From the medical works (2026-12-27)
+
+- **Beings made from dead bodies** (curator 2026-12-26, decision 15 of `runs/medical/decisions.md`): using corpses is not genetics, unless the story puts it in genetic
+  terms. The shared sheets are corrected (`runs/shared/sheets/CHANGES.md` section 7); the genetics sheets still say the opposite. To change before the next genetics batch:
+  `docs/agent_docs/sheets/facts.md` (row `technique`: "bodies from corpses" as an example of `none`; such a `create` gets `not_applicable`), the example of *Flesh for
+  Frankenstein* in `sheets/B/judgements_appendix_directions.md`, and `docs/theory/` 2_facts.md (the same example) and 3_judgements.md. Open.
+  No settled coding needs redoing. Checked on 2026-12-27 in `works/codings/`: the beings of origin `assembled`, the acts with technique `none`, and the acts of making or
+  changing that mention the dead. The nearest cases: *Ben 10* (the revived mammoth: the story's machine works on genes and cells, so genetic) and *Godzilla vs. King
+  Ghidorah* (the cyborg made from the monster's remains: technique `none`, but judged as machine engineering, direction 0, so it counts for nothing).

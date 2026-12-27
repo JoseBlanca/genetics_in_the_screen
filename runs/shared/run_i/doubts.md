@@ -40,4 +40,4 @@
     the hero is a good researcher in the same field.
 - `codify.py settle` ignores `--dry-run` and settles at once (here nothing earlier was overwritten). To fix or refuse when the code is unfrozen.
 - `meta.json` of these works says "90aca2e8 ... with uncommitted changes": the sheets' correction of CHANGES.md section 7 was not committed yet.
-- Genetics works coded with the old rule on corpses (*Flesh for Frankenstein*): open, decision 15.
+- Genetics works coded with the old rule on corpses: checked on 27 Dec, none (decision 15).
