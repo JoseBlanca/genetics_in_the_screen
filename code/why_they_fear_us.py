@@ -21,6 +21,8 @@ Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/population.csv`: every entry's type, year, documentary flag, scope, series and thematic tags;
 - `inputs/ngram.csv`: a copy of the words' yearly shares;
 - `inputs/medicine.csv`: how each listed medical work portrays the activity it was listed for;
+- `inputs/research_storylines.csv`: what may go against each storyline of research, medical or genetic
+  (`code/research_storylines.py`);
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -66,7 +68,7 @@ VOTES_COLUMNS = ("imdb_id", "num_votes", "dataset_date")
 NGRAM = ROOT / "source_data" / "ngram" / "shares.csv"
 # Inside the build's inputs/:
 DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "population.csv", "ngram.csv"
-MEDICINE_FILE = "medicine.csv"
+MEDICINE_FILE, RESEARCH_FILE = "medicine.csv", "research_storylines.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -143,6 +145,13 @@ ANALYSES: tuple[Analysis, ...] = (
         script=Path("code/analysis/field_portrayal.py"),
         inputs=(("--medicine", MEDICINE_FILE),),
     ),
+    # Medical and genetics research by consent, harm, aim and benefit (the curator, 2026-12-27).
+    Analysis(
+        name="research_faults",
+        script=Path("code/analysis/research_faults.py"),
+        codings=Codings.NOT_READ,
+        inputs=(("--storylines", RESEARCH_FILE),),
+    ),
 )
 
 
@@ -218,7 +227,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`; `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the storylines of research in `inputs/research_storylines.csv`; `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -299,6 +308,23 @@ def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ..
     codings = ("--codings", str(tables)) if analysis.codings is Codings.READ else ()
     extra = (part for flag, path in analysis.inputs for part in (flag, str(built / "inputs" / path)))
     return ("uv", "run", str(analysis.script), *codings, *extra, "--out", str(built / analysis.name))
+
+
+def make_research_command(codings: Path, tables: Path, built: Path) -> tuple[str, ...]:
+    """The command that makes the table of the storylines of research."""
+    return (
+        "uv",
+        "run",
+        "code/research_storylines.py",
+        "--tables",
+        str(tables),
+        "--codings",
+        str(codings),
+        "--medicine",
+        str(built / "inputs" / MEDICINE_FILE),
+        "--out",
+        str(built / "inputs" / RESEARCH_FILE),
+    )
 
 
 def _get_series(entry: Mapping[str, object]) -> str:
@@ -388,6 +414,7 @@ def _build(codings: Path, built: Path) -> None:
     )
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
     _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
+    _run_command(make_research_command(codings, tables, built))
     for analysis in ANALYSES:
         log.info("analysis %s", analysis.name)
         _run_command(make_command(analysis, tables, built))

@@ -164,7 +164,7 @@ def test_an_analysis_command_passes_its_inputs_inside_the_build() -> None:
 
 
 def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
-    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE, W.NGRAM_FILE, W.MEDICINE_FILE}
+    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE, W.NGRAM_FILE, W.MEDICINE_FILE, W.RESEARCH_FILE}
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
 
 
@@ -252,4 +252,33 @@ def test_the_fields_get_the_codings_and_the_medical_works() -> None:
         "/b/inputs/medicine.csv",
         "--out",
         "/b/fields",
+    )
+
+
+def test_the_research_faults_get_the_storylines_of_research_only() -> None:
+    faults = next(analysis for analysis in W.ANALYSES if analysis.name == "research_faults")
+    assert W.make_command(faults, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/analysis/research_faults.py",
+        "--storylines",
+        "/b/inputs/research_storylines.csv",
+        "--out",
+        "/b/research_faults",
+    )
+
+
+def test_the_storylines_of_research_are_made_from_the_codings_of_the_build() -> None:
+    assert W.make_research_command(Path("/c/codings"), Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/research_storylines.py",
+        "--tables",
+        "/b/inputs/codings",
+        "--codings",
+        "/c/codings",
+        "--medicine",
+        "/b/inputs/medicine.csv",
+        "--out",
+        "/b/inputs/research_storylines.csv",
     )
