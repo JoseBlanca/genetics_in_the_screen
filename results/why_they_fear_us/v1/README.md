@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-27T15:36:54 by `uv run code/why_they_fear_us.py` from the code at 0ee65c75 (as committed). Do not edit: the next run replaces this folder.
+Built 2026-12-27T16:03:01 by `uv run code/why_they_fear_us.py` from the code at b5409095 (as committed). Do not edit: the next run replaces this folder.
 
 ## The works: 584 works
 
@@ -19,7 +19,7 @@ Built 2026-12-27T15:36:54 by `uv run code/why_they_fear_us.py` from the code at 
 | runs/codification/batch5/main | 755ff635 2026-12-22 | 97 |
 | runs/codification/batch6/main | 755ff635 2026-12-22 | 97 |
 
-The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`; `manifest.json` has the sha256 of each.
+The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the storylines of research in `inputs/research_storylines.csv`; `manifest.json` has the sha256 of each.
 
 ## The analyses
 
@@ -34,3 +34,4 @@ The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/d
 - `institutions/`
 - `creation/`
 - `fields/`
+- `research_faults/`
