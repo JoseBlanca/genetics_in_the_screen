@@ -76,7 +76,7 @@ is on the thread by S1 (b)/(c): Rhoda acts from the inherited nature the story t
 | a doctor treats a sick man with a drug under trial, to cure him and to see if it works | `care`, `medical` and `medical_research`, {drug}, `heal` and `know`, `experimental: yes` |
 | an army doctor injects healthy soldiers to make them stronger | `use`, `medical_research`, {drug}, `enhance` and `know`, `experimental: yes` |
 | a doctor starts the heart of a patient who has just died on the table | `care`, `medical`, {reanimation}, `heal` |
-| a scientist puts a being together from corpses and brings it to life | `create`, `genetic`, technique `none`; not `medical`, and the scientist no `profession: doctor` because of it |
+| a scientist puts a being together from corpses and brings it to life | `create`, `medical_research`, technique `not_applicable`; `genetic` only if the story puts it in genetic terms; not `medical`, and the scientist no `profession: doctor` because of it |
 | a scientist raises a dead man to prove that it can be done | `care`, field `none` (`genetic` when the story puts it in genetic terms) |
 | a woman agrees to carry a couple's child | `use`, field `none`, technique_reproduction {surrogacy}, consent coded; the IVF before it, if it drives the story, is a `create`, `reproductive`, {ivf} |
 | a doctor helps a dying man to die, as he has asked | `damage`, `medical`, purpose `relieve`, consent `agreed` |

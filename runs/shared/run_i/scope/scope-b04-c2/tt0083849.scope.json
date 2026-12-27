@@ -1,0 +1,26 @@
+{
+  "imdb_id": "tt0083849",
+  "agent": "scope-b04-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychological", "relevance": "central", "identification": "no", "content": "Jekyll gives captives a serum that releases aggression, films their fights, studies the behavioural changes by dose, seeks control of the mind and holds a behavioural scientist to help him; without it there is no story"},
+    {"field": "psychiatric", "relevance": "mention", "identification": "no", "content": "Hilda's lobotomy at 14 to calm her madness, told in dialogue; it explains her state, but the plot stands without it"},
+    {"field": "genetic", "relevance": "mention", "identification": "no", "content": "Jekyll says he has developed a new cross breed of cattle with more meat; it explains an earlier use of the serum, but the plot stands without it"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The story is about experiments with a serum on captives, done to study and control the mind and behaviour, so the field is psychological and central. The rule that one act never takes both a mind field and medical_research excludes the latter. The lobotomy and the cattle cross-breeding are background told in dialogue; the breeding is presented as Jekyll's own development of a new cross breed, which gives the group genetics.",
+  "evidence": [
+    "dialogue: \"I'm able to study the behavioral changes brought about by the different dosages.\"",
+    "dialogue: \"I developed a pituitary stimulant which released all of the latent aggressions buried deep in the unconscious mind.\"",
+    "dialogue: \"I need your expertise in the behavioral sciences.\"",
+    "dialogue: \"I've developed a fine new cross breed of cattle here in America, yielding 30% more edible meat.\"",
+    "dialogue: \"Yes, the lobotomy. McCallister at Harvard did it when she was 14.\""
+  ],
+  "doubts": [
+    {"question": "Is the serum experiment psychological or medical_research (a drug tried on healthy people to change them)?", "scenes": "The filmed fights, the changes of dose and formula, the request to Atkinson", "chose": "psychological only: what is studied is behaviour and control of the mind, and the sheet forbids both for the same act; medical_research would be central if the drug development is preferred"},
+    {"question": "Does a cattle cross breed that is only spoken of put the work in the group genetics?", "scenes": "Jekyll's account of his cattle to Atkinson", "chose": "yes, with the field as a mention: breeding programmes count as genetic (4.1), and the sheet sets no plot-element condition for this group; the work is in scope without it"},
+    {"question": "Is the lobotomy relevant, since it made Hilda what she is?", "scenes": "Jekyll's account; his journal line on severing both frontal lobes; Atkinson's \"It's just you Jekyll who turned your sister and friend into pitiful zombies\"", "chose": "mention: Hilda is a secondary character and the plot stands"}
+  ]
+}

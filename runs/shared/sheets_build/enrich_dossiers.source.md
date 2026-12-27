@@ -13,7 +13,7 @@ about.
 
 | Field | What belongs to it |
 |---|---|
-| genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons; a being put together from dead bodies |
+| genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons |
 | reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
 | medical | {{MEDICAL}} |
 | medical_research | {{MEDICAL_RESEARCH}} |
@@ -25,7 +25,7 @@ about.
 In medicine: {{TREAT_OR_STUDY}}.
 
 Cloning is genetic only, also when the story shows the pregnancy or an artificial womb. Not in any
-field: raising the dead for any end but curing a patient, impregnation by an
+field: raising the dead for any end but curing a patient, making a being out of dead bodies (medical research when somebody experiments to do it; genetic only if the story puts it in genetic terms), impregnation by an
 alien or a supernatural being (unless a human doctor or laboratory uses the technique), surrogacy (say when a
 surrogate appears; the IVF that goes with it is reproductive), {{NOT_MEDICINE}}, autopsies and police doctors, a psychologist who only helps the police catch
 someone, magic and prayer. A folk healer or a quack counts when the story presents the act as a

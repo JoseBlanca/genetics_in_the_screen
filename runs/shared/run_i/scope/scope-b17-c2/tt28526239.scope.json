@@ -1,0 +1,37 @@
+{
+  "imdb_id": "tt28526239",
+  "agent": "scope-b17-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychological", "relevance": "central", "identification": "no",
+     "content": "Dr. Rudra's SPARK programme experiments on controlling people's minds and actions, on soldiers, villagers and young women, with a formula that makes them hallucinate and kill themselves. Without it there are no suicides and no story."},
+    {"field": "psychiatric", "relevance": "relevant", "identification": "no",
+     "content": "Dr. Indra, a neuropsychiatrist, chooses the subjects among the patients of her Neura Hospitals and camps; antipsychotic drugs are covertly given to a pregnant patient. Without them there is no source of victims, no reason to kill Ananya and no final revelation."},
+    {"field": "medical", "relevance": "mention", "identification": "no",
+     "content": "Check-ups and vitamins at the tribal camp, Ananya's hospital observation, Lekha's hospital care at the end: ordinary care around the plot, which stands without it."},
+    {"field": "genetic", "relevance": "mention", "identification": "no",
+     "content": "A plan to bind the formula to the COVID virus and spread it, called biological warfare; it raises the stakes before the climax, and the plot stands without it."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The thriller runs on a secret mind-control programme: its experiments cause the suicides, and uncovering who runs them is the mystery and the climax. Experiments on people's minds are psychological, and the neuropsychiatrist who supplies patients from her hospitals brings in psychiatry. The plan to spread the formula with the COVID virus is a pathogen used as a weapon, so the work is in the genetics group, but only as a mention.",
+  "evidence": [
+    "[dialogue tt28526239] \"It's about controlling others minds and their actions.\"",
+    "[dialogue tt28526239] \"Rudra does experiments on those brains. / Total of 368 innocent lives.\"",
+    "[dialogue tt28526239] \"Dr. Indra, who served our Army as a consulting neuropsychiatrist for many years\"",
+    "[dialogue tt28526239] \"Why are you prescribing antipsychotic drugs to a pregnant lady?\"",
+    "[dialogue tt28526239] \"They wanted to bind this to the COVID virus and spread it to the world.\" ... \"This is pure biological warfare.\""
+  ],
+  "doubts": [
+    {"question": "Is developing and testing the SPARK formula also medical_research?",
+     "scenes": "Rudra tests the chemical on soldiers, villagers and women and studies their removed brains",
+     "chose": "not listed: the sheet says an act on the mind is never also medical_research for the same act, and all this work serves mind control. If the study of the brains is taken as a separate act, medical_research would be central."},
+    {"question": "Are the experiments psychological or psychiatric?",
+     "scenes": "Rudra is only called doctor; Indra, who shares the project, is a neuropsychiatrist",
+     "chose": "psychological, central, for the experiments (an experiment on the mind); psychiatric, relevant, for Indra's hospitals and the antipsychotic drugs. If Indra's profession decided for the whole programme, psychiatric would be central."},
+    {"question": "Is the COVID plan a mention or relevant, and does it give the group?",
+     "scenes": "Arya learns that the launch is set for 9 the next morning",
+     "chose": "mention, with the group genetics: it is only spoken of and adds urgency, but Arya is already hunting Rudra, and Lekha's abduction drives the climax."}
+  ]
+}

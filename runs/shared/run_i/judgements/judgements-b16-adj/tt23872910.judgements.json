@@ -1,0 +1,685 @@
+{
+ "imdb_id": "tt23872910",
+ "analyst": "judgements-b16-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Medical Office denies the poison and refuses herbs for the maids"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "RP",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the Medical Office denies the poison and refuses herbs for the maids"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "main act of medical: refused herbs, they bring their own to treat the maids",
+   "evidence": {
+    "actions": [
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "main act of medical_research: the heroes' finding of a poison, which the episode sets against the Office's denial",
+   "evidence": {
+    "actions": [
+     5,
+     9,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "called in against the statute, the hero sees that it is neither food poisoning nor an epidemic",
+   "evidence": {
+    "actions": [
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "main act of psychiatric: he lifts the boy's burden by taking away the books, the way of treating the soul that the introduction praises",
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "YS",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the gifted and devoted hero, who asks for herbs and funds for the clinic as his reward",
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     9,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "SE",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the clever heroine who joins the search for the cause",
+   "evidence": {
+    "actions": [
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "GY",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "gruff but devoted, he stands up to the Office and brings his own herbs",
+   "evidence": {
+    "actions": [
+     9,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the Office clings to food poisoning to defend its standing, and is shown as arrogant",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": [
+     "They only care about justifying their actions"
+    ]
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "physicians withhold herbs as a decision of their own work"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "about treatment, not about the search for the cause"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "about the maids' bodily illness"
+  },
+  {
+   "element": "participant",
+   "ref": "RP",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the physicians of the court"
+  },
+  {
+   "element": "participant",
+   "ref": "RP",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "they look for the cause of the outbreak"
+  },
+  {
+   "element": "participant",
+   "ref": "RP",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "they treat the King's visions and sleeplessness"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "treats the sick maids"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "care, not the search for the cause"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "about the maids' bodily illness"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "diagnoses the patients"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looks for the cause of the outbreak"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "about the maids' bodily illness"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "examines the maids"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looks for the cause of the outbreak"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "about the maids' bodily illness"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "a treatment of the mind"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 0,
+   "reason": "a treatment, no research"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "treats a student's distress"
+  },
+  {
+   "element": "participant",
+   "ref": "YS",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "a physician who treats the maids"
+  },
+  {
+   "element": "participant",
+   "ref": "YS",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looks for the cause of the outbreak"
+  },
+  {
+   "element": "participant",
+   "ref": "YS",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "the physician of the mind"
+  },
+  {
+   "element": "participant",
+   "ref": "SE",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "in this episode she learns medicine but treats nobody"
+  },
+  {
+   "element": "participant",
+   "ref": "SE",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looks for the cause of the ghost and the illness"
+  },
+  {
+   "element": "participant",
+   "ref": "SE",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "does no work of the mind"
+  },
+  {
+   "element": "participant",
+   "ref": "GY",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "a physician who treats the maids"
+  },
+  {
+   "element": "participant",
+   "ref": "GY",
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looks for the cause of the outbreak"
+  },
+  {
+   "element": "participant",
+   "ref": "GY",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "does no work of the mind"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "examining patients to diagnose"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "direction": 1,
+   "reason": "looking for the cause of the outbreak"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "the maids' bodily illness"
+  }
+ ],
+ "fates": [],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "YS",
+   "unit": "not_applicable",
+   "fields": [
+    "medical",
+    "psychiatric"
+   ],
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The hero, captioned \"(Psychiatrist)\" and introduced as a physician who lost everything, could no longer use his needles and is now able to \"treat the soul\" [dialogue]. He carries off a student's books because \"As his physician, I must take his burden\" [dialogue] (attribution inferred). Offered a reward by the King, he asks for medicinal herbs and funds for the clinic [dialogue]. He tells the royal physicians that whoever they are they \"must treat and help the ill\" [dialogue] (attribution inferred). He has troubles of his own, since he misses Seo Eun-woo and imagines her [dialogue]. The King calls him in against the statute but then follows the Medical Office's decoction [dialogue].",
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "endorsed"
+  },
+  {
+   "participant": "YS",
+   "unit": "not_applicable",
+   "fields": [
+    "medical_research"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "He looks for what made the maids ill and see a ghost, and holds against the Medical Office that \"It is not food poisoning, nor is it an epidemic\" [dialogue] (attribution inferred). He comes to believe that they were poisoned, a word that is dangerous in the palace [dialogue]. At night he goes with Seo Eun-woo to the well where the ghost was seen and they notice a smell of lilies [dialogue]. The cause is not established when the episode ends.",
+   "evidence": {
+    "actions": [
+     6,
+     9,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "endorsed"
+  },
+  {
+   "participant": "GY",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "yes",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "description": "The head of Gyesoo Clinic, who seems greedy for money but is warm-hearted [enrich_1]. He scolds a patient who drank again and threatens a hundred needles [dialogue] (attribution inferred). He says he left the court of his own accord because he \"got sick of this place\", and quarrels with the royal physicians [dialogue]. When they refuse herbs, his side takes its own stock to the palace and takes on a court maid as a patient [dialogue].",
+   "evidence": {
+    "actions": [
+     11,
+     12
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "endorsed"
+  },
+  {
+   "participant": "GY",
+   "unit": "not_applicable",
+   "fields": [
+    "medical_research"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "description": "With Yoo he concludes that the maids took a poison and holds to it against the Medical Office, which he calls \"a well\" [dialogue]. The episode sides with him against an Office that defends its standing. The sources say little more of him as an investigator, and the cause is still open at the end.",
+   "evidence": {
+    "actions": [
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "endorsed"
+  },
+  {
+   "participant": "SE",
+   "unit": "not_applicable",
+   "fields": [
+    "medical_research"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "A young woman learning to be a physician [enrich_1], credited with unusual powers of deduction [enrich_2]. She returns from Heuksan Island, where unfamiliar herbs have intrigued her [dialogue]. She asks what the ghost looked like and notes that the maids saw it with their eyes closed [dialogue] (attribution inferred). That night she goes with Yoo to the well, where they notice a smell of lilies [dialogue]. The search is unfinished when the episode ends.",
+   "evidence": {
+    "actions": [
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "RP",
+   "unit": "not_applicable",
+   "fields": [
+    "medical",
+    "psychiatric"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The physicians of the Medical Office, Jeon Kang-il among them [enrich_1]. They refuse herbs to the outsiders and claim full authority over the maids [dialogue]. They tell the sleepless King to relax, and he follows their decoction rather than Yoo's [dialogue]. The other side says that \"They only care about justifying their actions\" and asks whether they still build up their arrogance instead of studying [dialogue]. They are neither exposed nor corrected in the episode.",
+   "evidence": {
+    "actions": [
+     3,
+     8,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "condemned"
+  },
+  {
+   "participant": "RP",
+   "unit": "not_applicable",
+   "fields": [
+    "medical_research"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "They hold that the maids have food poisoning and deny any poison: \"Who is the fool who dares to... mention poison? This is the Palace.\" [dialogue]. A court speaker says that the royal physician is mistaken or conning the King [dialogue]. The episode presents their finding as a defence of their standing, though the true cause is not established in it.",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   },
+   "presented": "condemned"
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "neutral",
+   "reason": "the maids are examined and given herbs, one is found to have glaucoma, and no cure or harm by treatment is told"
+  },
+  {
+   "field": "medical_research",
+   "value": "neutral",
+   "reason": "the search for the cause is unfinished and harms nobody"
+  },
+  {
+   "field": "psychiatric",
+   "value": "neutral",
+   "reason": "the effect on the student is not told, and the King is no better"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "mixed",
+   "reason": "The heroes are physicians who treat whoever is ill, bring their own herbs and ask for nothing but means to go on. Against them stands the official medicine of the court, arrogant and ready to refuse herbs to sick maids for the sake of its standing. The heroes have the episode's sympathy, but this quarrel between good and bad medicine is its main conflict, and the bad side is still in place at the end."
+  },
+  {
+   "unit": "not_applicable",
+   "field": "medical_research",
+   "value": "positive",
+   "reason": "The search for the cause is led by clever and honest physicians who dare to say poison where the word is forbidden. The Medical Office's denial is the obstacle to the search. The answer is still to come, but the episode is on the side of those who look for it."
+  },
+  {
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "value": "positive",
+   "reason": "Treating the soul is the hero's gift, introduced as a legend and shown in the relief of a student crushed by an exam. The court's failure to calm the King is not blamed on the treatment of the mind and makes room for the hero's way."
+  }
+ ],
+ "doubts": [
+  "action 5, the Office's finding of food poisoning, is condemned from the framing: the cause is not settled in the episode",
+  "KG is not recorded as a practitioner, though he summons Yoo, commands the Office and is asked for funds: read as a ruler and a patient (sheet §9)",
+  "SE is given medical_research only: the enrichment also lists medical, but she treats nobody in the episode",
+  "action 10: the facts code the refusal of herbs as a care that is stopped; the entry reads it as an omission, and what is judged is the refusal",
+  "actions 3, 7 and 8 (the King's treatment) are left out: disputed, unresolved and not clearly judged",
+  "YS and RP work in three fields: psychiatric was put in the record of medical",
+  "thin dossier: the clinic is endorsed by the framing and not by the outcome"
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "judgement",
+   "ref": "5",
+   "issue": "presence",
+   "analyst_1": "not judged",
+   "analyst_2": "condemned",
+   "decision": "kept: condemned",
+   "reason": "The Office's finding is shown as a defence of its standing ('They only care about justifying their actions', enrichment), and a court speaker calls the royal physician mistaken or conning the King; both analysts present the Office as condemned for this inquiry."
+  },
+  {
+   "item": "direction",
+   "ref": "5",
+   "issue": "presence",
+   "analyst_1": "none",
+   "analyst_2": "medical 1, medical_research 1, psychiatric 0",
+   "decision": "medical 1, medical_research 1, psychiatric 0",
+   "reason": "It diagnoses the maids and looks for the cause of the outbreak (fact coding, fields medical and medical_research), and says nothing of the mind."
+  }
+ ]
+}

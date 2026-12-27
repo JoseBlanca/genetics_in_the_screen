@@ -1,0 +1,40 @@
+{
+  "imdb_id": "tt0062249",
+  "agent": "scope-b01-c2",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Marco, a medical student, diagnoses his own bullet wound; the women get him morphine but keep him from hospital until he dies; without this the later part of the plot, his death and what follows, goes."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "Three women take a student on a yacht for an LSD night, after which he is found shot. From then on the plot turns on whether he will be treated: his own diagnosis, the morphine and the decision to keep him from hospital lead to his death. The first part, the trip and the drug, has no field, so medical is relevant and not central.",
+  "evidence": [
+    "dialogue: \"I've got a hole in my spleen\" / \"Let's go back and bring me to Venice hospital\"",
+    "dialogue: \"I can't take it, I need morphine\"",
+    "dialogue: \"If we land now I can still be saved\" / \"An Italian hospital is a much safer bet\"",
+    "enrich_1, in the enrichment file: Nancy and Nora \"Fear blame and arrest and hold back the return.\""
+  ],
+  "doubts": [
+    {
+      "question": "Is medical central, since the last part is all about not treating Marco?",
+      "scenes": "From the morning after the LSD night to his death.",
+      "chose": "relevant: the wound is found only after the trip and the LSD night, and that earlier story stands without the field."
+    },
+    {
+      "question": "Is keeping a wounded man from hospital an act of medicine or a crime outside it?",
+      "scenes": "The women, none of them medical, delay the return and mean to tie him up.",
+      "chose": "medical: §2 includes deciding not to treat, and he is also diagnosed and given morphine."
+    },
+    {
+      "question": "Is the LSD night an experiment (medical_research or psychological)?",
+      "scenes": "The sugar cubes, the locked cabin, the tape recorder.",
+      "chose": "no field: they take the drug for the experience and nobody studies anything; the tape is there because LSD may cause amnesia."
+    }
+  ]
+}

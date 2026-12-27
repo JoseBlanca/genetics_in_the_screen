@@ -1,0 +1,188 @@
+{
+ "imdb_id": "tt0910935",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Fred shoots the boy",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "FR"
+   ],
+   "victims": [
+    "MO"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     7,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "redeemed",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the nurse hides from her patient and the police that she shot him",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "esteem",
+     "whose": "one_person",
+     "at_stake": "the truth and the redress owed to Marco",
+     "bearers": [
+      "FR"
+     ],
+     "acts": [
+      6,
+      9
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "Fred's safety from punishment",
+     "bearers": [
+      "FR"
+     ],
+     "acts": [
+      4
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     6,
+     9
+    ],
+    "dossier": [
+     "her first impulse is to give herself up, but nobody saw her"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-E3",
+   "conflict": "Marco forgives and keeps silent; Fred gives herself up all the same",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "punish",
+     "whose": "not_applicable",
+     "at_stake": "answering to the law for the shot",
+     "bearers": [
+      "FR"
+     ],
+     "acts": [
+      9
+     ]
+    },
+    {
+     "value": "help",
+     "whose": "not_applicable",
+     "at_stake": "Marco's forgiveness and the bond between them",
+     "bearers": [
+      "MO"
+     ],
+     "acts": [
+      8
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "compromise",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     8,
+     9
+    ],
+    "dossier": [
+     "he tells her nobody is forcing her, and she says she knows"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ],
+    "position": "wrongdoer"
+   }
+  }
+ ],
+ "doubts": [
+  "all entries: on the medical thread because Marco's wound is the injury the care is about; the confession to the police is further from the field",
+  "MV-welfare: no source states why she fires at the aggressor; protecting the other boy is possible",
+  "MT-D1: the truth owed to Marco is coded as esteem (a due), since knowledge is not among the goods of pole 1",
+  "MT-D1: remainder no because what happens at the police station is not told",
+  "MT-E3: pole_1 is possible, since she goes to the police although he forgives her"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-D1",
+   "conflict": "the nurse hides from her patient and the police that she shot him",
+   "issue": "code",
+   "analyst_1": "MV-knowledge (deceit, torn, redeemed)",
+   "analyst_2": "MT-D1 (Marco's due against Fred's own safety), dilemma, pole_1",
+   "decision": "MT-D1, dilemma, pole_1",
+   "reason": "The secret serves its keeper, and the film grants her side: she is the protagonist, whose first impulse is to give herself up, who hides the rifle (action 4) yet leaves clues and tells him (action 6), and whom Marco shields by telling no one (action 8)."
+  }
+ ]
+}

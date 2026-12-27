@@ -1,0 +1,115 @@
+{
+  "imdb_id": "tt0116768",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "an insufficiently tested happiness drug put and kept on sale in spite of the comas",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DR", "RO", "CC"],
+      "victims": ["HU", "PU"],
+      "acts": [3, 6, 11],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 6, 8, 9, 10, 11, 16], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "greed",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {"DR": "prevails", "RO": "prevails", "CC": "redeemed"},
+        "torn": "yes",
+        "cites": {"relations": ["CC works_under DR"], "abstract": ["PR"]}
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the inventor declared depressed and ordered to take his own drug, to silence him",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["DR", "RO"],
+      "victims": ["CC"],
+      "acts": [13],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [9, 12, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["CC works_under DR"], "abstract": []}
+      }
+    },
+    {
+      "code": "MT-A1",
+      "conflict": "sadness as a part of life against a drug that does away with it",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "sadness kept as a part of human life", "bearers": ["CC"], "acts": [12]},
+        {"value": "welfare", "whose": "strangers", "at_stake": "relief of the depressed", "bearers": ["CC", "AL", "BX"], "acts": [1, 2]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [1, 2, 9, 12, 14, 16], "dossier": ["people are supposed to be depressed sometimes!"]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["ID"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare, claimed_good none is the leader Don Roritor's; Cooper hopes to relieve depression and to keep his laboratory",
+    "MV-welfare: Cooper is a violator because he lets the untested drug go forward and dismisses the warning; he admits it (redeemed), the firm goes on selling (prevails)",
+    "MV-freedom, outcome: whether Cooper swallows the drug is not clear from the dialogue; prevails rests on his being silenced while the drug stays on sale",
+    "MT-A1: the order rests on one line of Cooper's, but at the climax, and the last scene gives a patient her sadness back; opposition because he stands on both poles at different times",
+    "MV-knowledge considered and not coded: the comas are announced and celebrated, not hidden; no action conceals the missing tests",
+    "Wally told by the psychiatrist that he is gay: comic, no harm weighed; no entry"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-knowledge",
+      "conflict": "the truth about the comas turned into a promotion",
+      "issue": "presence",
+      "analyst_1": "no entry (a step to keep the drug on sale)",
+      "analyst_2": "MV-knowledge, central, violators DR and RO, prevails",
+      "decision": "dropped",
+      "reason": "The dossier has Roritor announce the comas as Comatoriums rather than hide them, and the fact coding gives action 11 the motive wealth and has no conceal action, so it is a step of the wrong of keeping the drug on sale (K7)."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the inventor declared depressed and ordered to take his own drug, to silence him",
+      "issue": "participants",
+      "analyst_1": "violators DR, RO",
+      "analyst_2": "violator DR",
+      "decision": "violators DR, RO",
+      "reason": "The enrichment calls it the company's way of silencing him and the fact coding makes RO a beneficiary of action 13, so the company is held responsible with its head, as in the MV-welfare entry."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "the inventor declared depressed and ordered to take his own drug, to silence him",
+      "issue": "outcome",
+      "analyst_1": "unpunished",
+      "analyst_2": "prevails",
+      "decision": "prevails",
+      "reason": "The aim was to silence him, and in the dossier the narrator says that people did not stop taking the drug, while Cooper is only rumoured about and nobody pays."
+    }
+  ]
+}

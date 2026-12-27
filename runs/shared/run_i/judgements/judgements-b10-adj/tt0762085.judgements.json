@@ -1,0 +1,170 @@
+{
+ "imdb_id": "tt0762085",
+ "analyst": "judgements-b10-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the satire's last sting: the mayor sells the deadly scat to the Pentagon as a weapon after the massacre",
+   "evidence": {
+    "actions": [
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the mayor hushes up the truth and blames the students' drinking",
+   "evidence": {
+    "actions": [
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "MA",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "cares for money, fires the ranger, sells the scat and silences the survivors",
+   "evidence": {
+    "actions": [
+     6,
+     7
+    ],
+    "relations": [
+     "MA rival_of DA"
+    ],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "RC",
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "animals acting by instinct, escaped and diseased; the work takes no moral stance on them",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [],
+ "fates": [],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "BL",
+   "unit": "not_applicable",
+   "fields": [
+    "none"
+   ],
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "CC",
+   "unit": "not_applicable",
+   "fields": [
+    "none"
+   ],
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "none",
+   "value": "not_applicable",
+   "reason": "no field drives the story"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "none",
+   "value": "not_applicable",
+   "reason": "No field drives the story: the examination, the research on the roundworm, the gas and the weapon contract are passing mentions in a comedy of killer raccoons."
+  }
+ ],
+ "doubts": [
+  "No field drives the story (genetic, medical and medical_research are all mentions, coding_basis minor, no conflict entry), so there are no directions and the portrayal is not_applicable; the facts do hold actions of the three fields, so not all of the sheet's condition for not_applicable holds.",
+  "BL and CC do medical and research work, but of fields that are only mentions: they are recorded with fields none and without a description.",
+  "DA, the protagonist, is in no coded act, so with coding_basis minor is not judged; the dossier would support `endorsed`.",
+  "RC: the raccoons take aim at people and throw scat at a plane in a comic way; unmarked as instinctive creatures."
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "judgement",
+   "ref": "participant DA",
+   "issue": "presence",
+   "analyst_1": "endorsed, minimum_set yes",
+   "analyst_2": "not judged",
+   "decision": "dropped",
+   "reason": "With coding_basis `minor` the minimum set covers only the participants of the coded acts (sheet §0), and DA is in none of the seven actions, only in the relation `MA rival_of DA`."
+  }
+ ]
+}

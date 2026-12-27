@@ -1,0 +1,221 @@
+{
+ "imdb_id": "tt1798181",
+ "by_field": [
+  {
+   "field": "medical",
+   "count_check": "mixed",
+   "portrayal": "mixed",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 3,
+    "neg": 4,
+    "elements": [
+     4,
+     13,
+     18,
+     6,
+     11
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 1,
+    "neg": 4,
+    "elements": [
+     13,
+     10,
+     11,
+     14
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "DP",
+   "fields": [
+    "medical"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "DP",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "DR",
+   "fields": [
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "DR",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "DC",
+   "fields": [
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "NH",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "DR",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "medical",
+   "rationale": [
+    4,
+    11,
+    "DR"
+   ]
+  },
+  {
+   "participant": "NH",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    4,
+    "NH"
+   ]
+  },
+  {
+   "participant": "DP",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    6,
+    11,
+    13,
+    "DP"
+   ]
+  },
+  {
+   "participant": "DC",
+   "field": "medical",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    14,
+    "DC"
+   ]
+  },
+  {
+   "participant": "DP",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "medical",
+   "rationale": [
+    11,
+    13,
+    "DP"
+   ]
+  },
+  {
+   "participant": "DR",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "medical",
+   "rationale": [
+    11,
+    "DR"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [
+   "NH"
+  ],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner DC [not_applicable]: acts in medical_research but is recorded only for medical",
+   "practitioner DC [not_applicable]: role: its medical acts as agent (['reveal']) match no D11 clause"
+  ]
+ }
+}

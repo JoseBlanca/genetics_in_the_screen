@@ -1,0 +1,189 @@
+{
+ "imdb_id": "tt0075763",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "old landowners made ill in the nursing home, to death, for their land",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "BH",
+    "GR",
+    "RO",
+    "NH"
+   ],
+   "victims": [
+    "AP",
+    "OW",
+    "JI"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "NH works_under BH",
+      "AP genetic_parent_of JI"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "the patients' land taken for the mine",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "NH",
+    "BH",
+    "GR",
+    "RO"
+   ],
+   "victims": [
+    "AP",
+    "OW"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     5,
+     6
+    ],
+    "dossier": [
+     "Homer concludes that Hancock, Roades and Grimes keep the owners ill and take their land to sell to the mining company"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "theft",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "NH works_under BH"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the sheriff kills his accomplices and frames Jingo to bury the scheme",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "GR"
+   ],
+   "victims": [
+    "BH",
+    "HR",
+    "JI",
+    "RO",
+    "BE"
+   ],
+   "acts": [
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     6
+    ],
+    "dossier": [
+     "Beulah, who saw it, flees although Grimes swears he loves her"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BE partner_of GR"
+     ],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare (the patients): Roades is a violator because Homer names him among the plotters and Grimes counts him as someone who might talk; what he knew is never told",
+  "MV-welfare (the patients): Beulah is left out as violator: her part in giving the pills is not told and she raises the alarm",
+  "MV-welfare (the patients): defeated from Hancock's death and Grimes's arrest; Roades's untold fate does not make it mixed",
+  "MV-possession: the land is the aim and the illness its means; kept apart because the illness is a grave harm of its own; the facts carry the loss only as a wealth outcome of action 1",
+  "MV-welfare (the killings): on the thread as done to hide the nursing-home scheme, although the fact coding gives action 5 no field",
+  "MV-knowledge not coded: Roades's reassurances (action 2) only serve the scheme, and whether he lies is not told"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-possession",
+   "conflict": "the patients' land taken for the mine",
+   "issue": "centrality",
+   "analyst_1": "central",
+   "analyst_2": "secondary",
+   "decision": "central",
+   "reason": "Getting the land is the aim of the conspiracy that is the main plot (the fact coding's central_conflict: 'to get their land'); Homer's discovery brings it back and the deaths and arrest settle it."
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "the patients' land taken for the mine",
+   "issue": "participants",
+   "analyst_1": "violators NH, BH, GR, RO",
+   "analyst_2": "violators BH, GR, NH",
+   "decision": "NH, BH, GR, RO",
+   "reason": "The dossier has Homer conclude that 'Hancock, Roades and Grimes keep the owners ill and take their land': the same line that makes Roades a violator of the first entry names him for the land."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the sheriff kills his accomplices and frames Jingo to bury the scheme",
+   "issue": "participants",
+   "analyst_1": "victims BH, HR, JI, RO, BE",
+   "analyst_2": "victims BH, HR, JI",
+   "decision": "BH, HR, JI, RO, BE",
+   "reason": "Grimes tells Hancock he will kill the doctor and the nurse, and Beulah flees from him (dossier): people put in fear or under threat are victims (sheet §7)."
+  }
+ ]
+}

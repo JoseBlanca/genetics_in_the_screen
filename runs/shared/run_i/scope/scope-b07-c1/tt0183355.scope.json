@@ -1,0 +1,26 @@
+{
+  "imdb_id": "tt0183355",
+  "agent": "scope-b07-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "A geneticist modified a DNA chain (Menzies C5) that makes blood radioactive; stolen, it infects the plane, and officials want it as a secret weapon. Without it there is no crisis and nothing to cover up."},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Dr. Yamada examines the sick on board, Taxinol is rationed among the passengers and a serum is injected on landing. Without it part of the survival story on the plane is lost."},
+    {"field": "medical_research", "relevance": "relevant", "identification": "no", "content": "Chadwick (CDC) looks for the cause of the deaths and traces it to Menzies C5, and Yamada tests patient zero's blood with mercury. Without it the cause and the antidote stay unknown."},
+    {"field": "psychiatric", "relevance": "mention", "identification": "no", "content": "A passenger says he was once in a hospital for depression. The plot stands without it."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The threat is an engineered gene, and the plot runs on its spread through the plane, on finding out what it is and on the officials' wish to keep it secret, so the genetic field is central and the group is genetics. The care of the sick on board and the search for the cause on the ground are each a storyline of their own, so both are relevant.",
+  "evidence": [
+    "Chadwick: \"About 8 years ago, he isolated a chain and modified it, calling it Menzies C5. He engineered it to combine with tritium.\" [dialogue]",
+    "Chadwick: \"I think patient zero was infected with a genetic strand. It's called Menzies C5. It's a splice of a gene\" [dialogue]",
+    "\"If this is real, we could have a chemical weapon on our hands that nobody knows about, all to ourselves.\" [dialogue]",
+    "\"Now, this is Taxinol, it's a coagulant. Hopefully it'll slow this thing down, but we only have 12 doses.\" [dialogue]",
+    "\"I was in a hospital for depression back home\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is medical_research central or relevant?", "scenes": "Chadwick's search for the cause runs through the ground story and gives the solution, but the film is also a story of landing the plane and of a cover-up", "chose": "relevant"},
+    {"question": "Is the passenger's hospital stay psychiatric or mind_not_stated?", "scenes": "\"I was in a hospital for depression\": no profession is named, only a hospital for a mental illness", "chose": "psychiatric, mention, since a hospital stay for the mind points to a psychiatric institution"}
+  ]
+}

@@ -1,0 +1,235 @@
+{
+ "imdb_id": "tt0183355",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the officials try to bring the plane down to keep the agent secret",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CO",
+    "NS"
+   ],
+   "victims": [
+    "PA",
+    "PI",
+    "YA"
+   ],
+   "acts": [
+    14
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     12,
+     14,
+     15,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "CO member_of NS"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the officials hide the agent and stop Chadwick from telling the CDC",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CO",
+    "NS"
+   ],
+   "victims": [
+    "CH",
+    "CD",
+    "PA"
+   ],
+   "acts": [
+    12
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     10,
+     11,
+     12,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "CH works_under CO"
+     ],
+     "abstract": [
+      "KN",
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Hastings carries the stolen engineered agent onto the plane and it kills",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "HA"
+   ],
+   "victims": [
+    "PA",
+    "PI",
+    "MA",
+    "YA",
+    "HA"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7,
+     13,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HA member_of PA"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "Hastings steals the vial from the laboratory",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "HA"
+   ],
+   "victims": [
+    "MZ"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "theft",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "Attempted crash: claimed_good welfare (escaping the consequences, the motive in the facts); security, from Conroy's line about the American people, is used for the cover-up, where he says it.",
+  "Hastings: NV with source made considered; the story names who carried the agent off, so it is an MV. His motive is not told.",
+  "Menzies is no violator: he is only reported, and \"never wanted it to be used as a weapon\".",
+  "Keeping the agent as a weapon (action 11) is only argued: inside the cover-up, no MV-security.",
+  "MT-B3 (the plane against the people on the ground): the officials' concern for the public is a formal line that covers their secret, so it is not granted.",
+  "MV-possession: the owner is never seen; coded as a harm only mentioned beside a wrong already coded (K7)."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the officials try to bring the plane down to keep the agent secret",
+   "issue": "participants",
+   "analyst_1": "victims PA, PI, YA",
+   "analyst_2": "victims PA, YA",
+   "decision": "PA, PI, YA",
+   "reason": "The incapacitated pilots are on the plane the officials try to crash (actions 7 and 14), and people put under threat are victims."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the officials hide the agent and stop Chadwick from telling the CDC",
+   "issue": "participants",
+   "analyst_1": "victims CH, PA",
+   "analyst_2": "victims CH, CD, PA",
+   "decision": "CH, CD, PA",
+   "reason": "The CDC is the one kept from knowing: Conroy refuses to let Chadwick contact it (action 12, addressee CD)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Hastings carries the stolen engineered agent onto the plane and it kills",
+   "issue": "participants",
+   "analyst_1": "victims include YA",
+   "analyst_2": "victims without YA",
+   "decision": "include YA",
+   "reason": "Yamada is on board and believes all the passengers are infected (dossier), so the carried agent puts him under threat too."
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "Hastings steals the vial from the laboratory",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "secondary MV-possession entry",
+   "decision": "keep, secondary",
+   "reason": "Hastings confesses that he stole the vial from a laboratory (action 6): another kind of good harmed by a wrong already coded, which K7 gives a secondary entry even when only mentioned."
+  }
+ ]
+}

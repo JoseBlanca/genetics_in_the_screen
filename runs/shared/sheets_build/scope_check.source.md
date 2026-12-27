@@ -38,7 +38,7 @@ dinosaur clone is genetics.
 
 | Field (id) | What belongs to it |
 |---|---|
-| `genetic` | what §4.1 counts as genetic, eugenics (§4.2), and making a living being out of dead bodies |
+| `genetic` | what §4.1 counts as genetic, and eugenics (§4.2) |
 | `reproductive` | bringing about a pregnancy or a birth by technical means: IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
 | `medical` | {{MEDICAL}} |
 | `medical_research` | {{MEDICAL_RESEARCH}} |
@@ -52,7 +52,7 @@ dinosaur clone is genetics.
 | several fields in one act | choosing an embryo by its genes: `genetic` and `reproductive`; giving a gene therapy: `genetic` and `medical`; developing one: `genetic` and `medical_research` |
 | treating or studying | {{TREAT_OR_STUDY}}. Judge the relevance of each by itself (§3) |
 | learning medicine | {{NOT_MEDICINE}}: no field |
-| beings made from corpses, the dead raised | not `medical`, unless the person is trying to cure a patient (reviving someone who has just died, as a doctor does, is). Putting a being together from bodies is `genetic`; this alone puts the work in no group of §4.2, (surgery the story does not frame in genetic terms). Raising a dead person otherwise belongs to no field, unless the story puts it in genetic terms |
+| beings made from corpses, the dead raised | not `medical`, unless the person is trying to cure a patient (reviving someone who has just died, as a doctor does, is). Making a being out of dead bodies is `medical_research` when somebody experiments to do it, and belongs to no field otherwise; it is never `genetic`, unless the story puts it in genetic terms. Raising a dead person otherwise belongs to no field, unless the story puts it in genetic terms |
 | cloning | `genetic` only, never `reproductive`, also when the story shows the pregnancy or an artificial womb |
 | impregnation by an alien or a supernatural being | no field, unless a human doctor or laboratory uses the technique, even if aliens are involved |
 | assisted reproduction | ordinary IVF is `reproductive` only, never also `medical`, although doctors do it |

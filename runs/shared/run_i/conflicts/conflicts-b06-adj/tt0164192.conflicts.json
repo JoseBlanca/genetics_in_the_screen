@@ -1,0 +1,140 @@
+{
+  "imdb_id": "tt0164192",
+  "entries": [
+    {
+      "code": "MT-A1",
+      "conflict": "bringing a dead schoolmate back to life",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "nature", "at_stake": "death left as it is", "bearers": [], "acts": []},
+        {"value": "welfare", "whose": "one_person", "at_stake": "Karl's life given back", "bearers": ["FR", "LN", "TU", "MS"], "acts": [5, 13]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "implicit",
+      "evidence": {"actions": [2, 3, 5, 9, 10, 11, 12, 13], "dossier": ["Your monster is out of control, Frank."]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["ID"]}
+        ]
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the revived boy with the criminal's mind attacks and seeks to kill",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["KS"],
+      "victims": ["TR", "FR", "LN", "TU"],
+      "acts": [9, 10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 9, 10, 11], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "not_stated",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["SK genetic_source_of KS"], "abstract": []}
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "Karl's body with Skeeter's brain is Skeeter, not Karl",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "body", "whose": "not_applicable", "at_stake": "the living body makes him Karl", "bearers": [], "acts": []},
+        {"value": "mind", "whose": "not_applicable", "at_stake": "the brain and its memories make him Skeeter", "bearers": ["KS", "FR"], "acts": [8, 9]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 7, 8, 9, 11, 13], "dossier": ["The revived Karl has Skeeter's mind"]},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["KA genetic_source_of KS", "KS continues KA"], "abstract": []},
+          {"relations": ["SK genetic_source_of KS"], "abstract": []}
+        ],
+        "situation": "changed"
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "a criminal's character lies in his brain and comes back with it",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "good or bad character is in the brain", "bearers": ["MS", "KS"], "acts": [1, 9]},
+        {"value": "not_applicable", "whose": "not_applicable", "at_stake": "not_applicable", "bearers": [], "acts": []}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nature",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 5, 9, 10, 13], "dossier": ["I always knew I was a sociopath"]},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": ["IB"]},
+          {"relations": [], "abstract": []}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MT-A1, answer: the first revival goes wrong and is undone, but the second succeeds and is rewarded, so the work sides with the making; compromise was the alternative",
+    "MT-A1 against MV-received_order: nobody calls the revival wrong in itself, and giving Karl his life back is granted; only the trouble that follows speaks for the order",
+    "MT-A1, whose: one_person and strangers both fit a schoolmate; Frank also acts to prove his theory, and Lance and Tuttle to escape blame",
+    "MV-welfare, vice: no listed vice fits revenge; ruthlessness was the nearest. claimed_good esteem is for action 9; the motive of the fight (action 10) is not stated",
+    "AC-H1: the claim is about the brain, not heredity; coded as nature (what is in the body)",
+    "the brain and body used without consent and the lie told to the revived boy are not weighed as wrongs, and the homecoming money is told in two contradictory ways; no entry"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-A1",
+      "conflict": "bringing a dead schoolmate back to life",
+      "issue": "poles",
+      "analyst_1": "pole 2 whose one_person",
+      "analyst_2": "pole 2 whose strangers",
+      "decision": "whose one_person",
+      "reason": "The good is the life of one unrelated, named boy, whom the dossier presents as an outsider at the same school, not that of people outside the agent's circles in general."
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "Karl's body with Skeeter's brain is Skeeter, not Karl",
+      "issue": "poles",
+      "analyst_1": "pole 1 without bearers or acts",
+      "analyst_2": "pole 1 bearers FR, LN, TU, act 6",
+      "decision": "pole 1 without bearers or acts",
+      "reason": "The fact coding gives the lie of action 6 the purpose evade: they hide the operation and do not argue that the body makes him Karl."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the revived boy with the criminal's mind attacks and seeks to kill",
+      "issue": "vice",
+      "analyst_1": "ruthlessness",
+      "analyst_2": "not_stated",
+      "decision": "not_stated",
+      "reason": "The fact coding gives action 9 the purpose punish and the motive redress, so the harm is not a means to a further end, and the sheet asks for not_stated when no vice fits (§4)."
+    }
+  ]
+}

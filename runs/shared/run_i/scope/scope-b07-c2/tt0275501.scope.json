@@ -1,0 +1,60 @@
+{
+  "imdb_id": "tt0275501",
+  "agent": "scope-b07-c2",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Edwyn is kept in hospital for three months, treated with fluphenazine, told he had acute paranoia and discharged with regular treatment; without it the last third and its doubt between madness and conspiracy are lost."
+    },
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Surgeons operate on Holt's haematoma, Edwyn is sent for injections after a needle prick, and he ends on the operating table like Holt; without Holt's operation the start of the obsession and the closing return to it are lost."
+    },
+    {
+      "field": "genetic",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Edwyn claims that a group infects people with a virus of evil as an experiment, to take over the world; it is only his claim, never confirmed or framed in terms of genes."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "A newspaper says that pathologists are working on an unidentified virus that struck down three nurses; the plot stands without it."
+    }
+  ],
+  "groups": [
+    "genetics"
+  ],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A mortuary attendant's paranoia, or a real conspiracy, drives the episode. His stay in hospital and drug treatment form its last part, and brain operations open and close it, so psychiatric and medical are relevant. The virus of evil spread as an experiment is a germ used as a weapon only in his words, so genetic is a mention, with the group that goes with a weaponised pathogen. The autopsy belongs to no field.",
+  "evidence": [
+    "[dialogue] \"Edwyn, you've suffered from a very acute type of paranoia.\" ... \"But you responded extremely well to drugs.\"",
+    "[dialogue] \"Fluphenazine Decanoate. Every two weeks, 25mg.\"",
+    "[dialogue] \"the erstwhile spumed NHS had to come to the rescue with a remedial operation for a subdural haematoma.\"",
+    "[dialogue] \"They carried out an experiment to see if he could be given a virus of evil.\" ... \"Then they'll do it to everybody, and take over the worid.\""
+  ],
+  "doubts": [
+    {
+      "question": "Does an evil virus that may be a delusion or something supernatural count as a weaponised pathogen, and so as genetic and in the group genetics?",
+      "scenes": "Edwyn's talks with Stella and the priest; the rite in the hospital",
+      "chose": "genetic, mention, group genetics; if the claim is not accepted as a germ weapon, both the field and the group go, and the work stays in scope"
+    },
+    {
+      "question": "Psychiatric or mind_not_stated? Dr Manders's profession is never stated.",
+      "scenes": "The ward scenes and the discharge",
+      "chose": "psychiatric: drugs for the mind, by the sheet's order of rules"
+    },
+    {
+      "question": "Is medical relevant or only a mention?",
+      "scenes": "Holt's operation; the injections; the last operation",
+      "chose": "relevant: the operation starts and closes the story"
+    }
+  ]
+}

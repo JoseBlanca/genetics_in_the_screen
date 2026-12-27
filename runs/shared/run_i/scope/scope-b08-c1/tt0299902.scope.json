@@ -1,0 +1,29 @@
+{
+  "imdb_id": "tt0299902",
+  "agent": "scope-b08-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Dr. Bonestone reads another patient's X-ray as Fred's, tells him he has 24 hours to live, and later phones the correction; without the misdiagnosis Fred would have no reason for his last-day spree."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The mistaken diagnosis creates the situation and its correction resolves it, so medicine is at least relevant. The plot between the two is about something else: what Fred does for his family and friends in what he believes is his last day. No other field has an act.",
+  "evidence": [
+    "dialogue: \"The nurse mixed up your X-ray with Mr. Frankenstone's.\"",
+    "dialogue: \"Twenty four hours, twenty four hours.\"",
+    "dossier: Frankenstone's X-rays have been taken for Fred's, and the doctor tells Fred he has 24 hours to live [enrich_1] [dialogue]"
+  ],
+  "doubts": [
+    {
+      "question": "Is medical central or relevant?",
+      "scenes": "The whole spree depends on the diagnosis given in the opening scene, and the phone call undoes it; no medical act happens in between.",
+      "chose": "relevant: by the premise rule the act only creates the situation and the plot is about something else"
+    }
+  ]
+}

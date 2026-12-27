@@ -1,0 +1,388 @@
+{
+ "imdb_id": "tt1307410",
+ "analyst": "judgements-b13-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a doctor kills his old patient with a false prescription"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-belonging",
+     "conflict": "Penberthy courts Ann for her money and throws her over"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the truth told, which clears an innocent",
+   "evidence": {
+    "actions": [
+     9
+    ],
+    "relations": [],
+    "dossier": [
+     "at the Bellona Club asks him to write a confession clearing Ann"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the murderer's plea for himself, which fails",
+   "evidence": {
+    "actions": [
+     1,
+     9,
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the way out left to him; the work passes no clear judgement on the act itself",
+   "evidence": {
+    "actions": [
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PE",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a doctor kills his old patient with a false prescription"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "WI",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the detective whose reading is proved right and who clears Ann",
+   "evidence": {
+    "actions": [
+     5,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "voiced only by the murderer to escape, and not accepted",
+   "evidence": {
+    "actions": [
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "a doctor's prescription, used to kill his patient"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "the doctor's private life"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "admits a crime; urges or stops no treatment"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "argues that a doctor's work justifies sparing him"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 0,
+   "reason": "his own end, no act of the field"
+  },
+  {
+   "element": "participant",
+   "ref": "PE",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "the doctor who kills by prescription"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "medical",
+   "direction": 1,
+   "reason": "sets the doctor's work above a patient's life"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "PE",
+   "unit": "not_applicable",
+   "ending_action": 11,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a doctor kills his old patient with a false prescription"
+    },
+    {
+     "code": "MV-belonging",
+     "conflict": "Penberthy courts Ann for her money and throws her over"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     9,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "GF",
+   "unit": "not_applicable",
+   "ending_action": 1,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a doctor kills his old patient with a false prescription"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "AD",
+   "unit": "not_applicable",
+   "ending_action": 9,
+   "fate_earned": "no",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a doctor kills his old patient with a false prescription"
+    },
+    {
+     "code": "MV-belonging",
+     "conflict": "Penberthy courts Ann for her money and throws her over"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     6,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [
+  {
+   "participant": "PE",
+   "unit": "not_applicable",
+   "value": "contested",
+   "after": 9,
+   "because_of": [
+    9,
+    11
+   ]
+  }
+ ],
+ "scientists": [
+  {
+   "participant": "PE",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": 9,
+   "expertise": [
+    "clinician"
+   ],
+   "description": "A retired army surgeon and club member, not rich, who shares a Harley Street house and wants a clinic for rejuvenating people that could make him a millionaire [dialogue]. He courts Ann Dorland for her money and breaks with her with \"rotten things\" [dialogue]. When the old General asks him for a prescription he puts a lethal dose in two capsules and tells him when to take them: \"It was all so hideously easy\" [dialogue]. He regrets having been \"such a sweep to the Dorland girl\", but of the General he says that he was \"over 90, worn out\", and of himself that \"I could do good work. I'm a doctor\" [dialogue]. Wimsey tells him \"I think you're a decent fellow\" and has him write a confession clearing Ann [dialogue]. He shoots himself in the club library [dialogue].",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     9,
+     10,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "NU",
+   "unit": "not_applicable",
+   "fields": [
+    "medical"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The nurse who attended Lady Dormer's house [dialogue]. She defends Ann to the police as \"well-spoken, intelligent\", with \"more feelings than she cared to show\", and says Ann was never alone with the General [dialogue]. She calls the police ignorant and states firmly from what she knows of digitalis that the brandy could not have done it [dialogue]. The story proves her right; the sources do not show her with a patient or tell her end [dialogue].",
+   "evidence": {
+    "actions": [
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "medical",
+   "value": "negative",
+   "reason": "the only treatment given is the prescription that kills the General"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "medical",
+   "value": "negative",
+   "reason": "The one act of medicine in the episode is a prescription turned into a murder, by a doctor who finds it \"hideously easy\" and pleads the good work he could do. Nurse Armstrong's sound knowledge, which helps an innocent woman, is a small counterweight in one scene."
+  }
+ ],
+ "doubts": [
+  "PE: redeemed only in MV-belonging; MV-welfare still carries condemned, and the change to contested after 9 rests on the confession that clears Ann and Wimsey's \"decent fellow\"",
+  "PE turn_after 9: his regret is about Ann, not about the patient he killed; none is the alternative",
+  "medical portrayal: the crime is one man's; neutral is the alternative if the practice is held apart from him",
+  "mind_not_stated is only a mention, so no directions or portrayal are given for it"
+ ],
+ "proposals": []
+}

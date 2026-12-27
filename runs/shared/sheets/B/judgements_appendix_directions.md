@@ -11,7 +11,7 @@ genetics, C2 those of the other fields, and A, B and D hold for all.
 | Element | Direction |
 |---|---|
 | acts of the field | by the §9 question |
-| a maker's, scientist's or their institution's acts in the work that makes, alters or studies beings, also by a method that is not of the field (toward `genetic`: the Baron assembling bodies from corpses, *Flesh for Frankenstein*) | by the §9 question |
+| a maker's, scientist's or their institution's acts in the work that makes, alters or studies beings, also by a method that is not of the field (toward `medical_research`: the Baron assembling bodies from corpses, *Flesh for Frankenstein*) | by the §9 question |
 | acts for or against that work or its products | by their purpose (D5) |
 | an element of the field that is only a plot device: no act of the practice, nobody acting on it as a product of science | `0` |
 | a MacGuffin of the field that has a maker or is acted on as a product of science | like any element of the field; prominence and register do not weigh |

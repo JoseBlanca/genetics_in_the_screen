@@ -210,3 +210,10 @@ The curator's answers are decision 13 of `runs/medical/decisions.md`; the coders
 - The genetics codings derive the same as before (`check_old_codings.py`, same output on all runs).
 - The 56 trial codings in `runs/shared/codings/` were made before this correction: their `medical` joins
   treating and research.
+
+## 7. Beings made from dead bodies (2026-12-26)
+
+Decision 15 of `runs/medical/decisions.md`, made after `run_h` was settled and before the facts of `run_i`. Making a being out of dead bodies is no longer genetic: it is
+`medical_research` when somebody experiments to do it, else no field, and genetic only in the story's own terms. Changed in the scope sheet (§2), the enrichment brief, `facts.md` (§2.1, §5.4:
+`genetic action`, `technique`, `technique_care`), its examples, and one example in the judgements appendix. A `create` of this kind has technique `not_applicable`; the origin stays
+`assembled`, and the being's acts that come from its making stay on the thread. No program changed. It replaces what §1 to §6 say of it. The genetics sheets keep the old rule.

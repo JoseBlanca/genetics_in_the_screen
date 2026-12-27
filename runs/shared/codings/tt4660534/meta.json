@@ -1,0 +1,123 @@
+{
+ "imdb_id": "tt4660534",
+ "run": "runs/shared/run_i",
+ "settled": "2026-12-26",
+ "track": "full",
+ "rules_version": "90aca2e8 2026-12-26 with uncommitted changes",
+ "sources": {
+  "scope": "runs/shared/run_i/scope/settled/tt4660534.scope.json",
+  "tags": "runs/shared/run_i/tags/tags-b09-c1/tt4660534.tags.json",
+  "facts": "runs/shared/run_i/facts/facts-b18-c1/tt4660534.facts.json",
+  "conflicts": "runs/shared/run_i/conflicts/conflicts-b18-adj/tt4660534.conflicts.json",
+  "judgements": "runs/shared/run_i/judgements/judgements-b18-adj/tt4660534.judgements.json",
+  "derived": "runs/shared/run_i/derived/tt4660534.derived.json",
+  "practitioners": "runs/shared/run_i/practitioners/practitioners-b18-adj/tt4660534.practitioners.json",
+  "warnings": "runs/shared/run_i/warnings/settled/tt4660534.warnings.json"
+ },
+ "agents": {
+  "scope": [
+   {
+    "name": "scope-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "scope-b18-c2",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "enrich": [
+   {
+    "name": "enrich-b27-c1",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ],
+  "facts": [
+   {
+    "name": "facts-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   }
+  ],
+  "conflicts": [
+   {
+    "name": "conflicts-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b18-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "conflicts-b18-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "judgements": [
+   {
+    "name": "judgements-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "judgements-b18-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "judgements-b18-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "tags": [
+   {
+    "name": "tags-b09-c1",
+    "role": "coder",
+    "model": "sonnet"
+   }
+  ],
+  "practitioners": [
+   {
+    "name": "practitioners-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "practitioners-b18-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "practitioners-b18-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ],
+  "warnings": [
+   {
+    "name": "warnings-b18-c1",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "warnings-b18-c2",
+    "role": "coder",
+    "model": "opus"
+   },
+   {
+    "name": "warnings-b18-adj",
+    "role": "adjudicator",
+    "model": "opus"
+   }
+  ]
+ },
+ "errors": [],
+ "curator": [],
+ "confidence": "high"
+}

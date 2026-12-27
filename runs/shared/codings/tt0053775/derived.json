@@ -1,0 +1,253 @@
+{
+ "imdb_id": "tt0053775",
+ "by_field": [
+  {
+   "field": "medical",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 5,
+    "neg": 0,
+    "elements": [
+     7,
+     8,
+     9,
+     10,
+     13
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "negative",
+   "portrayal": "neutral",
+   "intervention_outcome": "neutral",
+   "working": {
+    "tier": 3,
+    "pos": 0,
+    "neg": 1,
+    "elements": [
+     "MC"
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "HR",
+   "fields": [
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "SP",
+   "fields": [
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "HX",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "BU",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "BA",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "MR",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "FL",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "MC",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "SP",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    "SP"
+   ]
+  },
+  {
+   "participant": "HX",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "medical",
+   "rationale": []
+  },
+  {
+   "participant": "BA",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    "BA"
+   ]
+  },
+  {
+   "participant": "HR",
+   "field": "medical",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "medical",
+   "rationale": [
+    9,
+    10,
+    13,
+    "HR"
+   ]
+  },
+  {
+   "participant": "BU",
+   "field": "medical",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "medical",
+   "rationale": [
+    13,
+    "BU"
+   ]
+  },
+  {
+   "participant": "MR",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity",
+    "revenge"
+   ],
+   "purpose_valence": "flagged",
+   "framing": "not_applicable",
+   "affiliation": "unknown",
+   "rationale": [
+    3
+   ]
+  },
+  {
+   "participant": "FL",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "not_applicable",
+   "affiliation": "unknown",
+   "rationale": [
+    3
+   ]
+  },
+  {
+   "participant": "MC",
+   "field": "medical_research",
+   "central": "no",
+   "role": "sponsor",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "unknown",
+   "rationale": [
+    "MC"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner HR [not_applicable]: acts in medical_research but is recorded only for medical",
+   "practitioner BU [not_applicable]: acts in medical_research but is recorded only for medical",
+   "practitioner MR [not_applicable]: purpose_valence for revenge: the acts with that aim not judged (D13)",
+   "practitioner MC [not_applicable]: recorded by the analyst with no coded medical_research act; role taken as sponsor"
+  ]
+ }
+}

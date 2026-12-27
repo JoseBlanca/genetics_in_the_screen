@@ -32,7 +32,7 @@ edit("B/judgements_format.md", pairs)
 edit("B/judgements_appendix_directions.md", [
 ("core sheet.\n\n## A.", "core sheet. Directions are given toward each field that drives the story; section C1 reads those of\ngenetics, C2 those of the other fields, and A, B and D hold for all.\n\n## A."),
 ("| genetic acts | by the §9 question |", "| acts of the field | by the §9 question |"),
-("also by a method that is not genetic (the Baron", "also by a method that is not of the field (toward `genetic`: the Baron"),
+("also by a method that is not genetic (the Baron", "also by a method that is not of the field (toward `medical_research`: the Baron"),
 ("| a genetic element that is only a plot device:", "| an element of the field that is only a plot device:"),
 ("| a genetic MacGuffin that has a maker or is acted on as a product of science | like any genetic element;", "| a MacGuffin of the field that has a maker or is acted on as a product of science | like any element of the field;"),
 ("judged by how the work presents their genetic work,", "judged by how the work presents their work in the field,"),

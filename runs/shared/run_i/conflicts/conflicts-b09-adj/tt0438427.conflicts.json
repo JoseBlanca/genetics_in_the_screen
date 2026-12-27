@@ -1,0 +1,226 @@
+{
+ "imdb_id": "tt0438427",
+ "entries": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company hides the liver findings on Vivexx",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "BA"
+   ],
+   "victims": [
+    "FE",
+    "BR",
+    "PD"
+   ],
+   "acts": [
+    3,
+    9,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     9,
+     10,
+     11,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "FE works_under BA",
+      "KH member_of BA"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "a dangerous drug is launched for profit",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "BA"
+   ],
+   "victims": [
+    "DH",
+    "SD",
+    "PT"
+   ],
+   "acts": [
+    9,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "dossier": [
+     "I am not going to let a few miscellaneous case reports stop or slow the launch of this drug."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Karly's career against the patients' safety",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "strangers",
+     "at_stake": "the lives and health of patients given Vivexx",
+     "bearers": [
+      "KH",
+      "ZA"
+     ],
+     "acts": [
+      7,
+      14
+     ]
+    },
+    {
+     "value": "welfare+esteem",
+     "whose": "own",
+     "at_stake": "her income, promotion and award in the company",
+     "bearers": [
+      "KH"
+     ],
+     "acts": [
+      4,
+      8
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "KN"
+      ]
+     },
+     {
+      "relations": [
+       "KH member_of BA"
+      ],
+      "abstract": [
+       "ID"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV outcomes: the company is exposed at its own ceremony, but no source tells a cost to it or what follows; defeated if an aftermath is found",
+  "MV-welfare: that Dobson's husband took Vivexx is implied by the widow's words, not stated outright",
+  "MV-welfare: the decision to launch has no action of its own; the concealments that let the drug go out (9, 10) stand for it",
+  "MV-welfare victims: the study patients (TP) are left out, harmed in the trial and not by the launch",
+  "claimed_good none: a manager says the job is to protect and prolong human life, a formal line; the motive shown is a launch worth 3 billion",
+  "Feinstein's name left out of the publication (MV-esteem) kept inside MV-knowledge, as a step of the cover-up",
+  "MT-D1: MV-integrity considered (she says she no longer knows who she is); the choice between career and patients is what the plot stages",
+  "MT-D1 remainder no because what the speech costs her is not told"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company hides the liver findings on Vivexx",
+   "issue": "participants",
+   "analyst_1": "victims FE, BR, PD",
+   "analyst_2": "victims PD, BR, FE, PT",
+   "decision": "FE, BR, PD",
+   "reason": "The concealments are addressed to the doctors and Briggs (actions 9, 10) and strip Feinstein of credit (3); what the patients suffer is bodily harm, recorded in MV-welfare."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the company hides the liver findings on Vivexx",
+   "issue": "outcome",
+   "analyst_1": "defeated",
+   "analyst_2": "no_ending",
+   "decision": "no_ending",
+   "reason": "Exposure is defeat only at a cost the work shows, and the dossier says that what happens to the drug and the company after the speech is not told."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "a dangerous drug is launched for profit",
+   "issue": "outcome",
+   "analyst_1": "defeated",
+   "analyst_2": "no_ending",
+   "decision": "no_ending",
+   "reason": "The drug is approved and the stock rises (action 12), the speech exposes it (14), and the dossier tells no withdrawal, punishment or cost afterwards: the wrong is left pending."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Karly's career against the patients' safety",
+   "issue": "poles",
+   "analyst_1": "pole 2 value: welfare+esteem",
+   "analyst_2": "pole 2 value: welfare",
+   "decision": "welfare+esteem",
+   "reason": "Her standing is at stake in scenes of its own, the management track and the Rep of the Year ceremony where she speaks out, and the fact coding gives action 6 both a wealth and a standing benefit."
+  }
+ ]
+}

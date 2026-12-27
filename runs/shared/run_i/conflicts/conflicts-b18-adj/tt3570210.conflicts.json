@@ -1,0 +1,211 @@
+{
+ "imdb_id": "tt3570210",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "the man-made Scavenger virus destroys the human world",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "HUM",
+    "SC",
+    "KEL",
+    "REI",
+    "CHA"
+   ],
+   "acts": [
+    4,
+    5,
+    16
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     14,
+     16,
+     21
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "made",
+    "outcome": "survived_at_cost",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the transformed Reinold leads the infected to make humans pay",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "REI",
+    "SC"
+   ],
+   "victims": [
+    "HEL",
+    "KEL",
+    "HUM"
+   ],
+   "acts": [
+    18
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "REI member_of SC"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-B2",
+   "conflict": "Kelly will not have children who might inherit his condition",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "kin",
+     "at_stake": "children spared being 'a freak like me'",
+     "bearers": [
+      "KEL"
+     ],
+     "acts": [
+      9
+     ]
+    },
+    {
+     "value": "belonging",
+     "whose": "partner",
+     "at_stake": "Helen's bond and family with Kelly",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     5,
+     9
+    ],
+    "dossier": [
+     "Helen's pregnancy implied at the end"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "KEL partner_of HEL"
+      ],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "NV source made: the narration names the makers and their act, but no scene shows them; with a shown maker it would be MV-welfare",
+  "NV outcome survived_at_cost: people leave for the surface at the end, but the virus is not said to be cured",
+  "Reinold's revenge: his infection could lessen his guilt; he acts with a plan and an argument and the work opposes him",
+  "MT-B2: Helen's words on children are not quoted; MT-D3 was the alternative; the answer rests on the implied pregnancy"
+ ],
+ "adjudication": [
+  {
+   "code": "NV",
+   "conflict": "the man-made Scavenger virus destroys the human world",
+   "issue": "code",
+   "analyst_1": "MV-welfare, violator SCI, recklessness, unpunished",
+   "analyst_2": "NV, source made, survived_at_cost",
+   "decision": "NV, source made",
+   "reason": "§7 gives NV `made` when the work says people made the threat but shows no maker, and the 'desperate scientists' exist only in Helen's opening narration (enrichment: 'Nothing on any person')."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "a perfect vaccine made from viruses and DNA becomes the plague",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "MT-A1, central, opposition, pole_1",
+   "decision": "dropped",
+   "reason": "The vaccine's aim is a narrated premise, which grants no side (K5), and 'We did it to ourselves' (action 20) blames a mistake without calling the making wrong in itself; the disaster is the NV's welfare harm (§6.2)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the transformed Reinold leads the infected to make humans pay",
+   "issue": "participants",
+   "analyst_1": "violators REI and SC",
+   "analyst_2": "violator REI",
+   "decision": "REI and SC",
+   "reason": "The fact coding makes the Scavs joint, intentional agents of the attack (action 18) and persons again once the crystal made them more intelligent (action 15), so they willingly follow him."
+  },
+  {
+   "code": "MT-B2",
+   "conflict": "Kelly will not have children who might inherit his condition",
+   "issue": "mode",
+   "analyst_1": "implicit, Helen no bearer of pole 2",
+   "analyst_2": "opposition, Helen bears pole 2 without acts",
+   "decision": "implicit, no bearer",
+   "reason": "The enrichment reports a quarrel but no claim of Helen's about children, and the facts only show her bond harmed by Kelly's refusal (action 9); one who only suffers the loss is not a bearer (§7)."
+  },
+  {
+   "code": "MT-C1",
+   "conflict": "Kelly's blood as the source of everyone's serum",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "MT-C1, secondary, opposition, open",
+   "decision": "dropped",
+   "reason": "Two retrospective lines tell how Kelly was treated, 'like a hero or like a freak'; nobody argues against using his blood, his consent is not stated and the makers are only 'they' (enrichment), so no two sides are staged (K4)."
+  }
+ ]
+}

@@ -13,7 +13,7 @@ about.
 
 | Field | What belongs to it |
 |---|---|
-| genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons; a being put together from dead bodies |
+| genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons |
 | reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos, artificial wombs and hatcheries (without cloning); the technique used decides, never its purpose or outcome: insemination done for a cruel experiment is `reproductive` as much as a couple's treatment |
 | medical | **treating people**: diagnosing, treating, operating on or nursing a living human patient, or deciding not to; an untried treatment given only to save this patient; treating and containing a natural epidemic; reviving a patient who has just died, as a doctor does; abortion, contraception and ordinary births |
 | medical_research | **trying to learn or develop something** about the human body, its diseases or their remedies, beyond one patient's care, with or without a patient: looking for the cause of a disease or an epidemic; developing a drug, a vaccine, an operation or a device put in the body; a trial or an experiment on people, on animals or on oneself; a drug or an operation tried on healthy people to change or strengthen them |
@@ -25,7 +25,7 @@ about.
 In medicine: finding out what one patient has is treating, however hard it is; an act that both treats a patient and studies something takes both fields, `medical` and `medical_research`; what is done decides, not the job title.
 
 Cloning is genetic only, also when the story shows the pregnancy or an artificial womb. Not in any
-field: raising the dead for any end but curing a patient, impregnation by an
+field: raising the dead for any end but curing a patient, making a being out of dead bodies (medical research when somebody experiments to do it; genetic only if the story puts it in genetic terms), impregnation by an
 alien or a supernatural being (unless a human doctor or laboratory uses the technique), surrogacy (say when a
 surrogate appears; the IVF that goes with it is reproductive), learning or teaching medicine (lectures, dissection, exams), autopsies and police doctors, a psychologist who only helps the police catch
 someone, magic and prayer. A folk healer or a quack counts when the story presents the act as a

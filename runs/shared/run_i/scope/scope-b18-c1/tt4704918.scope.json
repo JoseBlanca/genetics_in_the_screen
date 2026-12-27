@@ -1,0 +1,42 @@
+{
+  "imdb_id": "tt4704918",
+  "agent": "scope-b18-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "genetic",
+      "relevance": "central",
+      "identification": "no",
+      "content": "A regeneration agent made at a government-contracted base, in an experiment a review says involves shark DNA, escapes in a shark and spreads by bite as a virus. Without it there are no zombie sharks and no plot."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "central",
+      "identification": "no",
+      "content": "Palmer develops a way to regenerate soldiers' tissue and organs using sharks as test subjects, then a vaccine that she tests on an infected brain. Without it there is no threat, no capture of the shark's head and no vaccine to save."
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "An offer to stitch Cage's wound; the plot stands without it."
+    }
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The monsters exist because of a laboratory's regeneration agent, which behaves as a virus, and the plot runs on its spread, its explanation, the search for a vaccine and its containment. A virus developed in a laboratory counts as genetic, so the field is central and the group is genetics. The same project aims to heal wounded soldiers and leads to a vaccine, so medical_research is central too.",
+  "evidence": [
+    "Dialogue: \"Dr. Palmer was trying to develop a way of regenerating dead tissue. Organs, for soldiers in the battlefield.\"",
+    "Dialogue: \"We destroy the infected and keep the virus from spreading.\"",
+    "Dialogue: \"I've been able to develop a rudimentary vaccine against the initial serum.\"",
+    "Dossier [enrich_2]: \"A top-secret human regeneration experiment \\\"involving shark DNA\\\"\""
+  ],
+  "doubts": [
+    {
+      "question": "Is the regeneration agent genetic, when the dialogue never says gene or DNA?",
+      "scenes": "Cage and Palmer call it a regen agent, a serum, a plague and a virus; only a review speaks of shark DNA.",
+      "chose": "Yes: the story calls it a virus and it was developed in a laboratory (§4.1, pathogens). If it is read as a serum only, the work stays in scope through medical_research, with no group."
+    }
+  ]
+}

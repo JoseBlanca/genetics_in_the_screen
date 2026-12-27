@@ -1,0 +1,94 @@
+{
+  "imdb_id": "tt0133162",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "the girl's leukemia",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": ["VE", "VI", "DU"],
+      "acts": [1, 10],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [1, 2, 3, 5, 7, 9, 10, 11, 13], "dossier": ["And without miracles? A year..."]},
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {"relations": [], "abstract": ["KL"]}
+      }
+    },
+    {
+      "code": "WK",
+      "conflict": "hospital medicine against the cure by nature",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "orthodoxy", "whose": "not_applicable", "at_stake": "what can treat her leukemia: hospital, tests and medication", "bearers": ["HO", "MR"], "acts": [2, 5, 9, 11]},
+        {"value": "heterodoxy", "whose": "not_applicable", "at_stake": "what can treat her leukemia: forest life and the grandfather's remedy", "bearers": ["ZD", "VE"], "acts": [6, 7, 12, 14]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "open",
+      "mode": "opposition",
+      "evidence": {"actions": [5, 6, 7, 9, 10, 11, 12, 14], "dossier": ["You don't cure a bird in a cage."]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["ID"]}
+        ]
+      }
+    },
+    {
+      "code": "MT-A2",
+      "conflict": "the diagnosis kept from the girl to spare her",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {"value": "welfare", "whose": "kin", "at_stake": "her peace of mind", "bearers": ["VI", "DU", "MR"], "acts": [4]},
+        {"value": "knowledge", "whose": "one_person", "at_stake": "knowing her own illness", "bearers": ["ZD", "VE"], "acts": [8, 13]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [3, 4, 8, 13], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": [], "abstract": ["KL"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "NV, outcome: the sources contradict each other on her fate (healthy again, or dying); no_ending is the closest value",
+    "WK, borne_out: she improves in the forest and relapses in the city, but she kept taking her medication and the ending is disputed; pole_2 was the alternative",
+    "WK, bearers: Dr. Mrvaljevic warns of the risk and names the hospital treatment, but supports letting her go",
+    "taking her from the hospital without a discharge: MT-D2 considered; both sides want her cured and differ on how, so it stays in WK",
+    "MT-A2, answer: read from the grandfather telling her the truth and from her having known all along; no scene discusses the secret",
+    "the quarrel between Vida and her father and his killing by the poachers are off the medical thread; no entry"
+  ],
+  "adjudication": [
+    {
+      "code": "NV",
+      "conflict": "the girl's leukemia",
+      "issue": "participants",
+      "analyst_1": "victims VE, VI, DU",
+      "analyst_2": "victims VE",
+      "decision": "victims VE, VI, DU",
+      "reason": "The fact coding gives both parents a mind harm at the diagnosis (action 3) and the dossier shows the father refusing to believe it; relatives who grieve count as victims (sheet §7)."
+    }
+  ]
+}
