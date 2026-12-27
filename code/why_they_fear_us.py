@@ -10,7 +10,8 @@ Reads:
 - the draws' `works.json` (each work's inclusion probability in its draw, the works each draw left out);
 - the IMDb votes (`source_data/success/imdb_ratings.tsv`), for the examples some analyses name;
 - `works/entries/*.json` (every entry, coded or not), for the analyses of the whole database;
-- the topics' words in Google Books (`source_data/ngram/shares.csv`), for the topics in books and in films.
+- the topics' words in Google Books (`source_data/ngram/shares.csv`), for the topics in books and in films;
+- the medical works' lists and settled codings (`code/medical_portrayals.py` says which), to compare fields.
 
 Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot), with `storyline_years.csv`
@@ -19,6 +20,7 @@ Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/votes.tsv`: the coded works' IMDb votes;
 - `inputs/population.csv`: every entry's type, year, documentary flag, scope, series and thematic tags;
 - `inputs/ngram.csv`: a copy of the words' yearly shares;
+- `inputs/medicine.csv`: how each listed medical work portrays the activity it was listed for;
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -64,6 +66,7 @@ VOTES_COLUMNS = ("imdb_id", "num_votes", "dataset_date")
 NGRAM = ROOT / "source_data" / "ngram" / "shares.csv"
 # Inside the build's inputs/:
 DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "population.csv", "ngram.csv"
+MEDICINE_FILE = "medicine.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -134,6 +137,12 @@ ANALYSES: tuple[Analysis, ...] = (
     Analysis(name="institutions", script=Path("code/analysis/scientist_institutions.py")),
     # Whether creating life is shown worse whoever the scientist works for (the curator, 2026-12-25).
     Analysis(name="creation", script=Path("code/analysis/scientist_creation.py")),
+    # The portrayal of treating, of medical research and of genetics, side by side (the curator, 2026-12-27).
+    Analysis(
+        name="fields",
+        script=Path("code/analysis/field_portrayal.py"),
+        inputs=(("--medicine", MEDICINE_FILE),),
+    ),
 )
 
 
@@ -209,7 +218,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`; `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`; `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -378,6 +387,7 @@ def _build(codings: Path, built: Path) -> None:
         format_population(make_population(_read_entries(ENTRIES))), encoding="utf-8"
     )
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
+    _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
     for analysis in ANALYSES:
         log.info("analysis %s", analysis.name)
         _run_command(make_command(analysis, tables, built))
