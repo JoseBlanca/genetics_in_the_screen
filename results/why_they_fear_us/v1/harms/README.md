@@ -19,9 +19,16 @@ What is counted:
   field add up to more than 100%.
 - Dark: the harm is in an act of the field itself, in some act at least. Pale: only in what followed.
 - What followed is what the coders linked to those acts, as caused by them or following from them: also
-  what others did in response, the harm to a wrongdoer, an illness that goes on after its treatment, and
-  acts that were stopped (some outcomes of these are real, as the death of who refuses care; some were
-  only threatened).
+  what others did in response, the harm to a wrongdoer, and acts that were stopped (some outcomes of these
+  are real, some were only threatened).
+- Harm from a natural cause that the doctor tries to fix is not harm by the doctor (the curator,
+  2026-12-27). So in treating what nobody does is left out: the illness that goes on, a complication nobody
+  caused, an accident later on. What somebody does after them counts, and so does an act whose doer the story
+  does not tell (as a death that may have been the illness's).
+  In 8 of the 98 works of treating this leaves out some kind of harm.
+  In genetics and medical research what nobody does counts: it comes from what was made or tried (a clone
+  that dies early, a laboratory that burns), but for one illness, a brother's cancer in ReGenesis (Mick),
+  which changes no bar.
 - Genetics: every rated storyline where a practitioner does a genetic act, in research or not; uses,
   attacks and releases count. Treating and medical research: the works of their bars in `../fields/`, and
   their acts of that field, whoever does them.
@@ -37,21 +44,24 @@ What is counted:
 - The medical groups are small: one work is about one point.
 
 What other choices would give, as shares of the stories each keeps (made: by the field's acts, which do not
-use them; what nobody does: an illness, an accident):
+use them; what nobody does: an illness, an accident; the figure leaves it out in treating only):
 
 | choice | field | stories | life | body | mind | liberty | bonds | standing | wealth | genome | reproduction | none |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | as in the figure | genetics | 706 | 70% | 64% | 48% | 60% | 35% | 38% | 27% | 10% | 9% | 4% |
-| as in the figure | treating | 98 | 36% | 43% | 39% | 26% | 36% | 21% | 12% | 1% | 2% | 21% |
+| as in the figure | treating | 98 | 29% | 41% | 39% | 26% | 33% | 21% | 12% | 1% | 2% | 22% |
 | as in the figure | medical_research | 89 | 60% | 78% | 36% | 47% | 20% | 36% | 15% | 7% | 0% | 7% |
 | without the acts that were stopped | genetics | 706 | 70% | 63% | 48% | 59% | 35% | 38% | 26% | 10% | 9% | 4% |
-| without the acts that were stopped | treating | 98 | 36% | 43% | 39% | 26% | 35% | 21% | 12% | 1% | 2% | 22% |
+| without the acts that were stopped | treating | 98 | 29% | 41% | 39% | 26% | 32% | 21% | 12% | 1% | 2% | 23% |
 | without the acts that were stopped | medical_research | 89 | 60% | 76% | 36% | 45% | 19% | 35% | 15% | 7% | 0% | 7% |
-| without what nobody does | genetics | 706 | 69% | 64% | 48% | 60% | 34% | 38% | 27% | 10% | 9% | 4% |
-| without what nobody does | treating | 98 | 29% | 41% | 39% | 26% | 33% | 21% | 12% | 1% | 2% | 22% |
-| without what nobody does | medical_research | 89 | 60% | 76% | 36% | 47% | 20% | 36% | 15% | 7% | 0% | 7% |
+| with what nobody does, treating too | genetics | 706 | 70% | 64% | 48% | 60% | 35% | 38% | 27% | 10% | 9% | 4% |
+| with what nobody does, treating too | treating | 98 | 36% | 43% | 39% | 26% | 36% | 21% | 12% | 1% | 2% | 21% |
+| with what nobody does, treating too | medical_research | 89 | 60% | 78% | 36% | 47% | 20% | 36% | 15% | 7% | 0% | 7% |
+| without what nobody does, in any field | genetics | 706 | 69% | 64% | 48% | 60% | 34% | 38% | 27% | 10% | 9% | 4% |
+| without what nobody does, in any field | treating | 98 | 29% | 41% | 39% | 26% | 33% | 21% | 12% | 1% | 2% | 22% |
+| without what nobody does, in any field | medical_research | 89 | 60% | 76% | 36% | 47% | 20% | 36% | 15% | 7% | 0% | 7% |
 | without the beings made | genetics | 706 | 66% | 60% | 45% | 58% | 33% | 38% | 27% | 10% | 9% | 5% |
-| without the beings made | treating | 98 | 36% | 43% | 39% | 26% | 36% | 21% | 12% | 1% | 2% | 21% |
+| without the beings made | treating | 98 | 29% | 41% | 39% | 26% | 33% | 21% | 12% | 1% | 2% | 22% |
 | without the beings made | medical_research | 89 | 60% | 78% | 36% | 47% | 20% | 36% | 15% | 7% | 0% | 7% |
 | acts of research only | genetics | 591 | 72% | 64% | 47% | 59% | 31% | 36% | 28% | 11% | 6% | 5% |
 | acts of research only | treating | 0 | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable |
@@ -60,7 +70,7 @@ use them; what nobody does: an illness, an accident):
 | negative stories | treating | 17 | 47% | 53% | 35% | 41% | 24% | 35% | 24% | 0% | 6% | 6% |
 | negative stories | medical_research | 58 | 67% | 88% | 38% | 53% | 26% | 38% | 12% | 9% | 0% | 2% |
 | the other stories | genetics | 167 | 52% | 42% | 38% | 36% | 34% | 30% | 25% | 8% | 8% | 14% |
-| the other stories | treating | 81 | 33% | 41% | 40% | 22% | 38% | 19% | 10% | 1% | 1% | 25% |
+| the other stories | treating | 81 | 25% | 38% | 40% | 22% | 35% | 19% | 10% | 1% | 1% | 26% |
 | the other stories | medical_research | 31 | 45% | 58% | 32% | 35% | 10% | 32% | 19% | 3% | 0% | 16% |
 
 Files: `harms.svg`; `harm_counts.csv` (a row per harm and field).
