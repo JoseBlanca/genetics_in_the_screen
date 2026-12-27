@@ -33,9 +33,14 @@ def _act(order: int, *patients: Mapping[str, object], **slots: object) -> dict[s
     return usual | slots
 
 
-def _make_row(*acts: Mapping[str, object], own: Sequence[int] = (1,), research: Sequence[int] = ()) -> H.Row:
+def _make_row(
+    *acts: Mapping[str, object],
+    own: Sequence[int] = (1,),
+    research: Sequence[int] = (),
+    field: str = "genetics",
+) -> H.Row:
     storyline = R.Storyline(
-        field="genetics",
+        field=field,
         imdb_id="tt1",
         unit="X",
         title="A",
@@ -63,6 +68,7 @@ def test_a_story_without_harm_says_none_and_a_benefit_is_no_harm() -> None:
         by_research="not_applicable",
         without_stopped_acts="none",
         without_nobodys_acts="none",
+        with_nobodys_acts="none",
         not_stated="mind",
     )
 
@@ -124,6 +130,65 @@ def test_what_nobody_does_as_an_illness_counts_and_is_told_apart() -> None:
     assert (row.in_all, row.without_nobodys_acts) == ("bonds|liberty|life|mind", "bonds|liberty|mind")
 
 
+def test_what_nobody_does_is_no_harm_of_treating() -> None:
+    row = _make_row(
+        _act(1, _patient("P", "mind:harm")),
+        _act(2, _patient("P", "life:harm", "genome:not_stated"), caused_by=[1], agents=["none"]),
+        _act(3, _patient("Q", "bonds:harm"), caused_by=[2]),  # somebody does it, though after the illness
+        _act(4, _patient("P", "body:harm"), caused_by=[1], agents=["none"], success="stopped"),
+        field="medical",
+    )
+    assert (row.by_own_acts, row.in_all, row.with_nobodys_acts) == (
+        "mind",
+        "bonds|mind",
+        "body|bonds|life|mind",
+    )
+    assert (row.without_made_beings, row.without_stopped_acts) == ("bonds|mind", "bonds|mind")
+    assert (row.without_nobodys_acts, row.not_stated) == ("bonds|mind", "none")
+
+
+def test_an_act_of_the_treatment_itself_counts_though_nobody_is_said_to_do_it() -> None:
+    row = _make_row(_act(1, _patient("P", "life:harm"), agents=["none"]), field="medical")
+    assert (row.by_own_acts, row.in_all, row.without_nobodys_acts) == ("life", "life", "none")
+
+
+def test_an_act_whose_doer_is_not_stated_counts_as_somebodys() -> None:
+    row = _make_row(
+        _act(1, _patient("P", "life:none")),
+        _act(2, _patient("P", "life:harm"), caused_by=[1], agents=["not_stated"]),
+        field="medical",
+    )
+    assert row.in_all == "life"
+
+
+def test_a_treatment_followed_only_by_the_illness_harms_nobody() -> None:
+    row = _make_row(
+        _act(1, _patient("P", "life:none")),
+        _act(2, _patient("P", "life:harm"), caused_by=[1], agents=["none"]),
+        field="medical",
+    )
+    assert (row.in_all, row.with_nobodys_acts) == ("none", "life")
+
+
+def test_what_a_germ_made_by_the_treatment_does_is_harm_of_treating() -> None:
+    row = _make_row(
+        _act(1, _patient("P", "body:benefit")),
+        _act(2, _patient("P", "life:harm"), caused_by=[1], agents=["VIRUS"]),
+        field="medical",
+    )
+    assert row.in_all == "life"
+
+
+def test_what_nobody_does_is_harm_of_medical_research() -> None:
+    row = _make_row(
+        _act(1, _patient("P", "mind:harm")),
+        _act(2, _patient("P", "life:harm"), caused_by=[1], agents=["none"]),
+        field="medical_research",
+        research=(1,),
+    )
+    assert (row.in_all, row.by_research) == ("life|mind", "life|mind")
+
+
 def test_an_outcome_not_stated_is_listed_unless_the_story_shows_that_harm() -> None:
     row = _make_row(
         _act(1, _patient("P", "mind:not_stated", "body:not_stated")),
@@ -154,7 +219,8 @@ def test_a_story_where_nobody_practises_has_no_answers() -> None:
     row = _make_row(_act(1, _patient("P", "life:harm")), own=())
     assert (row.practised, row.research) == ("no", "no")
     assert (row.by_own_acts, row.in_all, row.without_made_beings, row.by_research) == ("not_applicable",) * 4
-    assert (row.without_stopped_acts, row.without_nobodys_acts, row.not_stated) == ("not_applicable",) * 3
+    assert (row.without_stopped_acts, row.without_nobodys_acts) == ("not_applicable",) * 2
+    assert (row.with_nobodys_acts, row.not_stated) == ("not_applicable",) * 2
 
 
 def _write(path: Path, content: object) -> None:
@@ -189,10 +255,10 @@ def test_the_table_has_the_three_fields_each_with_its_own_acts(tmp_path: Path) -
     H.run(tables, tmp_path / "medicine.csv", codings, medical, tmp_path / "out.csv")
     assert (tmp_path / "out.csv").read_text(encoding="utf-8") == (
         "field,imdb_id,unit,title,portrayal,practised,research,by_own_acts,in_all,without_made_beings,by_research,"
-        "without_stopped_acts,without_nobodys_acts,not_stated\n"
-        "genetics,tt1,not_applicable,Film,negative,yes,yes,genome,genome,genome,genome,genome,genome,none\n"
-        "treating,tt3,not_applicable,C,positive,yes,no,body,body,body,not_applicable,body,body,none\n"
-        "medical_research,tt3,not_applicable,C,mixed,yes,yes,mind,mind,mind,mind,mind,mind,none\n"
+        "without_stopped_acts,without_nobodys_acts,with_nobodys_acts,not_stated\n"
+        "genetics,tt1,not_applicable,Film,negative,yes,yes,genome,genome,genome,genome,genome,genome,genome,none\n"
+        "treating,tt3,not_applicable,C,positive,yes,no,body,body,body,not_applicable,body,body,body,none\n"
+        "medical_research,tt3,not_applicable,C,mixed,yes,yes,mind,mind,mind,mind,mind,mind,mind,none\n"
     )
 
 

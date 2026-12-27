@@ -50,7 +50,7 @@ class Harm(StrEnum):
 _YES, _NO, _NA = "yes", "no", "not_applicable"
 # Each has harms that `in_all` has too.
 _PARTS = ("by_own_acts", "without_made_beings", "by_research", "without_stopped_acts", "without_nobodys_acts")
-_HARM_COLUMNS = ("in_all", *_PARTS, "not_stated")
+_HARM_COLUMNS = ("in_all", *_PARTS, "with_nobodys_acts", "not_stated")
 _COLUMNS = ("field", "imdb_id", "unit", "portrayal", "practised", "research", *_HARM_COLUMNS)
 # The first three colours of a palette told apart by the colour-blind (checked by its validator, 2026-12-27).
 _FIELD_STYLES = frozendict(
@@ -91,6 +91,7 @@ class Story:
     by_research: frozenset[Harm]
     without_stopped_acts: frozenset[Harm]
     without_nobodys_acts: frozenset[Harm]
+    with_nobodys_acts: frozenset[Harm]
     not_stated: frozenset[Harm]
 
 
@@ -142,6 +143,7 @@ def _parse_story(row: Mapping[str, str], path: Path) -> Story:
         by_research=_parse_harms(row, "by_research", path, asked=research),
         without_stopped_acts=_parse_harms(row, "without_stopped_acts", path, asked=practised),
         without_nobodys_acts=_parse_harms(row, "without_nobodys_acts", path, asked=practised),
+        with_nobodys_acts=_parse_harms(row, "with_nobodys_acts", path, asked=practised),
         not_stated=_parse_harms(row, "not_stated", path, asked=practised),
     )
     for column in _PARTS:
@@ -149,6 +151,10 @@ def _parse_story(row: Mapping[str, str], path: Path) -> Story:
         if extra:
             msg = f"{path}: {story.imdb_id} {story.unit}: {column} has {sorted(extra)}, which in_all has not"
             raise ValueError(msg)
+    lost = story.in_all - story.with_nobodys_acts - {Harm.NONE}
+    if lost:
+        msg = f"{path}: {story.imdb_id} {story.unit}: in_all has {sorted(lost)}, which with_nobodys_acts has not"
+        raise ValueError(msg)
     both = (story.not_stated & story.in_all) - {Harm.NONE}
     if both:
         msg = f"{path}: {story.imdb_id} {story.unit}: not_stated has {sorted(both)}, which in_all has too"
@@ -286,7 +292,7 @@ def format_figure(bars: Sequence[Bar]) -> str:
     foot = (
         "A story counts once for each kind of harm it shows, whoever suffers it and however many do. Genetics: every storyline",
         "where somebody practises it, in research or not. What followed is what the coders linked to those acts: what others did in",
-        "response too, and an illness that goes on after its treatment.",
+        "response too. For treatment, harm that nobody does is left out: the illness itself, a complication, an accident.",
     )
     return B.format_svg(
         [
@@ -345,7 +351,10 @@ class _Choice:
 _CHOICES = (
     _Choice(name="as in the figure"),
     _Choice(name="without the acts that were stopped", get_harms=lambda story: story.without_stopped_acts),
-    _Choice(name="without what nobody does", get_harms=lambda story: story.without_nobodys_acts),
+    _Choice(name="with what nobody does, treating too", get_harms=lambda story: story.with_nobodys_acts),
+    _Choice(
+        name="without what nobody does, in any field", get_harms=lambda story: story.without_nobodys_acts
+    ),
     _Choice(name="without the beings made", get_harms=lambda story: story.without_made_beings),
     _Choice(
         name="acts of research only",
@@ -371,6 +380,13 @@ def _format_choices(stories: Sequence[Story]) -> list[str]:
             ]
             lines.append(f"| {choice.name} | {field} | {len(harms)} | {' | '.join(shares)} |")
     return lines
+
+
+def _format_left_out(stories: Sequence[Story]) -> str:
+    treating = _select(stories, Field.TREATING)
+    n_changed = sum(story.in_all != story.with_nobodys_acts for story in treating)
+    works = B.format_plural(len(treating), "work", "works")
+    return f"  In {n_changed} of the {works} of {Field.TREATING} this leaves out some kind of harm."
 
 
 def _format_not_stated(stories: Sequence[Story]) -> str:
@@ -404,9 +420,16 @@ def format_readme(stories: Sequence[Story]) -> str:
                 "  field add up to more than 100%.",
                 "- Dark: the harm is in an act of the field itself, in some act at least. Pale: only in what followed.",
                 "- What followed is what the coders linked to those acts, as caused by them or following from them: also",
-                "  what others did in response, the harm to a wrongdoer, an illness that goes on after its treatment, and",
-                "  acts that were stopped (some outcomes of these are real, as the death of who refuses care; some were",
-                "  only threatened).",
+                "  what others did in response, the harm to a wrongdoer, and acts that were stopped (some outcomes of these",
+                "  are real, some were only threatened).",
+                "- Harm from a natural cause that the doctor tries to fix is not harm by the doctor (the curator,",
+                "  2026-12-27). So in treating what nobody does is left out: the illness that goes on, a complication nobody",
+                "  caused, an accident later on. What somebody does after them counts, and so does an act whose doer the story",
+                "  does not tell (as a death that may have been the illness's).",
+                _format_left_out(stories),
+                "  In genetics and medical research what nobody does counts: it comes from what was made or tried (a clone",
+                "  that dies early, a laboratory that burns), but for one illness, a brother's cancer in ReGenesis (Mick),",
+                "  which changes no bar.",
                 "- Genetics: every rated storyline where a practitioner does a genetic act, in research or not; uses,",
                 "  attacks and releases count. Treating and medical research: the works of their bars in `../fields/`, and",
                 "  their acts of that field, whoever does them.",
@@ -422,7 +445,7 @@ def format_readme(stories: Sequence[Story]) -> str:
                 "- The medical groups are small: one work is about one point.",
                 "",
                 "What other choices would give, as shares of the stories each keeps (made: by the field's acts, which do not",
-                "use them; what nobody does: an illness, an accident):",
+                "use them; what nobody does: an illness, an accident; the figure leaves it out in treating only):",
                 "",
                 *_format_choices(stories),
                 "",

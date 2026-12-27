@@ -9,21 +9,21 @@ import field_harms as F
 
 HEADER = (
     "field,imdb_id,unit,title,portrayal,practised,research,by_own_acts,in_all,without_made_beings,by_research,"
-    "without_stopped_acts,without_nobodys_acts,not_stated\n"
+    "without_stopped_acts,without_nobodys_acts,with_nobodys_acts,not_stated\n"
 )
 GENETICS = (
-    "genetics,tt1,X,A,negative,yes,yes,body|life,body|liberty|life,life,body,body|life,body|liberty,none\n"
-    "genetics,tt1,Y,A,negative,yes,yes,none,life,none,none,life,none,mind\n"
-    "genetics,tt2,not_applicable,B,mixed,yes,no,mind,mind,mind,not_applicable,mind,mind,none\n"
-    "genetics,tt3,not_applicable,C,positive,yes,yes,none,none,none,none,none,none,body\n"
+    "genetics,tt1,X,A,negative,yes,yes,body|life,body|liberty|life,life,body,body|life,body|liberty,body|liberty|life,none\n"
+    "genetics,tt1,Y,A,negative,yes,yes,none,life,none,none,life,none,life,mind\n"
+    "genetics,tt2,not_applicable,B,mixed,yes,no,mind,mind,mind,not_applicable,mind,mind,mind,none\n"
+    "genetics,tt3,not_applicable,C,positive,yes,yes,none,none,none,none,none,none,none,body\n"
     "genetics,tt4,not_applicable,D,positive,no,no,not_applicable,not_applicable,not_applicable,not_applicable,"
-    "not_applicable,not_applicable,not_applicable\n"
+    "not_applicable,not_applicable,not_applicable,not_applicable\n"
 )
 MEDICINE = (
-    "treating,tt5,not_applicable,E,positive,yes,no,none,bonds,bonds,not_applicable,bonds,none,none\n"
-    "treating,tt3,not_applicable,C,mixed,yes,no,none,none,none,not_applicable,none,none,none\n"
+    "treating,tt5,not_applicable,E,positive,yes,no,none,bonds,bonds,not_applicable,bonds,bonds,bonds|life,none\n"
+    "treating,tt3,not_applicable,C,mixed,yes,no,none,none,none,not_applicable,none,none,life,none\n"
     "medical_research,tt5,not_applicable,E,negative,yes,yes,standing,standing|wealth,standing|wealth,standing|wealth,"
-    "standing,standing|wealth,none\n"
+    "standing,standing|wealth,standing|wealth,none\n"
 )
 TABLE = HEADER + GENETICS + MEDICINE
 
@@ -76,8 +76,9 @@ def test_the_bars_are_in_the_order_of_the_figure(tmp_path: Path) -> None:
         (TABLE.replace("D,positive,no,", "D,positive,maybe,"), "tt4.*practised.*maybe"),
         (TABLE.replace("mind,mind,mind,not", "mind,mind,life,not"), "tt2.*without_made_beings.*life"),
         (TABLE.replace("life,body,body|life,", "life,genome,body|life,"), "tt1.*by_research.*genome"),
-        (TABLE.replace("mind,mind,none\n", "wealth,mind,none\n"), "tt2.*without_stopped_acts.*wealth"),
-        (TABLE.replace("mind,mind,none\n", "mind,mind,mind\n"), "tt2.*not_stated.*mind"),
+        (TABLE.replace("mind,mind,mind,none\n", "wealth,mind,mind,none\n"), "tt2.*without_stopped_acts.*wealth"),
+        (TABLE.replace("mind,mind,mind,none\n", "mind,mind,mind,mind\n"), "tt2.*not_stated.*mind"),
+        (TABLE.replace("mind,mind,mind,none\n", "mind,mind,life,none\n"), "tt2.*with_nobodys_acts"),
         (TABLE.replace("B,mixed,yes,no,", "B,mixed,yes,yes,"), "tt2.*by_research"),
         (TABLE + MEDICINE.replace("mixed", "neutral"), "twice"),
         (TABLE.replace("in_all", "all_of_them"), "missing columns"),
@@ -86,7 +87,7 @@ def test_the_bars_are_in_the_order_of_the_figure(tmp_path: Path) -> None:
     ids=[
         "portrayal", "harm", "field", "none with another", "own harm not in all", "practised without an answer",
         "practised", "harm without made beings not in all", "harm by research not in all",
-        "harm without stopped acts not in all", "both shown and not stated", "research without an answer", "row twice", "missing column", "a field without stories",
+        "harm without stopped acts not in all", "both shown and not stated", "harm lost with nobodys acts", "research without an answer", "row twice", "missing column", "a field without stories",
     ],
 )  # fmt: skip
 def test_a_bad_table_raises(tmp_path: Path, text: str, message: str) -> None:
@@ -130,7 +131,8 @@ def test_the_readme_shows_what_other_choices_would_give(tmp_path: Path) -> None:
         "as in the figure | treating | 2 | 0% | 0% | 0% | 0% | 50% | 0% | 0% | 0% | 0% | 50%",
         "as in the figure | medical_research | 1 | 0% | 0% | 0% | 0% | 0% | 100% | 100% | 0% | 0% | 0%",
         "without the acts that were stopped | genetics | 4 | 50% | 25% | 25% | 0% | 0% | 0% | 0% | 0% | 0% | 25%",
-        "without what nobody does | genetics | 4 | 0% | 25% | 25% | 25% | 0% | 0% | 0% | 0% | 0% | 50%",
+        "with what nobody does, treating too | treating | 2 | 100% | 0% | 0% | 0% | 50% | 0% | 0% | 0% | 0% | 0%",
+        "without what nobody does, in any field | genetics | 4 | 0% | 25% | 25% | 25% | 0% | 0% | 0% | 0% | 0% | 50%",
         "without the beings made | genetics | 4 | 25% | 0% | 25% | 0% | 0% | 0% | 0% | 0% | 0% | 50%",
         "acts of research only | genetics | 3 | 0% | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 67%",
         "negative stories | genetics | 2 | 100% | 50% | 0% | 50% | 0% | 0% | 0% | 0% | 0% | 0%",
@@ -138,6 +140,7 @@ def test_the_readme_shows_what_other_choices_would_give(tmp_path: Path) -> None:
     ]
     for row in rows:
         assert f"| {row} |\n" in readme, row
+    assert "  In 2 of the 2 works of treating this leaves out some kind of harm.\n" in readme
     assert "| acts of research only | treating | 0 | not_applicable | " in readme
     assert "read as no harm: genetics 2, treating 0, medical_research 0." in readme
 

@@ -8,12 +8,19 @@ coded in units, each unit has only its own acts and what they caused in it.
 A story shows a harm (a domain of the sheets' outcomes, valence `harm`) when somebody has it, once however many have it:
 
 - `by_own_acts`: in the acts of the field themselves;
-- `in_all`: in them or in what they caused, however far down the chain (`caused_by`);
+- `in_all`: in them or in what they caused, however far down the chain (`caused_by`). In treating, without what nobody
+  does or orders among what followed (the illness treated, a complication, an accident): what comes from a natural
+  cause that the doctor tries to fix is no harm of the doctor's (the curator, 2026-12-27; accidents and complications
+  by the session, as nobody does them either). What somebody does after them still counts, and an act whose doer the
+  story does not tell counts as somebody's. A germ coded as the doer counts too: on 2026-12-27 the only one is a virus
+  made as a cure. In genetics and medical research what nobody does counts: it comes from what was made or tried (a
+  clone that dies early, a laboratory that burns), but for a brother's cancer in ReGenesis (Mick), which changes no bar;
 - `without_made_beings`: the same, without the beings these acts made and do not use;
 - `by_research`: in the acts that are themselves research and what they caused; `not_applicable` where there are none;
 - `without_stopped_acts`: as `in_all`, without the outcomes of the acts that were stopped. They count in `in_all` when
   the field's acts caused them: some are real (care refused, and the death), some only threatened;
-- `without_nobodys_acts`: as `in_all`, without the outcomes of the acts nobody does or orders (an illness, an accident).
+- `without_nobodys_acts`: as `in_all`, without the outcomes of the acts nobody does or orders in any field;
+- `with_nobodys_acts`: as `in_all`, with them in every field, treating too.
 
 `not_stated` lists the kinds of harm that some outcome in these acts leaves open and the story does not show otherwise;
 they are read as no harm.
@@ -57,6 +64,7 @@ class Row:
     by_research: str
     without_stopped_acts: str
     without_nobodys_acts: str
+    with_nobodys_acts: str
     not_stated: str
 
 
@@ -78,16 +86,20 @@ def _format_domains(domains: AbstractSet[str]) -> str:
 
 def make_row(storyline: R.Storyline) -> Row:
     acts, own, research = storyline.acts, storyline.own, storyline.research
-    nobody: frozenset[str] = frozenset()
-    in_all = own | R.find_effects(acts, own)
+    no_participants: frozenset[str] = frozenset()
+    linked = own | R.find_effects(acts, own)
+    without_doer = frozenset(act.order for act in acts if not act.doers)
+    in_all = linked - (without_doer - own) if storyline.field == R.FIELD_OF["treating"] else linked
     by_research = research | R.find_effects(acts, research)
 
-    def format_harms(is_kept: Callable[[R.Act], bool], left_out: AbstractSet[str] = nobody) -> str:
+    def format_harms(is_kept: Callable[[R.Act], bool], left_out: AbstractSet[str] = no_participants) -> str:
         kept = [act for act in acts if is_kept(act)]
         return _format_domains(_find_domains(kept, "harm", left_out)) if own else R.NA
 
     of_story = [act for act in acts if act.order in in_all]
-    open_domains = _find_domains(of_story, "not_stated", nobody) - _find_domains(of_story, "harm", nobody)
+    open_domains = _find_domains(of_story, "not_stated", no_participants) - _find_domains(
+        of_story, "harm", no_participants
+    )
     return Row(
         field=_NAMES[storyline.field],
         imdb_id=storyline.imdb_id,
@@ -101,7 +113,8 @@ def make_row(storyline: R.Storyline) -> Row:
         without_made_beings=format_harms(lambda act: act.order in in_all, R.find_made(acts, own)),
         by_research=format_harms(lambda act: act.order in by_research) if research else R.NA,
         without_stopped_acts=format_harms(lambda act: act.order in in_all and act.happened),
-        without_nobodys_acts=format_harms(lambda act: act.order in in_all and bool(act.doers)),
+        without_nobodys_acts=format_harms(lambda act: act.order in in_all - without_doer),
+        with_nobodys_acts=format_harms(lambda act: act.order in linked),
         not_stated=_format_domains(open_domains) if own else R.NA,
     )
 
