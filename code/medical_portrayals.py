@@ -39,8 +39,9 @@ _REPLACED = frozendict(
         "tt0508899": ("tt0096783", "Alien Nation (pilot of the series)"),
     }
 )
-# Listed, but the scope check found no field that drives them (runs/shared/run_h/session_notes.md).
-_NO_FIELD = frozenset({"tt0032390", "tt0421672", "tt0348551"})
+# Listed, but the scope check found no field that drives them (runs/shared/run_h/session_notes.md; the last one
+# is of the naturalists' list, read by code/nature_portrayals.py: runs/shared/run_k/doubts.md).
+_NO_FIELD = frozenset({"tt0032390", "tt0421672", "tt0348551", "tt0057328"})
 # Coded before the rules were corrected: their `medical` joins treating and research
 # (runs/shared/sheets/CHANGES.md, section 6).
 _TRIAL_RUNS = frozenset({"runs/shared/run_a", "runs/shared/run_b"})

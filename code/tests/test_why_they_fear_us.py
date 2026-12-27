@@ -164,7 +164,16 @@ def test_an_analysis_command_passes_its_inputs_inside_the_build() -> None:
 
 
 def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
-    written = {W.DRAWS_DIR, W.VOTES_FILE, W.POPULATION_FILE, W.NGRAM_FILE, W.MEDICINE_FILE, W.RESEARCH_FILE}
+    written = {
+        W.DRAWS_DIR,
+        W.VOTES_FILE,
+        W.POPULATION_FILE,
+        W.NGRAM_FILE,
+        W.MEDICINE_FILE,
+        W.NATURE_FILE,
+        W.RESEARCH_FILE,
+        W.HARMS_FILE,
+    }
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
 
 
@@ -250,6 +259,8 @@ def test_the_fields_get_the_codings_and_the_medical_works() -> None:
         "/b/inputs/codings",
         "--medicine",
         "/b/inputs/medicine.csv",
+        "--nature",
+        "/b/inputs/nature.csv",
         "--out",
         "/b/fields",
     )
@@ -268,11 +279,16 @@ def test_the_research_faults_get_the_storylines_of_research_only() -> None:
     )
 
 
-def test_the_storylines_of_research_are_made_from_the_codings_of_the_build() -> None:
-    assert W.make_research_command(Path("/c/codings"), Path("/b/inputs/codings"), Path("/b")) == (
+@pytest.mark.parametrize(
+    ("script", "file"),
+    [("research_storylines.py", "research_storylines.csv"), ("story_harms.py", "story_harms.csv")],
+)
+def test_the_tables_of_storylines_are_made_from_the_codings_of_the_build(script: str, file: str) -> None:
+    paths = Path("/c/codings"), Path("/b/inputs/codings"), Path("/b")
+    assert W.make_storylines_command(script, file, *paths) == (
         "uv",
         "run",
-        "code/research_storylines.py",
+        f"code/{script}",
         "--tables",
         "/b/inputs/codings",
         "--codings",
@@ -280,5 +296,25 @@ def test_the_storylines_of_research_are_made_from_the_codings_of_the_build() -> 
         "--medicine",
         "/b/inputs/medicine.csv",
         "--out",
-        "/b/inputs/research_storylines.csv",
+        f"/b/inputs/{file}",
+    )
+
+
+def test_each_table_of_storylines_is_made_by_its_script() -> None:
+    assert W.STORYLINE_TABLES == (
+        ("research_storylines.py", "research_storylines.csv"),
+        ("story_harms.py", "story_harms.csv"),
+    )
+
+
+def test_the_harms_get_the_harms_of_the_stories_only() -> None:
+    harms = next(analysis for analysis in W.ANALYSES if analysis.name == "harms")
+    assert W.make_command(harms, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/analysis/field_harms.py",
+        "--harms",
+        "/b/inputs/story_harms.csv",
+        "--out",
+        "/b/harms",
     )

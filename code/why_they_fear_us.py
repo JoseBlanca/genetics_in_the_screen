@@ -11,7 +11,8 @@ Reads:
 - the IMDb votes (`source_data/success/imdb_ratings.tsv`), for the examples some analyses name;
 - `works/entries/*.json` (every entry, coded or not), for the analyses of the whole database;
 - the topics' words in Google Books (`source_data/ngram/shares.csv`), for the topics in books and in films;
-- the medical works' lists and settled codings (`code/medical_portrayals.py` says which), to compare fields.
+- the medical works' lists and settled codings (`code/medical_portrayals.py` says which), and the naturalists'
+  (`code/nature_portrayals.py`), to compare fields.
 
 Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/codings/*.csv`: the codings tables every analysis reads (a snapshot), with `storyline_years.csv`
@@ -21,8 +22,11 @@ Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/population.csv`: every entry's type, year, documentary flag, scope, series and thematic tags;
 - `inputs/ngram.csv`: a copy of the words' yearly shares;
 - `inputs/medicine.csv`: how each listed medical work portrays the activity it was listed for;
+- `inputs/nature.csv`: how each work of the naturalists' list portrays the study of nature;
 - `inputs/research_storylines.csv`: what may go against each storyline of research, medical or genetic
   (`code/research_storylines.py`);
+- `inputs/story_harms.csv`: the harms each story shows, of genetics, treating and medical research
+  (`code/story_harms.py`);
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -68,7 +72,10 @@ VOTES_COLUMNS = ("imdb_id", "num_votes", "dataset_date")
 NGRAM = ROOT / "source_data" / "ngram" / "shares.csv"
 # Inside the build's inputs/:
 DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "population.csv", "ngram.csv"
-MEDICINE_FILE, RESEARCH_FILE = "medicine.csv", "research_storylines.csv"
+MEDICINE_FILE, RESEARCH_FILE, HARMS_FILE = "medicine.csv", "research_storylines.csv", "story_harms.csv"
+# The scripts of code/ that make a table of the storylines, and the table.
+STORYLINE_TABLES = (("research_storylines.py", RESEARCH_FILE), ("story_harms.py", HARMS_FILE))
+NATURE_FILE = "nature.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -139,11 +146,11 @@ ANALYSES: tuple[Analysis, ...] = (
     Analysis(name="institutions", script=Path("code/analysis/scientist_institutions.py")),
     # Whether creating life is shown worse whoever the scientist works for (the curator, 2026-12-25).
     Analysis(name="creation", script=Path("code/analysis/scientist_creation.py")),
-    # The portrayal of treating, of medical research and of genetics, side by side (the curator, 2026-12-27).
+    # The portrayal of the study of nature, treating, medical research and genetics (the curator, 2026-12-27).
     Analysis(
         name="fields",
         script=Path("code/analysis/field_portrayal.py"),
-        inputs=(("--medicine", MEDICINE_FILE),),
+        inputs=(("--medicine", MEDICINE_FILE), ("--nature", NATURE_FILE)),
     ),
     # Medical and genetics research by consent, harm, aim and benefit (the curator, 2026-12-27).
     Analysis(
@@ -151,6 +158,13 @@ ANALYSES: tuple[Analysis, ...] = (
         script=Path("code/analysis/research_faults.py"),
         codings=Codings.NOT_READ,
         inputs=(("--storylines", RESEARCH_FILE),),
+    ),
+    # The kinds of harm shown in genetics, in treating and in medical research (the curator, 2026-12-27).
+    Analysis(
+        name="harms",
+        script=Path("code/analysis/field_harms.py"),
+        codings=Codings.NOT_READ,
+        inputs=(("--harms", HARMS_FILE),),
     ),
 )
 
@@ -227,7 +241,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the storylines of research in `inputs/research_storylines.csv`; `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`; `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -310,12 +324,14 @@ def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ..
     return ("uv", "run", str(analysis.script), *codings, *extra, "--out", str(built / analysis.name))
 
 
-def make_research_command(codings: Path, tables: Path, built: Path) -> tuple[str, ...]:
-    """The command that makes the table of the storylines of research."""
+def make_storylines_command(
+    script: str, file: str, codings: Path, tables: Path, built: Path
+) -> tuple[str, ...]:
+    """The command of a script that makes a table of the storylines, `file`, of genetics and medicine."""
     return (
         "uv",
         "run",
-        "code/research_storylines.py",
+        f"code/{script}",
         "--tables",
         str(tables),
         "--codings",
@@ -323,7 +339,7 @@ def make_research_command(codings: Path, tables: Path, built: Path) -> tuple[str
         "--medicine",
         str(built / "inputs" / MEDICINE_FILE),
         "--out",
-        str(built / "inputs" / RESEARCH_FILE),
+        str(built / "inputs" / file),
     )
 
 
@@ -414,7 +430,9 @@ def _build(codings: Path, built: Path) -> None:
     )
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
     _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
-    _run_command(make_research_command(codings, tables, built))
+    _run_command(["uv", "run", "code/nature_portrayals.py", "--out", str(built / "inputs" / NATURE_FILE)])
+    for script, file in STORYLINE_TABLES:
+        _run_command(make_storylines_command(script, file, codings, tables, built))
     for analysis in ANALYSES:
         log.info("analysis %s", analysis.name)
         _run_command(make_command(analysis, tables, built))
