@@ -1,0 +1,1437 @@
+{
+ "imdb_id": "tt0548926",
+ "title": "Cyborg",
+ "coder": "facts-b04-c1",
+ "central_conflict": "A woman engineered before birth to be a killer breaks loose from the company that kept her locked up and hunts the men behind her making, while a private team, helped by her twin, uncovers what she is and tries to stop her.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "It says nothing of Moya's end, which the transcript suggests is her death.",
+   "quote": "with Ari's help the team intercepts her at the airport as Reichman is flown to Washington",
+   "replacement": "with Ari's help the team intercepts her at the airport as Reichman is flown to Washington, and she is apparently shot dead (the transcript is garbled)"
+  }
+ ],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "action 11, outcome, and story_end of MO",
+   "chosen": "life harm, death",
+   "alternative": "success of an interception, no death",
+   "why": "the enrichment says the transcript points to Moya being shot and dead but is too garbled to be sure, and does not say who shot her"
+  },
+  {
+   "where": "action 1, act",
+   "chosen": "create, origin engineered",
+   "alternative": "modify, origin altered",
+   "why": "the material was put into her before birth, so she may already have existed as an embryo; the story treats her as designed from the start"
+  },
+  {
+   "where": "action 1, patients",
+   "chosen": "no source listed",
+   "alternative": "Ari as source",
+   "why": "the genetic material came from \"Barry\", a garbled name, possibly Ari"
+  },
+  {
+   "where": "participants MO and AI, genetic_status",
+   "chosen": "no identical_twin",
+   "alternative": "identical_twin",
+   "why": "the files say only twin sister, never identical"
+  },
+  {
+   "where": "action 6, agency",
+   "chosen": "instinctive",
+   "alternative": "intentional",
+   "why": "her engineered aggression was triggered inadvertently, but she then leaves and hunts Reichman with a plan"
+  },
+  {
+   "where": "action 1, instigator",
+   "chosen": "KR",
+   "alternative": "not_stated",
+   "why": "he ran the facility and is told to have developed her; the line is from a garbled transcript"
+  },
+  {
+   "where": "action 13",
+   "chosen": "one argue, agent not_stated, stance for",
+   "alternative": "stance against",
+   "why": "the speaker is unlabelled and holds both that the work must be mastered and that its possibilities were extraordinary"
+  },
+  {
+   "where": "action 3, by_heredity",
+   "chosen": "no",
+   "alternative": "yes",
+   "why": "she was designed to kill, but the files do not tie these murders to her nature as they do the killing of Arno"
+  }
+ ],
+ "participants": [
+  {
+   "id": "AR",
+   "name": "Dr. Arno",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "changes": [
+    {
+     "trait": "affiliation",
+     "value": "corporation",
+     "after": 3,
+     "because_of": [
+      "development"
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 6,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "Arno had worked for the KGB and the Stasi in a secret East German \"political retraining\" facility run by Klaus Reichman",
+    "came to Krestline, a biotechnology firm, to pursue genetic research"
+   ]
+  },
+  {
+   "id": "MO",
+   "name": "Moya",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "engineered",
+   "genetic_status": [
+    "trait_variant"
+   ],
+   "variant_origin": "induced",
+   "knows_origin": "not_stated",
+   "mind": "person",
+   "life_stage": "unborn",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "changes": [
+    {
+     "trait": "life_stage",
+     "value": "child",
+     "after": 1,
+     "because_of": [
+      "development"
+     ]
+    },
+    {
+     "trait": "life_stage",
+     "value": "adult",
+     "after": 2,
+     "because_of": [
+      "development"
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "Arno engineered Moya before birth into a \"perfect killing machine\""
+   ]
+  },
+  {
+   "id": "AI",
+   "name": "Ari",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "child",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [
+    {
+     "trait": "life_stage",
+     "value": "adult",
+     "after": 2,
+     "because_of": [
+      "development"
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "Her twin Ari, who was not modified, is used to find her"
+   ]
+  },
+  {
+   "id": "KR",
+   "name": "Klaus Reichman",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "changes": [
+    {
+     "trait": "affiliation",
+     "value": "not_applicable",
+     "after": 3,
+     "because_of": [
+      "development"
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "former head of East Germany's secret scientific research branch; ran the facility"
+   ]
+  },
+  {
+   "id": "CR",
+   "name": "Krestline",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Krestline, a biotechnology firm"
+   ]
+  },
+  {
+   "id": "CE",
+   "name": "the head of Krestline",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "employer and funder of the research"
+   ]
+  },
+  {
+   "id": "AD",
+   "name": "Alexander Addington",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "the industrialist Alexander Addington runs a clandestine team, led by Peter Sinclair"
+   ]
+  },
+  {
+   "id": "TE",
+   "name": "Peter Sinclair and his team",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "investigator",
+    "operative"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "a clandestine team, led by Peter Sinclair, that fights terrorism around the world"
+   ]
+  },
+  {
+   "id": "SG",
+   "name": "the two security guards",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "UA",
+   "name": "the three undercover agents",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "SE",
+   "name": "Senator Deakin and the Senate committee",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "KM",
+   "name": "that Moya was engineered to be a killer",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KE",
+   "name": "the East German experiments and secret operations",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "ID",
+   "name": "genetic engineering gets out of its makers' control",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "idea",
+   "claim": "natural_order",
+   "polarity": "asserts",
+   "borne_out": "yes",
+   "decided_by": [
+    "not_applicable"
+   ],
+   "built_to_test": "yes"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "ability",
+    "behaviour"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "backstory": "yes",
+   "expression": "as_predicted",
+   "purpose": [
+    "weapon"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "KR"
+   ],
+   "revealed_late": "yes",
+   "evidence": "Before the twins were born, Arno extracted genetic material, modified it and put it into Moya, engineering her \"to fit certain specifications\": a linguistic chameleon who can blend into any society, with \"heightened aggression\" that human contact triggers, a \"perfect killing machine\"",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "this particular assassin is one of his own creations ... it's a woman he's developed her as the perfect killing machine"
+    },
+    {
+     "slot": "revealed_late",
+     "quote": "Genetic engineering is the episode's premise and its central revelation"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "AI",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "experimental": "yes",
+   "purpose": [
+    "know"
+   ],
+   "success": "not_stated",
+   "instigator": [
+    "KR"
+   ],
+   "evidence": "Ari on him: \"did things to us mostly Tomoya\"",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "neither one of these girls had what could be called a normal childhood"
+    },
+    {
+     "slot": "experimental",
+     "quote": "Ari's account that \"doctor\" did things to them and that she likens the Americans' treatment to the Russians', as \"objects experiments\""
+    }
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "UA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "success": "achieved",
+   "instigator": [
+    "not_stated"
+   ],
+   "evidence": "Scotland Yard later links her to the murders of three undercover agents",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AR",
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_stated"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "experimental": "yes",
+   "purpose": [
+    "know",
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "CR"
+   ],
+   "evidence": "our nose experiments were concentrated on Moya and her genetic makeup",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Krestline's interest is commercial: its executive says Arno's work \"could potentially yield genes\" to cure cancer and make billions"
+    }
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CR",
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "contain",
+    "preserve"
+   ],
+   "motive": [
+    "reputation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "CR"
+   ],
+   "evidence": "the company kept Moya locked up and treated with drugs and electroshock rather than reveal that it was \"harboring a genetic Frankenstein\"",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Only he, apart from an emergency key held by security, had access to the girl's room"
+    }
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MO"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "behaviour"
+   ],
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "SG",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "defies": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "caused_by": [
+    1,
+    5
+   ],
+   "by_heredity": "yes",
+   "revealed_late": "yes",
+   "evidence": "Dr. Arno, a Nobel-winning genetic scientist, and two security guards are brutally murdered in his secured lab inside the Krestline compound, and his assistant Moya is gone",
+   "evidence_extra": [
+    {
+     "slot": "by_heredity",
+     "quote": "arno augmented Moya's arousal with heightened aggression human contact triggers her she's the perfect killing machine"
+    },
+    {
+     "slot": "agency",
+     "quote": "I suspect that somehow inadvertently Arno triggered Moya that night"
+    },
+    {
+     "slot": "agents",
+     "quote": "she killed Arno and the guards"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CE"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "origin"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "reputation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "CR",
+    "CE"
+   ],
+   "evidence": "Withholds information, then admits it: \"how can I admit that we were harboring a genetic Frankenstein\"",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "A police officer calls him \"extremely uncooperative\""
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "origin"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "stance": "not_applicable",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "revealed_late": "yes",
+   "evidence": "A Krestline executive finally admits that Arno engineered Moya before birth into a \"perfect killing machine\", that she killed Arno and the guards, and that she is now hunting Reichman",
+   "evidence_extra": [
+    {
+     "slot": "revealed_late",
+     "quote": "Genetic engineering is the episode's premise and its central revelation"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AD"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "origin"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "stance": "not_applicable",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KR"
+   ],
+   "evidence": "Alexander to Senator Deakin: \"this particular assassin is one of his own creations\"",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "caused_by": [
+    1,
+    6
+   ],
+   "success": "stopped",
+   "evidence": "she is now hunting Reichman",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "with Ari's help the team intercepts her at the airport as Reichman is flown to Washington"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "TE",
+    "AI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KR"
+   ],
+   "evidence": "with Ari's help the team intercepts her at the airport as Reichman is flown to Washington",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "This points to Moya being shot and dead; the transcript is too garbled to be sure."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "KR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "origin"
+   ],
+   "patients": [
+    {
+     "id": "KE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "stance": "not_applicable",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "evidence": "Reichman later gives the committee full evidence",
+   "evidence_extra": [
+    {
+     "slot": "topic",
+     "quote": "Reichman admits to three other similar secret operations"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "caused_by": [
+    11
+   ],
+   "stance": "for",
+   "purpose": [
+    "contain"
+   ],
+   "success": "not_stated",
+   "evidence": "The closing scene blames \"the ethics and the motives of the creators\" while acknowledging that the possibilities \"could have been extraordinary\", and warns that, having let the genie out of the bottle, we must keep it a servant, not a master",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "AI",
+   "relation": "genetic_sibling_of",
+   "b": "MO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "she has a twin sister, Ari, who lives on the Krestline grounds"
+  },
+  {
+   "a": "AR",
+   "relation": "works_under",
+   "b": "KR",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [
+    {
+     "status": "ends",
+     "after": 3,
+     "because_of": [
+      "development"
+     ]
+    }
+   ],
+   "evidence": "a secret East German \"political retraining\" facility run by Klaus Reichman"
+  },
+  {
+   "a": "AR",
+   "relation": "member_of",
+   "b": "CR",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "came to Krestline, a biotechnology firm, to pursue genetic research"
+  },
+  {
+   "a": "CE",
+   "relation": "member_of",
+   "b": "CR",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "A Krestline executive finally admits"
+  },
+  {
+   "a": "SG",
+   "relation": "member_of",
+   "b": "CR",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "two security guards are brutally murdered in his secured lab inside the Krestline compound"
+  },
+  {
+   "a": "TE",
+   "relation": "works_under",
+   "b": "AD",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "the industrialist Alexander Addington runs a clandestine team, led by Peter Sinclair"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "clandestine",
+  "access": "imposed",
+  "realism": "impossible",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ }
+}

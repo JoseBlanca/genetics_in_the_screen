@@ -1,0 +1,203 @@
+{
+ "imdb_id": "tt15360764",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Richard's gene-changed creatures kill and trap the people of the Mars base",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "RI"
+   ],
+   "victims": [
+    "AS",
+    "WE",
+    "AN",
+    "RI",
+    "DP",
+    "FT",
+    "CR"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "RI member_of AL"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-security",
+   "conflict": "Richard breaks the rules of the base to change the animals' genes",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "RI"
+   ],
+   "victims": [
+    "AS",
+    "WE"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "lawlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "RI member_of AL"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Du Ping and Feng Weiyi give their lives to save the others from the creatures",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "group",
+     "at_stake": "the lives of the crew, Feng Tong and Anna",
+     "bearers": [
+      "DP",
+      "WE"
+     ],
+     "acts": [
+      9,
+      10
+     ]
+    },
+    {
+     "value": "welfare+belonging",
+     "whose": "own",
+     "at_stake": "their own lives; Weiyi's bond with the daughter just regained, Du Ping's return to the family",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "dossier": [
+     "asks for an apology to be given to their family"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [
+       "CR works_under DP"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "WE genetic_parent_of FT"
+      ],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare, not MT-A1: Richard's aim (humans remade for Mars) is argued only by Richard, whom the story contradicts at once; his good goes in claimed_good",
+  "MV-received_order not coded: Feng Weiyi calls the experiment \"crazy\" and against the rules, never wrong in itself; the facts' idea ID (natural_order) is about loss of control",
+  "MV-security: the rules are named in one exchange and never described; kept because the objection is voiced in a scene and the attack follows at that moment",
+  "claimed_good welfare (\"the future of humanity\"); the facts also give ambition",
+  "Richard's death is inferred from the closing report; outcome defeated also rests on the creatures' destruction",
+  "MT-D1: the pull of their own lives is thin (the reconciliation, the apology), and Du Ping's heart problem already kept them from flying home; two sacrifices coded as one entry",
+  "Feng Tong's reproach that Weiyi put Mars before the family is off the genetic thread",
+  "outside synopses give a spontaneous mutation; the enrichment is followed (a deliberate gene change)"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-security",
+   "conflict": "Richard breaks the rules of the base to change the animals' genes",
+   "issue": "vice",
+   "analyst_1": "lawlessness",
+   "analyst_2": "recklessness",
+   "decision": "lawlessness",
+   "reason": "This entry's wrong is the broken rule itself (\"Rules are meaningless in face of the future of humanity\", dossier), and sheet §4 lists lawlessness for security; recklessness is already the vice of the MV-welfare entry."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Du Ping and Feng Weiyi give their lives to save the others from the creatures",
+   "issue": "poles",
+   "analyst_1": "pole 2 welfare+belonging",
+   "analyst_2": "pole 2 welfare",
+   "decision": "pole 2 welfare+belonging",
+   "reason": "What the files show of the loss is the bond: Weiyi drives off just after reconciling with the daughter (dossier) and Du Ping asks for an apology to be given to the family (enrichment)."
+  }
+ ]
+}

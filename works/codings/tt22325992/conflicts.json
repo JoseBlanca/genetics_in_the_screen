@@ -1,0 +1,214 @@
+{
+ "imdb_id": "tt22325992",
+ "entries": [
+  {
+   "code": "MT-A2",
+   "conflict": "Kara hides from Jessie who her genetic father is",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "belonging",
+     "whose": "kin",
+     "at_stake": "the family of two Kara has made with Jessie",
+     "bearers": [
+      "KA"
+     ],
+     "acts": [
+      3,
+      7,
+      8
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "oneself",
+     "at_stake": "Jessie's origin, \"the other half of me\"",
+     "bearers": [
+      "JE",
+      "WI"
+     ],
+     "acts": [
+      6,
+      10,
+      12,
+      13
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "KA genetic_parent_of JE"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "DO genetic_parent_of JE",
+       "WI genetic_sibling_of JE"
+      ],
+      "abstract": [
+       "KN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "the collagen mutation ends Jessie's running",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "JE"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KM"
+     ]
+    }
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "whether the unknown genetic father makes Jessie who she is",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "half of who Jessie is comes from the genetic father",
+     "bearers": [
+      "JE",
+      "DO"
+     ],
+     "acts": [
+      6,
+      16
+     ]
+    },
+    {
+     "value": "nurture",
+     "whose": "not_applicable",
+     "at_stake": "a donor is no father and his kin no family; the mother who raised her is",
+     "bearers": [
+      "KA"
+     ],
+     "acts": [
+      7
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "together",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     13,
+     16
+    ],
+    "dossier": [
+     "\"I just wish I knew something about the other half of me.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "DO genetic_parent_of JE"
+      ],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MT-A2 against MV-knowledge: Kara invents a donor and his death, and the lie drives Jessie to the break-in; but mother and daughter stay together and no condemnation is shown, so the veil is granted",
+  "MT-A2 pole 1: Kara's motive is not stated (she needed a story) and the facts read her purpose as evade (then nearer MT-D3); belonging is taken from her lines that the donor's kin are not Jessie's family",
+  "AC-H1: the claims mix what made Jessie with who counts as her family; borne_out together because she finds shared traits and a half-brother and stays with the mother who raised her",
+  "NV: whether the mutation was inherited is not stated; central because it launches the search and returns when it keeps her from fleeing, though the resolution does not turn on it",
+  "NV outcome: survived_at_cost is the alternative, since Jessie lives on without running",
+  "the cryobank's confidentiality is a formal line and the court's sentence punishes the break-in: neither opens an entry",
+  "Kara's opposition to Will is given no reason in the sources: no MT-D4"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-A2",
+   "conflict": "Kara hides from Jessie who her genetic father is",
+   "issue": "poles",
+   "analyst_1": "knowledge pole whose: one_person",
+   "analyst_2": "knowledge pole whose: oneself",
+   "decision": "oneself",
+   "reason": "The one who acts for this pole is Jessie, seeking her own origin (\"the other half of me\", dossier; fact actions 6 and 10 have her as agent and beneficiary)."
+  },
+  {
+   "code": "NV",
+   "conflict": "the collagen mutation ends Jessie's running",
+   "issue": "outcome",
+   "analyst_1": "lost",
+   "analyst_2": "survived_at_cost",
+   "decision": "lost",
+   "reason": "The good at stake is her running, and the dossier has the disorder force her to quit it with nothing regained; sheet §7 gives lost when the loss happens, and her life is never in danger."
+  }
+ ]
+}

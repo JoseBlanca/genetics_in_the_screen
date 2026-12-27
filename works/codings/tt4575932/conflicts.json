@@ -1,0 +1,204 @@
+{
+ "imdb_id": "tt4575932",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "the mutated virus infects the team",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "TE",
+    "BA"
+   ],
+   "acts": [
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "unknown",
+    "outcome": "overcome",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KS"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "the lab sealed with the infected team inside, to keep the virus from everyone else",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "freedom",
+     "whose": "group",
+     "at_stake": "the infected team's liberty (quarantined)",
+     "bearers": [],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "many_people",
+     "at_stake": "the lives of all the virus could reach",
+     "bearers": [
+      "MB"
+     ],
+     "acts": [
+      7
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     10
+    ],
+    "dossier": [
+     "You are carrying a deadly virus in your system That could wipe out the entire human species"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the researcher kills herself so that the virus will die with her",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "many_people",
+     "at_stake": "the people the virus would reach and a cure would save",
+     "bearers": [
+      "BA"
+     ],
+     "acts": [
+      3,
+      4
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "Barmal's own life",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5,
+     8
+    ],
+    "dossier": [
+     "Dr. Barmal killed herself to stop the virus spreading, right?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "genetic thread: it rests only on 'a mutated strain of spanish flu' kept in a laboratory; whether anyone made or altered it is not said",
+  "NV source: made is the alternative; no MV-welfare by Barmal, whom the work does not condemn",
+  "NV outcome: overcome is judged on the team; Barmal dies by her own hand before the story",
+  "MT-B3: thin on the team's side; the loss is read from the confinement itself",
+  "MT-D1: her reasons are the team's inference, which nothing in the work contests"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-B3",
+   "conflict": "the lab sealed with the infected team inside, to keep the virus from everyone else",
+   "issue": "poles",
+   "analyst_1": "pole 1: freedom",
+   "analyst_2": "pole 1: freedom+welfare",
+   "decision": "freedom",
+   "reason": "The lockdown takes the team's liberty only (action 7, outcome liberty); it is the virus, coded as NV, that threatens their lives (action 6)."
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "the lab sealed with the infected team inside, to keep the virus from everyone else",
+   "issue": "mode",
+   "analyst_1": "implicit, no bearer for pole 1",
+   "analyst_2": "opposition, KI bears pole 1",
+   "decision": "implicit, no bearer",
+   "reason": "Kirsten's refusal of isolation is one line in the enrichment, not told as a stand against sealing the lab, and the facts give it no action."
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "the lab sealed with the infected team inside, to keep the virus from everyone else",
+   "issue": "other",
+   "analyst_1": "remainder no",
+   "analyst_2": "remainder yes",
+   "decision": "remainder no",
+   "reason": "The team is cured and set free (action 10, benefits to life and liberty), so the lost freedom is not left as a cost."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the researcher kills herself so that the virus will die with her",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "Her suicide launches the plot (action 5 is caused by 4) and comes back when the team works out why she did it and what her heating was for (dossier, dialogue)."
+  }
+ ]
+}
