@@ -20,7 +20,8 @@ What is counted:
   and releases count, not only the experiments. None recorded includes those who agreed, those nobody asked
   (animals, corpses, captives coded so) and those whose consent is not stated.
 - Hurt, benefit: harm or benefit to somebody's body, life, mind or genome in the research or in what it caused,
-  small or deadly alike.
+  small or deadly alike. What it caused is counted as the coders chained it, with what others did in
+  response, what an illness does and, at times, acts that were stopped.
 - Wants to help: helping others is among the aims of somebody who does or orders the work, trained or not; the
   same person or another can have other aims.
 - In a series coded by storylines, only what happens in the same storyline counts.
@@ -41,7 +42,7 @@ How to read it:
 
 | field | bar | as in the figure | negative | made beings counted | negative |
 |---|---|---|---|---|---|
-| medical_research | nobody hurt | 10 | 20% | 10 | 20% |
+| medical_research | nobody hurt | 9 | 11% | 9 | 11% |
 | genetics | nobody hurt | 70 | 49% | 55 | 49% |
 | medical_research | none of the three problems | 6 | 0% | 6 | 0% |
 | genetics | none of the three problems | 19 | 16% | 15 | 7% |
