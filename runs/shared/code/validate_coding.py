@@ -55,7 +55,10 @@ V = {
     "expertise": {"scientist", "clinician", "investigator", "authority", "operative", "legal",
                   "engineer", "lay"},
     "profession": {"doctor", "nurse_midwife", "psychiatrist", "psychologist", "therapist_not_stated", "vet",
-                   "healer", "paramedic", "student", "other"},
+                   "healer", "paramedic", "student", "other",
+                   # those who study nature (the curator, 2026-12-25)
+                   "zoologist", "botanist", "ecologist_naturalist", "ethologist_primatologist", "marine_biologist",
+                   "insect_or_bird_specialist", "palaeontologist", "biologist_not_stated", "amateur_naturalist"},
     "affiliation": {"independent", "family", "corporation", "military", "civil_government", "academia",
                     "medical_institution", "criminal", "religious", "community", "unknown"},
     "narrative_role": {"protagonist", "antagonist", "supporting", "minor"},
@@ -85,6 +88,7 @@ V = {
     "technique_mind": {"talking_therapy", "hypnosis", "drug", "shock", "brain_surgery", "confinement",
                        "assessment", "experiment", "other"},
     "practice_status": {"established", "new", "unheard_of"},
+    "cost_to_animal": {"disturbance", "injury_or_death"},
     # kinship: pending item 9 (curator, 2026-12-20); origin: curator, 2026-12-22, only on ORIGIN_ACTS
     "yes_no": {"yes", "no"},
     "defies": {"warning", "ban", "refusal"},
@@ -129,7 +133,7 @@ NO_WILL = {"instinctive", "nonvolitional", NONE}  # foresight, defies not_applic
 # Coded by the practitioners step since pending item 1 (curator, 2026-12-20); an error here.
 MOVED_TRAITS = ("attitude_to_own_work", "life_outside_work", "method", "manner", "practical_sense",
                 "warmth", "fixation", "mental_state", "trait_basis")
-TOP_KEYS = ("imdb_id", "title", "coder", "central_conflict", "fields", "units", "participants", "actions",
+TOP_KEYS = ("imdb_id", "title", "coder", "central_conflict", "fields", "defends_nature", "units", "participants", "actions",
             "relations", "context", "coding_basis", "amendments", "proposals", "doubts")
 CONTEXT_KEYS = ("based_on_real_events", "time", "regime", "access", "realism", "register", "social_axis")
 LIST_SLOTS_P = ("kind", "genetic_status", "expertise", "profession")
@@ -143,6 +147,9 @@ SURROGACY = "surrogacy"
 NOT_ALSO_MEDICAL = (Field.REPRODUCTIVE, Field.PSYCHIATRIC, Field.PSYCHOLOGICAL, Field.MIND_NOT_STATED)
 # §5.5: an outsider's inquiry, exclusion or attack (after the trial, 2026-12-26)
 OUTSIDER_ACTS = frozenset({"discover", "reject", "rule", "damage"})
+# professions of a `clinician` only; `student` and `other` serve those who study nature too (§4.1)
+CLINICAL = frozenset({"doctor", "nurse_midwife", "psychiatrist", "psychologist", "therapist_not_stated", "vet", "healer",
+                      "paramedic"})
 NO_STATUS_ACTS = {"reveal", "conceal", "argue", "transmit"}  # practice_status not_applicable (§5.5)
 FIELD_FACETS = ("regime", "access", "realism")  # one value per field when several drive the story (§7)
 LIST_SLOTS_A = ("field", *TECHNIQUE_FIELDS, "agents", "technique", "trait", "defies", "purpose", "motive", "instigator", "beneficiary",
@@ -227,6 +234,13 @@ def takes_practice_status(a):
     return bool(fields_of(a)) and a.get("act") not in NO_STATUS_ACTS and a.get("agency") not in NO_WILL
 
 
+def studies_animal(a):
+    """§5.5: whether the act must say what it cost the animal: an act that studies nature, or an experiment on
+    an animal in any field; telling, hiding and arguing cost nothing."""
+    return a.get("act") not in NO_STATUS_ACTS and (
+        Field.NATURE_STUDY in fields_of(a) or a.get("animal_experiment") == "yes")
+
+
 def may_lack_practice_status(a, parts):
     """§5.5: finding out, shutting out or attacking, done by an outsider, carries out no practice."""
     expertise = {e for x in as_list(a.get("agents", [])) for e in as_list(parts.get(x, {}).get("expertise", []))}
@@ -261,9 +275,12 @@ def fill_action(a, parts, rep, where):
     act = a.get("act")
     for k, v in (("unit", NA), ("caused_by", []), ("backstory", "no"), ("by_heredity", "no"),
                  ("by_omission", "no"), ("experimental", "no"), ("animal_experiment", "no"),
+                 ("plant_experiment", "no"),
                  ("revealed_late", "no"), ("instigator", [NONE]), ("evidence_extra", [])):
         if k not in a:
             rep.fill(a, k, v, where)
+    if "cost_to_animal" not in a and not studies_animal(a):
+        rep.fill(a, "cost_to_animal", NA, where)
     if "field" in a:
         for k, group in TECHNIQUE_FIELDS.items():
             if k not in a and not fields_of(a) & group:
@@ -312,10 +329,17 @@ def fill_action(a, parts, rep, where):
                 rep.fill(o, "foresight", NA, f"{w}.outcomes[{j}]")
 
 
+def has_nature_study(data):
+    records = data.get("fields")
+    return isinstance(records, list) and any(isinstance(r, dict) and r.get("field") == Field.NATURE_STUDY for r in records)
+
+
 def fill_defaults(data, rep):
     for k, v in (("units", []), ("relations", []), ("amendments", []), ("proposals", []), ("doubts", [])):
         if k not in data:
             rep.fill(data, k, v, "$")
+    if "defends_nature" not in data and not has_nature_study(data):
+        rep.fill(data, "defends_nature", NA, "$")
     parts = {p.get("id"): p for p in data.get("participants", []) if isinstance(p, dict)}
     for p in data.get("participants", []):
         if isinstance(p, dict):
@@ -384,8 +408,9 @@ def check_participant(p, parts, labels, orders, rep):
         none_given = set(as_list(p["profession"])) <= {NA}
         if clinician and none_given:
             rep.err(w, "a clinician needs a profession (not_stated when the story does not say)")
-        elif not clinician and not none_given:
-            rep.err(w, "profession is not_applicable for anyone who is not a clinician")
+        elif not clinician:
+            for x in sorted(CLINICAL & set(as_list(p["profession"]))):
+                rep.err(w, f"profession: only a clinician is a {x}")
         given = as_list(p["profession"])
         if len(given) != len(set(given)) or (NA in given and not none_given):
             rep.err(w, "profession: each one once, and not_applicable alone")
@@ -507,6 +532,34 @@ def check_action_field(a, parts, rep, w):
         rep.err(w, "practice_status: established, new, unheard_of or not_stated on an act of a field")
 
 
+def check_nature_study(data, parts, actions, rep):
+    """§2.1, §4.1, §5.5: what is asked only of the study of nature, and the cost of studies to animals."""
+    if has_nature_study(data):
+        if data.get("defends_nature") not in V["yes_no"]:
+            rep.err("$", "defends_nature: yes or no when the study of nature is a field of the work")
+    elif data.get("defends_nature") != NA:
+        rep.err("$", "defends_nature is not_applicable when the study of nature is not a field of the work")
+    students = set()
+    for a in actions.values():
+        w = f"action {a['order']}"
+        if "cost_to_animal" not in a:
+            rep.err(w, "missing cost_to_animal: a choice on this act, write it")
+            continue
+        cost = a["cost_to_animal"]
+        check_value(rep, f"{w}.cost_to_animal", cost, "cost_to_animal")
+        if a.get("animal_experiment") == "yes" and studies_animal(a) and cost == NA:
+            rep.err(w, "cost_to_animal is not_applicable on an experiment on an animal")
+        elif not studies_animal(a) and cost != NA:
+            rep.err(w, "cost_to_animal on an act that studies no animal")
+        if Field.NATURE_STUDY in fields_of(a) and studies_animal(a):
+            students.update(as_list(a.get("agents", [])))
+    for pid in sorted(students & set(parts)):
+        p = parts[pid]
+        a_person = "human" in as_list(p.get("kind", [])) and p.get("collectivity") in ("single", "group")
+        if a_person and set(as_list(p.get("profession", []))) <= {NA}:
+            rep.err(f"participant {pid}", "studies nature: needs a profession (other when none fits, not_stated when the story does not say)")
+
+
 def driving_fields_in(records, unit):
     right = [r for r in records if not check_field_record(r, "") and "unit" in r]
     return list_driving_fields({"fields": right}, unit)
@@ -587,7 +640,7 @@ def check_action(a, parts, actions, labels, rep):
         else:
             rep.err(w, f"missing {k} (no default for this agency: write it)")
     check_action_field(a, parts, rep, w)
-    for k in ("by_heredity", "by_omission", "backstory", "revealed_late", "experimental", "animal_experiment"):
+    for k in ("by_heredity", "by_omission", "backstory", "revealed_late", "experimental", "animal_experiment", "plant_experiment"):
         check_value(rep, f"{w}.{k}", a.get(k), "yes_no")
     check_value(rep, f"{w}.success", a.get("success"), "success")
     for k, voc in (("stance", "stance"), ("expression", "expression")):
@@ -832,6 +885,8 @@ def validate_facts(data, rep, imdb_id=None):
                     rep.err(f"participant {pid}", f"in action {a['order']} of unit {a.get('unit')!r}, not in its units")
                     break
     check_fields(data, labels, actions, rep)
+    if "defends_nature" in data:
+        check_nature_study(data, parts, actions, rep)
     check_context(data, parts, driving_fields_of(data, labels), rep)
     check_value(rep, "coding_basis", data.get("coding_basis"), "coding_basis")
     if data.get("coding_basis") == "anthology" and actions:

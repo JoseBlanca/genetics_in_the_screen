@@ -1,0 +1,212 @@
+{
+  "imdb_id": "tt0222355",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Craven's experiments make the killer sharks",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CR"
+      ],
+      "victims": [
+        "AM",
+        "SA",
+        "KE",
+        "CM",
+        "SU",
+        "MM",
+        "TM"
+      ],
+      "acts": [
+        1,
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          10,
+          15,
+          19,
+          21,
+          22
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "MS genetic_parent_of SP",
+            "MS genetic_parent_of SK"
+          ],
+          "abstract": [
+            "KO",
+            "ID"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-received_order",
+      "conflict": "scientists tampering with nature",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "CR"
+      ],
+      "victims": [
+        "SP",
+        "SK"
+      ],
+      "acts": [
+        1,
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          15,
+          21,
+          22
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "hubris",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "ID"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the aquarium owner and the mayor put business before the warnings",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "MF",
+        "MY"
+      ],
+      "victims": [
+        "KE",
+        "SU",
+        "MM",
+        "TM",
+        "CM"
+      ],
+      "acts": [
+        6,
+        9,
+        18
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          6,
+          9,
+          10,
+          16,
+          17,
+          18,
+          19
+        ],
+        "dossier": [
+          "refuses to tell sponsors there are \"mutant sharks\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "greed",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "KE works_under MF"
+          ],
+          "abstract": [
+            "PC",
+            "KO"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare (Craven): he is named and reported, never seen; both analysts count him as an off-screen maker the work holds responsible (Nick's line, action 21)",
+    "MV-received_order against MT-A1: the cancer serum is a reported aim nobody argues for on screen, so it stays claimed_good",
+    "MV-welfare (owner and mayor): one entry for one shared aim, business and publicity; the mayor's own motive is not stated, and the mayor later lets Nick act without a stated regret",
+    "The owner's refusal to tell the sponsors (action 17) is evidence of the owner's wrong, not an entry of its own"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-received_order",
+      "conflict": "scientists tampering with nature",
+      "issue": "participants",
+      "analyst_1": "victims MS, SP, SK",
+      "analyst_2": "victims SP, SK",
+      "decision": "victims SP, SK",
+      "reason": "The facts give the treated mothers no harm (action 2: genome, valence none), while the offspring are 'very screwed up' and carry a bodily harm."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the aquarium owner and the mayor put business before the warnings",
+      "issue": "participants",
+      "analyst_1": "victims KE, SU, MM, TM",
+      "analyst_2": "the same and CM",
+      "decision": "CM included",
+      "reason": "The facts make the cameramen's deaths (action 19) follow from the refusal of action 18, which also put Bishop in charge instead of Nick."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the aquarium owner and the mayor put business before the warnings",
+      "issue": "vice",
+      "analyst_1": "recklessness",
+      "analyst_2": "greed",
+      "decision": "greed",
+      "reason": "The shark is fed against instruction for the cameras and the mutants are kept from the sponsors (actions 9, 17): the risk is taken for business, which is greed at others' cost."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the mutant sharks kept from the sponsors",
+      "issue": "presence",
+      "analyst_1": "coded, secondary",
+      "analyst_2": "not coded (a line in the owner's MV-welfare)",
+      "decision": "dropped",
+      "reason": "It is one line (action 17), no harm to the sponsors is shown or weighed, and it only serves the owner's wrong already coded (K7, threshold MV)."
+    }
+  ]
+}

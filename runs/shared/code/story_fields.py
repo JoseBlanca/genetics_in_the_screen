@@ -1,4 +1,4 @@
-"""The fields of a story (genetics, assisted reproduction, medicine, the mind, animals) and which of
+"""The fields of a story (genetics, assisted reproduction, medicine, the mind, animals, the study of nature) and which of
 them drive it. Their definitions are in `runs/shared/sheets/facts.md` §2.1 and `scope_check.md` §2-3;
 the validator, the deriver, the warnings check and the driver read them here."""
 
@@ -18,6 +18,7 @@ class Field(enum.StrEnum):
     PSYCHOLOGICAL = "psychological"
     MIND_NOT_STATED = "mind_not_stated"
     VETERINARY = "veterinary"
+    NATURE_STUDY = "nature_study"  # the naturalists (the curator, 2026-12-25)
 
 
 class Relevance(enum.StrEnum):

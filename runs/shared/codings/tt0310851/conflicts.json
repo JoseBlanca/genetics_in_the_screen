@@ -1,0 +1,230 @@
+{
+ "imdb_id": "tt0310851",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Abel kills his brothers in revenge for the disease",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "AB"
+   ],
+   "victims": [
+    "SJ",
+    "HE",
+    "MA"
+   ],
+   "acts": [
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     5,
+     8,
+     14,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AB member_of OR",
+      "AB works_under MA"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-B1",
+   "conflict": "the bats poisoned to save the people of the mission",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "strangers",
+     "at_stake": "the lives of the bats Chagas calls his children",
+     "bearers": [
+      "CH"
+     ],
+     "acts": [
+      4
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the lives of the people and monks struck by the disease",
+     "bearers": [
+      "MA",
+      "OR",
+      "AB"
+     ],
+     "acts": [
+      3
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4
+    ],
+    "dossier": [
+     "Our efforts killed bats, but seemed unable to prevent the spread of the disease."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "KB"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "PP"
+      ]
+     }
+    ],
+    "others": "strangers",
+    "manner": "attacked"
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Chagas gives up his alibi to keep the colony hidden",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "group",
+     "at_stake": "the lives of the rare bats, lost if the colony is known",
+     "bearers": [
+      "CH"
+     ],
+     "acts": [
+      7,
+      11
+     ]
+    },
+    {
+     "value": "freedom",
+     "whose": "own",
+     "at_stake": "his liberty (arrested for want of an alibi)",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     7,
+     11,
+     12,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare: on the thread because the murders avenge the disease and the mission's fight against it; read as ordinary murder it would be off",
+  "MV-welfare: no listed vice is revenge; cruelty is the closest",
+  "MV-welfare: the attack on Marstoke is only in action 14, whose agent is Holmes; the killings in Guyana are left out because the dossier does not say who did them",
+  "MT-B1: answer pole_1 rests on the poisoning proving useless and on the sympathy for Chagas; open is the alternative",
+  "MT-D1: MT-A2 (a secret kept to protect) is the alternative; what is set against the bats is Chagas's own liberty"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Abel kills his brothers in revenge for the disease",
+   "issue": "participants",
+   "analyst_1": "victims SJ, HE, MA",
+   "analyst_2": "victims SJ, HE, MA, OR",
+   "decision": "SJ, HE, MA",
+   "reason": "The facts give harm to the two dead monks and Sister Helen (action 8) and an attack on Marstoke (action 14); the order is an organisation whose harmed members are already listed one by one."
+  },
+  {
+   "code": "NV",
+   "conflict": "the disease at the Guyana mission",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "NV, secondary, victims PE and AB, outcome lost",
+   "decision": "dropped",
+   "reason": "The deaths in Guyana are backstory told by Marstoke (action 2), with no struggle or suffering in scenes of its own, and Abel's lasting madness is feigned (action 5)."
+  },
+  {
+   "code": "MT-B1",
+   "conflict": "the bats poisoned to save the people of the mission",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose: strangers",
+   "analyst_2": "pole 1 whose: group",
+   "decision": "strangers",
+   "reason": "The agents who choose are Marstoke and the order (action 3), to whom the bats are outsiders; it agrees with others: strangers, which both coded."
+  },
+  {
+   "code": "MT-B1",
+   "conflict": "the bats poisoned to save the people of the mission",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers MA, OR",
+   "analyst_2": "pole 2 bearers MA, OR, AB",
+   "decision": "MA, OR, AB",
+   "reason": "Abel is the instigator of the poisoning in the facts (action 3), and the dossier says it was he who had demanded the bats be destroyed."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Chagas gives up his alibi to keep the colony hidden",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose: strangers",
+   "analyst_2": "pole 1 whose: group",
+   "decision": "group",
+   "reason": "Here the agent is Chagas, who calls bats his children (enrichment), so the colony is a kind he protects and not strangers to him."
+  }
+ ]
+}

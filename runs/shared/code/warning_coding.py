@@ -84,6 +84,8 @@ class Code(enum.StrEnum):
     E3 = "E3"
     E4 = "E4"
     E5 = "E5"
+    F1 = "F1"  # F: nature and animals (the curator, 2026-12-27)
+    F2 = "F2"
     OTHER = "other"
 
 
@@ -91,7 +93,7 @@ class Code(enum.StrEnum):
 CLOSED_FIELDS = frozendict(
     {
         "sufferers": frozenset(
-            {"humanity", "population", "made_beings", "subjects", "family", "individuals"}
+            {"humanity", "population", "made_beings", "subjects", "animals", "family", "individuals"}
         ),
         "weight": frozenset({"central", "passing"}),
         "how": frozenset({"shown", "voiced", "both"}),

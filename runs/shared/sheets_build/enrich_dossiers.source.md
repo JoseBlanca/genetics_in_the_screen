@@ -7,8 +7,8 @@ its stories told in full. Enrichment adds this as **new files next to the dossie
 exists is never edited. When your prompt says "no dossier yet" for a title, you write that too, first
 ("A title with no dossier").
 
-The **fields** are genetics, assisted reproduction, medicine, psychiatry, psychology and the care of
-animals. They are equals: look for each of them in every title, whatever the title seems to be mainly
+The **fields** are genetics, assisted reproduction, medicine, psychiatry, psychology, the care of
+animals and the study of nature. They are equals: look for each of them in every title, whatever the title seems to be mainly
 about.
 
 | Field | What belongs to it |
@@ -21,8 +21,11 @@ about.
 | psychological | a psychologist, a psychoanalyst without a medical role, a therapist or a counsellor; experiments on people's minds or behaviour |
 | mind, not stated | the same, when the story does not say which profession it is |
 | veterinary | diagnosing, treating, operating on or putting down an animal as its carer |
+| nature_study | {{NATURE_STUDY}} |
 
 In medicine: {{TREAT_OR_STUDY}}.
+
+In the study of nature: {{NATURE_OR_MEDICINE}}. Not in the field: {{NOT_NATURE}}.
 
 Cloning is genetic only, also when the story shows the pregnancy or an artificial womb. Not in any
 field: raising the dead for any end but curing a patient, making a being out of dead bodies (medical research when somebody experiments to do it; genetic only if the story puts it in genetic terms), impregnation by an
@@ -83,6 +86,7 @@ the characters' names and the words of the fields rather than reading them whole
 | medical_research | `experiment`, `trial`, `test subject`, `volunteer`, `laborator`, `research`, `cure`, `formula`, `serum`, `side effect`, `guinea pig` |
 | the mind | `psychiatr`, `psycholog`, `psychoanaly`, `therap`, `shrink`, `analyst`, `asylum`, `insane`, `committed`, `hypno`, `lobotom`, `electroshock`, `sedat`, `session` |
 | veterinary | `vet`, `put down`, `put to sleep`, `animal`, `rabies`, `calving` |
+| nature_study | `species`, `specimen`, `zoolog`, `biolog`, `botan`, `natural`, `fossil`, `expedition`, `habitat`, `behavio`, `observ`, `collect`, `extinct`, `insect`, `bird`, `plant` |
 | how usual the practice is | `experiment`, `never been done`, `first time`, `impossible`, `new method`, `routine`, `untested`, `risk`, `legal`, `forbidden` |
 
 **Check the file first.** Subtitle files are often mislabelled (the wrong episode, a remake). Match
@@ -187,6 +191,10 @@ it out from what they do. Then what the sources and dialogue show of:
 - when they both treat people and do research, what they are like in each;
 - how they treat those they work on: what they tell them, whether they ask, what happens when the
   person refuses;
+- in the study of nature, and in any experiment on animals: what is done to the animal or plant, whether the
+  researcher changes something to see what happens or only watches, tags, samples or collects, and what it
+  costs the animal (nothing, fright, capture, injury, death);
+- whether they, or others because of what they found, defend a species or a place, and against whom;
 - how other characters speak of them, and how they speak of themselves and their work.
 These are what to look for, not values to assign: write what a scene, a line or a sourced
 description shows ("he shouts at the farmer for water before filming [dialogue]"; "described as

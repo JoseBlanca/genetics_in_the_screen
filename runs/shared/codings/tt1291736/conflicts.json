@@ -1,0 +1,256 @@
+{
+ "imdb_id": "tt1291736",
+ "entries": [
+  {
+   "code": "MV-freedom",
+   "conflict": "the scientists shut Daggett in for his protection",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "S1",
+    "PE"
+   ],
+   "victims": [
+    "DA"
+   ],
+   "acts": [
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     6,
+     8,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "tyranny",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "PE works_under S1"
+     ],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the scientists zap Norbert as a threat to the species",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "S1",
+    "PE"
+   ],
+   "victims": [
+    "NO"
+   ],
+   "acts": [
+    5,
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "PE works_under S1"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Daggett uses his protected status to have his brother shot",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "DA"
+   ],
+   "victims": [
+    "NO"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     9,
+     11
+    ],
+    "dossier": [
+     "Daggett writes on his container that he misses Norbert and asks forgiveness"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "betrayal",
+    "by_omission": "no",
+    "outcome": "redeemed",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "NO genetic_sibling_of DA"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-E3",
+   "conflict": "Norbert refuses the brother who abused him, then saves him",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "punish",
+     "whose": "not_applicable",
+     "at_stake": "Daggett left to the captivity he enjoyed at Norbert's cost",
+     "bearers": [
+      "NO"
+     ],
+     "acts": [
+      9
+     ]
+    },
+    {
+     "value": "help",
+     "whose": "not_applicable",
+     "at_stake": "Daggett's release and the brothers' bond",
+     "bearers": [
+      "NO"
+     ],
+     "acts": [
+      11
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "dossier": [
+     "Norbert relents and goes to save him"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "NO genetic_sibling_of DA"
+      ],
+      "abstract": []
+     }
+    ],
+    "position": "wronged"
+   }
+  }
+ ],
+ "doubts": [
+  "MV-freedom or MT-D2: the scientists confine Daggett for his protection, but the work ridicules them and their mistaken species, so their side is not granted",
+  "MV-freedom, claimed_good: Scientist #1 also hopes for a Nobel Prize (esteem); the good he names is the species' protection",
+  "MV-belonging or MV-welfare by Daggett: the harm done is a zap, the harm weighed is the bond",
+  "MT-E3, answer: at the very end Norbert turns a zap ray on Daggett in revenge (not in the facts); pole_2 because the rescue is what the story turns on",
+  "The first segment, Utter Nonsense, gives no entry: no field drives it"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the scientists zap Norbert as a threat to the species",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "The zapping begins when the scientists first claim Daggett (action 5), returns when Norbert tries to save him, and the resolution answers it (action 15, Norbert rigs their departure, caused by action 5)."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Daggett uses his protected status to have his brother shot",
+   "issue": "code",
+   "analyst_1": "MV-welfare, vice cruelty",
+   "analyst_2": "MV-belonging, vice betrayal",
+   "decision": "MV-belonging, vice betrayal",
+   "reason": "What the work weighs is the bond and not the injury: Norbert refuses to help him, and Daggett writes that he misses Norbert and asks forgiveness (dossier)."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "Daggett uses his protected status to have his brother shot",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "Daggett's abuse of his brother is why help is refused (action 9), and his plea for forgiveness is what brings about the rescue that resolves the plot (action 11)."
+  },
+  {
+   "code": "MT-E3",
+   "conflict": "Norbert refuses the brother who abused him, then saves him",
+   "issue": "presence",
+   "analyst_1": "present, central, dilemma, pole_2",
+   "analyst_2": "not coded",
+   "decision": "kept, with analyst 1's fields",
+   "reason": "It passes M1: after a wrong already done, Norbert first refuses the brother who had him shot (action 9), then relents when asked for forgiveness and goes to save him (action 11), each in a scene of its own and neither condemned; the rescue is from the scientists' captivity, so it is on the thread."
+  }
+ ]
+}

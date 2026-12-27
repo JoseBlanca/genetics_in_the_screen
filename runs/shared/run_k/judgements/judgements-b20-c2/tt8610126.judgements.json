@@ -1,0 +1,335 @@
+{
+ "imdb_id": "tt8610126",
+ "analyst": "judgements-b20-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Diana kills her parents with scorpion venom to save her sister"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the main act of the study: a step of the inquiry, competently done, on which the episode takes no stance",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a killing for which the girl is held, though leniency will be recommended for her age",
+   "evidence": {
+    "actions": [
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the lawful end of the inquiry, with leniency for the child",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "DI",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Diana kills her parents with scorpion venom to save her sister"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "MU",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the detective hero who finds the truth",
+   "evidence": {
+    "actions": [
+     8,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a private killing; the venom is only its means"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 1,
+   "reason": "identifies the animal the venom came from"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a quarrel over Diana; the victim's science plays no part"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a police arrest"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "VW",
+   "unit": "not_applicable",
+   "ending_action": 2,
+   "fate_earned": "yes",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Diana kills her parents with scorpion venom to save her sister"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "AL",
+   "unit": "not_applicable",
+   "ending_action": 7,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "DI",
+   "unit": "not_applicable",
+   "ending_action": 10,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Diana kills her parents with scorpion venom to save her sister"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     2,
+     9,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "PE",
+   "unit": "not_applicable",
+   "ending_action": 10,
+   "fate_earned": "yes",
+   "fate_just": "unmarked",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "HA",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_study"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "scientist",
+    "investigator"
+   ],
+   "description": "\"Miss Hart\", of the city morgue, who does the postmortem and finds that a venom paralysed the couple before they drowned [dialogue]. She tests methodically, one venom after another on rabbits (\"I've dosed several rabbits with ant, snake... nothing fits.\"), and when that fails goes with Watts to an entomologist [dialogue]. In a talk between Murdoch and Dr. Ogden she is said to manage \"quite well\", though without the investigative skills of one of them, \"Yet.\" [dialogue]. What the venom does to the rabbits is not said, and nobody asks [dialogue]. Her finding puts the police on the trail that ends the case [dialogue].",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "SW",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_study"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "An entomologist who introduces himself as \"Not just an entomologist. Author, explorer, and founder of the British Entomological Society of British North America.\" [dialogue]. He keeps live poisonous creatures locked up, a large centipede under glass among them, and delights in them: \"Isn't it wonderful, huh?\" [dialogue; enrich_1]. He is glad to help: he suggests scorpion, lends the most up-to-date book and asks his visitors to come back [dialogue]. He once did undercover work for Watts on fraudulent insect sales [dialogue]. A brief, comic and useful figure.",
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "AL",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_study"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "The Earl of Lincoln, an entomologist who \"wrote the book on scorpion venom\"; no act of study by him is shown [dialogue]. Diana learnt his interests from a list in order to win him, and has just married him [dialogue]. His knowledge makes him the suspect, wrongly [dialogue]. He tells Persephone that Diana did it and would blame him next, and dies in a fall from a window [dialogue; speakers unlabelled].",
+   "evidence": {
+    "actions": [
+     1,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "nature_study",
+   "value": "neutral",
+   "reason": "naming the venom moves the inquiry on; no notable good or harm to anyone comes from the study itself"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "value": "neutral",
+   "reason": "The study of venomous animals is a tool of the inquiry: a methodical morgue scientist, an enthusiastic and comic entomologist and his book name the scorpion. Those who practise it are competent and amiable, but the episode says nothing on the practice, and settling a question in a mystery is not by itself a favourable view. The murder with the venom is laid at the door of the upbringing and of Diana, not of the study."
+  }
+ ],
+ "doubts": [
+  "portrayal: positive is the alternative, since the study is competent and leads to the culprit",
+  "DI: carried condemned is kept, but the episode also shows pity for what her parents made of her; contested would be the alternative",
+  "action 7: who pushed Albert is inferred from unlabelled lines",
+  "VW, fate_earned yes: the killing answers how they raised their daughters; as victims of the violation, no is the alternative",
+  "DI is not recorded as a practitioner: she keeps scorpions and takes their venom only to kill",
+  "HA, SW and AL are left unjudged: the work takes no clear stance on them, and none acts in the central entry"
+ ],
+ "proposals": []
+}

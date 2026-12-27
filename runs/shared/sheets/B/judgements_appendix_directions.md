@@ -87,6 +87,13 @@ genetics, C2 those of the other fields, and A, B and D hold for all.
 | a donor and the child who look for each other | `0`, unless the work makes the practice of donation the issue | |
 | a vet treating an animal, or putting it down to end its pain | `1` | |
 | the doctor's, therapist's or vet's private life | `0` | |
+| watching, following, collecting, classifying, testing or digging up living nature or its remains | toward `nature_study`, `1`, whatever it costs the animal; the judgement says how the work sees it | |
+| those who study a species, a place or an animal defend it, or it is defended because of what they found | `1` | |
+| animals given or shown only to please somebody | `0` | |
+| someone who studies nature does wrong in it (hunts for fame what the others would study) | `1`, and the judgement condemns it: a bad practitioner is still one | |
+| an attack by the animal studied or explained, and killing or driving it off to be safe | `0`; the act of the study that brought, provoked or freed the animal is judged by itself (`1`) | |
+| somebody destroys, hunts or sells what is studied, for another end | `0`; `-1` when the aim is to stop the study or its people | |
+| freeing an animal from those who study it, ending an expedition, refusing to go on with it | `-1` when that is the aim | |
 
 ## D. Readings that set the judgement, for the portrayal of any field [3 §14.4]
 

@@ -97,3 +97,14 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     to recode those coded with the old rule. Checked: none of the settled codings in `works/codings/` depends on it, and *Flesh for Frankenstein* has no settled
     coding (only archived trials; the genetics draws left out the works named in the sheets). The old lines of `docs/agent_docs/sheets/` wait in
     `runs/codification/pending_problems.md`.
+16. **After the naturalists' trial** (2026-12-27; `runs/shared/run_j/doubts.md`). The curator accepted the session's four recommendations:
+    1. Two new warnings: F1, those who study nature disturb, wake or bring home a dangerous living thing and it harms (*Creature from the Black Lagoon*,
+       *Caltiki*); F2, research makes animals suffer or die (*Food Chains*), for every field; and `animals` among the sufferers. That the powerful ignore what a
+       scientist warns of (*Jaws*) is no warning of the list. Five settled medical works that had F2 in the coder's own words were moved to it without coding
+       them again (`runs/nature/coding/move_animal_warnings.py`).
+    2. Defending one captive animal is not defending nature: species, wild populations and places are.
+    3. A naturalist's private story is among the conflicts only when it is carried out through the study or the study decides how it ends: *A New Leaf*
+       yes, the incest of *Angels and Insects* no. Known cost: some films lose their strongest conflict.
+    4. *Planet of the Apes*, in the medical works and in the naturalists' list, is coded again with the full rules; the new coding stands for both groups
+       and the old one stays in git (`da937e2c`).
+    The rules were frozen with these changes, before the evidence of the 100 works.

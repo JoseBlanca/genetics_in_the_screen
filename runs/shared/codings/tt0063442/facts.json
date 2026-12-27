@@ -1,8 +1,8 @@
 {
  "imdb_id": "tt0063442",
  "title": "Planet of the Apes",
- "coder": "facts-b01-c1",
- "central_conflict": "An astronaut held as a laboratory animal by a society of apes fights to be recognised as a thinking being, against a minister of science who knows what man once was and will mutilate him and destroy the evidence to keep it hidden.",
+ "coder": "facts-b02-c1",
+ "central_conflict": "An astronaut held as a laboratory animal by a society of apes fights to be recognised as a thinking being, while the minister who guards its science and its faith suppresses him and the two scientists whose evidence shows that man came before the ape.",
  "fields": [
   {
    "field": "genetic",
@@ -39,8 +39,15 @@
    "unit": "not_applicable",
    "relevance": "relevant",
    "identification": "no"
+  },
+  {
+   "field": "nature_study",
+   "unit": "not_applicable",
+   "relevance": "central",
+   "identification": "no"
   }
  ],
+ "defends_nature": "no",
  "units": [],
  "participants": [
   {
@@ -75,11 +82,13 @@
    "changes": [],
    "story_end": [
     {
-     "action": 18,
+     "action": 20,
      "fate": "loss"
     }
    ],
-   "evidence": []
+   "evidence": [
+    "astronaut, mission commander [wikipedia_en]"
+   ]
   },
   {
    "id": "LA",
@@ -113,11 +122,13 @@
    "changes": [],
    "story_end": [
     {
-     "action": 9,
+     "action": 5,
      "fate": "transformation"
     }
    ],
-   "evidence": []
+   "evidence": [
+    "Landon is lobotomized [wikipedia_en][dialogue]."
+   ]
   },
   {
    "id": "DO",
@@ -141,7 +152,7 @@
    "sex": "male",
    "gender": "not_applicable",
    "expertise": [
-    "operative"
+    "scientist"
    ],
    "profession": [
     "not_applicable"
@@ -150,10 +161,12 @@
    "narrative_role": "minor",
    "changes": [],
    "story_end": [],
-   "evidence": []
+   "evidence": [
+    "Dodge runs soil tests [dialogue]; Dodge is killed and stuffed"
+   ]
   },
   {
-   "id": "NV",
+   "id": "NO",
    "name": "Nova",
    "units": [
     "not_applicable"
@@ -182,17 +195,12 @@
    "affiliation": "not_applicable",
    "narrative_role": "supporting",
    "changes": [],
-   "story_end": [
-    {
-     "action": 14,
-     "fate": "freedom"
-    }
-   ],
+   "story_end": [],
    "evidence": []
   },
   {
    "id": "HU",
-   "name": "the humans of the planet",
+   "name": "the mute humans the apes capture",
    "units": [
     "not_applicable"
    ],
@@ -222,7 +230,7 @@
    "changes": [],
    "story_end": [],
    "evidence": [
-    "find mute, primitive humans"
+    "find mute, primitive humans [dialogue]"
    ]
   },
   {
@@ -252,54 +260,14 @@
    ],
    "profession": [
     "psychologist",
-    "vet"
+    "ethologist_primatologist"
    ],
    "affiliation": "academia",
-   "narrative_role": "supporting",
-   "changes": [],
-   "story_end": [
-    {
-     "action": 17,
-     "fate": "loss"
-    }
-   ],
-   "evidence": [
-    "studies humans' behaviour, helps treat Taylor, defends him; fugitive and charged with heresy"
-   ]
-  },
-  {
-   "id": "GA",
-   "name": "Galen",
-   "units": [
-    "not_applicable"
-   ],
-   "kind": [
-    "animal"
-   ],
-   "hybrid": "no",
-   "collectivity": "single",
-   "origin": "natural",
-   "genetic_status": [
-    "none"
-   ],
-   "variant_origin": "not_applicable",
-   "knows_origin": "not_applicable",
-   "mind": "person",
-   "life_stage": "adult",
-   "sex": "male",
-   "gender": "not_applicable",
-   "expertise": [
-    "clinician"
-   ],
-   "profession": [
-    "vet"
-   ],
-   "affiliation": "academia",
-   "narrative_role": "minor",
+   "narrative_role": "protagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "accused of experimenting on Taylor"
+    "chimpanzee \"animal psychologist\" [dialogue]; runs behavioural studies on humans; charged with heresy."
    ]
   },
   {
@@ -327,18 +295,15 @@
     "scientist"
    ],
    "profession": [
-    "not_applicable"
+    "other"
    ],
    "affiliation": "academia",
    "narrative_role": "supporting",
    "changes": [],
-   "story_end": [
-    {
-     "action": 17,
-     "fate": "loss"
-    }
-   ],
-   "evidence": []
+   "story_end": [],
+   "evidence": [
+    "Zira's fiancé, \"Dr. Cornelius\", archaeologist by his work"
+   ]
   },
   {
    "id": "ZA",
@@ -362,23 +327,93 @@
    "sex": "male",
    "gender": "not_applicable",
    "expertise": [
-    "scientist",
     "authority"
    ],
    "profession": [
-    "not_applicable"
+    "other"
    ],
    "affiliation": "civil_government",
    "narrative_role": "antagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "Minister of Science and chief defender of the Faith"
+    "orangutan; \"Minister of Science and chief defender of the Faith\" [dialogue]; orders gelding and threatens brain surgery; destroys the finds."
+   ]
+  },
+  {
+   "id": "GA",
+   "name": "Galen",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor",
+    "vet"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "a surgeon, Galen, complains that he is little more than a vet in this laboratory"
    ]
   },
   {
    "id": "VS",
-   "name": "the laboratory's surgeons",
+   "name": "the two veterinary surgeons under Zaius",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "vet"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Two \"fine veterinary surgeons\" under Zaius: operated on Landon; not seen [dialogue]."
+   ]
+  },
+  {
+   "id": "LB",
+   "name": "the laboratory's brain surgeons",
    "units": [
     "not_applicable"
    ],
@@ -402,14 +437,14 @@
     "scientist"
    ],
    "profession": [
-    "vet"
+    "other"
    ],
    "affiliation": "academia",
    "narrative_role": "minor",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "\"Two fine veterinary surgeons under my direction\""
+    "a laboratory with \"Number Four\" scheduled for surgery \"in five minutes\""
    ]
   },
   {
@@ -440,14 +475,16 @@
     "not_applicable"
    ],
    "affiliation": "military",
-   "narrative_role": "antagonist",
+   "narrative_role": "minor",
    "changes": [],
    "story_end": [],
-   "evidence": []
+   "evidence": [
+    "Armed gorillas on horseback raid them"
+   ]
   },
   {
-   "id": "HO",
-   "name": "Dr. Honorious",
+   "id": "LU",
+   "name": "Lucius",
    "units": [
     "not_applicable"
    ],
@@ -463,25 +500,26 @@
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
    "mind": "person",
-   "life_stage": "adult",
+   "life_stage": "not_stated",
    "sex": "male",
    "gender": "not_applicable",
    "expertise": [
-    "legal",
-    "authority"
+    "lay"
    ],
    "profession": [
     "not_applicable"
    ],
-   "affiliation": "civil_government",
+   "affiliation": "not_applicable",
    "narrative_role": "minor",
    "changes": [],
    "story_end": [],
-   "evidence": []
+   "evidence": [
+    "Zira's nephew Lucius"
+   ]
   },
   {
    "id": "TR",
-   "name": "the tribunal of the Academy",
+   "name": "the tribunal of the National Academy",
    "units": [
     "not_applicable"
    ],
@@ -514,63 +552,64 @@
    "evidence": []
   },
   {
-   "id": "LU",
-   "name": "Lucius",
+   "id": "CV",
+   "name": "the cave dig and its finds",
    "units": [
     "not_applicable"
    ],
    "kind": [
-    "animal"
+    "thing"
    ],
-   "hybrid": "no",
+   "hybrid": "not_applicable",
    "collectivity": "single",
-   "origin": "natural",
+   "origin": "not_applicable",
    "genetic_status": [
-    "none"
+    "not_applicable"
    ],
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
-   "mind": "person",
+   "mind": "not_applicable",
    "life_stage": "not_applicable",
-   "sex": "male",
+   "sex": "not_applicable",
    "gender": "not_applicable",
    "expertise": [
-    "lay"
+    "not_applicable"
    ],
    "profession": [
     "not_applicable"
    ],
    "affiliation": "not_applicable",
-   "narrative_role": "minor",
+   "narrative_role": "not_applicable",
    "changes": [],
    "story_end": [],
    "evidence": []
   },
   {
-   "id": "K1",
-   "name": "where Taylor comes from and what he is",
+   "id": "KM",
+   "name": "the past of man: an advanced human culture came before the apes",
    "units": [
     "not_applicable"
    ],
    "field": [
-    "genetic"
+    "nature_study"
    ],
    "abstract": "knowledge"
   },
   {
-   "id": "K2",
-   "name": "how a human came to speak",
+   "id": "KT",
+   "name": "what Taylor is: a man who thinks and speaks and came from another planet",
    "units": [
     "not_applicable"
    ],
    "field": [
-    "medical_research"
+    "psychological",
+    "nature_study"
    ],
    "abstract": "knowledge"
   },
   {
-   "id": "K3",
-   "name": "that an advanced human culture came before the apes, on Earth",
+   "id": "KE",
+   "name": "where Taylor is: on Earth, destroyed by his own kind",
    "units": [
     "not_applicable"
    ],
@@ -580,34 +619,53 @@
    "abstract": "knowledge"
   },
   {
-   "id": "I1",
-   "name": "the apes evolved from a lower primate, possibly man",
+   "id": "IE",
+   "name": "the ape descends from a lower primate, possibly man",
    "units": [
     "not_applicable"
    ],
    "field": [
-    "genetic"
+    "nature_study"
    ],
    "abstract": "idea",
    "claim": "group",
    "polarity": "asserts",
-   "borne_out": "open",
+   "borne_out": "yes",
    "decided_by": [
     "not_applicable"
    ],
    "built_to_test": "yes"
   },
   {
-   "id": "I2",
-   "name": "man is by nature a killer who must not be let breed",
+   "id": "IT",
+   "name": "man is a beast that cannot think: he only mimics",
    "units": [
     "not_applicable"
    ],
    "field": [
-    "genetic"
+    "psychological",
+    "nature_study"
    ],
    "abstract": "idea",
-   "claim": "group",
+   "claim": "mind",
+   "polarity": "asserts",
+   "borne_out": "no",
+   "decided_by": [
+    "not_stated"
+   ],
+   "built_to_test": "yes"
+  },
+  {
+   "id": "IB",
+   "name": "man is by nature a destroyer and must be kept down",
+   "units": [
+    "not_applicable"
+   ],
+   "field": [
+    "nature_study"
+   ],
+   "abstract": "idea",
+   "claim": "mind",
    "polarity": "asserts",
    "borne_out": "yes",
    "decided_by": [
@@ -619,8 +677,6 @@
  "actions": [
   {
    "order": 1,
-   "unit": "not_applicable",
-   "caused_by": [],
    "backstory": "yes",
    "agents": [
     "ZA"
@@ -628,40 +684,47 @@
    "agency": "intentional",
    "act": "conceal",
    "field": [
-    "none"
+    "nature_study"
    ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
    "patients": [
     {
-     "id": "K3",
+     "id": "KM",
      "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
-    "protect"
+    "protect",
+    "preserve"
    ],
    "motive": [
-    "not_stated"
+    "belief"
    ],
-   "success": "achieved",
+   "success": "partly",
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "Zaius admits he has known of man",
-   "evidence_extra": [],
+   "evidence": "Zaius has the Lawgiver's scroll on the \"beast man\" read and admits he has always known about man [dialogue].",
+   "unit": "not_applicable",
+   "caused_by": [],
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -671,9 +734,7 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -682,28 +743,30 @@
   },
   {
    "order": 2,
-   "unit": "not_applicable",
-   "caused_by": [],
    "backstory": "yes",
    "agents": [
-    "VS"
+    "CO"
    ],
    "agency": "intentional",
-   "act": "use",
+   "act": "discover",
    "field": [
-    "medical_research"
+    "nature_study"
+   ],
+   "practice_status": "not_applicable",
+   "cost_to_animal": "not_applicable",
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
    ],
    "trait": [
     "none"
-   ],
-   "practice_status": "new",
-   "patients": [
-    {
-     "id": "HU",
-     "role": "affected",
-     "consent": "no_one",
-     "outcomes": []
-    }
    ],
    "purpose": [
     "know"
@@ -711,39 +774,30 @@
    "motive": [
     "not_stated"
    ],
-   "success": "achieved",
+   "success": "partly",
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "brain surgery and cerebral studies on humans (\"foundations of scientific brain surgery\")",
-   "evidence_extra": [
-    {
-     "slot": "practice_status",
-     "quote": "an established line of laboratory research whose \"foundations\" are \"being laid\"; Zaius approves it"
-    },
-    {
-     "slot": "consent",
-     "quote": "No consent is sought from humans; they are legally without rights under Ape Law"
-    }
-   ],
-   "technique_care": [
-    "surgery"
-   ],
-   "experimental": "yes",
-   "animal_experiment": "yes",
+   "evidence": "Cornelius's excavation, fossils and artifacts, and hypothesis of ape descent from a lower primate",
+   "unit": "not_applicable",
+   "caused_by": [],
    "by_heredity": "no",
    "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
    "technique_reproduction": [
     "not_applicable"
    ],
-   "technique_mind": [
+   "technique_care": [
     "not_applicable"
    ],
-   "technique": [
+   "technique_mind": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -754,9 +808,6 @@
   },
   {
    "order": 3,
-   "unit": "not_applicable",
-   "caused_by": [],
-   "backstory": "no",
    "agents": [
     "GO"
    ],
@@ -765,10 +816,6 @@
    "field": [
     "none"
    ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
    "patients": [
     {
      "id": "DO",
@@ -812,6 +859,12 @@
      ]
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
     "not_stated"
    ],
@@ -822,16 +875,21 @@
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "Armed gorillas on horseback raid them: Dodge is killed, Landon captured, Taylor shot in the throat",
-   "evidence_extra": [],
+   "evidence": "Armed gorillas on horseback raid them: Dodge is killed, Landon captured and Taylor shot in the throat [wikipedia_en].",
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -841,9 +899,7 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -852,14 +908,12 @@
   },
   {
    "order": 4,
-   "unit": "not_applicable",
    "caused_by": [
     3
    ],
-   "backstory": "no",
    "agents": [
-    "ZI",
-    "GA"
+    "GA",
+    "ZI"
    ],
    "agency": "intentional",
    "act": "care",
@@ -867,15 +921,18 @@
     "veterinary",
     "medical"
    ],
-   "trait": [
-    "none"
+   "technique_care": [
+    "surgery",
+    "other"
    ],
-   "practice_status": "established",
+   "practice_status": "not_applicable",
+   "animal_experiment": "no",
+   "experimental": "no",
    "patients": [
     {
      "id": "TA",
      "role": "affected",
-     "consent": "no_one",
+     "consent": "not_stated",
      "outcomes": [
       {
        "domain": "life",
@@ -885,6 +942,12 @@
      ]
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
     "heal"
    ],
@@ -893,38 +956,37 @@
    ],
    "success": "achieved",
    "beneficiary": [
-    "TA"
+    "not_stated"
    ],
-   "evidence": "In the ape city Taylor's life is saved by the chimpanzees Zira, an animal psychologist, and Galen, a surgeon; a blood transfusion is mentioned",
+   "evidence": "In Ape City, apes treat Taylor's wound; a surgeon, Galen, complains that he is little more than a vet in this laboratory, and the chimpanzee animal psychologist Zira is in charge of him [wikipedia_en][dialogue].",
    "evidence_extra": [
     {
-     "slot": "practice_status",
-     "quote": "done in the laboratory as routine animal care"
+     "slot": "technique_care",
+     "quote": "treatment of Taylor's throat wound, with a blood transfusion"
     },
     {
-     "slot": "field",
-     "quote": "The same care is given to him as to an animal; \"vet\" and \"veterinary\" are the story's words"
+     "slot": "outcomes",
+     "quote": "Taylor would not survive or be studied"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Treating a wounded human: ordinary veterinary work, done in a laboratory [dialogue]."
     }
    ],
-   "technique_care": [
-    "surgery",
-    "other"
-   ],
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
    "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -935,324 +997,9 @@
   },
   {
    "order": 5,
-   "unit": "not_applicable",
-   "caused_by": [
-    4
-   ],
-   "backstory": "no",
-   "agents": [
-    "ZI"
-   ],
-   "agency": "intentional",
-   "act": "use",
-   "field": [
-    "psychological"
-   ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "new",
-   "patients": [
-    {
-     "id": "TA",
-     "role": "affected",
-     "consent": "coerced",
-     "outcomes": [
-      {
-       "domain": "liberty",
-       "valence": "harm",
-       "foresight": "intended"
-      }
-     ]
-    },
-    {
-     "id": "HU",
-     "role": "affected",
-     "consent": "no_one",
-     "outcomes": []
-    },
-    {
-     "id": "NV",
-     "role": "affected",
-     "consent": "no_one",
-     "outcomes": [
-      {
-       "domain": "liberty",
-       "valence": "harm",
-       "foresight": "intended"
-      }
-     ]
-    }
-   ],
-   "purpose": [
-    "know"
-   ],
-   "motive": [
-    "not_stated"
-   ],
-   "success": "partly",
-   "beneficiary": [
-    "not_stated"
-   ],
-   "evidence": "Zira's behavioural studies of humans",
-   "evidence_extra": [
-    {
-     "slot": "patients",
-     "quote": "Unable to speak, Taylor (called \"Bright Eyes\") is caged with a woman he names Nova"
-    },
-    {
-     "slot": "practice_status",
-     "quote": "contested; Zaius calls it nonsense"
-    }
-   ],
-   "technique_mind": [
-    "experiment",
-    "assessment"
-   ],
-   "experimental": "yes",
-   "animal_experiment": "yes",
-   "defies": [
-    "warning"
-   ],
-   "by_heredity": "no",
-   "by_omission": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "stance": "not_applicable"
-  },
-  {
-   "order": 6,
-   "unit": "not_applicable",
-   "caused_by": [
-    5
-   ],
-   "backstory": "no",
-   "agents": [
-    "TA"
-   ],
-   "agency": "intentional",
-   "act": "reveal",
-   "field": [
-    "none"
-   ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
-   "patients": [
-    {
-     "id": "ZI",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "CO",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "K1",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "purpose": [
-    "inform"
-   ],
-   "motive": [
-    "not_stated"
-   ],
-   "success": "achieved",
-   "beneficiary": [
-    "TA"
-   ],
-   "evidence": "Taylor writes, and Zira and her fiancé Cornelius, an archaeologist, learn he came from another world",
-   "evidence_extra": [],
-   "stance": "not_applicable",
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 7,
-   "unit": "not_applicable",
-   "caused_by": [],
-   "backstory": "no",
-   "agents": [
-    "ZA"
-   ],
-   "agency": "intentional",
-   "act": "prevent",
-   "field": [
-    "veterinary"
-   ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_stated",
-   "patients": [
-    {
-     "id": "TA",
-     "role": "affected",
-     "consent": "unaware",
-     "outcomes": []
-    }
-   ],
-   "purpose": [
-    "not_stated"
-   ],
-   "motive": [
-    "not_stated"
-   ],
-   "success": "stopped",
-   "beneficiary": [
-    "not_stated"
-   ],
-   "evidence": "Zaius orders Taylor gelded",
-   "evidence_extra": [
-    {
-     "slot": "consent",
-     "quote": "Orders gelding without telling Taylor"
-    },
-    {
-     "slot": "success",
-     "quote": "Castration ordered, not carried out"
-    }
-   ],
-   "technique_care": [
-    "surgery"
-   ],
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 8,
-   "unit": "not_applicable",
-   "caused_by": [
-    7
-   ],
-   "backstory": "no",
-   "agents": [
-    "TA"
-   ],
-   "agency": "intentional",
-   "act": "free",
-   "field": [
-    "none"
-   ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
-   "patients": [
-    {
-     "id": "TA",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "purpose": [
-    "evade"
-   ],
-   "motive": [
-    "liberty"
-   ],
-   "success": "failed",
-   "beneficiary": [
-    "TA"
-   ],
-   "evidence": "Taylor escapes, finds Dodge's stuffed body in a museum, disrupts a funeral and is caught, and speaks: \"Take your stinking paws off me\"",
-   "evidence_extra": [],
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 9,
-   "unit": "not_applicable",
    "caused_by": [
     3
    ],
-   "backstory": "no",
    "agents": [
     "VS"
    ],
@@ -1262,10 +1009,15 @@
     "veterinary",
     "psychiatric"
    ],
-   "trait": [
-    "none"
+   "technique_care": [
+    "surgery"
    ],
-   "practice_status": "new",
+   "technique_mind": [
+    "brain_surgery"
+   ],
+   "practice_status": "not_applicable",
+   "animal_experiment": "no",
+   "experimental": "no",
    "patients": [
     {
      "id": "LA",
@@ -1280,6 +1032,12 @@
      ]
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
     "not_stated"
    ],
@@ -1287,34 +1045,35 @@
     "not_stated"
    ],
    "success": "not_stated",
-   "beneficiary": [
-    "not_stated"
-   ],
-   "evidence": "Taylor finds Landon lobotomised; Zaius says two veterinary surgeons saved his life after a skull fracture",
-   "evidence_extra": [
-    {
-     "slot": "outcomes",
-     "quote": "He is left unable to speak or remember; Taylor says his memory was cut out"
-    }
-   ],
-   "technique_care": [
-    "surgery"
-   ],
-   "technique_mind": [
-    "brain_surgery"
-   ],
    "instigator": [
     "ZA"
    ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "Taylor finds Landon among the captured humans, lobotomized [wikipedia_en][dialogue]; Zaius says veterinary surgeons saved Landon's life after a skull fracture [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "The cutting of Landon's brain, which Taylor says took his identity and memory"
+    },
+    {
+     "slot": "instigator",
+     "quote": "Taylor to Zaius at the hearing: \"You cut out his memory!\" (brain surgery) [dialogue]"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Brain surgery: described as being founded now (\"The foundations... are being laid\") [dialogue]."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1324,33 +1083,662 @@
    ]
   },
   {
-   "order": 10,
-   "unit": "not_applicable",
-   "caused_by": [
-    8
-   ],
-   "backstory": "no",
+   "order": 6,
    "agents": [
-    "HO"
+    "LB"
    ],
    "agency": "intentional",
-   "act": "reveal",
+   "act": "use",
    "field": [
     "medical_research"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "practice_status": "not_applicable",
+   "animal_experiment": "no",
+   "experimental": "yes",
+   "patients": [
+    {
+     "id": "HU",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
    ],
    "trait": [
     "none"
    ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "instigator": [
+    "ZA"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "Zira says the foundations of scientific brain surgery are being laid in studies of these animals' cerebral functions [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Experimental brain surgery and studies of cerebral functions on captive humans, approved by Zaius [dialogue]"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "caused_by": [
+    4
+   ],
+   "agents": [
+    "ZI"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "field": [
+    "psychological",
+    "nature_study"
+   ],
+   "technique_mind": [
+    "experiment"
+   ],
    "practice_status": "not_applicable",
+   "animal_experiment": "no",
+   "cost_to_animal": "disturbance",
+   "experimental": "yes",
+   "defies": [
+    "warning"
+   ],
    "patients": [
     {
-     "id": "TR",
+     "id": "TA",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "foreseen"
+      },
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "NO",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "Mute Taylor tries to form words; Zira calls him \"Bright Eyes\" and puts a woman, later named Nova, in his cage, wishing the pair to mate [dialogue][fandom: enrich_1].",
+   "evidence_extra": [
+    {
+     "slot": "field",
+     "quote": "An animal psychologist tests whether man can think and be domesticated [dialogue]"
+    },
+    {
+     "slot": "defies",
+     "quote": "The orangutan Dr. Zaius dismisses Taylor's signs as mimicry, warns Zira about her behavioural studies"
+    },
+    {
+     "slot": "consent",
+     "quote": "Without Taylor's consent: she places him with a mate and keeps him caged [dialogue]."
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Zira's behavioural study is a disputed line of work."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "caused_by": [
+    7
+   ],
+   "agents": [
+    "ZA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "stance": "for",
+   "patients": [
+    {
+     "id": "ZI",
      "role": "addressee",
      "consent": "not_applicable",
      "outcomes": []
     },
     {
+     "id": "IT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "The orangutan Dr. Zaius dismisses Taylor's signs as mimicry, warns Zira about her behavioural studies, and says man should be exterminated [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 9,
+   "stance": "not_applicable",
+   "caused_by": [
+    7
+   ],
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
      "id": "ZI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TA"
+   ],
+   "evidence": "Taylor writes messages; Zira and her fiancé, the archaeologist Cornelius, learn that he says he came from another planet [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 10,
+   "caused_by": [
+    2,
+    9
+   ],
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "field": [
+    "none"
+   ],
+   "stance": "for",
+   "patients": [
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "Cornelius has a hypothesis that the ape evolved from a lower primate, possibly man, which was called heresy [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 11,
+   "caused_by": [
+    9
+   ],
+   "agents": [
+    "ZA"
+   ],
+   "agency": "intentional",
+   "act": "prevent",
+   "field": [
+    "veterinary"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "practice_status": "not_applicable",
+   "patients": [
+    {
+     "id": "TA",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "by_heredity": "no",
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "Zaius learns of Taylor and orders him gelded [dialogue][wikipedia_en].",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Gelding: ordered as a matter of course by Zaius [dialogue]."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 12,
+   "caused_by": [
+    11
+   ],
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "TA"
+   ],
+   "evidence": "Taylor escapes through the city, sees Dodge's stuffed body in a museum, is recaptured and speaks [wikipedia_en][dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 13,
+   "stance": "not_applicable",
+   "caused_by": [
+    12
+   ],
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "TA"
+   ],
+   "evidence": "Taylor escapes through the city, sees Dodge's stuffed body in a museum, is recaptured and speaks [wikipedia_en][dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 14,
+   "caused_by": [
+    10,
+    13
+   ],
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "field": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "ZI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CO",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1372,178 +1760,18 @@
        "foresight": "intended"
       }
      ]
-    },
-    {
-     "id": "K2",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
     }
-   ],
-   "purpose": [
-    "punish"
-   ],
-   "motive": [
-    "not_stated"
-   ],
-   "success": "achieved",
-   "beneficiary": [
-    "not_stated"
-   ],
-   "evidence": "The prosecutor charges that Zira and Galen experimented on the man's brain and throat to make a speaking monster",
-   "evidence_extra": [],
-   "stance": "not_applicable",
-   "technique_care": [
-    "none"
-   ],
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
    ],
    "technique": [
     "not_applicable"
    ],
-   "expression": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 11,
-   "unit": "not_applicable",
-   "caused_by": [
-    6,
-    10
-   ],
-   "backstory": "no",
-   "agents": [
-    "CO",
-    "ZI"
-   ],
-   "agency": "intentional",
-   "act": "argue",
-   "field": [
-    "none"
-   ],
    "trait": [
     "none"
    ],
-   "practice_status": "not_applicable",
-   "patients": [
-    {
-     "id": "TR",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "I1",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "purpose": [
-    "prove",
-    "protect"
-   ],
-   "motive": [
-    "not_stated"
-   ],
-   "success": "failed",
-   "beneficiary": [
-    "TA"
-   ],
-   "evidence": "Cornelius has a hypothesis that apes evolved from a lower primate, possibly man",
-   "evidence_extra": [
-    {
-     "slot": "addressee",
-     "quote": "holds his hypothesis with \"I'm probably wrong\", then presents it to the tribunal and in the cave"
-    }
-   ],
-   "stance": "for",
    "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 12,
-   "unit": "not_applicable",
-   "caused_by": [
-    11
-   ],
-   "backstory": "no",
-   "agents": [
-    "TR"
-   ],
-   "agency": "intentional",
-   "act": "rule",
-   "field": [
-    "none"
-   ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
-   "patients": [
-    {
-     "id": "ZI",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": [
-      {
-       "domain": "standing",
-       "valence": "harm",
-       "foresight": "intended"
-      }
-     ]
-    },
-    {
-     "id": "CO",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": [
-      {
-       "domain": "standing",
-       "valence": "harm",
-       "foresight": "intended"
-      }
-     ]
-    }
-   ],
    "purpose": [
-    "punish"
+    "punish",
+    "control"
    ],
    "motive": [
     "belief"
@@ -1552,16 +1780,24 @@
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "Zira and Cornelius are charged with heresy",
-   "evidence_extra": [],
-   "by_heredity": "no",
+   "evidence": "At a tribunal of the National Academy, he is held to have no rights; Zira and the surgeon Galen are accused of operating on his brain and throat to make a speaking monster [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Zira and Cornelius are charged with contempt and scientific heresy [dialogue]."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1571,9 +1807,7 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -1581,25 +1815,26 @@
    ]
   },
   {
-   "order": 13,
-   "unit": "not_applicable",
+   "order": 15,
    "caused_by": [
-    8,
-    12
+    14
    ],
-   "backstory": "no",
    "agents": [
     "ZA"
    ],
    "agency": "intentional",
    "act": "damage",
    "field": [
-    "medical_research"
+    "veterinary",
+    "psychiatric"
    ],
-   "trait": [
-    "none"
+   "technique_care": [
+    "surgery"
    ],
-   "practice_status": "new",
+   "technique_mind": [
+    "brain_surgery"
+   ],
+   "practice_status": "not_applicable",
    "patients": [
     {
      "id": "TA",
@@ -1608,9 +1843,15 @@
      "outcomes": []
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
     "know",
-    "control"
+    "contain"
    ],
    "motive": [
     "not_stated"
@@ -1619,31 +1860,21 @@
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "Zaius tells Taylor he will be emasculated and then have experimental surgery on the brain unless he says where he comes from",
-   "evidence_extra": [
-    {
-     "slot": "purpose",
-     "quote": "Claims that Taylor is a mutant or missing link; Zaius fears a \"nest\" of mutants"
-    }
-   ],
-   "technique_care": [
-    "surgery"
-   ],
-   "experimental": "yes",
+   "evidence": "Zaius tells Taylor privately that he will be emasculated and operated on in the brain unless he says where his tribe is [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
+   "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1653,12 +1884,10 @@
    ]
   },
   {
-   "order": 14,
-   "unit": "not_applicable",
+   "order": 16,
    "caused_by": [
-    13
+    15
    ],
-   "backstory": "no",
    "agents": [
     "LU",
     "ZI",
@@ -1669,15 +1898,14 @@
    "field": [
     "none"
    ],
-   "trait": [
-    "none"
+   "defies": [
+    "ban"
    ],
-   "practice_status": "not_applicable",
    "patients": [
     {
      "id": "TA",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "agreed",
      "outcomes": [
       {
        "domain": "liberty",
@@ -1687,9 +1915,9 @@
      ]
     },
     {
-     "id": "NV",
+     "id": "NO",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "not_stated",
      "outcomes": [
       {
        "domain": "liberty",
@@ -1698,6 +1926,12 @@
       }
      ]
     }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
    ],
    "purpose": [
     "protect"
@@ -1708,18 +1942,27 @@
    "success": "achieved",
    "beneficiary": [
     "TA",
-    "NV"
+    "NO"
    ],
-   "evidence": "Zira's nephew Lucius frees Taylor and Nova; with Zira and Cornelius they flee to the Forbidden Zone to Cornelius's diggings",
-   "evidence_extra": [],
+   "evidence": "Zira's nephew Lucius frees him and Nova, posing as a transfer to the zoo [dialogue]. With Zira and Cornelius they cross the Forbidden Zone to Cornelius's dig [wikipedia_en].",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Has Taylor freed through her nephew"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1729,42 +1972,26 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ]
+   "stance": "not_applicable"
   },
   {
-   "order": 15,
-   "unit": "not_applicable",
+   "order": 17,
+   "stance": "not_applicable",
    "caused_by": [
-    11,
-    14
+    2,
+    16
    ],
-   "backstory": "no",
    "agents": [
     "CO"
    ],
    "agency": "intentional",
    "act": "reveal",
    "field": [
-    "none"
+    "nature_study"
    ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
    "patients": [
-    {
-     "id": "TA",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
     {
      "id": "ZA",
      "role": "addressee",
@@ -1772,11 +1999,23 @@
      "outcomes": []
     },
     {
-     "id": "K3",
+     "id": "TA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KM",
      "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
    ],
    "purpose": [
     "prove"
@@ -1784,21 +2023,25 @@
    "motive": [
     "not_stated"
    ],
-   "success": "achieved",
+   "success": "failed",
    "beneficiary": [
-    "not_stated"
+    "CO",
+    "ZI"
    ],
-   "evidence": "In the cave are remains of an older, more advanced culture, including false teeth, eyeglasses, an artificial heart valve and a talking human doll",
-   "evidence_extra": [],
-   "stance": "not_applicable",
+   "evidence": "Taylor takes him hostage at gunpoint and they enter the cave, where Cornelius shows that the older culture is the more advanced, including a human doll that talks, false teeth, spectacles and a heart valve [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1808,21 +2051,17 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "defies": [
     "none"
    ]
   },
   {
-   "order": 16,
-   "unit": "not_applicable",
+   "order": 18,
    "caused_by": [
-    15
+    17
    ],
-   "backstory": "no",
    "agents": [
     "ZA"
    ],
@@ -1831,10 +2070,7 @@
    "field": [
     "none"
    ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
+   "stance": "for",
    "patients": [
     {
      "id": "TA",
@@ -1843,11 +2079,17 @@
      "outcomes": []
     },
     {
-     "id": "I2",
+     "id": "IB",
      "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
    ],
    "purpose": [
     "protect"
@@ -1855,26 +2097,24 @@
    "motive": [
     "belief"
    ],
-   "success": "achieved",
+   "success": "not_stated",
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "has the 29th Scroll read, which calls man a killer to be driven into the jungle",
-   "evidence_extra": [
-    {
-     "slot": "topic",
-     "quote": "\"Let him not breed in great numbers, for he will make a desert of his home and yours.\""
-    }
-   ],
-   "stance": "for",
+   "evidence": "Zaius has the Lawgiver's scroll on the \"beast man\" read and admits he has always known about man [dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1884,51 +2124,37 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "defies": [
     "none"
    ]
   },
   {
-   "order": 17,
-   "unit": "not_applicable",
+   "order": 19,
    "caused_by": [
-    15
+    17,
+    18
    ],
-   "backstory": "no",
    "agents": [
     "ZA"
    ],
    "agency": "intentional",
-   "act": "conceal",
+   "act": "halt",
    "field": [
-    "none"
-   ],
-   "trait": [
-    "none"
+    "nature_study"
    ],
    "practice_status": "not_applicable",
+   "cost_to_animal": "not_applicable",
+   "defies": [
+    "warning"
+   ],
    "patients": [
     {
-     "id": "K3",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "ZI",
+     "id": "CV",
      "role": "affected",
      "consent": "not_applicable",
-     "outcomes": [
-      {
-       "domain": "standing",
-       "valence": "harm",
-       "foresight": "intended"
-      }
-     ]
+     "outcomes": []
     },
     {
      "id": "CO",
@@ -1941,7 +2167,25 @@
        "foresight": "intended"
       }
      ]
+    },
+    {
+     "id": "ZI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
     }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
    ],
    "purpose": [
     "protect",
@@ -1954,17 +2198,24 @@
    "beneficiary": [
     "not_stated"
    ],
-   "evidence": "Zaius has the cave blown up and says Zira and Cornelius will be tried for heresy",
+   "evidence": "Taylor rides off with Nova; Zaius has the cave blown up and says Zira and Cornelius will stand trial [dialogue][wikipedia_en].",
    "evidence_extra": [
     {
+     "slot": "defies",
+     "quote": "Defends the evidence before Zaius and protests its destruction"
+    },
+    {
      "slot": "purpose",
-     "quote": "has the cave blown up, saying he may have saved the future"
+     "quote": "\"What I do, I do with no pleasure.\" and \"I may just have saved it for you.\" [dialogue]"
     }
    ],
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
@@ -1978,22 +2229,14 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ]
+   "stance": "not_applicable"
   },
   {
-   "order": 18,
-   "unit": "not_applicable",
+   "order": 20,
    "caused_by": [
     16
    ],
-   "backstory": "no",
    "agents": [
     "TA"
    ],
@@ -2002,50 +2245,56 @@
    "field": [
     "none"
    ],
-   "trait": [
-    "none"
-   ],
-   "practice_status": "not_applicable",
    "patients": [
-    {
-     "id": "K3",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
     {
      "id": "TA",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
       {
-       "domain": "bonds",
+       "domain": "mind",
        "valence": "harm",
        "foresight": "unforeseen"
       }
      ]
+    },
+    {
+     "id": "KE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
     }
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "purpose": [
-    "not_stated"
+    "know"
    ],
    "motive": [
     "not_stated"
    ],
    "success": "achieved",
    "beneficiary": [
-    "none"
+    "TA"
    ],
-   "evidence": "Taylor finds the ruin of the Statue of Liberty: the planet is Earth",
-   "evidence_extra": [],
+   "evidence": "On the shore Taylor finds the half-buried Statue of Liberty and knows he is on Earth, destroyed by his own kind [wikipedia_en][dialogue].",
+   "unit": "not_applicable",
+   "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
    "animal_experiment": "no",
+   "plant_experiment": "no",
    "revealed_late": "no",
    "instigator": [
     "none"
    ],
+   "evidence_extra": [],
+   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -2055,9 +2304,7 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -2068,12 +2315,56 @@
  "relations": [
   {
    "a": "ZI",
+   "relation": "partner_of",
+   "b": "CO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Zira and her fiancé, the archaeologist Cornelius"
+  },
+  {
+   "a": "TA",
+   "relation": "partner_of",
+   "b": "NO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [
+    {
+     "status": "begins",
+     "after": 7,
+     "because_of": [
+      7
+     ]
+    }
+   ],
+   "evidence": "Zira calls him \"Bright Eyes\" and puts a woman, later named Nova, in his cage, wishing the pair to mate [dialogue][fandom: enrich_1]."
+  },
+  {
+   "a": "NO",
+   "relation": "member_of",
+   "b": "HU",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "find mute, primitive humans [dialogue]"
+  },
+  {
+   "a": "ZI",
    "relation": "works_under",
    "b": "ZA",
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
-   "evidence": "\"Two fine veterinary surgeons under my direction\""
+   "evidence": "warns Zira about her behavioural studies"
+  },
+  {
+   "a": "GA",
+   "relation": "works_under",
+   "b": "ZA",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "asks Zira to speak to Zaius for him"
   },
   {
    "a": "VS",
@@ -2082,25 +2373,16 @@
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
-   "evidence": "\"Two fine veterinary surgeons under my direction\""
+   "evidence": "Two \"fine veterinary surgeons\" under Zaius: operated on Landon; not seen [dialogue]."
   },
   {
-   "a": "ZI",
-   "relation": "partner_of",
-   "b": "CO",
+   "a": "LB",
+   "relation": "works_under",
+   "b": "ZA",
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
-   "evidence": "Has a fiancé, Cornelius, and a nephew who helps free Taylor"
-  },
-  {
-   "a": "HO",
-   "relation": "member_of",
-   "b": "TR",
-   "known_at_start": "known",
-   "revealed_late": "no",
-   "changes": [],
-   "evidence": "A tribunal of the Academy hears the case."
+   "evidence": "approves research and gives it space and equipment; \"Minister of Science and chief defender of the Faith\" [dialogue]"
   }
  ],
  "context": {
@@ -2118,6 +2400,10 @@
    {
     "field": "veterinary",
     "value": "normalised"
+   },
+   {
+    "field": "nature_study",
+    "value": "exceptional"
    }
   ],
   "access": [
@@ -2132,6 +2418,10 @@
    {
     "field": "veterinary",
     "value": "imposed"
+   },
+   {
+    "field": "nature_study",
+    "value": "not_applicable"
    }
   ],
   "realism": [
@@ -2146,96 +2436,96 @@
    {
     "field": "veterinary",
     "value": "real"
+   },
+   {
+    "field": "nature_study",
+    "value": "real"
    }
   ],
   "register": [
-   "dramatic"
+   "dramatic",
+   "satirical"
   ],
   "social_axis": [
-   "none"
+   "minority_allegory"
   ]
  },
  "coding_basis": "complete",
  "amendments": [],
- "proposals": [],
+ "proposals": [
+  {
+   "slot": "claim",
+   "term": "descent",
+   "definition": "a claim about which kind of living being came from which other, or came first",
+   "why": "Cornelius has a hypothesis that the ape evolved from a lower primate, possibly man, which was called heresy [dialogue]."
+  }
+ ],
  "doubts": [
   {
-   "where": "actions 2 and 5, animal_experiment",
-   "chosen": "yes",
-   "alternative": "no",
-   "why": "the subjects are human, but the story's society studies them as animals, the same view that makes their care veterinary"
+   "where": "actions 2, 4, 5, 6, 7, 11, 15 and 19, practice_status",
+   "chosen": "not_applicable",
+   "alternative": "established (2, 4, 11, 19) and new (5, 6, 7, 15)",
+   "why": "The sheet gives not_applicable to acts with no human agent, and these agents are apes; but they are the scientists and clinicians of the story's world, and the story says how usual each practice is there."
+  },
+  {
+   "where": "action 5, act",
+   "chosen": "damage",
+   "alternative": "care, purpose heal, with an unforeseen harm",
+   "why": "Zaius says that the operation saved Landon's life after a fracture; Taylor says it cut out his memory. No source settles it. Zaius then threatens Taylor with the same operation."
+  },
+  {
+   "where": "action 5, instigator",
+   "chosen": "ZA",
+   "alternative": "none",
+   "why": "The surgeons are under Zaius and Taylor accuses him; the dossier does not say outright that he ordered it."
+  },
+  {
+   "where": "actions 6 and 7, animal_experiment",
+   "chosen": "no",
+   "alternative": "yes",
+   "why": "The subjects are human beings whom the experimenters hold to be animals; the sheet does not say whose view decides. cost_to_animal of action 7 is coded from the apes' view because the slot applies to every act of nature study."
   },
   {
    "where": "action 4, field",
    "chosen": "veterinary and medical",
    "alternative": "veterinary only",
-   "why": "a human patient treated as an animal by its carers; the settled fields give both"
+   "why": "A living human patient is treated by apes for whom humans are animals; the enrichment gives both rows."
   },
   {
-   "where": "action 9, act",
-   "chosen": "damage, foresight contested",
-   "alternative": "care with a harmful outcome",
-   "why": "the film disputes whether the operation treated a fracture (Zaius) or removed his memory (Taylor); the act's list has no 'contested'"
+   "where": "action 14, by_heredity",
+   "chosen": "no",
+   "alternative": "yes",
+   "why": "Taylor has no rights because he is a man, of another species; yes would make the ruling a genetic act, which the story does not argue."
   },
   {
-   "where": "action 9, field",
-   "chosen": "veterinary and psychiatric",
-   "alternative": "medical_research",
-   "why": "brain surgery that changes the mind, done by veterinary surgeons; no psychiatrist appears"
+   "where": "action 15",
+   "chosen": "coded as a stopped act",
+   "alternative": "not coded, a plan never carried out",
+   "why": "The threat is announced to the patient, conditional, and triggers the escape."
   },
   {
-   "where": "action 7, field",
-   "chosen": "veterinary",
-   "alternative": "medical (sterilisation) or genetic",
-   "why": "to be done by 'the vet', as to an animal; no reason of heredity is stated for the order"
+   "where": "IE, borne_out",
+   "chosen": "yes",
+   "alternative": "open",
+   "why": "The cave proves that an advanced human culture came before the apes, not the descent itself."
   },
   {
-   "where": "action 10, act",
-   "chosen": "reveal",
-   "alternative": "argue or conceal",
-   "why": "an accusation of fact before a court, which Zira denies and Zaius privately rejects"
+   "where": "context, social_axis",
+   "chosen": "minority_allegory",
+   "alternative": "none",
+   "why": "Humans are a group set apart and denied rights by the apes, but they are neither made nor mutant."
   },
   {
-   "where": "action 13",
-   "chosen": "damage, stopped",
-   "alternative": "not coded (a plan never carried out)",
-   "why": "the threat itself drives the escape"
+   "where": "actions, left out",
+   "chosen": "the astronauts' soil tests and search for life",
+   "alternative": "a discover of nature_study",
+   "why": "A passing step that causes nothing in the story."
   },
   {
-   "where": "mutant claim",
-   "chosen": "in action 13 as its reason",
-   "alternative": "an own genetic reveal or discover by Zaius",
-   "why": "genetic is only a mention, and the claim is a premise of the interrogation"
-  },
-  {
-   "where": "actions 15 to 18, S1",
-   "chosen": "coded, field none",
-   "alternative": "left out",
-   "why": "archaeology belongs to no field; they are kept because they settle the ideas voiced at the hearing and end the stories of central participants"
-  },
-  {
-   "where": "idea I1, borne_out",
-   "chosen": "open",
-   "alternative": "mixed",
-   "why": "an advanced human culture did come before the apes, but no descent is shown"
-  },
-  {
-   "where": "participants, apes",
-   "chosen": "kind animal, mind person",
-   "alternative": "contested",
-   "why": "speaking, reasoning apes; no source says that people made or changed them"
-  },
-  {
-   "where": "actions 2, 4, 5, 7, 9 and 13, practice_status",
-   "chosen": "a value",
-   "alternative": "not_applicable (no human agent)",
-   "why": "the agents are apes who practise as surgeons, psychologists and officials, and the enrichment says how usual each practice is in their society"
-  },
-  {
-   "where": "S8, number of actions",
-   "chosen": "18",
-   "alternative": "about 15",
-   "why": "three fields drive the story"
+   "where": "actions, number",
+   "chosen": "20 actions",
+   "alternative": "merge to about 15",
+   "why": "Four fields drive the story; the maker-against-subject acts, the halt and the acts testing the ideas are protected."
   }
  ]
 }

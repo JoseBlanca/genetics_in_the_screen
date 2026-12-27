@@ -35,13 +35,13 @@
   "plants": "no",
   "zombies": "no",
   "vampires_werewolves": "no",
-  "military": "yes",
+  "military": "no",
   "investigators": "no",
   "evil_corporation": "no",
   "pregnancy_babies": "no",
   "robots_cyborgs_ai": "no",
   "twins": "no",
-  "outer_space": "yes",
+  "outer_space": "no",
   "post_apocalyptic": "yes",
   "courtroom": "yes",
   "escape": "yes",
@@ -53,34 +53,40 @@
   "health_system": "no",
   "transplant": "no",
   "mental_illness": "no",
-  "forced_treatment": "no",
+  "forced_treatment": "yes",
   "medical_fraud": "no"
  },
  "evidence": {
-  "human_experimentation": "Experimental brain surgery on captive humans, backed by Zaius; Landon is left lobotomised and Taylor threatened with surgery.",
-  "evolution": "Cornelius holds that apes evolved from a lower primate, possibly man; the hearing and the cave turn on it.",
-  "apes": "Chimpanzees, gorillas and orangutans are the society in which the story happens.",
-  "military": "Armed gorillas raid the humans, and Zaius follows the fugitives with soldiers.",
-  "outer_space": "Astronauts in a spaceship crash on what is presented as an unknown planet.",
-  "post_apocalyptic": "The planet is Earth after its older civilisation fell: the ruined Statue of Liberty.",
-  "courtroom": "A tribunal of the Academy hears the case against Taylor, Zira and Cornelius.",
-  "escape": "Lucius frees the captive Taylor and Nova, who flee to the Forbidden Zone.",
-  "dystopia": "Ape society denies humans all rights under Ape Law and tries scientists for heresy."
+  "evolution": "Cornelius's hypothesis that the ape evolved from a lower primate is heresy, and his dig and the charges turn on it.",
+  "human_experimentation": "Apes do experimental brain surgery and behavioural studies on captive humans.",
+  "apes": "Talking chimpanzees, gorillas and orangutans rule the planet.",
+  "post_apocalyptic": "The planet is Earth after mankind destroyed it; Taylor finds the buried Statue of Liberty.",
+  "courtroom": "A tribunal of the National Academy holds that Taylor has no rights and charges Zira and Cornelius.",
+  "escape": "Taylor escapes through the city, and Lucius later frees him and Nova from captivity.",
+  "dystopia": "Ape society denies humans any rights, tries scientists for heresy and destroys evidence.",
+  "forced_treatment": "Landon is found lobotomized, his memory cut out; Zaius threatens the same surgery on Taylor."
  },
  "doubts": [
-  "animal_experimentation no: the ape world treats the subjects as animals, but they are humans; could be read as both.",
-  "outer_space: the 'other planet' turns out to be Earth.",
-  "military: the gorillas' raid and escort are not a clearly described army.",
-  "eugenics no: the gelding order and the scroll's 'let him not breed' are not a plan grading heredity; mutants no: Taylor is only called one.",
-  "forced_treatment no: Landon's operation and the threatened surgery are counted as experimentation."
+  "forced_treatment: Zaius says Landon's surgery saved his life; taken as imposed to control, per Taylor.",
+  "animal_experimentation: the subjects are humans treated as animals; coded as human_experimentation only.",
+  "outer_space: only the opening is aboard the ship and the 'other planet' is Earth; no.",
+  "eugenics: the gelding order and the scripture against men breeding are not a stated population plan; no.",
+  "military: armed gorillas raid and besiege, but are not clearly presented as an army; no."
  ],
  "settled": [
+  {
+   "tag": "genetic_discrimination",
+   "value": "no",
+   "rule": "yes",
+   "hand": "no",
+   "reason": "The apes deny Taylor rights because he is a man, of another species, and no one bases this on genes; Zaius's 'mutant' is a guess about his speech."
+  },
   {
    "tag": "evolution",
    "value": "yes",
    "rule": "no",
    "hand": "yes",
-   "reason": "Cornelius's hypothesis that apes evolved from a lower primate, possibly man, is argued before the tribunal, brings the heresy charge and sends the fugitives to his diggings."
+   "reason": "Cornelius's hypothesis that the ape evolved from a lower primate is tried as heresy, the 'insidious theory called evolution', and leads to the cave."
   }
  ]
 }

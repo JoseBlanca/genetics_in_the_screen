@@ -1,0 +1,262 @@
+{
+ "imdb_id": "tt6284544",
+ "entries": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "the mayor hides the find and would destroy it",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MO"
+   ],
+   "victims": [
+    "CO",
+    "KI",
+    "MA"
+   ],
+   "acts": [
+    3,
+    13
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-received_order",
+   "conflict": "the island's nature to be given up for a hotel",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MO",
+    "HC"
+   ],
+   "victims": [
+    "IS"
+   ],
+   "acts": [
+    9
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "children locked up and Conni put in danger by the blasting",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MO"
+   ],
+   "victims": [
+    "CO",
+    "KI"
+   ],
+   "acts": [
+    12,
+    13
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-B1",
+   "conflict": "Paul between his family's bookshop and the island",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "strangers",
+     "at_stake": "the island, its animals and plants",
+     "bearers": [
+      "CO"
+     ],
+     "acts": [
+      7,
+      8
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "kin",
+     "at_stake": "his parents' bookshop, which needs the hotel's tourists",
+     "bearers": [
+      "PA"
+     ],
+     "acts": [
+      6
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "compromise",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8,
+     14,
+     16
+    ],
+    "dossier": [
+     "they may have to leave town, unless the hotel brings tourists"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ],
+    "others": "strangers",
+    "manner": "not_applicable"
+   }
+  }
+ ],
+ "doubts": [
+  "MV-received_order: no listed good names living nature or a place; natural things kept whole is the closest, welfare of its animals and plants the alternative",
+  "MV-received_order, vice: greed is listed under welfare but is the one shown; Conni's father, an agent of action 9, is not held responsible by the work",
+  "MV-welfare: whether the mayor knows that Conni is in the cave is not told; the locking up is kept as a step of the same act, not an MV-freedom",
+  "MT-B1: that Paul fails the plan for his parents' sake is inferred from their need; he says that the photos went by accident",
+  "MT-B1, answer: compromise from the hotel moved to the edge of town; the bookshop's own fate is not told"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-received_order",
+   "conflict": "the island's nature to be given up for a hotel",
+   "issue": "code",
+   "analyst_1": "MT-A1, received_order against welfare, answer compromise",
+   "analyst_2": "MV-received_order by the mayor and the hotel company",
+   "decision": "MV-received_order",
+   "reason": "Those who push the hotel onto the island act for a bribe and a villa the work exposes, and nobody names the building as wrong in itself, as MT-A1's threshold asks; the families' need that analyst 1 put on pole 2 is kept in the MT-B1 entry."
+  },
+  {
+   "code": "MT-B1",
+   "conflict": "Paul between his family's bookshop and the island",
+   "issue": "presence",
+   "analyst_1": "no entry of its own (Paul is a bearer of pole 2 of its MT-A1)",
+   "analyst_2": "MT-B1, secondary",
+   "decision": "kept, secondary",
+   "reason": "Paul's parents may have to leave town \"unless the hotel brings tourists\", he does not stand by the plan and Conni breaks with him (facts, actions 6 and 7): a family's good, held by people the work does not condemn, against the island."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the mayor hides the find and would destroy it",
+   "issue": "participants",
+   "analyst_1": "victims CO, KI, MA",
+   "analyst_2": "victims CO, KI",
+   "decision": "victims CO, KI, MA",
+   "reason": "Marianne asks for the bone with the children and is told that it was a cow's (dossier; addressee of action 3)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "children locked up and Conni put in danger by the blasting",
+   "issue": "participants",
+   "analyst_1": "victims CO",
+   "analyst_2": "victims CO, KI",
+   "decision": "victims CO, KI",
+   "reason": "The children are locked up and Paul rescues Conni \"and others\" with a rope (dossier), so she is not the only one harmed or in danger."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "children locked up and Conni put in danger by the blasting",
+   "issue": "vice",
+   "analyst_1": "recklessness",
+   "analyst_2": "ruthlessness",
+   "decision": "ruthlessness",
+   "reason": "He locks up the children who stand in his way and prepares the blast for the hotel's sake (facts, actions 12 and 13, motive wealth): harm as a means to his end, not mere carelessness."
+  }
+ ]
+}

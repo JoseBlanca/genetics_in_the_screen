@@ -44,7 +44,7 @@ written `"A relation B"` with the fact coding's ids and relation name, entries a
 ```
 
 `<field>`: a field the fact coding's `fields` says drives the story (in units, the unit): `genetic` ·
-`reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary`; `none`
+`reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study`; `none`
 only where no field drives it (then `not_applicable`).
 
 `<judgement>`, every key always present:

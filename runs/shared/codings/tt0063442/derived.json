@@ -9,12 +9,9 @@
    "working": {
     "tier": 1,
     "pos": 0,
-    "neg": 4,
+    "neg": 1,
     "elements": [
-     2,
-     9,
-     13,
-     14
+     6
     ]
    }
   },
@@ -22,32 +19,54 @@
    "field": "psychological",
    "count_check": "positive",
    "portrayal": "positive",
-   "intervention_outcome": "mixed",
+   "intervention_outcome": "positive",
    "working": {
     "tier": 1,
-    "pos": 1,
+    "pos": 3,
     "neg": 0,
     "elements": [
-     5
+     7,
+     8,
+     14
     ]
    }
   },
   {
    "field": "veterinary",
    "count_check": "negative",
-   "portrayal": "mixed",
-   "intervention_outcome": "mixed",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
    "working": {
     "tier": 1,
-    "pos": 1,
+    "pos": 0,
     "neg": 5,
     "elements": [
-     4,
+     5,
+     11,
+     12,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "field": "nature_study",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 8,
+    "neg": 0,
+    "elements": [
+     1,
+     2,
      7,
      8,
-     9,
-     13,
-     14
+     10,
+     14,
+     17,
+     19
     ]
    }
   }
@@ -61,16 +80,34 @@
   "neg": 0,
   "elements": []
  },
- "what_makes_us": "none",
+ "what_makes_us": "nature",
  "identity_stance": "person_defines",
  "scientist_ethics": [
   {
    "participant": "ZI",
    "fields": [
     "psychological",
+    "nature_study",
     "veterinary"
    ],
    "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "CO",
+   "fields": [
+    "nature_study"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "ZA",
+   "fields": [
+    "medical_research",
+    "veterinary"
+   ],
+   "value": "indifferent",
    "changes": []
   },
   {
@@ -82,25 +119,23 @@
    "changes": []
   },
   {
-   "participant": "ZA",
-   "fields": [
-    "medical_research",
-    "veterinary"
-   ],
-   "value": "indifferent",
-   "changes": []
-  },
-  {
    "participant": "VS",
    "fields": [
-    "medical_research",
     "veterinary"
    ],
    "value": "indifferent",
    "changes": []
   },
   {
-   "participant": "CO",
+   "participant": "LB",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "DO",
    "fields": [
     "none"
    ],
@@ -110,7 +145,7 @@
  ],
  "practitioners": [
   {
-   "participant": "VS",
+   "participant": "LB",
    "field": "medical_research",
    "central": "yes",
    "role": "deployer",
@@ -121,35 +156,32 @@
    "framing": "villain",
    "affiliation": "academia",
    "rationale": [
-    "MV-dignity: brain surgery on captive humans: Landon's mind destroyed, Taylor next",
-    2,
-    "VS"
+    "MV-dignity: humans used as laboratory animals",
+    6,
+    "LB"
    ]
   },
   {
    "participant": "ZA",
    "field": "medical_research",
    "central": "yes",
-   "role": "deployer",
+   "role": "sponsor",
    "research_purpose": [
-    "curiosity",
-    "power"
+    "curiosity"
    ],
-   "purpose_valence": "negative",
+   "purpose_valence": "neutral",
    "framing": "villain",
    "affiliation": "government",
    "rationale": [
-    "AC-G1: Taylor, a beast that mimics or a thinking being",
-    "MV-dignity: brain surgery on captive humans: Landon's mind destroyed, Taylor next",
-    "MV-freedom: Zaius threatens Taylor with gelding and brain surgery",
-    13,
+    "MV-dignity: humans used as laboratory animals",
+    6,
     "ZA"
    ]
   },
   {
    "participant": "ZI",
    "field": "psychological",
-   "central": "no",
+   "central": "yes",
    "role": "deployer",
    "research_purpose": [
     "curiosity"
@@ -158,23 +190,8 @@
    "framing": "hero",
    "affiliation": "academia",
    "rationale": [
-    5,
-    "ZI"
-   ]
-  },
-  {
-   "participant": "ZI",
-   "field": "veterinary",
-   "central": "no",
-   "role": "deployer",
-   "research_purpose": [
-    "benevolent"
-   ],
-   "purpose_valence": "positive",
-   "framing": "hero",
-   "affiliation": "academia",
-   "rationale": [
-    4,
+    "AC-G1: is man a thinking person or a mimicking beast",
+    7,
     "ZI"
    ]
   },
@@ -194,23 +211,19 @@
    ]
   },
   {
-   "participant": "ZA",
+   "participant": "ZI",
    "field": "veterinary",
-   "central": "yes",
+   "central": "no",
    "role": "deployer",
    "research_purpose": [
-    "not_stated"
+    "benevolent"
    ],
-   "purpose_valence": "not_applicable",
-   "framing": "villain",
-   "affiliation": "government",
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "academia",
    "rationale": [
-    "AC-G1: Taylor, a beast that mimics or a thinking being",
-    "MV-dignity: brain surgery on captive humans: Landon's mind destroyed, Taylor next",
-    "MV-freedom: Zaius threatens Taylor with gelding and brain surgery",
-    7,
-    9,
-    "ZA"
+    4,
+    "ZI"
    ]
   },
   {
@@ -223,11 +236,64 @@
    ],
    "purpose_valence": "not_applicable",
    "framing": "villain",
+   "affiliation": "government",
+   "rationale": [
+    5,
+    "VS"
+   ]
+  },
+  {
+   "participant": "ZA",
+   "field": "veterinary",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "government",
+   "rationale": [
+    "MV-freedom: Taylor caged, ordered gelded and threatened with brain surgery",
+    5,
+    11,
+    15,
+    "ZA"
+   ]
+  },
+  {
+   "participant": "CO",
+   "field": "nature_study",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "hero",
    "affiliation": "academia",
    "rationale": [
-    "MV-dignity: brain surgery on captive humans: Landon's mind destroyed, Taylor next",
-    9,
-    "VS"
+    2,
+    17,
+    "CO"
+   ]
+  },
+  {
+   "participant": "ZI",
+   "field": "nature_study",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "hero",
+   "affiliation": "academia",
+   "rationale": [
+    "AC-G1: is man a thinking person or a mimicking beast",
+    7,
+    "ZI"
    ]
   }
  ],
@@ -235,16 +301,11 @@
  "confidence": "high",
  "by_unit": [],
  "for_curator": {
-  "overrides": [
-   10,
-   12,
-   "TR",
-   "HO"
-  ],
-  "clashes": [
-   "ZA"
-  ],
-  "reading_differs": "yes",
-  "flags": []
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner ZA [not_applicable]: acts in nature_study but is recorded only for medical_research, veterinary"
+  ]
  }
 }

@@ -13,6 +13,7 @@ What each value means: `facts.md`.
 | `imdb_id`, `title`, `coder` | strings |
 | `central_conflict` | one sentence, written first, never revised (`facts.md` §2) |
 | `fields` | one `{"field", "unit", "relevance": "central"·"relevant"·"mention", "identification": "yes"·"no"}` per field with an act in the story (per unit, in units; `facts.md` §2.1); `identification` is `no` except on `genetic` |
+| `defends_nature` | `yes` · `no`; `not_applicable` when `nature_study` is not among the `fields` (`facts.md` §2.1) |
 | `units` | `[]`, or one `{"label", "kind": "arc"·"episode", "central_conflict"}` per unit |
 | `participants` | concrete or abstract (below) |
 | `actions` | in story-world order; `order` unique in the work |
@@ -48,7 +49,7 @@ list, written as a JSON list: `["human", "animal"]`.
 
 `order`, `unit`, `caused_by` (list), `backstory`, `agents` (list), `agency`, `act`, `field` (list),
 `stance`, `technique` (list), `technique_reproduction` (list), `technique_care` (list), `technique_mind` (list), `trait` (list),
-`practice_status`, `animal_experiment`, `by_heredity`, `by_omission`, `defies` (list), `expression`,
+`practice_status`, `animal_experiment`, `plant_experiment`, `cost_to_animal`, `by_heredity`, `by_omission`, `defies` (list), `expression`,
 `experimental`, `patients` (list of `{"id", "role", "consent", "outcomes"}`; each outcome
 `{"domain", "valence", "foresight"}` plus `"after"` when later than the act; `[]` when none),
 `purpose` (list), `motive` (list), `success`, `instigator` (list of ids, or `["none"]`),
@@ -67,7 +68,7 @@ You may **leave out any slot whose value is its default** below: `runs/shared/co
 in and lists what it filled, so the stored file is complete and has no `null`. Never leave out
 `consent` or `foresight` where they apply (write `not_stated` if the dossier is silent), nor ids,
 `order`, `act`, `field`, `agents`, `patients`, `evidence`, `central_conflict`, `fields`, nor
-`practice_status` where it applies. Write a slot whenever its value
+`practice_status`, `cost_to_animal` and `defends_nature` where they apply. Write a slot whenever its value
 is a choice, even if it equals the default.
 
 Check and fill with `uv run runs/shared/code/validate_coding.py facts <your folder> --fill`; fix every error it
@@ -78,11 +79,11 @@ reports and run it again until it reports none.
 | `motive`, `purpose`, `beneficiary` | `not_stated` |
 | `foresight`, `consent` where they apply | always written (`not_stated` when not said) |
 | `story_end` of a concrete participant | always written (`[]` when the ending is not significant or not stated) |
-| `stance`, `expression`, `practice_status` where they do not apply | `not_applicable` |
+| `stance`, `expression`, `practice_status`, `cost_to_animal`, `defends_nature` where they do not apply | `not_applicable` |
 | `technique`, `technique_reproduction`, `technique_care`, `technique_mind` of a field the act does not belong to | `["not_applicable"]` |
-| `profession` of anyone who is not a clinician | `["not_applicable"]` |
+| `profession` of anyone who neither is a clinician nor studies nature | `["not_applicable"]` |
 | `defies` | `["none"]` |
-| `by_heredity`, `by_omission`, `experimental`, `animal_experiment`, `backstory`, `revealed_late` | `no` |
+| `by_heredity`, `by_omission`, `experimental`, `animal_experiment`, `plant_experiment`, `backstory`, `revealed_late` | `no` |
 | `instigator` | `["none"]` |
 | `caused_by`, `changes`, `evidence_extra`, `units` (work not in units) | `[]` |
 | `unit` (work not in units) | `not_applicable` |
@@ -96,6 +97,7 @@ reports and run it again until it reports none.
   "coder": "A1",
   "central_conflict": "A businessman's park of cloned dinosaurs escapes his control and kills, as a scientist warned it would.",
   "fields": [{"field": "genetic", "unit": "not_applicable", "relevance": "central", "identification": "no"}],
+  "defends_nature": "not_applicable",
   "units": [],
   "participants": [
     {"id": "WU", "name": "Henry Wu", "units": ["not_applicable"], "kind": ["human"], "hybrid": "no",
@@ -177,7 +179,7 @@ reports and run it again until it reports none.
 ```
 
 In actions 2 and 3 the slots at their default (`technique_reproduction`, `technique_care`,
-`technique_mind`, `practice_status`, `animal_experiment`) are left out.
+`technique_mind`, `practice_status`, `animal_experiment`, `plant_experiment`, `cost_to_animal`) are left out.
 
 In a work coded in units: `units` lists each unit; each action's `unit` is a label; each
 participant's `units` lists the labels it appears in and its `narrative_role` is

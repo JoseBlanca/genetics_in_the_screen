@@ -1,0 +1,201 @@
+{
+ "imdb_id": "tt3778130",
+ "entries": [
+  {
+   "code": "MT-C1",
+   "conflict": "a painful test on the boy Liam to find the cause of the violence",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "dignity",
+     "whose": "one_person",
+     "at_stake": "Liam, a child, not put through an invasive procedure to confirm a theory",
+     "bearers": [
+      "NY"
+     ],
+     "acts": [
+      7
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "science",
+     "at_stake": "whether the toxins cause the violent behaviour",
+     "bearers": [
+      "VR"
+     ],
+     "acts": [
+      6
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "no_ending",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "user_relation": "scientist",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "LP",
+       "KT"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "keeping the link between the two attacks from the town",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the town's peace of mind, kept from fear",
+     "bearers": [
+      "GO",
+      "DA"
+     ],
+     "acts": [
+      1
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "a_people",
+     "at_stake": "the town's knowing that the attacks are connected and the place may be dangerous",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     8
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KC",
+       "KP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "toxins in the place reach the brains of a bear and of Shirley, who turned violent and died",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "SH"
+   ],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     8
+    ],
+    "dossier": [
+     "Shirley Allerdyce attacked her mother and then died."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "made",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KT",
+      "KP"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MT-C1: Liam is not a participant in the facts, so he is named only in at_stake; the test would also tell whether he is affected, which makes it partly care; MT-B3 and MT-D2 were the alternatives",
+  "MT-C1, answer no_ending: the Governor will ask the parents for consent and the episode stops there",
+  "MT-A2: nobody argues for telling the town, so the knowledge side is thin; it is granted by the finding and by Henry's warning; no MV-knowledge, since the aim is protection and no condemnation is shown",
+  "NV: Shirley's attack and death come before the episode, which shows only the search for their cause; the facts have no action for the harm",
+  "NV, source: made, because the study is of pollution with no polluter shown; that the toxins cause the violence is not yet proved",
+  "Frank's torture of Markus is off the thread: it follows from what Liam did, not from an act of a field"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-C1",
+   "conflict": "a painful test on the boy Liam to find the cause of the violence",
+   "issue": "participants",
+   "analyst_1": "dignity borne by NY",
+   "analyst_2": "dignity borne by NY and DA",
+   "decision": "NY",
+   "reason": "Dan's line in the enrichment ('Dissect his brain?') asks about a procedure nobody proposes and Vincent answers 'No'; an objection only implied carries nothing, while Natalie argues against the test (action 7)."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "keeping the link between the two attacks from the town",
+   "issue": "participants",
+   "analyst_1": "knowledge borne by VR and HT (acts 5, 8)",
+   "analyst_2": "no bearer",
+   "decision": "no bearer",
+   "reason": "In the facts Vincent tells the Governor (5) and Henry tells Dan (8), the two who keep the secret; neither argues or acts for the town to know, which is what the pole holds."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "keeping the link between the two attacks from the town",
+   "issue": "mode",
+   "analyst_1": "opposition",
+   "analyst_2": "implicit",
+   "decision": "implicit",
+   "reason": "With no bearer on the knowledge pole only the side of the silence is acted for (action 1), which the sheet's mode rule calls implicit."
+  }
+ ]
+}

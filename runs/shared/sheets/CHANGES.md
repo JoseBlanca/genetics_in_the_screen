@@ -20,7 +20,7 @@ Copied unchanged: `B/conflicts_format.md`, `B/conflicts_appendix_mt.md`,
 ## 1. Changes to slots and values
 
 Field ids, everywhere: `genetic` · `reproductive` · `medical` · `medical_research` (since §6) · `psychiatric` · `psychological` ·
-`mind_not_stated` · `veterinary`, and `none`.
+`mind_not_stated` · `veterinary` · `nature_study` (since §8), and `none`.
 
 ### Facts
 
@@ -217,3 +217,33 @@ Decision 15 of `runs/medical/decisions.md`, made after `run_h` was settled and b
 `medical_research` when somebody experiments to do it, else no field, and genetic only in the story's own terms. Changed in the scope sheet (§2), the enrichment brief, `facts.md` (§2.1, §5.4:
 `genetic action`, `technique`, `technique_care`), its examples, and one example in the judgements appendix. A `create` of this kind has technique `not_applicable`; the origin stays
 `assembled`, and the being's acts that come from its making stay on the thread. No program changed. It replaces what §1 to §6 say of it. The genetics sheets keep the old rule.
+
+## 8. The study of nature (2026-12-27, for its trial; corrected and frozen in §9)
+
+Decisions 10 to 12 of `runs/medical/decisions.md`, from `runs/nature/rules_draft.md`. The medical works were coded and settled before it, so nothing here touched them.
+
+- **New field `nature_study`**, last in the list; its definition, what is not in it and its border with research are written once in `rulings.py`.
+- **Acts:** `plant_experiment` (default `no`) and `cost_to_animal` (`none` · `disturbance` · `injury_or_death` · `not_stated`; `not_applicable` where no animal is studied), asked of
+  the acts of the field and of every experiment on an animal. `animal_experiment` has more examples, the same meaning.
+- **Work:** `defends_nature` (`yes` · `no`; `not_applicable` without the field).
+- **People:** nine professions of those who study nature, for clinicians or not; whoever does a coded study must have one. Amateurs are practitioners.
+- **Thread:** facts S1 (f), attacks by the animal that is studied or explained. Consent is not asked of animals or plants in this field.
+- **Judgements:** two rows in the portrayal table, five in the appendix C2. Whether an animal that kills people counts against those who study it is left to how the work shows it.
+- **No technique slot** for the field: the kind of study is read from the act, the experiment and the cost.
+- **A contradiction mended:** judgements §2 and §3 said that the relations and ideas a WK entry cites carry its value, §4 and the program that they do not. The text now follows §4 (found in
+  batch 6, `run_h` and `run_i`; the revisers had solved every case so, with no value changed).
+
+**For the analysis:** the medical and genetics works were not asked `cost_to_animal`, `plant_experiment`, nor whether they have `nature_study`: a finished run checked again
+with this program would report the first as missing on its experiments on animals.
+
+## 9. After the naturalists' trial (2026-12-27; frozen)
+
+Decision 16 of `runs/medical/decisions.md`. Every change is in rows of `nature_study`, except F2 and `animals`, which hold for every field.
+
+- **Warnings:** F1, F2; `sufferers` gains `animals`; how F1 and A1, and F2, B5 and B4, are told apart. In `warning_coding.py`, with its tests. Five settled medical entries
+  moved from `other` to F2.
+- **Decided by the curator:** `defends_nature` is `no` for one captive or tame animal; when the private story of someone who studies nature is on the conflicts' thread.
+- **Settled by the session, from the coders' notes:** studying animals to control them, and examining a victim to know the animal, are the field; killing pests and giving animals to
+  please somebody are not; teaching a finding is a `reveal`; what follows directly from an attack of the studied animal is on the facts' thread; captivity counts as
+  `disturbance` whoever keeps the animal; `regime` takes the study as the intervention; who takes part once for another job is no practitioner; a bad practitioner's act has direction `1`.
+- **Left for a general revision:** the doubts on shared rules in `runs/shared/run_j/doubts.md`; changing them now would set these works apart from the medical ones.

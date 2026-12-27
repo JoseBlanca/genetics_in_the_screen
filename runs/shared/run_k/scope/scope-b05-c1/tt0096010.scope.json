@@ -1,0 +1,46 @@
+{
+  "imdb_id": "tt0096010",
+  "agent": "scope-b05-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "nature_study",
+      "relevance": "central",
+      "identification": "no",
+      "content": "A zoologist, a biochemist and a film crew search for, watch, film, dissect and catch an invented species; without it there is no film."
+    },
+    {
+      "field": "veterinary",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "The team cares for a sick young Oil Gobbler, feeding it petrol, judging its cough and keeping it by the exhaust; without it the last part of the film and the plan to take it to Prague go."
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "The cameraman, overcome by smoke in the mine, is checked for breathing and quinine is proposed; without it the plot stands."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "This mock documentary is a zoological expedition after an invented species, studied as nature, so nature_study is central. The care of the coughing young animal fills the last part and leads to the closing joke about Prague's air, so veterinary is relevant. Reviving the cameraman is one scene. The animal's ancestry and evolution are only remarked on, with no genetic terms, so no group.",
+  "evidence": [
+    "dialogue: \"Ivo Soukup, doctor of zoology... ..and doctor Lubomír Bauer, biochemist\"",
+    "dialogue: \"This animal is not yet included in zoology textbooks but it's argued in scientific periodicals whether its ancestor is European Hare or European Otter\"",
+    "dialogue: \"Oil Gobbler is a getting better but his coughing bothers us. Dr. Soukup is convinced that it is irritated by fresh air.\""
+  ],
+  "doubts": [
+    {
+      "question": "Is the care of the young animal relevant or a mention?",
+      "scenes": "The team treats the foundling \"as we do with other young animals\", discusses its cough, plans to run the engine till morning for it and thinks of taking it to Prague.",
+      "chose": "relevant: it is the last stretch of a 20-minute film and sets up its ending."
+    },
+    {
+      "question": "Does the autopsy of the dead Oil Gobbler belong to another field?",
+      "scenes": "The team dissects it for nearly three hours, finds embryos, and Soukup concludes oxygen poisoning.",
+      "chose": "nature_study only: it is done to know the species."
+    }
+  ]
+}

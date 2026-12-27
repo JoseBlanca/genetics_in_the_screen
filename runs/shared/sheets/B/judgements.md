@@ -9,7 +9,7 @@ Traces: `[3 §n]` judgements document; `[F …]` foundations; `[6 §n]` conflict
 facts; `[R …]` rulings; `[S §n]` pipeline spec; `[shared §n]` the shared rules for all fields.
 
 **The fields.** The fact coding's `fields` says which fields drive the story (`genetic`, `reproductive`,
-`medical` (treating people), `medical_research`, `psychiatric`, `psychological`, `mind_not_stated`, `veterinary`: facts `field`, per action).
+`medical` (treating people), `medical_research`, `psychiatric`, `psychological`, `mind_not_stated`, `veterinary`, `nature_study`: facts `field`, per action).
 The fields are equals and every rule below holds for each. Directions, outcome and portrayal are
 given for every field that drives the story, never for one only in the background (with several
 fields, one value each: a cloning doctor who also runs a good hospital can be `negative` for
@@ -65,7 +65,7 @@ clash has its line.
 
 | # | Question | Yes | No |
 |---|---|---|---|
-| J1 | Is the element cited by an entry: in its `acts`, a pole's `acts` or `bearers`, its `violator`, or the pole's lists in `other.pole_cites`? (an MV's or NV's `other.cites` does not count: §4) [3 §9.1] | J2 | J6 |
+| J1 | Is the element cited by an entry: in its `acts`, a pole's `acts` or `bearers`, its `violator`, or the pole's lists in `other.pole_cites` (not a WK's, which carry nothing: §4)? (an MV's or NV's `other.cites` does not count: §4) [3 §9.1] | J2 | J6 |
 | J2 | Do the entries citing it carry **different** values (§4)? [3 §9.6] | `source: judged`, `clash: yes`, name both entries in `reason`; go to J6 | J3 |
 | J3 | Does its entry carry a value to it (§4 table)? Victims, AC, NV, `no_ending` (but a bearer of both poles: §4), `remainder`, `claimed_good`, `vice`, `torn`, `borne_out` carry nothing [3 §9.2–9.5] | J4 | J6 |
 | J4 | Is it an MV violator whom the work redeems: entry `outcome: redeemed` (for `mixed`, their own `outcomes` value), or the work endorses other acts of theirs (later acts that change how the work sees them, not one kind act)? Asked before J2: a redeemed entry carries nothing to that violator, while their other entries still carry [R 2026-12-22]. [3 §9.2] | not pre-filled: judge it (J6) at its value over the violating acts (usually `condemned`), with a change (§8) to the value the work gives it after the turn | J5 |
@@ -86,11 +86,11 @@ good that limits or is owed [R tension review, uniform pole order].
 | `conflict`, `unit` | label (tells two entries of one code apart); unit label or `not_applicable` | name an entry as `{code, conflict}` |
 | `centrality` | `central` (launches the main plot and returns, sets the climax, or the resolution settles it) · `secondary` | read by the script (§11); guides what the work is about (§9) |
 | `violator`, `victims`, `acts` (MV) | who violates, who is harmed, the violating acts (an omission included) | `acts` and `violator` carry; victims nothing |
-| `poles[]` (MT, WK, AC) | `value` (good, duty, way or account pole), `whose`, `at_stake`, `bearers` (who argue or act for it in a scene), `acts` | a pole's `bearers`, `acts` and its lists in `other.pole_cites` carry the pole's value |
+| `poles[]` (MT, WK, AC) | `value` (good, duty, way or account pole), `whose`, `at_stake`, `bearers` (who argue or act for it in a scene), `acts` | a pole's `bearers`, `acts` and its lists in `other.pole_cites` carry the pole's value (of a WK, only `bearers` and `acts`: §4) |
 | `answer` (MT, WK) | `pole_1` / `pole_2` (the side the work endorses, not who wins) · `compromise` · `open` · `tragic` · `no_ending` | picks the §4 row |
 | `mode` (MT, WK) | `dilemma` (the one who decides holds both poles and is torn before acting) · `opposition` · `implicit` | dilemma feeds `scientist_ethics` (script) |
 | `borne_out` | WK: the way shown reaching the truth; AC: what the story world shows true (AC-H1: `nature` · `nurture` · `luck` · `will` · `together` · `not_nature` (heredity defeated, force not said) · `open`; an AC-H1 whose pole 2 is `not_applicable` is a claim the work states and nothing contests) | carries nothing; AC feeds the stances (script) |
-| `other.pole_cites` (MT, WK, AC) | per pole, in pole order: `relations` (`"A relation B"`) and `abstract` ids | carry the pole's value |
+| `other.pole_cites` (MT, WK, AC) | per pole, in pole order: `relations` (`"A relation B"`) and `abstract` ids | carry the pole's value (MT, AC; a WK's carry nothing: judge those elements from the facts) |
 | `other.cites` (MV, NV) | `relations` and `abstract` ids of the violation or harm | carry nothing: §4 note |
 | `other` (MV) | `claimed_good`, `vice`, `by_omission`, `torn` (hesitation shown), `outcome` `defeated` · `prevails` · `unpunished` (harm not intended, nobody pays) · `redeemed` · `mixed` (+ `outcomes` per violator) · `no_ending` | `outcome` decides J4 and is evidence for `fate_just` (§7); `torn` feeds `scientist_ethics` |
 | `other` (NV) | `source`, `outcome` `overcome` · `survived_at_cost` · `lost` · `no_ending` | carries nothing |
@@ -234,9 +234,13 @@ care of animals lay people are not practitioners** (curator, 2026-12-26): only t
 this work as theirs (a doctor, nurse, researcher, healer, midwife or quack, trained or not, a student at
 work) and those who run, fund or command it (a hospital, its director, the company or army behind a
 trial). Not a relative, friend or fellow patient who nurses, advises, forces or forbids a treatment, nor
-a politician, a lawyer or a captor who does; their acts are still judged and given a direction. In the fields other than genetics an intervention
+a politician, a lawyer or a captor who does; their acts are still judged and given a direction. **In the study of nature what the
+person does decides, not the profession** (curator, 2026-12-25): whoever studies nature is one, an amateur, a child or a
+student included, and so are those who run, fund or command the study (a museum, an expedition's patron); not the guide, hunter, soldier or
+relative who only goes along, nor someone who takes part once for another job (a police officer who helps to open a shark). In the fields other than genetics an intervention
 is what the facts sheet §2.1 lists for the field: treating, operating, examining to diagnose, nursing,
-confining for the mind, conceiving by technical means, studying a disease, testing a treatment, or deciding to withhold one;
+confining for the mind, conceiving by technical means, studying a disease, testing a treatment, or deciding to withhold one, studying
+nature (watching, collecting, classifying, testing, digging up);
 in assisted reproduction ordinary IVF is one. A genetic intervention is making, altering, selecting,
 breeding or cloning a living being, or testing someone's genes to classify, diagnose or treat them.
 Ordinary IVF (fertilising eggs to make embryos, with no selection, gene test or change) is not a genetic one;
@@ -277,7 +281,7 @@ key below and the appendix are guidance, not a closed list: where a case differs
 | D5 | Does the act touch a programme, practice or its products? Ask what it is **for** [3 §14.4] | keeps it going (protects, hides, completes, enforces; a maker exploiting, controlling or punishing its product) `1`; ends, undoes, escapes or defeats it, and that is its aim `-1` (but a genetic cure of a living being that the work shows as the rescue, even one undoing a genetic change, keeps the practice going: `1`; returning reproduction or a population to its natural course is not a cure: `-1`); another end, touching it on the way `0` When several rules fit (a cover-up, an escape, self-defence), the act's coded `purpose` decides: hiding is `1` only when it lets the programme go on, a culprit hiding a past genetic accident or crime is `0` (*Cordon*'s lab-leak cover-up); an escape is `-1` only when leaving or ending the programme is its aim (curator, 2026-12-22). |
 | D5b | Is it off the field's thread: a response to the consequences of its acts that is itself no act of the field and makes no being (a state seizing ordinary IVF embryos after a virus made people infertile; killings in a scramble for a made weapon), or a dispute where the field is only the topic? (conflicts sheet §3) | `0` |
 | D6 | An act on a made being for what it is as a person (fear, prejudice, cruelty, compassion), a fight its making plays no part in, self-defence? [3 §14.4] | usually `0` |
-| D7 | Otherwise: treating, operating, diagnosing, nursing, confining for the mind, conceiving by technical means, researching a treatment, whether it helps or harms; creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |
+| D7 | Otherwise: treating, operating, diagnosing, nursing, confining for the mind, conceiving by technical means, researching a treatment, studying nature, whether it helps or harms; creating, modifying, testing, selecting, classifying by heredity, the knowledge so gained, eugenics without technology, a eugenic belief or policy held by anyone, using a made or selected person as a means, a maker or sponsor as a participant, the making behind a world wrecked by an experiment [3 §14.4] | usually `1` |
 
 **Near misses** [3 §14.4] (toward `genetic`): passing to defeat a genetic classification (*GATTACA*) `-1` · a murderer
 passing as his clone to escape justice (*Dual*) `0`. An institute killing an escaped subject to keep
@@ -318,6 +322,8 @@ dilemma or regret), else `none`; and `description` (for each practitioner): thre
 | a patient is treated against their wishes but for their own good (also by a psychiatrist) | for it, as a default reading: the conflict with their wishes is coded as a tension, not here; against it when it serves someone else or the work faults it |
 | a good practitioner against a bad one | weigh both; the practice and the person can be judged differently |
 | competent, considerate care that the work does not comment on | `positive` when scenes show it doing somebody good, even if the patient dies in the end: what is asked is how those who practise are shown |
+| the study of nature harms or kills animals, or opens a place to harm (`nature_study`) | as the work presents it: against the field when the work faults or regrets it, else not by itself |
+| an animal that is studied or explained attacks people | for or against those who study it only as the work shows it: no rule beforehand; say in the reason what the work does with it [curator 2026-12-25] |
 | the practice is only background, or shown at work with no good or harm to anyone | `neutral` |
 
 The rows on a person's wishes are for works that give no clear view; where the creators' view shows, it

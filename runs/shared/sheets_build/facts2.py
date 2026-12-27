@@ -1,16 +1,16 @@
 from lib import edit
 new_slots_action = '`technique` (list), `technique_reproduction` (list), `technique_care` (list), `technique_mind` (list), `trait` (list)'
 edit("facts_format.md", [
-("| `units` | `[]`, or one", "| `fields` | one `{\"field\", \"unit\", \"relevance\": \"central\"·\"relevant\"·\"mention\", \"identification\": \"yes\"·\"no\"}` per field with an act in the story (per unit, in units; `facts.md` §2.1); `identification` is `no` except on `genetic` |\n| `units` | `[]`, or one"),
+("| `units` | `[]`, or one", "| `fields` | one `{\"field\", \"unit\", \"relevance\": \"central\"·\"relevant\"·\"mention\", \"identification\": \"yes\"·\"no\"}` per field with an act in the story (per unit, in units; `facts.md` §2.1); `identification` is `no` except on `genetic` |\n| `defends_nature` | `yes` · `no`; `not_applicable` when `nature_study` is not among the `fields` (`facts.md` §2.1) |\n| `units` | `[]`, or one"),
 ("`gender`, `expertise` (list), `affiliation`,", "`gender`, `expertise` (list), `profession` (list), `affiliation`,"),
 ("(`kind`, `genetic_status`, `expertise`)", "(`kind`, `genetic_status`, `expertise`, `profession`)"),
 ("`id`, `name`, `units`, `abstract` (`knowledge` · `idea` · `practice`); ideas add `claim`,", "`id`, `name`, `units`, `field` (list: the fields it is about, or `[\"none\"]`), `abstract` (`knowledge` · `idea` · `practice`); ideas add `claim`,"),
-("`order`, `unit`, `caused_by` (list), `backstory`, `agents` (list), `agency`, `act`, `stance`,\n`technique` (list), `trait` (list),", "`order`, `unit`, `caused_by` (list), `backstory`, `agents` (list), `agency`, `act`, `field` (list),\n`stance`, "+new_slots_action+",\n`practice_status`, `animal_experiment`,"),
+("`order`, `unit`, `caused_by` (list), `backstory`, `agents` (list), `agency`, `act`, `stance`,\n`technique` (list), `trait` (list),", "`order`, `unit`, `caused_by` (list), `backstory`, `agents` (list), `agency`, `act`, `field` (list),\n`stance`, "+new_slots_action+",\n`practice_status`, `animal_experiment`, `plant_experiment`, `cost_to_animal`,"),
 ("`based_on_real_events`, `time`, `regime`, `access` (a value, or per society a list\nof `{\"society\": \"<id>\", \"value\"}`), `realism`,", "`based_on_real_events`, `time`, `regime`, `access` (a value, or per society a list\nof `{\"society\": \"<id>\", \"value\"}`), `realism`; when several fields drive the story, `regime`, `access`\nand `realism` are lists of `{\"field\", \"value\"}` (with `\"society\"` too where societies differ);"),
-("`order`, `act`, `agents`, `patients`, `evidence`, `central_conflict`.", "`order`, `act`, `field`, `agents`, `patients`, `evidence`, `central_conflict`, `fields`, nor\n`practice_status` where it applies."),
-("| `stance`, `expression` where they do not apply | `not_applicable` |", "| `stance`, `expression`, `practice_status` where they do not apply | `not_applicable` |\n| `technique`, `technique_reproduction`, `technique_care`, `technique_mind` of a field the act does not belong to | `[\"not_applicable\"]` |\n| `profession` of anyone who is not a clinician | `[\"not_applicable\"]` |"),
-("| `by_heredity`, `by_omission`, `experimental`, `backstory`, `revealed_late` | `no` |", "| `by_heredity`, `by_omission`, `experimental`, `animal_experiment`, `backstory`, `revealed_late` | `no` |"),
-("as a scientist warned it would.\",\n  \"units\": [],", "as a scientist warned it would.\",\n  \"fields\": [{\"field\": \"genetic\", \"unit\": \"not_applicable\", \"relevance\": \"central\", \"identification\": \"no\"}],\n  \"units\": [],"),
+("`order`, `act`, `agents`, `patients`, `evidence`, `central_conflict`.", "`order`, `act`, `field`, `agents`, `patients`, `evidence`, `central_conflict`, `fields`, nor\n`practice_status`, `cost_to_animal` and `defends_nature` where they apply."),
+("| `stance`, `expression` where they do not apply | `not_applicable` |", "| `stance`, `expression`, `practice_status`, `cost_to_animal`, `defends_nature` where they do not apply | `not_applicable` |\n| `technique`, `technique_reproduction`, `technique_care`, `technique_mind` of a field the act does not belong to | `[\"not_applicable\"]` |\n| `profession` of anyone who neither is a clinician nor studies nature | `[\"not_applicable\"]` |"),
+("| `by_heredity`, `by_omission`, `experimental`, `backstory`, `revealed_late` | `no` |", "| `by_heredity`, `by_omission`, `experimental`, `animal_experiment`, `plant_experiment`, `backstory`, `revealed_late` | `no` |"),
+("as a scientist warned it would.\",\n  \"units\": [],", "as a scientist warned it would.\",\n  \"fields\": [{\"field\": \"genetic\", \"unit\": \"not_applicable\", \"relevance\": \"central\", \"identification\": \"no\"}],\n  \"defends_nature\": \"not_applicable\",\n  \"units\": [],"),
 ("\"expertise\": [\"scientist\"],\n     \"affiliation\": \"corporation\", \"narrative_role\": \"supporting\",", "\"expertise\": [\"scientist\"],\n     \"profession\": [\"not_applicable\"], \"affiliation\": \"corporation\", \"narrative_role\": \"supporting\","),
 ("\"expertise\": [\"engineer\"],\n     \"affiliation\"", "\"expertise\": [\"engineer\"],\n     \"profession\": [\"not_applicable\"], \"affiliation\""),
 ("\"expertise\": [\"not_applicable\"],\n     \"affiliation\"", "\"expertise\": [\"not_applicable\"],\n     \"profession\": [\"not_applicable\"], \"affiliation\""),
@@ -19,7 +19,7 @@ edit("facts_format.md", [
 ("\"act\": \"create\", \"stance\": \"not_applicable\",\n     \"technique\": [\"cloning\", \"engineering\"], \"trait\"", "\"act\": \"create\", \"field\": [\"genetic\"], \"stance\": \"not_applicable\",\n     \"technique\": [\"cloning\", \"engineering\"], \"technique_reproduction\": [\"not_applicable\"],\n     \"technique_care\": [\"not_applicable\"], \"technique_mind\": [\"not_applicable\"],\n     \"practice_status\": \"unheard_of\", \"animal_experiment\": \"no\", \"trait\""),
 ("\"act\": \"free\", \"stance\"", "\"act\": \"free\", \"field\": [\"none\"], \"stance\""),
 ("\"act\": \"damage\", \"stance\"", "\"act\": \"damage\", \"field\": [\"none\"], \"stance\""),
-("```\n\nIn a work coded in units:", "```\n\nIn actions 2 and 3 the slots at their default (`technique_reproduction`, `technique_care`,\n`technique_mind`, `practice_status`, `animal_experiment`) are left out.\n\nIn a work coded in units:"),
+("```\n\nIn a work coded in units:", "```\n\nIn actions 2 and 3 the slots at their default (`technique_reproduction`, `technique_care`,\n`technique_mind`, `practice_status`, `animal_experiment`, `plant_experiment`, `cost_to_animal`) are left out.\n\nIn a work coded in units:"),
 ])
 edit("facts_appendix_examples.md", [
 ("`experimental` is `no` unless shown. [2 §7]", "`experimental` is `no` unless shown. The two worked films leave out\n`field`: `genetic` for their genetic actions (`facts.md` §5.4), `none` for the rest. [2 §7]"),
@@ -52,6 +52,11 @@ edit("facts_appendix_examples.md", [
 | a scientist puts a being together from corpses and brings it to life | `create`, `medical_research`, technique `not_applicable`; `genetic` only if the story puts it in genetic terms; not `medical`, and the scientist no `profession: doctor` because of it |
 | a scientist raises a dead man to prove that it can be done | `care`, field `none` (`genetic` when the story puts it in genetic terms) |
 | a woman agrees to carry a couple's child | `use`, field `none`, technique_reproduction {surrogacy}, consent coded; the IVF before it, if it drives the story, is a `create`, `reproductive`, {ivf} |
+| a zoologist follows gorillas for years, counting and drawing them | `discover`, `nature_study`, `know`, the gorillas `source`, `animal_experiment: no`, `cost_to_animal: none` |
+| she imitates their sounds to see whether they let her near | `use`, `nature_study`, `know`, `experimental: yes`, `animal_experiment: yes`, `none` |
+| a collector shoots rare birds for a museum | `damage`, `nature_study`, `know` or `acquire`, `animal_experiment: no`, `injury_or_death` |
+| a botanist waters seedlings with sea water to see which live | `use`, `nature_study`, `plant_experiment: yes`, `cost_to_animal: not_applicable` |
+| a shark kills a bather; the expert opens a caught shark and says that it is not the one | `damage`, agent the shark, `instinctive`, field `none`; `discover`, `nature_study`, `not_applicable` (found dead); `reveal`, `nature_study` |
 | a doctor helps a dying man to die, as he has asked | `damage`, `medical`, purpose `relieve`, consent `agreed` |
 | a police doctor opens a corpse; a profiler describes the killer | `discover`, field `none` |
 

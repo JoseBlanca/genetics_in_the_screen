@@ -1,0 +1,29 @@
+{
+  "imdb_id": "tt21065316",
+  "agent": "scope-b16-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "A company developed compact, thick-skinned allosauruses as living weapons and the military keeps and breeds them; without them there is no threat, no hunt and no quarrel over keeping some alive"},
+    {"field": "nature_study", "relevance": "relevant", "identification": "no", "content": "Dr. Azzi uses what was observed of the animals' social structure, communication and nesting to find and fight them; without it the search for the nest loses its guide"},
+    {"field": "reproductive", "relevance": "mention", "identification": "no", "content": "Ramirez says the animals need science to inseminate them, and is told they do not; without the exchange the plot stands"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The dinosaurs are made weapons: designed, bred to a second generation and escaped from the military. The conflict keeps running on what was made (their bulletproof skin, their eggs, the officers' wish to preserve them as weapons), so genetic is central. The scientist's knowledge of their behaviour steers the hunt for the nest, which makes nature_study relevant. The dialogue never says gene or DNA, but it presents the animals as developed and designed living weapons, and a review calls them genetically engineered.",
+  "evidence": [
+    "\"They were developed by a civilian company down in South America.\" [dialogue]",
+    "\"These people who developed them, they thought it would be smart to, uh... make them thick skinned. They are compact versions of a traditional Allosaurus.\" [dialogue]",
+    "\"She's a fierce predator designed to kill you.\" [dialogue]",
+    "\"From what we observed, they follow the social structure of wolves more than birds.\" [dialogue]",
+    "\"They need science to inseminate them.\" [dialogue]",
+    "A review says they were genetically engineered to be impervious to bullets [dossier, enrich_1]"
+  ],
+  "doubts": [
+    {"question": "Does it count as genetic when no genetic word is used?", "scenes": "The briefing ('developed', 'make them thick skinned', 'living weapon'), 'second generation', 'This is new science'; only a review says genetically engineered.", "chose": "yes: designing a living animal's traits for sale as a biological weapon is engineering, as in the Jurassic Park films it imitates"},
+    {"question": "Central or relevant, since much of the film is a hunt?", "scenes": "The hunt in the base, against the eggs, the mother kept as an asset, and the plan of Ramirez and Greer to keep a hatchling.", "chose": "central: living with what was made drives the main conflict"},
+    {"question": "Is nature_study relevant or a mention?", "scenes": "Azzi on nesting in warm places, on the pack that serves the alpha female, and on the hatchlings' calls used as a lure; most of her other work is on the weapon.", "chose": "relevant"},
+    {"question": "Is the line on insemination an act of reproductive?", "scenes": "Ramirez's claim, denied at once ('They can reproduce through parthenogenesis').", "chose": "mention, as an act only spoken of"},
+    {"question": "Is watching the eggs' temperature and heartbeat veterinary?", "scenes": "The laboratory scene at the start.", "chose": "no: nobody diagnoses or treats an animal as its carer; the eggs are kept as assets"}
+  ]
+}

@@ -71,7 +71,7 @@ def test_all_round1_files_parse_and_validate_without_crashing():
 
 DEFAULTS_P = {"profession": [vc.NA], "units": [vc.NA], "changes": [], "evidence": [], "gender": vc.NA}
 DEFAULTS_A = {"unit": vc.NA, "caused_by": [], "backstory": "no", "by_heredity": "no", "by_omission": "no",
-              "experimental": "no", "revealed_late": "no", "animal_experiment": "no", "technique_reproduction": [vc.NA],
+              "experimental": "no", "revealed_late": "no", "animal_experiment": "no", "plant_experiment": "no", "cost_to_animal": vc.NA, "technique_reproduction": [vc.NA],
               "technique_care": [vc.NA], "technique_mind": [vc.NA], "practice_status": vc.NA, "instigator": [vc.NONE], "evidence_extra": []}
 
 
@@ -448,7 +448,7 @@ def test_a_profession_goes_with_a_clinician():
     d = load()
     p = next(x for x in d["participants"] if "abstract" not in x and "clinician" not in x["expertise"])
     p["profession"] = ["doctor"]
-    assert has(check(d), "profession is not_applicable for anyone who is not a clinician")
+    assert has(check(d), "profession: only a clinician is a doctor")
     p["expertise"] = ["clinician"]
     assert not has(check(d), "profession")
     del p["profession"]
@@ -705,3 +705,114 @@ def test_only_a_making_that_came_to_nothing_may_lack_a_product(success, field, w
     assert not any("expression not_applicable" in w for w in warnings)
     a["trait"] = ["disease"]
     assert any("expression not_applicable" in w for w in check(d).warnings)
+
+
+# ------------------------------------------------- the study of nature (the curator, 2026-12-25 and 27)
+
+def nature(data):
+    """A zoologist catches an animal to study it, added to the story as a field of its own."""
+    a = medical(data)
+    data["fields"][-1].update(field="nature_study", relevance="relevant")
+    data["defends_nature"] = "no"
+    a.update(act="use", field=["nature_study"], technique_care=[vc.NA], cost_to_animal="disturbance")
+    for facet in vc.FIELD_FACETS:
+        value = data["context"][facet]
+        data["context"][facet] = [{"field": f, "value": value} for f in ("genetic", "nature_study")]
+    for x in a["agents"]:
+        next(p for p in data["participants"] if p["id"] == x).update(
+            kind=["human"], collectivity="single", expertise=["scientist"], profession=["zoologist"])
+    return a
+
+
+def test_a_study_of_nature_coded_in_full_has_no_errors():
+    d = load()
+    nature(d)
+    assert check(d).errors == []
+
+
+@pytest.mark.parametrize("slot", ["cost_to_animal", "plant_experiment"])
+def test_a_study_of_nature_needs_its_cost_and_the_plant_question_has_a_default(slot):
+    d = load()
+    a = nature(d)
+    a["plant_experiment"] = "yes"
+    del a[slot]
+    filled, rep = fill_and_check(d)
+    assert has(rep, "missing cost_to_animal") is (slot == "cost_to_animal")
+    if slot == "plant_experiment":
+        assert filled["actions"][-1]["plant_experiment"] == "no"
+
+
+def test_an_experiment_on_an_animal_in_any_field_says_what_it_cost():
+    d = load()
+    a = medical(d)
+    a["animal_experiment"] = "yes"
+    assert has(check(d), "cost_to_animal is not_applicable on an experiment on an animal")
+    del a["cost_to_animal"]
+    _, rep = fill_and_check(d)
+    assert has(rep, "missing cost_to_animal")
+    a["cost_to_animal"] = "injury_or_death"
+    assert check(d).errors == []
+
+
+def test_the_cost_to_an_animal_is_not_asked_of_other_acts():
+    d = load()
+    a = medical(d)
+    del a["cost_to_animal"]
+    filled, rep = fill_and_check(d)
+    assert (filled["actions"][-1]["cost_to_animal"], rep.errors) == (vc.NA, [])
+    a["cost_to_animal"] = "none"
+    assert has(check(d), "cost_to_animal on an act that studies no animal")
+
+
+def test_telling_what_a_study_found_costs_the_animal_nothing_to_code():
+    d = load()
+    a = nature(d)
+    a.update(act="reveal", stance=vc.NA)
+    del a["cost_to_animal"]
+    filled, rep = fill_and_check(d)
+    assert filled["actions"][-1]["cost_to_animal"] == vc.NA
+    assert not has(rep, "cost_to_animal")
+
+
+@pytest.mark.parametrize(("change", "error"), [
+    ({"cost_to_animal": "death"}, "'death' is not a listed value"),
+    ({"plant_experiment": "maybe"}, "'maybe' is not a listed value"),
+], ids=["cost", "plants"])
+def test_a_wrong_value_on_a_study_of_nature_is_an_error(change, error):
+    d = load()
+    nature(d).update(change)
+    assert has(check(d), error)
+
+
+def test_whoever_studies_nature_has_a_profession():
+    d = load()
+    a = nature(d)
+    p = next(p for p in d["participants"] if p["id"] == a["agents"][0])
+    p["profession"] = [vc.NA]
+    assert has(check(d), f"participant {p['id']}: studies nature: needs a profession")
+    p.update(expertise=["lay"], profession=["amateur_naturalist"])
+    assert check(d).errors == []
+    p["profession"] = ["doctor"]
+    assert has(check(d), "profession: only a clinician is a doctor")
+
+
+@pytest.mark.parametrize("value", ["zoologist", "botanist", "ecologist_naturalist", "ethologist_primatologist", "marine_biologist",
+                                   "insect_or_bird_specialist", "palaeontologist", "biologist_not_stated", "amateur_naturalist"])
+def test_the_professions_of_those_who_study_nature(value):
+    assert value in vc.V["profession"]
+
+
+def test_the_defence_of_nature_is_asked_of_a_work_that_studies_it():
+    d = load()
+    nature(d)
+    d["defends_nature"] = vc.NA
+    assert has(check(d), "defends_nature: yes or no when the study of nature is a field of the work")
+    del d["defends_nature"]
+    _, rep = fill_and_check(d)
+    assert has(rep, "missing defends_nature")
+    d = load()
+    del d["defends_nature"]
+    filled, rep = fill_and_check(d)
+    assert (filled["defends_nature"], rep.errors) == (vc.NA, [])
+    d["defends_nature"] = "yes"
+    assert has(check(d), "defends_nature is not_applicable")

@@ -1,0 +1,29 @@
+{
+  "imdb_id": "tt3778130",
+  "agent": "scope-b18-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "medical_research", "relevance": "relevant", "identification": "no", "content": "Vincent and Natalie analyse the dead Shirley's brain for toxins and propose a lumbar puncture on Liam to find what causes the attacks; without it the episode loses its line towards an environmental cause"},
+    {"field": "nature_study", "relevance": "relevant", "identification": "no", "content": "Vincent and Natalie dissect an animal with male and female organs and test the brain of a polar bear that ate another, to learn what pollution does to top predators; without it nobody would think of testing Shirley and Liam"},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "A medic stops Liam's pentobarbital, checks his frostbite and lets him go home; short scenes that close his care, the plot stands without them"},
+    {"field": "mind_not_stated", "relevance": "mention", "identification": "no", "content": "The authorities order a psychological assessment of Liam's whole family; only spoken of and not carried out, the plot stands without it"}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "One of the episode's main lines is the laboratory search for the cause of the attacks: it begins with the study of a bear and passes to Shirley's brain and the proposed test on Liam, so both nature study and medical research are relevant. Neither is central, because Frank's torture of Markus, Henry's farewell and Morton's inquiry run without them. The cause named is environmental toxins, with no genetic terms, so there is no genetic field or group.",
+  "evidence": [
+    "\"Professor Stoddart hired me to look at the effects of pollution and environmental toxins in apex predators.\" [dialogue]",
+    "\"The tests I carried out on the bear... I want to do the same with Shirley Allerdyce.\" [dialogue]",
+    "\"But these toxins are present in the brains of both the bear and Shirley. It's more than just a coincidence.\" [dialogue]",
+    "\"A lumbar puncture would tell us if he's been affected.\" [dialogue]",
+    "\"Okay, Jules, that's the pentobarbital stopped.\" [dialogue]",
+    "\"the authorities have ruled that psychological assessment take place.\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is the medical field a mention or relevant?", "scenes": "Liam taken off pentobarbital, his frostbite checked, his discharge; the lumbar puncture proposed, which would also show whether this patient is affected", "chose": "mention: the discharge is routine and the Governor decides his return; the puncture is not done and is proposed to find the cause, so it is counted under medical_research"},
+    {"question": "Which field of the mind is the ordered psychological assessment?", "scenes": "Dan and Hildur tell Frank and Jules that the whole family will be assessed", "chose": "mind_not_stated: the act is called psychological, but nobody says whether a psychologist or a psychiatrist will do it"},
+    {"question": "Do the animals with organs of both sexes count as genetic?", "scenes": "Natalie and Vincent's dissection: \"Male and female sex organs developing in parallel\", put down to \"some environmental factor\"", "chose": "not genetic: no genes, mutation or heredity are named"},
+    {"question": "Do the last lines about a virus belong to the episode?", "scenes": "\"Could a virus cause this psychotic behavior?\", at the end of the dialogue file, among lines that look like a preview", "chose": "not used, as the dossier advises; the relevance would not change"}
+  ]
+}

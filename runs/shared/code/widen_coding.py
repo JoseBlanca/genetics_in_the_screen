@@ -28,6 +28,8 @@ def _widen_action(action: Mapping[str, Any], participants: Mapping[str, Any]) ->
         "technique_care": [NOT_APPLICABLE],
         "technique_mind": [NOT_APPLICABLE],
         "animal_experiment": "no",
+        "plant_experiment": "no",
+        "cost_to_animal": NOT_APPLICABLE,
     }
     takes_status = validate_coding.takes_practice_status(wide)
     return {**wide, "practice_status": NOT_STATED if takes_status else NOT_APPLICABLE}
@@ -51,6 +53,7 @@ def widen_facts(facts: Mapping[str, Any]) -> dict[str, Any]:
     return {
         **facts,
         "fields": fields,
+        "defends_nature": NOT_APPLICABLE,
         "participants": participants,
         "actions": [_widen_action(action, by_id) for action in facts["actions"]],
     }

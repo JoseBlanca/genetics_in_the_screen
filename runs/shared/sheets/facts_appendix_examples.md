@@ -79,6 +79,11 @@ is on the thread by S1 (b)/(c): Rhoda acts from the inherited nature the story t
 | a scientist puts a being together from corpses and brings it to life | `create`, `medical_research`, technique `not_applicable`; `genetic` only if the story puts it in genetic terms; not `medical`, and the scientist no `profession: doctor` because of it |
 | a scientist raises a dead man to prove that it can be done | `care`, field `none` (`genetic` when the story puts it in genetic terms) |
 | a woman agrees to carry a couple's child | `use`, field `none`, technique_reproduction {surrogacy}, consent coded; the IVF before it, if it drives the story, is a `create`, `reproductive`, {ivf} |
+| a zoologist follows gorillas for years, counting and drawing them | `discover`, `nature_study`, `know`, the gorillas `source`, `animal_experiment: no`, `cost_to_animal: none` |
+| she imitates their sounds to see whether they let her near | `use`, `nature_study`, `know`, `experimental: yes`, `animal_experiment: yes`, `none` |
+| a collector shoots rare birds for a museum | `damage`, `nature_study`, `know` or `acquire`, `animal_experiment: no`, `injury_or_death` |
+| a botanist waters seedlings with sea water to see which live | `use`, `nature_study`, `plant_experiment: yes`, `cost_to_animal: not_applicable` |
+| a shark kills a bather; the expert opens a caught shark and says that it is not the one | `damage`, agent the shark, `instinctive`, field `none`; `discover`, `nature_study`, `not_applicable` (found dead); `reveal`, `nature_study` |
 | a doctor helps a dying man to die, as he has asked | `damage`, `medical`, purpose `relieve`, consent `agreed` |
 | a police doctor opens a corpse; a profiler describes the killer | `discover`, field `none` |
 

@@ -16,21 +16,21 @@ THEMES_OF_MEDICINE = {
 MEDICAL_THEMES = "".join(f"| `{name}` | | {yes} | {no} | [curator 2026-12-26] |\n"
                          for name, (yes, no) in THEMES_OF_MEDICINE.items())
 edit("practitioners/practitioners.md", [
-("You describe **how the work presents each person who does genetic work**:", "You describe **how the work presents each person who does the work of a field that drives the story**\n(genetics, assisted reproduction, medicine, medical research, psychiatry, psychology, the care of animals:\nthe field or fields are given with each person) [shared §5]:"),
-("every individual who carries out, orders, pays for or argues for a\ngenetic intervention, whatever their profession.", "every individual who carries out, orders, pays for or argues for an\nintervention of genetics or assisted reproduction, whatever their profession; in the other fields lay people\nare not on the list (curator, 2026-12-26)."),
+("You describe **how the work presents each person who does genetic work**:", "You describe **how the work presents each person who does the work of a field that drives the story**\n(genetics, assisted reproduction, medicine, medical research, psychiatry, psychology, the care of animals,\nthe study of nature: the field or fields are given with each person) [shared §5]:"),
+("every individual who carries out, orders, pays for or argues for a\ngenetic intervention, whatever their profession.", "every individual who carries out, orders, pays for or argues for an\nintervention of genetics or assisted reproduction, whatever their profession; in the other fields lay people\nare not on the list (curator, 2026-12-26), but in the study of nature whoever studies is, amateurs included\n(curator, 2026-12-25)."),
 ("a geneticist is not `rigorous` because scientists are.", "a geneticist is not `rigorous` because scientists are, nor a nurse `warm`, nor a psychiatrist `cold`."),
 ("except that for a person with `capacity` `other` (who does no genetic\nwork)", "except that for a person with `capacity` `other` (who does no work\nof the field)"),
 ("In what capacity does the person do or order the genetic work? `scientist`: does research or makes beings; `clinician`: treats or tests patients;", "In what capacity does the person do or order the work of the field? `scientist`: does research or makes beings; `clinician`: treats, nurses, assesses or tests patients, minds and animals included;"),
 ("the one that matters most for their genetic work in it:", "the one that matters most for their work of the field in it:"),
 ("What decides is what the person does with genetics in the storyline, not their profession: a scientist or doctor who neither does nor orders genetic work there is `other`,", "What decides is what the person does with the field in the storyline, not their profession: a scientist or doctor who neither does nor orders the work of the field there is `other`,"),
-("explaining it or witnessing it. A person", "explaining it or witnessing it; in the other fields, treating a patient is the work itself, and one who treats and also orders is `clinician`; who does research (`medical_research`) is `scientist`, also when they are a doctor; one who both treats and does research has the value of the activity the story gives more weight, with a line in `doubts` on the other (their two activities are judged apart in the judgements; the traits here are of the person as a whole); giving a gene therapy to a patient is `clinician`. A person"),
+("explaining it or witnessing it. A person", "explaining it or witnessing it; in the other fields, treating a patient is the work itself, and one who treats and also orders is `clinician`; who does research (`medical_research`) or studies nature (`nature_study`, an amateur too) is `scientist`, also when they are a doctor; one who both treats and does research has the value of the activity the story gives more weight, with a line in `doubts` on the other (their two activities are judged apart in the judgements; the traits here are of the person as a whole); giving a gene therapy to a patient is `clinician`. A person"),
 ("The goal is the genetic work or what it serves (a cure for a child,", "The goal is the work of the field or what it serves (a cure for a child,"),
-("(to create or redesign life, to defeat death, to master nature)", "(to create or redesign life, to defeat death, to master nature or another's mind)"),
+("(to create or redesign life, to defeat death, to master nature)", "(to create or redesign life, to defeat death, to master nature or another's mind; or, in the study of nature, to keep or tame an animal the story shows as beyond control)"),
 ("The power must be sought through the genetic work;", "The power must be sought through the work of the field;"),
 ("How does the person regard their own genetic work (the genetic work they do, order or take part in, forced or not; for a parent, the genetic act; hiding", "How does the person regard their own work of the field (the work they do, order or take part in, forced or not; for a parent, the act they chose; hiding"),
 ("Does the person do the genetic work alone", "Does the person do the work of the field alone"),
 ("(a lone researcher, a private lab) or as part of a group of scientists (a lab team, a programme)?", "(a lone researcher, a private lab, a country doctor) or as part of a group of colleagues (a lab team, a programme, a ward)?"),
-("Does the person do the genetic work for an organisation (a company, an army, a state, a university, a cult)", "Does the person do the work of the field for an organisation (a company, a hospital, an army, a state, a university, a cult)"),
+("Does the person do the genetic work for an organisation (a company, an army, a state, a university, a cult)", "Does the person do the work of the field for an organisation (a company, a hospital, a museum, an army, a state, a university, a cult)"),
 ("as the consequence of their genetic work or their wrongs", "as the consequence of their work of the field or their wrongs"),
 ("Only harm that comes from the person's genetic work counts here", "Only harm that comes from the person's work of the field counts here"),
 ("other harm they do is not coded.", "other harm they do is not coded, nor a death that proper care could not prevent [shared §5]; a breach of consent and a medical error are harm, even if put right."),
@@ -40,19 +40,20 @@ edit("practitioners/practitioners.md", [
 ("1. Read the work's enrichment file, its section \"How each person doing genetic or scientific work\n   is presented\" first,", "1. Read the work's enrichment file, its section on how each person doing the work\n   is presented first,"),
 ])
 edit("warnings/warnings.md", [
-("You record **the dangers the work attaches to genetics**: the harms its story traces to what people\ndo with genetics, learn from it or believe about heredity, and the harm people do to others because\nof their genes or their making.", "You record **the dangers the work attaches to the fields that drive its story** (genetics, assisted\nreproduction, medicine, medical research, psychiatry, psychology, the care of animals: the fact coding's `fields`): the\nharms its story traces to what people do with a field, learn from it or believe about it or about\nheredity, and the harm people do to others because of their genes, their making or their treatment."),
+("You record **the dangers the work attaches to genetics**: the harms its story traces to what people\ndo with genetics, learn from it or believe about heredity, and the harm people do to others because\nof their genes or their making.", "You record **the dangers the work attaches to the fields that drive its story** (genetics, assisted\nreproduction, medicine, medical research, psychiatry, psychology, the care of animals, the study of nature: the fact coding's `fields`): the\nharms its story traces to what people do with a field, learn from it or believe about it or about\nheredity, and the harm people do to others because of their genes, their making or their treatment."),
 ("| W1 | **Any serious harm the story traces to genetics**, whether or not the work makes a point of it. A harm that would be there without the genetic element", "| W1 | **Any serious harm the story traces to a field that drives it**, whether or not the work makes a point of it. Only a field that is `central` or `relevant` drives the story: one that is a `mention` takes no entry. A harm that would be there without the field's element"),
-("| W3 | **An inherited illness,", "| W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, and the institutions that do them [shared §2]. |\n| W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it; but care kept from a patient counts, whoever keeps it (E2). A treatment, an error, neglect or arrogance that harms a patient counts; a side effect or an accident of proper care with nobody at fault does not, unless the work blames the practice or asks whether the treatment is worth its cost (E5) [shared §5]. Likewise **an inherited illness,"),
+("| W3 | **An inherited illness,", "| W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, the study of nature (an animal provoked, brought home or kept; a wild place disturbed, or opened to exploitation by its discovery; an attack by a wild animal only when the story traces it to the study; not the harm that comes because somebody ignores what a scientist warns of [curator 2026-12-27]), and the institutions that do them [shared §2]. |\n| W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it; but care kept from a patient counts, whoever keeps it (E2). A treatment, an error, neglect or arrogance that harms a patient counts; a side effect or an accident of proper care with nobody at fault does not, unless the work blames the practice or asks whether the treatment is worth its cost (E5) [shared §5]. Likewise **an inherited illness,"),
 ("**Not when genetics is only a prize:** leave out harms where genetics is something valuable", "**Not when the field is only a prize:** leave out harms where it is something valuable"),
 ("are not a reaction to genes (the germ's making and escape may still count).", "are not a reaction to genes or to treatment (a germ's making and escape may still count)."),
 ("**Not a harm the work presents as a rescue:** genetics the heroes use against the threat", "**Not a harm the work presents as a rescue:** genetics or medicine the heroes use against the threat"),
-("(\"Genetics will...\" or \"People will...\"); else `not_applicable` |", "(\"Genetics will...\", \"Doctors will...\", \"People will...\"); else `not_applicable` |\n| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` [shared §5] |"),
+("(\"Genetics will...\" or \"People will...\"); else `not_applicable` |", "(\"Genetics will...\", \"Doctors will...\", \"People will...\"); else `not_applicable` |\n| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study` [shared §5] |"),
+("`family` (parents, children, partners)", "`animals` (animals not made or altered: those studied, tested, kept or treated) · `family` (parents, children, partners)"),
 ("what genetics does or finds -> what goes wrong", "what the field does or finds -> what goes wrong"),
 ("| `framing` | `genetic`:", "| `framing` | for a danger attached to `genetic` (else `not_applicable`). `genetic`:"),
 ("whoever's plan it is; B1 is about the power over a society.", "whoever's plan it is; B1 is about the power over a society. A woman who agrees to carry a child for others is not B9."),
 ("made nature), to make people normal. A cure of a real illness is not B10.", "made nature; in the other fields, a way of being or loving), to make people normal. A cure of a real illness is not B10."),
 ("It counts when the genetic act or test leaves", "It counts when the act of the field, or a test, leaves"),
-("## 4. The warnings\n", "## 4. The warnings\n\nThose that name genetics are for the `genetic` field; those that do not hold for every field, with the\nsame code. E is for the fields other than genetics. A danger of another field that no general warning\nstates goes under `other`, in your own sentence: do not stretch a genetic warning to it [shared §5].\n"),
+("## 4. The warnings\n", "## 4. The warnings\n\nThose that name genetics are for the `genetic` field; those that do not hold for every field, with the\nsame code. E is for the fields other than genetics, F1 for the study of nature, F2 for every field. A danger of another field that no general warning\nstates goes under `other`, in your own sentence: do not stretch a genetic warning to it [shared §5].\n"),
 ("- **A8 also covers**", """- **A6, E1.** Harm from an untested treatment or a trial is A6; from accepted care, by error, haste or
   neglect, E1.
 - **B5, E3, E4.** Tested or experimented on without consent: B5, also when they were lied to. Treated or
@@ -63,6 +64,11 @@ edit("warnings/warnings.md", [
   reach; a dispute over prices with no patient harmed is still W4.
 - **Sufferers in medicine:** a patient, or a person kept from care, is `subjects`; `made_beings` only when
   the change makes them a different being.
+- **F1, A1.** F1 for a living thing that nobody made: it was there, and the study wakes, provokes, keeps or brings it home;
+  A1 when genetics made or changed it.
+- **F2, B5, B4.** F2 for animals, whatever the field that tests or studies them; B5 for people, and for beings the work treats
+  as people; B4 for beings made in order to be used. F2 needs a harm the work dwells on, regrets or argues over: insects
+  collected or rats tested with nobody minding are none.
 - **A8 also covers**"""),
 ("| D3 | People will turn on scientists and science (laws that punish the scientists included) |", """| D3 | People will turn on scientists and science (laws that punish the scientists included) |
 
@@ -74,7 +80,14 @@ edit("warnings/warnings.md", [
 | E2 | Care will be denied to those who need it, or sacrificed to what others want |
 | E3 | Treatment or confinement will be forced on people, to control or change them |
 | E4 | Those who treat will deceive their patients or abuse their trust |
-| E5 | Treatment will cost the patient too much, or will not know when to stop |"""),
+| E5 | Treatment will cost the patient too much, or will not know when to stop |
+
+**F. Nature and animals** (curator, 2026-12-27)
+
+| Code | Warning |
+|---|---|
+| F1 | Those who study nature will disturb, wake or bring home a dangerous living thing, and it will harm or kill |
+| F2 | Research will make animals suffer or die |"""),
 ("**A. What genetics makes will harm us**", "**A. What is made or done will harm us**"),
 ("**B. The powerful will use genetics against people**", "**B. The powerful will use it against people**"),
 ("**C. Genetics will change how we see people**", "**C. It will change how we see people**"),
@@ -90,7 +103,7 @@ edit("warnings/warnings_format.md", [
 ('      "framing": "genetic",\n', '      "framing": "genetic",              // not_applicable unless `field` has "genetic"\n'),
 ])
 edit("B/tags.md", [
-("The definitions and examples below are guidance,", "The same list is used for every work, whichever fields drive its story (genetics, assisted reproduction,\nmedicine, psychiatry, psychology, the care of animals): a tag is about what the story contains, and\nmany works will have few tags [shared §1].\n\nThe definitions and examples below are guidance,"),
+("The definitions and examples below are guidance,", "The same list is used for every work, whichever fields drive its story (genetics, assisted reproduction,\nmedicine, psychiatry, psychology, the care of animals, the study of nature): a tag is about what the story contains, and\nmany works will have few tags [shared §1].\n\nThe definitions and examples below are guidance,"),
 ("## 3. Genetics themes (24)", "## 3. Themes (32)"),
 ("\n## 4. Content (22)", MEDICAL_THEMES + "\n## 4. Content (22)"),
 ("| `twins` / `cloning` |", "| `medical_error` / `medical_fraud` | a surgeon misreads a test and operates for nothing → `medical_error` | he knew it was needless and wanted the fee → `medical_fraud`: he deceives |\n| `care_refused` / `health_system` | a doctor or an official turns a dying child away → `care_refused` | the child is not treated because the parents cannot pay or the list is too long → `health_system` |\n| `twins` / `cloning` |"),
