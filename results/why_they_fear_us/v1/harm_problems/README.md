@@ -25,6 +25,9 @@ Decided by the curator (2026-12-28):
 - What a made being does is unforeseen, also when it escaped. What one made as a weapon does is sought when it means
   the harm, or when somebody used it or set it loose as a weapon; without either, a weapon that got loose or out of
   control does unforeseen harm. Harm to those who practise the field is always unforeseen when a made being does it.
+- A being is changed when the act changes it, not when it is only harmed or helped by the change of another, as a
+  mother whose unborn child is infected. Where the coding does not show which, a session read the act
+  (`../inputs/changed_beings.csv`, with the reasons). Whoever an experiment is done on counts too.
 - In genetics the harm of an act of the field counts only in the cell of that act. When research leads to an attack
   with what it found, the harm of the attack is technology's, not also research's. Harm that no act of the field did
   (what a creation does) counts in each cell whose acts caused it.
@@ -44,7 +47,7 @@ deliberate when there are several; unlike in `harm`, harm to animals is seen too
 that the field's acts did not cause or that were stopped. `no_kind` (grey): the warning is only voiced, or no harm that
 counts is coded in its acts, or its intention is unclear, or it is done outside the field's work, or, in genetics, by
 an act of the other cell. Of the problems of
-all the stories, whatever their share: nature_research 26 of 80, medical_research 54 of 176, genetic_research 593 of 1273, medical_practice 66 of 105, genetic_technology 758 of 1708.
+all the stories, whatever their share: nature_research 26 of 80, medical_research 54 of 176, genetic_research 594 of 1273, medical_practice 66 of 105, genetic_technology 759 of 1708.
 In medical practice much refused care is done by others or has no harm coded.
 
 Set by the session:
