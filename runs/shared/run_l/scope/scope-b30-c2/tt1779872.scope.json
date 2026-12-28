@@ -1,0 +1,58 @@
+{
+  "imdb_id": "tt1779872",
+  "agent": "scope-b30-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no",
+     "content": "People are cloned commercially and illegally, and a genetic flaw that passes on memory in the fifth clone is hidden and suppressed; without it there are no victims, suspect, motive or hero, who is himself the fifth clone."},
+    {"field": "medical", "relevance": "mention", "identification": "no",
+     "content": "Medics are said to have saved Riley after a train accident; it is only told, and the plot does not depend on their work."},
+    {"field": "mind_not_stated", "relevance": "mention", "identification": "no",
+     "content": "In a remembered quarrel Aidan offers to refill Lauren's prescription and she answers that she is not crazy; the prescriber is not stated, and the plot stands without it."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "The fifth clone",
+     "episodes": ["tt1783806", "tt1795712", "tt1798310", "tt2044113", "tt2044111", "tt2044112", "tt2046225", "tt2044110", "tt2060644", "tt1790006", "tt1790007", "tt2044928", "tt2044929", "tt2337274"],
+     "fields": [
+       {"field": "genetic", "relevance": "central", "identification": "no",
+        "content": "Aidan's murdered clones, the cloning company's records and its concealed fifth-clone gene are the mystery and its solution; without the cloning there is no case."},
+       {"field": "mind_not_stated", "relevance": "mention", "identification": "no",
+        "content": "Lauren's prescription, in one remembered quarrel; nothing in the case changes without it."}
+     ],
+     "content": "Detective James Aidan looks for the killer of his clones, uncovers the genetic flaw that Infinity Corporation hides, and learns that he is himself the fifth clone."},
+    {"label": "Riley, an illegal clone",
+     "episodes": ["tt2044114", "tt2060644", "tt1790007"],
+     "fields": [
+       {"field": "genetic", "relevance": "central", "identification": "no",
+        "content": "Riley and four sisters are cloned in an illegal laboratory for a brothel; her past, Roger's rejection and her attack on the cloners all come from it."},
+       {"field": "medical", "relevance": "mention", "identification": "no",
+        "content": "One line: medics saved her after the train accident."}
+     ],
+     "content": "Aidan's partner tells how she was cloned illegally for a brothel and became a detective; later she is rejected as a clone and turns on the illegal cloners."}
+  ],
+  "reason": "Human cloning is the premise and the engine of season 1: the victims, the suspect, the company's motive and the hero's identity all depend on it, and uncovering the hidden fifth-clone gene is the mystery and the climax. The story puts it in genetic terms (DNA samples, DNA sequence, genetic inhibitor, fifth-clone gene), so the field is central and the group is genetics. Medicine and the care of the mind appear only in single lines. No plot of season 2 was available, so the decision rests on season 1.",
+  "evidence": [
+    "[dialogue: tt1790006] \"About 30 years ago they discovered an 'anomalous' genetic flaw... located only... in the fifth clone of a specific DNA sequence.\"",
+    "[dialogue: tt1790006] \"They inserted a genetic inhibitor which suppressed the... fifth-clone gene... and went on with business as usual.\"",
+    "[dialogue: tt2337274] \"You are the fifth clone deficiency.\" / \"You... are Aidan 5.\"",
+    "[dialogue: tt2044114] \"I was born on March 28... 2061, in a homemade lab deep in the underworld.\"",
+    "[dialogue: tt2044114] \"I should have died 3 weeks ago in a train accident but the medics saved my life.\"",
+    "[dialogue: tt2060644] \"Look, I sign the paperwork tomorrow, then we can go get your prescription refilled.\" / \"Don't talk to me like I'm crazy!\""
+  ],
+  "doubts": [
+    {"question": "Is DNA identification a plot point, so that forensics is added?",
+     "scenes": "S1E8 and S1E10: the DNA on the assassin's rifle is reported incomplete, \"a template without specific base pairs\", which rules out a clone.",
+     "chose": "No: the test identifies nobody, and it is the salt in the gunpowder residue that leads Aidan to the docks."},
+    {"question": "Does the inheritance of memory and identity make the work nature_nurture?",
+     "scenes": "S1E12 and S1E16: the fifth clone carries the original's memories by genetic coding, and they will erase the Incept protocol given to Aidan.",
+     "chose": "No: no line found sets heredity against upbringing as a question; the inherited memory is a secret to uncover."},
+    {"question": "Is Lauren's prescription psychiatric, mind_not_stated or no field?",
+     "scenes": "S1E11: Aidan speaks of refilling her prescription and she answers that she is not crazy.",
+     "chose": "mind_not_stated, mention: her answer suggests a drug for the mind, but neither the drug, the illness nor the prescriber is stated."},
+    {"question": "Does season 2 change the fields or their relevance?",
+     "scenes": "S2E1 to S2E14: only the titles are known; there is no synopsis or dialogue.",
+     "chose": "Decided from season 1; nothing assumed about season 2, whose episodes are in no storyline."}
+  ]
+}

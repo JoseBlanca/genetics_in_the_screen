@@ -1,0 +1,22 @@
+{
+  "imdb_id": "tt9256664",
+  "agent": "scope-b16-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "A terror cell brings a weaponized strain of hemorrhagic fever to Los Angeles to spray it on a crowd; without the germ weapon the main police plot goes."},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Dr. Morgan of the CDC quarantines Bradford with an infected bus passenger, follows their condition and gives Bradford an experimental vaccine; without it Bradford's storyline changes."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A germ weapon creates the threat of the episode, which counts as genetics by the rule on pathogens used as weapons. The plot itself is a manhunt and a quarantine, so the genetic field is relevant and not central. The quarantine and vaccination of Bradford are a storyline of their own, so medical is relevant too.",
+  "evidence": [
+    "[dialogue] Dr. Morgan: \"A weaponized strain of hemorrhagic fever... basically causes you to start bleeding and never stop.\"",
+    "[dialogue] Dr. Morgan: \"Add the virus to it, then spray it in a crowd.\"",
+    "[dialogue] Dr. Morgan: \"But we're gonna give you this vaccine just to make sure.\" Bradford: \"It's experimental, right?\""
+  ],
+  "doubts": [
+    {"question": "Is the germ weapon central or relevant?", "scenes": "The police hunt the men carrying the virus and one infected passenger is contained; how the strain was made is not told.", "chose": "relevant: it creates the threat and the plot is a chase and a quarantine, as in the sheet's example Cordon."},
+    {"question": "Is the experimental vaccine medical_research?", "scenes": "Morgan vaccinates Bradford: 'we're just gonna have to wait and see what happens'.", "chose": "No: an untried treatment given only to protect this patient is medical."}
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "imdb_id": "tt0156205",
+  "agent": "scope-b19-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "Bishop makes dolphin-shark hybrids and a part-human shark for the Navy; uncovering how it was made, and that it can breed, is the mystery; without it there is no creature and no story"},
+    {"field": "nature_study", "relevance": "relevant", "identification": "no", "content": "Chase tags and tracks great whites, Amanda films marine animals with a sea lion, and both examine wounds, a tooth and footage to learn what the killer is; without it nobody would defend the white shark, identify the creature or send the sea lion to find its lair"},
+    {"field": "medical_research", "relevance": "mention", "identification": "no", "content": "Chase studies why sharks do not die of cancer, and Bishop's journal on the shark immune system is burned; without it his motive is thinner but the hunt stands"},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "the town doctor treats Amanda's claw wounds; without it the plot stands"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {
+      "label": "Bishop's hybrids",
+      "episodes": ["tt5848172", "tt5848192"],
+      "fields": [
+        {"field": "genetic", "relevance": "central", "identification": "no", "content": "the making, the discovery and the destruction of the part-human shark; without it there is no storyline"},
+        {"field": "medical_research", "relevance": "mention", "identification": "no", "content": "Bishop's journal on the shark immune system and cancer is found and burned; the hunt would go on without it"},
+        {"field": "medical", "relevance": "mention", "identification": "no", "content": "the town doctor treats the wounds the creature gave Amanda; the plot stands without it"}
+      ],
+      "content": "a Navy project's part-human shark is set free after 25 years, kills islanders, is traced to its maker through his notes and is destroyed"
+    },
+    {
+      "label": "Chase's and Amanda's study of marine animals",
+      "episodes": ["tt5848172", "tt5848192"],
+      "fields": [
+        {"field": "nature_study", "relevance": "central", "identification": "no", "content": "tagging and tracking sharks, filming with a sea lion, defending the pregnant white and reading the marks of the creature; without it there is no storyline"},
+        {"field": "medical_research", "relevance": "mention", "identification": "no", "content": "Chase's search for why sharks do not die of cancer is his stated reason for studying them, but has no result"}
+      ],
+      "content": "two marine scientists study sharks and sea mammals, defend a great white blamed for the deaths and work out what the real killer is"
+    }
+  ],
+  "reason": "The plot runs on a shark given human genetic material in a Navy weapons project: it is the threat, its origin is the mystery, and its ability to breed is why it must be killed at once, so genetic is central and the group is genetics. The study of nature is a recurring element: the two protagonists tag, track and film marine animals, defend the great white and examine the evidence of the killer. The cancer study gives Chase his motive but leads to no result and the plot stands without it, and the doctor's care of Amanda is one scene, so both are mentions.",
+  "evidence": [
+    "\"So, what if Bishop was able to microinject a portion of the human genome into the early stages of a shark fetus?\" [dialogue]",
+    "\"Bishop knew that the Navy wouldn't want to keep paying to create more of the hybrids, so he built into the hybrids' genetics the ability to breed.\" [dialogue]",
+    "\"We've tagged her and we've been studying her.\" [dialogue]",
+    "\"Sharks don't die of cancer. I'm trying to find out why.\" [dialogue]",
+    "\"The material in this notebook, if it were made available, it could save millions of lives.\" [dialogue]",
+    "\"I got me a patient here.\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is medical_research relevant or a mention?", "scenes": "Chase's shark-cancer study is his stated purpose, tied to his brother's death; Bishop's journal on shark immunity is burned over his protest", "chose": "mention: it recurs as motive, but no event of the plot depends on it"},
+    {"question": "Is nature_study relevant or central?", "scenes": "the protagonists' daily work, the freed white, the reading of wounds, tooth and claw marks, the sea lion sent to the cave", "chose": "relevant: part of the plot would change, but the story is about the made creature"}
+  ]
+}

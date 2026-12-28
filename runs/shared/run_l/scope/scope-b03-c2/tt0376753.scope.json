@@ -1,0 +1,26 @@
+{
+  "imdb_id": "tt0376753",
+  "agent": "scope-b03-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "Brandauer cloned a megalodon from a frozen egg and falsely reports a DNA analysis of its teeth; without it there is no monster, no cover-up and no mystery"},
+    {"field": "medical_research", "relevance": "relevant", "identification": "no", "content": "the institute develops a cancer drug, for which the shark was cloned and must be taken alive, and Bennet is hired to study why sharks do not get cancer; without it the motive of the cloning and the conflict at sea would change"},
+    {"field": "nature_study", "relevance": "relevant", "identification": "no", "content": "Sven compares the teeth left in the victims and names the species, Brandauer disputes it as a fossil, and the institute gives a talk on sharks; without it the dispute over whether the shark exists, which leads to the cover-up, would change"},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "at the end a cancer clinic in Chicago is contacted for Carlos's ill wife; without it the plot stands"}
+  ],
+  "groups": ["genetics", "forensics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The threat is a cloned megalodon that escaped from an institute; uncovering the cloning is the mystery and the fight over the clone is the climax, so genetics is central. The clone was made for a cancer drug, which gives the scientist her motive throughout: medical research is relevant. Identifying the killer animal from its teeth moves the first half, and the DNA analysis asked for to settle it, reported falsely, is a plot point.",
+  "evidence": [
+    "\"Brandauer extracted a gene from the egg and cloned a megalodon with it.\" [dialogue]",
+    "\"We are so insanely close on the new cancer drug, we are only missing one short genetic code sequence.\" [dialogue]",
+    "\"Surely there is a process, to determine how old the teeth are and whether they come from the same shark.\" / \"DNA analysis.\" [dialogue]",
+    "\"This tooth comes from a shark, who killed the boy.\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is medical_research central or relevant?", "scenes": "The shark was cloned for the cancer drug, and Brandauer wants it alive for samples in the climax", "chose": "relevant: it gives the motive, but the plot runs on the cloned shark and its concealment"},
+    {"question": "Is nature_study more than a mention?", "scenes": "Sven, a layman, matches the two teeth, names the species and argues from their colour that the shark is alive; the institute's talk on sharks", "chose": "relevant: the identification starts the dispute that leads to the cover-up"},
+    {"question": "Does a DNA analysis of an animal's teeth, never really performed, count for forensics?", "scenes": "Sven asks for it to show that one living shark killed his wife and the boy; Brandauer gives false data; Bennet finds that it was not done", "chose": "yes: it is asked for to identify the killer, and its falsification is a turning point"}
+  ]
+}

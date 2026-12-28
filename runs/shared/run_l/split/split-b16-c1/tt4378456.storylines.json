@@ -1,0 +1,40 @@
+{
+  "imdb_id": "tt4378456",
+  "agent": "split-b16-c1",
+  "basis": "units",
+  "storylines": [
+    {
+      "label": "Regeneration",
+      "kind": "arc",
+      "episodes": ["tt4471892", "tt5004000", "tt5003998", "tt5003980", "tt5003982", "tt5003996", "tt5004006", "tt5004010", "tt5003978", "tt5003984"],
+      "conflict": "Otto Goodwin brings a murdered sheriff back to life by recoding his cells without asking him, and the regenerated man fights to be a person and a father, not the twins' property, while the secret threatens to come out and Connor Graff takes over the work to live for centuries, at the cost of those it is tried on."
+    },
+    {
+      "label": "Mary's cure",
+      "kind": "arc",
+      "episodes": ["tt4471892", "tt5004000", "tt5003998", "tt5003982", "tt5003996", "tt5004006", "tt5004010"],
+      "conflict": "Mary Goodwin is dying of a blood cancer that chemotherapy no longer stops, and her only hope is an untried treatment with the recoded blood of a donor who was never asked and whom her brother wants to keep only as long as the cure needs him."
+    },
+    {
+      "label": "Ep 6 \"Palimpsest\"",
+      "kind": "episode",
+      "episodes": ["tt5003996"],
+      "conflict": "Dr. Lesueur, an illegal surgeon, abducts an escort he loves to turn her into a 'beautiful monster' by operations that have killed other women, and Jimmy and Duval must find her before he finishes."
+    }
+  ],
+  "left_out": [
+    {"story": "DNA against the secret", "why": "not a storyline of its own: the FBI's DNA findings (tt5003998, tt5004010, recalled in tt5003978) are moves in the struggle over the regenerated men and their secret, so they belong to the arc Regeneration, where their actions are coded"},
+    {"story": "Liz Kenyon", "why": "the plot is a series of heroin murders; no act of psychology drives it: the killings are not presented as therapy, and her profession only explains how the victims are chosen and how she is found (tt5003980)"},
+    {"story": "Kenyon's past stay in an institution", "why": "only a mention: reported in a line (tt5003980)"},
+    {"story": "Jimmy questioned about his mind in hospital", "why": "a scene is not enough: it delays his warning, but the plot of tt5003982 stands without it"},
+    {"story": "Duval, disbelieved, sent for a 72-hour psychiatric hold", "why": "a scene is not enough: no psychiatrist appears and he is freed on the way (tt5003978, tt5003984); it is a consequence inside the arc Regeneration"},
+    {"story": "Alexa steals Otto's regeneration code; a prisoner's radiation treatment", "why": "only a mention, in tt5004004, which has no episode dossier; the theft is a step of the arc Regeneration, the radiation only the pretext for an escape"}
+  ],
+  "doubts": [
+    {"question": "Are Regeneration and Mary's cure one storyline or two?", "chose": "two arcs: the struggle against the cancer is settled in tt5004006, while the struggle over the regenerated and the process goes on to the end with other people at stake", "alternative": "one arc, since the donor is regenerated only to cure Mary and the same acts often serve both"},
+    {"question": "Is DNA against the secret a storyline of its own, as the prompt's list of fields has it?", "chose": "no: the DNA findings are moves in the arc Regeneration (Duval learns who Jimmy is; Albert Lin is linked to the process)", "alternative": "a separate arc: tt5003998, tt5004010, tt5003978"},
+    {"question": "Is Dr. Lesueur's episode on a field?", "chose": "yes: his operations on healthy captives to change them drive the plot, and an operation tried on healthy people to change them is medical_research by the sheet", "alternative": "leave it out as a crime story, since no source calls the operations an experiment"},
+    {"question": "Does Regeneration include tt5004004 (episode 7), which the prompt's list of fields names and where Alexa steals the code?", "chose": "not listed: it has no episode dossier, and an arc lists only the episodes that have one", "alternative": "write its dossier and add it between tt5003996 and tt5004006"},
+    {"question": "Does tt5003980 (episode 4), whose case is the Kenyon murders, belong to Regeneration?", "chose": "yes: the process is explained to Duval, and whether he accepts the regenerated man as his father frames the episode", "alternative": "leave it out of the arc"}
+  ]
+}

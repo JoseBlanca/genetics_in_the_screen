@@ -1,0 +1,78 @@
+# Adjudications, practitioners-b34-adj
+
+- tt6135682, AN, Jackal's spider army, attitude_to_own_work: coder 1 not_shown; coder 2 committed; settled committed (coder 2): perseveres with the serum after the samples are wrecked, on her own body: more than merely doing the work.
+- tt6135682, AN, Jackal's spider army, organisation: coder 1 not_shown; coder 2 independent; settled independent (coder 2): works on her own decision, for no organisation or patron.
+- tt6135682, CC, Lizard, fixation: coder 1 obsessive; coder 2 not_shown; settled not_shown (coder 2): he begs Norman to stop and yields under pressure; that is the coercion, not a goal put before everything.
+- tt6135682, GW, Rhino, fate_as: coder 1 reward; coder 2 neither; settled reward (coder 1): mixed fate: the gain (Aleksei restored) follows from her deeds, which the sheet makes reward.
+- tt6135682, GW, Synthetic symbiote and Dark Goblin, fate_as: coder 1 reward; coder 2 neither; settled reward (coder 1): mixed fate: the gain (Norman beaten) is won by the students' own reversal, hers included.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, capacity: coder 1 other; coder 2 scientist; settled other (coder 1): he comes to help and rejects his father; no source puts him among the students who built or reversed the machine.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, fixation: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, overreach: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, attitude_to_own_work: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, warmth: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, mental_state: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, manner: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, practical_sense: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, life_outside_work: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, method: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, works_with: coder 1 not_applicable; coder 2 team; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, organisation: coder 1 not_applicable; coder 2 not_shown; settled not_applicable (coder 1): follows from capacity other.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, fate: coder 1 not_shown; coder 2 mixed; settled not_shown (coder 1): the sources leave him at the break with his father and do not tell his own end.
+- tt6135682, HA, Synthetic symbiote and Dark Goblin, fate_as: coder 1 not_shown; coder 2 neither; settled not_shown (coder 1): follows from fate not_shown.
+- tt6135682, JJ, Ep S1E11 "Halloween Moon", overreach: coder 1 not_shown; coder 2 overreaching; settled not_shown (coder 1): no warning is put to him before the test, and reporting a success is his commitment, coded there; the wish for limitless power is Norman's.
+- tt6135682, MI, Lizard, capacity: coder 1 clinician; coder 2 scientist; settled scientist (coder 2): his part is working out the cure in the laboratory; the story gives that more weight than giving it.
+- tt6135682, MI, Rhino, capacity: coder 1 clinician; coder 2 scientist; settled scientist (coder 2): makes the antidotes from the sequencing analysis, the same work as Anya's, whom both code scientist.
+- tt6135682, MI, Synthetic symbiote and Dark Goblin, fate_as: coder 1 reward; coder 2 neither; settled reward (coder 1): mixed fate: the gain follows from his deeds (he frees Gwen, the students undo the machine).
+- tt6135682, MX, Rhino, capacity: coder 1 scientist; coder 2 authority; settled authority (coder 2): in the storyline he decides on the treatment; the cure is made by others from his earlier research, and he refuses to help.
+- tt6135682, MX, Rhino, fixation: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, overreach: coder 1 measured; coder 2 not_shown; settled not_shown (coder 2): refusing Warren over an accusation under investigation is no limit he sets to his own work.
+- tt6135682, MX, Rhino, warmth: coder 1 warm; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, mental_state: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, manner: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, practical_sense: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, life_outside_work: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, method: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, works_with: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity authority.
+- tt6135682, MX, Rhino, remorse: coder 1 shown; coder 2 not_shown; settled not_shown (coder 2): no harm of his own in this storyline; what he regrets hurting comes from the symbiote work.
+- tt6135682, MX, Rhino, changes of attitude_to_own_work: coder 1 regretful (after his dismissal, when the cured boy turns into the Rhino again); coder 2 none; settled regretful (after his dismissal, when the cured boy turns into the Rhino again) (coder 1): after doubting but going on, he gives up: "I'm done. Maybe this is for the best".
+- tt6135682, MX, Synthetic symbiote and Dark Goblin, fixation: coder 1 obsessive; coder 2 not_shown; settled obsessive (coder 1): after several "terrible" mistakes he goes on in secret, on himself and among students: cannot stop when he should.
+- tt6135682, MX, Synthetic symbiote and Dark Goblin, method: coder 1 not_shown; coder 2 rigorous; settled rigorous (coder 2): tests the suit for weaknesses and will not publish before it is safe: no claim before the evidence.
+- tt6135682, NO, Lizard, overreach: coder 1 overreaching; coder 2 not_shown; settled not_shown (coder 2): Connors's pleas are protest, not a warning of danger to others; he uses the change for jobs, with no larger power sought.
+- tt6135682, NO, Lizard, attitude_to_own_work: coder 1 not_shown; coder 2 committed; settled not_shown (coder 1): he hides the work and blames Connors for it; hiding the work is not committed.
+- tt6135682, OT, Ep S2E18 "Cloak and Dagger", fate: coder 1 unchanged; coder 2 success; settled success (coder 2): Stone is beaten and he keeps the body he took, which is what he wants.
+- tt6135682, OT, Jackal's spider army, organisation: coder 1 not_applicable; coder 2 against; settled not_applicable (coder 1): he does no work of the field, for the Academy or against it.
+- tt6135682, OT, Lizard, capacity: coder 1 clinician; coder 2 scientist; settled scientist (coder 2): his part turns on making the cure from the data (his genius, his calculations); injecting it follows.
+- tt6135682, OT, Lizard, organisation: coder 1 not_shown; coder 2 independent; settled not_shown (coder 1): Norman asks him for the cure and gives the data, so not independent; he declines the post, so not aligned.
+- tt6135682, OT, Lizard, fate_as: coder 1 neither; coder 2 punishment; settled punishment (coder 2): Max's trust is lost over the dangerous, untested cure he was urged to test, though Norman tainted the data.
+- tt6135682, OT, Rhino, method: coder 1 not_shown; coder 2 intuitive; settled not_shown (coder 1): confidence alone; the search itself runs through every formula.
+- tt6135682, OT, Rhino, works_with: coder 1 not_shown; coder 2 team; settled not_shown (coder 1): the exchange with Max is about the computer; how the cure was worked out is not shown.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", capacity: coder 1 clinician; coder 2 other; settled other (coder 2): the fields are genetic and medical_research; undoing the effects of the work is not the work.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", fixation: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", overreach: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", attitude_to_own_work: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", warmth: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", mental_state: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", manner: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", practical_sense: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", life_outside_work: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", method: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", works_with: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Ep S2E5 "School of Hard Knocks", organisation: coder 1 not_shown; coder 2 not_applicable; settled not_applicable (coder 2): follows from capacity other.
+- tt6135682, PP, Jackal's spider army, attitude_to_own_work: coder 1 not_shown; coder 2 committed; settled committed (coder 2): defends the treatment when reproached.
+- tt6135682, PP, Jackal's spider army, organisation: coder 1 not_shown; coder 2 independent; settled independent (coder 2): studies his powers on his own account, for nobody.
+- tt6135682, PP, Lizard, method: coder 1 not_shown; coder 2 rigorous; settled rigorous (coder 2): Spider-Man urges a test before the cure is used.
+- tt6135682, PP, Lizard, fate: coder 1 success; coder 2 mixed; settled mixed (coder 2): Connors is restored, but Otto is lost to Norman.
+- tt6135682, PP, Lizard, fate_as: coder 1 reward; coder 2 neither; settled reward (coder 1): mixed fate: the gain follows from the heroes' insistence on saving Connors.
+- tt6135682, PP, Rhino, fate_as: coder 1 reward; coder 2 neither; settled reward (coder 1): mixed fate: the gain (the victims cured) follows from the team's deeds.
+- tt6135682, SW, Rhino, capacity: coder 1 authority; coder 2 scientist; settled scientist (coder 2): he changes people himself with the Jackal's formula: makes beings, not only orders it.
+- tt6135682, SW, Rhino, fixation: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, attitude_to_own_work: coder 1 committed; coder 2 not_shown; settled not_shown (coder 2): the line is about the fights as a show, not about changing people.
+- tt6135682, SW, Rhino, warmth: coder 1 not_applicable; coder 2 cold; settled cold (coder 2): treats the people he changes as material for a show.
+- tt6135682, SW, Rhino, mental_state: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, manner: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, practical_sense: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, life_outside_work: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, method: coder 1 not_applicable; coder 2 not_shown; settled not_shown (coder 2): follows from capacity scientist, with no ground for a value.
+- tt6135682, SW, Rhino, works_with: coder 1 not_applicable; coder 2 alone; settled alone (coder 2): only controlled victims around him, which the sheet counts as alone.
+
+No agreed value was reopened.

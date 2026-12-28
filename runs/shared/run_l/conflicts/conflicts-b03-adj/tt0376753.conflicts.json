@@ -1,0 +1,205 @@
+{
+  "imdb_id": "tt0376753",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the cloned megalodon kept alive whatever lives it costs",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "BR",
+        "MB"
+      ],
+      "victims": [
+        "WI",
+        "CO",
+        "DI",
+        "HA",
+        "BR"
+      ],
+      "acts": [
+        1,
+        10,
+        12
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          16,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "BR member_of MB"
+          ],
+          "abstract": [
+            "ID"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Brandauer fakes the DNA analysis to hide the living shark",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "BR"
+      ],
+      "victims": [
+        "BE",
+        "HA"
+      ],
+      "acts": [
+        10
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          9,
+          10,
+          11,
+          16
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "BE works_under BR"
+          ],
+          "abstract": [
+            "KN"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-B1",
+      "conflict": "the police chief wants the shark alive to save his ill wife",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "community",
+          "at_stake": "the lives the shark will take if it is spared",
+          "bearers": [
+            "HA",
+            "BE"
+          ],
+          "acts": [
+            14,
+            17
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "partner",
+          "at_stake": "his gravely ill wife's life",
+          "bearers": [
+            "CA"
+          ],
+          "acts": [
+            15
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          12,
+          14,
+          15,
+          17
+        ],
+        "dossier": [
+          "\"But he can save Mariela's life!\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "CA partner_of MA"
+            ],
+            "abstract": [
+              "KC"
+            ]
+          }
+        ],
+        "others": "community",
+        "manner": "not_applicable"
+      }
+    }
+  ],
+  "doubts": [
+    "MT-B1: Carlos's plea is one line in the climax and how far he accepts the danger to others is not told; no entry is the alternative.",
+    "MT-B1, remainder no: the wife is offered another chance, the clinic in Chicago (not in the facts).",
+    "MV-welfare, vice: recklessness fits the making and the escape, ruthlessness the silence and the capture ('Progress demands its victims').",
+    "No MV-received_order: 'Then progress must be stopped' and 'We know his creator now' answer the lives lost and do not call the making wrong in itself."
+  ],
+  "adjudication": [
+    {
+      "code": "MT-B1",
+      "conflict": "the police chief wants the shark alive to save his ill wife",
+      "issue": "code",
+      "analyst_1": "MT-B1",
+      "analyst_2": "MT-B3",
+      "decision": "MT-B1",
+      "reason": "The count (one life against beating cancer) is argued only by Brandauer, whom the work condemns, so K5 does not grant it; the one granted plea is Carlos's, for his own wife (action 15; the enrichment has him apologise at the end), and his own against outsiders is MT-B1."
+    },
+    {
+      "code": "MT-B1",
+      "conflict": "the police chief wants the shark alive to save his ill wife",
+      "issue": "centrality",
+      "analyst_1": "secondary",
+      "analyst_2": "central (as MT-B3)",
+      "decision": "secondary",
+      "reason": "Carlos's side is one plea in the climax (action 15); what launches and resolves the plot is the institute's making, hiding and keeping of the shark (actions 1, 10, 12, 17), which the two violations hold."
+    }
+  ]
+}

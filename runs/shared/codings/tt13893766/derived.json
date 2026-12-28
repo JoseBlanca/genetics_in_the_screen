@@ -1,0 +1,221 @@
+{
+ "imdb_id": "tt13893766",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "neutral",
+   "working": {
+    "tier": 1,
+    "pos": 6,
+    "neg": 1,
+    "elements": [
+     2,
+     3,
+     4,
+     6,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "positive",
+   "portrayal": "mixed",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 7,
+    "neg": 1,
+    "elements": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12
+    ]
+   }
+  }
+ ],
+ "count_check": "positive",
+ "science_valence": "positive",
+ "overall_portrayal": "positive",
+ "working": {
+  "tier": 1,
+  "pos": 6,
+  "neg": 1,
+  "elements": [
+   2,
+   3,
+   4,
+   6,
+   10,
+   11
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "PR",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "BR",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "LA",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "PR",
+   "field": "genetic",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "corporation",
+   "rationale": [
+    2,
+    "PR"
+   ]
+  },
+  {
+   "participant": "BR",
+   "field": "genetic",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-possession: the company fires Pruitt and keeps the research he made",
+    "MV-welfare: Bressadyne shelves the Parkinson's cure because treatment pays more",
+    2,
+    3,
+    "BR"
+   ]
+  },
+  {
+   "participant": "LA",
+   "field": "genetic",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "commercial"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-possession: the company fires Pruitt and keeps the research he made",
+    "MV-welfare: Bressadyne shelves the Parkinson's cure because treatment pays more",
+    3,
+    "LA"
+   ]
+  },
+  {
+   "participant": "PR",
+   "field": "medical_research",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "corporation",
+   "rationale": [
+    2,
+    "PR"
+   ]
+  },
+  {
+   "participant": "BR",
+   "field": "medical_research",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-knowledge: Bressadyne edits the minutes that show why the cure was shelved",
+    "MV-possession: the company fires Pruitt and keeps the research he made",
+    "MV-welfare: Bressadyne shelves the Parkinson's cure because treatment pays more",
+    2,
+    3,
+    5,
+    "BR"
+   ]
+  },
+  {
+   "participant": "LA",
+   "field": "medical_research",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "commercial"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-possession: the company fires Pruitt and keeps the research he made",
+    "MV-welfare: Bressadyne shelves the Parkinson's cure because treatment pays more",
+    3,
+    "LA"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner BR [not_applicable]: role: its genetic acts as agent (['halt']) match no D11 clause",
+   "practitioner LA [not_applicable]: role: its genetic acts as agent (['halt']) match no D11 clause",
+   "practitioner BR [not_applicable]: role: its medical_research acts as agent (['conceal', 'halt']) match no D11 clause",
+   "practitioner LA [not_applicable]: role: its medical_research acts as agent (['halt']) match no D11 clause"
+  ]
+ }
+}

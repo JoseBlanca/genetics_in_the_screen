@@ -1,0 +1,249 @@
+{
+ "imdb_id": "tt0290884",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Scott's greed looses the scorpions and keeps them alive at the cost of lives",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "SC",
+    "RC"
+   ],
+   "victims": [
+    "PA",
+    "JK",
+    "PS",
+    "JR",
+    "SC"
+   ],
+   "acts": [
+    3,
+    5,
+    11
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     13,
+     15
+    ],
+    "dossier": [
+     "People died because of your greed."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "SC works_under RC"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "Scott steals the team's specimens for a rival company",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "SC",
+    "RC"
+   ],
+   "victims": [
+    "PS",
+    "JR"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     5,
+     9,
+     11,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "theft",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "SC works_under RC"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Scott kills the security man who finds him",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "SC"
+   ],
+   "victims": [
+    "FR"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "a new species made against disease turns on people",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "no new species made from fossil DNA",
+     "bearers": [],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "many_people",
+     "at_stake": "a remedy against disease",
+     "bearers": [
+      "PS",
+      "JR"
+     ],
+     "acts": [
+      1
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     7,
+     8,
+     9,
+     12
+    ],
+    "dossier": [
+     "Scott, what we've built kills people."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "Scott does not mean to free the scorpions (turbulence breaks the jars), but the work lays the deaths to his greed.",
+  "Holding the survivors at gunpoint (11) is kept inside the greed entry; MV-freedom is the alternative.",
+  "Fred's killing: near the boundary of ordinary violence over a prize (sheet §3).",
+  "MT-A1 rests on the catastrophe alone: nobody calls the making wrong in itself, and the theft shares in the cause.",
+  "The rival corporation is a violator because it commissions the theft; its fate is not told."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Scott's greed looses the scorpions and keeps them alive at the cost of lives",
+   "issue": "participants",
+   "analyst_1": "victims without SC",
+   "analyst_2": "victims with SC",
+   "decision": "with SC",
+   "reason": "Scott dies by the queen he keeps alive (fact 13), and a wrongdoer killed by their own creation is a victim (§7)."
+  },
+  {
+   "code": "MV-possession",
+   "conflict": "Scott steals the team's specimens for a rival company",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central",
+   "decision": "central",
+   "reason": "The theft launches the plot by breaking the jars (facts 3, 5) and returns when Scott holds the survivors to keep a specimen to sell (11)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Scott kills the security man who finds him",
+   "issue": "presence",
+   "analyst_1": "no entry (ordinary violence over a prize)",
+   "analyst_2": "entry, secondary",
+   "decision": "kept, secondary",
+   "reason": "Fred is killed so that the theft of the engineered creatures can go on, and the struggle releases them (facts 4, 5): it is done to use the genetic product, and a killing the work shows stays separate (K7)."
+  }
+ ]
+}

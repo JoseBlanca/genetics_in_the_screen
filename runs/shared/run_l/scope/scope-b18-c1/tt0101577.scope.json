@@ -1,0 +1,44 @@
+{
+  "imdb_id": "tt0101577",
+  "agent": "scope-b18-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "Jenner, with government money, engineers a human-chimpanzee hybrid (Chad) and perfects the process; without it there is no killer, no cover-up, no investigation and no final scene of infant hybrids."},
+    {"field": "reproductive", "relevance": "relevant", "identification": "no", "content": "The Jenner Clinic gives private fertility treatment and Jenner plans to have a patient carry a hybrid; without it the front that brings Tracy there, the supply of women for the hybrids and Forester's motive for shooting Chad would go."},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "Tracy nurses in a London accident and emergency department before changing job; no case is told and the plot stands without it."}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {
+      "label": "The hybrids",
+      "episodes": ["tt1698824", "tt1698825", "tt1698826", "tt1698827"],
+      "fields": [
+        {"field": "genetic", "relevance": "central", "identification": "no", "content": "The making, captivity, escape and cover-up of the human-chimpanzee hybrid, and the production of more; without it there is no story."}
+      ],
+      "content": "A secret, government-funded project makes a human-chimpanzee hybrid that massacres the clinic; a journalist uncovers it while an official hides it and carries it on."
+    },
+    {
+      "label": "The fertility clinic",
+      "episodes": ["tt1698824", "tt1698827"],
+      "fields": [
+        {"field": "reproductive", "relevance": "relevant", "identification": "no", "content": "Private fertility treatment of women, some of them intended without their knowledge to carry hybrids; it is the front of the project and gives Forester his motive."},
+        {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "The patients are the intended surrogates of the next hybrids; without this the clinic would have no hidden purpose."}
+      ],
+      "content": "Tracy takes a post at a private fertility clinic whose patients, Mrs Forester among the first, are to carry the next hybrids."
+    }
+  ],
+  "reason": "The story runs on a genetically engineered human-chimpanzee hybrid: he is the killer, his origin is the mystery, and the project's survival is the ending, so genetic is central and the group is genetics. The fertility clinic is the setting and front of the project, the source of its intended surrogates and of the motive for Chad's death, so reproductive is relevant. Hospital nursing is only background. The hybrids are meant as a labour and military species, not to improve a people's heredity, so eugenics does not apply, and nothing in the sources asks about heredity against upbringing.",
+  "evidence": [
+    "[enrichment, from wikipedia_en] \"after many failed attempts produces one living hybrid, which he cannot repeat\"",
+    "[episode dossier tt1698826, from enrich_1] \"His inquiry uncovers Dr Jenner's past, with details of a genetic engineering experiment begun a decade ago\"",
+    "[episode dossier tt1698827, from wikipedia_en] \"Dr Jenner had recently perfected the process and planned to use a patient, Mrs Forester, as one of the first surrogates for the next hybrids\"",
+    "[episode dossier tt1698824, from wikipedia_en] \"The clinic treats women struggling to conceive\"",
+    "[dossier] \"Tracy Pickford (Emer Gillespie) leaves her position as a nurse in a busy Accident and Emergency department in London\""
+  ],
+  "doubts": [
+    {"question": "Is reproductive relevant, or a mention, since the fertility work may be only a front and no technique is described?", "scenes": "Part 1: Tracy's work at the clinic; flashbacks: Mrs Forester chosen to carry a hybrid; Forester shoots Chad.", "chose": "relevant: the clinic really treats patients, and part of the plot (Tracy's arrival, the intended surrogates, Forester's revenge) changes without it."},
+    {"question": "Do the intended medical experimentation on the hybrids, the 'live animals for research' and the order to dissect Chad alive make medical_research a field?", "scenes": "Liawski's account of the purposes; the secure room; Jenner's order in the flashbacks.", "chose": "Not listed: medical experimentation is only a planned use, no source says what is done with the chimpanzees, and the dissection belongs to the genetic project."},
+    {"question": "Is making a new species for slave labour eugenics?", "scenes": "Liawski tells Peter and Rhomer what the hybrids are for.", "chose": "No: it does not aim to improve a people's or a line's heredity or to rid it of a trait; genetics only."}
+  ]
+}

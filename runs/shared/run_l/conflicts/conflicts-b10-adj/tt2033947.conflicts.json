@@ -1,0 +1,197 @@
+{
+ "imdb_id": "tt2033947",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the Doctor's weaponised Ebola against India",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "DOC"
+   ],
+   "victims": [
+    "MIN",
+    "VIL",
+    "IND"
+   ],
+   "acts": [
+    1,
+    2,
+    3,
+    5,
+    13
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     13,
+     15,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KVI"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the Doctor seizes and kills Mahfouz, who has the cure",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "DOC"
+   ],
+   "victims": [
+    "MAH"
+   ],
+   "acts": [
+    8,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KCU"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Aazaan gives his life to bring the girl with the cure to India",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the girl's life and the cure for India",
+     "bearers": [
+      "AAZ"
+     ],
+     "acts": [
+      12,
+      15
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "his own life",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     9,
+     12,
+     15,
+     16
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "KCU"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare (virus): the village test (action 3) could be an MV-dignity entry of its own; kept inside as a step toward the weapon",
+  "MV-welfare (virus): the Doctor's own fate is not told; defeated because the vaccine foils the plan",
+  "MV-welfare (virus): the viruses against Arabs and Jews (action 2) are one line of a briefing, and their targets are not participants",
+  "MV-welfare (Mahfouz): the facts give no motive; claimed_good none and vice ruthlessness follow the wrong the killing serves",
+  "MT-D1: thin dossier ('Aazaan dies saving the girl'); no hesitation is told, so implicit",
+  "Sam Sharma's treason and the shooting of Aafreen (action 14, agent not stated) open no entry"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-dignity",
+   "conflict": "the virus tried out on the people of an African village",
+   "issue": "presence",
+   "analyst_1": "MV-dignity, secondary, DOC against VIL",
+   "analyst_2": "no entry: a step toward the weapon, inside MV-welfare",
+   "decision": "dropped; action 3 stays in the virus entry",
+   "reason": "The enrichment knows the test only from one line ('had tested his virus in some African village') and describes no scene of it, so it is a step toward the same violator's weapon that the work does not weigh on its own (K7)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the Doctor's weaponised Ebola against India",
+   "issue": "participants",
+   "analyst_1": "victims MIN, IND",
+   "analyst_2": "victims MIN, VIL, IND",
+   "decision": "MIN, VIL, IND",
+   "reason": "Action 3 gives the villagers an intended bodily harm from the virus, and with the dignity entry dropped they are victims of this wrong."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Aazaan gives his life to bring the girl with the cure to India",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose: many_people",
+   "analyst_2": "pole 1 whose: community",
+   "decision": "community",
+   "reason": "The dossier has an Indian army officer carrying the cure to his own country, so those who gain are his community, not unrelated people weighed by a count."
+  }
+ ]
+}

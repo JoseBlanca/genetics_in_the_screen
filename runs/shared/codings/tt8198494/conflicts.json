@@ -1,0 +1,203 @@
+{
+ "imdb_id": "tt8198494",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "ZoomCo's untested drink turns drinkers into monsters",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "ZC"
+   ],
+   "victims": [
+    "AR",
+    "ST"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     4,
+     6,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "ZoomCo covers up what its drink does",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "ZC",
+    "FI",
+    "ST"
+   ],
+   "victims": [
+    "TW",
+    "AR"
+   ],
+   "acts": [
+    5,
+    6,
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "FI member_of ZC"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "Archie: expose the drink on television or keep silent and save the plant's jobs",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the plant and its hundreds of jobs",
+     "bearers": [
+      "AR",
+      "FI"
+     ],
+     "acts": [
+      7,
+      8
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "a_people",
+     "at_stake": "that the town learns what the drink did",
+     "bearers": [
+      "AR",
+      "DI"
+     ],
+     "acts": [
+      4
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     4,
+     7,
+     8,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KN"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare: the effect was unintended ('our mistake') and temporary; coded because the drink was given to people who did not know and the harm launches the plot.",
+  "MV-welfare and MV-knowledge, outcome: defeated because Archie makes the company pay for a health centre; unpunished (welfare) or prevails (knowledge) were the alternatives, since the town never learns.",
+  "MV-knowledge claimed_good: the jobs Fisk names when he asks for the last bottle are recorded in MT-A2; the appendix's usual claimed good of a cover-up is one's own welfare.",
+  "MT-A2 or MT-E3: Archie weighs the scandal against the town's jobs, not mercy for the company, so MT-A2.",
+  "MT-A2 answer: compromise was the alternative (the company pays), but the truth itself is given up.",
+  "MT-A2 pole 2: Archie's own wish to expose the company has no action in the facts; action 4 (Dilton) is cited."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "ZoomCo covers up what its drink does",
+   "issue": "participants",
+   "analyst_1": "violators ZC, FI, ST",
+   "analyst_2": "violators ZC, FI",
+   "decision": "ZC, FI, ST",
+   "reason": "The facts make Stevenson an agent and a beneficiary of the concealment (action 5, 'ZoomCo pays Stevenson to call it a hoax'), and one who willingly takes part counts as a violator (§7) even if he is a victim of the drink in the other entry."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "ZoomCo covers up what its drink does",
+   "issue": "claimed_good",
+   "analyst_1": "none",
+   "analyst_2": "welfare (the jobs Fisk names)",
+   "decision": "none",
+   "reason": "§7 gives a cover-up the claimed good of the wrong it protects, here money (facts: motive wealth on actions 1, 5, 6 and 7); the jobs are pleaded to Archie only at the end and are the first pole of MT-A2."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "Archie: expose the drink on television or keep silent and save the plant's jobs",
+   "issue": "participants",
+   "analyst_1": "pole 1 bearers AR, FI (acts 7, 8)",
+   "analyst_2": "pole 1 bearer AR (act 8)",
+   "decision": "AR, FI (acts 7, 8)",
+   "reason": "Fisk argues for this pole in a scene: he 'asks to buy it, saying the new plant would close with hundreds of jobs' (enrichment)."
+  }
+ ]
+}

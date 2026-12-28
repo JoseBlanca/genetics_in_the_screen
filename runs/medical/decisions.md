@@ -108,3 +108,13 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     4. *Planet of the Apes*, in the medical works and in the naturalists' list, is coded again with the full rules; the new coding stands for both groups
        and the old one stays in git (`da937e2c`).
     The rules were frozen with these changes, before the evidence of the 100 works.
+17. **Psychiatrists and psychologists** (2026-12-27). The curator accepted the session's five points, and the search starts the same night; the coding comes after batch 7 of genetics.
+    1. Two lists of 100 works, not the 150 first planned, to match the medical and naturalists' lists: 61 central + 39 relevant each, same periods, if there are enough.
+    2. Counsellors go with the psychologists, marked.
+    3. Therapists whose profession is never stated go in neither list, and are kept in a list of their own.
+    4. Profilers out, unless they treat somebody or experiment on them (approved on 24 December).
+    5. A work with both professions may be in both lists; it is coded once.
+    Method (the session's): one draw for both lists, that of the medical and naturalists' draws, with seed 20270501 and the groups and rates planned for the mind
+    (`selection/scripts/effort.py`); no work is added by hand or selected for how it turns out. Folder `runs/mind/`.
+    Outcome (2026-12-28): both lists complete, 189 different works, 11 in both. In 40 of the psychologists' works the psychology is done by a psychiatrist or by somebody else, nearly always an experiment:
+    whether they stay is open (`runs/mind/handoff.md`).

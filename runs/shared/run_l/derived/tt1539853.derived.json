@@ -1,0 +1,234 @@
+{
+ "imdb_id": "tt1539853",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 5,
+    "elements": [
+     3,
+     4,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "field": "medical",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 3,
+    "neg": 0,
+    "elements": [
+     5,
+     6,
+     17
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "mixed",
+   "portrayal": "mixed",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 1,
+    "elements": [
+     1,
+     4,
+     6
+    ]
+   }
+  }
+ ],
+ "count_check": "negative",
+ "science_valence": "negative",
+ "overall_portrayal": "negative",
+ "working": {
+  "tier": 1,
+  "pos": 0,
+  "neg": 5,
+  "elements": [
+   3,
+   4,
+   10,
+   11,
+   12
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "ML",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "GT",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "GV",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "RE",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "CD",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "LT",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "ML",
+   "field": "genetic",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "ideological",
+    "malevolent"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-welfare: Mallon releases the virus to get his lab reopened",
+    4,
+    "ML"
+   ]
+  },
+  {
+   "participant": "RE",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    5,
+    6,
+    "RE"
+   ]
+  },
+  {
+   "participant": "CD",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    5,
+    6
+   ]
+  },
+  {
+   "participant": "ML",
+   "field": "medical_research",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    1,
+    "ML"
+   ]
+  },
+  {
+   "participant": "GT",
+   "field": "medical_research",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "corporation",
+   "rationale": [
+    1
+   ]
+  },
+  {
+   "participant": "LT",
+   "field": "medical_research",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "not_applicable",
+   "affiliation": "corporation",
+   "rationale": []
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner ML [not_applicable]: acts in medical but is recorded only for genetic, medical_research",
+   "practitioner LT [not_applicable]: role: its medical_research acts as agent (['reveal']) match no D11 clause"
+  ]
+ }
+}

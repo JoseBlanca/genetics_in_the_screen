@@ -1,0 +1,80 @@
+{
+  "imdb_id": "tt0493327",
+  "agent": "scope-b21-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "genetic",
+      "relevance": "central",
+      "identification": "no",
+      "content": "A virus from the secret government bioweapon programme Scimitar is sold, carried by infected volunteers and set in aerosol devices; its genome looks manipulated. Without it there is no outbreak, no pursuit of the vials and no plot."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "central",
+      "identification": "no",
+      "content": "Soldiers were deliberately exposed to the virus to create a vaccine, army researchers look for the origin of the disease, and a drug company completes a vaccine and an antidote. Without these acts there is no mystery about the soldiers, no reason to murder Sophie and no motive for the conspiracy."
+    },
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "The infected are isolated and nursed, Sophie is treated in vain, a medic treats villagers, and the President decides to give the sick an untested drug. Without these acts the conspiracy stands, but the strand of the epidemic response and the decision on the drug is lost."
+    }
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {
+      "label": "Hades",
+      "episodes": ["tt1704299", "tt1704300"],
+      "fields": [
+        {
+          "field": "genetic",
+          "relevance": "central",
+          "identification": "no",
+          "content": "The weaponised Hades virus from the Scimitar programme is traded, spread by infected volunteers and set in aerosol devices; without it there is no story."
+        },
+        {
+          "field": "medical_research",
+          "relevance": "central",
+          "identification": "no",
+          "content": "The exposure of the soldiers to create a vaccine, the study of the virus at USAMRIID and the company's vaccine; without them the mystery and the motive disappear."
+        },
+        {
+          "field": "medical",
+          "relevance": "relevant",
+          "identification": "no",
+          "content": "Isolation and nursing of the infected, the failed treatment of Sophie and the decision to give out an untested drug; without them the strand of the epidemic response is lost."
+        }
+      ],
+      "content": "Army doctor and former agent Jon Smith traces a deadly outbreak to a government bioweapon, an experiment on soldiers and a drug company that profits from the vaccine."
+    }
+  ],
+  "reason": "The plot runs from beginning to end on a virus created in a secret bioweapon programme and released by terrorists: a weaponised laboratory pathogen, so genetic is central and the group is genetics. The mystery that Smith follows is an experiment on soldiers, and its solution is that they were exposed to create the vaccine that the company now sells, so medical_research is central too. The treatment of the infected, and the decision to give them an untested drug, is a recurring strand but does not carry the conspiracy, so medical is relevant. Nobody breeds or selects people, asks about heredity against upbringing, or identifies anyone by DNA.",
+  "evidence": [
+    "\"Top secret bio-weapon programme run by a rogue CIA agent.\" [dialogue, quoted in the dossier]",
+    "\"How do I tell the American people that this virus was created by their own government?\" [dialogue: tt0493327, line 1567]",
+    "\"it's probably been manipulated. The genome sequence, it's just too neat.\" [dialogue: tt0493327, lines 759-760]",
+    "\"Those men were intentionally exposed to create a vaccine. And Maisser just happens to have the very same vaccine just when it's most needed.\" [dialogue: tt0493327, lines 1868-1869]",
+    "\"She was treated very aggressively. I mean, we tried everything.\" [dialogue: tt0493327, lines 1004-1005]",
+    "\"rushing an untested treatment to market could kill more people than we hope to save\" [dialogue: tt0493327, line 1684]"
+  ],
+  "doubts": [
+    {
+      "question": "Is medical_research central or only relevant?",
+      "scenes": "Culver's account of the quarantine in Afghanistan, Sophie and Carey's study of the blood, Smith and Rachel matching the Maisser vaccine with Fancher's blood, Addison's payment by Haldane. The chase for the virus and the bombs could be told without them.",
+      "chose": "central: the experiment on the soldiers came before the story, and uncovering it is the mystery and gives the conspirators their motive (§3, what created the premise)"
+    },
+    {
+      "question": "Is medical relevant or a mention?",
+      "scenes": "Culver questioned in isolation, Sophie dying in the isolation unit, the President ordering the untested drug into use, Addison demanding the antidote. The enrichment says that the conspiracy plot stands without the treatment of the sick.",
+      "chose": "relevant: containing the outbreak and deciding whether to give the drug recur in both parts, and part of the plot changes without them"
+    },
+    {
+      "question": "Does treating and containing an epidemic caused by a weapon count as medical, when the sheet speaks of a natural epidemic?",
+      "scenes": "The isolation of the soldiers and of Sophie, and the giving out of the vaccine and the antidote.",
+      "chose": "yes: living patients are nursed and treated, whatever the origin of the germ; the germ itself is counted as genetic"
+    }
+  ]
+}

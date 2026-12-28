@@ -1,0 +1,47 @@
+# Adjudications, practitioners-b24-adj
+
+- tt1190634, BF, Homelander's making, overreach: coder 1 overreaching; coder 2 not_shown; settled **not_shown**: the staff's terror and the deaths at the birth are told, but no warning she brushes aside, nor a reach of her own for the power.
+- tt1190634, BU, Taking powers away, attitude_to_own_work: coder 1 committed; coder 2 not_shown; settled **not_shown**: he only takes part and sets up the trial; nothing on how he regards the work (P3).
+- tt1190634, BU, Taking powers away, fate: coder 1 success; coder 2 mixed; settled **success**: this storyline leaves him with what he sought, Homelander stripped of powers and dead; his shooting comes from the virus and is coded there.
+- tt1190634, BU, Taking powers away, fate_as: coder 1 reward; coder 2 punishment; settled **reward**: the success comes from the weapon he prepared, his own effort; the punishment belongs to the Virus unit.
+- tt1190634, DA, Hughie's father, capacity: coder 1 clinician; coder 2 other; settled **clinician**: she treats a patient, and what the person does decides, not the profession.
+- tt1190634, DA, Hughie's father, fixation: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, attitude_to_own_work: coder 1 not_shown; coder 2 committed; settled **committed**: she admits the act and justifies it, with no misgiving reported.
+- tt1190634, DA, Hughie's father, warmth: coder 1 warm; coder 2 not_applicable; settled **warm**: applies since she is clinician; she acts out of feeling for her son.
+- tt1190634, DA, Hughie's father, mental_state: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, manner: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, practical_sense: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, life_outside_work: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, method: coder 1 not_shown; coder 2 not_applicable; settled **not_shown**: follows the settled capacity.
+- tt1190634, DA, Hughie's father, works_with: coder 1 alone; coder 2 not_applicable; settled **alone**: applies since she is clinician; she gives the drug by herself.
+- tt1190634, ED, Compound V, fate: coder 1 mixed; coder 2 unchanged; settled **downfall**: the sale he sought is stopped: a foiled plan is a downfall even if the person escapes; keeping his post is no new gain, so not mixed.
+- tt1190634, ED, Homelander's making, remorse: coder 1 none; coder 2 not_shown; settled **not_shown**: 'bad product' is contempt for Homelander; he is not shown defending, continuing or hiding the harm of the upbringing.
+- tt1190634, ED, Homelander's making, redemption: coder 1 not_redeemed; coder 2 not_shown; settled **not_shown**: follows remorse: nothing shows him facing that harm.
+- tt1190634, FR, Taking powers away, works_with: coder 1 team; coder 2 alone; settled **alone**: at first only Butcher, no scientist, is beside him; Sage joins later.
+- tt1190634, FR, Taking powers away, changes of works_with: coder 1 none; coder 2 team (when he asks Sage for help); settled **team (when he asks Sage for help)**: Sage, a scientist here, corrects the formula and attends the next run.
+- tt1190634, FR, V1, warmth: coder 1 warm; coder 2 not_shown; settled **warm**: two deeds in the unit show it: mercy for Quinn, respect for Kimiko's wish.
+- tt1190634, FR, Virus, overreach: coder 1 measured; coder 2 not_shown; settled **not_shown**: the limited form is the task given to him, and he later grows the virus again; no limit of his own is shown.
+- tt1190634, FV, V1, organisation: coder 1 not_shown; coder 2 aligned; settled **not_shown**: where the tests were run shows employment only, not shared aims (P3).
+- tt1190634, HE, Virus, fate_as: coder 1 not_shown; coder 2 neither; settled **not_shown**: the sources do not say how he died.
+- tt1190634, HO, Compound V, fate_as: coder 1 reward; coder 2 neither; settled **reward**: the success is the result of his own scheme, not something that happens to him; approval is not asked.
+- tt1190634, KI, Taking powers away, fate_as: coder 1 neither; coder 2 reward; settled **reward**: for a mixed fate, reward if the gain follows from her deeds: she chose the exposures and called up the blast.
+- tt1190634, LA, Compound V, redemption: coder 1 not_redeemed; coder 2 not_shown; settled **not_redeemed**: he is shown after the harm; the testimony he agreed to is never given.
+- tt1190634, SA, Virus, changes of organisation: coder 1 coerced (after Butcher takes him prisoner); against (when Zoe tells him who killed Neuman); coder 2 coerced (when Butcher cuts off his leg and holds him captive); settled **coerced (after Butcher takes him prisoner); against (when Zoe tells him who killed Neuman)**: destroying the virus in his captors' laboratory is sabotage, a second change.
+- tt1190634, SB, V1, overreach: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: other: a former subject who hands over a dose and does no work of the field.
+- tt1190634, SB, V1, attitude_to_own_work: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: as above.
+- tt1190634, SB, V1, organisation: coder 1 not_applicable; coder 2 independent; settled **not_applicable**: as above.
+- tt1190634, SS, Taking powers away, overreach: coder 1 not_shown; coder 2 overreaching; settled **overreaching**: Frenchie had told her that he fears Kimiko may die, and she urges the run on while Kimiko burns; such a warning counts.
+- tt1190634, VG, Compound V, capacity: coder 1 authority; coder 2 scientist; settled **authority**: here only the former head of science under whom the tests ran; no work of his own on V is told.
+- tt1190634, VG, Compound V, fixation: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, warmth: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, mental_state: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, manner: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, practical_sense: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, life_outside_work: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, method: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Compound V, works_with: coder 1 not_applicable; coder 2 not_shown; settled **not_applicable**: follows the settled capacity.
+- tt1190634, VG, Homelander's making, fate_as: coder 1 punishment; coder 2 neither; settled **neither**: he is killed as a witness, by another's hand; the cause of the paralysis is undisclosed in the sources.
+- tt1190634, VG, Ryan, capacity: coder 1 scientist; coder 2 clinician; settled **clinician**: what he is told to have done is to handle a pregnancy and its delivery; the settlement is described as the company's.
+- tt1190634, VG, Ryan, fate_as: coder 1 punishment; coder 2 neither; settled **neither**: killed as a witness, not for what he did to Becca.
+
+No agreed value was reopened.

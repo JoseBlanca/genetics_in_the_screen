@@ -1,0 +1,27 @@
+{
+  "imdb_id": "tt1516009",
+  "agent": "scope-b08-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "Eugenics: Uncle Phil wants Rose's sister Abigail sterilised to improve 'the human gene pool', and Bryan and others argue about scientific breeding; without it the Abigail subplot and the film's charge against Darwinism go, but the trial, the journalism story and the romance stand."},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "A sterilising operation is prepared on Abigail, presented as treatment of a 'diagnosed medical condition', and stopped by an injunction when she is already under anaesthetic; without it the threat to her and the rescue go."},
+    {"field": "mind_not_stated", "relevance": "relevant", "identification": "no", "content": "Abigail is held at the colony for observation, aptitude tests and I.Q. tests, by staff whose profession of the mind is not stated; without them there is no ground for confining and sterilising her."},
+    {"field": "nature_study", "relevance": "mention", "identification": "no", "content": "Scientists called for the defence review the fossil evidence for mankind and the embryo's development; the judge keeps them from testifying, and the plot stands without them."}
+  ],
+  "groups": ["eugenics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The film is about the Scopes trial, press ethics and a romance. The planned eugenic sterilisation of Abigail is a full subplot with its own threat and rescue, and it carries the film's argument that Darwinism leads to eugenics, so genetic is relevant, not central. The operation and the I.Q. testing that justifies it belong to the same subplot, so medical and mind_not_stated are relevant too. No genetic technology appears, so the only group is eugenics.",
+  "evidence": [
+    "[dialogue] 'Uh, eugenics? New since Darwin. It means \"good genes\" -- Improving the quality of the human gene pool.'",
+    "[dialogue] 'You want to sterilize my sister -- your niece -- Based on an I.Q. test!'",
+    "[dialogue] 'Abigail has a diagnosed medical condition.' / 'Rose, you can have Abigail back if she's treated.'",
+    "[dialogue] 'Abigail was already under anesthetic... But with this order, we had to stop the operation.'",
+    "[enrichment, enrich_5] the subplot of Abigail 'appears tacked on'"
+  ],
+  "doubts": [
+    {"question": "Is a eugenic sterilisation, stopped before it is done, also medical?", "scenes": "The colony calls it treatment of a 'diagnosed medical condition'; Abigail is anaesthetised before the order arrives.", "chose": "medical, relevant: an operation on a living patient is prepared and begun, and presented as treatment; eugenics is recorded under genetic."},
+    {"question": "Which field of the mind do the tests and the confinement belong to?", "scenes": "Aptitude tests, I.Q. tests and observation at the 'colony', which a review calls a home for the 'feebleminded'; Uncle Phil is a doctor and official there according to that review, and the dialogue does not say who tests her.", "chose": "mind_not_stated: neither a psychiatrist nor a psychologist is named, and the colony is not called a psychiatric institution."},
+    {"question": "Does a trial about teaching evolution bring in nature_study?", "scenes": "The scientists go over the fossil evidence before court; Scopes is tried for teaching evolution.", "chose": "mention: the trial is about teaching and belief; the study of fossils is only talked about."}
+  ]
+}

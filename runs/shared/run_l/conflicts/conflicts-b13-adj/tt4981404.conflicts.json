@@ -1,0 +1,158 @@
+{
+  "imdb_id": "tt4981404",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "an evil clone of Penny made to destroy Gadget",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "TA",
+        "DC",
+        "CP"
+      ],
+      "victims": [
+        "GA",
+        "OT",
+        "TA"
+      ],
+      "acts": [
+        1,
+        3,
+        4
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "PE genetic_source_of CP",
+            "CP works_under TA"
+          ],
+          "abstract": [
+            "KC"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-security",
+      "conflict": "the clone infiltrates HQ to throw it into chaos and sabotage its computers",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "TA",
+        "DC",
+        "CP"
+      ],
+      "victims": [
+        "HQ"
+      ],
+      "acts": [
+        1,
+        2,
+        5
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "terror",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CP shares_genome_with PE",
+            "CP works_under TA"
+          ],
+          "abstract": [
+            "KC"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "The clone is a violator beside her makers: she acts with intent, even against Talon, and the episode does not excuse her",
+    "Talon is violator and victim: his own creation turns on him; what she does to him is not described",
+    "claimed_good none: the villains want their enemy destroyed; no further aim is stated",
+    "MV-security: no listed vice is sabotage under this good; terror is the closest",
+    "AC-G2 not coded: 'my evil clone - which technically I am' is a passing joke that nobody argues or tests",
+    "Penny copied without consent and taken for the clone: the evidence does not show the work weighing it as a harm to her",
+    "Penny's quarrel with Gadget and her guilt are off the genetic thread"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "an evil clone of Penny made to destroy Gadget",
+      "issue": "participants",
+      "analyst_1": "victims GA, OT, TA",
+      "analyst_2": "victims GA, OT, PE, TA",
+      "decision": "PE left out",
+      "reason": "The clone attacks Gadget, others and Talon (actions 3 and 4); the fact coding gives Penny no harm outcome from the copying or the impersonation (actions 1 and 2)."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "an evil clone of Penny made to destroy Gadget",
+      "issue": "acts",
+      "analyst_1": "1, 3, 4",
+      "analyst_2": "1, 2, 3, 4",
+      "decision": "1, 3, 4",
+      "reason": "The infiltration of HQ under Penny's face (action 2) is the act of the security entry, not of the attacks on people."
+    },
+    {
+      "code": "MV-security",
+      "conflict": "the clone infiltrates HQ to throw it into chaos and sabotage its computers",
+      "issue": "centrality",
+      "analyst_1": "central",
+      "analyst_2": "secondary",
+      "decision": "central",
+      "reason": "Talon's plan at the launch is to \"infiltrate HQ, cause it to fall into chaos\", and the virus upload (action 5) leads into the clone's capture (action 7), which settles it."
+    },
+    {
+      "code": "MV-security",
+      "conflict": "the clone infiltrates HQ to throw it into chaos and sabotage its computers",
+      "issue": "vice",
+      "analyst_1": "lawlessness",
+      "analyst_2": "terror",
+      "decision": "terror",
+      "reason": "The clone is sent to throw HQ into chaos and electrocutes and blows up people there, a violent attack on an institution rather than plain law-breaking."
+    }
+  ]
+}

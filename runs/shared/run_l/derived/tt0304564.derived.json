@@ -1,0 +1,232 @@
+{
+ "imdb_id": "tt0304564",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 8,
+    "elements": [
+     1,
+     2,
+     9,
+     10,
+     11,
+     13,
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 0,
+    "elements": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "field": "veterinary",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 0,
+    "elements": [
+     12,
+     14
+    ]
+   }
+  }
+ ],
+ "count_check": "negative",
+ "science_valence": "negative",
+ "overall_portrayal": "negative",
+ "working": {
+  "tier": 1,
+  "pos": 0,
+  "neg": 8,
+  "elements": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   13,
+   15,
+   17
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "person_defines",
+ "scientist_ethics": [
+  {
+   "participant": "LU",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "CU",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "GI",
+   "fields": [
+    "genetic"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "ST",
+   "fields": [
+    "genetic"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "MW",
+   "fields": [
+    "genetic"
+   ],
+   "value": "conflicted",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "ST",
+   "field": "genetic",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "personal"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "not_applicable",
+   "affiliation": "criminal",
+   "rationale": [
+    1
+   ]
+  },
+  {
+   "participant": "GI",
+   "field": "genetic",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "personal",
+    "power"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "criminal",
+   "rationale": [
+    "AC-G1: clones: products of science or living creatures like the others",
+    "MV-dignity: Giovanni treats Mewtwo and the clones as his property to use",
+    "MV-freedom: Giovanni captures the clones and forces Mewtwo to submit",
+    "MV-welfare: Giovanni's machine breaks Mewtwo and leaves him dying",
+    1,
+    11,
+    "GI"
+   ]
+  },
+  {
+   "participant": "MW",
+   "field": "genetic",
+   "central": "yes",
+   "role": "creator",
+   "research_purpose": [
+    "benevolent",
+    "malevolent",
+    "personal",
+    "revenge"
+   ],
+   "purpose_valence": "flagged",
+   "framing": "ambivalent",
+   "affiliation": "independent",
+   "rationale": [
+    3,
+    5,
+    17,
+    "MW"
+   ]
+  },
+  {
+   "participant": "CU",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "academia",
+   "rationale": [
+    6,
+    7,
+    "CU"
+   ]
+  },
+  {
+   "participant": "LU",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    7,
+    "LU"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [
+   17,
+   "ID"
+  ],
+  "clashes": [
+   16,
+   "AS",
+   "ME"
+  ],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner LU [not_applicable]: acts in veterinary but is recorded only for medical_research",
+   "practitioner GI [not_applicable]: role: its genetic acts as agent (['confine']) match no D11 clause",
+   "practitioner MW [not_applicable]: purpose_valence for revenge: the acts with that aim judged unmarked (D13)"
+  ]
+ }
+}

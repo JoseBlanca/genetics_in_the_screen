@@ -1,0 +1,49 @@
+{
+  "imdb_id": "tt40210362",
+  "coder": "warnings-b12-c2",
+  "entries": [
+    {
+      "warning": "C5",
+      "other_warning": "not_applicable",
+      "field": ["genetic"],
+      "unit": "not_applicable",
+      "sentence": "A neo-Nazi general and his scientists bring Hitler back as a clone to found a Fourth Reich, and he is shot as he steps out of his chamber.",
+      "sufferers": "population",
+      "weight": "central",
+      "how": "voiced",
+      "stance": "endorsed",
+      "framing": "not_genetic",
+      "acts": [1, 4, 5, 6],
+      "agents": ["WR", "MZ", "SC"],
+      "evidence": [
+        "The key unlocks a cryo-chamber containing a clone of Adolf Hitler, part of Reuss's attempt to create a Fourth Reich [wikipedia_en]",
+        "\"today... we resurrect our Führer.\" [dialogue]"
+      ]
+    },
+    {
+      "warning": "B6",
+      "other_warning": "not_applicable",
+      "field": ["genetic"],
+      "unit": "not_applicable",
+      "sentence": "To feed the chamber that will bring Hitler back, the general's people kill guests of the inn who travel alone and drain their blood.",
+      "sufferers": "subjects",
+      "weight": "passing",
+      "how": "shown",
+      "stance": "endorsed",
+      "framing": "not_genetic",
+      "acts": [2, 3],
+      "agents": ["WR", "MZ"],
+      "evidence": [
+        "Reuss has been killing guests and draining their blood, which was the reason he needed the key [wikipedia_en]",
+        "\"We need the blood, Wilhelm.\" [dialogue]"
+      ]
+    }
+  ],
+  "none_reason": "not_applicable",
+  "doubts": [
+    "C5, framing: not_genetic, because the dialogue never says clone and speaks of a resurrection; only Wikipedia calls him a clone, so genetic is the alternative.",
+    "C5, how: voiced, because the clone is killed before the Reich harms anyone; both is the alternative, since guests die for the project, but that harm is entered as B6.",
+    "B6: the fact coding gives the killing of the guests no field; entered because the blood is taken for the clone's chamber and the deaths would not happen without it.",
+    "B6, weight: passing, as one part of the inn's horror; central is the alternative."
+  ]
+}

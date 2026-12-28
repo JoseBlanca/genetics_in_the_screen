@@ -1,0 +1,53 @@
+{
+  "imdb_id": "tt13715982",
+  "agent": "scope-b27-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no", "content": "IVF, egg and sperm retrieval, donor eggs and sperm, and embryo transfer at Elin's fertility clinic, for patients and in secret for herself, then for the sibling donor; without them there is no series"},
+    {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "Embryos of Bjørn and Renate are tested (PGD with tissue typing) to select a sibling donor for Stella; without it the last three episodes lose their plan and Elin's bargain with CC"},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Stella is examined, diagnosed with suspected aplastic anaemia, treated in hospital and found to need a bone marrow transplant; without it nobody would plan a sibling donor. Also Maiken's moxa for Elin's womb, in passing"},
+    {"field": "medical_research", "relevance": "mention", "identification": "no", "content": "BlueSeeds' algorithm that predicts which embryos succeed, and the eggs CC keeps to practise on; without them the quarrel over the sale of the clinic would stand"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [
+    {"label": "Elin's secret IVF", "episodes": ["tt13721118", "tt13721716", "tt13721722", "tt13721728"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no", "content": "Elin stimulates herself in secret, CC retrieves her eggs and transfers the embryos, and she then retrieves Maiken's eggs; without these acts there is no storyline"},
+       {"field": "medical", "relevance": "mention", "identification": "no", "content": "Maiken treats Elin's 'cold uterus' with moxa and incense heat; the plot stands without it"}
+     ],
+     "content": "After 17 failed attempts Elin goes on with IVF against her husband's will, and loses the adoption and, for a time, the marriage"},
+    {"label": "The sibling donor", "episodes": ["tt13721734", "tt13721736", "tt13721738"],
+     "fields": [
+       {"field": "genetic", "relevance": "central", "identification": "no", "content": "PGD with tissue typing to choose an embryo that matches Stella: refused in Norway, sought abroad, done illegally at Bien; without it there is no plan"},
+       {"field": "reproductive", "relevance": "central", "identification": "no", "content": "IVF with Renate's eggs and Bjørn's sperm, to be carried by Elin; the plan cannot exist without it"},
+       {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Stella's diagnosis, hospital treatment and relapse, which give the plan its reason and its urgency"}
+     ],
+     "content": "Stella needs bone marrow, and her parents and Elin set out to make a matching sibling"},
+    {"label": "The couple with no sperm", "episodes": ["tt13721730", "tt13721738"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no", "content": "A man is found to have no sperm cells, a search in the testicles finds none, and the couple turn to a donor; without it there is no storyline"}
+     ],
+     "content": "A husband comes to accept that his wife will have a child with donor sperm"},
+    {"label": "The couple refused treatment", "episodes": ["tt13721728"],
+     "fields": [
+       {"field": "reproductive", "relevance": "central", "identification": "no", "content": "The clinic debates and refuses fertility treatment to a couple because of their disabilities; without the request there is no storyline"}
+     ],
+     "content": "Alexander, who is on the autism spectrum, and his partner ask for help to have a child and are turned away"}
+  ],
+  "reason": "The series is about a fertility doctor who cannot have a child: the clinic, her secret IVF and the final plan all run on assisted reproduction, so reproductive is central. In episodes 6 to 8 an embryo is selected by tissue match to be Stella's donor, which is choosing an embryo by genetic testing: genetic is relevant, in the group genetics, since it belongs to one storyline. Stella's diagnosis and treatment cause that plan, so medical is relevant. BlueSeeds' algorithm and CC's kept eggs stay in the background of a quarrel about selling the clinic.",
+  "evidence": [
+    "[dialogue: tt13721716] \"You have tried 17 times, Elin. You can't go on like this.\"",
+    "[dialogue: tt13721734] \"In addition, in order to get a PGD, which is IVF with testing of each embryo, one or both parents must be a carrier of components that can trigger serious illness.\"",
+    "[dialogue: tt13721738] \"I want to do a PGD, or a tissue typing.\"",
+    "[episode dossier tt13721738] Embryos of Renate and Bjørn are tested at Bien for a tissue match with Stella; two of five match",
+    "[episode dossier tt13721734] A blood smear leads to a bone marrow biopsy, and the doctor suspects aplastic anaemia"
+  ],
+  "doubts": [
+    {"question": "Is medical_research relevant or a mention?", "scenes": "BlueSeeds' algorithm at the dinner (ep. 2); CC keeps Maiken's eggs 'for practice' (ep. 5-6), which makes Elin refuse the sale and gives Lilly evidence against the clinic; the research department in the final bargain (ep. 8)", "chose": "mention: the department is only a plan, and what moves the plot is the sale and the illegality of the eggs, not any research"},
+    {"question": "Is tissue typing of embryos genetic, when Stella's illness is said not to be hereditary?", "scenes": "Ep. 6: \"Stella's illness has no hereditary factors\"; the series calls the test PGD and tissue typing, and speaks of \"a full genetic sibling\" (ep. 8)", "chose": "genetic, group genetics: the test selects an embryo by an inherited trait, and the story names it as PGD"},
+    {"question": "Is genetic central or relevant for the series?", "scenes": "The PGD plan drives episodes 6-8 and the climax; episodes 1-5 have only passing remarks on genes", "chose": "relevant: it belongs to one storyline"},
+    {"question": "Is the refusal of the couple with disabilities eugenics?", "scenes": "Ep. 4: treatment is refused; the staff talk of Child Services and of whether disabled parents can manage", "chose": "no: the reason given is their capacity as parents, not the heredity of the child"},
+    {"question": "Does the group nature_nurture apply?", "scenes": "The donor couple quarrel over genes and 'Mr. Perfect' (ep. 5); Elin on bearing a child with Renate's genes (ep. 8)", "chose": "no: these scenes are about who counts as parent, not about what makes the person"}
+  ]
+}

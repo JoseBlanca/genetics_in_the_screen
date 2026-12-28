@@ -1,0 +1,28 @@
+{
+  "imdb_id": "tt0376753",
+  "agent": "scope-b03-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "genetic", "relevance": "central", "identification": "no", "content": "Brandauer cloned a megalodon from a frozen egg and withheld the DNA analysis of its teeth; without the clone there is no monster and no secret to uncover"},
+    {"field": "medical_research", "relevance": "relevant", "identification": "no", "content": "The institute develops a cancer drug, for which the shark was cloned and must be taken alive; without it the cover-up, the capture at sea and Carlos's betrayal lose their motive"},
+    {"field": "nature_study", "relevance": "relevant", "identification": "no", "content": "Sven compares the teeth found in the victims, names the species and argues from their colour that it is alive, against the institute's shark experts; without it the investigation that leads to the clone would not start"},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "A cancer clinic in Chicago is contacted at the end for Carlos's ill wife Mariela; without it the plot stands"}
+  ],
+  "groups": ["genetics", "forensics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The killer shark is an escaped clone, and discovering that the institute made it is the film's mystery, so genetics is central. The clone was made for a cancer drug, which motivates the villain and the final confrontation, but the plot is about the shark, so medical research is relevant. Identifying the shark from the teeth starts and sustains Sven's inquiry. The DNA analysis of the teeth, reported falsely, is a plot point beside the cloning, hence forensics.",
+  "evidence": [
+    "[dialogue] \"Brandauer extracted a gene from the egg and cloned a megalodon with it.\"",
+    "[dialogue] \"We are so insanely close on the new cancer drug, we are only missing one short genetic code sequence.\"",
+    "[dialogue] \"Surely there is a process, to determine how old the teeth are and whether they come from the same shark.\" - \"DNA analysis.\"",
+    "[dialogue] \"This tooth comes from a shark, who killed the boy.\" ... \"Both teeth are from the same shark.\"",
+    "[dialogue] \"But he can save Mariela's life!\""
+  ],
+  "doubts": [
+    {"question": "Is the DNA analysis of the teeth forensics, when it would identify an animal and was never performed?", "scenes": "Sven asks whether the two teeth, taken from victims, are from the same shark; Bennet brings a false result; later 'Brandauer did not do a DNA analysis!'", "chose": "forensics, since the remains of a killing are to be identified by DNA and the false result turns the plot"},
+    {"question": "Is medical research central?", "scenes": "The cancer drug is the reason for the cloning and for taking the shark alive", "chose": "relevant: it gives the motive, while the plot is the hunt for the clone and the uncovering of it"},
+    {"question": "Is nature study more than a mention?", "scenes": "The teeth compared and identified; the institute's talk on shark senses; the dive to show how sharks behave", "chose": "relevant, because the identification of the species drives Sven's inquiry"},
+    {"question": "Does Mariela's illness make medicine relevant?", "scenes": "Mariela asks Carlos to let her go; Carlos sides with the capture for a cure; the clinic in Chicago", "chose": "mention: her illness moves Carlos, but no treatment of her is shown beyond the call to the clinic"}
+  ]
+}

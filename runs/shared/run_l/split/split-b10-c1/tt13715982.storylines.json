@@ -1,0 +1,44 @@
+{
+  "imdb_id": "tt13715982",
+  "agent": "split-b10-c1",
+  "basis": "units",
+  "storylines": [
+    {"label": "Elin's secret IVF", "kind": "arc",
+     "episodes": ["tt13721118", "tt13721716", "tt13721722", "tt13721728"],
+     "conflict": "A fertility doctor who cannot accept giving up on a child of her own treats herself in secret and against the rules, deceiving the husband who has said no and drawing her ex-husband and her best friend into it, until it costs her the adoption and, for a time, the marriage."},
+    {"label": "The refused couple", "kind": "episode",
+     "episodes": ["tt13721728"],
+     "conflict": "A couple with disabilities ask the clinic for help to have a child, and the clinic refuses them because it doubts they could be parents, which his mother calls the same condemnation they meet everywhere."},
+    {"label": "The couple with no sperm", "kind": "arc",
+     "episodes": ["tt13721730", "tt13721738"],
+     "conflict": "A man found to have no sperm refuses to let his wife carry another man's baby, while she wants a donor so that they can have a child."},
+    {"label": "The sibling donor", "kind": "arc",
+     "episodes": ["tt13721730", "tt13721734", "tt13721736", "tt13721738"],
+     "conflict": "To save a girl whose bone marrow is failing, her parents want to make a sibling selected as an embryo to match her, against the law, her doctor's objections and the reluctance of the stepmother whose skill, and then whose womb, they need."}
+  ],
+  "left_out": [
+    {"story": "BlueSeeds and the research department", "why": "only a mention: medical_research is a mention in the settled fields; the algorithm is shown and argued about at a dinner, and what runs through the episodes is a business quarrel over selling the clinic, which no act of research moves. The sale enters The sibling donor in episode 8 as the price of CC's help."},
+    {"story": "Maiken's moxa and incense for a \"cold uterus\"", "why": "passing scenes in episodes 2 and 4 with no conflict of their own; they accompany Elin's secret IVF."},
+    {"story": "Passing cases: Kjersti's last egg retrieval, the baby brought to thank Elin", "why": "setting only: single scenes of the clinic's daily work in episode 1, which drive no plot."}
+  ],
+  "doubts": [
+    {"question": "Is Stella's illness (medical) a storyline of its own beside The sibling donor?",
+     "chose": "One storyline, The sibling donor, episodes 5-8: the same patient, the same threat (her death without a donor) and the same struggle, unsettled to the end; the sibling is the treatment sought for the illness. Its medical acts (diagnosis, donor search, treatment, relapse) are coded there.",
+     "alternative": "Two arcs: Stella's illness (tt13721730, tt13721734, tt13721736, tt13721738) and The sibling donor (tt13721734, tt13721736, tt13721738), as the list of fields in the prompt has them."},
+    {"question": "Does The sibling donor begin in episode 5, or in episode 3, where Stella trips or collapses at the restaurant?",
+     "chose": "Episode 5 (tt13721730), where she collapses at home and is taken to a doctor.",
+     "alternative": "Add tt13721722 (first sign only, with no diagnosis or treatment), or begin at tt13721734, when the donor plan is made."},
+    {"question": "Does the refused couple of episode 4 drive a plot of its own, or is it a scene inside an episode driven by Elin's secret IVF?",
+     "chose": "A stand-alone storyline: the request, the partners' debate and the refusal have their own people and conflict, and are not a move in Elin's struggle.",
+     "alternative": "Leave it out as a subplot: the main plot of the episode, Maiken's eggs, would stand without it."},
+    {"question": "Is the couple with no sperm an episode or an arc?",
+     "chose": "An arc of two episodes: the case fills a plot of episode 5, and the couple return in episode 8, where the husband tells how he felt replaced and no longer cares who the donor is.",
+     "alternative": "A stand-alone episode, tt13721730 only, the visit in episode 8 being a scene."},
+    {"question": "Does Elin's secret IVF go on in episodes 5 and 6, where it comes out that CC kept Maiken's eggs?",
+     "chose": "It ends in episode 4: Elin gives up, and in episode 5 says she is trying to live without children of her own; the kept eggs then serve the quarrel over the sale and Lilly's threat.",
+     "alternative": "Extend it to tt13721730 and tt13721734 so that the keeping of the eggs and its discovery have a storyline."},
+    {"question": "Is The sibling donor a continuation of Elin's secret IVF, since she again wants to be the mother of the child?",
+     "chose": "Two storylines: the first struggle was over her own wish against Bjørn's refusal and is closed; the second begins from Stella's illness and Bjørn's plan.",
+     "alternative": "One continuing story over the whole series (basis whole)."}
+  ]
+}

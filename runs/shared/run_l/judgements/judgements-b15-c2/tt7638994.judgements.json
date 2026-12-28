@@ -1,0 +1,178 @@
+{
+ "imdb_id": "tt7638994",
+ "analyst": "judgements-b15-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the alteration exists to hold people in dependence, and missing a pill kills them",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": [
+     "If a person misses a dose, they die"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-freedom",
+     "conflict": "the Corporation rules a population altered to die without its pill"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "TC",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-freedom",
+     "conflict": "the Corporation rules a population altered to die without its pill"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "shown only as the means of a tyranny",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "alters the genes of a whole population"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "D5: exploits and controls the people it holds through the alteration"
+  },
+  {
+   "element": "participant",
+   "ref": "TC",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "the power that rules by the alteration"
+  },
+  {
+   "element": "participant",
+   "ref": "PR",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "a practice of altering people"
+  }
+ ],
+ "fates": [],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "TC",
+   "unit": "not_applicable",
+   "fields": [
+    "genetic"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "description": "A corporation that rules much of the world in 2039, owned by a few elite families and run by a CEO whom the synopsis calls sociopathic [web_1]. It controls people through genetic modification, food and drugs: without its pill every eight hours they die [web_1] [enrich_3]. Those who break its rules disappear [web_1]. A senior geneticist of its own sets out to bring it down; the outcome is not told [web_1]. Who carried out the modification is not stated.",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "genetic",
+   "value": "negative",
+   "reason": "people altered so that they die without the ruler's pill; no benefit is told"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "genetic",
+   "value": "negative",
+   "reason": "The only use of genetics told is the alteration of a whole population to make it depend on a tyrant's pill. A geneticist is among the heroes, but no genetic work of his is told, so nothing weighs on the other side."
+  }
+ ],
+ "doubts": [
+  "thin dossier: only the set-up is known, from catalogue synopses",
+  "Rand, a senior geneticist and the hero, is not a participant in the facts, so no scientist record can be given; no source tells any genetic work of his",
+  "act 1: agent not stated; TC is taken as the practitioner because it rules by the alteration"
+ ],
+ "proposals": []
+}

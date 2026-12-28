@@ -1,0 +1,260 @@
+{
+  "imdb_id": "tt1273116",
+  "analyst": "judgements-b06-c2",
+  "units": [],
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "unit": "not_applicable",
+      "value": "unmarked",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "the company's making of the strain is only reported, with no view taken of it",
+      "evidence": {
+        "actions": [
+          1
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-security",
+          "conflict": "Julian brings the banned modified barley into the brewery"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Sir Wilfred strikes the brewer who found out about the barley"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "JU",
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-security",
+          "conflict": "Julian brings the banned modified barley into the brewery"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "WF",
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Sir Wilfred strikes the brewer who found out about the barley"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "UC",
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "the heroes of the series, who find out the truth of the brewer's death",
+      "evidence": {
+        "actions": [
+          9,
+          12,
+          13
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "directions": [
+    {
+      "element": "action",
+      "ref": 1,
+      "unit": "not_applicable",
+      "field": "genetic",
+      "direction": 1,
+      "reason": "engineering a crop"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "unit": "not_applicable",
+      "field": "genetic",
+      "direction": 1,
+      "reason": "puts a modified crop to use against the ban"
+    },
+    {
+      "element": "action",
+      "ref": 6,
+      "unit": "not_applicable",
+      "field": "genetic",
+      "direction": 0,
+      "reason": "a blow in a quarrel; no act of the field"
+    }
+  ],
+  "fates": [
+    {
+      "participant": "GT",
+      "unit": "not_applicable",
+      "ending_action": 6,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Sir Wilfred strikes the brewer who found out about the barley"
+        },
+        {
+          "code": "MV-security",
+          "conflict": "Julian brings the banned modified barley into the brewery"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          6
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "changes": [],
+  "scientists": [
+    {
+      "participant": "DA",
+      "unit": "not_applicable",
+      "fields": [
+        "genetic"
+      ],
+      "weighs_people_first": "not_shown",
+      "turn_after": "none",
+      "expertise": [
+        "scientist"
+      ],
+      "description": "The United States company that developed the Cerebus strain of modified barley, up to 30% cheaper than most conventional barley [dialogue]. It applied to try the grain in Europe in 1993 and was refused an import licence, which left the strain worthless for export [dialogue]. The episode shows no person of the company and takes no view of it: the sources hold nothing on its reasons or on how it ends.",
+      "evidence": {
+        "actions": [
+          1,
+          2
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "participant": "LI",
+      "unit": "not_applicable",
+      "fields": [
+        "none"
+      ],
+      "weighs_people_first": "not_applicable",
+      "turn_after": "none",
+      "expertise": [
+        "scientist",
+        "investigator"
+      ],
+      "description": "not_applicable",
+      "evidence": {
+        "actions": [
+          7,
+          8,
+          10,
+          11
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "intervention_outcome": [
+    {
+      "field": "genetic",
+      "value": "negative",
+      "reason": "the banned grain spoils the brewer's beer and sets off the quarrel in which he dies; no benefit but lower costs is shown"
+    }
+  ],
+  "portrayal": [
+    {
+      "unit": "not_applicable",
+      "field": "genetic",
+      "value": "negative",
+      "reason": "Modified barley enters the story only as contraband: illegal, cheap and poor, brought in secretly to cut costs, spoiling an honest brewer's beer and leading to his death. Nobody defends it and the ban is taken as right. The view is slight, since its genetics is never discussed and the forensic test that identifies it is routine and counts for nothing."
+    }
+  ],
+  "doubts": [
+    "Portrayal and outcome: neutral is the alternative, since the death comes from a blow in a quarrel and Sir Wilfred calls the grain only cheap and poor, not modified.",
+    "Action 3 toward genetic: 0 is the alternative (done to cut costs; the facts give it no field); 1 because it puts the modified crop to the use it was made for.",
+    "Julian is not taken as a practitioner: he buys and uses a product and alters no living being.",
+    "The main act of the field is unclear: the making (1) is chosen over the identification (7, 10), which the sheet does not count as a practice when identification is no.",
+    "The field medical is only a mention and has no coded act: no direction, outcome or portrayal."
+  ],
+  "proposals": []
+}

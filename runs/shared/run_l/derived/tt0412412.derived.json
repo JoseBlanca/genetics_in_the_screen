@@ -1,0 +1,252 @@
+{
+ "imdb_id": "tt0412412",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "mixed",
+   "portrayal": "mixed",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 7,
+    "neg": 11,
+    "elements": [
+     5,
+     8,
+     9,
+     10,
+     16,
+     18,
+     19,
+     20,
+     23,
+     26,
+     27
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "mixed",
+   "portrayal": "negative",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 5,
+    "neg": 9,
+    "elements": [
+     5,
+     8,
+     9,
+     10,
+     18,
+     19,
+     20,
+     26,
+     27
+    ]
+   }
+  },
+  {
+   "field": "nature_study",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 0,
+    "elements": [
+     14,
+     15
+    ]
+   }
+  }
+ ],
+ "count_check": "mixed",
+ "science_valence": "mixed",
+ "overall_portrayal": "mixed",
+ "working": {
+  "tier": 1,
+  "pos": 7,
+  "neg": 11,
+  "elements": [
+   5,
+   8,
+   9,
+   10,
+   16,
+   18,
+   19,
+   20,
+   23,
+   26,
+   27
+  ]
+ },
+ "what_makes_us": "nature",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "TN",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "indifferent",
+   "changes": [
+    {
+     "value": "conflicted",
+     "after": 26
+    }
+   ]
+  },
+  {
+   "participant": "JU",
+   "fields": [
+    "nature_study"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "SE",
+   "fields": [
+    "genetic",
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "GE",
+   "fields": [
+    "none"
+   ],
+   "value": "not_applicable",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "TN",
+   "field": "genetic",
+   "central": "yes",
+   "role": "creator_and_deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity",
+    "ideological",
+    "personal"
+   ],
+   "purpose_valence": "flagged",
+   "framing": "ambivalent",
+   "affiliation": "academia",
+   "rationale": [
+    "MT-A1: changing human nature against accepting it as it is",
+    "MT-C1: the condemned prisoner as laboratory monkey",
+    5,
+    8,
+    9,
+    18,
+    19,
+    26,
+    "TN"
+   ]
+  },
+  {
+   "participant": "SE",
+   "field": "genetic",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "commercial"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "academia",
+   "rationale": [
+    20,
+    "SE"
+   ]
+  },
+  {
+   "participant": "TN",
+   "field": "medical_research",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity",
+    "ideological",
+    "personal"
+   ],
+   "purpose_valence": "flagged",
+   "framing": "ambivalent",
+   "affiliation": "academia",
+   "rationale": [
+    "MT-A1: changing human nature against accepting it as it is",
+    "MT-C1: the condemned prisoner as laboratory monkey",
+    5,
+    8,
+    9,
+    18,
+    19,
+    26,
+    "TN"
+   ]
+  },
+  {
+   "participant": "SE",
+   "field": "medical_research",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "commercial",
+    "curiosity"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "academia",
+   "rationale": [
+    20,
+    "SE"
+   ]
+  },
+  {
+   "participant": "JU",
+   "field": "nature_study",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity",
+    "personal"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "unknown",
+   "rationale": [
+    14,
+    15,
+    "JU"
+   ]
+  }
+ ],
+ "nature_nurture": "nature",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [
+   19,
+   "JU"
+  ],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner TN [not_applicable]: purpose_valence for ideological: the acts with that aim judged differently (['condemned', 'contested']) (D13)",
+   "practitioner SE [not_applicable]: role: its genetic acts as agent (['discover']) match no D11 clause",
+   "practitioner TN [not_applicable]: purpose_valence for ideological: the acts with that aim judged differently (['condemned', 'contested']) (D13)"
+  ]
+ }
+}

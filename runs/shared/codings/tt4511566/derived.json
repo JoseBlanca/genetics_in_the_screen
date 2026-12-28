@@ -1,0 +1,134 @@
+{
+ "imdb_id": "tt4511566",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 2,
+    "elements": [
+     1,
+     4
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "positive",
+   "portrayal": "neutral",
+   "intervention_outcome": "neutral",
+   "working": {
+    "tier": 1,
+    "pos": 1,
+    "neg": 0,
+    "elements": [
+     9
+    ]
+   }
+  }
+ ],
+ "count_check": "negative",
+ "science_valence": "negative",
+ "overall_portrayal": "negative",
+ "working": {
+  "tier": 1,
+  "pos": 0,
+  "neg": 2,
+  "elements": [
+   1,
+   4
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "LB",
+   "fields": [
+    "genetic"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "RB",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "TH",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "LB",
+   "field": "genetic",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": []
+  },
+  {
+   "participant": "RB",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    10
+   ]
+  },
+  {
+   "participant": "TH",
+   "field": "medical_research",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    10
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner TH [not_applicable]: acts in genetic but is recorded only for medical_research",
+   "practitioner LB [not_applicable]: role: its genetic acts as agent (['discover']) match no D11 clause",
+   "practitioner TH [not_applicable]: role: its medical_research acts as agent (['reveal']) match no D11 clause"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "imdb_id": "tt6855372",
+  "agent": "scope-b15-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "medical_research", "relevance": "central", "identification": "no", "content": "A nerve implant against cell degeneration is developed in rats, refused a clinical trial and tried on a woman in a secret laboratory; without it there are no scars, no hidden body, no charge of human experimentation and no case."},
+    {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "Huntington's disease, presented as hereditary, killed the twins' mother and is the motive of the research, which is officially about gene therapy; a DNA result then shows which twin died. Without it the motive and the final twist go."},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Bonami operates on a consenting patient whose disease is getting worse, and her sister ends her suffering with morphine at her plea, which is the solution of the death; Sam tells of doing the same for his wife. Without it the outcome of the case changes."},
+    {"field": "veterinary", "relevance": "mention", "identification": "no", "content": "Ravet, a vet who no longer practises, helps at a calving on the night of the death; it is only his alibi."}
+  ],
+  "groups": ["genetics", "forensics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The case is about a researcher's secret trial of a nerve implant on a human being, so medical_research is central. The trial is driven by a hereditary disease in the family, stated as such, and the last twist rests on telling twins apart by DNA, so genetic is relevant, with the groups genetics and forensics. The operation is also an attempt to treat a sick woman, and the death is a mercy killing with morphine, so medical is relevant.",
+  "evidence": [
+    "[dialogue] 'Huntington's disease. It attacks your nervous system. It's hereditary and there's no cure. Our mother died from it when we were 16. After which your sister began researching it.'",
+    "[dialogue] 'Magnetic nanoparticles to improve gene therapy.'",
+    "[dialogue] 'Fabienne wanted a clinical trial, but her request was denied by the bioethics board.'",
+    "[dialogue] 'Human experimentation and hiding a body.'",
+    "[dialogue] 'I couldn't stand seeing her like that. I let her go. It's what she wanted.'",
+    "[dialogue] 'Twins have almost identical DNA. There's a slight difference that can be detected now.'"
+  ],
+  "doubts": [
+    {"question": "Is the hereditary disease central enough for the group genetics?", "scenes": "The sister explains Huntington's, the mother's death and the start of the research; the director speaks of gene therapy.", "chose": "genetics, with the field only relevant: the disease is stated as inherited and is the motive of everything the researcher does, but the investigation is about the implant"},
+    {"question": "Is forensics met, or is the twins' DNA a passing test?", "scenes": "Earlier the police rely on finding only Fabienne's DNA in the laboratory; at the end Bob reports that it is Sandra's DNA, not Fabienne's.", "chose": "forensics: it confirms the exchange of identities, which is the final twist"},
+    {"question": "Does a morphine death given by a sister belong to medical?", "scenes": "The surviving twin's confession; Sam's account of his wife Camille.", "chose": "medical, relevant: ending the suffering of a sick person with a drug at her request, together with Bonami's operation on a patient whose disease had worsened; the helper is a relative and a researcher, not a doctor"},
+    {"question": "Which twin was ill and operated on?", "scenes": "The ill researcher is said to be Fabienne; the DNA of the dead woman is Sandra's.", "chose": "left open: the fields and their relevance are the same either way"}
+  ]
+}

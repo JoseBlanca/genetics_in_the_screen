@@ -1,0 +1,221 @@
+{
+  "imdb_id": "tt13893766",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "the company buries a cure because treating the disease pays more",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "BR",
+        "LA"
+      ],
+      "victims": [
+        "PD",
+        "PR"
+      ],
+      "acts": [
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          3,
+          4,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "possession",
+        "vice": "greed",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "LA member_of BR"
+          ],
+          "abstract": [
+            "KM",
+            "IO"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the board edits its minutes to hide why the cure was shelved",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "BR",
+        "LA"
+      ],
+      "victims": [
+        "PR",
+        "CO"
+      ],
+      "acts": [
+        5
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          13,
+          14,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "possession",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "LA member_of BR"
+          ],
+          "abstract": [
+            "KM"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "the engineered virus as a public danger against the scientist's liberty",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "security",
+          "whose": "strangers",
+          "at_stake": "the public's safety from a virus that could be weaponised",
+          "bearers": [
+            "RO",
+            "AG"
+          ],
+          "acts": [
+            9,
+            10
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "Pruitt's liberty, and with it his work on the cure",
+          "bearers": [
+            "PR",
+            "BE"
+          ],
+          "acts": [
+            6,
+            11
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          6,
+          9,
+          10,
+          11,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": [
+              "IW",
+              "KV"
+            ]
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "inherited Parkinson's in the scientist and his forebears",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "PR",
+        "PF"
+      ],
+      "acts": [
+        1
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          6,
+          8
+        ],
+        "dossier": [
+          "I've had mild tremors for about 18 months now. I'm living on borrowed time, gentlemen."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "PF genetic_parent_of PR"
+          ],
+          "abstract": [
+            "KH"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare, claimed_good: possession (Latham: the research belongs to those who paid) rather than none (money for its own sake); the vice stays greed",
+    "MV-welfare: the company's side is read as not granted, since Latham's defence is undone by the edited minutes; if his testimony (funds moved to projects closer to success) were held sincere, the ownership fight would be MT-D1",
+    "MV-knowledge: Latham is not an agent of action 5 (BR alone); he is listed because he heads the lab, presented the figures and is pursued for perjury",
+    "MT-D1: the prosecution's side is granted because an uncondemned agent testifies to the danger; Braxton then concedes that a bioweapons programme would be needed, so the grant is weak",
+    "NV: the illness is told by Pruitt in custody rather than staged; kept as secondary because his own fight against it (actions 2 and 6) is shown",
+    "Pruitt's break-in is not coded as MV-possession: the work does not condemn it, and the charges are dropped",
+    "the open question of who left the freezer open and destroyed samples is an unproved accusation: no entry"
+  ]
+}

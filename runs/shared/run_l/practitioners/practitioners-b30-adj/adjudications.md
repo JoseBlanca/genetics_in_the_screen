@@ -1,0 +1,1 @@
+- tt1779872, KE, The fifth clone, attitude_to_own_work: coder 1 `doubting`, coder 2 `not_shown`, settled `not_shown`: he denounces cloning in general as a political cause, but no source shows a misgiving about the clones he himself had made, and one still stands in for him (P3).
