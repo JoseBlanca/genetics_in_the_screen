@@ -1,10 +1,10 @@
 # Heroes or villains, by what the scientists do to a being
 
 Written by `code/analysis/scientist_deeds.py`; do not edit. Inputs: `works.csv`, `practitioners.csv`,
-`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`; their runs and rules
+`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`, and `../inputs/act_parts.csv`; their runs and rules
 versions are in `../README.md`.
 
-- A case is one scientist or clinician in one storyline: 720 cases, 643 people.
+- A case is one scientist or clinician in one storyline: 718 cases, 641 people.
   51 cases are not judged in the coding (often minor characters): counted, not in the shares.
 - How they are shown is the story's verdict at the start; a later change of verdict is not in the shares.
 - The works at each step:
@@ -19,8 +19,8 @@ versions are in `../README.md`.
   - 413: a group, a population or an organisation;
   - 117: no genetic act of making, altering, using or observing of their own;
   - 11: genetic acts all prevented, abandoned or declined;
-  - 130: genetic acts that observe, use, alter or make no being (germs, plants, things, ideas);
-  - 21: themselves the only being;
+  - 131: genetic acts that observe, use, alter or make no being (germs, plants, things, ideas);
+  - 22: themselves the only being;
   - 2: makes beings only by ordinary IVF, not genetic by the facts sheet;
 - Acts that never happened (prevented, abandoned or declined) do not count (the curator, 2026-12-25); acts
   carried out that failed do. Ordering an act is not doing it.
@@ -28,11 +28,17 @@ versions are in `../README.md`.
   plants, machines or things. Someone only told something is not a being the act is done to.
 - What they do is the strongest of their genetic acts on a being other than themselves: create, then alter, use,
   observe. A person who alters may also observe. Making a germ or a serum from someone's cells creates no being.
-  The strongest act of 92 cases is `use` (they may also observe): they are in the tables, not in the panel.
+  The strongest act of 94 cases is `use` (they may also observe): they are in the tables, not in the panel.
+- To modify alters whom it changes or was meant to change (an attempt that failed counts), not who is only reached by the
+  change of another, as a mother by that of her child. Who loses or gains by it untouched, as a rival robbed of his
+  work or a firm, is no being the act is done to, and harm to them is no cost (the curator, 2026-12-28; `../inputs/act_parts.csv`,
+  from the coding and, where it does not show it, from `../inputs/changed_beings.csv`, with the reasons). This was asked of the acts
+  that modify only: in four cases creating or using something costs a firm or a rival their work or money, and that still
+  counts as distress (2026-12-28).
 - What it costs is the worst harm to any being they act on, in the person's own acts, genetic or not. Injury or
   death: harm to life, body, genome or reproduction. Distress or captivity: any other harm (mind, liberty, bonds,
   standing, wealth), or being confined. What others do to the being, and harm to anyone else, does not count.
-  In 64 cases with a cost it falls on another being than the one of the strongest act (the donor, not the clone).
+  In 63 cases with a cost it falls on another being than the one of the strongest act (the donor, not the clone).
 - The pain of being told something is not a cost (the curator, 2026-12-25): 20 cases that cost nothing have it.
 - What it is for, from the purposes of those genetic acts, the first group that applies:
   `tool`: control, food, labour, material, spare_parts, spectacle, weapon;

@@ -1,13 +1,13 @@
 # Is creating life shown worse, whoever the scientist works for?
 
-Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: the tables in `../inputs/codings/` that
+Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: `../inputs/act_parts.csv` and the tables in `../inputs/codings/` that
 `../deeds/` and `../institutions/` read; their runs and rules versions are in `../README.md`, and the works and rows
 left out at each step in the READMEs of those two.
 
-- The cases are the 720 of `../deeds/`, in 361 works: scientists and clinicians with a genetic act on a being. The
-  other 281 of the 1001 cases of `../institutions/` are not cases there, for the reasons the deeds README counts.
-- 51 cases are not judged in the coding: counted, not in the shares. They are 34 of the 104 who observe, 3 of the 92 who use,
-  8 of the 257 who alter, 6 of the 267 who create.
+- The cases are the 718 of `../deeds/`, in 361 works: scientists and clinicians with a genetic act on a being. The
+  other 283 of the 1001 cases of `../institutions/` are not cases there, for the reasons the deeds README counts.
+- 51 cases are not judged in the coding: counted, not in the shares. They are 34 of the 104 who observe, 3 of the 94 who use,
+  8 of the 253 who alter, 6 of the 267 who create.
 - What they do, what it costs and what it is for are defined in `../deeds/README.md`; who they work for, in
   `../institutions/README.md`. How they are shown is the story's verdict at the start.
 - The aim is the person's, over all their genetic acts on beings: a creator who heals may heal in another act.
@@ -26,10 +26,10 @@ left out at each step in the READMEs of those two.
 
 How to read it:
 
-- As they are, 63% of the creators against 54% of those who alter are villains; heroes, 6% of the creators against 22%.
+- As they are, 63% of the creators against 55% of those who alter are villains; heroes, 6% of the creators against 21%.
   With the same aims: villains, 63% of the creators against 72%; heroes, 6% of the creators against 8%.
   Only those who heal or protect: villains, 46% of the creators against 29%; heroes,
-  15% of the creators against 41%. The shares in each aim are in `creation_shares.csv`.
+  15% of the creators against 40%. The shares in each aim are in `creation_shares.csv`.
 - The aim is part of how a story tells creation, so holding it equal does not clear creation.
 - The row of the same aims leans on few cases in one place: 8 of those who alter, in 7 works, want a child or a
   copy of someone, and stand against 48 creators. The last row has 24 creators.
