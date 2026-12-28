@@ -129,8 +129,8 @@ def write_rows(rows: Sequence[Row], path: Path) -> None:
 def run(tables: Path, medicine: Path, codings: Path, medical_codings: Path, out: Path) -> None:
     storylines = (
         *R.read_genetics_storylines(tables, codings),
-        *R.read_medical_storylines(medicine, medical_codings, "treating"),
-        *R.read_medical_storylines(medicine, medical_codings, "research"),
+        *R.read_listed_storylines(medicine, medical_codings, "treating"),
+        *R.read_listed_storylines(medicine, medical_codings, "research"),
     )
     rows = tuple(make_row(storyline) for storyline in storylines)
     write_rows(rows, out)

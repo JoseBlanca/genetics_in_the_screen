@@ -35,18 +35,19 @@ class Cell(StrEnum):
 
 
 class Kind(StrEnum):
-    """What the harm is for the work of the field; `not_told`, of a problem only, with none of the first three."""
+    """What the harm is for the work of the field; `no_kind`, of a problem only: only feared, or without harm of the
+    first three."""
 
     SOUGHT = "sought"
     ACCEPTED = "accepted"
     UNFORESEEN = "unforeseen"
     OUTSIDE = "outside"
     UNCLEAR = "unclear"
-    NOT_TOLD = "not_told"
+    NO_KIND = "no_kind"
 
 
 class Answer(StrEnum):
-    """What a story is counted under: a kind, or `not_sought` (unforeseen or accepted), `any`, `none`, or
+    """What a story is counted under: a kind, or `not_sought` (unforeseen or accepted), `any`, `none` (no harm that counts), or
     `only_unclear` (harm, and all of it unclear)."""
 
     NOT_SOUGHT = "not_sought"
@@ -55,7 +56,7 @@ class Answer(StrEnum):
     UNFORESEEN = "unforeseen"
     OUTSIDE = "outside"
     UNCLEAR = "unclear"
-    NOT_TOLD = "not_told"
+    NO_KIND = "no_kind"
     ANY = "any"
     ONLY_UNCLEAR = "only_unclear"
     NONE = "none"
@@ -77,15 +78,16 @@ _PROBLEM_ANSWERS = (
     Answer.SOUGHT,
     Answer.ACCEPTED,
     Answer.UNFORESEEN,
-    Answer.NOT_TOLD,
+    Answer.NO_KIND,
 )
-_HARM_KINDS = frozenset(Kind) - {Kind.NOT_TOLD}
-_PROBLEM_KINDS = frozenset({Kind.SOUGHT, Kind.ACCEPTED, Kind.UNFORESEEN, Kind.NOT_TOLD})
+_HARM_KINDS = frozenset(Kind) - {Kind.NO_KIND}
+_PROBLEM_KINDS = frozenset({Kind.SOUGHT, Kind.ACCEPTED, Kind.UNFORESEEN, Kind.NO_KIND})
 _NOT_SOUGHT = frozenset({Kind.ACCEPTED, Kind.UNFORESEEN})  # one colour (the curator, 2026-12-28)
 _YES, _NO, _NA, _NONE = "yes", "no", "not_applicable", "none"
 _GENETIC_CELLS = (Cell.GENETIC_RESEARCH, Cell.GENETIC_TECHNOLOGY)
+_WARNING_COLUMNS = ("n_warnings", "n_left_out")
 _HARM_COLUMNS = ("by_own_acts", "harm", "harm_to_animals")
-_COLUMNS = ("cell", "imdb_id", "unit", "counted", *_HARM_COLUMNS, "problems")
+_COLUMNS = ("cell", "imdb_id", "unit", "counted", *_HARM_COLUMNS, "problems", *_WARNING_COLUMNS)
 
 # The warnings of the sheet (runs/shared/sheets/warnings/warnings.md, section 4), in the groups and with the short labels of
 # the figure, both by the session; only those of `MIN_SHARE` are drawn.
@@ -159,7 +161,8 @@ _NOT_ASKED = ("E", "F")  # the letters of the warnings added after the genetics 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Story:
-    """A story in a cell; no kinds of harm when it shows none, or when it is not counted."""
+    """A story in a cell; no kinds of harm when it shows none, or when it is not counted. `n_left_out`: of its
+    warnings, those that are not among its problems."""
 
     cell: Cell
     imdb_id: str
@@ -167,6 +170,8 @@ class Story:
     counted: bool
     harms: frozendict[str, frozenset[Kind]]
     problems: frozendict[str, Kind]
+    n_warnings: int
+    n_left_out: int
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -217,6 +222,12 @@ def _parse_problems(row: Mapping[str, str], path: Path) -> frozendict[str, Kind]
     return frozendict(problems)
 
 
+def _parse_number(row: Mapping[str, str], column: str, path: Path) -> int:
+    if not row[column].isdecimal():
+        raise _make_error(row, path, column, "not a number")
+    return int(row[column])
+
+
 def _parse_story(row: Mapping[str, str], path: Path) -> Story:
     if row["cell"] not in tuple(Cell):
         raise _make_error(row, path, "cell", f"not in {[cell.value for cell in Cell]}")
@@ -233,6 +244,9 @@ def _parse_story(row: Mapping[str, str], path: Path) -> Story:
     }
     if harms["by_own_acts"] - harms["harm"]:
         raise _make_error(row, path, "by_own_acts", f"more than in harm, {row['harm']!r}")
+    n_warnings, n_left_out = (_parse_number(row, column, path) for column in _WARNING_COLUMNS)
+    if n_left_out > n_warnings:
+        raise _make_error(row, path, "n_left_out", f"more than the warnings, {n_warnings}")
     return Story(
         cell=Cell(row["cell"]),
         imdb_id=row["imdb_id"],
@@ -240,6 +254,8 @@ def _parse_story(row: Mapping[str, str], path: Path) -> Story:
         counted=counted,
         harms=frozendict(harms),
         problems=_parse_problems(row, path) if counted else frozendict(),
+        n_warnings=n_warnings,
+        n_left_out=n_left_out,
     )
 
 
@@ -410,14 +426,15 @@ _LOOKS = (
     ),
     _Look(answer=Answer.SOUGHT, name="Harm sought", note="", colour=_RED, pale="#fdecea", dark="#8c1912"),
 )
+_NO_KIND_WORDS = "Only feared, no harm coded, unclear, or outside the work"
 _BAR_PARTS = (
     (Answer.NOT_SOUGHT, "Harm not sought: unforeseen, or accepted as a cost", "harm not sought", _BLUE),
     (Answer.SOUGHT, "Harm sought", "harm sought", _RED),
-    (Answer.NOT_TOLD, "Not clear, only feared, or done by others", "not clear", _GREY),
+    (Answer.NO_KIND, _NO_KIND_WORDS, "only feared, no harm coded, unclear or outside the work", _GREY),
 )
 
 
-def _mix_shade(look: _Look, share: float) -> str:
+def _make_shade(look: _Look, share: float) -> str:
     ends = ([int(colour[k : k + 2], 16) for k in (1, 3, 5)] for colour in (look.pale, look.dark))
     part = min(share / _TOP_SHADE, 1)
     return "#" + "".join(f"{round(low + (high - low) * part):02x}" for low, high in zip(*ends, strict=True))
@@ -470,7 +487,7 @@ def _format_shades(y: int, counts: Iterable[HarmCount]) -> list[str]:
             parts += [
                 (
                     f"<rect x='{_X_OF[cell]}' y='{top}' width='{_COLUMN}' height='{_HEAT}' "
-                    f"fill='{_mix_shade(look, share)}'><title>{tip}</title></rect>"
+                    f"fill='{_make_shade(look, share)}'><title>{tip}</title></rect>"
                 ),
                 B.format_text(_X_OF[cell] + _COLUMN / 2, top + _HEAT / 2 + 7, f"{share:.0%}", number),
             ]
@@ -534,20 +551,18 @@ def _format_heading(y: int, letter: str, title: str, note: str) -> list[str]:
 
 
 _FOOT = (
-    (
-        "Harm accepted as a cost was foreseen, such as that of a painful treatment. Harm sought or accepted: through the work "
-        "of the field only; quarantine and restraint are sought, since the loss of liberty is meant."
-    ),
-    (
-        "Harm that came later counts only when the story blames it on the work. Harm done by something the practitioners made "
-        "is unforeseen, unless it was made as a weapon and used as one."
-    ),
-    "Left out of A: harm meant in acts that are not the work of the field, of unclear intention, in defence and to animals.",
-    "B: the warnings of the stories, but for those the story shows to be unfounded. One with both kinds of harm is red.",
-    (
-        "Not asked: added after the genetics works were coded. Genetics is counted by storylines, and one can be in both of its "
-        "columns; in nature and medicine, a series is usually one episode."
-    ),
+    "Harm accepted as a cost was foreseen, such as that of a painful treatment. Harm sought or accepted counts only through the",
+    "work of the field. Quarantine and restraint are sought, since the loss of liberty is meant.",
+    "Harm that came later counts only when the story blames it on the work. Harm done by something the practitioners made is",
+    "unforeseen, unless it was made as a weapon and meant the harm, or somebody used it as one. So is what a scientist changed by",
+    "the work does outside it.",
+    "Left out of A: harm meant in acts that are not the work of the field, of unclear intention, in defence, and to animals.",
+    "B: the warnings of the stories about the field of the column, but for those the story shows to be unfounded. The colours are",
+    "those of A, but harm to animals counts too. A problem with both kinds of harm is red.",
+    "In genetics, the harm of an act of research counts only under research and that of an act of technology only under technology;",
+    "a problem that both show is grey in the one that did not do its harm.",
+    "Not asked: added after most of the genetics works were coded. Genetics is counted by storylines, and one can be in both of",
+    "its columns; in nature and medicine, a series is usually one episode.",
 )
 
 
@@ -580,7 +595,7 @@ def format_figure(stories: Sequence[Story]) -> str:
             "B",
             "Which are the problems",
             f"Share of the stories of each column that show each problem: those in at least {MIN_SHARE:.0%} of the "
-            "stories of some column. The colours are those of A.",
+            "stories of some column.",
         ),
     ]
     x = 44
@@ -615,24 +630,37 @@ def _format_cell(stories: Iterable[Story], cell: Cell) -> str:
     return f"{text}; left out: {n_left_out} without an act of the cell." if n_left_out else f"{text}."
 
 
-def _format_overlaps(stories: Iterable[Story]) -> str:
+def _format_overlaps(stories: Sequence[Story]) -> str:
     groups = _group_by_cell(stories)
     research, technology = ({(s.imdb_id, s.unit) for s in groups[cell]} for cell in _GENETIC_CELLS)
     both = B.format_plural(len(research & technology), "storyline is", "storylines are")
+    everything = {(s.imdb_id, s.unit) for s in stories if s.cell in _GENETIC_CELLS}
+    neither = f"{len(everything - research - technology)} of the {len(everything)} in neither"
     cells_of: dict[str, set[Cell]] = {}
     for cell, of_cell in groups.items():
         for story in of_cell:
             cells_of.setdefault(story.imdb_id, set()).add(cell)
     others = sum(len(cells) > 1 and not cells <= set(_GENETIC_CELLS) for cells in cells_of.values())
     works = B.format_plural(others, "work is", "works are")
-    return f"- {both} in both cells of genetics; {works} in two cells or more, not only in those two."
+    return f"- {both} in both cells of genetics and {neither}; {works} in two cells or more, not only in those two."
 
 
-def _format_not_told(problems: Iterable[ProblemCount]) -> str:
-    n_told: Counter[tuple[Cell, Answer]] = Counter()
+def _format_no_kind(problems: Iterable[ProblemCount]) -> str:
+    n_stories: Counter[tuple[Cell, Answer]] = Counter()
     for count in problems:
-        n_told[count.cell, count.answer] += count.n_stories_with
-    return ", ".join(f"{cell} {n_told[cell, Answer.NOT_TOLD]} of {n_told[cell, Answer.ANY]}" for cell in Cell)
+        n_stories[count.cell, count.answer] += count.n_stories_with
+    return ", ".join(
+        f"{cell} {n_stories[cell, Answer.NO_KIND]} of {n_stories[cell, Answer.ANY]}" for cell in Cell
+    )
+
+
+def _format_left_out(stories: Sequence[Story]) -> str:
+    """The warnings of each cell that are not among its problems."""
+    n_warnings, n_left_out = Counter[Cell](), Counter[Cell]()
+    for story in stories:
+        n_warnings[story.cell] += story.n_warnings
+        n_left_out[story.cell] += story.n_left_out
+    return ", ".join(f"{cell} {n_left_out[cell]} of {n_warnings[cell]}" for cell in Cell)
 
 
 def _format_unasked(stories: Iterable[Story]) -> str:
@@ -672,34 +700,49 @@ def format_readme(stories: Sequence[Story]) -> str:
                 "  sought was meant, or was the chosen means (quarantine, restraint). The counts give the two apart too.",
                 "- Sought or accepted harm counts only through the field's own work, by those who practise it. Harm meant",
                 "  outside it (`outside`: outsiders, a court that punishes a doctor, a practitioner's own crimes) is not drawn.",
-                "- What a made being that escaped does is unforeseen. What one made as a weapon does to others is sought when it",
-                "  means the harm or somebody used it or set it loose as a weapon; if it got loose or out of control, unforeseen.",
+                "- What a made being does is unforeseen, also when it escaped. What one made as a weapon does is sought when it means",
+                "  the harm, or when somebody used it or set it loose as a weapon; without either, a weapon that got loose or out of",
+                "  control does unforeseen harm. Harm to those who practise the field is always unforeseen when a made being does it.",
+                "- In genetics the harm of an act of the field counts only in the cell of that act. When research leads to an attack",
+                "  with what it found, the harm of the attack is technology's, not also research's. Harm that no act of the field did",
+                "  (what a creation does) counts in each cell whose acts caused it.",
+                "- Somebody who practises the field and was changed by its work, as a scientist who tries the serum and becomes a",
+                "  monster, does unforeseen harm in what is not the work, from the change on, unless with another who was not changed.",
+                "- Harm in acts of the field that were stopped counts as that of the others. Nobody is a creation of the work before",
+                "  the act that makes or changes them.",
                 "- Harm that came later counts only when the story blames it on the work: its act is among those the coders gave",
                 "  for a warning about the field. `by_own_acts` in the counts is the harm of the cell's own acts alone.",
-                "- Harm to animals apart (`harm_to_animals`), harm in defence left out.",
+                "- Harm to animals apart (`harm_to_animals`), harm in defence left out, also when defending is an act of the field",
+                "  (locking up a creature that killed).",
                 "- In medical practice what nobody does (the illness, a complication) is no harm of the doctor's.",
                 "",
-                "The problems are the warnings of the stories, but for those a story shows to be unfounded; a story counts once",
-                "under each. The colour is that of the harm in the acts given for the warning, the most deliberate when there",
-                "are several. `not_told` (grey): the warning is only voiced, or no harm is coded in its acts, or its intention is",
-                "unclear, or it is done outside the field's work. Of the problems of all the stories, whatever their share:",
-                f"{_format_not_told(count_problems(stories))}.",
+                "The problems are the warnings of the stories about the field of the cell, but for those a story shows to be",
+                "unfounded; a story counts once under each. The colour is that of the harm in the acts given for the warning, the most",
+                "deliberate when there are several; unlike in `harm`, harm to animals is seen too, and in nature and medicine also acts",
+                "that the field's acts did not cause or that were stopped. `no_kind` (grey): the warning is only voiced, or no harm that",
+                "counts is coded in its acts, or its intention is unclear, or it is done outside the field's work, or, in genetics, by",
+                "an act of the other cell. Of the problems of",
+                f"all the stories, whatever their share: {_format_no_kind(count_problems(stories))}.",
                 "In medical practice much refused care is done by others or has no harm coded.",
                 "",
                 "Set by the session:",
                 "",
                 "- The groups of the problems, their short labels, the split by colour with a grey rest and the darkest shade",
-                f"  ({_TOP_SHADE:.0%}). A problem is drawn when at least {MIN_SHARE:.0%} of the stories of some column show it; the counts have all.",
+                f"  ({_TOP_SHADE:.0%}). A problem is drawn when at least {MIN_SHARE:.0%} of the stories of some cell show it; the counts have all.",
                 "- In genetics a warning is in research or in technology when one of the acts given for it is of that cell or was",
                 "  caused by one that is; it can be in both, or in neither, and then it is not counted.",
+                "- Warnings left out, as they are about another field (nature and medicine) or have no such act (genetics, with the",
+                f"  storylines without an act of the cell): {_format_left_out(stories)}.",
+                "- A genetic act whose purpose the coders left open is technology, by the rule above.",
                 "- Not asked in genetics: the warnings about care (E) and about nature and animals (F), added after most of its",
                 f"  works were coded. {_format_unasked(stories)}, not counted.",
                 "- Harm whose intention the coders left open is `unclear`; the stories where all of it is, `only_unclear`.",
+                "  `none` is no harm that counts, by the rules above: most of those stories have some that does not.",
                 "- Plain counts, not weighted by the draws; no tests or intervals. The groups of nature and medicine are small:",
                 "  one work is about one point.",
                 "",
-                "Files: `harm_problems.svg`; `harm_counts.csv` (a row per cell, column of the table and kind of harm, with those",
-                "not drawn); `problem_counts.csv` (a row per problem, cell where it was asked and kind of harm).",
+                "Files: `harm_problems.svg`; `harm_counts.csv` (a row per cell, harm counted and kind, with those",
+                "not drawn); `problem_counts.csv` (a row per problem, cell where it was asked and answer).",
             ]
         )
         + "\n"

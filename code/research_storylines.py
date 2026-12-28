@@ -19,7 +19,7 @@ of the own acts), `aims_not_stated` (of everybody who practises the field).
 What the own acts caused is counted as the coders chained it: with what others did in response, what nobody does (an
 illness, an accident) and the acts that were stopped, whose outcomes are at times real (care refused, and the death).
 
-The own acts and the storylines (`read_medical_storylines` and `read_genetics_storylines`, which `code/story_harms.py`
+The own acts and the storylines (`read_listed_storylines` and `read_genetics_storylines`, which `code/story_harms.py`
 uses too):
 
 - medical research: the works of `code/medical_portrayals.py` judged by it; own acts, those of the field
@@ -58,7 +58,7 @@ MEDICAL, GENETICS = "medical_research", "genetics"
 # Of the activities of the medical works' table and of the naturalists' (code/nature_portrayals.py).
 FIELD_OF = frozendict(treating="medical", research=MEDICAL, nature="nature_study")
 NO_PRACTICE, NO_RESEARCH = "no_practice", "no_research"
-_NOT_COUNTED_WORKS = frozenset({"not_driving", "not_coded"})  # of the medical works' table
+_NOT_COUNTED_WORKS = frozenset({"not_driving", "not_coded"})  # of the tables of the lists
 _NOT_RATED = "not_rated"
 _STOPPED = "stopped"  # an act that did not happen
 _PRODUCT = "product"  # the role of a being the act makes
@@ -93,7 +93,7 @@ _PURPOSES = frozenset(
 )  # fmt: skip
 _SUCCESSES = frozenset({"achieved", "partly", "failed", _STOPPED, "unresolved", _NOT_STATED, NA})
 _YES_NO = frozenset({YES, NO})
-_FIELDS = frozenset(
+FIELDS = frozenset(
     {
         "genetic", "medical", MEDICAL, "reproductive", "psychiatric", "psychological", "mind_not_stated",
         "veterinary", "nature_study", "none",
@@ -160,7 +160,8 @@ class Row:
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Storyline:
-    """A story of a field, with its acts. `own`: the orders of the acts of the field that happened; `research`: of
+    """A story of a field, with its acts. `own`: the orders of the acts of the field that happened, and `stopped` those
+    that did not; `research`: of
     those that are themselves research; `aims`: of everybody who practises the field in it."""
 
     field: str
@@ -170,6 +171,7 @@ class Storyline:
     portrayal: str
     acts: tuple[Act, ...]
     own: frozenset[int]
+    stopped: frozenset[int]
     research: frozenset[int]
     aims: frozenset[str]
 
@@ -262,6 +264,7 @@ def _check_unique(keys: Iterable[object], where: str) -> None:
 
 
 def read_table(path: Path, columns: Sequence[str]) -> list[dict[str, str]]:
+    """The rows of a CSV that has to have these columns, as text."""
     with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         missing = [column for column in columns if column not in (reader.fieldnames or ())]
@@ -354,12 +357,12 @@ def _make_row(storyline: Storyline) -> Row:
 # ---- medicine ----
 
 
-def find_field_acts(actions: Iterable[Mapping[str, object]], field: str, path: Path) -> frozenset[int]:
+def _find_field_acts(actions: Iterable[Mapping[str, object]], field: str, path: Path) -> frozenset[int]:
     """The orders of the acts of a field."""
     orders = set()
     for act in actions:
         where = f"{path}, act {act['order']}: field"
-        if field in _check_values(_parse_set(_get_slot(act, "field", where)), _FIELDS, where):
+        if field in _check_values(_parse_set(_get_slot(act, "field", where)), FIELDS, where):
             orders.add(cast("int", act["order"]))  # the facts' format
     return frozenset(orders)
 
@@ -368,18 +371,18 @@ def _read_medical_aims(path: Path, field: str) -> frozenset[str]:
     """The aims of everybody who practises the field."""
     aims: set[str] = set()
     for person in cast("list[Mapping[str, object]]", _read_object(path)["practitioners"]):
-        if _check_value(str(person["field"]), _FIELDS, f"{path}: field") == field:
+        if _check_value(str(person["field"]), FIELDS, f"{path}: field") == field:
             aims.update(_check_values(_parse_set(person["research_purpose"]), _AIMS, f"{path}: aim"))
     return frozenset(aims)
 
 
-def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tuple[Storyline, ...]:
-    """The works judged by this activity (one of `FIELD_OF`), sorted by work."""
+def read_listed_storylines(table: Path, codings: Path, activity: str) -> tuple[Storyline, ...]:
+    """The works of the medical or of the naturalists' table judged by this activity (one of `FIELD_OF`), sorted by work."""
     field = FIELD_OF[activity]
     storylines = []
-    for work in read_table(medicine, ("activity", "imdb_id", "title", "portrayal")):
+    for work in read_table(table, ("activity", "imdb_id", "title", "portrayal")):
         if (
-            _check_value(work["activity"], FIELD_OF.keys(), f"{medicine}: {work['imdb_id']}: activity")
+            _check_value(work["activity"], FIELD_OF.keys(), f"{table}: {work['imdb_id']}: activity")
             != activity
             or work["portrayal"] in _NOT_COUNTED_WORKS
         ):
@@ -388,7 +391,7 @@ def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tup
         facts = folder / "facts.json"
         actions = _read_actions(facts)
         acts = _parse_acts(actions, facts)
-        of_field = find_field_acts(actions, field, facts)
+        of_field = _find_field_acts(actions, field, facts)
         own = frozenset(act.order for act in acts if act.order in of_field and act.happened)
         storylines.append(
             Storyline(
@@ -399,6 +402,7 @@ def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tup
                 portrayal=work["portrayal"],
                 acts=acts,
                 own=own,
+                stopped=of_field - own,
                 research=own if field == MEDICAL else frozenset(),
                 aims=_read_medical_aims(folder / "derived.json", field),
             )
@@ -408,7 +412,7 @@ def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tup
 
 def make_medical_rows(medicine: Path, codings: Path) -> tuple[Row, ...]:
     """A row per work judged by its medical research, sorted by work."""
-    return tuple(_make_row(storyline) for storyline in read_medical_storylines(medicine, codings, "research"))
+    return tuple(_make_row(storyline) for storyline in read_listed_storylines(medicine, codings, "research"))
 
 
 # ---- genetics ----
@@ -437,7 +441,8 @@ def _make_genetics_storyline(
 ) -> Storyline:
     """`acts`: the work's; `genetic`: the orders of the genetic ones; `aims`: of each practitioner of the storyline."""
     here = tuple(act for act in acts if told.unit in (NA, act.unit))
-    own = [act for act in here if act.order in genetic and act.happened and act.doers & aims.keys()]
+    of_field = [act for act in here if act.order in genetic and act.doers & aims.keys()]
+    own = [act for act in of_field if act.happened]
     return Storyline(
         field=GENETICS,
         imdb_id=told.imdb_id,
@@ -446,6 +451,7 @@ def _make_genetics_storyline(
         portrayal=told.portrayal,
         acts=here,
         own=frozenset(act.order for act in own),
+        stopped=frozenset(act.order for act in of_field if not act.happened),
         research=frozenset(act.order for act in own if _is_research(act, trained & aims.keys())),
         aims=frozenset(aim for found in aims.values() for aim in found),
     )

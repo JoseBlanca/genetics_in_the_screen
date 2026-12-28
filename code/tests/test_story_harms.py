@@ -47,6 +47,7 @@ def _make_row(
         portrayal="mixed",
         acts=tuple(R.parse_act(act, Path("tt1/facts.json")) for act in acts),
         own=frozenset(own),
+        stopped=frozenset(),
         research=frozenset(research),
         aims=frozenset(),
     )
@@ -265,4 +266,4 @@ def test_the_table_has_the_three_fields_each_with_its_own_acts(tmp_path: Path) -
 def test_an_unknown_activity_raises(tmp_path: Path) -> None:
     _write(tmp_path / "medicine.csv", "activity,imdb_id,title,portrayal\nhealing,tt3,C,mixed\n")
     with pytest.raises(ValueError, match=r"medicine.csv: tt3: activity.*healing"):
-        R.read_medical_storylines(tmp_path / "medicine.csv", tmp_path, "treating")
+        R.read_listed_storylines(tmp_path / "medicine.csv", tmp_path, "treating")

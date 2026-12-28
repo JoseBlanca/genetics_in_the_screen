@@ -10,14 +10,15 @@ is not `counted` and has no answers.
 
 What a harm is, for the work of the field (`Kind`):
 
-- in the acts of the field done or ordered by somebody who practises it, stopped or not, their foresight says it: `sought` (meant, or the
-  chosen means: quarantine takes away liberty), `accepted` (foreseen, as in a painful treatment), `unforeseen`, or
-  `unclear` (contested or not stated);
+- in the acts of the field done or ordered by somebody who practises it, their foresight says it: `sought` (meant, or
+  the chosen means: quarantine takes away liberty), `accepted` (foreseen, as in a painful treatment), `unforeseen`, or
+  `unclear` (contested or not stated); also in the acts of the field that were stopped;
 - what nobody does, an animal does, or a being the field made or changed does without a practitioner, is `unforeseen`;
-  but what a being made as a weapon does to others was `sought` when it means the harm, or when it comes straight from
-  somebody's using it or setting it loose as a weapon; a weapon that gets loose or out of control is as any other being
-  (the curator, 2026-12-28). Made or changed: a product of the field's acts, a being people altered, somebody modified or
-  experimented on; a patient who is only treated is neither;
+  but what a being made as a weapon does to others than those who practise the field was `sought` when it means the harm,
+  also after it escaped, or when the harm comes straight from somebody's using it or setting it loose as a weapon;
+  without either, a weapon that gets loose or out of control is as any other being (the curator, 2026-12-28). Made or changed: a product of the field's acts, a being people altered, somebody modified or
+  experimented on, from that act on; a patient who is only treated is neither. So is one who practises the field, for what
+  they do after being changed that is not the work of the field, unless with another who was not changed;
 - harm meant or accepted in any other act is `outside` the work: a court that punishes a doctor, a thief of the
   invention, a practitioner's own crimes. Not meant, it is `unforeseen` too, or `unclear`.
 
@@ -26,20 +27,26 @@ the storyline's own acts.
 
 Which harms count:
 
+- in genetics, the harm of an act of the field counts only in the cell of the act, research or technology, not also in
+  the other whose acts caused it (the curator, 2026-12-28);
 - `by_own_acts`: those of the cell's own acts, to people. `harm`: also those of what the acts caused, however far, when
   the story blames them on the work: the act is among those the coders gave for a warning about the field, not counting
   the warnings the story shows to be unfounded (`rejected`). `harm_to_animals`: the same, to animals, plants, microbes,
   things and creatures that are not persons;
 - not in medical practice what nobody does after a treatment (an illness, a complication), as in `code/story_harms.py`;
-- not harm to life, body or liberty done only to protect or contain, to somebody who had done harm before; but what a
-  being that was made does to its makers counts.
+- not harm to life, body or liberty done only to protect or contain, to somebody who had done harm before, also when it
+  is an act of the field (locking up a creature that killed); but what a being that was made does to its makers counts.
 
 `problems`: the story's warnings about the field, each with what its harm is, `code:kind`. In genetics, those for which
 the coders gave an act of the cell or one it caused; one can be in both cells, or in neither. An act given for it that
 is told in another storyline of the series is not seen, as the acts are the storyline's. The kind is that of the harm in the
-acts given for the warning, by the rules above, the most deliberate when there are several; in nature and medicine also
-in acts that were stopped, as refused care is coded so. `not_told`: only voiced, or no harm in those acts, or only
-harm of unclear intention or outside the work.
+acts given for the warning, to people or to animals, by the rules above, the most deliberate when there are several; in
+nature and medicine whatever act somebody does is seen, also when the field's acts did not cause it or it was stopped,
+as refused care is coded so. `no_kind`: only voiced, or no harm that counts in those acts, or only harm of unclear
+intention or outside the work. `n_warnings`: all the warnings of the story but the unfounded; `n_left_out`: those that
+are not in `problems`, for they are about another field or have no act of the cell nor one it caused.
+
+An `experimental` that is `not_stated` is read as no, and a purpose that is `not_stated` as technology.
 
 Reads what `code/research_storylines.py` reads, the naturalists' table (`code/nature_portrayals.py`), the table of the
 warnings and the `warnings.json` of the works of nature and medicine. Writes one CSV, a row per story and cell, in the
@@ -82,8 +89,9 @@ class Kind(StrEnum):
     UNCLEAR = "unclear"
 
 
-_NONE, _NOT_TOLD = "none", "not_told"
-_TOLD_KINDS = (Kind.SOUGHT, Kind.ACCEPTED, Kind.UNFORESEEN)  # the most deliberate first
+_ALWAYS = -1  # before every act of the story
+_NONE, _NO_KIND = "none", "no_kind"
+_KINDS_OF_PROBLEMS = (Kind.SOUGHT, Kind.ACCEPTED, Kind.UNFORESEEN)  # the most deliberate first
 _GENETIC_CELLS = frozenset({Cell.GENETIC_RESEARCH, Cell.GENETIC_TECHNOLOGY})
 # The activity of the lists (`R.FIELD_OF`) of each other cell.
 _ACTIVITIES = frozendict(
@@ -100,13 +108,18 @@ _KIND_OF = frozendict(
     not_stated=Kind.UNCLEAR,
 )
 _NOT_PEOPLE = frozenset({"animal", "plant", "microbe", "environment", "thing"})  # counted as animals
+_OPEN = frozenset({"contested", "not_stated"})
+_KINDS = _NOT_PEOPLE | _OPEN | {"human", "alien", "machine", "supernatural"}
+_MINDS = _OPEN | {"person", "sentient", "non_sentient", R.NA}
 _CHANGED = frozenset({"cloned", "engineered", "altered", "selected", "assembled"})  # origins made by people
+_ORIGINS = _CHANGED | _OPEN | {"natural", "assisted", R.NA}
+_NOBODY_KNOWN = _OPEN | {"the_work"}  # doers that are no participant
 _MAKING = frozenset({"create", "modify"})  # the acts that make a weapon, without using it
 _DEFENCE = frozenset({"protect", "contain"})  # the only purposes of an act of defence
 _FORCE = frozenset({"life", "body", "liberty"})  # what defending oneself takes from the other (the curator)
 _REJECTED, _VOICED = "rejected", "voiced"
 _STANCES = frozenset({"endorsed", "open", _REJECTED})
-_TOLD = frozenset({"shown", "both", _VOICED})
+_WAYS = frozenset({"shown", "both", _VOICED})
 
 
 @dataclass(frozen=True, slots=True)
@@ -122,14 +135,14 @@ class Warning:  # the sheets' word
 
     code: str
     acts: frozenset[int]
-    told: str
+    how: str
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Story:
     """A story in a cell. `harms`: of each act, by its order; `animals`, `changed` (by people) and `workers` (those who
-    practise the field): ids of participants; `own`: the cell's acts; `of_field`: those of the whole field, in nature
-    and medicine with the ones that were stopped."""
+    practise the field): ids of participants; `own`: the cell's acts; `of_field`: those of the whole field, with the ones
+    that were stopped; `of_other_cell`: of these, in genetics, the ones of the other cell; `warnings`: those about the field, and `n_of_other_fields` the rest."""
 
     cell: Cell
     imdb_id: str
@@ -142,7 +155,9 @@ class Story:
     workers: frozenset[str]
     own: frozenset[int]
     of_field: frozenset[int]
+    of_other_cell: frozenset[int]
     warnings: tuple[Warning, ...]
+    n_of_other_fields: int
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -156,6 +171,8 @@ class Row:
     harm: str
     harm_to_animals: str
     problems: str
+    n_warnings: int
+    n_left_out: int
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -181,9 +198,10 @@ class _Found:
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class _Beings:
-    """Who is who in what follows the work: the beings it made or changed, those made as weapons."""
+    """Who is who in what follows the work: the beings it made or changed, with the act that first did (`_ALWAYS` when
+    people had changed them already), and those made as weapons."""
 
-    made: frozenset[str]
+    made: frozendict[str, int]
     weapons: frozenset[str]
 
 
@@ -201,14 +219,15 @@ def _is_made(act: R.Act, patient: R.Patient, changed: AbstractSet[str]) -> bool:
 
 def _find_beings(story: Story, start: AbstractSet[int]) -> _Beings:
     """The beings the acts of the field made or changed, and which of them an act of `start` meant as weapons."""
+    made: dict[str, int] = {}
+    for act in sorted(story.acts, key=lambda act: act.order):
+        for patient in act.patients if act.order in story.of_field else ():
+            if _is_made(act, patient, story.changed):
+                made.setdefault(
+                    patient.participant, _ALWAYS if patient.participant in story.changed else act.order
+                )
     return _Beings(
-        made=frozenset(
-            patient.participant
-            for act in story.acts
-            if act.order in story.of_field
-            for patient in act.patients
-            if _is_made(act, patient, story.changed)
-        ),
+        made=frozendict(made),
         weapons=frozenset(
             patient.participant
             for act in story.acts
@@ -216,6 +235,11 @@ def _find_beings(story: Story, start: AbstractSet[int]) -> _Beings:
             for patient in act.patients
         ),
     )
+
+
+def _find_made_doers(act: R.Act, beings: _Beings) -> frozenset[str]:
+    """Those who do the act and had been made or changed before it."""
+    return frozenset(doer for doer in act.doers if doer in beings.made and beings.made[doer] < act.order)
 
 
 def _find_first_harms(story: Story) -> dict[str, int]:
@@ -229,14 +253,14 @@ def _find_first_harms(story: Story) -> dict[str, int]:
 
 
 def _is_defence(
-    act: R.Act, harm: Harm, first_harms: Mapping[str, int], story: Story, made: AbstractSet[str]
+    act: R.Act, harm: Harm, first_harms: Mapping[str, int], story: Story, beings: _Beings
 ) -> bool:
     """Harm done only to protect or contain, to somebody who had done harm before; not by a made being to its makers."""
     if harm.domain not in _FORCE or not act.purposes or act.purposes - _DEFENCE:
         return False
     if harm.victim not in first_harms or first_harms[harm.victim] >= act.order:
         return False
-    return not (harm.victim in story.workers and act.doers & made)
+    return not (harm.victim in story.workers and _find_made_doers(act, beings))
 
 
 def _is_weapon_used(act: R.Act, story: Story) -> bool:
@@ -247,17 +271,20 @@ def _is_weapon_used(act: R.Act, story: Story) -> bool:
     )
 
 
-def _classify(act: R.Act, harm: Harm, story: Story, beings: _Beings) -> Kind:
-    """What the harm is for the work of the field; `beings.weapons`: none unless the act follows from making them."""
+def _find_kind(act: R.Act, harm: Harm, story: Story, beings: _Beings) -> Kind:
+    """What the harm is for the work of the field."""
     kind = _KIND_OF[harm.foresight]
-    by_worker = bool(act.doers & story.workers)
-    if by_worker and act.order in story.of_field:
+    workers = act.doers & story.workers
+    if workers and act.order in story.of_field:
         return kind
-    if not by_worker:
-        by_weapon = bool(act.doers & beings.made & beings.weapons) and harm.victim not in story.workers
-        if by_weapon and (kind in (Kind.SOUGHT, Kind.ACCEPTED) or _is_weapon_used(act, story)):
+    made = _find_made_doers(act, beings)
+    if workers and workers <= made:  # changed by the work, as the scientist who tries the serum
+        return Kind.UNFORESEEN
+    if not workers:
+        by_weapon = bool(made & beings.weapons) and harm.victim not in story.workers
+        if by_weapon and (kind is Kind.SOUGHT or _is_weapon_used(act, story)):
             return Kind.SOUGHT
-        if act.doers & beings.made or act.doers <= story.animals:  # nobody too
+        if made or act.doers <= story.animals:  # nobody too
             return Kind.UNFORESEEN
     return Kind.OUTSIDE if kind in (Kind.SOUGHT, Kind.ACCEPTED) else kind
 
@@ -265,20 +292,19 @@ def _classify(act: R.Act, harm: Harm, story: Story, beings: _Beings) -> Kind:
 def _find_harms(story: Story, start: AbstractSet[int]) -> tuple[_Found, ...]:
     """The harms that count in the acts of `start` and in what they caused."""
     beings = _find_beings(story, start)
-    after_weapons = _find_reach(
-        story.acts, {act.order for act in story.acts if act.order in start and "weapon" in act.purposes}
-    )
-    unarmed = _Beings(made=beings.made, weapons=frozenset())
     first_harms, reach = _find_first_harms(story), _find_reach(story.acts, start)
     found = []
     for act in story.acts:
         by_nobody = not act.doers and act.order not in start
-        if act.order not in reach or (story.cell is Cell.MEDICAL_PRACTICE and by_nobody):
+        if (
+            act.order not in reach
+            or act.order in story.of_other_cell
+            or (story.cell is Cell.MEDICAL_PRACTICE and by_nobody)
+        ):
             continue
         for harm in story.harms[act.order]:
-            if not _is_defence(act, harm, first_harms, story, beings.made):
-                known = beings if act.order in after_weapons else unarmed
-                kind = _classify(act, harm, story, known)
+            if not _is_defence(act, harm, first_harms, story, beings):
+                kind = _find_kind(act, harm, story, beings)
                 found.append(_Found(order=act.order, kind=kind, to_animal=harm.victim in story.animals))
     return tuple(found)
 
@@ -289,9 +315,7 @@ def _find_harms(story: Story, start: AbstractSet[int]) -> tuple[_Found, ...]:
 def _find_kinds_by_act(story: Story) -> Mapping[int, AbstractSet[Kind]]:
     """What the harms of each act are, for the warnings given for it."""
     start = story.own
-    if (
-        story.cell not in _GENETIC_CELLS
-    ):  # whatever somebody does, stopped or not, as the warnings are the field's
+    if story.cell not in _GENETIC_CELLS:  # whatever somebody does, as the warnings are the field's
         start = frozenset(act.order for act in story.acts if act.doers)
     kinds: defaultdict[int, set[Kind]] = defaultdict(set)
     for found in _find_harms(story, start):
@@ -299,18 +323,23 @@ def _find_kinds_by_act(story: Story) -> Mapping[int, AbstractSet[Kind]]:
     return kinds
 
 
-def _find_problems(story: Story) -> dict[str, str]:
-    """What the harm of each warning is, by its code, sorted."""
+def _find_cell_warnings(story: Story) -> tuple[Warning, ...]:
+    """The warnings of the cell: in genetics, those with an act of the cell or one it caused."""
+    if story.cell not in _GENETIC_CELLS:
+        return story.warnings if story.own else ()
     of_cell = _find_reach(story.acts, story.own)
+    return tuple(warning for warning in story.warnings if warning.acts & of_cell)
+
+
+def _find_problems(story: Story) -> dict[str, str]:
+    """What the harm of each warning of the cell is, by its code, sorted."""
     kinds_by_act = _find_kinds_by_act(story)
     kinds: dict[str, set[Kind]] = defaultdict(set)
-    for warning in story.warnings:
-        if story.cell in _GENETIC_CELLS and not warning.acts & of_cell:
-            continue
-        told = () if warning.told == _VOICED else warning.acts & kinds_by_act.keys()
-        kinds[warning.code].update(kind for order in told for kind in kinds_by_act[order])
+    for warning in _find_cell_warnings(story):
+        shown = () if warning.how == _VOICED else warning.acts & kinds_by_act.keys()
+        kinds[warning.code].update(kind for order in shown for kind in kinds_by_act[order])
     return {
-        code: next((kind.value for kind in _TOLD_KINDS if kind in kinds[code]), _NOT_TOLD)
+        code: next((kind.value for kind in _KINDS_OF_PROBLEMS if kind in kinds[code]), _NO_KIND)
         for code in sorted(kinds)
     }
 
@@ -324,6 +353,7 @@ def _format_kinds(kinds: Iterable[Kind]) -> str:
 
 def make_row(story: Story) -> Row:
     by_own_acts = harm = harm_to_animals = problems = R.NA
+    n_warnings = len(story.warnings) + story.n_of_other_fields
     if story.own:
         blamed = {order for warning in story.warnings for order in warning.acts}
         found = [one for one in _find_harms(story, story.own) if one.order in story.own | blamed]
@@ -342,6 +372,8 @@ def make_row(story: Story) -> Row:
         harm=harm,
         harm_to_animals=harm_to_animals,
         problems=problems,
+        n_warnings=n_warnings,
+        n_left_out=n_warnings - len(_find_cell_warnings(story)),
     )
 
 
@@ -366,6 +398,16 @@ def _check_value(value: str, allowed: Collection[str], where: str) -> str:
         msg = f"{where}: {value!r} not in {sorted(allowed)}"
         raise ValueError(msg)
     return value
+
+
+def _parse_slot(
+    record: Mapping[str, object], slot: str, allowed: Collection[str], where: str
+) -> frozenset[str]:
+    """A slot of a participant, a practitioner or a warning; a missing one and an unknown value raise."""
+    if slot not in record:
+        msg = f"{where}: no slot {slot!r}"
+        raise ValueError(msg)
+    return frozenset(_check_value(value, allowed, f"{where}: {slot}") for value in _parse_set(record[slot]))
 
 
 def parse_harms(actions: Iterable[Mapping[str, object]], path: Path) -> frozendict[int, tuple[Harm, ...]]:
@@ -394,22 +436,27 @@ class _Facts:
 def _read_facts(path: Path) -> _Facts:
     """What the table needs of the facts; an abstract participant (a law, a science) has no kind and no origin."""
     actions = tuple(_read_records(path, "actions"))
-    beings = [being for being in _read_records(path, "participants") if "abstract" not in being]
+    animals, changed = set[str](), set[str]()
+    for being in _read_records(path, "participants"):
+        if "abstract" in being:
+            continue
+        who, where = str(being["id"]), f"{path}, {being['id']}"
+        kinds, mind = _parse_slot(being, "kind", _KINDS, where), _parse_slot(being, "mind", _MINDS, where)
+        if kinds <= _NOT_PEOPLE and "person" not in mind:
+            animals.add(who)
+        if _parse_slot(being, "origin", _ORIGINS, where) & _CHANGED:
+            changed.add(who)
     return _Facts(
         actions=actions,
         harms=parse_harms(actions, path),
-        animals=frozenset(
-            str(being["id"])
-            for being in beings
-            if _parse_set(being["kind"]) <= _NOT_PEOPLE and being["mind"] != "person"
-        ),
-        changed=frozenset(str(being["id"]) for being in beings if _parse_set(being["origin"]) & _CHANGED),
+        animals=frozenset(animals),
+        changed=frozenset(changed),
     )
 
 
 def _make_warning(entry: Mapping[str, str], acts: Iterable[int], where: str) -> Warning:
-    told = _check_value(entry["how"], _TOLD, f"{where}: {entry['warning']}: how")
-    return Warning(code=entry["warning"], acts=frozenset(acts), told=told)
+    how = _check_value(entry["how"], _WAYS, f"{where}: {entry['warning']}: how")
+    return Warning(code=entry["warning"], acts=frozenset(acts), how=how)
 
 
 def _is_founded(entry: Mapping[str, str], where: str) -> bool:
@@ -425,25 +472,39 @@ def _check_acts(warnings: Iterable[Warning], facts: _Facts, where: str) -> None:
             raise ValueError(msg)
 
 
-def _read_field_warnings(path: Path, field: str) -> tuple[Warning, ...]:
-    """The warnings of a work about a field, but for those it shows to be unfounded."""
-    found = []
+def _read_field_warnings(path: Path, field: str) -> tuple[tuple[Warning, ...], int]:
+    """The warnings of a work about a field and how many it has about others, but for those it shows to be unfounded."""
+    found: list[Warning] = []
+    n_of_others = 0
     for record in _read_records(path, "entries"):
-        entry = cast("Mapping[str, str]", record)  # but for the two slots cast below
-        if field in _parse_set(record["field"]) and _is_founded(entry, str(path)):
+        entry = cast("Mapping[str, str]", record)  # but for the two slots parsed and cast below
+        about = _parse_slot(record, "field", R.FIELDS, f"{path}: {entry['warning']}")
+        if not _is_founded(entry, str(path)):
+            continue
+        if field in about:
             found.append(_make_warning(entry, cast("list[int]", record["acts"]), str(path)))
-    return tuple(found)
+        else:
+            n_of_others += 1
+    return tuple(found), n_of_others
 
 
-def _read_listed_stories(table: Path, codings: Path, cell: Cell) -> tuple[Story, ...]:
+def _read_workers(path: Path, field: str) -> frozenset[str]:
+    """Those who practise the field."""
+    return frozenset(
+        str(one["participant"])
+        for one in _read_records(path, "practitioners")
+        if field in _parse_slot(one, "field", R.FIELDS, f"{path}: {one['participant']}")
+    )
+
+
+def read_listed_stories(table: Path, codings: Path, cell: Cell) -> tuple[Story, ...]:
     """The works of nature or of medicine judged by the activity of the cell, sorted by work."""
     field = R.FIELD_OF[_ACTIVITIES[cell]]
     stories: list[Story] = []
-    for storyline in R.read_medical_storylines(table, codings, _ACTIVITIES[cell]):
+    for storyline in R.read_listed_storylines(table, codings, _ACTIVITIES[cell]):
         folder = codings / storyline.imdb_id
         facts = _read_facts(folder / "facts.json")
-        practitioners = _read_records(folder / "derived.json", "practitioners")
-        warnings = _read_field_warnings(folder / "warnings.json", field)
+        warnings, n_of_other_fields = _read_field_warnings(folder / "warnings.json", field)
         _check_acts(warnings, facts, str(folder / "warnings.json"))
         stories.append(
             Story(
@@ -455,13 +516,25 @@ def _read_listed_stories(table: Path, codings: Path, cell: Cell) -> tuple[Story,
                 harms=facts.harms,
                 animals=facts.animals,
                 changed=facts.changed,
-                workers=frozenset(str(one["participant"]) for one in practitioners if one["field"] == field),
+                workers=_read_workers(folder / "derived.json", field),
                 own=storyline.own,
-                of_field=R.find_field_acts(facts.actions, field, folder / "facts.json"),
+                of_field=storyline.own | storyline.stopped,
+                of_other_cell=frozenset(),
                 warnings=warnings,
+                n_of_other_fields=n_of_other_fields,
             )
         )
     return tuple(stories)
+
+
+def _parse_orders(cell: str, where: str) -> tuple[int, ...]:
+    """The acts of a cell of the table of the warnings, joined with `|`."""
+    orders = cell.split("|") if cell else []
+    wrong = [order for order in orders if not order.isdecimal()]
+    if wrong:
+        msg = f"{where}: acts {wrong} are no numbers"
+        raise ValueError(msg)
+    return tuple(int(order) for order in orders)
 
 
 def _read_genetic_warnings(tables: Path) -> Mapping[tuple[str, str], Sequence[Warning]]:
@@ -481,8 +554,9 @@ def _read_genetic_warnings(tables: Path) -> Mapping[tuple[str, str], Sequence[Wa
             msg = f"{where}: a storyline that is not in the tables of works and units"
             raise ValueError(msg)
         if _is_founded(row, where):
-            acts = [int(order) for order in row["acts"].split("|")] if row["acts"] else []
-            found[key].append(_make_warning(row, acts, where))
+            found[key].append(
+                _make_warning(row, _parse_orders(row["acts"], f"{where}: {row['warning']}"), where)
+            )
     return found
 
 
@@ -493,10 +567,14 @@ def read_genetics_stories(tables: Path, codings: Path) -> tuple[Story, ...]:
     for storyline in R.read_genetics_storylines(tables, codings):
         facts = _read_facts(codings / storyline.imdb_id / "facts.json")
         own = [act for act in storyline.acts if act.order in storyline.own]
-        research = frozenset(act.order for act in own if act.experimental or "know" in act.purposes)
+        of_field = storyline.own | storyline.stopped
+        to_learn = frozenset(
+            act.order for act in storyline.acts if act.experimental or "know" in act.purposes
+        )
+        research = of_field & to_learn
         key = (storyline.imdb_id, storyline.unit)
-        told = tuple(warnings[key]) if key in warnings else ()
-        _check_acts(told, facts, f"{tables / 'warnings.csv'}: {storyline.imdb_id} {storyline.unit}")
+        of_storyline = tuple(warnings[key]) if key in warnings else ()
+        _check_acts(of_storyline, facts, f"{tables / 'warnings.csv'}: {storyline.imdb_id} {storyline.unit}")
         stories += [
             Story(
                 cell=cell,
@@ -507,14 +585,16 @@ def read_genetics_stories(tables: Path, codings: Path) -> tuple[Story, ...]:
                 harms=facts.harms,
                 animals=facts.animals,
                 changed=facts.changed,
-                workers=frozenset(doer for act in own for doer in act.doers),
-                own=acts,
-                of_field=storyline.own,
-                warnings=told,
+                workers=frozenset(doer for act in own for doer in act.doers) - _NOBODY_KNOWN,
+                own=of_cell & storyline.own,
+                of_field=of_field,
+                of_other_cell=of_field - of_cell,
+                warnings=of_storyline,
+                n_of_other_fields=0,
             )
-            for cell, acts in (
+            for cell, of_cell in (
                 (Cell.GENETIC_RESEARCH, research),
-                (Cell.GENETIC_TECHNOLOGY, storyline.own - research),
+                (Cell.GENETIC_TECHNOLOGY, of_field - research),
             )
         ]
     return tuple(stories)
@@ -529,9 +609,9 @@ def write_rows(rows: Iterable[Row], path: Path) -> None:
 
 def run(sources: Sources, out: Path) -> None:
     stories = (
-        *_read_listed_stories(sources.nature, sources.medical_codings, Cell.NATURE_RESEARCH),
-        *_read_listed_stories(sources.medicine, sources.medical_codings, Cell.MEDICAL_RESEARCH),
-        *_read_listed_stories(sources.medicine, sources.medical_codings, Cell.MEDICAL_PRACTICE),
+        *read_listed_stories(sources.nature, sources.medical_codings, Cell.NATURE_RESEARCH),
+        *read_listed_stories(sources.medicine, sources.medical_codings, Cell.MEDICAL_RESEARCH),
+        *read_listed_stories(sources.medicine, sources.medical_codings, Cell.MEDICAL_PRACTICE),
         *read_genetics_stories(sources.tables, sources.codings),
     )
     order = tuple(Cell)

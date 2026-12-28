@@ -65,6 +65,7 @@ def test_the_index_names_the_works_and_the_analyses() -> None:
     assert "| r1 | v1 | 98 |" in index
     assert "- `portrayal/`" in index
     assert "abc123 (as committed)" in index
+    assert "`inputs/harm_cells.csv`" in index
 
 
 def test_the_index_says_when_there_are_no_analyses_yet() -> None:
