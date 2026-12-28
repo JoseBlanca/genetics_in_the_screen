@@ -24,7 +24,7 @@ uses too):
 
 - medical research: the works of `code/medical_portrayals.py` judged by it; own acts, those of the field
   `medical_research` in `runs/shared/codings/<id>/facts.json`, whoever does them. Treating patients, for the harms only:
-  the same, with the field `medical`;
+  the same, with the field `medical`; the naturalists' works (`code/harm_cells.py`): with `nature_study`;
 - genetics: every rated storyline (a work, or each unit of a series coded in units); own acts, the genetic ones a
   practitioner of the storyline does or orders. One without them is `no_practice`; one where nobody trained (scientist
   or clinician) does an act that is experimental, seeks to know, makes or changes something is `no_research`.
@@ -55,7 +55,8 @@ MEDICAL_CODINGS = ROOT / "runs" / "shared" / "codings"
 
 NA, YES, NO = "not_applicable", "yes", "no"
 MEDICAL, GENETICS = "medical_research", "genetics"
-FIELD_OF = frozendict(treating="medical", research=MEDICAL)  # of the activities of the medical works' table
+# Of the activities of the medical works' table and of the naturalists' (code/nature_portrayals.py).
+FIELD_OF = frozendict(treating="medical", research=MEDICAL, nature="nature_study")
 NO_PRACTICE, NO_RESEARCH = "no_practice", "no_research"
 _NOT_COUNTED_WORKS = frozenset({"not_driving", "not_coded"})  # of the medical works' table
 _NOT_RATED = "not_rated"
@@ -260,7 +261,7 @@ def _check_unique(keys: Iterable[object], where: str) -> None:
         raise ValueError(msg)
 
 
-def _read_table(path: Path, columns: Sequence[str]) -> list[dict[str, str]]:
+def read_table(path: Path, columns: Sequence[str]) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         missing = [column for column in columns if column not in (reader.fieldnames or ())]
@@ -353,7 +354,7 @@ def _make_row(storyline: Storyline) -> Row:
 # ---- medicine ----
 
 
-def _find_field_acts(actions: Iterable[Mapping[str, object]], field: str, path: Path) -> frozenset[int]:
+def find_field_acts(actions: Iterable[Mapping[str, object]], field: str, path: Path) -> frozenset[int]:
     """The orders of the acts of a field."""
     orders = set()
     for act in actions:
@@ -376,7 +377,7 @@ def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tup
     """The works judged by this activity (one of `FIELD_OF`), sorted by work."""
     field = FIELD_OF[activity]
     storylines = []
-    for work in _read_table(medicine, ("activity", "imdb_id", "title", "portrayal")):
+    for work in read_table(medicine, ("activity", "imdb_id", "title", "portrayal")):
         if (
             _check_value(work["activity"], FIELD_OF.keys(), f"{medicine}: {work['imdb_id']}: activity")
             != activity
@@ -387,7 +388,7 @@ def read_medical_storylines(medicine: Path, codings: Path, activity: str) -> tup
         facts = folder / "facts.json"
         actions = _read_actions(facts)
         acts = _parse_acts(actions, facts)
-        of_field = _find_field_acts(actions, field, facts)
+        of_field = find_field_acts(actions, field, facts)
         own = frozenset(act.order for act in acts if act.order in of_field and act.happened)
         storylines.append(
             Storyline(
@@ -465,7 +466,7 @@ def _get_told(works: Iterable[Mapping[str, str]], units: Iterable[Mapping[str, s
 
 def _read_genetic(path: Path) -> dict[tuple[str, int], bool]:
     """Whether each act, by work and order, is genetic."""
-    rows = _read_table(path, ("imdb_id", "order", "genetic"))
+    rows = read_table(path, ("imdb_id", "order", "genetic"))
     _check_unique(((row["imdb_id"], row["order"]) for row in rows), f"{path}: acts")
     return {
         (row["imdb_id"], int(row["order"])): _check_value(
@@ -479,7 +480,7 @@ def _read_genetic(path: Path) -> dict[tuple[str, int], bool]:
 def _read_trained(path: Path) -> defaultdict[str, set[str]]:
     """The scientists and clinicians of each work."""
     trained: defaultdict[str, set[str]] = defaultdict(set)
-    for person in _read_table(path, ("imdb_id", "id", "expertise")):
+    for person in read_table(path, ("imdb_id", "id", "expertise")):
         where = f"{path}: {person['imdb_id']} {person['id']}: expertise"
         if _parse_cell(person["expertise"], _EXPERTISE, where) & _TRAINED:
             trained[person["imdb_id"]].add(person["id"])
@@ -490,7 +491,7 @@ def _read_aims(
     path: Path, known: AbstractSet[tuple[str, str]]
 ) -> defaultdict[tuple[str, str], dict[str, frozenset[str]]]:
     """The aims of each practitioner of each storyline (work and unit), which must be one of the `known`."""
-    rows = _read_table(path, ("imdb_id", "unit", "participant", "research_purpose"))
+    rows = read_table(path, ("imdb_id", "unit", "participant", "research_purpose"))
     _check_unique(
         ((row["imdb_id"], row["unit"], row["participant"]) for row in rows), f"{path}: practitioners"
     )
@@ -507,8 +508,8 @@ def _read_aims(
 
 def read_genetics_storylines(tables: Path, codings: Path) -> tuple[Storyline, ...]:
     """The rated storylines of genetics, sorted by work and unit."""
-    works = _read_table(tables / "works.csv", ("imdb_id", "title", "overall_portrayal"))
-    units = _read_table(tables / "units.csv", ("imdb_id", "unit", "overall_portrayal"))
+    works = read_table(tables / "works.csv", ("imdb_id", "title", "overall_portrayal"))
+    units = read_table(tables / "units.csv", ("imdb_id", "unit", "overall_portrayal"))
     in_units = {unit["imdb_id"] for unit in units}
     known = {(unit["imdb_id"], unit["unit"]) for unit in units} | {
         (work["imdb_id"], NA) for work in works if work["imdb_id"] not in in_units

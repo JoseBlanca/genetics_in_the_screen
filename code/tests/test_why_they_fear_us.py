@@ -173,6 +173,7 @@ def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
         W.NATURE_FILE,
         W.RESEARCH_FILE,
         W.HARMS_FILE,
+        W.CELLS_FILE,
     }
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
 
@@ -285,7 +286,8 @@ def test_the_research_faults_get_the_storylines_of_research_only() -> None:
 )
 def test_the_tables_of_storylines_are_made_from_the_codings_of_the_build(script: str, file: str) -> None:
     paths = Path("/c/codings"), Path("/b/inputs/codings"), Path("/b")
-    assert W.make_storylines_command(script, file, *paths) == (
+    table = next(table for table in W.STORYLINE_TABLES if table.script == script)
+    assert W.make_storylines_command(table, *paths) == (
         "uv",
         "run",
         f"code/{script}",
@@ -301,9 +303,36 @@ def test_the_tables_of_storylines_are_made_from_the_codings_of_the_build(script:
 
 
 def test_each_table_of_storylines_is_made_by_its_script() -> None:
-    assert W.STORYLINE_TABLES == (
+    assert [(table.script, table.file) for table in W.STORYLINE_TABLES] == [
         ("research_storylines.py", "research_storylines.csv"),
         ("story_harms.py", "story_harms.csv"),
+        ("harm_cells.py", "harm_cells.csv"),
+    ]
+
+
+def test_the_table_of_the_cells_gets_the_naturalists_works_too() -> None:
+    table = next(table for table in W.STORYLINE_TABLES if table.script == "harm_cells.py")
+    command = W.make_storylines_command(table, Path("/c/codings"), Path("/b/inputs/codings"), Path("/b"))
+    assert command[-6:] == (
+        "--medicine",
+        "/b/inputs/medicine.csv",
+        "--nature",
+        "/b/inputs/nature.csv",
+        "--out",
+        "/b/inputs/harm_cells.csv",
+    )
+
+
+def test_the_harm_and_problems_get_the_table_of_the_cells_only() -> None:
+    analysis = next(analysis for analysis in W.ANALYSES if analysis.name == "harm_problems")
+    assert W.make_command(analysis, Path("/b/inputs/codings"), Path("/b")) == (
+        "uv",
+        "run",
+        "code/analysis/harm_problems.py",
+        "--cells",
+        "/b/inputs/harm_cells.csv",
+        "--out",
+        "/b/harm_problems",
     )
 
 

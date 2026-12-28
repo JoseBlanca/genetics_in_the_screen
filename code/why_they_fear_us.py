@@ -27,6 +27,8 @@ Writes, into a new folder that replaces OUT only when every step has run:
   (`code/research_storylines.py`);
 - `inputs/story_harms.csv`: the harms each story shows, of genetics, treating and medical research
   (`code/story_harms.py`);
+- `inputs/harm_cells.csv`: the kinds of harm and the problems of each story, in seeking and in applying knowledge
+  (`code/harm_cells.py`);
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -73,9 +75,7 @@ NGRAM = ROOT / "source_data" / "ngram" / "shares.csv"
 # Inside the build's inputs/:
 DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "population.csv", "ngram.csv"
 MEDICINE_FILE, RESEARCH_FILE, HARMS_FILE = "medicine.csv", "research_storylines.csv", "story_harms.csv"
-# The scripts of code/ that make a table of the storylines, and the table.
-STORYLINE_TABLES = (("research_storylines.py", RESEARCH_FILE), ("story_harms.py", HARMS_FILE))
-NATURE_FILE = "nature.csv"
+NATURE_FILE, CELLS_FILE = "nature.csv", "harm_cells.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -109,6 +109,22 @@ class Analysis:
     codings: Codings = Codings.READ
     inputs: tuple[tuple[str, str], ...] = ()
 
+
+@dataclass(frozen=True, slots=True)
+class StorylineTable:
+    """A script of `code/` that makes a table of the storylines, the table, and the inputs it takes besides the
+    codings and the medical works (flag, path inside the build's `inputs/`)."""
+
+    script: str
+    file: str
+    inputs: tuple[tuple[str, str], ...] = ()
+
+
+STORYLINE_TABLES = (
+    StorylineTable(script="research_storylines.py", file=RESEARCH_FILE),
+    StorylineTable(script="story_harms.py", file=HARMS_FILE),
+    StorylineTable(script="harm_cells.py", file=CELLS_FILE, inputs=(("--nature", NATURE_FILE),)),
+)
 
 # The analyses every run regenerates, in order. Added one at a time, each reviewed (the curator, 2026-12-22).
 ANALYSES: tuple[Analysis, ...] = (
@@ -165,6 +181,13 @@ ANALYSES: tuple[Analysis, ...] = (
         script=Path("code/analysis/field_harms.py"),
         codings=Codings.NOT_READ,
         inputs=(("--harms", HARMS_FILE),),
+    ),
+    # Harm, sought or not, and problems in seeking and in applying knowledge (the curator, 2026-12-28).
+    Analysis(
+        name="harm_problems",
+        script=Path("code/analysis/harm_problems.py"),
+        codings=Codings.NOT_READ,
+        inputs=(("--cells", CELLS_FILE),),
     ),
 )
 
@@ -241,7 +264,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`; `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv`; `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -325,21 +348,24 @@ def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ..
 
 
 def make_storylines_command(
-    script: str, file: str, codings: Path, tables: Path, built: Path
+    table: StorylineTable, codings: Path, tables: Path, built: Path
 ) -> tuple[str, ...]:
-    """The command of a script that makes a table of the storylines, `file`, of genetics and medicine."""
+    """The command of the script that makes a table of the storylines, of genetics, medicine and nature."""
+    inputs = built / "inputs"
+    extra = (part for flag, path in table.inputs for part in (flag, str(inputs / path)))
     return (
         "uv",
         "run",
-        f"code/{script}",
+        f"code/{table.script}",
         "--tables",
         str(tables),
         "--codings",
         str(codings),
         "--medicine",
-        str(built / "inputs" / MEDICINE_FILE),
+        str(inputs / MEDICINE_FILE),
+        *extra,
         "--out",
-        str(built / "inputs" / file),
+        str(inputs / table.file),
     )
 
 
@@ -431,8 +457,8 @@ def _build(codings: Path, built: Path) -> None:
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
     _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
     _run_command(["uv", "run", "code/nature_portrayals.py", "--out", str(built / "inputs" / NATURE_FILE)])
-    for script, file in STORYLINE_TABLES:
-        _run_command(make_storylines_command(script, file, codings, tables, built))
+    for table in STORYLINE_TABLES:
+        _run_command(make_storylines_command(table, codings, tables, built))
     for analysis in ANALYSES:
         log.info("analysis %s", analysis.name)
         _run_command(make_command(analysis, tables, built))
