@@ -176,6 +176,7 @@ def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
         W.HARMS_FILE,
         W.CELLS_FILE,
         W.ARMIES_FILE,
+        W.CHANGED_FILE,
         W.INTENTIONS_FILE,
     }
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
@@ -318,11 +319,13 @@ def test_each_table_of_storylines_is_made_by_its_script() -> None:
 def test_the_table_of_the_cells_gets_the_naturalists_works_too() -> None:
     table = next(table for table in W.STORYLINE_TABLES if table.script == "harm_cells.py")
     command = W.make_storylines_command(table, Path("/c/codings"), Path("/b/inputs/codings"), Path("/b"))
-    assert command[-6:] == (
+    assert command[-8:] == (
         "--medicine",
         "/b/inputs/medicine.csv",
         "--nature",
         "/b/inputs/nature.csv",
+        "--changed-beings",
+        "/b/inputs/changed_beings.csv",
         "--out",
         "/b/inputs/harm_cells.csv",
     )

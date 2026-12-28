@@ -88,6 +88,15 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Recently done
 
+- **Who counts as changed, 2026-12-28.** In the harm table (`code/harm_cells.py`) a being used to count as changed when an
+  act that modifies affected it, though the coding also lists there those only harmed or helped by the change of another
+  (a mother whose unborn child is infected). Now the coding has to show the change, or a session has read the act:
+  `source_data/changed_beings.csv` (work, being, act or `all`, yes or no, reason). A new work with an unclear being stops
+  the build and names it; so does a decision that matches nobody.
+  - **What moved in v1:** 3 of 1,816 rows and only `harm_problems/`: genetic research with harm not sought 250 -> 249 of
+    441 storylines (57% -> 56%), genetic technology 348 -> 347 (52%), and one storyline less under a few problems.
+  - **Open:** `code/analysis/scientist_deeds.py` (and `scientist_creation.py`, which uses it) still reads "altered" the old
+    way; correcting it moves 7 of its 720 cases. It waits for the curator.
 - **Do good intentions turn out well?, 2026-12-28.** `results/why_they_fear_us/v1/intentions/`: how the work of each field
   turns out when all its central practitioners mean well and when somebody is selfish, in the five columns of
   `harm_problems/`. The table is made by `code/practitioner_intentions.py` (its heading has the rules), the figure by

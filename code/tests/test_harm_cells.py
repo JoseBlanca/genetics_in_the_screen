@@ -48,6 +48,7 @@ def _make_story(
     cell: C.Cell = C.Cell.MEDICAL_RESEARCH,
     warnings: Collection[C.Warning] | None = None,
     changed: Collection[str] = (),
+    unchanged: Collection[tuple[int, str]] = (),
 ) -> C.Story:
     """A story whose work is blamed, unless `warnings` says otherwise, for everything in it."""
     path = Path("tt1/facts.json")
@@ -62,6 +63,7 @@ def _make_story(
         harms=C.parse_harms(actions, path),
         animals=frozenset({"BEAST"}),
         changed=frozenset(changed),
+        unchanged=frozenset(unchanged),
         workers=frozenset({"DOC"}),
         own=frozenset(own),
         of_field=frozenset(own),
@@ -257,7 +259,7 @@ def _write(path: Path, content: object) -> None:
 def _person(
     who: str, origin: str = "natural", kind: str = "human", mind: str = "person"
 ) -> dict[str, object]:
-    return {"id": who, "origin": origin, "kind": [kind], "mind": mind}
+    return {"id": who, "origin": origin, "kind": [kind], "mind": mind, "changes": []}
 
 
 PEOPLE = [
@@ -266,6 +268,12 @@ PEOPLE = [
     _person("BAT", kind="animal", mind="sentient"),
     {"id": "LAW", "abstract": "x"},
 ]
+
+
+def _write_decisions(folder: Path, rows: str = "") -> Path:
+    path = folder / "changed_beings.csv"
+    _write(path, "imdb_id,being,act,changed,name,reason\n" + rows)
+    return path
 
 
 def _entry(
@@ -337,6 +345,7 @@ def _run(tmp_path: Path) -> str:
         nature=tmp_path / "nature.csv",
         codings=codings,
         medical_codings=medical,
+        changed_beings=_write_decisions(tmp_path),
     )
     C.run(sources, tmp_path / "out.csv")
     return (tmp_path / "out.csv").read_text(encoding="utf-8")
@@ -657,6 +666,7 @@ def test_a_work_without_storylines_and_medical_research_are_in_the_table(tmp_pat
         nature=tmp_path / "nature.csv",
         codings=tmp_path / "codings",
         medical_codings=medical,
+        changed_beings=_write_decisions(tmp_path),
     )
     C.run(sources, tmp_path / "out.csv")
     lines = (tmp_path / "out.csv").read_text(encoding="utf-8").splitlines()
@@ -768,3 +778,164 @@ def test_a_problem_of_genetics_does_not_see_the_harm_that_its_acts_did_not_cause
     story = _make_story(_act(1, "DOC", _no_harm("PAT")), accident, warnings=[_warn("A6", 1, 2)])
     assert C.make_row(replace(story, cell=C.Cell.GENETIC_RESEARCH)).problems == "A6:no_kind"
     assert C.make_row(story).problems == "A6:unforeseen"
+
+
+# ---- who an act of changing really changes (the curator, 2026-12-28) ----
+
+
+CHANGE_PAT = _act(1, "DOC", _no_harm("PAT"), _no_harm("MOTHER"), act="modify")
+MOTHERS_KILLING = _act(2, "MOTHER", _harm("PAT"), purpose=["punish"], caused_by=[1])
+PATS_KILLING = _act(2, "PAT", _harm("MOTHER"), purpose=["punish"], caused_by=[1])
+
+
+def test_somebody_only_harmed_by_the_change_of_another_is_no_creation() -> None:
+    assert _count(CHANGE_PAT, MOTHERS_KILLING, unchanged=[(1, "MOTHER")]) == ("none", "outside")
+    assert _count(CHANGE_PAT, PATS_KILLING, unchanged=[(1, "MOTHER")]) == ("none", "unforeseen")
+
+
+def test_somebody_spared_by_one_act_and_changed_by_a_later_one_is_a_creation_from_the_later_one() -> None:
+    changed_later = _act(2, "DOC", _no_harm("MOTHER"), act="modify", caused_by=[1])
+    revenge = _act(3, "MOTHER", _harm("PAT"), purpose=["punish"], caused_by=[2])
+    spared = [(1, "MOTHER")]
+    assert _count(CHANGE_PAT, changed_later, revenge, own=(1, 2), unchanged=spared) == ("none", "unforeseen")
+    before = _act(2, "MOTHER", _harm("PAT"), purpose=["punish"], caused_by=[1])
+    change_after = _act(3, "DOC", _no_harm("MOTHER"), act="modify", caused_by=[2])
+    assert _count(CHANGE_PAT, before, change_after, own=(1, 3), unchanged=spared) == ("none", "outside")
+
+
+def test_somebody_experimented_on_counts_though_the_change_is_not_shown() -> None:
+    trial = _act(1, "DOC", _no_harm("PAT"), act="modify", experimental="yes")
+    assert _count(trial, PATS_KILLING, unchanged=[(1, "PAT")]) == ("none", "unforeseen")
+
+
+def _genome(who: str) -> dict[str, object]:
+    outcome = {"domain": "genome", "valence": "none", "foresight": "intended"}
+    return {"id": who, "role": "affected", "consent": "agreed", "outcomes": [outcome]}
+
+
+@pytest.mark.parametrize(
+    ("person", "patient", "unchanged"),
+    [
+        (_person("X"), _no_harm("X"), {(1, "X")}),
+        (_person("X", origin="altered"), _no_harm("X"), set()),
+        (_person("X") | {"changes": [{"trait": "kind"}]}, _no_harm("X"), set()),
+        (_person("X") | {"changes": [{"trait": "mind"}]}, _no_harm("X"), {(1, "X")}),
+        (_person("X", origin="assisted"), _no_harm("X"), set()),
+        (_person("X") | {"changes": [{"trait": "origin"}]}, _no_harm("X"), set()),
+        (_person("X") | {"changes": [{"trait": "genetic_status"}]}, _no_harm("X"), set()),
+        (_person("X") | {"changes": [{"trait": "variant_origin"}]}, _no_harm("X"), set()),
+        (_person("X"), _genome("X"), set()),
+        (_person("X"), _no_harm("X", "source"), set()),
+    ],
+    ids=[
+        "no evidence",
+        "its origin",
+        "its kind changes",
+        "its mind changes",
+        "born with help",
+        "its origin changes",
+        "its genetic status changes",
+        "its variant is made",
+        "its genome",
+        "not affected",
+    ],
+)
+def test_what_the_coding_says_of_a_being_shows_whether_it_was_changed(
+    tmp_path: Path, person: dict[str, object], patient: dict[str, object], unchanged: set[tuple[int, str]]
+) -> None:
+    actions = [_act(1, "DOC", patient, act="modify", unit="X"), _act(2, "DOC", _no_harm("X"), unit="X")]
+    stories = _read_genetics(tmp_path, actions, "", [*PEOPLE, person])
+    assert stories["genetic_technology", "X"].unchanged == frozenset(unchanged)
+
+
+def test_a_being_made_in_the_story_needs_no_other_evidence(tmp_path: Path) -> None:
+    make = _act(1, "DOC", _no_harm("X", "product"), act="create", unit="X")
+    actions = [make, _act(2, "DOC", _no_harm("X"), act="modify", unit="X")]
+    stories = _read_genetics(tmp_path, actions, "", [*PEOPLE, _person("X")])
+    assert stories["genetic_technology", "X"].unchanged == frozenset()
+
+
+def _decided(decisions: Mapping[tuple[str, str, str], bool], **slots: object) -> frozenset[tuple[int, str]]:
+    story = _make_story(CHANGE_PAT, unchanged=[(1, "MOTHER")])
+    return C.merge_decisions(replace(story, **slots), decisions).unchanged
+
+
+def test_a_decision_read_in_the_story_settles_what_the_coding_does_not_say() -> None:
+    assert _decided({("tt1", "MOTHER", "all"): False}) == {(1, "MOTHER")}
+    assert _decided({("tt1", "MOTHER", "all"): True}) == frozenset()
+    assert _decided({("tt1", "MOTHER", "all"): True, ("tt1", "PAT", "1"): False}) == {(1, "PAT")}
+
+
+def test_a_decision_about_an_act_goes_before_the_one_about_the_whole_work() -> None:
+    assert _decided({("tt1", "MOTHER", "all"): True, ("tt1", "MOTHER", "1"): False}) == {(1, "MOTHER")}
+    assert _decided({("tt1", "MOTHER", "all"): False, ("tt1", "MOTHER", "1"): True}) == frozenset()
+
+
+def test_somebody_experimented_on_needs_no_decision() -> None:
+    trial = _act(1, "DOC", _no_harm("PAT"), act="modify", experimental="yes")
+    assert C.merge_decisions(_make_story(trial, unchanged=[(1, "PAT")]), {}).unchanged == {(1, "PAT")}
+
+
+def _run_a_change(tmp_path: Path, decisions: str) -> str:
+    """The line of a naturalist's story where an animal hurt by an act of changing kills the naturalist's enemy."""
+    _run(tmp_path)
+    change = _act(1, "DOC", _no_harm("PAT"), act="modify", field=["nature_study"])
+    killing = _act(2, "PAT", _harm("THIEF"), purpose=["punish"], caused_by=[1], field=["none"])
+    _write_medical(tmp_path / "medical" / "tt3", "nature_study", [change, killing], [_entry("F1", [1, 2])])
+    sources = C.Sources(
+        tables=tmp_path / "tables",
+        medicine=tmp_path / "medicine.csv",
+        nature=tmp_path / "nature.csv",
+        codings=tmp_path / "codings",
+        medical_codings=tmp_path / "medical",
+        changed_beings=_write_decisions(tmp_path, decisions),
+    )
+    C.run(sources, tmp_path / "out.csv")
+    lines = (tmp_path / "out.csv").read_text(encoding="utf-8").splitlines()
+    return next(line for line in lines if line.startswith("nature_research,tt3,"))
+
+
+def test_the_table_follows_the_decisions(tmp_path: Path) -> None:
+    assert ",yes,none,outside,none," in _run_a_change(tmp_path, "tt3,PAT,all,no,,\n")
+    assert ",yes,none,unforeseen,none," in _run_a_change(tmp_path, "tt3,PAT,all,yes,,\n")
+    with pytest.raises(ValueError, match="tt3, act 1: PAT"):
+        _run_a_change(tmp_path, "")
+
+
+@pytest.mark.parametrize("decision", ["tt3,PATT,all,no,,\n", "tt3,PAT,2,no,,\n"], ids=["being", "act"])
+def test_a_decision_that_matches_nobody_in_a_work_of_the_table_raises(tmp_path: Path, decision: str) -> None:
+    with pytest.raises(ValueError, match="changed_beings.*tt3 PAT.*no act of changing"):
+        _run_a_change(tmp_path, f"tt3,PAT,all,no,,\n{decision}")
+
+
+def test_the_decisions_about_works_outside_the_table_are_counted(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    _run_a_change(tmp_path, "tt3,PAT,all,no,,\ntt9,X,all,no,,\n")
+    assert "1 of the 2 decisions are about works outside the table" in capsys.readouterr().out
+
+
+def test_a_being_of_the_fields_acts_that_nobody_decided_raises() -> None:
+    with pytest.raises(ValueError, match="tt1, act 1: MOTHER.*changed_beings"):
+        _decided({("tt2", "MOTHER", "all"): False, ("tt1", "MOTHER", "2"): False})
+    assert _decided({}, of_field=frozenset()) == {(1, "MOTHER")}
+
+
+@pytest.mark.parametrize(
+    ("rows", "message"),
+    [
+        ("tt1,X,all,maybe,,\n", "tt1 X: changed.*maybe"),
+        ("tt1,X,first,no,,\n", "tt1 X: act.*first"),
+        ("tt1,X,all,no,,\ntt1,X,all,yes,,\n", "tt1 X.*twice"),
+    ],
+    ids=["value", "act", "twice"],
+)
+def test_a_bad_decision_raises(tmp_path: Path, rows: str, message: str) -> None:
+    path = _write_decisions(tmp_path, rows)
+    with pytest.raises(ValueError, match=message):
+        C.read_decisions(path)
+
+
+def test_the_decisions_are_read_by_work_being_and_act(tmp_path: Path) -> None:
+    path = _write_decisions(tmp_path, "tt1,X,all,no,,\ntt1,Y,7,yes,,\n")
+    assert C.read_decisions(path) == {("tt1", "X", "all"): False, ("tt1", "Y", "7"): True}
