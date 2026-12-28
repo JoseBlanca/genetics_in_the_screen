@@ -56,3 +56,9 @@ facts have no such rule: they are the **main measure**. They have their own limi
 heal or protect · know · child or bond · enhance or shape heredity · weapon · use (labour, spare parts, material, food, spectacle,
 control) · copy · mastery · not stated or other. "Use" and "weapon" are close to the definition of instrumentalisation:
 they are never explanatory for it in the main models.
+
+## Correction, 2026-12-28 (after the results were seen)
+"Affected by a `modify`" was too wide: the coding also lists there those the change of another harms or helps. A modified being now needs
+coded evidence that it was itself changed (origin, kind, genetic status, or an effect on its genome), or a decision by reading in
+`change_decisions.csv`. By reading, an infection counts when it transforms, a treatment when it was given; a plan that is stopped, an
+organisation or a place does not. The numbers of both rules are compared in the README, section 11.

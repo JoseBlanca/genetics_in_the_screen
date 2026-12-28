@@ -1,5 +1,5 @@
 """One row per being made or changed by genetics, with its technique, subject, standing, purposes and the two concerns.
-Definitions: definitions.md. Reads the settled codings of v1 and of batch 7 (hold-out). Writes beings.csv, works.csv.
+Definitions: definitions.md. Reads the settled codings of v1 and of batch 7 (hold-out) and change_decisions.csv. Writes beings.csv, works.csv.
 Run: uv run runs/explore/technology_subject_and_fear/prepare.py"""
 import gzip
 import json
@@ -11,6 +11,8 @@ ROOT, OUT = Path(__file__).resolve().parents[3], Path(__file__).parent
 PREVIOUS = OUT.parent / "new_technologies_old_fears"
 TECHNIQUES = {"engineering", "cloning", "mutagenesis", "selection", "assisted_reproduction", "contagion", "biologic", "unexplained", "not_stated", "recombination"}
 OTHER_KINDS = {"animal", "plant", "alien", "microbe", "supernatural"}
+MADE_ORIGINS = {"assisted", "selected", "cloned", "engineered", "altered", "assembled"}
+CHANGED_TRAITS = {"origin", "kind", "genetic_status", "variant_origin"}
 PURPOSE = {"heal": "heal or protect", "relieve": "heal or protect", "protect": "heal or protect", "preserve": "heal or protect", "know": "know", "prove": "know", "reproduce": "child or bond", "bond": "child or bond",
            "enhance": "enhance", "shape_heredity": "enhance", "weapon": "weapon", "punish": "weapon", "labour": "use", "spare_parts": "use", "material": "use", "food": "use", "spectacle": "use", "control": "use",
            "acquire": "use", "replicate": "copy", "mastery": "mastery"}
@@ -39,7 +41,56 @@ def harms_other(a, being):
     return a["act"] == "damage" and any(q["id"] != being and any(o["valence"] == "harm" for o in lst(q.get("outcomes"))) for q in lst(a.get("patients")))
 
 
-def beings_of(work, folder):
+def read_decisions():
+    """Who was really changed, decided by reading where the coding does not say: (work, being, act order or "all") -> yes or no."""
+    table = pd.read_csv(OUT / "change_decisions.csv", dtype=str, keep_default_na=False)
+    keys = list(zip(table.imdb_id, table.being, table.act, strict=True))
+    if len(set(keys)) != len(keys) or not set(table.changed) <= {"yes", "no"}:
+        message = "change_decisions.csv: a repeated case, or a value other than yes and no"
+        raise ValueError(message)
+    return dict(zip(keys, table.changed, strict=True))
+
+
+def is_being(person):
+    """Not a thing, a record or an abstract participant."""
+    return person.get("abstract") in (None, "not_applicable") and bool(set(lst(person.get("kind"))) - {"thing", "not_applicable", "not_stated"})
+
+
+def is_changed(person, how):
+    """Coded evidence that the being itself was changed, not only harmed by the change of another."""
+    return (
+        bool(set(lst(person.get("origin"))) & MADE_ORIGINS)
+        or any(c["trait"] in CHANGED_TRAITS for c in lst(person.get("changes")))
+        or any(o["domain"] == "genome" for _, q in how for o in lst(q.get("outcomes")))
+    )
+
+
+def find_making(imdb_id, people, acts, decisions):
+    """Being -> its acts of making or changing. "Affected" by an act of changing is not enough: the coding also lists there
+    those the change harmed or helped (Shindo, who loses money when Godzilla is changed)."""
+    making = {}
+    for a in acts:
+        if a["act"] not in {"create", "modify"} or not set(lst(a.get("technique"))) & TECHNIQUES or a.get("agency") == "none":
+            continue
+        for q in lst(a.get("patients")):
+            if (q["role"] == "product" and a["act"] == "create") or (q["role"] == "affected" and a["act"] == "modify"):
+                if decisions.get((imdb_id, q["id"], str(a["order"]))) != "no":
+                    making.setdefault(q["id"], []).append((a, q))
+    kept = {}
+    for b, how in making.items():
+        if b not in people or not is_being(people[b]):
+            continue
+        decision = decisions.get((imdb_id, b, "all"))
+        created = any(a["act"] == "create" for a, _ in how)
+        if decision is None and not created and not is_changed(people[b], how):
+            message = f"{imdb_id} {b}: affected by a change, no coded evidence that it was changed; decide it in change_decisions.csv"
+            raise ValueError(message)
+        if decision != "no":
+            kept[b] = how
+    return kept
+
+
+def beings_of(work, folder, decisions):
     facts, judged, conflicts, warned = (json.loads((folder / f"{n}.json").read_text(encoding="utf-8")) for n in ("facts", "judgements", "conflicts", "warnings"))
     people = {p["id"]: p for p in facts["participants"]}
     acts = sorted(facts["actions"], key=lambda a: a["order"])
@@ -54,22 +105,12 @@ def beings_of(work, folder):
         fates.setdefault(f["participant"], set()).add(f["fate_just"])
     violations = [c for c in conflicts["entries"] if c["code"].startswith("MV-")]
     accounts = [c for c in conflicts["entries"] if c["code"] == "AC-G1"]
-    making = {}  # being -> its acts of making or changing
-    for a in acts:
-        if a["act"] not in {"create", "modify"} or not set(lst(a.get("technique"))) & TECHNIQUES or a.get("agency") == "none":
-            continue
-        for q in lst(a.get("patients")):
-            if (q["role"] == "product" and a["act"] == "create") or (q["role"] == "affected" and a["act"] == "modify"):
-                making.setdefault(q["id"], []).append((a, q))
+    making = find_making(work.imdb_id, people, acts, decisions)
     rows = []
     for b, how in making.items():
-        p = people.get(b)
-        if p is None:
-            continue
+        p = people[b]
         created = any(a["act"] == "create" for a, _ in how)
         kinds = set(lst(p.get("kind")))
-        if p.get("abstract") not in (None, "not_applicable") or not kinds - {"thing", "not_applicable", "not_stated"}:
-            continue
         orders = {a["order"] for a, _ in how}
         makers = {m for a, _ in how for m in lst(a.get("agents")) if m != b and m in people}
         sponsors = {m for a, _ in how for m in lst(a.get("instigator")) if m in people}
@@ -122,9 +163,9 @@ def main():
                 cells = line.rstrip("\n").split("\t")
                 genres[cells[0]] = "unknown" if cells[8] == "\\N" else cells[8].replace(",", "|")
     works["genres"] = works.imdb_id.map(genres).fillna("unknown")
-    rows = []
+    rows, decisions = [], read_decisions()
     for w in works.itertuples():
-        rows += beings_of(w, ROOT / ("works/codings" if w.sample == "v1" else "runs/shared/codings") / w.imdb_id)
+        rows += beings_of(w, ROOT / ("works/codings" if w.sample == "v1" else "runs/shared/codings") / w.imdb_id, decisions)
     beings = pd.DataFrame(rows)
     works.drop(columns="catalogue_themes").to_csv(OUT / "works.csv", index=False, lineterminator="\n")
     beings.to_csv(OUT / "beings.csv", index=False, lineterminator="\n")
