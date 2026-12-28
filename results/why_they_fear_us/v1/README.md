@@ -1,6 +1,6 @@
 # Why they fear us: v1
 
-Built 2026-12-27T21:22:22 by `uv run code/why_they_fear_us.py` from the code at e228f3467 (as committed). Do not edit: the next run replaces this folder.
+Built 2026-12-28T08:33:09 by `uv run code/why_they_fear_us.py` from the code at eede09cf0 (as committed). Do not edit: the next run replaces this folder.
 
 ## The works: 584 works
 
@@ -19,7 +19,7 @@ Built 2026-12-27T21:22:22 by `uv run code/why_they_fear_us.py` from the code at 
 | runs/codification/batch5/main | 755ff635 2026-12-22 | 97 |
 | runs/codification/batch6/main | 755ff635 2026-12-22 | 97 |
 
-The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`; `manifest.json` has the sha256 of each.
+The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in `inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv`; `manifest.json` has the sha256 of each.
 
 ## The analyses
 
@@ -36,3 +36,4 @@ The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/d
 - `fields/`
 - `research_faults/`
 - `harms/`
+- `harm_problems/`
