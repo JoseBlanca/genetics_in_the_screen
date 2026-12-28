@@ -434,7 +434,8 @@ def format_figure(bars: Sequence[Bar], left_out: Mapping[Cell, LeftOut]) -> str:
     names = {cell: name.lower() for cell, name in _CELL_NAMES.items()}
     not_stated = ", ".join(f"{names[cell]} {_get_bar(bars, cell, Group.NOT_STATED).n_works}" for cell in Cell)
     foot = (
-        "Intentions from the practitioners' own point of view, in their acts of the column. To mean well: to help, to know, to serve a cause (eugenics too), to defend one's country, or for a loved one.",
+        "Intentions from the practitioners' own point of view, in what they do in that column; what they make does not tell it.",
+        "To mean well: to help, to know, to serve a cause (eugenics too), to defend one's country, or for a loved one.",
         "Selfish: money, power, prestige, revenge, to harm, to invade, or a private goal; also when mixed with good intentions. Knowledge for its own sake and for fame cannot be told apart.",
         "How it turns out: the coders' judgement of the field's work in the whole story, not of each person's acts.",
         "A work counts once in a column, and a genetics work can be in both of its columns.",
