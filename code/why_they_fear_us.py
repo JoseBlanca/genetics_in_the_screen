@@ -30,6 +30,7 @@ Writes, into a new folder that replaces OUT only when every step has run:
 - `inputs/harm_cells.csv`: the kinds of harm and the problems of each story, in seeking and in applying knowledge
   (`code/harm_cells.py`);
 - `inputs/changed_beings.csv`: a copy of who was really changed, read where the coding does not say;
+- `inputs/act_parts.csv`: what each act that changes is to those it affects, made by `code/changed_beings.py`;
 - `inputs/army_stances.csv`: a copy of whether the armies of the stories defend or invade, read in the plots;
 - `inputs/practitioner_intentions.csv`: what each practitioner means and how the work of the field turns out
   (`code/practitioner_intentions.py`);
@@ -85,7 +86,7 @@ DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "popu
 MEDICINE_FILE, RESEARCH_FILE, HARMS_FILE = "medicine.csv", "research_storylines.csv", "story_harms.csv"
 NATURE_FILE, CELLS_FILE = "nature.csv", "harm_cells.csv"
 ARMIES_FILE, INTENTIONS_FILE = "army_stances.csv", "practitioner_intentions.csv"
-CHANGED_FILE = "changed_beings.csv"
+CHANGED_FILE, PARTS_FILE = "changed_beings.csv", "act_parts.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -176,11 +177,19 @@ ANALYSES: tuple[Analysis, ...] = (
         inputs=(("--population", POPULATION_FILE), ("--shares", NGRAM_FILE)),
     ),
     # Scientists as heroes or villains, by what they do to a being, its cost and its aim (the curator, 2026-12-25).
-    Analysis(name="deeds", script=Path("code/analysis/scientist_deeds.py")),
+    Analysis(
+        name="deeds",
+        script=Path("code/analysis/scientist_deeds.py"),
+        inputs=(("--parts", PARTS_FILE),),
+    ),
     # Scientists as heroes or villains, by who they work for and where they stand (the curator, 2026-12-25).
     Analysis(name="institutions", script=Path("code/analysis/scientist_institutions.py")),
     # Whether creating life is shown worse whoever the scientist works for (the curator, 2026-12-25).
-    Analysis(name="creation", script=Path("code/analysis/scientist_creation.py")),
+    Analysis(
+        name="creation",
+        script=Path("code/analysis/scientist_creation.py"),
+        inputs=(("--parts", PARTS_FILE),),
+    ),
     # The portrayal of the study of nature, treating, medical research and genetics (the curator, 2026-12-27).
     Analysis(
         name="fields",
@@ -290,7 +299,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv` (who was changed, where the coding does not say, in `inputs/changed_beings.csv`), what the practitioners mean in `inputs/practitioner_intentions.csv` (their armies in `inputs/army_stances.csv`); `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv` (whom the acts that change really change in `inputs/act_parts.csv`, with what was read where the coding does not say in `inputs/changed_beings.csv`), what the practitioners mean in `inputs/practitioner_intentions.csv` (their armies in `inputs/army_stances.csv`); `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -371,6 +380,14 @@ def make_command(analysis: Analysis, tables: Path, built: Path) -> tuple[str, ..
     codings = ("--codings", str(tables)) if analysis.codings is Codings.READ else ()
     extra = (part for flag, path in analysis.inputs for part in (flag, str(built / "inputs" / path)))
     return ("uv", "run", str(analysis.script), *codings, *extra, "--out", str(built / analysis.name))
+
+
+def make_parts_command(codings: Path, built: Path) -> tuple[str, ...]:
+    """The command of the script that says whom the acts that change really change."""
+    inputs = built / "inputs"
+    decisions, out = str(inputs / CHANGED_FILE), str(inputs / PARTS_FILE)
+    script = ("uv", "run", "code/changed_beings.py")
+    return (*script, "--codings", str(codings), "--decisions", decisions, "--out", out)
 
 
 def make_storylines_command(
@@ -483,6 +500,7 @@ def _build(codings: Path, built: Path) -> None:
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
     shutil.copyfile(ARMIES, built / "inputs" / ARMIES_FILE)
     shutil.copyfile(CHANGED_BEINGS, built / "inputs" / CHANGED_FILE)
+    _run_command(make_parts_command(codings, built))
     _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
     _run_command(["uv", "run", "code/nature_portrayals.py", "--out", str(built / "inputs" / NATURE_FILE)])
     for table in STORYLINE_TABLES:

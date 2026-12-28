@@ -21,11 +21,9 @@ What a harm is, for the work of the field (`Kind`):
   on; not a patient who is only treated. One who practises the field and was changed counts so too, for what they do
   afterwards that is not the work of the field, unless with another who was not changed;
 - being affected by an act that modifies is not enough to be changed (the curator, 2026-12-28): the coding lists there
-  also those the change of another harms or helps, as a mother whose unborn child is infected. The coding shows a change
-  by the origin (made by people, or born with their help), by being made in the story, by a change of origin, kind or
-  genes, or by an altered genome, anywhere in the work. The rest were read one by one (`--changed-beings`), as were acts
-  that failed or were stopped; what was read goes before what the coding shows, and somebody neither shown nor read
-  raises. Whoever an experiment is done on counts whether or not it changed them;
+  also those the change of another harms or helps. `code/changed_beings.py` has the rule and the decisions read where the
+  coding does not show it (`--changed-beings`). Whoever an experiment is done on counts, whether or not it changed them,
+  but not who only loses or gains by it (a `bystander`);
 - harm meant or accepted in any other act is `outside` the work: a court that punishes a doctor, a thief of the
   invention, a practitioner's own crimes. Not meant, it is `unforeseen` too, or `unclear`.
 
@@ -57,7 +55,7 @@ An `experimental` that is `not_stated` is read as no, and a purpose that is `not
 
 Reads what `code/research_storylines.py` reads, the naturalists' table (`code/nature_portrayals.py`), the table of the
 warnings, the `warnings.json` of the works of nature and medicine, and who was changed in the acts the coding leaves
-open (`source_data/changed_beings.csv`, by work, being and act, with the reason). Writes one CSV, a row per story and cell, in the
+open (`source_data/changed_beings.csv`). Writes one CSV, a row per story and cell, in the
 order of `Cell`, each sorted by work and storyline; the several values of a slot are joined with `|`.
 
 Run: uv run code/harm_cells.py --tables DIR --medicine FILE --nature FILE --changed-beings FILE --out FILE
@@ -75,6 +73,7 @@ from enum import StrEnum
 from pathlib import Path
 from typing import cast
 
+import changed_beings as B
 import research_storylines as R
 
 
@@ -120,13 +119,7 @@ _NOT_PEOPLE = frozenset({"animal", "plant", "microbe", "environment", "thing"}) 
 _OPEN = frozenset({"contested", "not_stated"})
 _KINDS = _NOT_PEOPLE | _OPEN | {"human", "alien", "machine", "supernatural"}
 _MINDS = _OPEN | {"person", "sentient", "non_sentient", R.NA}
-_CHANGED = frozenset({"cloned", "engineered", "altered", "selected", "assembled"})  # origins made by people
-_ORIGINS = _CHANGED | _OPEN | {"natural", "assisted", R.NA}
-# What shows, in the coding, that a being was itself changed: made by people or born with their help, or a change of what it is.
-_EVIDENT_ORIGINS = _CHANGED | {"assisted"}
-_EVIDENT_TRAITS = frozenset({"origin", "kind", "genetic_status", "variant_origin"})
-_EVERY_ACT = "all"  # a decision about a being in the whole work, not in one act
-_DECISIONS = frozendict(yes=True, no=False)
+_ORIGINS = B.CHANGED_ORIGINS | _OPEN | {"natural", "assisted", R.NA}
 _NOBODY_KNOWN = _OPEN | {"the_work"}  # doers that are no participant
 _MAKING = frozenset({"create", "modify"})  # the acts that make a weapon, without using it
 _DEFENCE = frozenset({"protect", "contain"})  # the only purposes of an act of defence
@@ -156,7 +149,8 @@ class Warning:  # the sheets' word
 class Story:
     """A story in a cell. `harms`: of each act, by its order; `animals`, `changed` (by people) and `workers` (those who
     practise the field): ids of participants; `unchanged`: those an act of changing affects without changing them, by act
-    and id (as read, those the coding does not show as changed; `merge_decisions` settles them); `own`: the cell's acts;
+    and id (as read, those the coding does not show as changed; `merge_decisions` settles them); `bystanders`: those of
+    these it does not even touch; `own`: the cell's acts;
     `of_field`: those of the whole field, with the ones that were stopped; `of_other_cell`: of these, in genetics, the
     ones of the other cell; `warnings`: those about the field, and `n_of_other_fields` the rest."""
 
@@ -169,6 +163,7 @@ class Story:
     animals: frozenset[str]
     changed: frozenset[str]
     unchanged: frozenset[tuple[int, str]]
+    bystanders: frozenset[tuple[int, str]]
     workers: frozenset[str]
     own: frozenset[int]
     of_field: frozenset[int]
@@ -232,9 +227,12 @@ def _is_made(act: R.Act, patient: R.Patient, story: Story) -> bool:
     """Whether an act of the field makes this being, experiments on it or turns it into something else."""
     if patient.role != "affected":
         return patient.role == "product"
-    if patient.participant in story.changed or act.experimental:
+    if patient.participant in story.changed:
         return True
-    return act.kind == "modify" and (act.order, patient.participant) not in story.unchanged
+    pair = (act.order, patient.participant)
+    if act.experimental:
+        return pair not in story.bystanders
+    return act.kind == "modify" and pair not in story.unchanged
 
 
 def _find_beings(story: Story, start: AbstractSet[int]) -> _Beings:
@@ -400,30 +398,23 @@ def make_row(story: Story) -> Row:
 # ---- who an act of changing changes ----
 
 
-type Decisions = Mapping[tuple[str, str, str], bool]
-
-
-def merge_decisions(story: Story, decisions: Decisions) -> Story:
+def merge_decisions(story: Story, decisions: B.Decisions) -> Story:
     """The story with who its acts of changing do not change, as decided by reading it; without a decision, as the coding
     shows, and where the coding shows nothing of somebody affected by an act of the field, it raises."""
-    unchanged = set(story.unchanged)
+    unchanged, bystanders = set(story.unchanged), set(story.bystanders)
     for act in story.acts:
         for patient in act.patients if act.kind == "modify" else ():
             who, pair = patient.participant, (act.order, patient.participant)
-            keys = ((story.imdb_id, who, str(act.order)), (story.imdb_id, who, _EVERY_ACT))
-            decided = next((decisions[key] for key in keys if key in decisions), None)
+            decided = B.get_decision(decisions, story.imdb_id, who, act.order)
             if decided is not None:
-                (unchanged.discard if decided else unchanged.add)(pair)
+                (unchanged.discard if decided is B.Part.CHANGED else unchanged.add)(pair)
+                (bystanders.add if decided is B.Part.BYSTANDER else bystanders.discard)(pair)
             elif pair in unchanged and act.order in story.of_field and not act.experimental:
-                msg = (
-                    f"{story.imdb_id}, act {act.order}: {who} is affected by a change and the coding does not show "
-                    "whether it was changed; read it and decide in source_data/changed_beings.csv"
-                )
-                raise ValueError(msg)
-    return replace(story, unchanged=frozenset(unchanged))
+                raise B.make_undecided_error(story.imdb_id, who, act.order)
+    return replace(story, unchanged=frozenset(unchanged), bystanders=frozenset(bystanders))
 
 
-def _check_decisions(stories: Iterable[Story], decisions: Decisions) -> None:
+def _check_decisions(stories: Iterable[Story], decisions: B.Decisions) -> None:
     """Each decision about a work of the table has to match somebody affected by an act of changing there."""
     works, known = set[str](), set[tuple[str, str, str]]()
     for story in stories:
@@ -432,29 +423,13 @@ def _check_decisions(stories: Iterable[Story], decisions: Decisions) -> None:
             for patient in act.patients if act.kind == "modify" else ():
                 if patient.role == "affected":
                     known |= {
-                        (story.imdb_id, patient.participant, key) for key in (str(act.order), _EVERY_ACT)
+                        (story.imdb_id, patient.participant, key) for key in (str(act.order), B.EVERY_ACT)
                     }
     idle = sorted(key for key in decisions if key[0] in works and key not in known)
     if idle:
         named = ", ".join(" ".join(key) for key in idle)
         msg = f"source_data/changed_beings.csv: {named}: no act of changing affects them in the stories of the work"
         raise ValueError(msg)
-
-
-def read_decisions(path: Path) -> dict[tuple[str, str, str], bool]:
-    """Whether a being was changed, by work, being and act (`all`: in the whole work)."""
-    decisions: dict[tuple[str, str, str], bool] = {}
-    for row in R.read_table(path, ("imdb_id", "being", "act", "changed")):
-        key = (row["imdb_id"], row["being"], row["act"])
-        where = f"{path}: {key[0]} {key[1]}"
-        if key[2] != _EVERY_ACT and not key[2].isdecimal():
-            msg = f"{where}: act {key[2]!r} is neither {_EVERY_ACT!r} nor a number"
-            raise ValueError(msg)
-        if key in decisions:
-            msg = f"{where}: act {key[2]} is decided twice"
-            raise ValueError(msg)
-        decisions[key] = _DECISIONS[_check_value(row["changed"], _DECISIONS, f"{where}: changed")]
-    return decisions
 
 
 # ---- reading the codings ----
@@ -514,28 +489,6 @@ class _Facts:
     unproven: frozenset[tuple[int, str]]
 
 
-def _find_unproven(
-    actions: Iterable[Mapping[str, object]], evident: Collection[str]
-) -> frozenset[tuple[int, str]]:
-    """Those affected by an act that modifies, by act and id, that the coding does not show as changed: somebody may only
-    be harmed or helped by the change of another. Being made shows it, and so does a genome altered in the making."""
-    affected: set[tuple[int, str]] = set()
-    shown = set(evident)
-    for act in actions:
-        if act["act"] not in _MAKING:
-            continue
-        for patient in cast("list[Mapping[str, object]]", act["patients"]):  # the facts' format
-            who = str(patient["id"])
-            outcomes = cast("list[Mapping[str, str]]", patient["outcomes"])
-            if patient["role"] == "product":
-                shown.add(who)
-            elif patient["role"] == "affected" and act["act"] == "modify":
-                affected.add((cast("int", act["order"]), who))
-                if any(outcome["domain"] == "genome" for outcome in outcomes):
-                    shown.add(who)
-    return frozenset(pair for pair in affected if pair[1] not in shown)
-
-
 def _read_facts(path: Path) -> _Facts:
     """What the table needs of the facts; an abstract participant (a law, a science) has no kind and no origin."""
     actions = tuple(_read_records(path, "actions"))
@@ -548,17 +501,17 @@ def _read_facts(path: Path) -> _Facts:
         if kinds <= _NOT_PEOPLE and "person" not in mind:
             animals.add(who)
         origin = _parse_slot(being, "origin", _ORIGINS, where)
-        if origin & _CHANGED:
+        if origin & B.CHANGED_ORIGINS:
             changed.add(who)
         traits = {change["trait"] for change in cast("list[Mapping[str, str]]", being["changes"])}
-        if origin & _EVIDENT_ORIGINS or traits & _EVIDENT_TRAITS:
+        if B.is_evident(origin, traits):
             evident.add(who)
     return _Facts(
         actions=actions,
         harms=parse_harms(actions, path),
         animals=frozenset(animals),
         changed=frozenset(changed),
-        unproven=_find_unproven(actions, evident),
+        unproven=B.find_unproven(actions, evident),
     )
 
 
@@ -625,6 +578,7 @@ def read_listed_stories(table: Path, codings: Path, cell: Cell) -> tuple[Story, 
                 animals=facts.animals,
                 changed=facts.changed,
                 unchanged=facts.unproven,
+                bystanders=frozenset(),
                 workers=_read_workers(folder / "derived.json", field),
                 own=storyline.own,
                 of_field=storyline.own | storyline.stopped,
@@ -695,6 +649,7 @@ def read_genetics_stories(tables: Path, codings: Path) -> tuple[Story, ...]:
                 animals=facts.animals,
                 changed=facts.changed,
                 unchanged=facts.unproven,
+                bystanders=frozenset(),
                 workers=frozenset(doer for act in own for doer in act.doers) - _NOBODY_KNOWN,
                 own=of_cell & storyline.own,
                 of_field=of_field,
@@ -724,7 +679,7 @@ def run(sources: Sources, out: Path) -> None:
         *read_listed_stories(sources.medicine, sources.medical_codings, Cell.MEDICAL_PRACTICE),
         *read_genetics_stories(sources.tables, sources.codings),
     )
-    decisions = read_decisions(sources.changed_beings)
+    decisions = B.read_decisions(sources.changed_beings)
     _check_decisions(stories, decisions)
     order = tuple(Cell)
     rows = [

@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+import changed_beings as B
 import harm_cells as C
 import research_storylines as R
 
@@ -64,6 +65,7 @@ def _make_story(
         animals=frozenset({"BEAST"}),
         changed=frozenset(changed),
         unchanged=frozenset(unchanged),
+        bystanders=frozenset(),
         workers=frozenset({"DOC"}),
         own=frozenset(own),
         of_field=frozenset(own),
@@ -272,7 +274,7 @@ PEOPLE = [
 
 def _write_decisions(folder: Path, rows: str = "") -> Path:
     path = folder / "changed_beings.csv"
-    _write(path, "imdb_id,being,act,changed,name,reason\n" + rows)
+    _write(path, "imdb_id,being,act,part,name,reason\n" + rows)
     return path
 
 
@@ -855,20 +857,28 @@ def test_a_being_made_in_the_story_needs_no_other_evidence(tmp_path: Path) -> No
     assert stories["genetic_technology", "X"].unchanged == frozenset()
 
 
-def _decided(decisions: Mapping[tuple[str, str, str], bool], **slots: object) -> frozenset[tuple[int, str]]:
+def _decided(decisions: B.Decisions, **slots: object) -> frozenset[tuple[int, str]]:
     story = _make_story(CHANGE_PAT, unchanged=[(1, "MOTHER")])
     return C.merge_decisions(replace(story, **slots), decisions).unchanged
 
 
 def test_a_decision_read_in_the_story_settles_what_the_coding_does_not_say() -> None:
-    assert _decided({("tt1", "MOTHER", "all"): False}) == {(1, "MOTHER")}
-    assert _decided({("tt1", "MOTHER", "all"): True}) == frozenset()
-    assert _decided({("tt1", "MOTHER", "all"): True, ("tt1", "PAT", "1"): False}) == {(1, "PAT")}
+    assert _decided({("tt1", "MOTHER", "all"): B.Part.EXPOSED}) == {(1, "MOTHER")}
+    assert _decided({("tt1", "MOTHER", "all"): B.Part.AIMED_AT}) == {(1, "MOTHER")}
+    assert _decided({("tt1", "MOTHER", "all"): B.Part.CHANGED}) == frozenset()
+    assert _decided({("tt1", "MOTHER", "all"): B.Part.CHANGED, ("tt1", "PAT", "1"): B.Part.EXPOSED}) == {
+        (1, "PAT")
+    }
 
 
 def test_a_decision_about_an_act_goes_before_the_one_about_the_whole_work() -> None:
-    assert _decided({("tt1", "MOTHER", "all"): True, ("tt1", "MOTHER", "1"): False}) == {(1, "MOTHER")}
-    assert _decided({("tt1", "MOTHER", "all"): False, ("tt1", "MOTHER", "1"): True}) == frozenset()
+    assert _decided({("tt1", "MOTHER", "all"): B.Part.CHANGED, ("tt1", "MOTHER", "1"): B.Part.EXPOSED}) == {
+        (1, "MOTHER")
+    }
+    assert (
+        _decided({("tt1", "MOTHER", "all"): B.Part.EXPOSED, ("tt1", "MOTHER", "1"): B.Part.CHANGED})
+        == frozenset()
+    )
 
 
 def test_somebody_experimented_on_needs_no_decision() -> None:
@@ -896,46 +906,39 @@ def _run_a_change(tmp_path: Path, decisions: str) -> str:
 
 
 def test_the_table_follows_the_decisions(tmp_path: Path) -> None:
-    assert ",yes,none,outside,none," in _run_a_change(tmp_path, "tt3,PAT,all,no,,\n")
-    assert ",yes,none,unforeseen,none," in _run_a_change(tmp_path, "tt3,PAT,all,yes,,\n")
+    assert ",yes,none,outside,none," in _run_a_change(tmp_path, "tt3,PAT,all,exposed,\n")
+    assert ",yes,none,unforeseen,none," in _run_a_change(tmp_path, "tt3,PAT,all,changed,\n")
     with pytest.raises(ValueError, match="tt3, act 1: PAT"):
         _run_a_change(tmp_path, "")
 
 
-@pytest.mark.parametrize("decision", ["tt3,PATT,all,no,,\n", "tt3,PAT,2,no,,\n"], ids=["being", "act"])
+@pytest.mark.parametrize(
+    "decision", ["tt3,PATT,all,exposed,\n", "tt3,PAT,2,exposed,\n"], ids=["being", "act"]
+)
 def test_a_decision_that_matches_nobody_in_a_work_of_the_table_raises(tmp_path: Path, decision: str) -> None:
     with pytest.raises(ValueError, match="changed_beings.*tt3 PAT.*no act of changing"):
-        _run_a_change(tmp_path, f"tt3,PAT,all,no,,\n{decision}")
+        _run_a_change(tmp_path, f"tt3,PAT,all,exposed,\n{decision}")
 
 
 def test_the_decisions_about_works_outside_the_table_are_counted(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    _run_a_change(tmp_path, "tt3,PAT,all,no,,\ntt9,X,all,no,,\n")
+    _run_a_change(tmp_path, "tt3,PAT,all,exposed,\ntt9,X,all,exposed,\n")
     assert "1 of the 2 decisions are about works outside the table" in capsys.readouterr().out
 
 
 def test_a_being_of_the_fields_acts_that_nobody_decided_raises() -> None:
     with pytest.raises(ValueError, match="tt1, act 1: MOTHER.*changed_beings"):
-        _decided({("tt2", "MOTHER", "all"): False, ("tt1", "MOTHER", "2"): False})
+        _decided({("tt2", "MOTHER", "all"): B.Part.EXPOSED, ("tt1", "MOTHER", "2"): B.Part.EXPOSED})
     assert _decided({}, of_field=frozenset()) == {(1, "MOTHER")}
 
 
-@pytest.mark.parametrize(
-    ("rows", "message"),
-    [
-        ("tt1,X,all,maybe,,\n", "tt1 X: changed.*maybe"),
-        ("tt1,X,first,no,,\n", "tt1 X: act.*first"),
-        ("tt1,X,all,no,,\ntt1,X,all,yes,,\n", "tt1 X.*twice"),
-    ],
-    ids=["value", "act", "twice"],
-)
-def test_a_bad_decision_raises(tmp_path: Path, rows: str, message: str) -> None:
-    path = _write_decisions(tmp_path, rows)
-    with pytest.raises(ValueError, match=message):
-        C.read_decisions(path)
-
-
-def test_the_decisions_are_read_by_work_being_and_act(tmp_path: Path) -> None:
-    path = _write_decisions(tmp_path, "tt1,X,all,no,,\ntt1,Y,7,yes,,\n")
-    assert C.read_decisions(path) == {("tt1", "X", "all"): False, ("tt1", "Y", "7"): True}
+def test_who_only_loses_by_an_experiment_is_not_experimented_on() -> None:
+    trial = _act(1, "DOC", _no_harm("PAT"), act="modify", experimental="yes")
+    story = _make_story(trial, PATS_KILLING, unchanged=[(1, "PAT")])
+    for part, harm in (
+        (B.Part.EXPOSED, "unforeseen"),
+        (B.Part.AIMED_AT, "unforeseen"),
+        (B.Part.BYSTANDER, "outside"),
+    ):
+        assert C.make_row(C.merge_decisions(story, {("tt1", "PAT", "all"): part})).harm == harm

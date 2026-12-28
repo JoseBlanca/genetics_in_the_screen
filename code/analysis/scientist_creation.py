@@ -20,7 +20,7 @@ Reads the codings tables of both analyses. Writes `creation_panel.svg`, `creatio
 the shares by aim and deed),
 `creation_comparisons.csv` (part 3), `creation_cases.csv` and `README.md`.
 
-Run: uv run code/analysis/scientist_creation.py --codings DIR --out DIR
+Run: uv run code/analysis/scientist_creation.py --codings DIR --parts FILE --out DIR
 """
 
 import argparse
@@ -472,7 +472,7 @@ def format_readme(cases: Sequence[Case], comparisons: Iterable[Comparison], n_sc
     lines = [
         "# Is creating life shown worse, whoever the scientist works for?",
         "",
-        "Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: the tables in `../inputs/codings/` that",
+        "Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: `../inputs/act_parts.csv` and the tables in `../inputs/codings/` that",
         "`../deeds/` and `../institutions/` read; their runs and rules versions are in `../README.md`, and the works and rows",
         "left out at each step in the READMEs of those two.",
         "",
@@ -511,7 +511,7 @@ def format_readme(cases: Sequence[Case], comparisons: Iterable[Comparison], n_sc
     return "\n".join(lines) + "\n"
 
 
-def run(*, codings: Path, out: Path) -> None:
+def run(*, codings: Path, parts: Path, out: Path) -> None:
     """Join the cases of the two analyses, count the bars and the comparisons, write the files."""
     practitioners = scientist_institutions.read_practitioners(codings)
     traits = codings / "traits.csv"
@@ -520,7 +520,7 @@ def run(*, codings: Path, out: Path) -> None:
     )
     deeds, _ = scientist_deeds.make_cases(
         practitioners,
-        scientist_deeds.read_actions(codings),
+        scientist_deeds.read_actions(codings, parts),
         scientist_deeds.read_beings(codings / "participants.csv"),
     )
     cases = make_cases(deeds, scientists)
@@ -537,9 +537,10 @@ def run(*, codings: Path, out: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--codings", type=Path, required=True)
+    parser.add_argument("--parts", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    run(codings=args.codings, out=args.out)
+    run(codings=args.codings, parts=args.parts, out=args.out)
 
 
 if __name__ == "__main__":

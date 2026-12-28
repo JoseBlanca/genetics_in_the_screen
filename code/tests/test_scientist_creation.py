@@ -254,6 +254,7 @@ TABLES = {
         f"tt2,2,PA,product,{NA},none",
         "tt3,1,RA,affected,no_one,life:harm",
     ],
+    "parts.csv": ["imdb_id,order,being,part", "tt1,2,CL,changed", "tt2,1,PA,changed"],
 }
 
 
@@ -261,7 +262,7 @@ def test_run_joins_the_deeds_with_the_employers_and_counts_the_rest(tmp_path: Pa
     for name, lines in TABLES.items():
         (tmp_path / name).write_text("\n".join(lines) + "\n", encoding="utf-8")
     out = tmp_path / "out"
-    S.run(codings=tmp_path, out=out)
+    S.run(codings=tmp_path, parts=tmp_path / "parts.csv", out=out)
     company = "corporation,powerful"
     assert (out / "creation_cases.csv").read_text(encoding="utf-8").splitlines() == [
         "imdb_id,unit,participant,name,affiliation,employer,deed,cost,aim,purposes,framing",

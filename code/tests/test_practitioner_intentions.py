@@ -234,7 +234,7 @@ def test_a_private_goal_is_for_a_loved_one_by_the_motives_of_the_whole_story() -
     acts = tuple(R.parse_act(_act(order, ["GEN"], "x", purpose=["replicate"]), path) for order in (1, 2))
     story = C.Story(
         cell=C.Cell.GENETIC_RESEARCH, imdb_id="tt2", unit="s1", title="Two", acts=acts,
-        harms=frozendict({1: (), 2: ()}), animals=frozenset(), changed=frozenset(), unchanged=frozenset(), workers=frozenset({"GEN"}),
+        harms=frozendict({1: (), 2: ()}), animals=frozenset(), changed=frozenset(), unchanged=frozenset(), bystanders=frozenset(), workers=frozenset({"GEN"}),
         own=frozenset({1}), of_field=frozenset({1, 2}), of_other_cell=frozenset({2}), warnings=(), n_of_other_fields=0,
     )  # fmt: skip
     person = I.Practitioner(participant="GEN", central="yes")

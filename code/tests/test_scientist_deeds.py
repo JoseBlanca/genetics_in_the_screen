@@ -405,6 +405,7 @@ TABLES = {
         "tt3,1,RA,affected,no_one,none",
         f"tt3,2,VI,product,{NA},none",
     ],
+    "parts.csv": ["imdb_id,order,being,part", "tt2,1,PA,changed"],
 }
 
 
@@ -416,7 +417,7 @@ def _write(folder: Path, changes: dict[str, list[str]] | None = None) -> Path:
 
 def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp_path: Path) -> None:
     out = tmp_path / "out"
-    S.run(codings=_write(tmp_path), out=out)
+    S.run(codings=_write(tmp_path), parts=tmp_path / "parts.csv", out=out)
     assert (out / "deed_cases.csv").read_text(encoding="utf-8").splitlines() == [
         ("imdb_id,unit,participant,name,deed,cost,aim,purposes,harm_on_deed_being,harmed_by_news,framing"),
         f"tt1,{NA},DR,Dr One,create,nothing,tool,know|weapon,{NA},no,villain",
@@ -488,13 +489,17 @@ def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp
 def test_bad_tables_are_errors(tmp_path: Path, table: str, line: int, changed: str, message: str) -> None:
     lines = [changed if i == line else text for i, text in enumerate(TABLES[table])]
     with pytest.raises(ValueError, match=message):
-        S.run(codings=_write(tmp_path, {table: lines}), out=tmp_path / "out")
+        S.run(codings=_write(tmp_path, {table: lines}), parts=tmp_path / "parts.csv", out=tmp_path / "out")
 
 
 def test_patients_of_an_action_not_in_the_table_are_an_error(tmp_path: Path) -> None:
     lines = [*TABLES["patients.csv"], f"tt2,7,PA,affected,{NA},none"]
     with pytest.raises(ValueError, match="not in actions"):
-        S.run(codings=_write(tmp_path, {"patients.csv": lines}), out=tmp_path / "out")
+        S.run(
+            codings=_write(tmp_path, {"patients.csv": lines}),
+            parts=tmp_path / "parts.csv",
+            out=tmp_path / "out",
+        )
 
 
 def test_no_scientist_who_acts_on_a_being_is_an_error(tmp_path: Path) -> None:
@@ -504,12 +509,20 @@ def test_no_scientist_who_acts_on_a_being_is_an_error(tmp_path: Path) -> None:
     ]
     lay[2] = f"tt1,CO,{NA},lay"
     with pytest.raises(ValueError, match="no scientist or clinician acts on a being"):
-        S.run(codings=_write(tmp_path, {"scientists.csv": lay}), out=tmp_path / "out")
+        S.run(
+            codings=_write(tmp_path, {"scientists.csv": lay}),
+            parts=tmp_path / "parts.csv",
+            out=tmp_path / "out",
+        )
 
 
 def test_cases_are_sorted_by_work_unit_and_participant(tmp_path: Path) -> None:
     header, *rows = TABLES["practitioners.csv"]
-    S.run(codings=_write(tmp_path, {"practitioners.csv": [header, *reversed(rows)]}), out=tmp_path / "out")
+    S.run(
+        codings=_write(tmp_path, {"practitioners.csv": [header, *reversed(rows)]}),
+        parts=tmp_path / "parts.csv",
+        out=tmp_path / "out",
+    )
     cases = (tmp_path / "out" / "deed_cases.csv").read_text(encoding="utf-8").splitlines()[1:]
     assert [line.split(",")[:2] for line in cases] == [
         ["tt1", NA],
@@ -633,3 +646,62 @@ def test_the_readme_counts_the_cases_of_use_of_harm_elsewhere_and_of_news() -> N
     assert "The strongest act of 3 cases is `use`" in readme
     assert "In 3 cases with a cost it falls on another being" in readme
     assert "2 cases that cost nothing have it" in readme
+
+
+# ---- whom an act of changing changes (the curator, 2026-12-28) ----
+
+
+def _run_a_change(folder: Path, part: str, success: str = "achieved", also: str = "none") -> list[str]:
+    """What a doctor who changes the patient's child is said to do in Arc A, by what the act is to the patient; `also`:
+    another act of theirs there, on a rat."""
+    actions = [line for line in TABLES["actions.csv"] if not line.startswith("tt2,1,")]
+    actions.append(f"tt2,1,Arc A,modify,yes,{success},heal,DR,PA|DO")
+    patients = [line for line in TABLES["patients.csv"] if not line.startswith("tt2,1,")]
+    patients += ["tt2,1,PA,affected,agreed,bonds:harm", "tt2,1,DO,source,agreed,none"]
+    people = [*TABLES["participants.csv"], "tt2,RA,Rat,animal,single"]
+    if also != "none":
+        actions.append(f"tt2,4,Arc A,{also},yes,achieved,know,DR,RA")
+        patients.append("tt2,4,RA,affected,no_one,none")
+    tables = {
+        "actions.csv": actions,
+        "patients.csv": patients,
+        "participants.csv": people,
+        "parts.csv": ["imdb_id,order,being,part", f"tt2,1,PA,{part}"],
+    }
+    S.run(codings=_write(folder, tables), parts=folder / "parts.csv", out=folder / "out")
+    cases = (folder / "out" / "deed_cases.csv").read_text(encoding="utf-8").splitlines()
+    return [",".join(line.split(",")[4:7]) for line in cases if line.startswith("tt2,Arc A")]
+
+
+def test_a_being_the_act_changes_or_was_meant_to_change_is_altered(tmp_path: Path) -> None:
+    assert _run_a_change(tmp_path, "changed") == ["alter,distress_or_captivity,heal_or_protect"]
+    assert _run_a_change(tmp_path, "aimed_at", "failed") == ["alter,distress_or_captivity,heal_or_protect"]
+
+
+def test_a_being_only_reached_or_touched_by_the_change_of_another_is_not_altered(tmp_path: Path) -> None:
+    assert _run_a_change(tmp_path, "exposed") == []
+    assert _run_a_change(tmp_path, "bystander") == []
+
+
+def test_the_harm_to_one_the_act_reaches_is_a_cost_and_that_to_a_bystander_is_not(tmp_path: Path) -> None:
+    assert _run_a_change(tmp_path, "exposed", also="use") == ["use,distress_or_captivity,other"]
+    assert _run_a_change(tmp_path, "bystander", also="use") == ["use,nothing,other"]
+
+
+@pytest.mark.parametrize(
+    ("parts", "message"),
+    [
+        ([], "tt2, action 1, PA: .*no part"),
+        (["tt2,1,PA,altered"], "part.*altered"),
+        (["tt2,1,PA,changed", "tt2,2,PA,changed"], "tt2.*2.*PA"),
+    ],
+    ids=["missing", "value", "no such act"],
+)
+def test_a_part_missing_unknown_or_of_no_act_is_an_error(
+    tmp_path: Path, parts: list[str], message: str
+) -> None:
+    lines = [TABLES["parts.csv"][0], *parts]
+    with pytest.raises(ValueError, match=message):
+        S.run(
+            codings=_write(tmp_path, {"parts.csv": lines}), parts=tmp_path / "parts.csv", out=tmp_path / "out"
+        )

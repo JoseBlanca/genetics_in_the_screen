@@ -10,7 +10,9 @@ or about (`SUBJECT_ROLES`: not those only told), other than themselves.
 
 - What they do: the strongest of their genetic acts on a subject: create (the subject is made) > alter
   (`modify`, or a genetic `care`, of the subject itself) > use > observe (`discover`). Making a germ or a serum
-  from someone's cells creates no being.
+  from someone's cells creates no being. To modify alters whom it changes or was meant to change, not who is only
+  reached by the change of another, as a mother by that of her child; and who only loses or gains by it, untouched,
+  is no subject of the act (the curator, 2026-12-28; `code/changed_beings.py`, the table of `--parts`).
 - What it costs: the worst harm to a subject in any of their acts, genetic or not: injury or death (harm to
   life, body, genome or reproduction) > distress or captivity (any other harm, or an act `confine`) >
   nothing. The pain of being told something does not count (the curator, 2026-12-25), nor what others do to
@@ -26,19 +28,19 @@ The groupings were made by the session and seen by the curator in the draft of 2
 thought of after reading some of the cases.
 
 Reads `works.csv`, `practitioners.csv`, `scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` of the
-codings tables. Writes:
+codings tables, and what the acts that modify are to those they affect (`--parts`). Writes:
 - `deeds_panel.svg`: the panel;
 - `deed_shares.csv`: one row per bar, and the same for `use`: its cases, people, works and shares;
 - `deed_cases.csv`: each case, sorted by work, unit and participant;
 - `README.md`.
 
-Run: uv run code/analysis/scientist_deeds.py --codings DIR --out DIR
+Run: uv run code/analysis/scientist_deeds.py --codings DIR --parts FILE --out DIR
 """
 
 import argparse
 from collections import Counter
 from collections.abc import Collection, Iterable, Mapping, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from enum import StrEnum
 from pathlib import Path
 
@@ -57,6 +59,9 @@ BEING_KINDS = frozenset({"human", "animal", "alien", "supernatural", "not_stated
 SUBJECT_ROLES = frozenset({"product", "affected", "source", "topic", "prevented", "carrier"})
 MADE_ROLES = frozenset({"product"})
 CHANGED_ROLES = frozenset({"product", "affected"})
+# What an act that modifies is to those it affects (code/changed_beings.py).
+EXPOSED, BYSTANDER = "exposed", "bystander"
+PARTS = frozenset({"changed", "aimed_at", EXPOSED, BYSTANDER})
 ADDRESSEE = "addressee"
 CONFINE, CREATE, HARM, STOPPED = "confine", "create", "harm", "stopped"
 GRAVE_DOMAINS = frozenset({"life", "body", "genome", "reproduction"})
@@ -197,9 +202,12 @@ class Outcome:
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Patient:
+    """`is_altered`: false for one an act that modifies affects without changing them or meaning to."""
+
     participant: str
     role: str
     outcomes: tuple[Outcome, ...]
+    is_altered: bool = True
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -290,12 +298,47 @@ def read_patients(path: Path) -> frozendict[tuple[str, str], tuple[Patient, ...]
     return frozendict(patients)
 
 
-def read_actions(folder: Path) -> frozendict[str, tuple[Action, ...]]:
-    """Each work's actions with their patients; the patients of an action not listed are an error."""
-    patients = dict(read_patients(folder / "patients.csv"))
+def read_parts(path: Path) -> frozendict[tuple[str, str, str], str]:
+    """What each act that modifies is to each of those it affects, by work, order and participant."""
+    table = read_table(path, ("imdb_id", "order", "being", "part"), ("imdb_id", "order", "being"))
+    parts = {}
+    for imdb_id, order, being, part in table.itertuples(index=False):
+        check_values([part], PARTS, f"{path}: {imdb_id}, action {order}, {being}: part")
+        parts[imdb_id, order, being] = part
+    return frozendict(parts)
+
+
+def _get_part(patient: Patient, key: tuple[str, str], parts: Mapping[tuple[str, str, str], str]) -> str:
+    """What the act that modifies `key` (work and order) is to somebody it affects."""
+    of_patient = (*key, patient.participant)
+    if of_patient not in parts:
+        msg = (
+            f"{key[0]}, action {key[1]}, {patient.participant}: affected by an act that modifies, and no part"
+        )
+        raise ValueError(msg)
+    return parts[of_patient]
+
+
+def _select_touched(
+    patients: Iterable[Patient], key: tuple[str, str], parts: Mapping[tuple[str, str, str], str]
+) -> tuple[Patient, ...]:
+    """The patients of an act that modifies without its bystanders, those only exposed to it marked as not altered."""
+    touched = []
+    for patient in patients:
+        part = _get_part(patient, key, parts) if patient.role == "affected" else "changed"
+        if part != BYSTANDER:
+            touched.append(replace(patient, is_altered=part != EXPOSED))
+    return tuple(touched)
+
+
+def read_actions(folder: Path, parts_path: Path) -> frozendict[str, tuple[Action, ...]]:
+    """Each work's actions with their patients, without the bystanders of the acts that modify; the patients of an
+    action not listed are an error."""
+    patients, parts = dict(read_patients(folder / "patients.csv")), read_parts(parts_path)
     path = folder / "actions.csv"
     columns = ("imdb_id", "order", "unit", "act", "genetic", "success", "purpose", "agents", "patients")
     actions: dict[str, list[Action]] = {}
+    affected: set[tuple[str, str, str]] = set()
     for row in read_table(path, columns, ("imdb_id", "order")).itertuples(index=False):
         imdb_id, order, unit, act, genetic, success, purpose, agents, listed = row
         where = f"{path}: {imdb_id}, action {order}"
@@ -307,6 +350,9 @@ def read_actions(folder: Path) -> frozendict[str, tuple[Action, ...]]:
         if "|".join(patient.participant for patient in of_action) != listed:
             msg = f"{where}: its patients {listed!r} are not those of patients.csv"
             raise ValueError(msg)
+        if act == "modify":
+            affected |= {(imdb_id, order, p.participant) for p in of_action if p.role == "affected"}
+            of_action = _select_touched(of_action, (imdb_id, order), parts)
         actions.setdefault(imdb_id, []).append(
             Action(
                 unit=unit,
@@ -320,6 +366,10 @@ def read_actions(folder: Path) -> frozendict[str, tuple[Action, ...]]:
         )
     if patients:
         msg = f"{folder / 'patients.csv'}: patients of actions not in actions.csv: {sorted(patients)}"
+        raise ValueError(msg)
+    unmatched = sorted(parts.keys() - affected)
+    if unmatched:
+        msg = f"{parts_path}: parts of nobody affected by an act that modifies: {unmatched}"
         raise ValueError(msg)
     return frozendict({imdb_id: tuple(of_work) for imdb_id, of_work in actions.items()})
 
@@ -384,14 +434,16 @@ def _find_subjects(action: Action, wanted: Collection[str]) -> tuple[Patient, ..
 
 def _find_deed_beings(action: Action, subjects: Collection[str]) -> frozenset[str]:
     """The subjects the act makes (`create`), changes (`modify`, `care`), or else uses or observes."""
+    found = _find_subjects(action, subjects)
     match DEED_OF_ACT[action.act]:
         case Deed.CREATE:
             roles = MADE_ROLES
         case Deed.ALTER:
             roles = CHANGED_ROLES
+            found = tuple(patient for patient in found if patient.is_altered)
         case Deed.USE | Deed.OBSERVE:
             roles = SUBJECT_ROLES
-    return frozenset(p.participant for p in _find_subjects(action, subjects) if p.role in roles)
+    return frozenset(p.participant for p in found if p.role in roles)
 
 
 def _is_harm(outcomes: Iterable[Outcome]) -> bool:
@@ -675,7 +727,7 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         "# Heroes or villains, by what the scientists do to a being",
         "",
         "Written by `code/analysis/scientist_deeds.py`; do not edit. Inputs: `works.csv`, `practitioners.csv`,",
-        "`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`; their runs and rules",
+        "`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`, and `../inputs/act_parts.csv`; their runs and rules",
         "versions are in `../README.md`.",
         "",
         f"- A case is one scientist or clinician in one storyline: {len(cases)} cases, {n_people} people.",
@@ -692,6 +744,12 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         "- What they do is the strongest of their genetic acts on a being other than themselves: create, then alter, use,",
         "  observe. A person who alters may also observe. Making a germ or a serum from someone's cells creates no being.",
         f"  The strongest act of {n_use} cases is `use` (they may also observe): they are in the tables, not in the panel.",
+        "- To modify alters whom it changes or was meant to change (an attempt that failed counts), not who is only reached by the",
+        "  change of another, as a mother by that of her child. Who loses or gains by it untouched, as a rival robbed of his",
+        "  work or a firm, is no being the act is done to, and harm to them is no cost (the curator, 2026-12-28; `../inputs/act_parts.csv`,",
+        "  from the coding and, where it does not show it, from `../inputs/changed_beings.csv`, with the reasons). This was asked of the acts",
+        "  that modify only: in four cases creating or using something costs a firm or a rival their work or money, and that still",
+        "  counts as distress (2026-12-28).",
         "- What it costs is the worst harm to any being they act on, in the person's own acts, genetic or not. Injury or",
         "  death: harm to life, body, genome or reproduction. Distress or captivity: any other harm (mind, liberty, bonds,",
         "  standing, wealth), or being confined. What others do to the being, and harm to anyone else, does not count.",
@@ -719,11 +777,11 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
     return "\n".join(lines) + "\n"
 
 
-def run(*, codings: Path, out: Path) -> None:
+def run(*, codings: Path, parts: Path, out: Path) -> None:
     """Make the cases, count the bars, write the panel, the tables and the README."""
     practitioners = read_practitioners(codings)
     beings = read_beings(codings / "participants.csv")
-    cases, left_out = make_cases(practitioners, read_actions(codings), beings)
+    cases, left_out = make_cases(practitioners, read_actions(codings, parts), beings)
     if not cases:
         msg = f"{codings}: no scientist or clinician acts on a being"
         raise ValueError(msg)
@@ -745,9 +803,10 @@ def run(*, codings: Path, out: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--codings", type=Path, required=True)
+    parser.add_argument("--parts", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    run(codings=args.codings, out=args.out)
+    run(codings=args.codings, parts=args.parts, out=args.out)
 
 
 if __name__ == "__main__":
