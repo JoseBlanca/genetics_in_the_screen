@@ -13,7 +13,12 @@ NA = "not_applicable"
 
 
 def _action(
-    act: str, *patients: S.Patient, genetic: str = "yes", purposes: str = "know", success: str = "achieved"
+    act: str,
+    *patients: S.Patient,
+    genetic: str = "yes",
+    purposes: str = "know",
+    success: str = "achieved",
+    care: S.Care | None = None,
 ) -> S.Action:
     return S.Action(
         unit=NA,
@@ -23,6 +28,7 @@ def _action(
         purposes=frozenset(purposes.split("|")),
         agents=frozenset({"DR"}),
         patients=patients,
+        care=care or (S.Care.BODY if act == "care" else S.Care.NOT_CARE),
     )
 
 
@@ -43,7 +49,10 @@ def _summarise(profile: S.Profile | S.LeftOut) -> tuple[S.Deed, S.Cost, S.Aim]:
     [
         ([_action("discover", _patient("APE", "source"))], S.Deed.OBSERVE),
         ([_action("discover", _patient("APE")), _action("use", _patient("APE"))], S.Deed.USE),
-        ([_action("use", _patient("APE")), _action("care", _patient("APE"))], S.Deed.ALTER),
+        (
+            [_action("use", _patient("APE")), _action("care", _patient("APE"), care=S.Care.GENOME)],
+            S.Deed.ALTER,
+        ),
         ([_action("create", _patient("KID", "product")), _action("modify", _patient("APE"))], S.Deed.CREATE),
         # making a germ and studying an ape: only the ape is a being
         (
@@ -78,7 +87,7 @@ def _summarise(profile: S.Profile | S.LeftOut) -> tuple[S.Deed, S.Cost, S.Aim]:
     ids=[
         "observe",
         "use over observe",
-        "care alters",
+        "care of the genes alters",
         "create over alter",
         "germ made",
         "self altered",
@@ -136,6 +145,34 @@ def test_people_with_no_deed_on_another_being_are_left_out_by_reason(
     actions: list[S.Action], expected: S.LeftOut
 ) -> None:
     assert S.make_profile("DR", actions, BEINGS) is expected
+
+
+@pytest.mark.parametrize(
+    ("care", "expected"),
+    [
+        (S.Care.GENOME, S.Deed.ALTER),
+        (S.Care.BODY, S.Deed.TREAT),
+        (S.Care.INFORMED, S.Deed.TREAT),
+        (S.Care.NOT_SHOWN, S.Deed.TREAT),
+        (S.Care.DIAGNOSTIC, S.Deed.OBSERVE),
+    ],
+)
+def test_only_a_care_that_changes_the_genes_alters(care: S.Care, expected: S.Deed) -> None:
+    profile = S.make_profile("DR", [_action("care", _patient("APE"), care=care)], BEINGS)
+    assert isinstance(profile, S.Profile)
+    assert (profile.deed, profile.cares) == (expected, (care,))
+
+
+def test_using_a_being_is_stronger_than_treating_it_and_the_care_is_kept() -> None:
+    actions = [_action("care", _patient("APE")), _action("use", _patient("APE"))]
+    profile = S.make_profile("DR", actions, BEINGS)
+    assert isinstance(profile, S.Profile)
+    assert (profile.deed, profile.cares) == (S.Deed.USE, ("body",))
+
+
+def test_a_shelter_is_no_genetic_act_on_a_being() -> None:
+    hiding = _action("care", _patient("APE"), care=S.Care.SHELTER)
+    assert S.make_profile("DR", [hiding], BEINGS) is S.LeftOut.NO_GENETIC_ACT
 
 
 def test_ordinary_ivf_does_not_leave_out_someone_who_also_alters_a_being() -> None:
@@ -307,6 +344,8 @@ def _case(
             purposes=("know",),
             harm_on_deed_being=NA,
             harmed_by_news="no",
+            cares=(),
+            third_party_loss="no",
         ),
         framing=framing,
     )
@@ -406,6 +445,7 @@ TABLES = {
         f"tt3,2,VI,product,{NA},none",
     ],
     "parts.csv": ["imdb_id,order,being,part", "tt2,1,PA,changed"],
+    "care.csv": ["imdb_id,order,kind,reason"],
 }
 
 
@@ -417,13 +457,15 @@ def _write(folder: Path, changes: dict[str, list[str]] | None = None) -> Path:
 
 def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp_path: Path) -> None:
     out = tmp_path / "out"
-    S.run(codings=_write(tmp_path), parts=tmp_path / "parts.csv", out=out)
+    S.run(codings=_write(tmp_path), parts=tmp_path / "parts.csv", care=tmp_path / "care.csv", out=out)
     assert (out / "deed_cases.csv").read_text(encoding="utf-8").splitlines() == [
-        ("imdb_id,unit,participant,name,deed,cost,aim,purposes,harm_on_deed_being,harmed_by_news,framing"),
-        f"tt1,{NA},DR,Dr One,create,nothing,tool,know|weapon,{NA},no,villain",
-        f"tt2,Arc A,DR,Dr Two,alter,nothing,heal_or_protect,heal,{NA},no,hero",
-        "tt2,Arc B,DR,Dr Two,observe,distress_or_captivity,other,know,yes,no,villain",
-        f"tt3,{NA},US,Dr User,use,nothing,other,not_stated,{NA},no,{NA}",
+        (
+            "imdb_id,unit,participant,name,deed,cost,aim,purposes,harm_on_deed_being,harmed_by_news,cares,third_party_loss,framing"
+        ),
+        f"tt1,{NA},DR,Dr One,create,nothing,tool,know|weapon,{NA},no,{NA},no,villain",
+        f"tt2,Arc A,DR,Dr Two,alter,nothing,heal_or_protect,heal,{NA},no,{NA},no,hero",
+        f"tt2,Arc B,DR,Dr Two,observe,distress_or_captivity,other,know,yes,no,{NA},no,villain",
+        f"tt3,{NA},US,Dr User,use,nothing,other,not_stated,{NA},no,{NA},no,{NA}",
     ]
     shares = (out / "deed_shares.csv").read_text(encoding="utf-8").splitlines()
     assert shares[0] == "row,deed,n_cases,n_judged,n_people,n_works,villain,ambivalent,neutral,hero"
@@ -436,7 +478,7 @@ def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp
         "Of the 8 rows",
         "- 1: neither a scientist nor a clinician;",
         "- 2: a group, a population or an organisation;",
-        "- 1: genetic acts that observe, use, alter or make no being",
+        "- 1: genetic acts that observe, treat, use, alter or make no being",
         "The strongest act of 1 cases is `use`",
         "with 1 cases that state no purpose",
         "- 4: coded;",
@@ -489,7 +531,12 @@ def test_run_writes_each_storyline_of_a_person_as_a_case_and_counts_the_rest(tmp
 def test_bad_tables_are_errors(tmp_path: Path, table: str, line: int, changed: str, message: str) -> None:
     lines = [changed if i == line else text for i, text in enumerate(TABLES[table])]
     with pytest.raises(ValueError, match=message):
-        S.run(codings=_write(tmp_path, {table: lines}), parts=tmp_path / "parts.csv", out=tmp_path / "out")
+        S.run(
+            codings=_write(tmp_path, {table: lines}),
+            parts=tmp_path / "parts.csv",
+            care=tmp_path / "care.csv",
+            out=tmp_path / "out",
+        )
 
 
 def test_patients_of_an_action_not_in_the_table_are_an_error(tmp_path: Path) -> None:
@@ -498,6 +545,7 @@ def test_patients_of_an_action_not_in_the_table_are_an_error(tmp_path: Path) -> 
         S.run(
             codings=_write(tmp_path, {"patients.csv": lines}),
             parts=tmp_path / "parts.csv",
+            care=tmp_path / "care.csv",
             out=tmp_path / "out",
         )
 
@@ -512,6 +560,7 @@ def test_no_scientist_who_acts_on_a_being_is_an_error(tmp_path: Path) -> None:
         S.run(
             codings=_write(tmp_path, {"scientists.csv": lay}),
             parts=tmp_path / "parts.csv",
+            care=tmp_path / "care.csv",
             out=tmp_path / "out",
         )
 
@@ -521,6 +570,7 @@ def test_cases_are_sorted_by_work_unit_and_participant(tmp_path: Path) -> None:
     S.run(
         codings=_write(tmp_path, {"practitioners.csv": [header, *reversed(rows)]}),
         parts=tmp_path / "parts.csv",
+        care=tmp_path / "care.csv",
         out=tmp_path / "out",
     )
     cases = (tmp_path / "out" / "deed_cases.csv").read_text(encoding="utf-8").splitlines()[1:]
@@ -530,6 +580,154 @@ def test_cases_are_sorted_by_work_unit_and_participant(tmp_path: Path) -> None:
         ["tt2", "Arc B"],
         ["tt3", NA],
     ]
+
+
+CARE_ROW = f"tt3,3,{NA},care,yes,achieved,heal,US,RA"
+CARE_PATIENT = "tt3,3,RA,affected,no_one,none"
+
+
+def _run_care(folder: Path, action: str, care: list[str]) -> str:
+    changes = {
+        "actions.csv": [*TABLES["actions.csv"], action],
+        "patients.csv": [*TABLES["patients.csv"], CARE_PATIENT],
+        "care.csv": [*TABLES["care.csv"], *care],
+    }
+    out = folder / "out"
+    S.run(codings=_write(folder, changes), parts=folder / "parts.csv", care=folder / "care.csv", out=out)
+    return (out / "deed_cases.csv").read_text(encoding="utf-8")
+
+
+def test_the_kind_of_a_care_is_read_from_the_table(tmp_path: Path) -> None:
+    assert f"tt3,{NA},US,Dr User,alter," in _run_care(tmp_path, CARE_ROW, ["tt3,3,genome,edits the rat"])
+
+
+def test_a_genetic_care_that_nobody_read_is_an_error(tmp_path: Path) -> None:
+    with pytest.raises(
+        ValueError, match="tt3, action 3: a genetic care by .'US'., and not in the table of care"
+    ):
+        _run_care(tmp_path, CARE_ROW, [])
+
+
+@pytest.mark.parametrize(
+    "action",
+    [
+        CARE_ROW.replace(",yes,", ",no,"),
+        CARE_ROW.replace("achieved", "stopped"),
+        CARE_ROW.replace(",US,", ",RA,"),
+    ],
+    ids=["not genetic", "stopped", "not by a practitioner"],
+)
+def test_a_kind_for_anything_but_a_genetic_care_of_a_practitioner_is_an_error(
+    tmp_path: Path, action: str
+) -> None:
+    _run_care(tmp_path, action, [])
+    with pytest.raises(ValueError, match=r"not genetic cares carried out by a practitioner.*tt3"):
+        _run_care(tmp_path, action, ["tt3,3,body,x"])
+
+
+def _read_third_parties(folder: Path, action: str, *patients: str) -> S.Profile | S.LeftOut:
+    header = TABLES["actions.csv"][0], TABLES["patients.csv"][0]
+    changes = {"actions.csv": [header[0], action], "patients.csv": [header[1], *patients]}
+    _write(folder, {**changes, "parts.csv": TABLES["parts.csv"][:1]})
+    actions = S.read_actions(folder, folder / "parts.csv", folder / "care.csv")["tt3"]
+    return S.make_profile("US", actions, {"RA", "GR", "US"})
+
+
+@pytest.mark.parametrize(
+    ("act", "of_firm", "cost", "loss"),
+    [
+        ("use", "affected,no_one,wealth:harm", S.Cost.NOTHING, "yes"),
+        ("use", "affected,no_one,wealth:benefit", S.Cost.NOTHING, "no"),
+        # more than goods, or the one the thing is taken from: not a third party
+        ("use", "affected,no_one,wealth:harm|mind:harm", S.Cost.DISTRESS, "no"),
+        ("use", "source,no_one,wealth:harm", S.Cost.DISTRESS, "no"),
+        ("discover", "affected,no_one,wealth:harm", S.Cost.DISTRESS, "no"),
+    ],
+    ids=["robbed firm", "firm that gains", "also distressed", "source", "studied"],
+)
+def test_one_who_only_loses_goods_by_the_use_of_another_bears_no_cost(
+    tmp_path: Path, act: str, of_firm: str, cost: S.Cost, loss: str
+) -> None:
+    action = f"tt3,1,{NA},{act},yes,achieved,know,US,RA|GR"
+    profile = _read_third_parties(tmp_path, action, "tt3,1,RA,affected,no_one,none", f"tt3,1,GR,{of_firm}")
+    assert isinstance(profile, S.Profile)
+    assert (profile.cost, profile.third_party_loss) == (cost, loss)
+
+
+def test_who_only_robs_a_firm_of_a_germ_acts_on_no_being(tmp_path: Path) -> None:
+    action = f"tt3,1,{NA},use,yes,achieved,weapon,US,VI|GR"
+    patients = ("tt3,1,VI,affected,no_one,none", "tt3,1,GR,affected,no_one,wealth:harm")
+    assert _read_third_parties(tmp_path, action, *patients) is S.LeftOut.NO_BEING
+
+
+FIRM = S.Patient(
+    participant="FIRM", role="affected", outcomes=(S.Outcome("wealth", "harm"),), is_third_party=True
+)
+
+
+@pytest.mark.parametrize(
+    ("robbery", "loss"),
+    [
+        (_action("use", FIRM), "yes"),
+        (_action("use", FIRM, genetic="no"), "yes"),
+        (S.replace(_action("use", FIRM), agents=frozenset({"BOSS"})), "no"),
+        (_action("use", FIRM, success="stopped"), "no"),
+    ],
+    ids=["genetic", "not genetic", "of another person", "stopped"],
+)
+def test_the_loss_of_a_third_party_is_kept_when_the_act_is_theirs(robbery: S.Action, loss: str) -> None:
+    profile = S.make_profile("DR", [_action("discover", _patient("APE")), robbery], BEINGS | {"FIRM"})
+    assert isinstance(profile, S.Profile)
+    assert (profile.cost, profile.third_party_loss) == (S.Cost.NOTHING, loss)
+
+
+def test_a_firm_that_loses_by_the_making_of_a_being_is_a_third_party(tmp_path: Path) -> None:
+    action = f"tt3,1,{NA},create,yes,achieved,know,US,RA|GR"
+    patients = ("tt3,1,RA,product,no_one,none", "tt3,1,GR,affected,no_one,wealth:harm")
+    profile = _read_third_parties(tmp_path, action, *patients)
+    assert isinstance(profile, S.Profile)
+    assert (profile.cost, profile.third_party_loss) == (S.Cost.NOTHING, "yes")
+
+
+@pytest.mark.parametrize(
+    ("actions", "expected"),
+    [
+        ([_action("care", _patient("APE", "source"))], S.LeftOut.NO_BEING),
+        ([_action("care", _patient("APE", "product"))], S.Deed.TREAT),
+        ([_action("care", _patient("APE")), _action("discover", _patient("APE"))], S.Deed.TREAT),
+        (
+            [_action("create", _patient("KID", "product"), genetic="no"), _action("care", _patient("APE"))],
+            S.LeftOut.ORDINARY_IVF,
+        ),
+        ([_action("care", _patient("APE"), success="stopped")], S.LeftOut.ONLY_STOPPED),
+    ],
+    ids=["donor", "one it makes", "over observing", "ordinary IVF", "stopped"],
+)
+def test_whom_and_when_a_care_treats(actions: list[S.Action], expected: S.Deed | S.LeftOut) -> None:
+    profile = S.make_profile("DR", actions, BEINGS)
+    assert (profile.deed if isinstance(profile, S.Profile) else profile) is expected
+
+
+@pytest.mark.parametrize(
+    ("rows", "message"),
+    [
+        (["tt3,3,not_applicable,x"], "tt3, action 3: kind"),
+        (["tt3,3,genom,x"], "tt3, action 3: kind"),
+        (["tt3,3,body,x", "tt3,3,genome,x"], "listed twice"),
+    ],
+    ids=["sentinel", "unknown", "twice"],
+)
+def test_a_bad_table_of_care_is_an_error(tmp_path: Path, rows: list[str], message: str) -> None:
+    with pytest.raises(ValueError, match=message):
+        _run_care(tmp_path, CARE_ROW, rows)
+
+
+def test_all_the_kinds_of_care_of_a_case_are_written() -> None:
+    cares = [_action("care", _patient("APE"), care=kind) for kind in (S.Care.GENOME, S.Care.BODY)]
+    profile = S.make_profile("DR", cares, BEINGS)
+    assert isinstance(profile, S.Profile)
+    case = S.replace(_case("tt1", "DR", "hero"), profile=profile)
+    assert ",body|genome,no,hero" in S.format_cases([case])
 
 
 # ---- the panel ----
@@ -559,6 +757,7 @@ def test_every_bar_is_under_its_heading_and_beside_its_label() -> None:
         for i, row in enumerate(ROWS)
         for j, deed in enumerate(deeds)
     ]
+    bars += [_bar("all", S.Deed.USE, 0.5, 20), _bar("all", S.Deed.TREAT, 0.5, 20)]
     svg = S.format_panel_svg(bars)
     texts = re.findall(r"<text x='([\d.]+)' y='([\d.]+)'[^>]*>([^<]*)</text>", svg)
     left_of = {words: float(x) for x, _, words in texts if words in {"Observes", "Alters", "Creates"}}
@@ -582,6 +781,19 @@ def test_every_bar_is_under_its_heading_and_beside_its_label() -> None:
             assert y - top_of[label] == 20  # the numbers are 20 px under the label's line
             x_hero, _ = place_of[f"{100 - share}%"]
             assert x_hero == x + 218  # the bar's right end, less the gap
+
+
+def test_the_foot_counts_the_cases_not_drawn() -> None:
+    def make(imdb_id: str, deed: S.Deed) -> S.Case:
+        case = _case(imdb_id, "A", "hero")
+        return S.replace(case, profile=S.replace(case.profile, deed=deed))
+
+    cases = [make("tt1", S.Deed.USE), *(make(f"tt2{i}", S.Deed.TREAT) for i in range(3))]
+    svg = S.format_panel_svg(S.count_bars(cases))
+    assert (
+        "Not drawn: 1 cases whose strongest act is to use a being, and 3 whose strongest act is to treat"
+        in svg
+    )
 
 
 def test_the_segments_follow_each_other_and_say_what_they_count() -> None:
@@ -622,7 +834,9 @@ def test_news_that_changes_nothing_for_the_one_told_is_not_a_harm_by_news() -> N
 
 
 def test_the_readme_counts_the_cases_of_use_of_harm_elsewhere_and_of_news() -> None:
-    def make_case(imdb_id: str, deed: S.Deed, cost: S.Cost, on_being: str, news: str) -> S.Case:
+    def make_case(
+        imdb_id: str, deed: S.Deed, cost: S.Cost, on_being: str, news: str, loss: str = "no"
+    ) -> S.Case:
         profile = S.Profile(
             deed=deed,
             cost=cost,
@@ -630,6 +844,8 @@ def test_the_readme_counts_the_cases_of_use_of_harm_elsewhere_and_of_news() -> N
             purposes=("know",),
             harm_on_deed_being=on_being,
             harmed_by_news=news,
+            cares=(),
+            third_party_loss=loss,
         )
         return S.Case(imdb_id=imdb_id, unit=NA, participant="A", name="A", profile=profile, framing="hero")
 
@@ -641,9 +857,13 @@ def test_the_readme_counts_the_cases_of_use_of_harm_elsewhere_and_of_news() -> N
         make_case("tt5", S.Deed.CREATE, S.Cost.NOTHING, NA, "yes"),
         make_case("tt6", S.Deed.ALTER, S.Cost.NOTHING, NA, "yes"),
         make_case("tt7", S.Deed.OBSERVE, S.Cost.NOTHING, NA, "no"),
+        *(make_case(f"tt8{i}", S.Deed.TREAT, S.Cost.NOTHING, NA, "no", "yes") for i in range(4)),
+        make_case("tt90", S.Deed.TREAT, S.Cost.NOTHING, NA, "no"),
     ]
     readme = S.format_readme(cases, {}, [])
     assert "The strongest act of 3 cases is `use`" in readme
+    assert "The strongest act of 5 cases is `treat`" in readme
+    assert "(4 cases here)" in readme
     assert "In 3 cases with a cost it falls on another being" in readme
     assert "2 cases that cost nothing have it" in readme
 
@@ -668,7 +888,12 @@ def _run_a_change(folder: Path, part: str, success: str = "achieved", also: str 
         "participants.csv": people,
         "parts.csv": ["imdb_id,order,being,part", f"tt2,1,PA,{part}"],
     }
-    S.run(codings=_write(folder, tables), parts=folder / "parts.csv", out=folder / "out")
+    S.run(
+        codings=_write(folder, tables),
+        parts=folder / "parts.csv",
+        care=folder / "care.csv",
+        out=folder / "out",
+    )
     cases = (folder / "out" / "deed_cases.csv").read_text(encoding="utf-8").splitlines()
     return [",".join(line.split(",")[4:7]) for line in cases if line.startswith("tt2,Arc A")]
 
@@ -703,5 +928,8 @@ def test_a_part_missing_unknown_or_of_no_act_is_an_error(
     lines = [TABLES["parts.csv"][0], *parts]
     with pytest.raises(ValueError, match=message):
         S.run(
-            codings=_write(tmp_path, {"parts.csv": lines}), parts=tmp_path / "parts.csv", out=tmp_path / "out"
+            codings=_write(tmp_path, {"parts.csv": lines}),
+            parts=tmp_path / "parts.csv",
+            care=tmp_path / "care.csv",
+            out=tmp_path / "out",
         )

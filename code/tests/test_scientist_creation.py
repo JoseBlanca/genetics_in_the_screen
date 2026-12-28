@@ -70,7 +70,7 @@ def test_the_bars_count_each_case_by_its_employer_and_deed() -> None:
         _case("tt4", Deed.USE, V, affiliation=Affiliation.MILITARY),
     ]
     counted = {bar.row: bar.tally.n_cases for bar in S.count_bars(cases) if bar.part == S.BY_EMPLOYER}
-    assert len(counted) == 16
+    assert len(counted) == 20
     assert {row: n for row, n in counted.items() if n} == {
         "university_or_hospital/create": 2,
         "other/observe": 1,
@@ -106,7 +106,7 @@ def test_the_table_has_the_shares_of_each_aim_and_deed() -> None:
         _case("tt4", Deed.ALTER, H, aim=Aim.CHILD),
     ]
     counted = {bar.row: bar.tally.n_cases for bar in S.count_bars(cases) if bar.part == S.BY_AIM}
-    assert len(counted) == 16
+    assert len(counted) == 20
     assert {row: n for row, n in counted.items() if n} == {
         "heal_or_protect/create": 1,
         "tool/create": 2,
@@ -255,6 +255,7 @@ TABLES = {
         "tt3,1,RA,affected,no_one,life:harm",
     ],
     "parts.csv": ["imdb_id,order,being,part", "tt1,2,CL,changed", "tt2,1,PA,changed"],
+    "care.csv": ["imdb_id,order,kind,reason"],
 }
 
 
@@ -262,7 +263,7 @@ def test_run_joins_the_deeds_with_the_employers_and_counts_the_rest(tmp_path: Pa
     for name, lines in TABLES.items():
         (tmp_path / name).write_text("\n".join(lines) + "\n", encoding="utf-8")
     out = tmp_path / "out"
-    S.run(codings=tmp_path, parts=tmp_path / "parts.csv", out=out)
+    S.run(codings=tmp_path, parts=tmp_path / "parts.csv", care=tmp_path / "care.csv", out=out)
     company = "corporation,powerful"
     assert (out / "creation_cases.csv").read_text(encoding="utf-8").splitlines() == [
         "imdb_id,unit,participant,name,affiliation,employer,deed,cost,aim,purposes,framing",
@@ -311,6 +312,8 @@ def test_a_case_takes_the_affiliation_of_its_own_storyline_and_none_is_an_error(
         purposes=("heal",),
         harm_on_deed_being=NA,
         harmed_by_news="no",
+        cares=(),
+        third_party_loss="no",
     )
     deeds = [
         scientist_deeds.Case(
@@ -340,13 +343,14 @@ def test_the_readme_counts_the_judged_cases_of_companies_healers_tools_and_child
         _case("tt51", Deed.ALTER, NA, aim=Aim.CHILD),
         _case("tt52", Deed.CREATE, NA, aim=Aim.TOOL, purposes=both),
         _case("tt53", Deed.OBSERVE, H),
+        _case("tt54", Deed.TREAT, NA),
     ]
     readme = S.format_readme(cases, S.make_comparisons(cases), 40)
     for words in (
-        "The cases are the 29 of `../deeds/`, in 27 works",
-        "other 11 of the 40 cases",
-        "- 4 cases are not judged",
-        "They are 0 of the 1 who observe, 0 of the 0 who use,\n  1 of the 11 who alter, 3 of the 17 who create.",
+        "The cases are the 30 of `../deeds/`, in 28 works",
+        "other 10 of the 40 cases",
+        "- 5 cases are not judged",
+        "They are 0 of the 1 who observe, 1 of the 1 who treat,\n  0 of the 0 who use, 1 of the 11 who alter, 3 of the 17 who create.",
         "7 of those who create and 1 of those who alter. Someone who heals",
         "Part 2 has the 2 cases judged",
         "- As they are, 100% of the creators against 67% of those who alter are villains; heroes, 0% of the creators against 33%.",
@@ -476,10 +480,12 @@ def test_the_note_counts_what_is_not_drawn_and_the_works_of_the_healers() -> Non
         ("employer_and_deed", f"{employer}/use"): n
         for employer, n in zip(employers, (2, 40, 500, 1000), strict=True)
     }
+    n_judged |= {("employer_and_deed", f"{employer}/treat"): 0 for employer in employers}
+    n_judged["employer_and_deed", "independent/treat"] = 30000
     bars = [S.Bar(part=p, row=r, tally=_tally(0.2, 20, n_judged.get((p, r), 9000))) for p, r in ROWS]
     comparisons = [_comparison(key, 0.6, 0.4, 18 if key == "only_heal_or_protect" else 21) for key in KEYS]
     svg = S.format_panel_svg(bars, comparisons)
-    assert "in parts 1 and 3, 1542 cases whose strongest act is to use" in svg
+    assert "in parts 1 and 3, 31542 cases whose strongest act is to use or treat" in svg
     assert "in part 1, 321 with other employers" in svg
     assert "in part 2, 7 healing with distress" in svg
     assert "Rows 1 to 4: 21 works with creators, 22 with those who alter;" in svg

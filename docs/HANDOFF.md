@@ -97,10 +97,18 @@ A database and static website of fiction films, series and TV episodes in which 
     genetic technology 348 -> 347 (52%). `deeds/` and `creation/`: 720 -> 718 cases, six of them changed or gone; no
     conclusion. `runs/beings/results/deeds_correction.md` compares old and new.
   - **An attempt that failed still counts as altering** in the deeds (the ruling of 2025-12-25), not as changed in the harm table.
-  - **Open, for the curator:** genetic `care` counts as altering in the deeds (42 cases rest on it alone; in some nobody's
-    genes are touched); in four cases the cost of creating or using is only a firm's or a rival's loss.
+  - **Genetic care and third parties (the curator, 2026-12-28).** A genetic `care` no longer counts as altering by itself: each of
+    the 87 by practitioners was read twice (`runs/care/`, `source_data/genetic_care.csv`; a new work with one that nobody read stops
+    the build). `genome` alters; `body`, `informed` (a stomach removed for an inherited risk) and `not_shown` are the new act
+    `treat`, between observe and use, in the tables and named at the foot of the panels; `shelter` (hiding a child) is no genetic act.
+    Who only loses or gains goods by the making or use of something else is a third party: no cost, kept in `third_party_loss`.
+    `deeds/`, `creation/`: 718 -> 716 cases; who alter 253 -> 220, villains 55% -> 57%. Effects: `runs/beings/results/deeds_correction.md`.
   - **Not corrected:** `results/plots/moves.csv` (`code/analysis/plot_moves.py`), a cross-check of the trial that nothing
     else reads; it has the old reading.
+- **Beings regarded as somebody, and resistance: two pilots, 2026-12-28.** The curator approved the full coding of the
+  beings (416 works, `runs/beings/private/plan_main.md`), now running; the one on resistance waits for its results.
+  `runs/beings/results/validation2.md` and `runs/resistance/results/pilot.md` (results, sheet changes, costs). The settled coding misses escapes, so the
+  works to code twice are not chosen by it alone. The earlier reading of 78 scientists (`chain.md`: 22/0, 24/0, 1/14) leaned on the verdicts: do not use it.
 - **Do good intentions turn out well?, 2026-12-28.** `results/why_they_fear_us/v1/intentions/`: how the work of each field
   turns out when all its central practitioners mean well and when somebody is selfish, in the five columns of
   `harm_problems/`. The table is made by `code/practitioner_intentions.py` (its heading has the rules), the figure by

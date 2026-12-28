@@ -20,7 +20,7 @@ Reads the codings tables of both analyses. Writes `creation_panel.svg`, `creatio
 the shares by aim and deed),
 `creation_comparisons.csv` (part 3), `creation_cases.csv` and `README.md`.
 
-Run: uv run code/analysis/scientist_creation.py --codings DIR --parts FILE --out DIR
+Run: uv run code/analysis/scientist_creation.py --codings DIR --parts FILE --care FILE --out DIR
 """
 
 import argparse
@@ -354,11 +354,11 @@ def _format_comparisons(y: int, comparisons: Iterable[Comparison]) -> list[str]:
 
 def format_panel_svg(bars: Iterable[Bar], comparisons: Sequence[Comparison]) -> str:
     tally_of = frozendict({(bar.part, bar.row): bar.tally for bar in bars})
-    n_others, n_use = (
+    n_others, n_not_drawn = (
         sum(tally_of[BY_EMPLOYER, row].n_judged for row in rows)
         for rows in (
             [make_row_key(Employer.OTHER, deed) for deed, _ in DEEDS],
-            [make_row_key(employer, Deed.USE) for employer in Employer],
+            [make_row_key(employer, deed) for employer in Employer for deed in (Deed.USE, Deed.TREAT)],
         )
     )
     n_distress = tally_of[IN_COMPANIES, f"{Aim.HEALTH}/{Cost.DISTRESS}"].n_judged
@@ -373,7 +373,7 @@ def format_panel_svg(bars: Iterable[Bar], comparisons: Sequence[Comparison]) -> 
             "use the being as a tool count under any other aim."
         ),
         (
-            f"Not drawn: in parts 1 and 3, {n_use} cases whose strongest act is to use a being; in part 1, {n_others} with "
+            f"Not drawn: in parts 1 and 3, {n_not_drawn} cases whose strongest act is to use or treat a being; in part 1, {n_others} with "
             f"other employers (criminals, cults, families, unnamed, not stated);"
         ),
         f"in part 2, {n_distress} healing with distress or captivity.",
@@ -466,27 +466,27 @@ def format_readme(cases: Sequence[Case], comparisons: Iterable[Comparison], n_sc
     raw, same_aims, only_healers = by_key[AS_THEY_ARE], by_key[SAME_AIM], by_key[ONLY_HEALTH]
     children = [case for case in judged if case.aim is Aim.CHILD]
     n_child_works = len({case.imdb_id for case in children if case.deed is Deed.ALTER})
-    observe, use, alter, create = (
+    observe, treat, use, alter, create = (
         f"{n_not_judged[deed]} of the {n_of_deed[deed]} who {deed}" for deed in Deed
     )
     lines = [
         "# Is creating life shown worse, whoever the scientist works for?",
         "",
-        "Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: `../inputs/act_parts.csv` and the tables in `../inputs/codings/` that",
+        "Written by `code/analysis/scientist_creation.py`; do not edit. Inputs: `../inputs/act_parts.csv`, `../inputs/genetic_care.csv` and the tables in `../inputs/codings/` that",
         "`../deeds/` and `../institutions/` read; their runs and rules versions are in `../README.md`, and the works and rows",
         "left out at each step in the READMEs of those two.",
         "",
         f"- The cases are the {len(cases)} of `../deeds/`, in {n_works} works: scientists and clinicians with a genetic act on a being. The",
         f"  other {n_scientists - len(cases)} of the {n_scientists} cases of `../institutions/` are not cases there, for the reasons the deeds README counts.",
-        f"- {len(cases) - len(judged)} cases are not judged in the coding: counted, not in the shares. They are {observe}, {use},",
-        f"  {alter}, {create}.",
+        f"- {len(cases) - len(judged)} cases are not judged in the coding: counted, not in the shares. They are {observe}, {treat},",
+        f"  {use}, {alter}, {create}.",
         "- What they do, what it costs and what it is for are defined in `../deeds/README.md`; who they work for, in",
         "  `../institutions/README.md`. How they are shown is the story's verdict at the start.",
         "- The aim is the person's, over all their genetic acts on beings: a creator who heals may heal in another act.",
         "- To heal or protect: someone who also means to use the being as a tool (a weapon, labour, spare parts...) counts",
         f"  under the tool, in any other aim: {n_heal_and_tool[Deed.CREATE]} of those who create and {n_heal_and_tool[Deed.ALTER]} of those who alter. Someone who heals",
         "  and also wants to know, or to have a child, is a healer.",
-        f"- Part 2 has the {n_company} cases judged of the companies' scientists, whatever they do, `use` included.",
+        f"- Part 2 has the {n_company} cases judged of the companies' scientists, whatever they do, `use` and `treat` included.",
         "- Part 3, rows 2 to 4: direct standardisation. The shares of those who alter are taken inside each kind of employer",
         "  (the three of part 1 and the others), cost or aim, and averaged with the weights these have among the creators. A",
         "  difference that changes much goes with that variable; it does not prove that it is caused by it.",
@@ -511,7 +511,7 @@ def format_readme(cases: Sequence[Case], comparisons: Iterable[Comparison], n_sc
     return "\n".join(lines) + "\n"
 
 
-def run(*, codings: Path, parts: Path, out: Path) -> None:
+def run(*, codings: Path, parts: Path, care: Path, out: Path) -> None:
     """Join the cases of the two analyses, count the bars and the comparisons, write the files."""
     practitioners = scientist_institutions.read_practitioners(codings)
     traits = codings / "traits.csv"
@@ -520,7 +520,7 @@ def run(*, codings: Path, parts: Path, out: Path) -> None:
     )
     deeds, _ = scientist_deeds.make_cases(
         practitioners,
-        scientist_deeds.read_actions(codings, parts),
+        scientist_deeds.read_actions(codings, parts, care),
         scientist_deeds.read_beings(codings / "participants.csv"),
     )
     cases = make_cases(deeds, scientists)
@@ -538,9 +538,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--codings", type=Path, required=True)
     parser.add_argument("--parts", type=Path, required=True)
+    parser.add_argument("--care", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    run(codings=args.codings, parts=args.parts, out=args.out)
+    run(codings=args.codings, parts=args.parts, care=args.care, out=args.out)
 
 
 if __name__ == "__main__":

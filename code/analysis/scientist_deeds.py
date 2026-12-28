@@ -9,10 +9,13 @@ subjects are the beings (`BEING_KINDS`: not germs, plants, machines or things) t
 or about (`SUBJECT_ROLES`: not those only told), other than themselves.
 
 - What they do: the strongest of their genetic acts on a subject: create (the subject is made) > alter
-  (`modify`, or a genetic `care`, of the subject itself) > use > observe (`discover`). Making a germ or a serum
-  from someone's cells creates no being. To modify alters whom it changes or was meant to change, not who is only
+  (`modify`, or a `care` that changes its genes, of the subject itself) > use > treat (a genetic `care` that changes
+  no gene: other biological treatments, and medicine guided by genetics) > observe (`discover`, or a `care` that only
+  tests). What each care does is read by hand (the curator, 2026-12-28; the table of `--care`); one that is not medicine
+  (hiding a child) is no such act. Making a germ or a serum from someone's cells creates no being. To modify alters whom it changes or was meant to change, not who is only
   reached by the change of another, as a mother by that of her child; and who only loses or gains by it, untouched,
-  is no subject of the act (the curator, 2026-12-28; `code/changed_beings.py`, the table of `--parts`).
+  is no subject of the act (the curator, 2026-12-28; `code/changed_beings.py`, the table of `--parts`). Nor is
+  who only loses or gains money or goods by the making or use of something else (`THIRD_PARTY_ACTS`; the curator, 2026-12-28).
 - What it costs: the worst harm to a subject in any of their acts, genetic or not: injury or death (harm to
   life, body, genome or reproduction) > distress or captivity (any other harm, or an act `confine`) >
   nothing. The pain of being told something does not count (the curator, 2026-12-25), nor what others do to
@@ -22,19 +25,20 @@ or about (`SUBJECT_ROLES`: not those only told), other than themselves.
 - How they are shown: `framing` of the practitioners table. Cases not judged in the coding
   (`not_applicable`) are left out of the shares, and counted.
 
-Left out, by reason, and counted: see `LeftOut`. The panel leaves out the cases whose strongest act is `use`.
+Left out, by reason, and counted: see `LeftOut`. The panel leaves out the cases whose strongest act is `use` or
+`treat`.
 Shares: one vote per work in each bar, shared equally among its cases there. Not weighted by the draws.
 The groupings were made by the session and seen by the curator in the draft of 2026-12-25; `AIMS` was
 thought of after reading some of the cases.
 
 Reads `works.csv`, `practitioners.csv`, `scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` of the
-codings tables, and what the acts that modify are to those they affect (`--parts`). Writes:
+codings tables, and what the acts that modify are to those they affect (`--parts`) and what each genetic care does (`--care`). Writes:
 - `deeds_panel.svg`: the panel;
-- `deed_shares.csv`: one row per bar, and the same for `use`: its cases, people, works and shares;
+- `deed_shares.csv`: one row per bar, and the same for `use` and `treat`: its cases, people, works and shares;
 - `deed_cases.csv`: each case, sorted by work, unit and participant;
 - `README.md`.
 
-Run: uv run code/analysis/scientist_deeds.py --codings DIR --parts FILE --out DIR
+Run: uv run code/analysis/scientist_deeds.py --codings DIR --parts FILE --care FILE --out DIR
 """
 
 import argparse
@@ -63,7 +67,11 @@ CHANGED_ROLES = frozenset({"product", "affected"})
 EXPOSED, BYSTANDER = "exposed", "bystander"
 PARTS = frozenset({"changed", "aimed_at", EXPOSED, BYSTANDER})
 ADDRESSEE = "addressee"
-CONFINE, CREATE, HARM, STOPPED = "confine", "create", "harm", "stopped"
+CARE, CONFINE, CREATE, HARM, STOPPED = "care", "confine", "create", "harm", "stopped"
+# An act done to something else in which somebody only loses or gains money or goods (a robbed firm, a cheated buyer):
+# they are a third party, not a being it is done to (the curator, 2026-12-28).
+THIRD_PARTY_ACTS = frozenset({CREATE, "use"})
+WEALTH = "wealth"
 GRAVE_DOMAINS = frozenset({"life", "body", "genome", "reproduction"})
 VALENCES = frozenset({"harm", "benefit", "none", "not_stated"})
 NO_PURPOSE = frozenset({"not_stated", NA})
@@ -145,9 +153,22 @@ class Deed(StrEnum):
     """What they do, from the weakest to the strongest."""
 
     OBSERVE = "observe"
+    TREAT = "treat"
     USE = "use"
     ALTER = "alter"
     CREATE = "create"
+
+
+class Care(StrEnum):
+    """What a genetic care does to the being (the curator, 2026-12-28)."""
+
+    GENOME = "genome"  # changes its genetic material
+    BODY = "body"  # another biological intervention: cells, blood, a vaccine, a hormone
+    INFORMED = "informed"  # ordinary medicine, done for what genetics tells
+    DIAGNOSTIC = "diagnostic"
+    SHELTER = "shelter"  # not medicine
+    NOT_SHOWN = "not_shown"
+    NOT_CARE = NA
 
 
 class Cost(StrEnum):
@@ -170,9 +191,9 @@ class LeftOut(StrEnum):
 
     NOT_SCIENTIST = "neither a scientist nor a clinician"
     NOT_SINGLE = "a group, a population or an organisation"
-    NO_GENETIC_ACT = "no genetic act of making, altering, using or observing of their own"
+    NO_GENETIC_ACT = "no genetic act of making, altering, using, treating or observing of their own"
     ONLY_STOPPED = "genetic acts all prevented, abandoned or declined"
-    NO_BEING = "genetic acts that observe, use, alter or make no being (germs, plants, things, ideas)"
+    NO_BEING = "genetic acts that observe, treat, use, alter or make no being (only germs, plants, things, ideas), or take goods from somebody"
     ONLY_THEMSELVES = "themselves the only being"
     ORDINARY_IVF = "makes beings only by ordinary IVF, not genetic by the facts sheet"
 
@@ -181,9 +202,18 @@ DEED_OF_ACT: frozendict[str, Deed] = frozendict(
     {
         "create": Deed.CREATE,
         "modify": Deed.ALTER,
-        "care": Deed.ALTER,
         "use": Deed.USE,
         "discover": Deed.OBSERVE,
+    }
+)
+# Of the care: one whose doing is not shown is a treatment, not a change of the genes.
+DEED_OF_CARE: frozendict[Care, Deed] = frozendict(
+    {
+        Care.GENOME: Deed.ALTER,
+        Care.BODY: Deed.TREAT,
+        Care.INFORMED: Deed.TREAT,
+        Care.NOT_SHOWN: Deed.TREAT,
+        Care.DIAGNOSTIC: Deed.OBSERVE,
     }
 )
 # In the order they are asked: an act both to heal and to use the being as a tool is for a tool.
@@ -202,12 +232,14 @@ class Outcome:
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Patient:
-    """`is_altered`: false for one an act that modifies affects without changing them or meaning to."""
+    """`is_altered`: false for one an act that modifies affects without changing them or meaning to.
+    `is_third_party`: they only lose or gain goods by an act done to something else."""
 
     participant: str
     role: str
     outcomes: tuple[Outcome, ...]
     is_altered: bool = True
+    is_third_party: bool = False
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -219,13 +251,15 @@ class Action:
     purposes: frozenset[str]
     agents: frozenset[str]
     patients: tuple[Patient, ...]
+    care: Care = Care.NOT_CARE
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Profile:
     """What a person does in a storyline. `harm_on_deed_being`: whether the cost falls on a being of the
     strongest act (`not_applicable` when it costs nothing); `harmed_by_news`: whether something they tell a
-    subject is coded as a harm, which is not a cost."""
+    subject is coded as a harm, which is not a cost. `cares`: what their genetic cares of a subject do.
+    `third_party_loss`: whether somebody only loses goods by their acts, genetic or not, which is not a cost."""
 
     deed: Deed
     cost: Cost
@@ -233,6 +267,8 @@ class Profile:
     purposes: tuple[str, ...]
     harm_on_deed_being: str
     harmed_by_news: str
+    cares: tuple[Care, ...]
+    third_party_loss: str
 
 
 @dataclass(frozen=True, slots=True, kw_only=True)
@@ -319,6 +355,26 @@ def _get_part(patient: Patient, key: tuple[str, str], parts: Mapping[tuple[str, 
     return parts[of_patient]
 
 
+def read_care(path: Path) -> frozendict[tuple[str, str], Care]:
+    """What each genetic care does, by work and order."""
+    table = read_table(path, ("imdb_id", "order", "kind"), ("imdb_id", "order"))
+    kinds = {str(kind) for kind in Care if kind is not Care.NOT_CARE}
+    cares = {}
+    for imdb_id, order, kind in table.itertuples(index=False):
+        check_values([kind], kinds, f"{path}: {imdb_id}, action {order}: kind")
+        cares[imdb_id, order] = Care(kind)
+    return frozendict(cares)
+
+
+def _mark_third_parties(act: str, patients: Iterable[Patient]) -> tuple[Patient, ...]:
+    if act not in THIRD_PARTY_ACTS:
+        return tuple(patients)
+    return tuple(
+        replace(p, is_third_party=p.role == "affected" and {o.domain for o in p.outcomes} == {WEALTH})
+        for p in patients
+    )
+
+
 def _select_touched(
     patients: Iterable[Patient], key: tuple[str, str], parts: Mapping[tuple[str, str, str], str]
 ) -> tuple[Patient, ...]:
@@ -331,10 +387,28 @@ def _select_touched(
     return tuple(touched)
 
 
-def read_actions(folder: Path, parts_path: Path) -> frozendict[str, tuple[Action, ...]]:
+def _get_care(key: tuple[str, str], agents: Collection[str], cares: Mapping[tuple[str, str], Care]) -> Care:
+    """What the genetic care `key` (work and order), carried out by practitioners, does."""
+    if key not in cares:
+        msg = (
+            f"{key[0]}, action {key[1]}: a genetic care by {sorted(agents)}, and not in the table of care; "
+            "read it (runs/care/sheet.md) and decide in source_data/genetic_care.csv"
+        )
+        raise ValueError(msg)
+    return cares[key]
+
+
+def read_actions(folder: Path, parts_path: Path, care_path: Path) -> frozendict[str, tuple[Action, ...]]:
     """Each work's actions with their patients, without the bystanders of the acts that modify; the patients of an
-    action not listed are an error."""
+    action not listed are an error, and so is a genetic care by a practitioner that nobody has read."""
     patients, parts = dict(read_patients(folder / "patients.csv")), read_parts(parts_path)
+    cares = read_care(care_path)
+    unread = set(cares)
+    practitioners = set(
+        read_table(folder / "practitioners.csv", KEY, KEY)[["imdb_id", "participant"]].itertuples(
+            index=False, name=None
+        )
+    )
     path = folder / "actions.csv"
     columns = ("imdb_id", "order", "unit", "act", "genetic", "success", "purpose", "agents", "patients")
     actions: dict[str, list[Action]] = {}
@@ -353,6 +427,11 @@ def read_actions(folder: Path, parts_path: Path) -> frozendict[str, tuple[Action
         if act == "modify":
             affected |= {(imdb_id, order, p.participant) for p in of_action if p.role == "affected"}
             of_action = _select_touched(of_action, (imdb_id, order), parts)
+        doers = {agent for agent in agents.split("|") if (imdb_id, agent) in practitioners}
+        is_read = act == CARE and genetic == YES and success != STOPPED and bool(doers)
+        care = _get_care((imdb_id, order), doers, cares) if is_read else Care.NOT_CARE
+        if is_read:
+            unread.discard((imdb_id, order))
         actions.setdefault(imdb_id, []).append(
             Action(
                 unit=unit,
@@ -361,9 +440,13 @@ def read_actions(folder: Path, parts_path: Path) -> frozendict[str, tuple[Action
                 success=success,
                 purposes=frozenset(purpose.split("|")),
                 agents=frozenset(agents.split("|")),
-                patients=of_action,
+                patients=_mark_third_parties(act, of_action),
+                care=care,
             )
         )
+    if unread:
+        msg = f"{care_path}: not genetic cares carried out by a practitioner: {sorted(unread)}"
+        raise ValueError(msg)
     if patients:
         msg = f"{folder / 'patients.csv'}: patients of actions not in actions.csv: {sorted(patients)}"
         raise ValueError(msg)
@@ -429,18 +512,31 @@ def is_scientist(expertise: str) -> bool:
 
 
 def _find_subjects(action: Action, wanted: Collection[str]) -> tuple[Patient, ...]:
-    return tuple(p for p in action.patients if p.participant in wanted and p.role in SUBJECT_ROLES)
+    return tuple(
+        p
+        for p in action.patients
+        if p.participant in wanted and p.role in SUBJECT_ROLES and not p.is_third_party
+    )
 
 
-def _find_deed_beings(action: Action, subjects: Collection[str]) -> frozenset[str]:
-    """The subjects the act makes (`create`), changes (`modify`, `care`), or else uses or observes."""
+def _find_deed(action: Action) -> Deed | None:
+    """What a genetic act does to a being; None for the acts that do nothing of the kind."""
+    if action.act == CARE:
+        return DEED_OF_CARE.get(action.care)
+    return DEED_OF_ACT.get(action.act)
+
+
+def _find_deed_beings(action: Action, deed: Deed, subjects: Collection[str]) -> frozenset[str]:
+    """The subjects the act makes, changes or treats, or else uses or observes."""
     found = _find_subjects(action, subjects)
-    match DEED_OF_ACT[action.act]:
+    match deed:
         case Deed.CREATE:
             roles = MADE_ROLES
         case Deed.ALTER:
             roles = CHANGED_ROLES
             found = tuple(patient for patient in found if patient.is_altered)
+        case Deed.TREAT:
+            roles = CHANGED_ROLES
         case Deed.USE | Deed.OBSERVE:
             roles = SUBJECT_ROLES
     return frozenset(p.participant for p in found if p.role in roles)
@@ -483,23 +579,28 @@ def make_profile(participant: str, actions: Iterable[Action], beings: Collection
     left out."""
     all_own = [action for action in actions if participant in action.agents]
     own = [action for action in all_own if action.success != STOPPED]
-    genetic = [action for action in own if action.genetic == YES and action.act in DEED_OF_ACT]
+    genetic = [
+        (deed, action) for action in own if action.genetic == YES and (deed := _find_deed(action)) is not None
+    ]
     if not genetic:
-        is_stopped = any(action.genetic == YES and action.act in DEED_OF_ACT for action in all_own)
+        is_stopped = any(
+            action.genetic == YES and action.success == STOPPED and action.act in {*DEED_OF_ACT, CARE}
+            for action in all_own
+        )
         return LeftOut.ONLY_STOPPED if is_stopped else LeftOut.NO_GENETIC_ACT
-    found = {patient.participant for action in genetic for patient in _find_subjects(action, beings)}
+    found = {patient.participant for _, action in genetic for patient in _find_subjects(action, beings)}
     subjects = found - {participant}
     if found and not subjects:
         return LeftOut.ONLY_THEMSELVES
     deeds = [
-        (DEED_OF_ACT[action.act], action, _find_deed_beings(action, subjects))
-        for action in genetic
-        if _find_deed_beings(action, subjects)
+        (deed, action, of_act)
+        for deed, action in genetic
+        if (of_act := _find_deed_beings(action, deed, subjects))
     ]
     if not deeds:
         return LeftOut.NO_BEING
     strongest = max((deed for deed, _, _ in deeds), key=list(Deed).index)
-    if strongest in {Deed.OBSERVE, Deed.USE} and _makes_by_ordinary_ivf(own, beings):
+    if strongest in {Deed.OBSERVE, Deed.TREAT, Deed.USE} and _makes_by_ordinary_ivf(own, beings):
         return LeftOut.ORDINARY_IVF
     purposes = frozenset(purpose for _, action, _ in deeds for purpose in action.purposes)
     cost = find_cost(own, subjects)
@@ -513,6 +614,10 @@ def make_profile(participant: str, actions: Iterable[Action], beings: Collection
         purposes=tuple(sorted(purposes)),
         harm_on_deed_being=NA if cost is Cost.NOTHING else on_deed_being,
         harmed_by_news=_format_flag(is_true=any(_is_harm(p.outcomes) for p in told)),
+        cares=tuple(sorted({action.care for _, action, _ in deeds if action.act == CARE})),
+        third_party_loss=_format_flag(
+            is_true=any(p.is_third_party and _is_harm(p.outcomes) for action in own for p in action.patients)
+        ),
     )
 
 
@@ -669,12 +774,12 @@ def format_panel_svg(bars: Iterable[Bar]) -> str:
                 parts += _format_bar(by_place[row, deed], x, y, f"{name}, {label.lower()}")
             y += ROW
         y += 4
-    foot = (
-        "One vote per work in each bar, over the cases judged, by the verdict at the start; minor characters are often not judged. "
-        "Those whose strongest act is to use a being are left out."
-    )
+    foot = "One vote per work in each bar, over the cases judged, by the verdict at the start; minor characters are often not judged."
+    n_use, n_treat = (by_place["all", deed].tally.n_cases for deed in (Deed.USE, Deed.TREAT))
+    not_drawn = f"Not drawn: {n_use} cases whose strongest act is to use a being, and {n_treat} whose strongest act is to treat one without changing its genes."
     parts.append(format_text(20, y + 14, foot, Style(size=11, colour=MUTED)))
-    return bars_of.format_svg(parts, width=WIDTH, height=y + 30)
+    parts.append(format_text(20, y + 30, not_drawn, Style(size=11, colour=MUTED)))
+    return bars_of.format_svg(parts, width=WIDTH, height=y + 46)
 
 
 # ---- writing ----
@@ -692,6 +797,7 @@ def format_cases(cases: Iterable[Case]) -> str:
     rows = []
     for case in cases:
         profile = {**asdict(case.profile), "purposes": "|".join(case.profile.purposes)}
+        profile["cares"] = "|".join(case.profile.cares) or NA
         who = {"imdb_id": case.imdb_id, "unit": case.unit, "participant": case.participant, "name": case.name}
         rows.append({**who, **profile, "framing": case.framing})
     return pd.DataFrame(rows).to_csv(index=False, lineterminator="\n")
@@ -718,6 +824,8 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
     n_people = len({(case.imdb_id, case.participant) for case in cases})
     profiles = [case.profile for case in cases]
     n_use = sum(profile.deed is Deed.USE for profile in profiles)
+    n_treat = sum(profile.deed is Deed.TREAT for profile in profiles)
+    n_third = sum(profile.third_party_loss == YES for profile in profiles)
     n_not_judged = sum(case.framing == NA for case in cases)
     n_elsewhere = sum(profile.harm_on_deed_being == "no" for profile in profiles)
     n_news = sum(p.cost is Cost.NOTHING and p.harmed_by_news == YES for p in profiles)
@@ -727,7 +835,7 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         "# Heroes or villains, by what the scientists do to a being",
         "",
         "Written by `code/analysis/scientist_deeds.py`; do not edit. Inputs: `works.csv`, `practitioners.csv`,",
-        "`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`, and `../inputs/act_parts.csv`; their runs and rules",
+        "`scientists.csv`, `participants.csv`, `actions.csv` and `patients.csv` in `../inputs/codings/`, `../inputs/act_parts.csv` and `../inputs/genetic_care.csv`; their runs and rules",
         "versions are in `../README.md`.",
         "",
         f"- A case is one scientist or clinician in one storyline: {len(cases)} cases, {n_people} people.",
@@ -742,14 +850,20 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
         "- Beings are people, animals, aliens and supernatural creatures, and those whose kind is not stated; not germs,",
         "  plants, machines or things. Someone only told something is not a being the act is done to.",
         "- What they do is the strongest of their genetic acts on a being other than themselves: create, then alter, use,",
-        "  observe. A person who alters may also observe. Making a germ or a serum from someone's cells creates no being.",
-        f"  The strongest act of {n_use} cases is `use` (they may also observe): they are in the tables, not in the panel.",
+        "  treat, observe. Each may also do what comes later in this order. Making a germ or a serum from someone's cells creates no being.",
+        f"  The strongest act of {n_use} cases is `use`: they are in the tables, not in the panel.",
+        "- To alter is to change the genes, also to switch them on or off, or to undo such a change. A care that does something else is to treat: another biological treatment (cells, blood, a",
+        "  vaccine, a hormone), ordinary medicine done for what genetics tells (a stomach removed for an inherited risk), or one",
+        "  whose doing the sources do not show; one that only tests is to observe (the curator, 2026-12-28; `../inputs/genetic_care.csv`,",
+        f"  read twice by the sheet `runs/care/sheet.md`, with the reasons and which readings differed). The strongest act of {n_treat} cases is `treat`: in the tables, not in the",
+        "  panel; `cares` in `deed_cases.csv` says which. Hiding or rescuing a being is no such act.",
         "- To modify alters whom it changes or was meant to change (an attempt that failed counts), not who is only reached by the",
         "  change of another, as a mother by that of her child. Who loses or gains by it untouched, as a rival robbed of his",
         "  work or a firm, is no being the act is done to, and harm to them is no cost (the curator, 2026-12-28; `../inputs/act_parts.csv`,",
-        "  from the coding and, where it does not show it, from `../inputs/changed_beings.csv`, with the reasons). This was asked of the acts",
-        "  that modify only: in four cases creating or using something costs a firm or a rival their work or money, and that still",
-        "  counts as distress (2026-12-28).",
+        "  from the coding and, where it does not show it, from `../inputs/changed_beings.csv`, with the reasons).",
+        "- Nor is somebody who only loses or gains money or goods by the making or use of something else, as a robbed firm (the curator,",
+        f"  2026-12-28). Their loss is kept in `third_party_loss` of `deed_cases.csv` ({n_third} cases here) and, for those who are no case",
+        "  for that reason, in the codings. Someone whose own blood or cells are taken is a being the act is done to, whatever they lose.",
         "- What it costs is the worst harm to any being they act on, in the person's own acts, genetic or not. Injury or",
         "  death: harm to life, body, genome or reproduction. Distress or captivity: any other harm (mind, liberty, bonds,",
         "  standing, wealth), or being confined. What others do to the being, and harm to anyone else, does not count.",
@@ -777,11 +891,11 @@ def format_readme(cases: Collection[Case], left_out: Mapping[LeftOut, int], work
     return "\n".join(lines) + "\n"
 
 
-def run(*, codings: Path, parts: Path, out: Path) -> None:
+def run(*, codings: Path, parts: Path, care: Path, out: Path) -> None:
     """Make the cases, count the bars, write the panel, the tables and the README."""
     practitioners = read_practitioners(codings)
     beings = read_beings(codings / "participants.csv")
-    cases, left_out = make_cases(practitioners, read_actions(codings, parts), beings)
+    cases, left_out = make_cases(practitioners, read_actions(codings, parts, care), beings)
     if not cases:
         msg = f"{codings}: no scientist or clinician acts on a being"
         raise ValueError(msg)
@@ -804,9 +918,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--codings", type=Path, required=True)
     parser.add_argument("--parts", type=Path, required=True)
+    parser.add_argument("--care", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    run(codings=args.codings, parts=args.parts, out=args.out)
+    run(codings=args.codings, parts=args.parts, care=args.care, out=args.out)
 
 
 if __name__ == "__main__":

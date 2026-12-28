@@ -178,6 +178,7 @@ def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
         W.ARMIES_FILE,
         W.CHANGED_FILE,
         W.PARTS_FILE,
+        W.CARE_FILE,
         W.INTENTIONS_FILE,
     }
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
@@ -344,8 +345,9 @@ def test_the_analyses_of_what_scientists_do_get_whom_the_acts_change() -> None:
         "--out",
         "/b/inputs/act_parts.csv",
     )
-    given = {analysis.name for analysis in W.ANALYSES if ("--parts", W.PARTS_FILE) in analysis.inputs}
-    assert given == {"deeds", "creation"}
+    for extra in (("--parts", "act_parts.csv"), ("--care", "genetic_care.csv")):
+        given = {analysis.name for analysis in W.ANALYSES if extra in analysis.inputs}
+        assert given == {"deeds", "creation"}
 
 
 def test_the_harm_and_problems_get_the_table_of_the_cells_only() -> None:
