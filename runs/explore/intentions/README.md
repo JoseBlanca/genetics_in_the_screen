@@ -1,5 +1,10 @@
 # Exploration: what practitioners seek (2026-12-28)
 
+**Promoted to v1 (2026-12-28):** the rules are now in `code/practitioner_intentions.py`, the figure in `code/analysis/intention_outcome.py`, the results in
+`results/why_they_fear_us/v1/intentions/`, and `armies.csv` in `source_data/army_stances.csv`. Two rules changed on the way (the curator, 2026-12-28): the
+aims are those of the acts of each column, and what is made does not tell what its maker seeks. So the numbers here are not those of v1. This folder is not
+updated, and `intentions.py` no longer runs with today's `code/harm_cells.py`.
+
 The curator's schema: in science (generating knowledge), unselfish (shared knowledge itself) or selfish (prestige, secret or private knowledge); in technology, unselfish
 (helping people or nature) or selfish. First count, not reviewed, rules not yet decided by the curator.
 

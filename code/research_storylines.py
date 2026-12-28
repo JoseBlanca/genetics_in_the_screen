@@ -179,21 +179,21 @@ class Storyline:
 # ---- reading the codings ----
 
 
-def _parse_set(value: object) -> frozenset[str]:
+def parse_set(value: object) -> frozenset[str]:
     """A slot with one value or several."""
     return frozenset({value} if isinstance(value, str) else cast("list[str]", value))  # the facts' format
 
 
-def _check_value(value: str, allowed: AbstractSet[str], where: str) -> str:
+def check_value(value: str, allowed: AbstractSet[str], where: str) -> str:
     if value not in allowed:
         msg = f"{where}: {value!r} not in {sorted(allowed)}"
         raise ValueError(msg)
     return value
 
 
-def _check_values(values: AbstractSet[str], allowed: AbstractSet[str], where: str) -> AbstractSet[str]:
+def check_values(values: AbstractSet[str], allowed: AbstractSet[str], where: str) -> AbstractSet[str]:
     for value in sorted(values):
-        _check_value(value, allowed, where)
+        check_value(value, allowed, where)
     return values
 
 
@@ -211,12 +211,12 @@ def _parse_patient(patient: Mapping[str, object], where: str) -> Patient:
         raise ValueError(msg)
     return Patient(
         participant=str(patient["id"]),
-        role=_check_value(str(patient["role"]), _ROLES, f"{where}: role"),
-        consent=_check_value(str(patient["consent"]), _CONSENTS, f"{where}: consent"),
+        role=check_value(str(patient["role"]), _ROLES, f"{where}: role"),
+        consent=check_value(str(patient["consent"]), _CONSENTS, f"{where}: consent"),
         outcomes=frozenset(
             (
-                _check_value(outcome["domain"], _DOMAINS, f"{where}: domain"),
-                _check_value(outcome["valence"], _VALENCES, f"{where}: valence"),
+                check_value(outcome["domain"], _DOMAINS, f"{where}: domain"),
+                check_value(outcome["valence"], _VALENCES, f"{where}: valence"),
             )
             for outcome in outcomes
         ),
@@ -226,16 +226,16 @@ def _parse_patient(patient: Mapping[str, object], where: str) -> Patient:
 def parse_act(act: Mapping[str, object], path: Path) -> Act:
     """An action of the facts at `path`."""
     where = f"{path}, act {act['order']}"
-    experimental = _check_value(str(act["experimental"]), _YES_NO | {_NOT_STATED}, f"{where}: experimental")
+    experimental = check_value(str(act["experimental"]), _YES_NO | {_NOT_STATED}, f"{where}: experimental")
     patients = cast("list[Mapping[str, object]]", act["patients"])  # the facts' format
     return Act(
         order=cast("int", act["order"]),  # the facts' format
         unit=str(_get_slot(act, "unit", where)),
-        kind=_check_value(str(act["act"]), _ACTS, f"{where}: act"),
-        doers=(_parse_set(act["agents"]) | _parse_set(act["instigator"])) - {"none"},
-        purposes=frozenset(_check_values(_parse_set(act["purpose"]), _PURPOSES, f"{where}: purpose")),
+        kind=check_value(str(act["act"]), _ACTS, f"{where}: act"),
+        doers=(parse_set(act["agents"]) | parse_set(act["instigator"])) - {"none"},
+        purposes=frozenset(check_values(parse_set(act["purpose"]), _PURPOSES, f"{where}: purpose")),
         experimental=experimental == YES,
-        happened=_check_value(str(act["success"]), _SUCCESSES, f"{where}: success") != _STOPPED,
+        happened=check_value(str(act["success"]), _SUCCESSES, f"{where}: success") != _STOPPED,
         causes=frozenset(cast("list[int]", act["caused_by"])),  # the facts' format
         patients=tuple(_parse_patient(patient, where) for patient in patients),
     )
@@ -252,11 +252,11 @@ def _read_actions(path: Path) -> list[Mapping[str, object]]:
 
 def _parse_acts(actions: Iterable[Mapping[str, object]], path: Path) -> tuple[Act, ...]:
     acts = tuple(parse_act(act, path) for act in actions)
-    _check_unique((act.order for act in acts), f"{path}: acts")
+    check_unique((act.order for act in acts), f"{path}: acts")
     return acts
 
 
-def _check_unique(keys: Iterable[object], where: str) -> None:
+def check_unique(keys: Iterable[object], where: str) -> None:
     twice = [key for key, n in Counter(keys).items() if n > 1]
     if twice:
         msg = f"{where} listed twice: {twice}"
@@ -276,7 +276,7 @@ def read_table(path: Path, columns: Sequence[str]) -> list[dict[str, str]]:
 
 def _parse_cell(cell: str, allowed: AbstractSet[str], where: str) -> frozenset[str]:
     """A cell with several values, joined with `|`."""
-    return frozenset(_check_values(set(cell.split("|")), allowed, where))
+    return frozenset(check_values(set(cell.split("|")), allowed, where))
 
 
 # ---- the faults ----
@@ -362,7 +362,7 @@ def _find_field_acts(actions: Iterable[Mapping[str, object]], field: str, path: 
     orders = set()
     for act in actions:
         where = f"{path}, act {act['order']}: field"
-        if field in _check_values(_parse_set(_get_slot(act, "field", where)), FIELDS, where):
+        if field in check_values(parse_set(_get_slot(act, "field", where)), FIELDS, where):
             orders.add(cast("int", act["order"]))  # the facts' format
     return frozenset(orders)
 
@@ -371,8 +371,8 @@ def _read_medical_aims(path: Path, field: str) -> frozenset[str]:
     """The aims of everybody who practises the field."""
     aims: set[str] = set()
     for person in cast("list[Mapping[str, object]]", _read_object(path)["practitioners"]):
-        if _check_value(str(person["field"]), FIELDS, f"{path}: field") == field:
-            aims.update(_check_values(_parse_set(person["research_purpose"]), _AIMS, f"{path}: aim"))
+        if check_value(str(person["field"]), FIELDS, f"{path}: field") == field:
+            aims.update(check_values(parse_set(person["research_purpose"]), _AIMS, f"{path}: aim"))
     return frozenset(aims)
 
 
@@ -382,7 +382,7 @@ def read_listed_storylines(table: Path, codings: Path, activity: str) -> tuple[S
     storylines = []
     for work in read_table(table, ("activity", "imdb_id", "title", "portrayal")):
         if (
-            _check_value(work["activity"], FIELD_OF.keys(), f"{table}: {work['imdb_id']}: activity")
+            check_value(work["activity"], FIELD_OF.keys(), f"{table}: {work['imdb_id']}: activity")
             != activity
             or work["portrayal"] in _NOT_COUNTED_WORKS
         ):
@@ -473,9 +473,9 @@ def _get_told(works: Iterable[Mapping[str, str]], units: Iterable[Mapping[str, s
 def _read_genetic(path: Path) -> dict[tuple[str, int], bool]:
     """Whether each act, by work and order, is genetic."""
     rows = read_table(path, ("imdb_id", "order", "genetic"))
-    _check_unique(((row["imdb_id"], row["order"]) for row in rows), f"{path}: acts")
+    check_unique(((row["imdb_id"], row["order"]) for row in rows), f"{path}: acts")
     return {
-        (row["imdb_id"], int(row["order"])): _check_value(
+        (row["imdb_id"], int(row["order"])): check_value(
             row["genetic"], _YES_NO, f"{path}: {row['imdb_id']}, act {row['order']}: genetic"
         )
         == YES
@@ -498,7 +498,7 @@ def _read_aims(
 ) -> defaultdict[tuple[str, str], dict[str, frozenset[str]]]:
     """The aims of each practitioner of each storyline (work and unit), which must be one of the `known`."""
     rows = read_table(path, ("imdb_id", "unit", "participant", "research_purpose"))
-    _check_unique(
+    check_unique(
         ((row["imdb_id"], row["unit"], row["participant"]) for row in rows), f"{path}: practitioners"
     )
     aims: defaultdict[tuple[str, str], dict[str, frozenset[str]]] = defaultdict(dict)

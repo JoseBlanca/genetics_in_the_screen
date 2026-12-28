@@ -175,8 +175,11 @@ def test_the_extra_inputs_of_an_analysis_are_inputs_the_runner_writes() -> None:
         W.RESEARCH_FILE,
         W.HARMS_FILE,
         W.CELLS_FILE,
+        W.ARMIES_FILE,
+        W.INTENTIONS_FILE,
     }
     assert all(path in written for analysis in W.ANALYSES for _, path in analysis.inputs)
+    assert all(path in written for table in W.STORYLINE_TABLES for _, path in table.inputs)
 
 
 def test_the_population_snapshot_has_one_row_per_entry_with_the_fields_the_analyses_read() -> None:
@@ -308,6 +311,7 @@ def test_each_table_of_storylines_is_made_by_its_script() -> None:
         ("research_storylines.py", "research_storylines.csv"),
         ("story_harms.py", "story_harms.csv"),
         ("harm_cells.py", "harm_cells.csv"),
+        ("practitioner_intentions.py", "practitioner_intentions.csv"),
     ]
 
 
@@ -334,6 +338,29 @@ def test_the_harm_and_problems_get_the_table_of_the_cells_only() -> None:
         "/b/inputs/harm_cells.csv",
         "--out",
         "/b/harm_problems",
+    )
+
+
+def test_the_intentions_get_the_people_and_the_cells() -> None:
+    table = next(table for table in W.STORYLINE_TABLES if table.script == "practitioner_intentions.py")
+    command = W.make_storylines_command(table, Path("/c/codings"), Path("/b/inputs/codings"), Path("/b"))
+    assert command[-6:] == (
+        "--nature",
+        "/b/inputs/nature.csv",
+        "--armies",
+        "/b/inputs/army_stances.csv",
+        "--out",
+        "/b/inputs/practitioner_intentions.csv",
+    )
+    analysis = next(analysis for analysis in W.ANALYSES if analysis.name == "intentions")
+    assert W.make_command(analysis, Path("/b/inputs/codings"), Path("/b"))[2:] == (
+        "code/analysis/intention_outcome.py",
+        "--people",
+        "/b/inputs/practitioner_intentions.csv",
+        "--cells",
+        "/b/inputs/harm_cells.csv",
+        "--out",
+        "/b/intentions",
     )
 
 

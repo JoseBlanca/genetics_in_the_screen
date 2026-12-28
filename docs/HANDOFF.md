@@ -88,6 +88,13 @@ A database and static website of fiction films, series and TV episodes in which 
 
 ## Recently done
 
+- **Do good intentions turn out well?, 2026-12-28.** `results/why_they_fear_us/v1/intentions/`: how the work of each field
+  turns out when all its central practitioners mean well and when somebody is selfish, in the five columns of
+  `harm_problems/`. The table is made by `code/practitioner_intentions.py` (its heading has the rules), the figure by
+  `code/analysis/intention_outcome.py`; whether armies defend or invade is read by hand (`source_data/army_stances.csv`).
+  The gap is clear for naturalists and doctors (small groups), small in genetics, absent in medical research.
+  - **Open:** telling shared knowledge from prestige waits for a later recoding; 13 works depend on an army whose stance is
+    not told (listed in the README there).
 - **When each topic was talked about, 2026-12-23.** The curator's idea: the fears about applied genetics entered and
   left public attention at different times. Counting discussion is enough for now (no coding of articles).
   - **Kept in v1:** `results/why_they_fear_us/v1/books_and_films/` (`code/analysis/topics_books_films.py`): nine topics,

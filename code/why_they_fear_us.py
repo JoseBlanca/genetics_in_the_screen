@@ -29,6 +29,9 @@ Writes, into a new folder that replaces OUT only when every step has run:
   (`code/story_harms.py`);
 - `inputs/harm_cells.csv`: the kinds of harm and the problems of each story, in seeking and in applying knowledge
   (`code/harm_cells.py`);
+- `inputs/army_stances.csv`: a copy of whether the armies of the stories defend or invade, read in the plots;
+- `inputs/practitioner_intentions.csv`: what each practitioner means and how the work of the field turns out
+  (`code/practitioner_intentions.py`);
 - `<analysis>/`: one folder per analysis in `ANALYSES`;
 - `manifest.json`: the code's commit, the inputs' sha256, the works by run and rules version, the analyses;
 - `README.md`: the index.
@@ -72,10 +75,13 @@ VOTES = ROOT / "source_data" / "success" / "imdb_ratings.tsv"
 VOTES_COLUMNS = ("imdb_id", "num_votes", "dataset_date")
 # The yearly shares of the topics' words in Google Books, collected by code/collect_ngram.py.
 NGRAM = ROOT / "source_data" / "ngram" / "shares.csv"
+# Whether the armies of the stories defend or invade, where the plot tells it (read by a session, 2026-12-28).
+ARMIES = ROOT / "source_data" / "army_stances.csv"
 # Inside the build's inputs/:
 DRAWS_DIR, VOTES_FILE, POPULATION_FILE, NGRAM_FILE = "draws", "votes.tsv", "population.csv", "ngram.csv"
 MEDICINE_FILE, RESEARCH_FILE, HARMS_FILE = "medicine.csv", "research_storylines.csv", "story_harms.csv"
 NATURE_FILE, CELLS_FILE = "nature.csv", "harm_cells.csv"
+ARMIES_FILE, INTENTIONS_FILE = "army_stances.csv", "practitioner_intentions.csv"
 ENTRIES = ROOT / "works" / "entries"
 POPULATION_COLUMNS = (
     "imdb_id",
@@ -124,6 +130,11 @@ STORYLINE_TABLES = (
     StorylineTable(script="research_storylines.py", file=RESEARCH_FILE),
     StorylineTable(script="story_harms.py", file=HARMS_FILE),
     StorylineTable(script="harm_cells.py", file=CELLS_FILE, inputs=(("--nature", NATURE_FILE),)),
+    StorylineTable(
+        script="practitioner_intentions.py",
+        file=INTENTIONS_FILE,
+        inputs=(("--nature", NATURE_FILE), ("--armies", ARMIES_FILE)),
+    ),
 )
 
 # The analyses every run regenerates, in order. Added one at a time, each reviewed (the curator, 2026-12-22).
@@ -188,6 +199,13 @@ ANALYSES: tuple[Analysis, ...] = (
         script=Path("code/analysis/harm_problems.py"),
         codings=Codings.NOT_READ,
         inputs=(("--cells", CELLS_FILE),),
+    ),
+    # How the work of each field turns out by what its practitioners mean (the curator, 2026-12-28).
+    Analysis(
+        name="intentions",
+        script=Path("code/analysis/intention_outcome.py"),
+        codings=Codings.NOT_READ,
+        inputs=(("--people", INTENTIONS_FILE), ("--cells", CELLS_FILE)),
     ),
 )
 
@@ -264,7 +282,7 @@ def format_index(build: Build) -> str:
     where = (
         "The tables every analysis reads are in `inputs/codings/`, the draws in `inputs/draws/`, the coded works' "
         "IMDb votes (with the date they were taken) in `inputs/votes.tsv`, every entry of the database in "
-        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv`; `manifest.json` has the sha256 of each."
+        "`inputs/population.csv`, the topics' words in Google Books in `inputs/ngram.csv`, the medical works (coded apart; a few are also among the works above) in `inputs/medicine.csv`, the naturalists' works (also coded apart; a few are also in the other tables) in `inputs/nature.csv`, the storylines of research in `inputs/research_storylines.csv`, the harms of each story in `inputs/story_harms.csv`, their kinds and the problems in seeking and in applying knowledge in `inputs/harm_cells.csv`, what the practitioners mean in `inputs/practitioner_intentions.csv` (their armies in `inputs/army_stances.csv`); `manifest.json` has the sha256 of each."
     )
     lines = [
         "# Why they fear us: v1",
@@ -455,6 +473,7 @@ def _build(codings: Path, built: Path) -> None:
         format_population(make_population(_read_entries(ENTRIES))), encoding="utf-8"
     )
     shutil.copyfile(NGRAM, built / "inputs" / NGRAM_FILE)
+    shutil.copyfile(ARMIES, built / "inputs" / ARMIES_FILE)
     _run_command(["uv", "run", "code/medical_portrayals.py", "--out", str(built / "inputs" / MEDICINE_FILE)])
     _run_command(["uv", "run", "code/nature_portrayals.py", "--out", str(built / "inputs" / NATURE_FILE)])
     for table in STORYLINE_TABLES:
