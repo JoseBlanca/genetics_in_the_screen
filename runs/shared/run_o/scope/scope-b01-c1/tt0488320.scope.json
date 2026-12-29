@@ -1,0 +1,46 @@
+{
+  "imdb_id": "tt0488320",
+  "agent": "scope-b01-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "nature_practice",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "The Mars Terraforming Project makes Mars able to sustain human life, which brings the monster's cocoon to light and to Earth; without it there is no monster in Tokyo."
+    },
+    {
+      "field": "nature_study",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "The cocoon-like object is to be kept in quarantine until it is investigated; the investigation is only announced and the plot stands without it."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The terraforming of Mars creates the premise: the opening text says the project will have severe consequences for the Earth, and the monster arrives because of it. The plot itself is about a grieving robot builder who fights the monster, so nature_practice is relevant and not central. The investigation of the cocoon is only announced. Robotics and the fight belong to no field, and the monster is never put in genetic terms.",
+  "evidence": [
+    "[dialogue, opening text] \"The countries that have developed space technology are now adapting other planets to be more Earth-like, and sustain human life.\"",
+    "[dialogue, opening text] \"No one knows that this project... will have unexpected and severe consequences for the people of Earth.\"",
+    "[dialogue] \"a huge cocoon-like object found at the ancient ruins on Mars. The item will remain in quarantine pending a full investigation by the IMDO.\"",
+    "[enrich_2, in the dossier] Mars is being terraformed with nuclear weapons and one blast exposes a strange cocoon"
+  ],
+  "doubts": [
+    {
+      "question": "Does the terraforming count, when the story hardly says what knowledge it applies?",
+      "scenes": "Opening text: other planets made \"more Earth-like\", \"South and North Poles hit 73% fusion rate\".",
+      "chose": "nature_practice: §2 names making a dead planet live, and the text implies melting the poles. If the knowledge is held not to be named, the field falls and the work is out."
+    },
+    {
+      "question": "Is it relevant or central?",
+      "scenes": "Terraforming is not seen after the opening and the news broadcast; the rest is the crash, the attack and Narasaki's fight.",
+      "chose": "relevant: it only creates the threat (§3, what created the premise)."
+    },
+    {
+      "question": "Is the cocoon studied as nature?",
+      "scenes": "The news broadcast on the quarantine; the object is not yet known to be alive.",
+      "chose": "nature_study, mention: an act only spoken of."
+    }
+  ]
+}

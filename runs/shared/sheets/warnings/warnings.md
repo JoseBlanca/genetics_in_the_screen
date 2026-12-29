@@ -1,7 +1,7 @@
 # Warnings sheet (draft 3, 2026-12-21; draft 2 after the 12-work test, draft 3 after the 98-work trial; rules confirmed by the curator)
 
 You record **the dangers the work attaches to the fields that drive its story** (genetics, assisted
-reproduction, medicine, medical research, psychiatry, psychology, the care of animals, the study of nature: the fact coding's `fields`): the
+reproduction, medicine, medical research, psychiatry, psychology, the care of animals, the study of nature, applied knowledge of nature: the fact coding's `fields`): the
 harms its story traces to what people do with a field, learn from it or believe about it or about
 heredity, and the harm people do to others because of their genes, their making or their treatment. Each danger is a case of one general warning of the list in §4. You
 write `<imdb_id>.warnings.json` as `warnings_format.md` says.
@@ -12,7 +12,7 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 |---|---|
 | W1 | **Any serious harm the story traces to a field that drives it**, whether or not the work makes a point of it. Only a field that is `central` or `relevant` drives the story: one that is a `mention` takes no entry. A harm that would be there without the field's element (a robbery, an unrelated murder) does not count. |
 | W2 | **Genetics is wide:** making, changing, cloning, breeding or selecting living things; laboratory-made, altered or weaponised microbes; tests and other knowledge of genes; beliefs about what is inherited; laws and programmes built on them. Biotechnology the work never puts in genetic terms (a serum, a graft, a germ weapon whose making is not described) counts too: `framing` records that it is not named as genetics. |
-| W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, the study of nature (an animal provoked, brought home or kept; a wild place disturbed, or opened to exploitation by its discovery; an attack by a wild animal only when the story traces it to the study; not the harm that comes because somebody ignores what a scientist warns of [curator 2026-12-27]), and the institutions that do them [shared §2]. |
+| W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, the study of nature (an animal provoked, brought home or kept; a wild place disturbed, or opened to exploitation by its discovery; an attack by a wild animal only when the story traces it to the study; not the harm that comes because somebody ignores what a scientist warns of [curator 2026-12-27]), applied knowledge of nature (a remedy that harms more than the pest, a species released where it does harm, a land spoilt by how it is worked; not the harm of the pest or the drought itself [curator 2026-12-29]), and the institutions that do them [shared §2]. |
 | W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it; but care kept from a patient counts, whoever keeps it (E2). A treatment, an error, neglect or arrogance that harms a patient counts; a side effect or an accident of proper care with nobody at fault does not, unless the work blames the practice or asks whether the treatment is worth its cost (E5) [shared §5]. Likewise **an inherited illness, condition or tendency is not in itself a harm done by genetics**, and is not entered; if anything it is something for geneticists to treat. What people do to others because of it, or because they believe in it, counts, and so does the fear a genetic label or test puts in people. A new kind of being that arises by mutation, or the fear of it, counts even if nobody made it. |
 | W4 | **Not when the field is only a prize:** leave out harms where it is something valuable that people steal, sell or fight over, and any other trade secret or fortune would do as well, and disputes over the price of a drug or access to it. |
 | W5 | **Not fear of contagion:** people shunned or abandoned because they may carry an infection are not a reaction to genes or to treatment (a germ's making and escape may still count). |
@@ -29,7 +29,7 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 |---|---|
 | `warning` | a code of §4, or `other` |
 | `other_warning` | for `other`: the general warning in one sentence that would fit many stories ("Genetics will...", "Doctors will...", "People will..."); else `not_applicable` |
-| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study` [shared §5] |
+| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study` · `nature_practice` [shared §5] |
 | `sentence` | the story's chain in one plain sentence: what the field does or finds -> what goes wrong -> who suffers, understandable to someone who has not seen the work |
 | `sufferers` | who suffers, the largest that fits: `humanity` (all or most people) · `population` (a city, a people, an ethnic or social group, the poor) · `made_beings` (the beings made or altered, clones included, and new kinds of being that arose by mutation; a person whose genes or biology were changed is here even when the change was an experiment on them) · `subjects` (people tested, treated, experimented on or used without being changed; women made to bear children) · `animals` (animals not made or altered: those studied, tested, kept or treated) · `family` (parents, children, partners) · `individuals` (other particular people). Who suffers the harm the warning names: for A5 the people changed; for A1, A7, A9 and B3 those attacked [R 2026-12-22] |
 | `weight` | `central`: the main story, or a whole arc, depends on it. `passing`: a side story, a scene or a remark. In a series coded in units, judge against the unit, not the whole series |
@@ -106,12 +106,18 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 - **F2, B5, B4.** F2 for animals, whatever the field that tests or studies them; B5 for people, and for beings the work treats
   as people; B4 for made beings treated as property. F2 needs a harm the work dwells on, regrets or argues over: insects
   collected or rats tested with nobody minding are none.
+- **F3, F1, A1.** F3 for the danger of acting on nature (`nature_practice`): what is released, raised, grown or disturbed by the work; F1 when it is the
+  study that wakes it or brings it home; A1 when genetics made or changed it.
+- **F4** for the danger that comes from how land, water or crops are worked or treated, and from what is used against pests: whoever or whatever
+  lives there suffers, wild animals included.
+- **Other dangers of applied knowledge of nature** go under `other`. When it fits, use this sentence word for word, else your own: "Those who control the
+  land or the water will work them for their own gain and leave others without what they need".
 - **A8 also covers** the powerful remaking their own kind with human genes into a master species.
 
 ## 4. The warnings
 
 Those that name genetics are for the `genetic` field; those that do not hold for every field, with the
-same code. E is for the fields other than genetics, F1 for the study of nature, F2 for every field. A danger of another field that no general warning
+same code. E is for the fields other than genetics, F1 for the study of nature, F2 for every field, F3 and F4 for applied knowledge of nature. A danger of another field that no general warning
 states goes under `other`, in your own sentence: do not stretch a genetic warning to it [shared §5].
 
 **A. What is made or done will harm us**
@@ -172,11 +178,13 @@ states goes under `other`, in your own sentence: do not stretch a genetic warnin
 | E4 | Those who treat will deceive their patients or abuse their trust |
 | E5 | Treatment will cost the patient too much, or will not know when to stop |
 
-**F. Nature and animals** (curator, 2026-12-27)
+**F. Nature and animals** (curator, 2026-12-27; F3 and F4, 2026-12-29)
 
 | Code | Warning |
 |---|---|
 | F1 | Those who study nature will disturb, wake or bring home a dangerous living thing, and it will harm or kill |
 | F2 | Research will make animals suffer or die |
+| F3 | What people release, grow or disturb in nature will get out of hand, and it will harm or kill |
+| F4 | The way the land is worked, or the remedy against pests, will poison or exhaust the land and harm those who live from it |
 
 `other`: a danger that fits none of these, with `other_warning` (§2).

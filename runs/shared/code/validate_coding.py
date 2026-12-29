@@ -58,7 +58,10 @@ V = {
                    "healer", "paramedic", "student", "other",
                    # those who study nature (the curator, 2026-12-25)
                    "zoologist", "botanist", "ecologist_naturalist", "ethologist_primatologist", "marine_biologist",
-                   "insect_or_bird_specialist", "palaeontologist", "biologist_not_stated", "amateur_naturalist"},
+                   "insect_or_bird_specialist", "palaeontologist", "biologist_not_stated", "amateur_naturalist",
+                   # those who apply knowledge of nature (the session, 2026-12-28)
+                   "farmer_grower", "pest_controller", "ranger_warden", "conservationist", "wildlife_carer", "agronomist",
+                   "amateur_practitioner"},
     "affiliation": {"independent", "family", "corporation", "military", "civil_government", "academia",
                     "medical_institution", "criminal", "religious", "community", "unknown"},
     "narrative_role": {"protagonist", "antagonist", "supporting", "minor"},
@@ -89,6 +92,8 @@ V = {
                        "assessment", "experiment", "other"},
     "practice_status": {"established", "new", "unheard_of"},
     "cost_to_animal": {"disturbance", "injury_or_death"},
+    "practice_kind": {"pest_control", "farming_forestry", "species_introduction", "wildlife_ecosystem_management", "conservation",
+                      "making_habitable", "one_animal", "one_plant"},
     # kinship: pending item 9 (curator, 2026-12-20); origin: curator, 2026-12-22, only on ORIGIN_ACTS
     "yes_no": {"yes", "no"},
     "defies": {"warning", "ban", "refusal"},
@@ -235,10 +240,10 @@ def takes_practice_status(a):
 
 
 def studies_animal(a):
-    """§5.5: whether the act must say what it cost the animal: an act that studies nature, or an experiment on
-    an animal in any field; telling, hiding and arguing cost nothing."""
+    """§5.5: whether the act must say what it cost the animal: an act that studies nature or applies knowledge of it,
+    or an experiment on an animal in any field; telling, hiding and arguing cost nothing."""
     return a.get("act") not in NO_STATUS_ACTS and (
-        Field.NATURE_STUDY in fields_of(a) or a.get("animal_experiment") == "yes")
+        bool(fields_of(a) & {Field.NATURE_STUDY, Field.NATURE_PRACTICE}) or a.get("animal_experiment") == "yes")
 
 
 def may_lack_practice_status(a, parts):
@@ -281,6 +286,8 @@ def fill_action(a, parts, rep, where):
             rep.fill(a, k, v, where)
     if "cost_to_animal" not in a and not studies_animal(a):
         rep.fill(a, "cost_to_animal", NA, where)
+    if "practice_kind" not in a and Field.NATURE_PRACTICE not in fields_of(a):
+        rep.fill(a, "practice_kind", [NA], where)
     if "field" in a:
         for k, group in TECHNIQUE_FIELDS.items():
             if k not in a and not fields_of(a) & group:
@@ -558,6 +565,31 @@ def check_nature_study(data, parts, actions, rep):
         a_person = "human" in as_list(p.get("kind", [])) and p.get("collectivity") in ("single", "group")
         if a_person and set(as_list(p.get("profession", []))) <= {NA}:
             rep.err(f"participant {pid}", "studies nature: needs a profession (other when none fits, not_stated when the story does not say)")
+
+
+def check_nature_practice(parts, actions, rep):
+    """§2.1, §4.1, §5.5: what is asked only of applied knowledge of nature. The slot is missing in the works settled before the
+    field existed, and no act of theirs needs it."""
+    workers = set()
+    for a in actions.values():
+        w, of_field = f"action {a['order']}", Field.NATURE_PRACTICE in fields_of(a)
+        if of_field and a.get("act") not in NO_STATUS_ACTS:
+            workers.update(as_list(a.get("agents", [])))
+        if "practice_kind" not in a:
+            if of_field:
+                rep.err(w, "missing practice_kind: an act of the field nature_practice needs it written")
+            continue
+        check_value(rep, f"{w}.practice_kind", a["practice_kind"], "practice_kind", several=True)
+        given = set(as_list(a["practice_kind"])) - {NA}
+        if of_field and not given:
+            rep.err(w, "practice_kind is not_applicable on an act of nature_practice")
+        elif given and not of_field:
+            rep.err(w, "practice_kind on an act that is not of nature_practice")
+    for pid in sorted(workers & set(parts)):
+        p = parts[pid]
+        a_person = "human" in as_list(p.get("kind", [])) and p.get("collectivity") in ("single", "group")
+        if a_person and set(as_list(p.get("profession", []))) <= {NA}:
+            rep.err(f"participant {pid}", "works on nature: needs a profession (other when none fits, not_stated when the story does not say)")
 
 
 def driving_fields_in(records, unit):
@@ -887,6 +919,7 @@ def validate_facts(data, rep, imdb_id=None):
     check_fields(data, labels, actions, rep)
     if "defends_nature" in data:
         check_nature_study(data, parts, actions, rep)
+    check_nature_practice(parts, actions, rep)
     check_context(data, parts, driving_fields_of(data, labels), rep)
     check_value(rep, "coding_basis", data.get("coding_basis"), "coding_basis")
     if data.get("coding_basis") == "anthology" and actions:

@@ -1,0 +1,161 @@
+{
+ "imdb_id": "tt0054033",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "people killed and fed to the plant",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "PL",
+    "SE",
+    "MU"
+   ],
+   "victims": [
+    "TR",
+    "FB",
+    "RO",
+    "LC",
+    "SE"
+   ],
+   "acts": [
+    8,
+    9,
+    13,
+    15,
+    16
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8,
+     9,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "dossier": [
+     "I never meant to kill anybody"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "mixed",
+    "outcomes": {
+     "PL": "defeated",
+     "SE": "redeemed",
+     "MU": "not_stated"
+    },
+    "torn": "yes",
+    "cites": {
+     "relations": [
+      "SE rearing_parent_of PL",
+      "SE works_under MU"
+     ],
+     "abstract": [
+      "PG",
+      "KB"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Dr. Farb pulls Seymour's teeth to get even",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "FB"
+   ],
+   "victims": [
+    "SE"
+   ],
+   "acts": [
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "The film is a comedy, but it weighs the killings (Seymour's horror, the faces in the buds, the chase, his death), so they are coded.",
+  "Feeding: claimed_good is the plant's (its food); Seymour's is esteem (fame, and marrying Audrey), Mushnick's his business.",
+  "Feeding: the first two deaths (actions 7 and 11) are an accident and a self-defence, so they are evidence; both men are victims because their bodies are fed and their faces shown.",
+  "Feeding: Seymour kills Leonora Clyde under hypnosis, but he had fed the plant willingly before; he is violator and victim.",
+  "Feeding: Mushnick sends the robber into the plant partly to save himself; it could be an entry of its own.",
+  "Feeding: torn yes is for Seymour's refusal and Mushnick's thought of telling the police.",
+  "The cross of two plants is only stated, against another account of the origin, and nobody calls it wrong: no MV-received_order or MT-A1."
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "people killed and fed to the plant",
+   "issue": "participants",
+   "analyst_1": "violators: the plant, Seymour, Mushnick; victims: the railway man, the robber, Leonora Clyde",
+   "analyst_2": "violators: Seymour, the plant; victims: the railway man, Farb, the robber, Leonora Clyde, Seymour",
+   "decision": "violators of analyst 1, victims of analyst 2",
+   "reason": "Mushnick, Seymour's employer, sees the feeding, lets it run for the customers (action 9) and sends the robber into the plant (action 13); Farb's body is fed too (dossier), and Seymour dies inside what he raised (action 18), which the sheet counts as a victim."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "people killed and fed to the plant",
+   "issue": "outcome",
+   "analyst_1": "mixed: plant defeated, Seymour redeemed, Mushnick prevails",
+   "analyst_2": "mixed: Seymour redeemed, plant defeated (Mushnick not a violator)",
+   "decision": "mixed: plant defeated, Seymour redeemed, Mushnick not_stated",
+   "reason": "The dossier does not say what becomes of Mushnick after the buds expose the killings, and the sheet gives not_stated to an untold fate."
+  },
+  {
+   "code": "MV-freedom",
+   "conflict": "the plant hypnotizes Seymour and sends him for food",
+   "issue": "presence",
+   "analyst_1": "MV-freedom by the plant, central, defeated",
+   "analyst_2": "no entry: a step of the killing",
+   "decision": "dropped; action 15 is an act of the feeding",
+   "reason": "The plant hypnotizes Seymour only to be sent food (action 15, purpose food), and the step has no outcome of its own: it ends in Leonora Clyde's killing and is answered with the rest in action 18."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Mushnick keeps silent about the bodies because of the customers",
+   "issue": "presence",
+   "analyst_1": "no entry: Mushnick's silence is an act of the feeding",
+   "analyst_2": "MV-knowledge by Mushnick, secondary, defeated",
+   "decision": "dropped; action 9 is an act of the feeding",
+   "reason": "The facts give the silence no harmed patient and the dossier shows nobody's loss of the truth weighed; what it does is let the feeding go on."
+  }
+ ]
+}

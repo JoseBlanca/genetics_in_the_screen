@@ -30,6 +30,7 @@ def _widen_action(action: Mapping[str, Any], participants: Mapping[str, Any]) ->
         "animal_experiment": "no",
         "plant_experiment": "no",
         "cost_to_animal": NOT_APPLICABLE,
+        "practice_kind": [NOT_APPLICABLE],
     }
     takes_status = validate_coding.takes_practice_status(wide)
     return {**wide, "practice_status": NOT_STATED if takes_status else NOT_APPLICABLE}

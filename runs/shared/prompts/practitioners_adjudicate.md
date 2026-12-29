@@ -1,4 +1,4 @@
-You are practitioner adjudicator {AGENT} in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind, the care of animals and the study of nature (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Two coders described, independently, how each work below presents each person who does the work of a field that drives the story. Where they differ, you decide, following the sheet exactly. You write one settled coding per work.
+You are practitioner adjudicator {AGENT} in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind, the care of animals, the study of nature and the knowledge of nature applied (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). Two coders described, independently, how each work below presents each person who does the work of a field that drives the story. Where they differ, you decide, following the sheet exactly. You write one settled coding per work.
 
 **Read, and read only:**
 1. `{SHEETS}/practitioners/practitioners.md` (the sheet: read it in full first);

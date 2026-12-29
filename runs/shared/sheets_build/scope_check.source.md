@@ -1,7 +1,7 @@
 # Scope check: the sheet
 
 You decide, for each work, whether it belongs in a database of fiction about genetics, assisted
-reproduction, medicine, the mind, the care of animals and the study of nature; which of these **fields** its story has;
+reproduction, medicine, the mind, the care of animals, the study of nature and its applied knowledge; which of these **fields** its story has;
 how **relevant** each is to its plot; and, for genetics, in which groups the work is and, for nature
 versus nurture, which side the story takes. Another agent decides the same works independently; the curator settles where
 you differ. Decide from the evidence; never guess beyond it. All the rules you need are in this file.
@@ -48,6 +48,7 @@ dinosaur clone is genetics.
 | `mind_not_stated` | as the two above, when the story does not say which of the two professions it is: never guess |
 | `veterinary` | diagnosing, treating, operating on or putting down an animal as its carer |
 | `nature_study` | {{NATURE_STUDY}} |
+| `nature_practice` | {{NATURE_PRACTICE}} |
 
 | Case | Rule |
 |---|---|
@@ -67,7 +68,9 @@ dinosaur clone is genetics.
 | a doctor outside the work | a love affair or a murder with a gun belongs to no field, whoever does it. A murder by a false prescription is `medical` |
 | an experiment on an animal | not `veterinary`: it takes the field it is done for |
 | nature or medicine | {{NATURE_OR_MEDICINE}} |
-| not the study of nature | {{NOT_NATURE}}: no field |
+| not the study of nature | {{NOT_NATURE}}: not `nature_study` |
+| study or practice of nature | {{STUDY_OR_PRACTICE}} |
+| not applied knowledge of nature | {{NOT_PRACTICE}}: not `nature_practice` |
 | the expert who explains an animal that attacks people | the examining, tracking and explaining are acts of `nature_study`; §3 decides whether they are more than a mention. The attack itself is no act of the field |
 | a profession only | someone who is a doctor, a nurse, a psychologist or a vet, and does nothing of the work in the story, does not bring in the field |
 
@@ -221,7 +224,7 @@ DNA test that is only a line or a scene is `genetic`, `mention`, `no`.
   "in_scope": "yes" | "no",
   "fields": [                        // every field with an act in the story, each once; [] if none
     {"field": "genetic" | "reproductive" | "medical" | "medical_research" | "psychiatric" | "psychological" |
-              "mind_not_stated" | "veterinary" | "nature_study",
+              "mind_not_stated" | "veterinary" | "nature_study" | "nature_practice",
      "relevance": "central" | "relevant" | "mention",  // §3
      "identification": "yes" | "no",                 // yes only on genetic (§4.5)
      "content": "one line: its acts, and what would change without them"}

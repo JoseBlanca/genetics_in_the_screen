@@ -1,7 +1,7 @@
 # Scope check: the sheet
 
 You decide, for each work, whether it belongs in a database of fiction about genetics, assisted
-reproduction, medicine, the mind, the care of animals and the study of nature; which of these **fields** its story has;
+reproduction, medicine, the mind, the care of animals, the study of nature and its applied knowledge; which of these **fields** its story has;
 how **relevant** each is to its plot; and, for genetics, in which groups the work is and, for nature
 versus nurture, which side the story takes. Another agent decides the same works independently; the curator settles where
 you differ. Decide from the evidence; never guess beyond it. All the rules you need are in this file.
@@ -48,6 +48,7 @@ dinosaur clone is genetics.
 | `mind_not_stated` | as the two above, when the story does not say which of the two professions it is: never guess |
 | `veterinary` | diagnosing, treating, operating on or putting down an animal as its carer |
 | `nature_study` | **studying living nature to know it**: watching, following, describing, collecting, classifying or testing animals, plants or their environment, in the wild or in captivity, whatever the person's profession or title, amateurs included; fossils too, and living dinosaurs, invented species and the life of other planets when they are studied as nature; studying or testing animals or plants in order to control them or fight them; examining the wounds or remains of a victim to know which animal did it; defending nature, when done by those who study it or because of what a study found |
+| `nature_practice` | **applying knowledge of living nature to act on it**: acting on animals, plants, or a wild or cultivated place, to change, control, use, protect or restore them, by using what is known of them (how an animal behaves or what it needs, how a crop grows, what kills a pest, how soil, water or a wild place works), known from science, a book, a tradition or experience; farmers and amateurs included, whatever the title: controlling a pest or a plague; growing crops, trees or livestock when the story turns on how it is done (a method, a disease, a drought, a plan to make something grow); bringing a species to a place or back to it; managing wildlife, water or a wild place (sharing out or damming the water of the fields too, when the story turns on it, whoever owns it); protecting or restoring a species or a place; making a dead place or planet live (a stated project to do it is enough); rescuing, raising or returning to the wild one animal with knowledge of it; protecting a herd or a population from a disease. The end may be bad: a pest released on crops by what is known of it counts. When the knowledge applied cannot be named, it is not of the field |
 
 | Case | Rule |
 |---|---|
@@ -67,7 +68,9 @@ dinosaur clone is genetics.
 | a doctor outside the work | a love affair or a murder with a gun belongs to no field, whoever does it. A murder by a false prescription is `medical` |
 | an experiment on an animal | not `veterinary`: it takes the field it is done for |
 | nature or medicine | research on animals or plants for a medical or a genetic end (a drug tried on monkeys, a cure sought in the forest) is `medical_research` or `genetic`; it is also `nature_study` only when the animals or plants are studied for themselves too |
-| not the study of nature | hunting, trade, training for shows, zoos and gardens, unless somebody also studies the animals or plants; defending nature with no study behind it; an alien met only as an enemy or a patient; watching animals with no wish to know, record or find them; giving or showing animals or plants only to please somebody; killing pests, by itself; a biologist who does none of this work in the story: no field |
+| not the study of nature | hunting, trade, training for shows, zoos and gardens, unless somebody also studies the animals or plants; defending nature with no study behind it; an alien met only as an enemy or a patient; watching animals with no wish to know, record or find them; giving or showing animals or plants only to please somebody; killing pests, by itself; a biologist who does none of this work in the story: not `nature_study` |
+| study or practice of nature | finding out is `nature_study`, using what is known is `nature_practice` (testing what kills a pest: study; spraying it: practice); an act that does both takes both fields; so does the defence of nature by those who study it, when they act on nature with what they know |
+| not applied knowledge of nature | a farm, a ranch, a vineyard or a garden as only the setting; hunting, taming, training, riding, zoos or trade, unless done to manage or protect a population; saving an animal out of affection with no knowledge of it used; a protest, a lawsuit or a sabotage in defence of nature that rests on no knowledge of nature; guarding animals from poachers, or hunting poachers down, when no knowledge of nature used for it can be named; killing one dangerous animal or a monster; people harmed by pollution or a poison, and those who investigate it; aliens who invade the Earth or change it for themselves; magic; breeding or crossing to change animals or plants, cloning or changing genes (`genetic`; pairing the last animals of a species so that it survives, with nothing said of heredity, is `nature_practice`); treating an animal as a patient (`veterinary`): not `nature_practice` |
 | the expert who explains an animal that attacks people | the examining, tracking and explaining are acts of `nature_study`; §3 decides whether they are more than a mention. The attack itself is no act of the field |
 | a profession only | someone who is a doctor, a nurse, a psychologist or a vet, and does nothing of the work in the story, does not bring in the field |
 
@@ -221,7 +224,7 @@ DNA test that is only a line or a scene is `genetic`, `mention`, `no`.
   "in_scope": "yes" | "no",
   "fields": [                        // every field with an act in the story, each once; [] if none
     {"field": "genetic" | "reproductive" | "medical" | "medical_research" | "psychiatric" | "psychological" |
-              "mind_not_stated" | "veterinary" | "nature_study",
+              "mind_not_stated" | "veterinary" | "nature_study" | "nature_practice",
      "relevance": "central" | "relevant" | "mention",  // §3
      "identification": "yes" | "no",                 // yes only on genetic (§4.5)
      "content": "one line: its acts, and what would change without them"}

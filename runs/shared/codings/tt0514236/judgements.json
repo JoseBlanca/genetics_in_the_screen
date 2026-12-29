@@ -1,0 +1,429 @@
+{
+ "imdb_id": "tt0514236",
+ "analyst": "judgements-b12-adj",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-knowledge",
+     "conflict": "Juan and Emilio hide the rat and pass the dead rabbit off as it"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "poison laid throughout the building kills a pet rabbit"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-knowledge",
+     "conflict": "Juan and Emilio hide the rat and pass the dead rabbit off as it"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "to save money and face Juan hires an unknown cheap firm; it robs the building and the neighbours blame him",
+   "evidence": {
+    "actions": [
+     4,
+     7,
+     8,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-possession",
+     "conflict": "burglars rob the building under cover of a disinfection"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the anger is shown as the comic consequence of his lies and thrift; the insults themselves are neither approved nor faulted",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "JU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-knowledge",
+     "conflict": "Juan and Emilio hide the rat and pass the dead rabbit off as it"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "poison laid throughout the building kills a pet rabbit"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "EM",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-knowledge",
+     "conflict": "Juan and Emilio hide the rat and pass the dead rabbit off as it"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "poison laid throughout the building kills a pet rabbit"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "BU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-possession",
+     "conflict": "burglars rob the building under cover of a disinfection"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "hides the rat to escape blame; the aim is his standing, not the pest control"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "lays poison against a pest: an act of the field, whatever comes of it"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "covers up a past failure to escape blame, not to keep the practice going"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "orders a disinfection against the rats, though the firm is false"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "a burglary; pest control is only the pretext"
+  },
+  {
+   "element": "action",
+   "ref": 9,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "punishes the president for his handling and the robbery, not the practice"
+  },
+  {
+   "element": "participant",
+   "ref": "JU",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "hunts the rat, has the poison laid and orders the disinfection"
+  },
+  {
+   "element": "participant",
+   "ref": "EM",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "joins the hunt and lays the poison"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "JU",
+   "unit": "not_applicable",
+   "ending_action": 9,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [
+    {
+     "code": "MV-knowledge",
+     "conflict": "Juan and Emilio hide the rat and pass the dead rabbit off as it"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     7,
+     8,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "RB",
+   "unit": "not_applicable",
+   "ending_action": 5,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "poison laid throughout the building kills a pet rabbit"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "JU",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "President of the residents' association, who tries to get rid of a rat himself, first with a racket and then with poison laid through the building [dialogue]. He wants it kept secret, for fear of being blamed and of his wife's reaction, and lies to her about the night of the hunt [dialogue, enrich_1]. When the poison kills a pet rabbit he passes it off as the rat, and answers its owner that it was rat poison and not rabbit poison [dialogue]. He turns down the dearer professional and hires a cheaper company, which is a cover for burglars [dialogue, enrich_1]. The comedy makes him the butt of each failed attempt: he ends insulted by the neighbours, who call for him to quit [dialogue].",
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     6,
+     7,
+     9
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "EM",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "Caretaker of the building, who finds the rat and is drawn into the hunt by Juan [dialogue]. He admits to being a little afraid of rats, tries to leave the watch for a meeting, would rather keep the racket while Juan frightens the animal, and falls asleep [dialogue]. He puts the poison down throughout the building, told to use his imagination if a neighbour sees him, and helps to pass the dead rabbit off as the rat [dialogue]. Juan later puts the mistakes on him before the neighbours [dialogue]. How it ends for him is not told in the sources.",
+   "evidence": {
+    "actions": [
+     2,
+     5,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "CO",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "A consultant for pest control, decontamination and rat extermination, who comes to give a quote [dialogue]. He speaks of rats with awe, as 'the most perfect survival machine created by nature', and lists the diseases they carry [dialogue]. He presses for a decision, asking what price Juan puts on his neighbours' well-being, and is not hired [dialogue]. After the robbery he seems to say on the news that he had warned them [dialogue; the speaker is inferred]. The sources hold little more on him.",
+   "evidence": {
+    "actions": [
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "nature_practice",
+   "value": "negative",
+   "reason": "the poison kills a pet rabbit and leaves the rats alive, and the disinfection ordered opens the building to burglars"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "value": "negative",
+   "reason": "The only pest control carried out is a secret, amateur one that kills a neighbour's pet, misses the rats and is covered up with a lie, and the disinfection that follows is a front for a robbery. The comedy mocks the men and their thrift more than the knowledge itself, and the professional who warned them is never hired, so no good use of the practice is shown to balance the harm."
+  }
+ ],
+ "doubts": [
+  "JU and EM: condemned is carried from two violations, but this is a sitcom that laughs at its bunglers with some affection; contested was the alternative, without a cue clear enough to override",
+  "CO is a practitioner (argues for an extermination in action 3, which the facts give no field) but is not judged: no act of his is cited by an entry, and the work's stance on him is unclear",
+  "BU: agent of a pretended pest control; not recorded as a practitioner because it does no work of the field",
+  "RB: whether the dead rabbit is Versace is not settled; the fate is that of the rabbit killed by action 5",
+  "portrayal: neutral was the alternative, since the work faults how the two men go about it and not pest control as such",
+  "genetic is only a mention and gets no direction, outcome or portrayal"
+ ],
+ "proposals": [],
+ "adjudication": [
+  {
+   "item": "fate",
+   "ref": "JU",
+   "issue": "entries",
+   "analyst_1": "MV-knowledge",
+   "analyst_2": "MV-knowledge, MV-welfare",
+   "decision": "MV-knowledge",
+   "reason": "The ending is the neighbours turning on Juan over the lies and the robbery (facts, action 9, caused by 7 and 8); the MV-welfare entry on the rabbit has outcome unpunished, so it does not bear on this ending."
+  }
+ ]
+}

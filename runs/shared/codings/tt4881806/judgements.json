@@ -1,6 +1,6 @@
 {
  "imdb_id": "tt4881806",
- "analyst": "judgements-b13-adj",
+ "analyst": "judgements-b18-adj",
  "units": [],
  "judgements": [
   {
@@ -13,15 +13,18 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "called both a miracle (Claire) and a wrong to be corrected (Malcolm), and left so",
+   "reason": "both sides are shown: Claire's miracle and the animals' beauty, against Malcolm's wrong to be corrected and Lockwood's \"What fools we were\"",
    "evidence": {
     "actions": [
      1,
      7,
-     26
+     8,
+     30
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "\"What they did here was a miracle.\""
+    ]
    }
   },
   {
@@ -33,7 +36,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
+     "conflict": "cloning the dead daughter"
     }
    ],
    "carried_value": "not_applicable",
@@ -41,10 +44,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     2,
-     3
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -58,7 +58,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
+     "conflict": "cloning the dead daughter"
     }
    ],
    "carried_value": "not_applicable",
@@ -66,10 +66,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     2,
-     3
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -84,14 +81,16 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the patient, warm study of the raptors founds the bond with Blue that saves the heroes",
+   "reason": "warm, patient observation at no cost to the animals, which founds the bond with Blue that later saves the heroes",
    "evidence": {
     "actions": [
      4,
-     23
+     26
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "hand-feeds them and calls Blue by name"
+    ]
    }
   },
   {
@@ -103,7 +102,7 @@
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     }
    ],
    "carried_value": "not_applicable",
@@ -111,10 +110,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     6,
-     19
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -128,7 +124,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -136,9 +132,29 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     7
-    ],
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -147,36 +163,35 @@
    "element": "action",
    "ref": 10,
    "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    }
-   ],
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "none",
+   "reason": "a false rescue: Mills uses the heroes' good faith to capture animals for sale",
    "evidence": {
     "actions": [
-     10
+     10,
+     13,
+     16
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "Deceived about the aim"
+    ]
    }
   },
   {
    "element": "action",
    "ref": 11,
    "unit": "not_applicable",
-   "value": "condemned",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
-     "code": "MV-welfare",
-     "conflict": "Wheatley's team shoots Blue and leaves the rescuers to die on the island"
+     "code": "MT-A1",
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -184,9 +199,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     11
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -199,8 +212,8 @@
    "source": "carried",
    "entries": [
     {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "code": "MV-welfare",
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
     }
    ],
    "carried_value": "not_applicable",
@@ -208,11 +221,7 @@
    "minimum_set": "yes",
    "reason": "none",
    "evidence": {
-    "actions": [
-     12,
-     16,
-     20
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -221,32 +230,20 @@
    "element": "action",
    "ref": 13,
    "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "the improvised surgery and transfusion save Blue's life",
-   "evidence": {
-    "actions": [
-     11,
-     13
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 15,
-   "unit": "not_applicable",
    "value": "condemned",
    "source": "carried",
    "entries": [
     {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
      "code": "MV-welfare",
-     "conflict": "Mills murders Lockwood to keep the sale going"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
     }
    ],
    "carried_value": "not_applicable",
@@ -254,11 +251,31 @@
    "minimum_set": "yes",
    "reason": "none",
    "evidence": {
-    "actions": [
-     15
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "improvised, skilled and tender care that saves Blue's life",
+   "evidence": {
+    "actions": [
+     13,
+     14
+    ],
+    "relations": [],
+    "dossier": [
+     "\"She's gonna be okay.\""
+    ]
    }
   },
   {
@@ -270,11 +287,11 @@
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     },
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     }
    ],
    "carried_value": "not_applicable",
@@ -282,29 +299,7 @@
    "minimum_set": "yes",
    "reason": "none",
    "evidence": {
-    "actions": [
-     16
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 17,
-   "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "the hero breaks up the sale of the animals and the weapon",
-   "evidence": {
-    "actions": [
-     16,
-     17
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -318,39 +313,15 @@
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
     }
    ],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "no",
+   "minimum_set": "yes",
    "reason": "none",
    "evidence": {
-    "actions": [
-     18,
-     19
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 19,
-   "unit": "not_applicable",
-   "value": "unmarked",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "the attack of a made predator; its making, sale and release are judged",
-   "evidence": {
-    "actions": [
-     6,
-     18,
-     19
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -359,12 +330,32 @@
    "element": "action",
    "ref": 20,
    "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the hero breaks up the illegal sale",
+   "evidence": {
+    "actions": [
+     16,
+     20
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 21,
+   "unit": "not_applicable",
    "value": "condemned",
    "source": "carried",
    "entries": [
     {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     }
    ],
    "carried_value": "not_applicable",
@@ -373,7 +364,28 @@
    "reason": "none",
    "evidence": {
     "actions": [
-     20
+     21
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 22,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "an instinctive attack; the work judges those who made, sold and let out the animal",
+   "evidence": {
+    "actions": [
+     6,
+     21,
+     22
     ],
     "relations": [],
     "dossier": []
@@ -383,17 +395,20 @@
    "element": "action",
    "ref": 23,
    "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "judged",
-   "entries": [],
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    }
+   ],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "yes",
-   "reason": "Blue saves Owen, Claire and Maisie from the hybrid",
+   "minimum_set": "no",
+   "reason": "none",
    "evidence": {
     "actions": [
-     4,
-     19,
      23
     ],
     "relations": [],
@@ -405,23 +420,15 @@
    "ref": 24,
    "unit": "not_applicable",
    "value": "endorsed",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
-    }
-   ],
+   "source": "judged",
+   "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "yes",
-   "reason": "none",
+   "minimum_set": "no",
+   "reason": "Franklin saves Zia and Blue from Wu",
    "evidence": {
     "actions": [
+     23,
      24
     ],
     "relations": [],
@@ -432,17 +439,18 @@
    "element": "action",
    "ref": 25,
    "unit": "not_applicable",
-   "value": "unmarked",
+   "value": "endorsed",
    "source": "judged",
    "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "yes",
-   "reason": "an instinctive attack; what it means is in Mills' fate",
+   "minimum_set": "no",
+   "reason": "Zia's release of Blue saves Owen, Claire and Maisie",
    "evidence": {
     "actions": [
-     24,
-     25
+     22,
+     25,
+     26
     ],
     "relations": [],
     "dossier": []
@@ -452,145 +460,33 @@
    "element": "action",
    "ref": 26,
    "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     26
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "ID",
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     7,
-     26
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "IO",
-   "unit": "not_applicable",
-   "value": "condemned",
+   "value": "endorsed",
    "source": "judged",
    "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "no",
-   "reason": "Mills' sales claim, denied by Wu and refuted when the hybrid kills its handlers",
+   "minimum_set": "yes",
+   "reason": "staged as the rescue: Blue comes to the defence of the heroes and the hybrid dies",
    "evidence": {
     "actions": [
-     14,
-     16,
-     19
+     22,
+     25,
+     26
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "element": "participant",
-   "ref": "HM",
+   "element": "action",
+   "ref": 27,
    "unit": "not_applicable",
-   "value": "contested",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     1,
-     3
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "LW",
-   "unit": "not_applicable",
-   "value": "contested",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     1,
-     2,
-     15
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "MI",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "Mills murders Lockwood to keep the sale going"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -598,43 +494,59 @@
    "minimum_set": "yes",
    "reason": "none",
    "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 28,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "an animal's instinct; that Mills deserved it is recorded in the fate",
+   "evidence": {
     "actions": [
-     9,
-     12,
-     15,
-     16
+     27,
+     28
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "element": "participant",
-   "ref": "WU",
+   "element": "action",
+   "ref": 30,
    "unit": "not_applicable",
-   "value": "condemned",
-   "source": "carried",
+   "value": "endorsed",
+   "source": "overridden",
    "entries": [
     {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "code": "MT-A1",
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
-   "carried_value": "not_applicable",
+   "carried_value": "contested",
    "clash": "no",
-   "minimum_set": "yes",
-   "reason": "none",
+   "minimum_set": "no",
+   "reason": "unlike act 7 it does not ask for the animals' death: it is the film's closing word on what genetic power has let loose, borne out by acts 6, 22 and 27",
    "evidence": {
     "actions": [
      6,
-     20
+     7,
+     22,
+     27,
+     30
     ],
     "relations": [],
-    "dossier": []
+    "dossier": [
+     "\"Genetic power has now been unleashed, and of course, that's gonna be catastrophic.\""
+    ]
    }
   },
   {
@@ -646,11 +558,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -658,10 +566,7 @@
    "minimum_set": "yes",
    "reason": "none",
    "evidence": {
-    "actions": [
-     10,
-     13
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -671,28 +576,19 @@
    "ref": "OW",
    "unit": "not_applicable",
    "value": "endorsed",
-   "source": "judged",
+   "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
-   "clash": "yes",
+   "clash": "no",
    "minimum_set": "yes",
-   "reason": "clash: MT-A1 (whether to let the eruption undo the cloning) carries endorsed, MT-B3 (freeing the dinosaurs) carries contested; he is the hero throughout and his plea to keep the door shut is not faulted",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     4,
-     10,
-     13,
-     17
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -706,7 +602,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -714,10 +610,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     10,
-     13
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -731,7 +624,7 @@
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -739,28 +632,21 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     10,
-     21
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
   },
   {
    "element": "participant",
-   "ref": "MA",
+   "ref": "DP",
    "unit": "not_applicable",
    "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -768,27 +654,21 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     24
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
   },
   {
    "element": "participant",
-   "ref": "MC",
+   "ref": "MS",
    "unit": "not_applicable",
-   "value": "contested",
+   "value": "endorsed",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "whether to let the eruption undo the cloning of the dinosaurs"
-    },
-    {
-     "code": "MT-B3",
-     "conflict": "freeing the dinosaurs into the world, or leaving them to the gas"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -796,120 +676,7 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     7,
-     26
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "WH",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "Wheatley's team shoots Blue and leaves the rescuers to die on the island"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     12,
-     18
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "MT",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "Wheatley's team shoots Blue and leaves the rescuers to die on the island"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     11,
-     12
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "EV",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "carried",
-   "entries": [
-    {
-     "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
-    },
-    {
-     "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
-    }
-   ],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "none",
-   "evidence": {
-    "actions": [
-     16
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "IR",
-   "unit": "not_applicable",
-   "value": "unmarked",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "a made predator that kills by nature; its makers and sellers are judged",
-   "evidence": {
-    "actions": [
-     6,
-     19
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -924,12 +691,12 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "shown as intelligent, loved and brave, the heroes' rescuer",
+   "reason": "the made animal shown as loyal and worth saving, who defeats the hybrid",
    "evidence": {
     "actions": [
-     4,
-     13,
-     23
+     14,
+     25,
+     26
     ],
     "relations": [],
     "dossier": []
@@ -937,36 +704,14 @@
   },
   {
    "element": "participant",
-   "ref": "DN",
-   "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "shown as living beings with a right to live",
-   "evidence": {
-    "actions": [
-     10,
-     24
-    ],
-    "relations": [],
-    "dossier": [
-     "reasoning that they, like her, have a right to live"
-    ]
-   }
-  },
-  {
-   "element": "relation",
-   "ref": "MA continues LD",
+   "ref": "MA",
    "unit": "not_applicable",
    "value": "contested",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
     }
    ],
    "carried_value": "not_applicable",
@@ -974,8 +719,312 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "cloning the dead daughter"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LO",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "cloning the dead daughter"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "WU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "GE",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "EV",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "WH",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ME",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "IR",
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a made predator with no will of its own; its makers and sellers are judged in its place",
+   "evidence": {
     "actions": [
-     2
+     6,
+     22
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the plot bears it out (the hybrid kills, the animals get loose) and the film closes on it; what stays contested is letting the animals die (act 7)",
+   "evidence": {
+    "actions": [
+     6,
+     22,
+     27,
+     30
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "SV",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "the cloned dinosaurs: let them die as a correction of nature, or let them live"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "PW",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the sale of an unfinished weapon goes on against the warning and ends in the killings",
+   "evidence": {
+    "actions": [
+     15,
+     16,
+     22
     ],
     "relations": [],
     "dossier": []
@@ -983,14 +1032,14 @@
   },
   {
    "element": "relation",
-   "ref": "LW rearing_parent_of MA",
+   "ref": "LO genetic_parent_of DL",
    "unit": "not_applicable",
    "value": "contested",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A1",
-     "conflict": "Lockwood clones his dead daughter"
+     "conflict": "cloning the dead daughter"
     }
    ],
    "carried_value": "not_applicable",
@@ -998,9 +1047,51 @@
    "minimum_set": "no",
    "reason": "none",
    "evidence": {
-    "actions": [
-     2
-    ],
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "relation",
+   "ref": "DL genetic_source_of MS",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "cloning the dead daughter"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "relation",
+   "ref": "LO rearing_parent_of MS",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "cloning the dead daughter"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -1013,7 +1104,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "the cloning of the dinosaurs"
+   "reason": "the first cloning, the making of living beings"
   },
   {
    "element": "action",
@@ -1021,7 +1112,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1029,7 +1120,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1037,7 +1136,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "cloning a human being"
+   "reason": "clones a human being"
   },
   {
    "element": "action",
@@ -1045,7 +1144,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1053,7 +1152,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1061,7 +1168,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": -1,
-   "reason": "breaks with his partner over the human cloning"
+   "reason": "breaks with a partner over the cloning of a human, a rejection of it"
   },
   {
    "element": "action",
@@ -1069,7 +1176,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1077,7 +1184,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1085,7 +1200,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "studies the animals' behaviour, not their making"
+   "reason": "no act of genetic, and says nothing about it"
   },
   {
    "element": "action",
@@ -1093,7 +1208,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1101,7 +1216,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "testing and recording animal behaviour"
+   "reason": "studies the raptors' behaviour"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1109,7 +1232,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "engineering a hybrid as a weapon"
+   "reason": "engineers a hybrid as a weapon"
   },
   {
    "element": "action",
@@ -1117,7 +1240,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1125,7 +1248,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 6,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1133,7 +1264,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": -1,
-   "reason": "argues that the cloning should be undone"
+   "reason": "argues that the cloning was wrong and should be undone"
   },
   {
    "element": "action",
@@ -1141,7 +1272,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1149,7 +1280,47 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": -1,
+   "reason": "argues that the animals should not be saved"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "defends the animals as living beings; no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "defends the animals as living beings; no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "defends the animals as living beings; no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "argues for protecting the animals"
   },
   {
    "element": "action",
@@ -1157,7 +1328,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "saves the animals out of compassion, not to keep the practice going"
+   "reason": "a deceit about the aim of the rescue; says nothing about the field"
   },
   {
    "element": "action",
@@ -1165,15 +1336,23 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "a deceit about the aim of the rescue; says nothing about the field"
   },
   {
    "element": "action",
    "ref": 10,
    "unit": "not_applicable",
    "field": "nature_study",
-   "direction": 1,
-   "reason": "the man who studied the raptors and his companions defend them"
+   "direction": 0,
+   "reason": "a deceit about the aim of the rescue; says nothing about the field"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": -1,
+   "reason": "an antagonist corrupts a rescue that the work endorses in the hands of Claire's group (D4)"
   },
   {
    "element": "action",
@@ -1181,7 +1360,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "a shot in the capture, not about the making"
+   "reason": "locates animals for a rescue; no act of the field"
   },
   {
    "element": "action",
@@ -1189,7 +1368,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "locates animals for a rescue; no act of the field"
   },
   {
    "element": "action",
@@ -1197,15 +1376,23 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "harms a studied animal for another end"
+   "reason": "locates animals for a rescue; no act of the field"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "tracks the animals in order to move them to safety"
   },
   {
    "element": "action",
    "ref": 12,
    "unit": "not_applicable",
    "field": "genetic",
-   "direction": 1,
-   "reason": "seizes the made animals for the sponsor's sale and weapon"
+   "direction": 0,
+   "reason": "violence in a capture, no act of the field"
   },
   {
    "element": "action",
@@ -1213,7 +1400,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "violence in a capture, no act of the field"
   },
   {
    "element": "action",
@@ -1221,23 +1408,31 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "takes the animals for another end, not against their study"
+   "reason": "violence in a capture, no act of the field"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "violence in a capture, no act of the field"
   },
   {
    "element": "action",
    "ref": 13,
    "unit": "not_applicable",
    "field": "genetic",
-   "direction": 0,
-   "reason": "ordinary veterinary care, no genes changed"
+   "direction": 1,
+   "reason": "the sponsor of the hybrid takes made animals as goods and as DNA for the next one"
   },
   {
    "element": "action",
    "ref": 13,
    "unit": "not_applicable",
    "field": "veterinary",
-   "direction": 1,
-   "reason": "treating a wounded animal"
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1245,31 +1440,47 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
   },
   {
    "element": "action",
-   "ref": 15,
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": -1,
+   "reason": "turns the rescue into a capture for sale, corrupting a practice the work endorses (D4)"
+  },
+  {
+   "element": "action",
+   "ref": 14,
    "unit": "not_applicable",
    "field": "genetic",
-   "direction": 1,
-   "reason": "kills to keep the sale of the made animals and the weapon going"
+   "direction": 0,
+   "reason": "no act of genetic, and says nothing about it"
   },
   {
    "element": "action",
-   "ref": 15,
+   "ref": 14,
    "unit": "not_applicable",
    "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
+   "direction": 1,
+   "reason": "surgery and a transfusion for a wounded animal"
   },
   {
    "element": "action",
-   "ref": 15,
+   "ref": 14,
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
@@ -1277,7 +1488,7 @@
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "the sponsor exploits the made animals and the weapon"
+   "reason": "the sponsor exploits and markets the made beings, the hybrid weapon among them"
   },
   {
    "element": "action",
@@ -1285,7 +1496,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1293,87 +1504,55 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "sells the animals for another end, not against their study"
+   "reason": "no act of nature_study, and says nothing about it"
   },
   {
    "element": "action",
-   "ref": 17,
+   "ref": 16,
    "unit": "not_applicable",
-   "field": "genetic",
-   "direction": -1,
-   "reason": "stops the sale of the engineered weapon"
-  },
-  {
-   "element": "action",
-   "ref": 17,
-   "unit": "not_applicable",
-   "field": "veterinary",
+   "field": "nature_practice",
    "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 17,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "action",
    "ref": 18,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "opens the cage for a trophy, another end"
-  },
-  {
-   "element": "action",
-   "ref": 18,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 18,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "action",
-   "ref": 19,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "the acts of a product"
-  },
-  {
-   "element": "action",
-   "ref": 19,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 19,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "action",
-   "ref": 20,
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "takes Blue's blood to build the next weapon"
+   "reason": "a murder that lets the sale of the made beings go on (D5)"
+  },
+  {
+   "element": "action",
+   "ref": 18,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 18,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 18,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 20,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": -1,
+   "reason": "stops the sale of the made beings and of the hybrid"
   },
   {
    "element": "action",
@@ -1381,7 +1560,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "blood taken for the weapon, not care"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
    "element": "action",
@@ -1389,155 +1568,467 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 20,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 21,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "a trophy taken for pleasure, another end"
+  },
+  {
+   "element": "action",
+   "ref": 21,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "a trophy taken for pleasure, another end"
+  },
+  {
+   "element": "action",
+   "ref": 21,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a trophy taken for pleasure, another end"
+  },
+  {
+   "element": "action",
+   "ref": 21,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "a trophy taken for pleasure, another end"
+  },
+  {
+   "element": "action",
+   "ref": 22,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "the acts of a product, or of an animal"
+  },
+  {
+   "element": "action",
+   "ref": 22,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "the acts of a product, or of an animal"
+  },
+  {
+   "element": "action",
+   "ref": 22,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "the acts of a product, or of an animal"
+  },
+  {
+   "element": "action",
+   "ref": 22,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "the acts of a product, or of an animal"
   },
   {
    "element": "action",
    "ref": 23,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "one made animal fights another by instinct"
-  },
-  {
-   "element": "action",
-   "ref": 23,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 23,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "action",
-   "ref": 24,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "frees the made animals as living beings with a right to live, neither for nor against the making"
-  },
-  {
-   "element": "action",
-   "ref": 24,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 24,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "animals freed from a sale, not from their study"
-  },
-  {
-   "element": "action",
-   "ref": 25,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": 0,
-   "reason": "the acts of a product"
-  },
-  {
-   "element": "action",
-   "ref": 25,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 25,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "action",
-   "ref": 26,
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": -1,
-   "reason": "warns that genetic power unleashed will be catastrophic"
-  },
-  {
-   "element": "action",
-   "ref": 26,
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "action",
-   "ref": 26,
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "participant",
-   "ref": "ID",
-   "unit": "not_applicable",
-   "field": "genetic",
-   "direction": -1,
-   "reason": "says genetic power is wrong and cannot be controlled"
-  },
-  {
-   "element": "participant",
-   "ref": "ID",
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "participant",
-   "ref": "ID",
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
-  },
-  {
-   "element": "participant",
-   "ref": "IO",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "proposes the engineered predator as a usable weapon"
+   "reason": "takes blood by force for the next hybrid"
   },
   {
-   "element": "participant",
-   "ref": "IO",
+   "element": "action",
+   "ref": 23,
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "no act of veterinary, and says nothing about it"
   },
   {
-   "element": "participant",
-   "ref": "IO",
+   "element": "action",
+   "ref": 23,
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 23,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 24,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": -1,
+   "reason": "stops the taking of Blue's blood for the next hybrid"
+  },
+  {
+   "element": "action",
+   "ref": 24,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 24,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 24,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 25,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": -1,
+   "reason": "acts to end a threat that comes from the hybrid's making"
+  },
+  {
+   "element": "action",
+   "ref": 25,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 25,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 25,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 26,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 26,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 26,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 26,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 27,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "frees made animals for what they are, alive (D6); no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 27,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "frees made animals for what they are, alive (D6); no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 27,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "frees made animals for what they are, alive (D6); no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 27,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "frees made animals for what they are, alive (D6); no view of the field"
+  },
+  {
+   "element": "action",
+   "ref": 28,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 28,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 28,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 28,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "the acts of an animal, itself a product"
+  },
+  {
+   "element": "action",
+   "ref": 30,
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": -1,
+   "reason": "warns that genetic power, once let loose, is catastrophic"
+  },
+  {
+   "element": "action",
+   "ref": 30,
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 30,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "action",
+   "ref": 30,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   },
   {
    "element": "participant",
-   "ref": "HM",
+   "ref": "CL",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "CL",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "leads the campaign and the rescue of the animals"
+  },
+  {
+   "element": "participant",
+   "ref": "OW",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "OW",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "OW",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 1,
+   "reason": "studied the raptors' behaviour"
+  },
+  {
+   "element": "participant",
+   "ref": "OW",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "tracks Blue for the rescue"
+  },
+  {
+   "element": "participant",
+   "ref": "ZI",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "ZI",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 1,
+   "reason": "the vet who treats Blue"
+  },
+  {
+   "element": "participant",
+   "ref": "ZI",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "ZI",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "goes on the rescue to track and keep the animals safe"
+  },
+  {
+   "element": "participant",
+   "ref": "FR",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "FR",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "FR",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "FR",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "runs the tracking system for the rescue"
+  },
+  {
+   "element": "participant",
+   "ref": "DP",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "DP",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "DP",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "DP",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "campaigns to protect the animals"
+  },
+  {
+   "element": "participant",
+   "ref": "HA",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
@@ -1545,67 +2036,59 @@
   },
   {
    "element": "participant",
-   "ref": "HM",
+   "ref": "HA",
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "HM",
+   "ref": "HA",
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "LW",
+   "ref": "HA",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "LO",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 1,
-   "reason": "a maker of the dinosaurs, who also cloned his daughter"
+   "reason": "made the first dinosaurs and cloned the daughter"
   },
   {
    "element": "participant",
-   "ref": "LW",
+   "ref": "LO",
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "LW",
+   "ref": "LO",
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "MI",
+   "ref": "LO",
    "unit": "not_applicable",
-   "field": "genetic",
+   "field": "nature_practice",
    "direction": 1,
-   "reason": "orders and funds the weapon and sells the products"
-  },
-  {
-   "element": "participant",
-   "ref": "MI",
-   "unit": "not_applicable",
-   "field": "veterinary",
-   "direction": 0,
-   "reason": "no treatment of an animal"
-  },
-  {
-   "element": "participant",
-   "ref": "MI",
-   "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 0,
-   "reason": "no study of nature"
+   "reason": "commands the move to a sanctuary in good faith"
   },
   {
    "element": "participant",
@@ -1621,7 +2104,7 @@
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "no treatment of an animal"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
@@ -1629,73 +2112,194 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "OW",
+   "ref": "WU",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "GE",
    "unit": "not_applicable",
    "field": "genetic",
-   "direction": 0,
-   "reason": "works with and defends the animals, not their making"
+   "direction": 1,
+   "reason": "makers of the hybrid"
   },
   {
    "element": "participant",
-   "ref": "OW",
+   "ref": "GE",
    "unit": "not_applicable",
    "field": "veterinary",
    "direction": 0,
-   "reason": "only helps the vet once"
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "OW",
+   "ref": "GE",
    "unit": "not_applicable",
    "field": "nature_study",
-   "direction": 1,
-   "reason": "the student of the raptors' behaviour"
+   "direction": 0,
+   "reason": "not a practitioner of this field"
   },
   {
    "element": "participant",
-   "ref": "ZI",
+   "ref": "GE",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "funds and orders the hybrid"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "not a practitioner of this field"
+  },
+  {
+   "element": "participant",
+   "ref": "MI",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": -1,
+   "reason": "directs the rescue in order to corrupt it into a sale (D4)"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": -1,
+   "reason": "holds that genetic power is wrong and cannot be controlled"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
+  },
+  {
+   "element": "participant",
+   "ref": "SV",
    "unit": "not_applicable",
    "field": "genetic",
    "direction": 0,
-   "reason": "treats and defends the animals, not their making"
+   "reason": "care for the animals as living beings; no view of the field"
   },
   {
    "element": "participant",
-   "ref": "ZI",
+   "ref": "SV",
    "unit": "not_applicable",
    "field": "veterinary",
-   "direction": 1,
-   "reason": "the vet of the story"
+   "direction": 0,
+   "reason": "care for the animals as living beings; no view of the field"
   },
   {
    "element": "participant",
-   "ref": "ZI",
+   "ref": "SV",
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 0,
-   "reason": "no study of nature"
+   "reason": "care for the animals as living beings; no view of the field"
+  },
+  {
+   "element": "participant",
+   "ref": "SV",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "the practice of protecting the animals"
+  },
+  {
+   "element": "participant",
+   "ref": "PW",
+   "unit": "not_applicable",
+   "field": "genetic",
+   "direction": 1,
+   "reason": "puts a made being on the market"
+  },
+  {
+   "element": "participant",
+   "ref": "PW",
+   "unit": "not_applicable",
+   "field": "veterinary",
+   "direction": 0,
+   "reason": "no act of veterinary, and says nothing about it"
+  },
+  {
+   "element": "participant",
+   "ref": "PW",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "no act of nature_study, and says nothing about it"
+  },
+  {
+   "element": "participant",
+   "ref": "PW",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "no act of nature_practice, and says nothing about it"
   }
  ],
  "fates": [
   {
-   "participant": "LW",
+   "participant": "LO",
    "unit": "not_applicable",
-   "ending_action": 15,
+   "ending_action": 18,
    "fate_earned": "no",
    "fate_just": "no",
    "entries": [
     {
      "code": "MV-welfare",
-     "conflict": "Mills murders Lockwood to keep the sale going"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
     }
    ],
    "evidence": {
     "actions": [
-     15
+     17,
+     18
     ],
     "relations": [],
     "dossier": []
@@ -1704,29 +2308,33 @@
   {
    "participant": "MI",
    "unit": "not_applicable",
-   "ending_action": 25,
+   "ending_action": 28,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     },
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     },
     {
      "code": "MV-welfare",
-     "conflict": "Mills murders Lockwood to keep the sale going"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
     }
    ],
    "evidence": {
     "actions": [
-     12,
-     15,
      16,
-     25
+     18,
+     27,
+     28
     ],
     "relations": [],
     "dossier": []
@@ -1735,28 +2343,32 @@
   {
    "participant": "WH",
    "unit": "not_applicable",
-   "ending_action": 19,
+   "ending_action": 22,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     },
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     },
     {
      "code": "MV-welfare",
-     "conflict": "Wheatley's team shoots Blue and leaves the rescuers to die on the island"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
+    },
+    {
+     "code": "MV-freedom",
+     "conflict": "Zia taken by force to keep Blue alive for the sellers"
     }
    ],
    "evidence": {
     "actions": [
-     12,
-     18,
-     19
+     13,
+     21,
+     22
     ],
     "relations": [],
     "dossier": []
@@ -1765,23 +2377,23 @@
   {
    "participant": "EV",
    "unit": "not_applicable",
-   "ending_action": 19,
+   "ending_action": 22,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     },
     {
      "code": "MV-welfare",
-     "conflict": "the Indoraptor, built as a weapon and sold unready, kills and hunts people"
+     "conflict": "a hybrid made to kill and sold unfinished, which kills"
     }
    ],
    "evidence": {
     "actions": [
      16,
-     19
+     22
     ],
     "relations": [],
     "dossier": []
@@ -1790,14 +2402,14 @@
   {
    "participant": "IR",
    "unit": "not_applicable",
-   "ending_action": 23,
+   "ending_action": 26,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [],
    "evidence": {
     "actions": [
-     19,
-     23
+     22,
+     26
     ],
     "relations": [],
     "dossier": []
@@ -1806,18 +2418,19 @@
   {
    "participant": "DN",
    "unit": "not_applicable",
-   "ending_action": 24,
+   "ending_action": 27,
    "fate_earned": "no",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     }
    ],
    "evidence": {
     "actions": [
-     24
+     16,
+     27
     ],
     "relations": [],
     "dossier": []
@@ -1826,23 +2439,24 @@
   {
    "participant": "BL",
    "unit": "not_applicable",
-   "ending_action": 24,
+   "ending_action": 27,
    "fate_earned": "no",
    "fate_just": "yes",
    "entries": [
     {
      "code": "MV-dignity",
-     "conflict": "the dinosaurs captured, sold and used as material for a weapon"
+     "conflict": "the dinosaurs captured under a false rescue to be sold, bled and used as weapons"
     },
     {
      "code": "MV-welfare",
-     "conflict": "Wheatley's team shoots Blue and leaves the rescuers to die on the island"
+     "conflict": "those harmed for the sale: Lockwood killed, the rescuers left to die, Blue shot"
     }
    ],
    "evidence": {
     "actions": [
-     23,
-     24
+     14,
+     26,
+     27
     ],
     "relations": [],
     "dossier": []
@@ -1851,13 +2465,13 @@
   {
    "participant": "RX",
    "unit": "not_applicable",
-   "ending_action": 24,
+   "ending_action": 27,
    "fate_earned": "no",
    "fate_just": "yes",
    "entries": [],
    "evidence": {
     "actions": [
-     24
+     27
     ],
     "relations": [],
     "dossier": []
@@ -1866,73 +2480,6 @@
  ],
  "changes": [],
  "scientists": [
-  {
-   "participant": "HM",
-   "unit": "not_applicable",
-   "fields": [
-    "genetic"
-   ],
-   "weighs_people_first": "not_shown",
-   "turn_after": "none",
-   "expertise": [
-    "authority"
-   ],
-   "description": "John Hammond is only spoken of here, as the man who with Lockwood extracted DNA from amber and made the first dinosaurs [dialogue]. Malcolm calls for the result of his cloning to be corrected by letting the animals die [wikipedia_en], while Claire says of the first lab that \"What they did here was a miracle\" [dialogue]. He ended his association with Lockwood over the cloning of Lockwood's daughter [wikipedia_en]. Mills says that he \"decided to play God\" [dialogue]. Nothing more of him is shown in this film.",
-   "evidence": {
-    "actions": [
-     1,
-     3
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "participant": "LW",
-   "unit": "not_applicable",
-   "fields": [
-    "genetic"
-   ],
-   "weighs_people_first": "not_shown",
-   "turn_after": "none",
-   "expertise": [
-    "authority"
-   ],
-   "description": "Sir Benjamin Lockwood is Hammond's former partner, old and ill, who helped to make the first dinosaurs and later cloned his dead daughter because \"He just wanted his daughter back. And he had the technology\" [dialogue]. He looks back with regret: \"What fools we were. Trying to run before we'd learned to walk\" [dialogue]. He is warm to Maisie, whom he raises as his granddaughter, and wants to pay for a sanctuary for the dinosaurs [dialogue] [wikipedia_en]. Mills, whom he trusts, deceives him and throws the human cloning at him as an \"unholy thing\" (speaker inferred) [dialogue]. When he confronts Mills about the auction, Mills smothers him with a pillow [wikipedia_en].",
-   "evidence": {
-    "actions": [
-     1,
-     2,
-     15
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "participant": "MI",
-   "unit": "not_applicable",
-   "fields": [
-    "genetic"
-   ],
-   "weighs_people_first": "no",
-   "turn_after": "none",
-   "expertise": [
-    "authority"
-   ],
-   "description": "Eli Mills runs Lockwood's foundation and presents himself at first as the \"idealistic\" young man chosen to spend a fortune well [dialogue]. In secret he hires geneticists, orders a hybrid built as a weapon and has the dinosaurs captured to be auctioned [dialogue] [wikipedia_en]. He is impatient with Wu over cost and delay and sells the prototype against Wu's warning [dialogue]. He defends himself by saying that the heroes exploited the animals too and that he has \"the integrity to admit it\" [dialogue]. He smothers Lockwood when he is found out, and is devoured by the Tyrannosaurus while he flees with the Indominus bone [wikipedia_en].",
-   "evidence": {
-    "actions": [
-     6,
-     9,
-     15,
-     16,
-     25
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
   {
    "participant": "WU",
    "unit": "not_applicable",
@@ -1944,36 +2491,103 @@
    "expertise": [
     "scientist"
    ],
-   "description": "Dr. Henry Wu is the former head geneticist of the parks, who builds the Indoraptor for Mills from Indominus and Velociraptor DNA [fandom_2] [wikipedia_en]. He is proud of his work, which he calls an art and a marathon, and tells Mills \"You don't have the faintest comprehension of what I'm doing here\" [dialogue]. He objects to the sale because the animal is an unfinished prototype that lacks obedience and empathy, not because it is a weapon [dialogue]. He is harsh with those under him, telling an assistant not to stand \"like an idiot\" and Zia that he will take Blue's blood \"with or without your help\" [dialogue]. Mills mocks him as \"a pain in the ass\" [dialogue]. Franklin knocks him out with an injection of carfentanil, and what becomes of him is not told [fandom_2].",
+   "description": "The geneticist who builds the Indoraptor, a hybrid weapon, for Mills [wikipedia_en]. He is proud of his work and speaks of it as art (\"You don't have the faintest comprehension of what I'm doing here\"), sharp with the funder, who mocks him, and with an assistant he calls an idiot [dialogue]. He objects to selling the animal, but because it is an unfinished prototype that lacks empathy and obedience, not because it is a weapon [dialogue] [fandom_2]. He tells Zia that he will take Blue's blood \"with or without your help\" [dialogue], sure of a purity that the transfusion has already spoiled [wikipedia_en]. Franklin drugs him with carfentanil, and his end is not told [fandom_2].",
    "evidence": {
     "actions": [
      6,
-     14,
-     20,
-     21
+     15,
+     23
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "OW",
+   "participant": "GE",
    "unit": "not_applicable",
    "fields": [
-    "nature_study"
+    "genetic"
    ],
-   "weighs_people_first": "not_shown",
+   "weighs_people_first": "no",
    "turn_after": "none",
    "expertise": [
     "scientist"
    ],
-   "description": "Owen Grady is the former trainer of the Velociraptors, called an animal behaviorist, whose recordings show him testing the young raptors [wikipedia_en] [dialogue]. He shows weakness on purpose to see how they respond and records days of observation, noting Blue's \"unprecedented levels of compliance\", curiosity and empathy [dialogue]. He is warm with them, feeds them by hand and calls Blue by name [dialogue]. Mills tells him that his research showed what a trained predator is worth [dialogue]. He at first refuses to go back but goes for Blue, breaks up the auction and escapes with the others, and Blue saves them [dialogue] [wikipedia_en].",
+   "description": "Geneticists \"from around the world\" whom Mills brings to the reactivated laboratory to work on the hybrid [dialogue]. The sources show them only as hired hands of the operation, beside Wu [dialogue]. Nothing is said of their views or of how it ends for them; the sources hold no more.",
    "evidence": {
     "actions": [
-     4,
+     6
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "MI",
+   "unit": "not_applicable",
+   "fields": [
+    "genetic",
+    "nature_practice"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The young man who runs Lockwood's foundation, who says he used to be idealistic [dialogue]. He presents the capture of the dinosaurs as a rescue, \"the right thing to do\", and in truth means to auction them [dialogue] [wikipedia_en]. He pays for and orders the weaponised hybrid, and is impatient with cost and delay [dialogue]. He justifies himself by saying that at least he admits to exploiting the animals [dialogue]. He smothers Lockwood when found out, and is eaten by the Tyrannosaurus as he flees with the bone [wikipedia_en].",
+   "evidence": {
+    "actions": [
+     6,
      10,
-     17,
-     23
+     13,
+     16,
+     18,
+     28
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "LO",
+   "unit": "not_applicable",
+   "fields": [
+    "genetic",
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "Hammond's former partner, now old, ill and rich, who made the first dinosaurs with him and later, having lost his daughter, \"made her again\" as the girl Maisie [dialogue]. He is warm with Maisie (\"Good night, my heart\") and regretful about his youth: \"What fools we were. Trying to run before we'd learned to walk.\" [dialogue] He pays for a plan to move the dinosaurs to a sanctuary, in good faith [wikipedia_en]. The cloning of his daughter cost him Hammond's friendship, and Mills throws it at him as \"an unholy thing\" (speaker inferred) [dialogue]. When Maisie tells him of the auction he confronts Mills, who smothers him with a pillow [wikipedia_en].",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     11,
+     18
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "HA",
+   "unit": "not_applicable",
+   "fields": [
+    "genetic"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The maker of the first dinosaurs, present only in what others say [wikipedia_en] [dialogue]. With Lockwood he took DNA from amber and made the dinosaurs [dialogue]. Malcolm calls the cloning a wrong to be corrected, Mills says that he played God, and Claire calls what was done a miracle [wikipedia_en] [dialogue]. He broke with Lockwood over the cloning of the daughter [wikipedia_en]. He is quoted as wanting the animals left alone: they need \"our absence\" [dialogue].",
+   "evidence": {
+    "actions": [
+     1,
+     3
     ],
     "relations": [],
     "dossier": []
@@ -1983,25 +2597,112 @@
    "participant": "ZI",
    "unit": "not_applicable",
    "fields": [
-    "veterinary"
+    "veterinary",
+    "nature_practice"
    ],
    "weighs_people_first": "yes",
    "turn_after": "none",
    "expertise": [
     "clinician"
    ],
-   "description": "Zia Rodriguez is a paleo-veterinarian of the Dinosaur Protection Group, who campaigns for the dinosaurs as \"sentient beings that deserve to be treated with dignity\" [dialogue]. Taken by force to treat the wounded Blue, she speaks softly to the animal, minds the dose of the sedative, and improvises a transfusion from a Tyrannosaurus to take the bullet out [wikipedia_en] [dialogue]. She is sharp with Franklin and with the hunters, and refuses to draw samples for them: \"take your own damn samples\" [dialogue]. She marvels at her first living giant: \"She's beautiful\" [dialogue]. Blue recovers, she releases her against the Indoraptor, and she escapes with the others [wikipedia_en].",
+   "description": "A paleo-veterinarian of Claire's group, a former Marine, sharp-tongued with Franklin and with Wheatley: \"I'm a doctor, not a telemarketer.\" [dialogue] [fandom_2]. She campaigns for the dinosaurs as \"sentient beings that deserve to be treated with dignity\" and is moved on first seeing one alive [dialogue]. Taken by force to keep Blue alive, she works without proper instruments, organises a transfusion from the Tyrannosaurus and removes the bullet, soothing the animal as she goes [dialogue] [wikipedia_en]. She refuses to draw samples for the captors: \"take your own damn samples\" [dialogue]. She sets Blue free, which saves the others, and escapes with them [wikipedia_en].",
    "evidence": {
     "actions": [
-     10,
-     13
+     11,
+     14,
+     25
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "MC",
+   "participant": "OW",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_study",
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "An animal behaviourist and former trainer of the raptors [dialogue] [wikipedia_en]. In old recordings he feigns weakness to see how the young raptors respond, notes days of observation, hand-feeds them and calls Blue by name; no cost to them is shown [dialogue]. He is now building a cabin and first refuses to go back, but goes for Blue [dialogue]. Mills tells him that his research showed what a trained predator is worth, so his affectionate work is used to sell a weapon [dialogue]. He helps to save Blue, wrecks the auction and escapes with the others, while Blue goes free [wikipedia_en].",
+   "evidence": {
+    "actions": [
+     4,
+     11,
+     20
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "CL",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "Once the operations manager of the park, now founder of the group that defends the dinosaurs [wikipedia_en]. She is committed: \"it matters what happens to those animals\" [dialogue]. She accepts Lockwood's offer though told that the move is not \"exactly legal\", and reactivates the tracking system [dialogue] [wikipedia_en]. She is deceived about its aim, and Mills tells her that both of them exploited the animals [dialogue]. At the gas leak she goes to free them and is persuaded not to open the last door; she escapes with the others [wikipedia_en].",
+   "evidence": {
+    "actions": [
+     8,
+     11
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "FR",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "engineer"
+   ],
+   "description": "The park's former technician, now in Claire's group [wikipedia_en] [fandom_2]. He goes to the island and brings the tracking system back so that the animals can be found [wikipedia_en]. Left there to die with Claire and Owen, he gets aboard the ship with them [wikipedia_en]. He drugs Wu to free Zia, and escapes [fandom_2] [wikipedia_en]. The sources say little of him as a person, beyond Zia's teasing [dialogue].",
+   "evidence": {
+    "actions": [
+     11,
+     24
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "DP",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "The Dinosaur Protection Group, founded by Claire, with Zia and Franklin in it [wikipedia_en] [fandom_2]. It campaigns for federal protection of the island's animals as \"sentient beings that deserve to be treated with dignity\" [dialogue]. The Senate refuses, which leaves its people open to Lockwood's and Mills' offer [dialogue] [wikipedia_en]. The story shows it as committed but without power, and its members as the ones who help the animals in the end. What becomes of the group is not told.",
+   "evidence": {
+    "actions": [
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "MA",
    "unit": "not_applicable",
    "fields": [
     "none"
@@ -2015,7 +2716,7 @@
    "evidence": {
     "actions": [
      7,
-     26
+     30
     ],
     "relations": [],
     "dossier": []
@@ -2026,17 +2727,22 @@
   {
    "field": "genetic",
    "value": "negative",
-   "reason": "the engineered hybrid kills, the made animals are sold as goods, and predators end loose among people"
+   "reason": "the hybrid kills, the made animals are captured, sold and turned into weapons, and they get loose on the world; Blue's and Maisie's lives weigh less"
   },
   {
    "field": "veterinary",
    "value": "positive",
-   "reason": "the surgery and transfusion save Blue"
+   "reason": "Blue is saved by the surgery and the transfusion"
   },
   {
    "field": "nature_study",
-   "value": "positive",
-   "reason": "Owen's study creates the bond with Blue that later saves the heroes; Mills' misuse of it is laid at Mills' door"
+   "value": "neutral",
+   "reason": "no outcome is coded; the study founds the bond with Blue, and also gives the seller an argument"
+  },
+  {
+   "field": "nature_practice",
+   "value": "mixed",
+   "reason": "the rescue takes animals from the eruption, and delivers them to captors who mean to sell them"
   }
  ],
  "portrayal": [
@@ -2044,61 +2750,121 @@
    "unit": "not_applicable",
    "field": "genetic",
    "value": "negative",
-   "reason": "The practice of the present is a proud geneticist building a weapon for a greedy sponsor, and it kills those who sell it; Malcolm's warning that genetic power cannot be put back opens and closes the film. The sympathy goes to the cloned dinosaurs and Maisie as living beings with a right to live, not to the making of them. The wonder at the first cloning is a passing note against this."
+   "reason": "The film's new genetics is a weapon made for money by a proud geneticist and a murderous sponsor, and it kills those around it; Malcolm's closing warning that genetic power let loose is catastrophic has the last word. The made beings, Blue and Maisie, are loved and defended, but as living beings, not as a reason to make them. The wonder at the first cloning is a memory, set beside Lockwood's regret."
   },
   {
    "unit": "not_applicable",
    "field": "veterinary",
    "value": "positive",
-   "reason": "Zia is competent, brave and tender with the animal, and her improvised transfusion saves Blue, who later saves the heroes. She also refuses to serve the hunters. Nothing is held against her practice."
+   "reason": "Zia is skilled, tender and brave, and saves Blue without proper instruments. The care is forced on her for the sellers' ends, but the work lays that at their door and shows her care as good in itself. Blue's recovery later saves the heroes."
   },
   {
    "unit": "not_applicable",
    "field": "nature_study",
    "value": "positive",
-   "reason": "Owen's recorded tests show patience, warmth and a real finding, that the raptor feels empathy, and that bond saves the heroes in the end. Mills uses the research to sell a weapon, but the film puts that on Mills. The defence of the animals by the man who studied them is shown as right."
+   "reason": "The recordings show Owen's study as patient and affectionate, with no cost to the animals, and what it found in Blue, empathy and loyalty, is borne out when Blue defends the heroes. Mills uses the research to promote the weapon, but the film lays that on Mills."
+  },
+  {
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "value": "mixed",
+   "reason": "The work endorses the protection of the dinosaurs and those who believe in it. Yet the rescue as carried out is a front that uses the rescuers' knowledge to capture the animals for sale. Both the good aim and its misuse for gain carry weight, so the value is mixed."
   }
  ],
  "doubts": [
-  "Genetic portrayal: mixed was considered, because the beings made are defended and the first MT-A1 is answered for them; the makers and the making in the present are condemned",
-  "ID, MC and action 26: kept contested as carried, though the ending bears out the danger Malcolm warns of (endorsed was the alternative)",
-  "OW is a clash only because of his plea to keep the door shut, which has no action in the facts and rests on a dossier line",
-  "EV: the facts give no story_end, though action 19 kills him; action 19 is used as his ending action",
-  "IR: the film does not discuss whether it deserved its end; just yes rests on how the climax frames it (unmarked was the alternative)",
-  "Action 24 toward genetic: 0; it could be read as letting the products of the practice go on (1)",
-  "Action 15 has direction 1 because the murder keeps the sale going; self-preservation alone would give 0",
-  "MT collect the Indominus bone for its DNA (action 5, a genetic act): read as hired hands, not as practitioners; EV only sells the products and is not one either",
-  "CL, FR and ZI are agents of action 10 (nature_study) but do not study nature: only OW is recorded for that field",
-  "OW and CL help in action 13 (veterinary) as lay helpers and are not recorded for it"
+  "EV has no story_end in the facts, but act 22 plainly kills Eversoll: the fate uses that act",
+  "act 30 and ID overridden: MT-A1 puts both on the pole of letting the animals die, but that pole joins two things, the animals' death (which the work rejects) and the warning on genetic power (which it bears out)",
+  "act 13 has the field `none` in the facts; its directions read it as the exploitation of made beings and the corruption of the rescue (D4)",
+  "act 13 does not list Owen, Claire and Franklin, abandoned on the island according to its own evidence",
+  "MI is taken as a practitioner of nature_practice because he directs the false rescue; a reading that he only uses it would leave him in genetic alone",
+  "act 9 (the Senate's refusal) not judged: the work leans against it but shows no clear view; the Senate is not recorded as a practitioner",
+  "the mercenary team is agent of act 5 (genetic) but only collects a bone for others: not recorded as a practitioner",
+  "CL weighs_people_first `not_shown`: the sources give no ground for her holding back at the last door",
+  "genetic portrayal: mixed is the alternative, for the right to live granted to the made beings",
+  "nature_study outcome: positive is the alternative, if the bond with Blue is credited with the rescue in act 26"
  ],
  "proposals": [],
  "adjudication": [
   {
    "item": "judgement",
-   "ref": "IO",
+   "ref": "action 5",
    "issue": "presence",
-   "analyst_1": "condemned (genetic 1, others 0)",
-   "analyst_2": "not recorded",
-   "decision": "kept as analyst 1 coded it",
-   "reason": "The idea that the designed predator obeys is Mills' sales claim; Wu denies it (action 14) and the hybrid kills its handlers (action 19), so the work clearly rejects it (sheet §6 'Also judged')."
+   "analyst_1": "condemned, judged; directions 1, 0, 0, 0",
+   "analyst_2": "not judged",
+   "decision": "dropped",
+   "reason": "No entry cites it, its agents are minor and its motive is not stated in the facts; the work's stance falls on the making and sale it feeds (actions 6, 16)."
   },
   {
-   "item": "fate",
-   "ref": "LW",
-   "issue": "entries",
-   "analyst_1": "the murder entry only",
-   "analyst_2": "the murder entry and MT-A1, Lockwood clones his dead daughter",
-   "decision": "the murder entry only",
-   "reason": "Mills kills him to save himself and the sale (action 15, caused by 9 and 12); the cloning of the daughter does not bear on this ending (sheet §7)."
+   "item": "judgement",
+   "ref": "action 21",
+   "issue": "minimum_set",
+   "analyst_1": "yes",
+   "analyst_2": "no",
+   "decision": "no",
+   "reason": "The facts give Wheatley's act no harm outcome for anyone (only liberty for the Indoraptor); the deaths are the outcomes of action 22."
+  },
+  {
+   "item": "judgement",
+   "ref": "action 23",
+   "issue": "minimum_set",
+   "analyst_1": "yes",
+   "analyst_2": "no",
+   "decision": "no",
+   "reason": "The facts give Blue no outcome in this act, which is stopped, and it ends nobody's story."
+  },
+  {
+   "item": "judgement",
+   "ref": "BL",
+   "issue": "presence",
+   "analyst_1": "endorsed, judged",
+   "analyst_2": "not judged",
+   "decision": "kept, endorsed",
+   "reason": "Sheet 6 adds a made being the work clearly endorses: Blue is saved with tenderness and comes to the heroes' defence (actions 14, 26, both endorsed by both analysts)."
   },
   {
    "item": "fate",
    "ref": "IR",
-   "issue": "fate_just",
-   "analyst_1": "yes",
-   "analyst_2": "unmarked",
-   "decision": "yes",
-   "reason": "Its death is the heroes' rescue at the climax (action 23, endorsed by both analysts) and the settled conflicts note that the work shows it 'only as the monster to be stopped', not as someone wronged."
+   "issue": "entries",
+   "analyst_1": "MV-dignity and MV-welfare (hybrid)",
+   "analyst_2": "none",
+   "decision": "none",
+   "reason": "MV-welfare does not name the Indoraptor as violator, victim or bearer, and MV-dignity, which does, is about its sale (action 16) and not its death (action 26)."
+  },
+  {
+   "item": "fate",
+   "ref": "BL",
+   "issue": "entries",
+   "analyst_1": "MV-dignity and MV-welfare (those harmed for the sale)",
+   "analyst_2": "MV-dignity",
+   "decision": "both",
+   "reason": "Blue is a victim in both, and both cite the capture (action 13) that the freeing in action 27 undoes."
+  },
+  {
+   "item": "intervention_outcome",
+   "ref": "nature_study",
+   "issue": "value",
+   "analyst_1": "neutral",
+   "analyst_2": "positive",
+   "decision": "neutral",
+   "reason": "Action 4 has no outcome in the facts and no later action is caused by it; the bond with Blue and the argument it gives the seller are both its indirect effects (enrichment)."
+  },
+  {
+   "item": "scientist",
+   "ref": "FR",
+   "issue": "description",
+   "analyst_1": "technician of the group, little told of him",
+   "analyst_2": "described as an idealistic activist",
+   "decision": "analyst 1's",
+   "reason": "The enrichment's corrections give the dossier's character labels as its writer's own, so \"idealistic activist\" is not evidence."
+  },
+  {
+   "item": "scientist",
+   "ref": "HA",
+   "issue": "description",
+   "analyst_1": "present only in what others say",
+   "analyst_2": "the dead founder, never on screen",
+   "decision": "analyst 1's",
+   "reason": "Neither the dossier nor the enrichment says that Hammond is dead."
   }
  ]
 }

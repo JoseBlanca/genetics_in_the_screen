@@ -1,0 +1,190 @@
+{
+  "imdb_id": "tt0301339",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Benson has an innocent bear hunted for his lost sheep",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "FOG",
+        "POACH"
+      ],
+      "victims": [
+        "BEN",
+        "MARK"
+      ],
+      "acts": [
+        13
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          9,
+          13,
+          15,
+          16,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "possession",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "PPROT"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "poachers posing as conservationists take protected bears for a private zoo",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "POACH",
+        "ZOO"
+      ],
+      "victims": [
+        "TWOBEARS"
+      ],
+      "acts": [
+        2,
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          6,
+          14,
+          16
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "POACH works_under ZOO"
+          ],
+          "abstract": [
+            "KPOACH"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Jack forbids Mark to stay with the bear, for his safety",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "the boy's safety near a wild bear",
+          "bearers": [
+            "JACK"
+          ],
+          "acts": [
+            10
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "his choice to befriend the bear and lead it to safety",
+          "bearers": [
+            "MARK"
+          ],
+          "acts": [
+            11
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          8,
+          10,
+          11,
+          15,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "JACK rearing_parent_of MARK"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": [
+              "IFRIEND"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare: Benson's loss of sheep is real, but his charge against this bear is shown false and nobody uncondemned defends the hunt, so no tension (MT-D1)",
+    "MV-welfare claimed_good: the leader Benson's (his sheep); the poachers hunt for the reward and to sell animals (none)",
+    "MV-dignity: the two missing bears are off screen; the entry rests on the poachers, named and shown; alternative MV-freedom",
+    "MT-D2: Jack also simply disbelieves the friendship; his protective aim is read from action 10 and from his warning that animals can hurt the boy",
+    "not coded: Mark telling the bear he cannot go on with it (MT-D1), one moment with no act in the facts"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Benson has an innocent bear hunted for his lost sheep",
+      "issue": "vice",
+      "analyst_1": "recklessness",
+      "analyst_2": "ruthlessness",
+      "decision": "ruthlessness",
+      "reason": "Benson means the harm: he pays 500 dollars to have the bear shot as an obstacle to his flock, after being told it is protected (dossier; actions 5 and 13)."
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "poachers posing as conservationists take protected bears for a private zoo",
+      "issue": "participants",
+      "analyst_1": "victims TWOBEARS and BEN, with the hunt (action 13) among the acts",
+      "analyst_2": "victims TWOBEARS only, acts 2 and 6",
+      "decision": "victims TWOBEARS only, acts 2 and 6",
+      "reason": "The dossier ties only the two missing bears to the private zoo; the hunt for Ben is Benson's paid hunt and is already the MV-welfare entry."
+    }
+  ]
+}

@@ -8,22 +8,35 @@
    "intervention_outcome": "mixed",
    "working": {
     "tier": 1,
-    "pos": 10,
-    "neg": 4,
+    "pos": 9,
+    "neg": 2,
     "elements": [
      1,
-     2,
-     3,
      4,
+     18,
      5,
-     6,
+     3,
      11,
-     12,
-     16,
-     17,
-     19,
-     20,
-     21
+     22,
+     23,
+     20
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 4,
+    "neg": 0,
+    "elements": [
+     11,
+     14,
+     22,
+     23
     ]
    }
   }
@@ -41,39 +54,33 @@
  "identity_stance": "unmarked",
  "scientist_ethics": [
   {
-   "participant": "CH",
+   "participant": "CHAL",
    "fields": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "SUMM",
+   "fields": [
+    "nature_study",
+    "nature_practice"
    ],
    "value": "scrupulous",
    "changes": []
   },
   {
-   "participant": "SU",
+   "participant": "MALONE",
    "fields": [
-    "nature_study"
+    "nature_practice"
    ],
    "value": "scrupulous",
    "changes": []
   },
   {
-   "participant": "MA",
-   "fields": [
-    "nature_study"
-   ],
-   "value": "scrupulous",
-   "changes": []
-  },
-  {
-   "participant": "AG",
-   "fields": [
-    "nature_study"
-   ],
-   "value": "scrupulous",
-   "changes": []
-  },
-  {
-   "participant": "RX",
+   "participant": "ROX",
    "fields": [
     "nature_study"
    ],
@@ -81,7 +88,15 @@
    "changes": []
   },
   {
-   "participant": "GZ",
+   "participant": "AGNES",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "GAZ",
    "fields": [
     "nature_study"
    ],
@@ -91,34 +106,32 @@
  ],
  "practitioners": [
   {
-   "participant": "CH",
+   "participant": "CHAL",
    "field": "nature_study",
    "central": "yes",
    "role": "deployer",
    "research_purpose": [
     "benevolent",
-    "commercial",
     "curiosity"
    ],
-   "purpose_valence": "mixed",
+   "purpose_valence": "positive",
    "framing": "ambivalent",
    "affiliation": "independent",
    "rationale": [
-    "MT-A2: whether to make the plateau known or hide it",
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
+    "MT-A2: telling the world of the plateau would destroy it",
+    "MT-D1: Challenger's fame against the survival of the plateau",
+    "WK: do living dinosaurs exist: Challenger's witness against received science",
     2,
     3,
-    6,
+    5,
     11,
-    12,
-    17,
     20,
-    21,
-    "CH"
+    23,
+    "CHAL"
    ]
   },
   {
-   "participant": "SU",
+   "participant": "SUMM",
    "field": "nature_study",
    "central": "yes",
    "role": "deployer",
@@ -129,52 +142,13 @@
    "framing": "ambivalent",
    "affiliation": "academia",
    "rationale": [
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
-    6,
-    "SU"
+    "WK: do living dinosaurs exist: Challenger's witness against received science",
+    5,
+    "SUMM"
    ]
   },
   {
-   "participant": "MA",
-   "field": "nature_study",
-   "central": "yes",
-   "role": "deployer",
-   "research_purpose": [
-    "benevolent",
-    "curiosity"
-   ],
-   "purpose_valence": "positive",
-   "framing": "hero",
-   "affiliation": "corporation",
-   "rationale": [
-    "MT-A2: whether to make the plateau known or hide it",
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
-    6,
-    20,
-    "MA"
-   ]
-  },
-  {
-   "participant": "AG",
-   "field": "nature_study",
-   "central": "yes",
-   "role": "deployer",
-   "research_purpose": [
-    "benevolent",
-    "curiosity"
-   ],
-   "purpose_valence": "positive",
-   "framing": "hero",
-   "affiliation": "independent",
-   "rationale": [
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
-    6,
-    11,
-    "AG"
-   ]
-  },
-  {
-   "participant": "RX",
+   "participant": "ROX",
    "field": "nature_study",
    "central": "yes",
    "role": "sponsor",
@@ -185,13 +159,13 @@
    "framing": "ambivalent",
    "affiliation": "independent",
    "rationale": [
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
-    6,
-    "RX"
+    "WK: do living dinosaurs exist: Challenger's witness against received science",
+    5,
+    "ROX"
    ]
   },
   {
-   "participant": "GZ",
+   "participant": "GAZ",
    "field": "nature_study",
    "central": "yes",
    "role": "sponsor",
@@ -199,12 +173,88 @@
     "curiosity"
    ],
    "purpose_valence": "neutral",
-   "framing": "neutral",
+   "framing": "villain",
    "affiliation": "corporation",
    "rationale": [
-    "WK: Challenger's claim that prehistoric animals live, against the academy",
-    6,
-    "GZ"
+    "WK: do living dinosaurs exist: Challenger's witness against received science",
+    5,
+    "GAZ"
+   ]
+  },
+  {
+   "participant": "CHAL",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "independent",
+   "rationale": [
+    "MT-A2: telling the world of the plateau would destroy it",
+    "MT-D1: Challenger's fame against the survival of the plateau",
+    11,
+    23,
+    "CHAL"
+   ]
+  },
+  {
+   "participant": "AGNES",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    11,
+    14,
+    "AGNES"
+   ]
+  },
+  {
+   "participant": "MALONE",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "corporation",
+   "rationale": [
+    "MT-A2: telling the world of the plateau would destroy it",
+    "MT-D1: Challenger's fame against the survival of the plateau",
+    14,
+    23,
+    "MALONE"
+   ]
+  },
+  {
+   "participant": "SUMM",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "sponsor",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "ambivalent",
+   "affiliation": "academia",
+   "rationale": [
+    "MT-A2: telling the world of the plateau would destroy it",
+    "MT-D1: Challenger's fame against the survival of the plateau",
+    "WK: do living dinosaurs exist: Challenger's witness against received science",
+    "SUMM"
    ]
   }
  ],
@@ -215,12 +265,15 @@
   "overrides": [],
   "clashes": [
    3,
-   "CH",
-   "SU"
+   "CHAL",
+   "SUMM"
   ],
   "reading_differs": "yes",
   "flags": [
-   "[not_applicable] more than 5 central practitioners (6) (D10)"
+   "practitioner AGNES [not_applicable]: acts in nature_study but is recorded only for nature_practice",
+   "practitioner MALONE [not_applicable]: acts in nature_study but is recorded only for nature_practice",
+   "practitioner MALONE [not_applicable]: role: its nature_practice acts as agent (['conceal', 'free']) match no D11 clause",
+   "practitioner SUMM [not_applicable]: recorded by the analyst with no coded nature_practice act; role taken as sponsor"
   ]
  }
 }

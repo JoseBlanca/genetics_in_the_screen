@@ -1,0 +1,42 @@
+{
+  "imdb_id": "tt0101628",
+  "agent": "scope-b05-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "genetic",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "On TerraCor's station Dr. McCormick made hybrid creatures as a weapon to clear planets and, as they do not reproduce, asked for a natural predator; without it the company has no stated motive to want the Krites and the discovery of the log is lost."
+    },
+    {
+      "field": "nature_practice",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "The intergalactic council forbids the extinction of a species and has the last two Krite eggs collected in a pod; without it Charlie destroys them and there is no film."
+    }
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The plot is an escape from the Krites and from the company that wants them. The Krites are a natural species, not made, but the villains' aim comes from a programme of artificial hybrids built as a weapon, revealed in a log halfway through: genetic, relevant, in the group genetics. The premise comes from an order to preserve the last eggs of a species, which makes nature_practice relevant too.",
+  "evidence": [
+    "[dialogue] \"Of the hybrids, the most successful so far has been the syphalloids.\"",
+    "[dialogue] \"I recommend the continuation of funding in order to locate a naturally existing self-replicating predator species until, and unless the syphalloids prove more viable.\"",
+    "[dialogue] \"you are prohibited from terminating any trans-galactic life-form if it means total extinction of the species.\"",
+    "[dialogue] \"Those two eggs are the last two eggs. The intergalactic council has dispatched a specimen collection pod.\"",
+    "[enrich_1] McCormick \"was conducting research on various alien organisms for use as a bioweapon\""
+  ],
+  "doubts": [
+    {
+      "question": "Is the hybrid programme relevant or a mention, since the hybrids never appear and the Krites are not its product?",
+      "scenes": "The log heard by the crew; TerraCor's offer for the pod; Tetra and Ug demanding the eggs.",
+      "chose": "relevant: it explains the station and why the company wants the eggs, and hearing it makes the crew want to leave."
+    },
+    {
+      "question": "Is the preservation order nature_practice, or a law applied with no knowledge of nature?",
+      "scenes": "The opening: the bio-preservation alarm, Ug's hologram, the eggs put in the pod.",
+      "chose": "nature_practice: protecting a species is an act of the field, and it rests on knowing that these are its last two eggs. It is relevant because it creates the premise. If the knowledge is judged too thin, the field should go; the work stays in scope through genetic."
+    }
+  ]
+}

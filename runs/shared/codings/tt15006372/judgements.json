@@ -1,11 +1,11 @@
 {
  "imdb_id": "tt15006372",
- "analyst": "judgements-b14-adj",
+ "analyst": "judgements-b13-adj",
  "units": [],
  "judgements": [
   {
    "element": "action",
-   "ref": 2,
+   "ref": 1,
    "unit": "not_applicable",
    "value": "endorsed",
    "source": "judged",
@@ -13,12 +13,11 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "a girl with a camera finds what the experts would not believe, and the eagles are saved by it",
+   "reason": "the untrained girl's count proves right and leads to the eagles' protection",
    "evidence": {
     "actions": [
-     2,
-     3,
-     4
+     1,
+     3
     ],
     "relations": [],
     "dossier": []
@@ -34,11 +33,11 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "she speaks out and protection follows, though the journals dismiss her",
+   "reason": "the protection the eagles owe their recovery to",
    "evidence": {
     "actions": [
      3,
-     4
+     6
     ],
     "relations": [],
     "dossier": []
@@ -49,16 +48,21 @@
    "ref": 4,
    "unit": "not_applicable",
    "value": "endorsed",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "the secret of the nesting ground against the new census"
+    }
+   ],
+   "carried_value": "contested",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the protection is the good fruit of her study",
+   "reason": "the work honours the secrecy itself: Alice has guarded the eagles for fifty years and they thrive (4, 6)",
    "evidence": {
     "actions": [
-     3,
-     4
+     4,
+     6
     ],
     "relations": [],
     "dossier": []
@@ -73,22 +77,21 @@
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "contested",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "her fifty years of silence are admired as protecting the eagles",
+   "reason": "her conditions are the terms of the compromise that the happy ending celebrates (5, 13)",
    "evidence": {
     "actions": [
      5,
-     11
+     6,
+     13
     ],
     "relations": [],
-    "dossier": [
-     "\"Alice has been protecting those eagles for 50 years.\""
-    ]
+    "dossier": []
    }
   },
   {
@@ -100,18 +103,17 @@
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "contested",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "her terms are the compromise the ending celebrates: the census goes on and the place stays safe",
+   "reason": "the census is the journey the work celebrates; it finds more eagles, disturbs none and is approved (6, 13)",
    "evidence": {
     "actions": [
      6,
-     10,
-     11
+     13
     ],
     "relations": [],
     "dossier": []
@@ -119,50 +121,22 @@
   },
   {
    "element": "action",
-   "ref": 7,
-   "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "overridden",
-   "entries": [
-    {
-     "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
-    }
-   ],
-   "carried_value": "contested",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "the census is done on Alice's terms, finds more eagles and changes Abby",
-   "evidence": {
-    "actions": [
-     7,
-     10,
-     11
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "action",
-   "ref": 9,
+   "ref": 8,
    "unit": "not_applicable",
    "value": "condemned",
    "source": "carried",
    "entries": [
     {
-     "code": "MV-security",
-     "conflict": "the nesting place given away on the blog"
+     "code": "MV-belonging",
+     "conflict": "Abby's photograph breaks her promise to Alice and Eric"
     }
    ],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the careless post betrays the secret and angers Eric",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     9
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -171,23 +145,20 @@
    "element": "action",
    "ref": 10,
    "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "overridden",
+   "value": "contested",
+   "source": "carried",
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
-   "carried_value": "contested",
+   "carried_value": "not_applicable",
    "clash": "no",
-   "minimum_set": "no",
-   "reason": "the personal report joins both women's stories and wins Alice's approval",
+   "minimum_set": "yes",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     10,
-     11
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -202,9 +173,10 @@
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the guardian's approval settles the conflict",
+   "reason": "repairs the leak and keeps the place safe",
    "evidence": {
     "actions": [
+     9,
      11
     ],
     "relations": [],
@@ -216,15 +188,60 @@
    "ref": 12,
    "unit": "not_applicable",
    "value": "endorsed",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "the secret of the nesting ground against the new census"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the report joins both women's stories and is praised and approved: the compromise celebrated (12, 13)",
+   "evidence": {
+    "actions": [
+     12,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "Alice's approval is the reward and the reconciliation",
+   "evidence": {
+    "actions": [
+     12,
+     13
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "value": "endorsed",
    "source": "judged",
    "entries": [],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "yes",
-   "reason": "the romance's happy ending",
+   "reason": "the happy ending of the romance",
    "evidence": {
     "actions": [
-     12
+     14
     ],
     "relations": [],
     "dossier": []
@@ -239,19 +256,15 @@
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "yes",
-   "reason": "bearer of the knowledge pole, and at fault for the photo that gave the place away; the later value is in the changes",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     7,
-     8,
-     9
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -265,19 +278,19 @@
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "contested",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "admired throughout, and it is for her to settle the conflict",
+   "reason": "an admired pioneer, right in 1971 and right to guard the place, whose approval closes the story (1, 4, 13)",
    "evidence": {
     "actions": [
-     2,
-     5,
-     6,
-     11
+     1,
+     3,
+     4,
+     13
     ],
     "relations": [],
     "dossier": []
@@ -285,90 +298,44 @@
   },
   {
    "element": "participant",
-   "ref": "EC",
-   "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "overridden",
-   "entries": [
-    {
-     "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
-    }
-   ],
-   "carried_value": "contested",
-   "clash": "no",
-   "minimum_set": "yes",
-   "reason": "the romantic hero, whose care for the place is shown as right",
-   "evidence": {
-    "actions": [
-     7,
-     9,
-     12
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "DV",
+   "ref": "ER",
    "unit": "not_applicable",
    "value": "contested",
    "source": "carried",
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "DA",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "he wants a story and sends her out for it, rightly as it turns out, with little thought for the place",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     7,
-     10
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "HR",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "value over the post (MV redeemed); he takes it down",
-   "evidence": {
-    "actions": [
-     9
-    ],
-    "relations": [],
-    "dossier": []
-   }
-  },
-  {
-   "element": "participant",
-   "ref": "ME",
-   "unit": "not_applicable",
-   "value": "condemned",
-   "source": "judged",
-   "entries": [],
-   "carried_value": "not_applicable",
-   "clash": "no",
-   "minimum_set": "no",
-   "reason": "value over passing on the photo (MV redeemed); she stays a loyal friend",
-   "evidence": {
-    "actions": [
-     9,
-     10
-    ],
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -382,17 +349,18 @@
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "carried_value": "contested",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "the good news that the eagles have come back",
+   "reason": "the good news of the story: more eagles than in 1971, told with Alice's approval (6, 12, 13)",
    "evidence": {
     "actions": [
-     7,
-     10
+     6,
+     12,
+     13
     ],
     "relations": [],
     "dossier": []
@@ -400,25 +368,44 @@
   },
   {
    "element": "participant",
-   "ref": "PU",
+   "ref": "KP",
    "unit": "not_applicable",
-   "value": "endorsed",
-   "source": "overridden",
+   "value": "contested",
+   "source": "carried",
    "entries": [
     {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
-   "carried_value": "contested",
+   "carried_value": "not_applicable",
    "clash": "no",
    "minimum_set": "no",
-   "reason": "made right by Alice's full approval",
+   "reason": "none",
    "evidence": {
-    "actions": [
-     10,
-     11
-    ],
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "relation",
+   "ref": "AB works_under DA",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MT-A2",
+     "conflict": "the secret of the nesting ground against the new census"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
     "relations": [],
     "dossier": []
    }
@@ -427,19 +414,35 @@
  "directions": [
   {
    "element": "action",
-   "ref": 2,
+   "ref": 1,
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "a census of the eagles"
+   "reason": "counts the eagles and finds the cause of their decline"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "an act of the study only"
   },
   {
    "element": "action",
    "ref": 3,
    "unit": "not_applicable",
    "field": "nature_study",
+   "direction": 0,
+   "reason": "an act of protection only"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "nature_practice",
    "direction": 1,
-   "reason": "makes the results of the study known to protect the birds"
+   "reason": "protects the eagles by law"
   },
   {
    "element": "action",
@@ -447,7 +450,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "the species is defended because of what the study found"
+   "reason": "the one who studied the eagles defends them"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "protects the nesting place"
   },
   {
    "element": "action",
@@ -455,7 +466,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "one who studied the birds defends them"
+   "reason": "makes the new census possible"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "keeps the place protected"
   },
   {
    "element": "action",
@@ -463,47 +482,111 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "opens the way to the new census, on conditions that protect the birds"
+   "reason": "the new census"
   },
   {
    "element": "action",
-   "ref": 7,
+   "ref": 6,
    "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 1,
-   "reason": "counting and photographing the eagles"
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "an act of the study only"
   },
   {
    "element": "action",
-   "ref": 9,
+   "ref": 8,
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "a bear tracker's report on wildlife, done badly"
+   "reason": "a researcher's careless use of her field photograph: bad practice is still practice"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "gives the place away unawares, not to stop its protection"
   },
   {
    "element": "action",
    "ref": 10,
    "unit": "not_applicable",
    "field": "nature_study",
-   "direction": 1,
-   "reason": "reports the results of the census"
+   "direction": 0,
+   "reason": "a quarrel between two people over a broken promise"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "a quarrel between two people over a broken promise"
   },
   {
    "element": "action",
    "ref": 11,
    "unit": "not_applicable",
    "field": "nature_study",
+   "direction": 0,
+   "reason": "an act of protection only"
+  },
+  {
+   "element": "action",
+   "ref": 11,
+   "unit": "not_applicable",
+   "field": "nature_practice",
    "direction": 1,
-   "reason": "supports making the study known"
+   "reason": "protects the nesting place again"
   },
   {
    "element": "action",
    "ref": 12,
    "unit": "not_applicable",
    "field": "nature_study",
+   "direction": 1,
+   "reason": "reports the census"
+  },
+  {
+   "element": "action",
+   "ref": 12,
+   "unit": "not_applicable",
+   "field": "nature_practice",
    "direction": 0,
-   "reason": "a love story, nothing about the study"
+   "reason": "an act of the study only"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 1,
+   "reason": "approves the report of the study"
+  },
+  {
+   "element": "action",
+   "ref": 13,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "an act of the study only"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a love story, off the field"
+  },
+  {
+   "element": "action",
+   "ref": 14,
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "a love story, off the field"
   },
   {
    "element": "participant",
@@ -511,7 +594,15 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "the ornithologist who does the census"
+   "reason": "the scientist who repeats the census"
+  },
+  {
+   "element": "participant",
+   "ref": "AB",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "her work is the study; she takes part in driving off the bear once"
   },
   {
    "element": "participant",
@@ -519,11 +610,35 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "did the first census and has guarded the birds since"
+   "reason": "made the first census"
   },
   {
    "element": "participant",
-   "ref": "DV",
+   "ref": "AL",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "has protected the eagles for fifty years"
+  },
+  {
+   "element": "participant",
+   "ref": "ER",
+   "unit": "not_applicable",
+   "field": "nature_study",
+   "direction": 0,
+   "reason": "a guide, not one who studies"
+  },
+  {
+   "element": "participant",
+   "ref": "ER",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "drives off the bear and defends the place"
+  },
+  {
+   "element": "participant",
+   "ref": "DA",
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
@@ -531,11 +646,11 @@
   },
   {
    "element": "participant",
-   "ref": "HR",
+   "ref": "DA",
    "unit": "not_applicable",
-   "field": "nature_study",
-   "direction": 1,
-   "reason": "follows and reports on bears"
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "orders the study; the takedown is a single act"
   },
   {
    "element": "participant",
@@ -543,60 +658,80 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "the result of the census"
+   "reason": "the knowledge the census gains"
   },
   {
    "element": "participant",
-   "ref": "PU",
+   "ref": "KE",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 0,
+   "reason": "knowledge of the study only"
+  },
+  {
+   "element": "participant",
+   "ref": "KP",
    "unit": "not_applicable",
    "field": "nature_study",
    "direction": 1,
-   "reason": "making the two censuses known"
+   "reason": "knowledge gained by the study"
+  },
+  {
+   "element": "participant",
+   "ref": "KP",
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "direction": 1,
+   "reason": "knowledge guarded to protect the eagles"
   }
  ],
  "fates": [
   {
    "participant": "AB",
    "unit": "not_applicable",
-   "ending_action": 12,
+   "ending_action": 14,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
-     "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "code": "MV-belonging",
+     "conflict": "Abby's photograph breaks her promise to Alice and Eric"
     },
     {
-     "code": "MV-security",
-     "conflict": "the nesting place given away on the blog"
+     "code": "MT-A2",
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "evidence": {
     "actions": [
-     10,
-     11,
-     12
+     12,
+     13,
+     14
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "EC",
+   "participant": "ER",
    "unit": "not_applicable",
-   "ending_action": 12,
+   "ending_action": 14,
    "fate_earned": "yes",
    "fate_just": "yes",
    "entries": [
     {
+     "code": "MV-belonging",
+     "conflict": "Abby's photograph breaks her promise to Alice and Eric"
+    },
+    {
      "code": "MT-A2",
-     "conflict": "the eagles' nesting place kept secret against the new census"
+     "conflict": "the secret of the nesting ground against the new census"
     }
    ],
    "evidence": {
     "actions": [
-     7,
-     12
+     10,
+     14
     ],
     "relations": [],
     "dossier": []
@@ -608,28 +743,20 @@
    "participant": "AB",
    "unit": "not_applicable",
    "value": "endorsed",
-   "after": 10,
+   "after": 12,
    "because_of": [
-    10,
-    "development"
+    12,
+    13
    ]
   },
   {
-   "participant": "HR",
-   "unit": "not_applicable",
-   "value": "unmarked",
-   "after": 9,
-   "because_of": [
-    "development"
-   ]
-  },
-  {
-   "participant": "ME",
+   "participant": "ER",
    "unit": "not_applicable",
    "value": "endorsed",
-   "after": 9,
+   "after": 14,
    "because_of": [
-    "development"
+    13,
+    14
    ]
   }
  ],
@@ -641,20 +768,18 @@
     "nature_study"
    ],
    "weighs_people_first": "not_shown",
-   "turn_after": 9,
+   "turn_after": 12,
    "expertise": [
     "scientist"
    ],
-   "description": "A wildlife biologist and 'professional ornithologist' who calls herself 'really just a lab girl' and trusts data: 'At least numbers don't lie' [enrich_1] [dialogue]. So dedicated that her work gets in the way of her life [enrich_1], she would rather do the census from her desk and is sent by her boss [dialogue]. In the wild she boasts, needs help and proves resourceful; she climbs to a nest, photographs and counts, and finds more eagles than in 1971 [dialogue]. She accepts Alice's conditions, and when a photo of hers gives the place away she says she has only herself to blame [dialogue]. She writes a personal account that joins Alice's story and hers, which Alice calls outstanding, and she ends in love with Eric [dialogue].",
+   "description": "\"A wildlife biologist\" [enrich_1] and \"a professional ornithologist\" [dialogue], so dedicated that work interferes with her personal life [enrich_1]. She calls herself \"really just a lab girl\", trusts numbers (\"At least numbers don't lie\") and would rather do the census at her desk until her boss sends her out [dialogue]. In the field she needs help but solves the cliff her own way, counts more eagles than in 1971 and handles none of them [dialogue]. Her bear photograph gives the secret place away, and she says she has only herself to blame [dialogue]. She writes the report as a personal account joining Alice's story and hers; Alice calls it outstanding and approves it, and she and Eric declare their love [dialogue].",
    "evidence": {
     "actions": [
      6,
-     7,
      8,
-     9,
-     10,
-     11,
-     12
+     12,
+     13,
+     14
     ],
     "relations": [],
     "dossier": []
@@ -664,28 +789,29 @@
    "participant": "AL",
    "unit": "not_applicable",
    "fields": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
    ],
    "weighs_people_first": "not_shown",
    "turn_after": "none",
    "expertise": [
     "lay"
    ],
-   "description": "An amateur: 'I had no credentials... I was just a kid with a camera' [dialogue]. In 1971, after her boyfriend failed to return from Vietnam, she counted eagles by hand with notes and sketches and named DDT as the culprit; the journals did not believe her, but headlines followed and the eagles were protected [dialogue]. She has guarded the nesting place for fifty years and shares it only on condition that it stay secret and that nothing be published without her approval [dialogue]. Others admire her: Abby calls her an incredible woman and Jaco says she was 'on a journey, searching' [dialogue]. She raised Eric after his mother died [dialogue]. At the end she comes in person to praise Abby's report and approve it [dialogue].",
+   "description": "\"Just a kid with a camera\", without credentials, she went to the nesting ground in 1971 after her boyfriend failed to return from Vietnam [dialogue]. She counted by hand, took notes and sketches, and named DDT as the cause of the eagles' decline; the \"eggheads at the journals\" did not believe her, but headlines followed and the eagles were protected in 1972 [dialogue]. She has guarded the place for fifty years, and lets Abby go only if she keeps it secret and publishes nothing without approval [dialogue]. Jaco says she was \"on a journey, searching\", and Abby calls her an incredible woman [dialogue]. She raised Eric, and at the end she arrives, praises the report and gives full approval [dialogue].",
    "evidence": {
     "actions": [
+     1,
      2,
-     3,
+     4,
      5,
-     6,
-     11
+     13
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "DV",
+   "participant": "DA",
    "unit": "not_applicable",
    "fields": [
     "nature_study"
@@ -695,39 +821,42 @@
    "expertise": [
     "authority"
    ],
-   "description": "Abby's boss at North Star Wildlife [dialogue] [enrich_3]. Seeing her photograph of an eagle, he proposes the new census as a cover story and insists that she go where Alice went rather than work from her desk [dialogue]. Meaghan says he 'walks around the lab, triggering stories', and has launched many reports [dialogue]. He receives Abby's report and Alice's approval at the end [dialogue]. The sources say little of him as a person.",
+   "description": "Abby's boss at the wildlife institute, who sees her photograph of an eagle and proposes the new census as a cover story [dialogue]. He insists that she go where Alice went rather than work from her desk [dialogue]. Meaghan says he walks around the lab triggering stories, calls it pollination, and has launched many reports [dialogue]. His office has the leaked photograph taken down, and he receives the approved report [dialogue].",
    "evidence": {
     "actions": [
-     7,
-     10,
-     11
+     6,
+     11,
+     12,
+     13
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "HR",
+   "participant": "ER",
    "unit": "not_applicable",
    "fields": [
-    "nature_study"
+    "nature_practice"
    ],
    "weighs_people_first": "not_shown",
    "turn_after": "none",
    "expertise": [
-    "not_stated"
+    "lay"
    ],
-   "description": "A colleague called 'the world's best bear tracker', whose Bear Tracker blog has five million followers [dialogue]. Meaghan says he 'is not crawling around in caves, looking for bears' [dialogue]. He posts Abby's bear photo with its coordinates and so gives the eagles' place away, then takes it down [dialogue]. No regret of his is told, and the sources say no more of him.",
+   "description": "Alice's grandson, a fishing guide in summer and an English teacher, not a scientist [dialogue]. He scorns birdwatchers until he learns who sent Abby, then guides her by canoe and on foot, and admits that he has never been to Hidden Canyon [dialogue]. When a bear comes to the camp he directs driving it off with noise, without harm to it [dialogue]. He defends the secret of the place and turns on Abby when it leaks (\"You gave away the location\") [dialogue]. He ends by declaring his love for her [dialogue] [enrich_3].",
    "evidence": {
     "actions": [
-     9
+     7,
+     10,
+     14
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "NI",
+   "participant": "HA",
    "unit": "not_applicable",
    "fields": [
     "nature_study"
@@ -737,17 +866,38 @@
    "expertise": [
     "scientist"
    ],
-   "description": "The North Star Wildlife Institute, where Abby, Davis, Meaghan and Harry work [dialogue] [enrich_1]. It funds the census and lives on stories: 'More stories lead to more funding, and more funding brings in more researchers' [dialogue]. It has no act of its own in the story, and the sources hold no judgement of it.",
+   "description": "A colleague called \"the world's best bear tracker\", who runs the Bear Tracker blog with five million followers [dialogue]. Meaghan says that he \"is not crawling around in caves, looking for bears\" [dialogue]. He posts Abby's bear photograph with its coordinates and then takes it down [dialogue]. The sources do not say that he knew of the promise, nor anything of him as a person.",
    "evidence": {
     "actions": [
-     7
+     9,
+     11
     ],
     "relations": [],
     "dossier": []
    }
   },
   {
-   "participant": "JN",
+   "participant": "AU",
+   "unit": "not_applicable",
+   "fields": [
+    "nature_practice"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The authorities who fully protected the eagles in 1972, after the headlines about their decline [dialogue]. They appear only in Alice's account, as the good result of her study [dialogue]. The sources hold nothing more about them.",
+   "evidence": {
+    "actions": [
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "ME",
    "unit": "not_applicable",
    "fields": [
     "none"
@@ -760,7 +910,7 @@
    "description": "not_applicable",
    "evidence": {
     "actions": [
-     3
+     8
     ],
     "relations": [],
     "dossier": []
@@ -771,7 +921,12 @@
   {
    "field": "nature_study",
    "value": "positive",
-   "reason": "the first census brought the eagles protection and the second shows them recovered; the leak is brief and undone"
+   "reason": "the first count leads to the eagles' protection and the second finds them recovered; the leak is undone"
+  },
+  {
+   "field": "nature_practice",
+   "value": "positive",
+   "reason": "the legal protection and Alice's fifty years of secrecy let the eagles recover"
   }
  ],
  "portrayal": [
@@ -779,128 +934,110 @@
    "unit": "not_applicable",
    "field": "nature_study",
    "value": "positive",
-   "reason": "Studying the eagles is what saved them and what shows that they have come back, and it heals and brings together those who do it. The film sides with a study made on the spot, with respect for the place and for those who guard it, over credentials, desk work and headlines. The leak is a careless misuse that is regretted and undone, and Alice's approval closes the matter."
+   "reason": "Counting eagles saves them in 1971 and shows them thriving fifty years later, and the two women who do it are admired. The film teases the scientist who trusts only numbers and faults her careless photograph, but her journey makes her work better, and Alice approves it. No animal is harmed by the study."
+  },
+  {
+   "unit": "not_applicable",
+   "field": "nature_practice",
+   "value": "positive",
+   "reason": "Protecting the eagles, by law and by silence about their place, is shown as right and as working: there are more of them than in 1971. The leak threatens it and is put right. Those who guard the place are honoured by the ending."
   }
  ],
  "doubts": [
-  "MT-A2: the compromise is celebrated, so most of its elements are overridden to endorsed; only DV keeps contested, and AB as her starting value",
-  "AB: MT-A2 still carries contested to her while the redeemed MV-security carries nothing; kept as the starting value, with the change to endorsed",
-  "AB turn_after 9: her self-blame has no act of its own in the facts",
-  "HR, ME: the entry is redeemed as a whole, but only Abby's regret is shown; their changes rest on the post being taken down and on Meaghan's later support",
-  "acts 5 and 6 directions: they also limit what science may tell; 1 because those who studied the birds defend them",
-  "ME writes stories at the institute but is not shown studying nature: not a practitioner; JC and GR only helped Alice on her journey",
-  "JC becomes a scientist (anthropologist) after act 2 in the facts, with no part in the study afterwards: no record",
-  "that the eagles were saved by Alice's report is told, not shown"
+  "AB: the redeemed MV-belonging carries nothing to her, so MT-A2 alone gives contested, kept as her starting value because the photograph was unwitting, with a change to endorsed",
+  "turn_after of AB is act 12: she blames herself in words that no action codes, and the report is her next act",
+  "MT-A2 compromise carries contested to almost every act; the elements the happy ending plainly honours are overridden (4, 5, 6, 12, AL, KE)",
+  "act 3 toward nature_study: 0 because the facts give it only to nature_practice; as protection that follows from the study it could be 1",
+  "act 8: direction 1 toward nature_study because the facts code it there; as an unwitting slip outside the census it could be 0",
+  "MV-belonging: an unwitting leak is a light case of a violation; act 8 is confirmed as condemned because Eric and Abby both hold it against her",
+  "act 7, driving off the bear, is left out: a brief scare the work takes no stance on",
+  "ER as a practitioner of nature_practice: the bear is one act; kept because he directs it with his own knowledge",
+  "DA and HA have a part in taking the post down (act 11, nature_practice), but that one act does not make them practitioners of the field",
+  "ME taken as no practitioner: a scientist by post, but no study of hers is shown",
+  "veterinary is only a mention (one doubtful line on the eagle Romeo), so nothing is given for it"
  ],
  "proposals": [],
  "adjudication": [
   {
    "item": "judgement",
-   "ref": "AB",
+   "ref": "action 5",
    "issue": "value",
-   "analyst_1": "contested (carried)",
-   "analyst_2": "endorsed (overridden)",
-   "decision": "contested, carried, with a change to endorsed",
-   "reason": "she is a violator of the redeemed MV-security, so her starting value covers the leak and the later one is a change (sheet J4, §8); MT-A2 still carries contested to her"
+   "analyst_1": "endorsed, overridden",
+   "analyst_2": "contested, carried",
+   "decision": "endorsed, overridden",
+   "reason": "Her conditions are the terms of the compromise the happy ending celebrates (sheet §5, fifth case): the place stays secret and she gives the approval she had reserved (action 13)."
+  },
+  {
+   "item": "judgement",
+   "ref": "participant ER",
+   "issue": "value",
+   "analyst_1": "endorsed, overridden",
+   "analyst_2": "contested, carried",
+   "decision": "contested, carried",
+   "reason": "He takes no part in the compromise itself, and his turning on Abby (action 10) is contested for both analysts, so he does not clearly depart from the conflict; the favour he ends in is a change."
+  },
+  {
+   "item": "judgement",
+   "ref": "participant KE",
+   "issue": "value",
+   "analyst_1": "endorsed, overridden",
+   "analyst_2": "contested, carried",
+   "decision": "endorsed, overridden",
+   "reason": "Both analysts endorse the count and the report that hold this knowledge (actions 6 and 12), and Alice praises it at the end (action 13)."
+  },
+  {
+   "item": "judgement",
+   "ref": "action 9",
+   "issue": "presence",
+   "analyst_1": "not listed",
+   "analyst_2": "condemned, judged",
+   "decision": "left out",
+   "reason": "Harry is a minor figure not said to know of the promise (enrichment), and the work lays the blame on Abby, who says she has only herself to blame; the sheet does not require it."
+  },
+  {
+   "item": "direction",
+   "ref": "action 9",
+   "issue": "presence",
+   "analyst_1": "not listed",
+   "analyst_2": "nature_study 1, nature_practice 0",
+   "decision": "left out",
+   "reason": "The action is no longer judged, so it takes no direction."
+  },
+  {
+   "item": "scientist",
+   "ref": "DA",
+   "issue": "value",
+   "analyst_1": "fields nature_study and nature_practice",
+   "analyst_2": "fields nature_study",
+   "decision": "nature_study",
+   "reason": "The enrichment gives him one field, nature_study, which he orders; having one post taken down (action 11) is a single part in the other (sheet §9, someone who helps once)."
+  },
+  {
+   "item": "direction",
+   "ref": "participant DA, nature_practice",
+   "issue": "direction",
+   "analyst_1": "1",
+   "analyst_2": "0",
+   "decision": "0",
+   "reason": "He is not a practitioner of nature_practice: what the work shows him doing is launching the census (action 6)."
   },
   {
    "item": "change",
    "ref": "AB",
+   "issue": "value",
+   "analyst_1": "endorsed after 13",
+   "analyst_2": "endorsed after 12",
+   "decision": "endorsed after 12",
+   "reason": "Her own act, the report that joins Alice's story and hers (action 12), brings the change; Alice's praise (action 13) confirms it."
+  },
+  {
+   "item": "change",
+   "ref": "ER",
    "issue": "presence",
-   "analyst_1": "endorsed after 10",
-   "analyst_2": "none",
-   "decision": "kept, endorsed after 10, because of 10 and development",
-   "reason": "she blames herself for the leak and mends it with the report Alice praises (10; dossier); act 11 is taken out of the causes because it comes after the change"
-  },
-  {
-   "item": "scientist",
-   "ref": "AB",
-   "issue": "weighs_people_first",
-   "analyst_1": "not_shown",
-   "analyst_2": "yes",
-   "decision": "not_shown",
-   "reason": "accepting Alice's conditions is the price of the maps, not a choice between people and the study, and before her turn she is careless with the photo (enrichment)"
-  },
-  {
-   "item": "scientist",
-   "ref": "AB",
-   "issue": "turn_after",
-   "analyst_1": "9",
-   "analyst_2": "10",
-   "decision": "9",
-   "reason": "the regret is her saying that she has only herself to blame, on learning of the leak (enrichment): it has no act of its own, so the last coded act before it is cited"
-  },
-  {
-   "item": "scientist",
-   "ref": "HR",
-   "issue": "turn_after",
-   "analyst_1": "9",
-   "analyst_2": "none",
-   "decision": "none",
-   "reason": "he only takes the post down; no regret of his is told (enrichment; the conflicts file's doubt says the same)"
-  },
-  {
-   "item": "scientist",
-   "ref": "ME",
-   "issue": "presence",
-   "analyst_1": "no record",
-   "analyst_2": "a practitioner of nature_study",
-   "decision": "no record",
-   "reason": "she writes stories and passes on a photo; no source shows her studying nature, and the enrichment does not list her among those who do the work"
-  },
-  {
-   "item": "direction",
-   "ref": "ME",
-   "issue": "presence",
-   "analyst_1": "not listed",
-   "analyst_2": "1",
-   "decision": "dropped",
-   "reason": "she is not a practitioner, so she takes no direction"
-  },
-  {
-   "item": "scientist",
-   "ref": "AB",
-   "issue": "description",
-   "analyst_1": "its own text",
-   "analyst_2": "its own text",
-   "decision": "analyst 2's",
-   "reason": "it says what she accepts from Alice and how she fares in the wild, close to the enrichment"
-  },
-  {
-   "item": "scientist",
-   "ref": "AL",
-   "issue": "description",
-   "analyst_1": "its own text",
-   "analyst_2": "its own text",
-   "decision": "analyst 2's",
-   "reason": "it adds her method and what others say of her, both in the enrichment"
-  },
-  {
-   "item": "scientist",
-   "ref": "DV",
-   "issue": "description",
-   "analyst_1": "its own text",
-   "analyst_2": "its own text",
-   "decision": "analyst 2's",
-   "reason": "it adds how the census came about, and says that the sources hold little of him as a person"
-  },
-  {
-   "item": "scientist",
-   "ref": "HR",
-   "issue": "description",
-   "analyst_1": "its own text",
-   "analyst_2": "its own text",
-   "decision": "analyst 2's",
-   "reason": "it states that no regret of his is told, in line with turn_after none"
-  },
-  {
-   "item": "scientist",
-   "ref": "NI",
-   "issue": "description",
-   "analyst_1": "its own text",
-   "analyst_2": "its own text",
-   "decision": "analyst 1's",
-   "reason": "analyst 2's 'benign workplace, a little hungry for stories' is a reading the sources do not give"
+   "analyst_1": "none (endorsed from the start)",
+   "analyst_2": "endorsed after 14",
+   "decision": "endorsed after 14",
+   "reason": "He starts contested, and the ending settles his quarrel with Abby in his favour when they declare their love (action 14)."
   }
  ]
 }

@@ -1,0 +1,148 @@
+{
+ "imdb_id": "tt0054033",
+ "by_field": [
+  {
+   "field": "medical",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 1,
+    "elements": [
+     10
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 5,
+    "elements": [
+     8,
+     9,
+     5,
+     14,
+     18
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "SE",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "MU",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "FB",
+   "fields": [
+    "medical"
+   ],
+   "value": "indifferent",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "FB",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "malevolent",
+    "revenge"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "medical",
+   "rationale": [
+    10,
+    "FB"
+   ]
+  },
+  {
+   "participant": "SE",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity",
+    "personal"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "independent",
+   "rationale": [
+    "MV-welfare: people killed and fed to the plant",
+    5,
+    8,
+    14,
+    "SE"
+   ]
+  },
+  {
+   "participant": "MU",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity",
+    "personal"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "independent",
+   "rationale": [
+    "MV-welfare: people killed and fed to the plant",
+    9,
+    "MU"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner SE [not_applicable]: acts in medical but is recorded only for nature_practice",
+   "[not_applicable] scientist_ethics SE: turn_after 14 recorded but no violation (torn: no) in the entries; not used",
+   "practitioner MU [not_applicable]: role: its nature_practice acts as agent (['conceal']) match no D11 clause"
+  ]
+ }
+}

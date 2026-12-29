@@ -22,10 +22,11 @@ about.
 | mind, not stated | the same, when the story does not say which profession it is |
 | veterinary | diagnosing, treating, operating on or putting down an animal as its carer |
 | nature_study | {{NATURE_STUDY}} |
+| nature_practice | {{NATURE_PRACTICE}} |
 
 In medicine: {{TREAT_OR_STUDY}}.
 
-In the study of nature: {{NATURE_OR_MEDICINE}}. Not in the field: {{NOT_NATURE}}.
+In the study of nature: {{NATURE_OR_MEDICINE}}. Not in the field: {{NOT_NATURE}}. In its applied knowledge: {{STUDY_OR_PRACTICE}}. Not in the field: {{NOT_PRACTICE}}.
 
 Cloning is genetic only, also when the story shows the pregnancy or an artificial womb. Not in any
 field: raising the dead for any end but curing a patient, making a being out of dead bodies (medical research when somebody experiments to do it; genetic only if the story puts it in genetic terms), impregnation by an
@@ -87,6 +88,7 @@ the characters' names and the words of the fields rather than reading them whole
 | the mind | `psychiatr`, `psycholog`, `psychoanaly`, `therap`, `shrink`, `analyst`, `asylum`, `insane`, `committed`, `hypno`, `lobotom`, `electroshock`, `sedat`, `session` |
 | veterinary | `vet`, `put down`, `put to sleep`, `animal`, `rabies`, `calving` |
 | nature_study | `species`, `specimen`, `zoolog`, `biolog`, `botan`, `natural`, `fossil`, `expedition`, `habitat`, `behavio`, `observ`, `collect`, `extinct`, `insect`, `bird`, `plant` |
+| nature_practice | `crop`, `harvest`, `soil`, `pest`, `poison`, `spray`, `plague`, `exterminat`, `farm`, `ranger`, `park`, `sanctuary`, `endangered`, `poach`, `release`, `wild`, `greenhouse`, `drought` |
 | how usual the practice is | `experiment`, `never been done`, `first time`, `impossible`, `new method`, `routine`, `untested`, `risk`, `legal`, `forbidden` |
 
 **Check the file first.** Subtitle files are often mislabelled (the wrong episode, a remake). Match
@@ -194,6 +196,8 @@ it out from what they do. Then what the sources and dialogue show of:
 - in the study of nature, and in any experiment on animals: what is done to the animal or plant, whether the
   researcher changes something to see what happens or only watches, tags, samples or collects, and what it
   costs the animal (nothing, fright, capture, injury, death);
+- in applied knowledge of nature: what is done to the animals, the plants or the place, with what knowledge and to what end, what it achieves,
+  what it harms, and whether the work or somebody in it blames the practice for the harm;
 - whether they, or others because of what they found, defend a species or a place, and against whom;
 - how other characters speak of them, and how they speak of themselves and their work.
 These are what to look for, not values to assign: write what a scene, a line or a sourced

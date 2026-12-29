@@ -242,8 +242,8 @@ def test_the_order_of_the_fields_is_no_disagreement() -> None:
 def test_the_codes_are_those_of_the_sheet() -> None:
     text = SHEET.read_text(encoding="utf-8")
     sheet_codes = set(re.findall(r"^\| ([ABCDEF]\d+) \|", text, re.MULTILINE))
-    # the sheet's §4: 10 + 10 + 5 + 3 (B10 added by the curator, 2026-12-21) + 5 (E, 2026-12-26) + 2 (F, 2026-12-27)
-    assert len(sheet_codes) == 35
+    # the sheet's §4: 10 + 10 + 5 + 3 (B10 added by the curator, 2026-12-21) + 5 (E, 2026-12-26) + 4 (F, 2026-12-27 and 2026-12-29)
+    assert len(sheet_codes) == 37
     assert {str(code) for code in warning_coding.Code} == sheet_codes | {"other"}
 
 

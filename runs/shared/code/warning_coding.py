@@ -86,6 +86,8 @@ class Code(enum.StrEnum):
     E5 = "E5"
     F1 = "F1"  # F: nature and animals (the curator, 2026-12-27)
     F2 = "F2"
+    F3 = "F3"  # applied knowledge of nature (the curator, 2026-12-29)
+    F4 = "F4"
     OTHER = "other"
 
 

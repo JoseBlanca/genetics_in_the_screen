@@ -1,0 +1,175 @@
+{
+ "imdb_id": "tt0043682",
+ "by_field": [
+  {
+   "field": "veterinary",
+   "count_check": "neutral",
+   "portrayal": "neutral",
+   "intervention_outcome": "neutral",
+   "working": {
+    "tier": "none",
+    "pos": 0,
+    "neg": 0,
+    "elements": []
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 11,
+    "neg": 1,
+    "elements": [
+     1,
+     3,
+     6,
+     9,
+     4,
+     5,
+     7,
+     8,
+     14,
+     16,
+     17,
+     21
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "PA",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "GO",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
+   "participant": "GW",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "VT",
+   "fields": [
+    "veterinary"
+   ],
+   "value": "unmarked",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "VT",
+   "field": "veterinary",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "curiosity"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    20
+   ]
+  },
+  {
+   "participant": "PA",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    "MV-welfare: game shot by the government to protect farms and schemes",
+    1,
+    6,
+    7,
+    8,
+    12,
+    14,
+    "PA"
+   ]
+  },
+  {
+   "participant": "GO",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "villain",
+   "affiliation": "government",
+   "rationale": [
+    "MV-welfare: game shot by the government to protect farms and schemes",
+    1,
+    5,
+    "GO"
+   ]
+  },
+  {
+   "participant": "GW",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "neutral",
+   "affiliation": "independent",
+   "rationale": [
+    12,
+    "GW"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [
+   "PA"
+  ],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner PA [not_applicable]: acts in veterinary but is recorded only for nature_practice",
+   "practitioner GO [not_applicable]: role: its nature_practice acts as agent (['rule']) match no D11 clause"
+  ]
+ }
+}

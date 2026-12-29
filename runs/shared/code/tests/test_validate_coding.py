@@ -816,3 +816,93 @@ def test_the_defence_of_nature_is_asked_of_a_work_that_studies_it():
     assert (filled["defends_nature"], rep.errors) == (vc.NA, [])
     d["defends_nature"] = "yes"
     assert has(check(d), "defends_nature is not_applicable")
+
+
+# ------------------------------------------------- applied knowledge of nature (the curator, 2026-12-28)
+
+def practice(data):
+    """A hired crew sprays a plague of insects, added to the story as a field of its own."""
+    a = nature(data)
+    data["fields"][-1]["field"] = "nature_practice"
+    data["defends_nature"] = vc.NA
+    a.update(field=["nature_practice"], practice_kind=["pest_control"], cost_to_animal="injury_or_death")
+    for facet in vc.FIELD_FACETS:
+        data["context"][facet][-1]["field"] = "nature_practice"
+    for x in a["agents"]:
+        next(p for p in data["participants"] if p["id"] == x).update(expertise=["lay"], profession=["pest_controller"])
+    return a
+
+
+def test_a_practice_on_nature_coded_in_full_has_no_errors():
+    d = load()
+    practice(d)
+    assert check(d).errors == []
+
+
+@pytest.mark.parametrize(("slot", "error"), [
+    ("practice_kind", "missing practice_kind"),
+    ("cost_to_animal", "missing cost_to_animal"),
+])
+def test_a_practice_on_nature_needs_its_kind_and_its_cost(slot, error):
+    d = load()
+    del practice(d)[slot]
+    _, rep = fill_and_check(d)
+    assert has(rep, error)
+
+
+@pytest.mark.parametrize(("value", "error"), [
+    (["hunting"], "'hunting' is not a listed value"),
+    ([vc.NA], "practice_kind is not_applicable on an act of nature_practice"),
+])
+def test_a_wrong_kind_of_practice_is_an_error(value, error):
+    d = load()
+    practice(d)["practice_kind"] = value
+    assert has(check(d), error)
+
+
+def test_the_kind_of_practice_is_asked_only_of_that_field():
+    d = load()
+    a = nature(d)
+    del a["practice_kind"]
+    filled, rep = fill_and_check(d)
+    assert (filled["actions"][-1]["practice_kind"], rep.errors) == ([vc.NA], [])
+    a["practice_kind"] = ["conservation"]
+    assert has(check(d), "practice_kind on an act that is not of nature_practice")
+
+
+def test_one_plant_tended_for_itself_is_a_kind_of_practice():
+    d = load()
+    practice(d)["practice_kind"] = ["one_plant"]
+    assert check(d).errors == []
+
+
+def test_a_coding_settled_before_the_field_existed_is_still_right():
+    d = load()
+    nature(d)
+    for a in d["actions"]:
+        del a["practice_kind"]
+    assert check(d).errors == []
+
+
+def test_whoever_works_on_nature_has_a_profession():
+    d = load()
+    a = practice(d)
+    p = next(p for p in d["participants"] if p["id"] == a["agents"][0])
+    p["profession"] = [vc.NA]
+    assert has(check(d), f"participant {p['id']}: works on nature: needs a profession")
+
+
+def test_an_act_can_study_nature_and_apply_what_is_known():
+    d = load()
+    a = practice(d)
+    a["field"] = ["nature_study", "nature_practice"]
+    d["fields"].append({**d["fields"][-1], "field": "nature_study"})
+    d["defends_nature"] = "no"
+    for facet in vc.FIELD_FACETS:
+        d["context"][facet].append({"field": "nature_study", "value": d["context"][facet][-1]["value"]})
+    assert check(d).errors == []
+
+
+@pytest.mark.parametrize("value", ["farmer_grower", "pest_controller", "ranger_warden", "conservationist", "wildlife_carer", "agronomist", "amateur_practitioner"])
+def test_the_professions_of_those_who_work_on_nature(value):
+    assert value in vc.V["profession"]

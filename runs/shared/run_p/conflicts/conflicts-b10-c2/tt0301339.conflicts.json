@@ -1,0 +1,174 @@
+{
+  "imdb_id": "tt0301339",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Benson has the wrongly blamed bear hunted to be shot",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "FOG",
+        "POACH"
+      ],
+      "victims": [
+        "BEN",
+        "MARK"
+      ],
+      "acts": [
+        13
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          9,
+          13,
+          15,
+          16,
+          17
+        ],
+        "dossier": [
+          "the hunters arrive, the bear roars and protects the boy, and Mark begs them not to shoot"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "possession",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "PPROT"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-dignity",
+      "conflict": "poachers posing as conservationists take protected bears for a private zoo",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "POACH",
+        "ZOO"
+      ],
+      "victims": [
+        "TWOBEARS"
+      ],
+      "acts": [
+        2,
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          6,
+          14,
+          16
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "exploitation",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "POACH works_under ZOO"
+          ],
+          "abstract": [
+            "KPOACH"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Jack forbids Mark the bear for his safety; Mark goes to save it",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Mark's safety from a wild bear and the wilderness",
+          "bearers": [
+            "JACK"
+          ],
+          "acts": [
+            10
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "Mark's choice to befriend the bear and lead it to safety",
+          "bearers": [
+            "MARK"
+          ],
+          "acts": [
+            8,
+            11
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          8,
+          10,
+          11,
+          15,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "JACK rearing_parent_of MARK"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": [
+              "IFRIEND"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare against MT-D1 (the protected bear against Benson's sheep): his loss is real, but the bear is innocent and no one the work backs accepts killing it, so his good stays claimed_good possession",
+    "MV-welfare claimed_good: the leader Benson's (his sheep); the poachers hunt for the reward and the zoo (none)",
+    "MV-dignity against MV-freedom for the bears taken for the zoo: acquired to be kept and shown, so used; the facts record only the loss of liberty",
+    "MV-dignity victims: Ben is hunted by the same men, but no source says they mean him for the zoo, so he is left to the MV-welfare entry",
+    "Mark telling the bear he cannot go on with it (his bond against the bear's safety, MT-D1) is not coded: one moment, and the facts have no act for it",
+    "MT-D2: what Mark's freedom serves is the bear's welfare; coded as freedom because Jack's order blocks his choice for his own protection"
+  ]
+}

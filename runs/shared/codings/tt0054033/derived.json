@@ -1,0 +1,183 @@
+{
+ "imdb_id": "tt0054033",
+ "by_field": [
+  {
+   "field": "genetic",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 2,
+    "elements": [
+     1,
+     19
+    ]
+   }
+  },
+  {
+   "field": "medical",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 1,
+    "elements": [
+     11
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "negative",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 0,
+    "neg": 7,
+    "elements": [
+     7,
+     9,
+     10,
+     17,
+     15,
+     19,
+     6
+    ]
+   }
+  }
+ ],
+ "count_check": "negative",
+ "science_valence": "negative",
+ "overall_portrayal": "negative",
+ "working": {
+  "tier": 1,
+  "pos": 0,
+  "neg": 2,
+  "elements": [
+   1,
+   19
+  ]
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "SE",
+   "fields": [
+    "genetic",
+    "nature_practice"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "MU",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "FA",
+   "fields": [
+    "medical"
+   ],
+   "value": "indifferent",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "SE",
+   "field": "genetic",
+   "central": "no",
+   "role": "creator",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    1,
+    "SE"
+   ]
+  },
+  {
+   "participant": "FA",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "revenge"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "independent",
+   "rationale": [
+    11,
+    "FA"
+   ]
+  },
+  {
+   "participant": "SE",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity",
+    "personal"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-welfare: people killed and fed to the plant",
+    6,
+    9,
+    15,
+    "SE"
+   ]
+  },
+  {
+   "participant": "MU",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "corporation",
+   "rationale": [
+    "MV-welfare: people killed and fed to the plant",
+    10,
+    "MU"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner SE [not_applicable]: acts in medical but is recorded only for genetic, nature_practice",
+   "[not_applicable] scientist_ethics SE: turn_after 15 recorded but no violation (torn: no) in the entries; not used",
+   "practitioner MU [not_applicable]: role: its nature_practice acts as agent (['conceal']) match no D11 clause"
+  ]
+ }
+}

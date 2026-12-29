@@ -84,6 +84,8 @@ is on the thread by S1 (b)/(c): Rhoda acts from the inherited nature the story t
 | a collector shoots rare birds for a museum | `damage`, `nature_study`, `know` or `acquire`, `animal_experiment: no`, `injury_or_death` |
 | a botanist waters seedlings with sea water to see which live | `use`, `nature_study`, `plant_experiment: yes`, `cost_to_animal: not_applicable` |
 | a shark kills a bather; the expert opens a caught shark and says that it is not the one | `damage`, agent the shark, `instinctive`, field `none`; `discover`, `nature_study`, `not_applicable` (found dead); `reveal`, `nature_study` |
+| growers have a plague in the vineyards sprayed by a hired crew | `damage`, `nature_practice`, `pest_control`, purpose `protect` or `preserve`, `injury_or_death` |
+| a girl teaches orphaned geese their migration with an aircraft | `care`, `nature_practice`, `one_animal`, `disturbance` or `none` as the story shows |
 | a doctor helps a dying man to die, as he has asked | `damage`, `medical`, purpose `relieve`, consent `agreed` |
 | a police doctor opens a corpse; a profiler describes the killer | `discover`, field `none` |
 

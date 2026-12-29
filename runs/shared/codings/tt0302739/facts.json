@@ -1,12 +1,8 @@
 {
  "imdb_id": "tt0302739",
  "title": "The Lost World",
- "coder": "facts-b08-c1",
- "central_conflict": "A professor nobody believes leads an expedition to a plateau where prehistoric animals survive, and once he can prove it he must choose between his fame and the survival of the place.",
- "units": [],
- "coding_basis": "complete",
- "amendments": [],
- "proposals": [],
+ "coder": "facts-b10-c1",
+ "central_conflict": "A zoologist nobody believes leads an expedition to a plateau of living dinosaurs, where his party is trapped by a missionary's hatred of the discovery, and must finally choose between his fame and the survival of the place he found.",
  "fields": [
   {
    "field": "medical",
@@ -19,12 +15,19 @@
    "unit": "not_applicable",
    "relevance": "central",
    "identification": "no"
+  },
+  {
+   "field": "nature_practice",
+   "unit": "not_applicable",
+   "relevance": "relevant",
+   "identification": "no"
   }
  ],
  "defends_nature": "yes",
+ "units": [],
  "participants": [
   {
-   "id": "CH",
+   "id": "CHAL",
    "name": "Professor George Challenger",
    "units": [
     "not_applicable"
@@ -55,16 +58,16 @@
    "changes": [],
    "story_end": [
     {
-     "action": 21,
+     "action": 23,
      "fate": "loss"
     }
    ],
    "evidence": [
-    "called \"Professor\"; a zoologist whom Summerlee beat to the Chair of Zoology"
+    "a zoologist whom Summerlee beat to the Chair of Zoology"
    ]
   },
   {
-   "id": "SU",
+   "id": "SUMM",
    "name": "Professor Leo Summerlee",
    "units": [
     "not_applicable"
@@ -91,7 +94,7 @@
     "palaeontologist"
    ],
    "affiliation": "academia",
-   "narrative_role": "supporting",
+   "narrative_role": "protagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
@@ -99,7 +102,7 @@
    ]
   },
   {
-   "id": "MA",
+   "id": "MALONE",
    "name": "Edward Malone",
    "units": [
     "not_applicable"
@@ -123,18 +126,18 @@
     "lay"
    ],
    "profession": [
-    "other"
+    "amateur_practitioner"
    ],
    "affiliation": "corporation",
    "narrative_role": "protagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "reporter; keeps the record"
+    "**Edward Malone**: reporter; keeps the record"
    ]
   },
   {
-   "id": "RX",
+   "id": "ROX",
    "name": "Lord John Roxton",
    "units": [
     "not_applicable"
@@ -161,15 +164,15 @@
     "not_applicable"
    ],
    "affiliation": "not_applicable",
-   "narrative_role": "supporting",
+   "narrative_role": "protagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "Malone writes Roxton's obituary [dialogue], but Roxton is shown alive on the plateau"
+    "**Lord John Roxton**: hunter"
    ]
   },
   {
-   "id": "AG",
+   "id": "AGNES",
    "name": "Agnes Cluny",
    "units": [
     "not_applicable"
@@ -193,18 +196,18 @@
     "lay"
    ],
    "profession": [
-    "amateur_naturalist"
+    "amateur_practitioner"
    ],
    "affiliation": "not_applicable",
-   "narrative_role": "supporting",
+   "narrative_role": "protagonist",
    "changes": [],
    "story_end": [],
    "evidence": [
-    "expert in local medicines and the Indian dialect"
+    "**Agnes Cluny**: expert in local medicines and the Indian dialect"
    ]
   },
   {
-   "id": "KE",
+   "id": "KERR",
    "name": "Reverend Theo Kerr",
    "units": [
     "not_applicable"
@@ -235,16 +238,16 @@
    "changes": [],
    "story_end": [
     {
-     "action": 16,
+     "action": 19,
      "fate": "death"
     }
    ],
    "evidence": [
-    "missionary; opposes Darwin"
+    "**Reverend Theo Kerr**: missionary; opposes Darwin"
    ]
   },
   {
-   "id": "GZ",
+   "id": "GAZ",
    "name": "The Gazette",
    "units": [
     "not_applicable"
@@ -265,7 +268,7 @@
    "sex": "not_applicable",
    "gender": "not_applicable",
    "expertise": [
-    "lay"
+    "not_applicable"
    ],
    "profession": [
     "not_applicable"
@@ -277,7 +280,7 @@
    "evidence": []
   },
   {
-   "id": "TR",
+   "id": "TRIBE",
    "name": "the Indians of the plateau",
    "units": [
     "not_applicable"
@@ -312,8 +315,8 @@
    ]
   },
   {
-   "id": "PU",
-   "name": "the public at the London lecture",
+   "id": "PUBLIC",
+   "name": "the audience of the lectures and the public",
    "units": [
     "not_applicable"
    ],
@@ -329,7 +332,7 @@
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
    "mind": "person",
-   "life_stage": "adult",
+   "life_stage": "mixed",
    "sex": "mixed",
    "gender": "not_applicable",
    "expertise": [
@@ -345,8 +348,48 @@
    "evidence": []
   },
   {
-   "id": "DI",
-   "name": "the dinosaurs and pterosaurs of the plateau",
+   "id": "APES",
+   "name": "the ape-men",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "contested",
+   "life_stage": "mixed",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "freedom"
+    }
+   ],
+   "evidence": [
+    "These creatures are unique, a clear missing link between animal and human, evolution made flesh."
+   ]
+  },
+  {
+   "id": "PTER",
+   "name": "the pterosaurs of the plateau",
    "units": [
     "not_applicable"
    ],
@@ -372,47 +415,14 @@
     "not_applicable"
    ],
    "affiliation": "not_applicable",
-   "narrative_role": "supporting",
-   "changes": [],
-   "story_end": [],
-   "evidence": []
-  },
-  {
-   "id": "PT",
-   "name": "the pterosaur Challenger shoots",
-   "units": [
-    "not_applicable"
-   ],
-   "kind": [
-    "animal"
-   ],
-   "hybrid": "no",
-   "collectivity": "single",
-   "origin": "natural",
-   "genetic_status": [
-    "none"
-   ],
-   "variant_origin": "not_applicable",
-   "knows_origin": "not_applicable",
-   "mind": "sentient",
-   "life_stage": "not_stated",
-   "sex": "not_stated",
-   "gender": "not_applicable",
-   "expertise": [
-    "not_applicable"
-   ],
-   "profession": [
-    "not_applicable"
-   ],
-   "affiliation": "not_applicable",
    "narrative_role": "minor",
    "changes": [],
    "story_end": [],
    "evidence": []
   },
   {
-   "id": "PN",
-   "name": "the young pteranodon brought to London",
+   "id": "PTERA",
+   "name": "the young pteranodon",
    "units": [
     "not_applicable"
    ],
@@ -442,7 +452,7 @@
    "changes": [],
    "story_end": [
     {
-     "action": 18,
+     "action": 21,
      "fate": "freedom"
     }
    ],
@@ -451,26 +461,24 @@
    ]
   },
   {
-   "id": "AP",
-   "name": "the ape-men",
+   "id": "ALLO",
+   "name": "the allosaurs",
    "units": [
     "not_applicable"
    ],
    "kind": [
-    "contested",
-    "human",
     "animal"
    ],
    "hybrid": "no",
-   "collectivity": "population",
+   "collectivity": "group",
    "origin": "natural",
    "genetic_status": [
     "none"
    ],
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
-   "mind": "contested",
-   "life_stage": "mixed",
+   "mind": "sentient",
+   "life_stage": "adult",
    "sex": "not_stated",
    "gender": "not_applicable",
    "expertise": [
@@ -480,21 +488,14 @@
     "not_applicable"
    ],
    "affiliation": "not_applicable",
-   "narrative_role": "supporting",
+   "narrative_role": "antagonist",
    "changes": [],
-   "story_end": [
-    {
-     "action": 14,
-     "fate": "freedom"
-    }
-   ],
-   "evidence": [
-    "These creatures are unique, a clear missing link between animal and human, evolution made flesh."
-   ]
+   "story_end": [],
+   "evidence": []
   },
   {
-   "id": "IN",
-   "name": "the insects Summerlee collects",
+   "id": "DINOS",
+   "name": "the dinosaurs of the plateau",
    "units": [
     "not_applicable"
    ],
@@ -510,7 +511,40 @@
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
    "mind": "sentient",
-   "life_stage": "not_stated",
+   "life_stage": "mixed",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "INSECTS",
+   "name": "the insects Summerlee collects",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
    "sex": "not_stated",
    "gender": "not_applicable",
    "expertise": [
@@ -526,23 +560,23 @@
    "evidence": []
   },
   {
-   "id": "PJ",
-   "name": "the study and exhibition of the plateau's animals",
+   "id": "PLATEAU",
+   "name": "the plateau",
    "units": [
     "not_applicable"
    ],
    "kind": [
-    "thing"
+    "environment"
    ],
    "hybrid": "not_applicable",
    "collectivity": "single",
-   "origin": "not_applicable",
+   "origin": "natural",
    "genetic_status": [
     "not_applicable"
    ],
    "variant_origin": "not_applicable",
    "knows_origin": "not_applicable",
-   "mind": "not_applicable",
+   "mind": "non_sentient",
    "life_stage": "not_applicable",
    "sex": "not_applicable",
    "gender": "not_applicable",
@@ -559,8 +593,8 @@
    "evidence": []
   },
   {
-   "id": "KD",
-   "name": "whether prehistoric animals survive, and where",
+   "id": "KLIFE",
+   "name": "that prehistoric animals still live on the plateau",
    "units": [
     "not_applicable"
    ],
@@ -570,8 +604,8 @@
    "abstract": "knowledge"
   },
   {
-   "id": "KA",
-   "name": "the ape-men as a new species",
+   "id": "KAPES",
+   "name": "what the ape-men are and how they live",
    "units": [
     "not_applicable"
    ],
@@ -581,62 +615,56 @@
    "abstract": "knowledge"
   },
   {
-   "id": "KI",
-   "name": "the insects of the plateau",
+   "id": "IDISC",
+   "name": "a discovery in nature should be brought before the world",
    "units": [
     "not_applicable"
    ],
    "field": [
-    "nature_study"
-   ],
-   "abstract": "knowledge"
-  },
-  {
-   "id": "PX",
-   "name": "making the plateau known and showing its animals",
-   "units": [
-    "not_applicable"
-   ],
-   "field": [
-    "nature_study"
-   ],
-   "abstract": "practice"
-  },
-  {
-   "id": "IK",
-   "name": "the plateau is the Devil's and must be kept from mankind",
-   "units": [
-    "not_applicable"
-   ],
-   "field": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
    ],
    "abstract": "idea",
-   "decided_by": [
-    "not_stated"
-   ],
-   "built_to_test": "no",
-   "claim": "natural_order",
+   "claim": "practice",
    "polarity": "asserts",
-   "borne_out": "mixed"
+   "borne_out": "no",
+   "decided_by": [
+    "circumstances"
+   ],
+   "built_to_test": "yes"
   }
  ],
  "actions": [
   {
    "order": 1,
+   "backstory": "yes",
+   "caused_by": [],
    "agents": [
-    "KE"
+    "KERR"
    ],
    "agency": "intentional",
-   "act": "confine",
+   "act": "conceal",
    "field": [
+    "nature_study"
+   ],
+   "stance": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
     "none"
    ],
    "patients": [
     {
-     "id": "TR",
+     "id": "KLIFE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TRIBE",
      "role": "affected",
-     "consent": "not_stated",
+     "consent": "not_applicable",
      "outcomes": [
       {
        "domain": "liberty",
@@ -646,29 +674,28 @@
      ]
     }
    ],
-   "evidence": "Kerr, \"deranged\" in Summerlee's or Challenger's word, admits having blown the cave up years before",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "backstory": "yes",
    "purpose": [
     "contain"
    ],
    "motive": [
     "belief"
    ],
+   "success": "partly",
    "beneficiary": [
     "not_stated"
    ],
+   "evidence": "Kerr, \"deranged\" in Summerlee's or Challenger's word, admits having blown the cave up years before",
    "evidence_extra": [
     {
      "slot": "patients",
      "quote": "a man it calls the Devil had blocked the cave when the chief was a child"
+    },
+    {
+     "slot": "motive",
+     "quote": "who wrote a book against Darwin and holds that the Earth is 6,000 years old"
     }
    ],
    "unit": "not_applicable",
-   "caused_by": [],
    "by_heredity": "no",
    "by_omission": "no",
    "experimental": "no",
@@ -679,6 +706,9 @@
     "none"
    ],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -689,28 +719,33 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
-   "stance": "not_applicable",
    "defies": [
     "none"
    ]
   },
   {
    "order": 2,
+   "caused_by": [],
    "agents": [
-    "CH"
+    "CHAL"
    ],
    "agency": "intentional",
    "act": "damage",
    "field": [
     "nature_study"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "practice_status": "not_stated",
+   "cost_to_animal": "injury_or_death",
    "patients": [
     {
-     "id": "PT",
+     "id": "PTER",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -722,36 +757,19 @@
      ]
     }
    ],
-   "evidence": "In the Amazon, Professor George Challenger shoots an animal he takes for a pterosaur",
-   "success": "partly",
-   "trait": [
-    "none"
-   ],
-   "practice_status": "established",
-   "cost_to_animal": "injury_or_death",
    "purpose": [
-    "acquire",
-    "know"
+    "not_stated"
    ],
    "motive": [
-    "ambition",
-    "curiosity"
+    "not_stated"
    ],
+   "success": "not_stated",
    "beneficiary": [
-    "CH"
+    "not_stated"
    ],
-   "evidence_extra": [
-    {
-     "slot": "success",
-     "quote": "shows a wing bone from an animal he says died two months before"
-    },
-    {
-     "slot": "motive",
-     "quote": "wants fame \"shoulder to shoulder with Galileo, Newton, Pasteur\""
-    }
-   ],
+   "evidence": "In the Amazon, Professor George Challenger shoots an animal he takes for a pterosaur",
+   "evidence_extra": [],
    "unit": "not_applicable",
-   "caused_by": [],
    "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
@@ -762,6 +780,9 @@
    "instigator": [
     "none"
    ],
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -769,9 +790,6 @@
     "not_applicable"
    ],
    "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -782,57 +800,80 @@
   },
   {
    "order": 3,
+   "caused_by": [
+    2
+   ],
    "agents": [
-    "CH"
+    "CHAL"
    ],
    "agency": "intentional",
    "act": "reveal",
    "field": [
     "nature_study"
    ],
+   "stance": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
    "patients": [
     {
-     "id": "KD",
+     "id": "SUMM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PUBLIC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KLIFE",
      "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     },
     {
-     "id": "SU",
-     "role": "addressee",
+     "id": "CHAL",
+     "role": "affected",
      "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "PU",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
     }
    ],
-   "evidence": "Challenger breaks in, shows a wing bone from an animal he says died two months before, and proposes an expedition; Summerlee calls it a hare-brained chase",
-   "success": "partly",
-   "trait": [
-    "none"
-   ],
-   "stance": "not_applicable",
-   "caused_by": [
-    2
-   ],
    "purpose": [
-    "prove",
-    "acquire"
+    "prove"
    ],
    "motive": [
     "ambition"
    ],
+   "success": "partly",
    "beneficiary": [
-    "CH"
+    "CHAL"
    ],
+   "evidence": "Challenger breaks in, shows a wing bone from an animal he says died two months before, and proposes an expedition; Summerlee calls it a hare-brained chase",
    "evidence_extra": [
     {
+     "slot": "motive",
+     "quote": "wants fame \"shoulder to shoulder with Galileo, Newton, Pasteur\""
+    },
+    {
+     "slot": "patients",
+     "quote": "called an \"attention-seeking charlatan\" by a voice in the hall"
+    },
+    {
      "slot": "success",
-     "quote": "Lord Roxton offers half the cost and The Gazette matches it; Summerlee joins"
+     "quote": "Lord Roxton offers half the cost and The Gazette matches it"
     }
    ],
    "unit": "not_applicable",
@@ -846,7 +887,9 @@
    "instigator": [
     "none"
    ],
-   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -857,9 +900,6 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "defies": [
     "none"
@@ -867,103 +907,29 @@
   },
   {
    "order": 4,
-   "agents": [
-    "KE"
-   ],
-   "agency": "intentional",
-   "act": "argue",
-   "field": [
-    "none"
-   ],
-   "patients": [
-    {
-     "id": "IK",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "CH",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "SU",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "evidence": "Kerr throws it down behind them, calling the place the Devil's",
-   "success": "failed",
-   "trait": [
-    "none"
-   ],
    "caused_by": [
+    1,
     3
    ],
-   "stance": "for",
-   "purpose": [
-    "contain"
-   ],
-   "motive": [
-    "belief"
-   ],
-   "beneficiary": [
-    "not_stated"
-   ],
-   "evidence_extra": [
-    {
-     "slot": "motive",
-     "quote": "who wrote a book against Darwin and holds that the Earth is 6,000 years old"
-    }
-   ],
-   "unit": "not_applicable",
-   "backstory": "no",
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "plant_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "cost_to_animal": "not_applicable",
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 5,
    "agents": [
-    "KE"
+    "KERR"
    ],
    "agency": "intentional",
    "act": "confine",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "patients": [
     {
-     "id": "CH",
+     "id": "CHAL",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "overridden",
      "outcomes": [
       {
        "domain": "liberty",
@@ -973,9 +939,9 @@
      ]
     },
     {
-     "id": "SU",
+     "id": "SUMM",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "overridden",
      "outcomes": [
       {
        "domain": "liberty",
@@ -985,9 +951,9 @@
      ]
     },
     {
-     "id": "MA",
+     "id": "MALONE",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "overridden",
      "outcomes": [
       {
        "domain": "liberty",
@@ -997,9 +963,9 @@
      ]
     },
     {
-     "id": "AG",
+     "id": "ROX",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "overridden",
      "outcomes": [
       {
        "domain": "liberty",
@@ -1009,9 +975,9 @@
      ]
     },
     {
-     "id": "RX",
+     "id": "AGNES",
      "role": "affected",
-     "consent": "not_applicable",
+     "consent": "overridden",
      "outcomes": [
       {
        "domain": "liberty",
@@ -1021,23 +987,18 @@
      ]
     }
    ],
-   "evidence": "they cross a gorge on a felled tree and Kerr throws it down behind them",
-   "success": "partly",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    3
-   ],
    "purpose": [
     "contain"
    ],
    "motive": [
     "belief"
    ],
+   "success": "partly",
    "beneficiary": [
     "not_stated"
    ],
+   "evidence": "they cross a gorge on a felled tree and Kerr throws it down behind them, calling the place the Devil's",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1049,8 +1010,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1061,9 +1024,6 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -1071,61 +1031,69 @@
    ]
   },
   {
-   "order": 6,
+   "order": 5,
+   "caused_by": [
+    3
+   ],
    "agents": [
-    "CH",
-    "SU",
-    "MA",
-    "AG"
+    "CHAL",
+    "SUMM"
    ],
    "agency": "intentional",
    "act": "discover",
    "field": [
     "nature_study"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "practice_status": "unheard_of",
+   "cost_to_animal": "none",
    "patients": [
     {
-     "id": "KD",
-     "role": "topic",
+     "id": "DINOS",
+     "role": "source",
      "consent": "not_applicable",
      "outcomes": []
     },
     {
-     "id": "DI",
+     "id": "PTER",
      "role": "source",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KLIFE",
+     "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     }
    ],
-   "evidence": "On the plateau they see iguanodons, a pterosaur nesting colony and an allosaur",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    3
-   ],
-   "practice_status": "unheard_of",
-   "cost_to_animal": "none",
    "purpose": [
     "know",
     "prove"
    ],
    "motive": [
-    "curiosity",
-    "ambition"
+    "ambition",
+    "curiosity"
    ],
+   "success": "achieved",
    "instigator": [
-    "RX",
-    "GZ"
+    "ROX",
+    "GAZ"
    ],
    "beneficiary": [
-    "CH"
+    "CHAL",
+    "SUMM"
    ],
+   "evidence": "On the plateau they see iguanodons, a pterosaur nesting colony and an allosaur",
    "evidence_extra": [
     {
      "slot": "practice_status",
-     "quote": "\"No one's ever seen a dinosaur.\""
+     "quote": "No one's ever seen a dinosaur."
     },
     {
      "slot": "instigator",
@@ -1140,6 +1108,9 @@
    "animal_experiment": "no",
    "plant_experiment": "no",
    "revealed_late": "no",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1149,7 +1120,79 @@
    "technique_mind": [
     "not_applicable"
    ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "caused_by": [
+    5
+   ],
+   "agents": [
+    "SUMM"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "field": [
+    "nature_study"
+   ],
    "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "practice_status": "established",
+   "cost_to_animal": "disturbance",
+   "patients": [
+    {
+     "id": "INSECTS",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "curiosity"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "SUMM"
+   ],
+   "evidence": "Collects insects (\"New species, as far as I could see\" is said of the lost specimens)",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Field collecting of insects: ordinary for the professors"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "practice_kind": [
+    "not_applicable"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1160,17 +1203,29 @@
   },
   {
    "order": 7,
+   "caused_by": [
+    5
+   ],
    "agents": [
-    "DI"
+    "PTER"
    ],
    "agency": "instinctive",
    "act": "damage",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
    "patients": [
     {
-     "id": "SU",
+     "id": "SUMM",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1182,26 +1237,18 @@
      ]
     }
    ],
-   "evidence": "Summerlee is injured in the pterosaur attack",
-   "success": "not_applicable",
-   "trait": [
-    "none"
-   ],
    "purpose": [
     "not_applicable"
    ],
    "motive": [
     "drive"
    ],
+   "success": "not_applicable",
    "beneficiary": [
     "not_applicable"
    ],
-   "defies": [
-    "not_applicable"
-   ],
-   "caused_by": [
-    6
-   ],
+   "evidence": "Summerlee is injured in the pterosaur attack",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1213,8 +1260,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1225,61 +1274,53 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable"
   },
   {
    "order": 8,
+   "caused_by": [
+    7
+   ],
    "agents": [
-    "SU"
+    "not_stated"
    ],
    "agency": "intentional",
-   "act": "use",
+   "act": "care",
    "field": [
-    "nature_study"
+    "medical"
    ],
-   "patients": [
-    {
-     "id": "KI",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "IN",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
+   "technique": [
+    "not_applicable"
    ],
-   "evidence": "Collects insects (\"New species, as far as I could see\" is said of the lost specimens)",
-   "success": "failed",
+   "technique_care": [
+    "nursing"
+   ],
    "trait": [
     "none"
    ],
-   "practice_status": "established",
-   "cost_to_animal": "not_stated",
-   "purpose": [
-    "know",
-    "acquire"
-   ],
-   "motive": [
-    "curiosity"
-   ],
-   "beneficiary": [
-    "SU"
-   ],
-   "evidence_extra": [
+   "practice_status": "not_stated",
+   "patients": [
     {
-     "slot": "practice_status",
-     "quote": "Field collecting of insects: ordinary for the professors"
+     "id": "SUMM",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
     }
    ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "SUMM"
+   ],
+   "evidence": "the injured Summerlee is looked after",
+   "evidence_extra": [],
    "unit": "not_applicable",
-   "caused_by": [],
    "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
@@ -1290,16 +1331,14 @@
    "instigator": [
     "none"
    ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
-   "technique_care": [
-    "not_applicable"
-   ],
    "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1310,17 +1349,27 @@
   },
   {
    "order": 9,
+   "caused_by": [],
    "agents": [
-    "AP"
+    "APES"
    ],
    "agency": "instinctive",
    "act": "confine",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
    "patients": [
     {
-     "id": "CH",
+     "id": "CHAL",
      "role": "affected",
      "consent": "overridden",
      "outcomes": [
@@ -1332,7 +1381,7 @@
      ]
     },
     {
-     "id": "SU",
+     "id": "SUMM",
      "role": "affected",
      "consent": "overridden",
      "outcomes": [
@@ -1344,26 +1393,18 @@
      ]
     }
    ],
-   "evidence": "meanwhile ape-men carry off the professors",
-   "success": "not_applicable",
-   "trait": [
-    "none"
-   ],
    "purpose": [
     "not_applicable"
    ],
    "motive": [
     "drive"
    ],
+   "success": "not_applicable",
    "beneficiary": [
     "not_applicable"
    ],
-   "defies": [
-    "not_applicable"
-   ],
-   "caused_by": [
-    6
-   ],
+   "evidence": "meanwhile ape-men carry off the professors",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1375,8 +1416,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1387,25 +1430,32 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable"
   },
   {
    "order": 10,
+   "caused_by": [
+    9
+   ],
    "agents": [
-    "RX"
+    "ROX",
+    "TRIBE"
    ],
    "agency": "intentional",
    "act": "damage",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "patients": [
     {
-     "id": "AP",
+     "id": "APES",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1415,27 +1465,156 @@
        "foresight": "intended"
       }
      ]
+    },
+    {
+     "id": "CHAL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SUMM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
     }
-   ],
-   "evidence": "Roxton shoots ape-men and Challenger and Agnes insist the survivors be spared as a new species",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    9
    ],
    "purpose": [
     "protect"
    ],
-   "beneficiary": [
-    "CH",
-    "SU"
+   "motive": [
+    "not_stated"
    ],
+   "success": "achieved",
+   "beneficiary": [
+    "CHAL",
+    "SUMM"
+   ],
+   "evidence": "Indians, descendants of Mendoz's party [enrich_1], help; Roxton shoots ape-men",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 11,
+   "caused_by": [
+    10
+   ],
+   "agents": [
+    "CHAL",
+    "AGNES"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "field": [
+    "nature_study",
+    "nature_practice"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "practice_status": "not_stated",
+   "cost_to_animal": "disturbance",
+   "practice_kind": [
+    "conservation"
+   ],
+   "defies": [
+    "warning"
+   ],
+   "patients": [
+    {
+     "id": "APES",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "TRIBE",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "preserve",
+    "know"
+   ],
+   "motive": [
+    "curiosity",
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "APES"
+   ],
+   "evidence": "Challenger and Agnes insist the survivors be spared as a new species",
    "evidence_extra": [
     {
-     "slot": "purpose",
+     "slot": "practice_kind",
+     "quote": "Challenger, who wants them studied and returned to their environment, forbids the tribe to kill them"
+    },
+    {
+     "slot": "defies",
      "quote": "Calls the ape-men \"dangerous animals\" that need finishing off"
+    },
+    {
+     "slot": "patients",
+     "quote": "You can't just change a whole way of life."
     }
    ],
    "unit": "not_applicable",
@@ -1449,7 +1628,6 @@
    "instigator": [
     "none"
    ],
-   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1459,68 +1637,58 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ],
-   "motive": [
-    "not_stated"
-   ]
+   "stance": "not_applicable"
   },
   {
-   "order": 11,
+   "order": 12,
+   "caused_by": [
+    11
+   ],
    "agents": [
-    "CH",
-    "AG"
+    "CHAL"
    ],
    "agency": "intentional",
-   "act": "care",
+   "act": "discover",
    "field": [
     "nature_study"
    ],
-   "patients": [
-    {
-     "id": "AP",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": [
-      {
-       "domain": "life",
-       "valence": "benefit",
-       "foresight": "intended"
-      }
-     ]
-    }
+   "technique": [
+    "not_applicable"
    ],
-   "evidence": "Roxton shoots ape-men and Challenger and Agnes insist the survivors be spared as a new species",
-   "success": "achieved",
    "trait": [
     "none"
    ],
-   "caused_by": [
-    10
-   ],
    "practice_status": "not_stated",
-   "cost_to_animal": "none",
+   "cost_to_animal": "disturbance",
+   "patients": [
+    {
+     "id": "APES",
+     "role": "source",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KAPES",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
    "purpose": [
-    "protect",
     "know"
    ],
    "motive": [
-    "compassion",
     "curiosity"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "AP"
+    "not_stated"
    ],
+   "evidence": "calls for the ape-men to be preserved as a new species; observes their grieving",
    "evidence_extra": [
     {
-     "slot": "evidence",
+     "slot": "cost_to_animal",
      "quote": "Challenger forbids the killing of the captured ape-men"
     }
    ],
@@ -1535,84 +1703,8 @@
    "instigator": [
     "none"
    ],
-   "technique_reproduction": [
+   "practice_kind": [
     "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "stance": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 12,
-   "agents": [
-    "CH"
-   ],
-   "agency": "intentional",
-   "act": "discover",
-   "field": [
-    "nature_study"
-   ],
-   "patients": [
-    {
-     "id": "KA",
-     "role": "topic",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "AP",
-     "role": "source",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "evidence": "calls for the ape-men to be preserved as a new species; observes their grieving",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    11
-   ],
-   "practice_status": "unheard_of",
-   "cost_to_animal": "none",
-   "purpose": [
-    "know"
-   ],
-   "motive": [
-    "curiosity",
-    "ambition"
-   ],
-   "beneficiary": [
-    "CH"
-   ],
-   "evidence_extra": [
-    {
-     "slot": "motive",
-     "quote": "names things after himself (Pithecanthropus challengeris)"
-    }
-   ],
-   "unit": "not_applicable",
-   "backstory": "no",
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "plant_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
    ],
    "technique_reproduction": [
     "not_applicable"
@@ -1621,9 +1713,6 @@
     "not_applicable"
    ],
    "technique_mind": [
-    "not_applicable"
-   ],
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1634,26 +1723,33 @@
   },
   {
    "order": 13,
+   "caused_by": [
+    11
+   ],
    "agents": [
-    "DI"
+    "ALLO"
    ],
    "agency": "instinctive",
    "act": "damage",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
    "patients": [
     {
-     "id": "TR",
+     "id": "TRIBE",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": []
     }
-   ],
-   "evidence": "After the ape-men bury a young one, their howling draws two allosaurs to the village",
-   "success": "not_applicable",
-   "trait": [
-    "none"
    ],
    "purpose": [
     "not_applicable"
@@ -1661,14 +1757,18 @@
    "motive": [
     "drive"
    ],
+   "success": "not_applicable",
    "beneficiary": [
     "not_applicable"
    ],
-   "defies": [
-    "not_applicable"
+   "evidence": "After the ape-men bury a young one, their howling draws two allosaurs to the village",
+   "evidence_extra": [
+    {
+     "slot": "caused_by",
+     "quote": "Your meddling could have destroyed this village."
+    }
    ],
    "unit": "not_applicable",
-   "caused_by": [],
    "backstory": "no",
    "by_heredity": "no",
    "by_omission": "no",
@@ -1679,8 +1779,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1691,26 +1793,38 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable"
   },
   {
    "order": 14,
+   "caused_by": [
+    11,
+    13
+   ],
    "agents": [
-    "MA",
-    "AG"
+    "MALONE",
+    "AGNES"
    ],
    "agency": "intentional",
    "act": "free",
    "field": [
+    "nature_practice"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
     "none"
+   ],
+   "practice_status": "not_stated",
+   "cost_to_animal": "none",
+   "practice_kind": [
+    "conservation"
    ],
    "patients": [
     {
-     "id": "AP",
+     "id": "APES",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1722,23 +1836,18 @@
      ]
     }
    ],
-   "evidence": "Malone and Agnes release the ape-men and Roxton and Malone kill the dinosaurs",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    13
-   ],
    "purpose": [
     "protect"
    ],
    "motive": [
-    "compassion"
+    "not_stated"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "AP"
+    "APES"
    ],
+   "evidence": "Malone and Agnes release the ape-men and Roxton and Malone kill the dinosaurs",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1750,8 +1859,6 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
-   "cost_to_animal": "not_applicable",
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1759,10 +1866,6 @@
     "not_applicable"
    ],
    "technique_mind": [
-    "not_applicable"
-   ],
-   "practice_status": "not_applicable",
-   "technique": [
     "not_applicable"
    ],
    "expression": "not_applicable",
@@ -1773,18 +1876,27 @@
   },
   {
    "order": 15,
+   "caused_by": [
+    13
+   ],
    "agents": [
-    "RX",
-    "MA"
+    "ROX",
+    "MALONE"
    ],
    "agency": "intentional",
    "act": "damage",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "patients": [
     {
-     "id": "DI",
+     "id": "ALLO",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1796,20 +1908,18 @@
      ]
     }
    ],
-   "evidence": "Malone and Agnes release the ape-men and Roxton and Malone kill the dinosaurs",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    13
-   ],
    "purpose": [
     "protect"
    ],
-   "beneficiary": [
-    "TR"
+   "motive": [
+    "not_stated"
    ],
+   "success": "achieved",
+   "beneficiary": [
+    "TRIBE"
+   ],
+   "evidence": "Malone and Agnes release the ape-men and Roxton and Malone kill the dinosaurs",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1821,8 +1931,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1833,65 +1945,97 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
     "none"
-   ],
-   "motive": [
-    "not_stated"
    ]
   },
   {
    "order": 16,
+   "caused_by": [
+    1,
+    4
+   ],
    "agents": [
-    "KE"
+    "SUMM"
    ],
    "agency": "intentional",
-   "act": "damage",
+   "act": "free",
    "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
     "none"
    ],
    "patients": [
     {
-     "id": "SU",
+     "id": "SUMM",
      "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": []
-    },
-    {
-     "id": "KE",
-     "role": "affected",
-     "consent": "not_applicable",
+     "consent": "agreed",
      "outcomes": [
       {
-       "domain": "life",
-       "valence": "harm",
-       "foresight": "unforeseen"
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CHAL",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "MALONE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AGNES",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
       }
      ]
     }
    ],
-   "evidence": "he draws a revolver, Summerlee struggles with him and Kerr is shot dead",
-   "success": "failed",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    5
-   ],
    "purpose": [
-    "contain"
+    "evade"
    ],
    "motive": [
-    "belief"
+    "liberty"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "not_stated"
+    "SUMM",
+    "CHAL",
+    "MALONE",
+    "AGNES"
    ],
+   "evidence": "Summerlee clears the cave with an explosive of guano and charcoal",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -1903,8 +2047,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -1915,9 +2061,6 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -1926,17 +2069,259 @@
   },
   {
    "order": 17,
+   "caused_by": [
+    13
+   ],
    "agents": [
-    "CH"
+    "APES"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ROX",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "evidence": "the tribe turns on them and an ape-man stabs Roxton, who stays behind",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "caused_by": [
+    1,
+    16
+   ],
+   "agents": [
+    "KERR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SUMM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "CHAL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence": "he draws a revolver, Summerlee struggles with him and Kerr is shot dead",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 19,
+   "caused_by": [
+    18
+   ],
+   "agents": [
+    "SUMM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "field": [
+    "none"
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KERR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "SUMM",
+    "CHAL"
+   ],
+   "evidence": "he draws a revolver, Summerlee struggles with him and Kerr is shot dead",
+   "evidence_extra": [],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "animal_experiment": "no",
+   "plant_experiment": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
+   "technique_reproduction": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "practice_status": "not_applicable",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 20,
+   "caused_by": [
+    3,
+    5
+   ],
+   "agents": [
+    "CHAL"
    ],
    "agency": "intentional",
    "act": "use",
    "field": [
     "nature_study"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "practice_status": "unheard_of",
+   "cost_to_animal": "disturbance",
    "patients": [
     {
-     "id": "PN",
+     "id": "PTERA",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -1946,36 +2331,20 @@
        "foresight": "intended"
       }
      ]
-    },
-    {
-     "id": "PU",
-     "role": "affected",
-     "consent": "not_applicable",
-     "outcomes": []
     }
    ],
-   "evidence": "At his lecture Challenger shows a young pteranodon, which escapes through a window",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    3,
-    6
-   ],
-   "practice_status": "unheard_of",
-   "cost_to_animal": "disturbance",
    "purpose": [
-    "prove",
-    "spectacle"
+    "prove"
    ],
    "motive": [
     "ambition",
     "reputation"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "CH"
+    "CHAL"
    ],
+   "evidence": "At his lecture Challenger shows a young pteranodon, which escapes through a window",
    "evidence_extra": [
     {
      "slot": "practice_status",
@@ -1993,6 +2362,9 @@
    "instigator": [
     "none"
    ],
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -2002,9 +2374,6 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable",
    "defies": [
@@ -2012,18 +2381,30 @@
    ]
   },
   {
-   "order": 18,
+   "order": 21,
+   "caused_by": [
+    20
+   ],
    "agents": [
-    "PN"
+    "PTERA"
    ],
    "agency": "instinctive",
    "act": "free",
    "field": [
     "none"
    ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "defies": [
+    "not_applicable"
+   ],
    "patients": [
     {
-     "id": "PN",
+     "id": "PTERA",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -2035,26 +2416,18 @@
      ]
     }
    ],
-   "evidence": "shows a young pteranodon, which escapes through a window",
-   "success": "not_applicable",
-   "trait": [
-    "none"
-   ],
    "purpose": [
     "not_applicable"
    ],
    "motive": [
     "drive"
    ],
+   "success": "not_applicable",
    "beneficiary": [
     "not_applicable"
    ],
-   "defies": [
-    "not_applicable"
-   ],
-   "caused_by": [
-    17
-   ],
+   "evidence": "At his lecture Challenger shows a young pteranodon, which escapes through a window",
+   "evidence_extra": [],
    "unit": "not_applicable",
    "backstory": "no",
    "by_heredity": "no",
@@ -2066,8 +2439,10 @@
    "instigator": [
     "none"
    ],
-   "evidence_extra": [],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -2078,61 +2453,63 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "stance": "not_applicable"
   },
   {
-   "order": 19,
+   "order": 22,
+   "caused_by": [
+    20
+   ],
    "agents": [
-    "MA",
-    "SU"
+    "MALONE",
+    "SUMM"
    ],
    "agency": "intentional",
    "act": "argue",
    "field": [
     "none"
    ],
+   "stance": "against",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
    "patients": [
     {
-     "id": "PX",
-     "role": "topic",
+     "id": "CHAL",
+     "role": "addressee",
      "consent": "not_applicable",
      "outcomes": []
     },
     {
-     "id": "CH",
-     "role": "addressee",
+     "id": "IDISC",
+     "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     }
    ],
-   "evidence": "persuaded by Malone and Summerlee that the plateau would be destroyed, he says it was all a hoax",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    17
-   ],
-   "stance": "against",
    "purpose": [
     "protect"
    ],
    "motive": [
     "conscience"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "DI",
-    "AP",
-    "TR"
+    "PLATEAU"
    ],
+   "evidence": "persuaded by Malone and Summerlee that the plateau would be destroyed, he says it was all a hoax",
    "evidence_extra": [
     {
-     "slot": "evidence",
-     "quote": "They'll be freaks in a sideshow."
+     "slot": "caused_by",
+     "quote": "McArdle says no expense will be spared to bring the creatures over, on behalf of The Gazette's owner"
+    },
+    {
+     "slot": "motive",
+     "quote": "We brought disaster to them."
     }
    ],
    "unit": "not_applicable",
@@ -2147,6 +2524,9 @@
     "none"
    ],
    "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "not_applicable"
+   ],
    "technique_reproduction": [
     "not_applicable"
    ],
@@ -2157,114 +2537,64 @@
     "not_applicable"
    ],
    "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
    "expression": "not_applicable",
    "defies": [
     "none"
    ]
   },
   {
-   "order": 20,
+   "order": 23,
+   "caused_by": [
+    22
+   ],
    "agents": [
-    "CH",
-    "MA"
+    "CHAL",
+    "MALONE"
    ],
    "agency": "intentional",
    "act": "conceal",
    "field": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
+   ],
+   "stance": "not_applicable",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "cost_to_animal": "not_applicable",
+   "practice_kind": [
+    "conservation"
    ],
    "patients": [
     {
-     "id": "KD",
+     "id": "PUBLIC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KLIFE",
      "role": "topic",
      "consent": "not_applicable",
      "outcomes": []
     },
     {
-     "id": "PU",
-     "role": "addressee",
-     "consent": "not_applicable",
-     "outcomes": []
-    }
-   ],
-   "evidence": "he says it was all a hoax, and Malone says his reports were a novel",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "stance": "not_applicable",
-   "caused_by": [
-    19
-   ],
-   "purpose": [
-    "protect"
-   ],
-   "motive": [
-    "conscience"
-   ],
-   "beneficiary": [
-    "DI",
-    "AP",
-    "TR"
-   ],
-   "evidence_extra": [
-    {
-     "slot": "purpose",
-     "quote": "then calls it a hoax to protect the plateau"
-    }
-   ],
-   "unit": "not_applicable",
-   "backstory": "no",
-   "by_heredity": "no",
-   "by_omission": "no",
-   "experimental": "no",
-   "animal_experiment": "no",
-   "plant_experiment": "no",
-   "revealed_late": "no",
-   "instigator": [
-    "none"
-   ],
-   "cost_to_animal": "not_applicable",
-   "technique_reproduction": [
-    "not_applicable"
-   ],
-   "technique_care": [
-    "not_applicable"
-   ],
-   "technique_mind": [
-    "not_applicable"
-   ],
-   "practice_status": "not_applicable",
-   "technique": [
-    "not_applicable"
-   ],
-   "expression": "not_applicable",
-   "defies": [
-    "none"
-   ]
-  },
-  {
-   "order": 21,
-   "agents": [
-    "CH"
-   ],
-   "agency": "intentional",
-   "act": "halt",
-   "field": [
-    "nature_study"
-   ],
-   "patients": [
-    {
-     "id": "PJ",
+     "id": "PLATEAU",
      "role": "affected",
      "consent": "not_applicable",
-     "outcomes": []
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
     },
     {
-     "id": "CH",
+     "id": "CHAL",
      "role": "affected",
      "consent": "not_applicable",
      "outcomes": [
@@ -2274,37 +2604,36 @@
        "foresight": "foreseen"
       }
      ]
+    },
+    {
+     "id": "GAZ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
     }
    ],
-   "evidence": "sacrificing his reputation and success",
-   "success": "achieved",
-   "trait": [
-    "none"
-   ],
-   "caused_by": [
-    19
-   ],
-   "practice_status": "unheard_of",
-   "cost_to_animal": "none",
    "purpose": [
-    "protect"
+    "protect",
+    "preserve"
    ],
    "motive": [
     "conscience"
    ],
+   "success": "achieved",
    "beneficiary": [
-    "DI",
-    "AP",
-    "TR"
+    "PLATEAU"
    ],
+   "evidence": "he says it was all a hoax, and Malone says his reports were a novel",
    "evidence_extra": [
     {
-     "slot": "evidence",
-     "quote": "ends by denying his discovery"
-    },
-    {
      "slot": "patients",
-     "quote": "it is planned by a newspaper owner to exhibit more"
+     "quote": "\"sacrificing his reputation and success\""
     }
    ],
    "unit": "not_applicable",
@@ -2327,11 +2656,8 @@
    "technique_mind": [
     "not_applicable"
    ],
-   "technique": [
-    "not_applicable"
-   ],
+   "practice_status": "not_applicable",
    "expression": "not_applicable",
-   "stance": "not_applicable",
    "defies": [
     "none"
    ]
@@ -2339,43 +2665,45 @@
  ],
  "relations": [
   {
-   "a": "CH",
+   "a": "SUMM",
    "relation": "rival_of",
-   "b": "SU",
+   "b": "CHAL",
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
-   "evidence": "a zoologist whom Summerlee beat to the Chair of Zoology"
+   "evidence": "rival, holder of the chair"
   },
   {
-   "a": "MA",
+   "a": "MALONE",
    "relation": "works_under",
-   "b": "GZ",
+   "b": "GAZ",
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
-   "evidence": "Edward Malone, an obituary writer at The Gazette"
+   "evidence": "Edward Malone, an obituary writer at The Gazette, is sent to a lecture at the Natural History Museum"
   },
   {
-   "a": "KE",
+   "a": "KERR",
    "relation": "rearing_parent_of",
-   "b": "AG",
+   "b": "AGNES",
    "known_at_start": "known",
    "revealed_late": "no",
    "changes": [],
    "evidence": "Agnes Cluny, born of botanist parents, and her guardian, the Reverend Kerr"
   },
   {
-   "a": "MA",
+   "a": "MALONE",
    "relation": "partner_of",
-   "b": "AG",
-   "known_at_start": "not_applicable",
+   "b": "AGNES",
+   "known_at_start": "known",
    "revealed_late": "no",
    "changes": [
     {
      "status": "begins",
-     "after": 21,
-     "because_of": "not_stated"
+     "after": 23,
+     "because_of": [
+      "not_stated"
+     ]
     }
    ],
    "evidence": "Malone and Agnes declare their love"
@@ -2384,9 +2712,36 @@
  "context": {
   "based_on_real_events": "fiction",
   "time": "past",
-  "regime": "exceptional",
-  "access": "not_applicable",
-  "realism": "impossible",
+  "regime": [
+   {
+    "field": "nature_study",
+    "value": "exceptional"
+   },
+   {
+    "field": "nature_practice",
+    "value": "clandestine"
+   }
+  ],
+  "access": [
+   {
+    "field": "nature_study",
+    "value": "not_applicable"
+   },
+   {
+    "field": "nature_practice",
+    "value": "not_applicable"
+   }
+  ],
+  "realism": [
+   {
+    "field": "nature_study",
+    "value": "impossible"
+   },
+   {
+    "field": "nature_practice",
+    "value": "impossible"
+   }
+  ],
   "register": [
    "dramatic"
   ],
@@ -2394,60 +2749,76 @@
    "none"
   ]
  },
+ "coding_basis": "complete",
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "omits the concrete threat to the plateau",
+   "quote": "persuaded by Malone and Summerlee that the plateau would be destroyed, he says it was all a hoax",
+   "replacement": "Told that The Gazette's owner will spare no expense to bring the creatures over, and persuaded by Malone and Summerlee that the plateau would be destroyed, he says it was all a hoax"
+  },
+  {
+   "field": "plot",
+   "problem": "omits that the attack on the village is blamed on Challenger's protection of the ape-men",
+   "quote": "their howling draws two allosaurs to the village",
+   "replacement": "their howling draws two allosaurs to the village, and Challenger's protection of the ape-men is blamed for it"
+  }
+ ],
+ "proposals": [],
  "doubts": [
   {
-   "where": "AP, kind and mind",
-   "chosen": "contested",
-   "alternative": "animal, sentient",
-   "why": "Challenger calls them a missing link between animal and human; Roxton calls them dangerous animals"
-  },
-  {
-   "where": "action 9, agency",
+   "where": "actions 9 and 17, agency of the ape-men",
    "chosen": "instinctive",
    "alternative": "intentional",
-   "why": "the ape-men's mind is left open; their aim in carrying off the professors is not stated"
+   "why": "the story calls them a link between animal and human; they bury their dead and one uses a blade, but nothing says that they deliberate"
   },
   {
-   "where": "actions 20 and 21",
-   "chosen": "a conceal and a halt",
-   "alternative": "one conceal",
-   "why": "the lie to the public is also the renunciation of the discovery and of further study and display"
+   "where": "APES, kind and mind",
+   "chosen": "animal, contested",
+   "alternative": "human and animal, person",
+   "why": "Challenger wants them spared as a new species between animal and human, Roxton calls them dangerous animals"
   },
   {
-   "where": "action 14, field",
-   "chosen": "none",
-   "alternative": "nature_study",
-   "why": "Malone and Agnes defend the ape-men, but the release is not an act of study"
+   "where": "action 1, act",
+   "chosen": "conceal",
+   "alternative": "confine",
+   "why": "closing the cave hides the place and also shuts its people in"
   },
   {
-   "where": "the clearing of the cave and the ape-man's stabbing of Roxton",
-   "chosen": "left out",
-   "alternative": "a free by SU and a damage by AP",
-   "why": "the escape and the fight with the tribe follow from Kerr's trap, not from the study; Roxton survives"
+   "where": "action 2, field",
+   "chosen": "nature_study",
+   "alternative": "none",
+   "why": "why he shot it is not said; he uses its bone as proof"
   },
   {
-   "where": "action 16, agents",
-   "chosen": "KE",
-   "alternative": "KE and SU",
-   "why": "the shot goes off in the struggle; the dossier does not say who fired"
+   "where": "action 17, caused_by",
+   "chosen": "[13]",
+   "alternative": "[14]",
+   "why": "what set the tribe and the ape-man on the party is not told beyond the blame for the attack"
   },
   {
-   "where": "action 8",
-   "chosen": "use",
-   "alternative": "damage",
-   "why": "whether the collected insects were killed is not stated"
+   "where": "action 13, outcomes",
+   "chosen": "none listed",
+   "alternative": "life harm to the tribe",
+   "why": "the chief dies about then, but the dossier does not say from what"
   },
   {
-   "where": "RX, story_end",
-   "chosen": "[]",
-   "alternative": "loss or gain",
-   "why": "he stays on the plateau with the chief's daughter; his survival comes only from two sources"
+   "where": "action 23",
+   "chosen": "conceal",
+   "alternative": "a separate halt",
+   "why": "the denial also ends the newspaper's plan and the study of the plateau; one act, so no second action"
   },
   {
-   "where": "number of actions",
-   "chosen": "21",
+   "where": "context, realism of nature_practice",
+   "chosen": "impossible",
+   "alternative": "real",
+   "why": "hiding or sparing is possible in itself, but its object is surviving prehistoric life"
+  },
+  {
+   "where": "actions",
+   "chosen": "23",
    "alternative": "about 15",
-   "why": "a two-part film of 145 minutes; the strands of the ape-men, Kerr and London are all on the thread"
+   "why": "a two-part film of 145 minutes with two driving fields; captures and escapes link the acts of both"
   }
  ]
 }

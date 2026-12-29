@@ -1,0 +1,192 @@
+{
+ "imdb_id": "tt0386651",
+ "by_field": [
+  {
+   "field": "medical",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 0,
+    "elements": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 8,
+    "neg": 1,
+    "elements": [
+     2,
+     3,
+     4,
+     10,
+     11,
+     13,
+     14,
+     17
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "RI",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "PT",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "ST",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "VT",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "HS",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "VT",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "criminal",
+   "rationale": [
+    8
+   ]
+  },
+  {
+   "participant": "HS",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "medical",
+   "rationale": [
+    9
+   ]
+  },
+  {
+   "participant": "RI",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "other",
+   "rationale": [
+    "MT-D1: saving the antelope at the cost of the patrol's own lives and homes",
+    2,
+    4,
+    "RI"
+   ]
+  },
+  {
+   "participant": "PT",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "other",
+   "rationale": [
+    "MT-D1: saving the antelope at the cost of the patrol's own lives and homes",
+    2,
+    4,
+    "PT"
+   ]
+  },
+  {
+   "participant": "ST",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "ambivalent",
+   "affiliation": "government",
+   "rationale": [
+    17,
+    "ST"
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [],
+  "clashes": [
+   "RI"
+  ],
+  "reading_differs": "no",
+  "flags": [
+   "practitioner PT [not_applicable]: acts in medical but is recorded only for nature_practice",
+   "practitioner ST [not_applicable]: role: its nature_practice acts as agent (['rule']) match no D11 clause"
+  ]
+ }
+}

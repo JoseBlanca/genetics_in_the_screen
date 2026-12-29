@@ -1,0 +1,64 @@
+{
+  "imdb_id": "tt2108057",
+  "agent": "scope-b16-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Annie's doctor testifies to her dissociative state and the medication she refused, and she accepts three years in a psychiatric ward instead of prison. Without it the defence and the outcome of her case change."
+    },
+    {
+      "field": "nature_study",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Natalie, who studied primatology, observes, tests with an iPad and films the gorilla, and testifies to what he understands. Without it the case for his personhood has no evidence."
+    },
+    {
+      "field": "nature_practice",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Natalie shelters the escaped gorilla and fights to move him to a sanctuary, from what is known of the social life gorillas need. Without it there is no guardianship case."
+    },
+    {
+      "field": "genetic",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "The gorilla's lawyers argue that human and ape DNA are a 98% match. Without the line the plot stands."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "The zoo's lawyer cites research on apes to cure leukaemia. Without it the plot stands."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "Two court cases run side by side. Annie's turns on her doctor's testimony and ends in a psychiatric ward (psychiatric, relevant). The gorilla's rests on Natalie's observation of his mind and on her wish to give him the social life his species needs (nature_study and nature_practice, relevant). DNA and ape research are lines of argument in court.",
+  "evidence": [
+    "[dialogue] \"It's an extremely complicated dissociative state.\" ... \"Have you suggested, perhaps, some medication\" ... \"I have. She doesn't want it.\"",
+    "[dialogue] \"The DA has offered three years at Summit. You wouldn't even have to go to prison.\" \"A psych ward?!\"",
+    "[dialogue] \"She studied primatology in college, she's been the primary caretaker of this gorilla.\"",
+    "[dialogue] \"In the wild, gorillas lead extremely social lives. ... In your zoo, he sits alone all day and does nothing.\""
+  ],
+  "doubts": [
+    {
+      "question": "Is Annie's doctor a psychiatrist, or is the profession not stated?",
+      "scenes": "His testimony: 'Thank you, doctor', the medication he suggested; later the psych ward.",
+      "chose": "psychiatric: no profession is stated, but the sheet sends a psychiatric institution and drugs for the mind to psychiatric; mind_not_stated was the alternative."
+    },
+    {
+      "question": "Is Natalie's observation of the gorilla nature_study, or affection for an animal?",
+      "scenes": "The iPad, the video shown in court, her testimony on what he learned.",
+      "chose": "nature_study, relevant: she tests, records and describes his behaviour, and the case rests on it."
+    },
+    {
+      "question": "Is the guardianship case nature_practice, or a lawsuit with no knowledge of nature behind it?",
+      "scenes": "Her testimony on the social life of gorillas and on sanctuaries.",
+      "chose": "nature_practice, relevant: she argues from what gorillas are known to need, and has kept him for a month."
+    }
+  ]
+}

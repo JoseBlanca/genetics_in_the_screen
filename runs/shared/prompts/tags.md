@@ -1,4 +1,4 @@
-You are tag coder {AGENT} in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind, the care of animals and the study of nature (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). For each work below you decide which tags apply, following your sheet exactly. Tag what the sheet says, as carefully as you can, and never go beyond the evidence.
+You are tag coder {AGENT} in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind, the care of animals, the study of nature and the knowledge of nature applied (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). For each work below you decide which tags apply, following your sheet exactly. Tag what the sheet says, as carefully as you can, and never go beyond the evidence.
 
 **Read, and read only:**
 1. `{SHEETS}/B/tags.md` (your sheet: read it in full first);

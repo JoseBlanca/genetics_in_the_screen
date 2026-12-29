@@ -9,20 +9,18 @@
    "working": {
     "tier": 1,
     "pos": 0,
-    "neg": 12,
+    "neg": 10,
     "elements": [
      1,
-     3,
-     7,
-     11,
-     14,
+     2,
+     8,
      17,
-     20,
-     22,
+     10,
+     13,
+     19,
+     21,
      23,
-     27,
-     28,
-     29
+     25
     ]
    }
   },
@@ -36,8 +34,8 @@
     "pos": 1,
     "neg": 1,
     "elements": [
-     15,
-     21
+     12,
+     18
     ]
    }
   },
@@ -48,16 +46,31 @@
    "intervention_outcome": "positive",
    "working": {
     "tier": 1,
-    "pos": 7,
+    "pos": 4,
     "neg": 0,
     "elements": [
-     6,
+     5,
      7,
-     8,
-     14,
+     10,
+     19
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 5,
+    "neg": 0,
+    "elements": [
+     19,
+     21,
      23,
-     28,
-     29
+     24,
+     25
     ]
    }
   }
@@ -68,20 +81,18 @@
  "working": {
   "tier": 1,
   "pos": 0,
-  "neg": 12,
+  "neg": 10,
   "elements": [
    1,
-   3,
-   7,
-   11,
-   14,
+   2,
+   8,
    17,
-   20,
-   22,
+   10,
+   13,
+   19,
+   21,
    23,
-   27,
-   28,
-   29
+   25
   ]
  },
  "what_makes_us": "none",
@@ -90,8 +101,9 @@
   {
    "participant": "SA",
    "fields": [
+    "veterinary",
     "nature_study",
-    "veterinary"
+    "nature_practice"
    ],
    "value": "scrupulous",
    "changes": []
@@ -99,23 +111,15 @@
   {
    "participant": "MA",
    "fields": [
-    "none"
+    "nature_study",
+    "nature_practice"
    ],
-   "value": "not_applicable",
+   "value": "scrupulous",
    "changes": []
   },
   {
-   "participant": "NI",
+   "participant": "NV",
    "fields": [
-    "nature_study"
-   ],
-   "value": "unmarked",
-   "changes": []
-  },
-  {
-   "participant": "HA",
-   "fields": [
-    "genetic",
     "nature_study"
    ],
    "value": "unmarked",
@@ -126,8 +130,23 @@
    "fields": [
     "nature_study"
    ],
-   "value": "indifferent",
+   "value": "unmarked",
    "changes": []
+  },
+  {
+   "participant": "HM",
+   "fields": [
+    "genetic",
+    "nature_study",
+    "nature_practice"
+   ],
+   "value": "indifferent",
+   "changes": [
+    {
+     "value": "conflicted",
+     "after": 7
+    }
+   ]
   },
   {
    "participant": "LU",
@@ -148,9 +167,9 @@
    "changes": []
   },
   {
-   "participant": "CR",
+   "participant": "GV",
    "fields": [
-    "veterinary"
+    "nature_practice"
    ],
    "value": "unmarked",
    "changes": []
@@ -175,7 +194,7 @@
    ]
   },
   {
-   "participant": "HA",
+   "participant": "HM",
    "field": "genetic",
    "central": "no",
    "role": "sponsor",
@@ -184,11 +203,11 @@
     "commercial"
    ],
    "purpose_valence": "mixed",
-   "framing": "ambivalent",
+   "framing": "villain",
    "affiliation": "independent",
    "rationale": [
     1,
-    "HA"
+    "HM"
    ]
   },
   {
@@ -203,7 +222,7 @@
    "framing": "villain",
    "affiliation": "corporation",
    "rationale": [
-    3,
+    2,
     "LU"
    ]
   },
@@ -219,40 +238,24 @@
    "framing": "hero",
    "affiliation": "independent",
    "rationale": [
-    15,
+    12,
     "SA"
-   ]
-  },
-  {
-   "participant": "CR",
-   "field": "veterinary",
-   "central": "no",
-   "role": "deployer",
-   "research_purpose": [
-    "not_stated"
-   ],
-   "purpose_valence": "not_applicable",
-   "framing": "not_applicable",
-   "affiliation": "corporation",
-   "rationale": [
-    21
    ]
   },
   {
    "participant": "IG",
    "field": "veterinary",
    "central": "yes",
-   "role": "sponsor",
+   "role": "deployer",
    "research_purpose": [
-    "benevolent",
-    "commercial"
+    "benevolent"
    ],
-   "purpose_valence": "mixed",
+   "purpose_valence": "positive",
    "framing": "villain",
    "affiliation": "corporation",
    "rationale": [
-    "MV-dignity: InGen captures the living dinosaurs as its property, for a park",
-    "MV-welfare: Ludlow puts profit before lives: the hunt and the rex shipped to the city",
+    "MV-welfare: the capture and the rex brought to the city cost lives",
+    18,
     "IG"
    ]
   },
@@ -270,14 +273,14 @@
    "framing": "hero",
    "affiliation": "independent",
    "rationale": [
-    6,
-    8,
-    14,
+    5,
+    7,
+    10,
     "SA"
    ]
   },
   {
-   "participant": "HA",
+   "participant": "HM",
    "field": "nature_study",
    "central": "yes",
    "role": "sponsor",
@@ -287,17 +290,33 @@
     "ideological"
    ],
    "purpose_valence": "positive",
-   "framing": "ambivalent",
+   "framing": "villain",
    "affiliation": "independent",
    "rationale": [
-    6,
-    8,
-    14,
-    "HA"
+    5,
+    7,
+    10,
+    "HM"
    ]
   },
   {
-   "participant": "NI",
+   "participant": "MA",
+   "field": "nature_study",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    7,
+    "MA"
+   ]
+  },
+  {
+   "participant": "NV",
    "field": "nature_study",
    "central": "yes",
    "role": "deployer",
@@ -310,9 +329,9 @@
    "framing": "hero",
    "affiliation": "independent",
    "rationale": [
-    8,
-    14,
-    "NI"
+    7,
+    10,
+    "NV"
    ]
   },
   {
@@ -324,7 +343,7 @@
     "not_stated"
    ],
    "purpose_valence": "not_applicable",
-   "framing": "villain",
+   "framing": "ambivalent",
    "affiliation": "corporation",
    "rationale": [
     "BU"
@@ -344,6 +363,72 @@
    "rationale": [
     "LU"
    ]
+  },
+  {
+   "participant": "SA",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    21,
+    "SA"
+   ]
+  },
+  {
+   "participant": "MA",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    21,
+    "MA"
+   ]
+  },
+  {
+   "participant": "GV",
+   "field": "nature_practice",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    24,
+    "GV"
+   ]
+  },
+  {
+   "participant": "HM",
+   "field": "nature_practice",
+   "central": "no",
+   "role": "sponsor",
+   "research_purpose": [
+    "benevolent",
+    "commercial",
+    "curiosity",
+    "ideological"
+   ],
+   "purpose_valence": "mixed",
+   "framing": "villain",
+   "affiliation": "independent",
+   "rationale": [
+    "HM"
+   ]
   }
  ],
  "nature_nurture": "not_applicable",
@@ -351,14 +436,14 @@
  "by_unit": [],
  "for_curator": {
   "overrides": [],
-  "clashes": [
-   "BU"
-  ],
+  "clashes": [],
   "reading_differs": "no",
   "flags": [
-   "practitioner NI [not_applicable]: acts in veterinary but is recorded only for nature_study",
+   "practitioner SA [not_applicable]: acts in genetic but is recorded only for veterinary, nature_study, nature_practice",
+   "practitioner NV [not_applicable]: acts in veterinary but is recorded only for nature_study",
    "practitioner LU [not_applicable]: role: its genetic acts as agent (['conceal']) match no D11 clause",
-   "practitioner IG [not_applicable]: recorded by the analyst with no coded veterinary act; role taken as sponsor"
+   "practitioner GV [not_applicable]: role: its nature_practice acts as agent (['rule']) match no D11 clause",
+   "practitioner HM [not_applicable]: recorded by the analyst with no coded nature_practice act; role taken as sponsor"
   ]
  }
 }

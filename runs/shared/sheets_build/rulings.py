@@ -31,7 +31,30 @@ NOT_NATURE = ("hunting, trade, training for shows, zoos and gardens, unless some
 NATURE_OR_MEDICINE = ("research on animals or plants for a medical or a genetic end (a drug tried on monkeys, a cure sought in the "
                       "forest) is `medical_research` or `genetic`; it is also `nature_study` only when the animals or plants are studied for "
                       "themselves too")
+# The curator, 2026-12-28 (runs/nature_applied/rules_draft.md, coding_rules_draft.md): applied knowledge of nature
+NATURE_PRACTICE = ("**applying knowledge of living nature to act on it**: acting on animals, plants, or a wild or cultivated place, to change, "
+                   "control, use, protect or restore them, by using what is known of them (how an animal behaves or what it needs, how a crop "
+                   "grows, what kills a pest, how soil, water or a wild place works), known from science, a book, a tradition or experience; "
+                   "farmers and amateurs included, whatever the title: controlling a pest or a plague; growing crops, trees or livestock when the "
+                   "story turns on how it is done (a method, a disease, a drought, a plan to make something grow); bringing a species to a "
+                   "place or back to it; managing wildlife, water or a wild place (sharing out or damming the water of the fields too, when the story turns on it, "
+                   "whoever owns it); protecting or restoring a species or a place; making a "
+                   "dead place or planet live (a stated project to do it is enough); rescuing, raising or returning to the wild one animal with knowledge of it; protecting a herd "
+                   "or a population from a disease. The end may be bad: a pest released on crops by what is known of it counts. When the knowledge applied cannot be named, it is not of the field")
+NOT_PRACTICE = ("a farm, a ranch, a vineyard or a garden as only the setting; hunting, taming, training, riding, zoos or trade, unless done to "
+                "manage or protect a population; saving an animal out of affection with no knowledge of it used; a protest, a lawsuit or a "
+                "sabotage in defence of nature that rests on no knowledge of nature; guarding animals from poachers, or hunting poachers down, when no "
+                "knowledge of nature used for it can be named; killing one dangerous animal or a monster; people "
+                "harmed by pollution or a poison, and those who investigate it; aliens who invade the Earth or change it for themselves; magic; "
+                "breeding or crossing to change animals or plants, cloning or changing genes (`genetic`; pairing the last animals of a species so that it "
+                "survives, with nothing said of heredity, is `nature_practice`); treating an animal as a patient (`veterinary`)")
+STUDY_OR_PRACTICE = ("finding out is `nature_study`, using what is known is `nature_practice` (testing what kills a pest: study; spraying it: "
+                     "practice); an act that does both takes both fields; so does the defence of nature by those who study it, when they act on "
+                     "nature with what they know")
 RULINGS = {
+    "{{NATURE_PRACTICE}}": NATURE_PRACTICE,
+    "{{NOT_PRACTICE}}": NOT_PRACTICE,
+    "{{STUDY_OR_PRACTICE}}": STUDY_OR_PRACTICE,
     "{{ARTIFICIAL_WOMBS}}": ARTIFICIAL_WOMBS,
     "{{BY_TECHNIQUE}}": BY_TECHNIQUE,
     "{{MEDICAL}}": MEDICAL,

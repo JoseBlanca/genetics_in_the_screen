@@ -8,12 +8,33 @@
    "intervention_outcome": "positive",
    "working": {
     "tier": 1,
-    "pos": 3,
+    "pos": 4,
     "neg": 1,
     "elements": [
-     2,
      5,
+     4,
+     2,
      7
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 6,
+    "neg": 2,
+    "elements": [
+     14,
+     4,
+     1,
+     9,
+     6,
+     7,
+     8
     ]
    }
   }
@@ -33,7 +54,8 @@
   {
    "participant": "HK",
    "fields": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
    ],
    "value": "unmarked",
    "changes": []
@@ -49,9 +71,18 @@
   {
    "participant": "CM",
    "fields": [
-    "nature_study"
+    "nature_study",
+    "nature_practice"
    ],
    "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "PR",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "indifferent",
    "changes": []
   }
  ],
@@ -59,7 +90,7 @@
   {
    "participant": "HK",
    "field": "nature_study",
-   "central": "yes",
+   "central": "no",
    "role": "deployer",
    "research_purpose": [
     "curiosity"
@@ -68,26 +99,70 @@
    "framing": "hero",
    "affiliation": "independent",
    "rationale": [
-    "MT-D3: Hank's life among the cats against his family's safety and claim on him",
     2,
+    5,
     "HK"
    ]
   },
   {
    "participant": "CM",
    "field": "nature_study",
+   "central": "no",
+   "role": "sponsor",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "unknown",
+   "rationale": []
+  },
+  {
+   "participant": "HK",
+   "field": "nature_practice",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    1,
+    9,
+    "HK"
+   ]
+  },
+  {
+   "participant": "CM",
+   "field": "nature_practice",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "unknown",
+   "rationale": [
+    8
+   ]
+  },
+  {
+   "participant": "PR",
+   "field": "nature_practice",
    "central": "yes",
    "role": "sponsor",
    "research_purpose": [
-    "curiosity"
+    "benevolent"
    ],
-   "purpose_valence": "neutral",
-   "framing": "neutral",
+   "purpose_valence": "positive",
+   "framing": "villain",
    "affiliation": "unknown",
    "rationale": [
-    "MT-D3: Hank's life among the cats against his family's safety and claim on him",
-    2,
-    "CM"
+    "MV-welfare: Prentiss shoots the cats the committee refused to cull",
+    "PR"
    ]
   }
  ],
@@ -95,15 +170,13 @@
  "confidence": "high",
  "by_unit": [],
  "for_curator": {
-  "overrides": [
-   2,
-   "HK",
-   "MD",
-   "KI",
-   "KB"
-  ],
+  "overrides": [],
   "clashes": [],
   "reading_differs": "no",
-  "flags": []
+  "flags": [
+   "practitioner CM [not_applicable]: recorded by the analyst with no coded nature_study act; role taken as sponsor",
+   "practitioner CM [not_applicable]: role: its nature_practice acts as agent (['rule']) match no D11 clause",
+   "practitioner PR [not_applicable]: recorded by the analyst with no coded nature_practice act; role taken as sponsor"
+  ]
  }
 }

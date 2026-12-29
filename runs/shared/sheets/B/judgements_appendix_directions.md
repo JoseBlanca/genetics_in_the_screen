@@ -94,6 +94,13 @@ genetics, C2 those of the other fields, and A, B and D hold for all.
 | an attack by the animal studied or explained, and killing or driving it off to be safe | `0`; the act of the study that brought, provoked or freed the animal is judged by itself (`1`) | |
 | somebody destroys, hunts or sells what is studied, for another end | `0`; `-1` when the aim is to stop the study or its people | |
 | freeing an animal from those who study it, ending an expedition, refusing to go on with it | `-1` when that is the aim | |
+| controlling a pest, growing by a method, releasing, managing, protecting or restoring living nature with knowledge of it | toward `nature_practice`, `1`, whatever comes of it; the judgement says how the work sees it | |
+| someone does that work for a bad end (grows flowers on the bodies of those they kill) | `1`, and the judgement condemns it | |
+| the harm done by the plague, or by what was grown or released | `0`; the act that released or made it grow is judged by itself (`1`) | |
+| somebody stops, sabotages or forbids the work on nature | `-1` when that is the aim | |
+| a dispute over who may use the land or the water | `0` toward `nature_practice`: the field is only its topic | |
+| arguing for one way of working nature against another (with or without chemicals) | `1` toward `nature_practice` | |
+| an act the facts give only to `nature_study`, or only to `nature_practice` | `0` toward the other | |
 
 ## D. Readings that set the judgement, for the portrayal of any field [3 §14.4]
 

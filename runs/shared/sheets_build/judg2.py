@@ -7,7 +7,7 @@ pairs=[
 ("| `portrayal` (`science_valence` = `overall_portrayal`), with reason | analyst |", "| `portrayal`, per field (that of `genetic` = `science_valence` = `overall_portrayal`), with reason | analyst |"),
 ('  "intervention_outcome": {"value": "positive"|"negative"|"mixed"|"neutral"|"not_applicable", "reason": "one line"},\n', '  "intervention_outcome": [ {"field": <field>, "value": "positive"|"negative"|"mixed"|"neutral"|"not_applicable", "reason": "one line"} ],   // one per driving field\n'),
 ('"portrayal": [ {"unit": "not_applicable"|<label>, "value":', '"portrayal": [ {"unit": "not_applicable"|<label>, "field": <field>, "value":'),
-('  "proposals": [ {"slot": …, "term": …, "definition": …, "why": …} ]\n}\n```\n', '  "proposals": [ {"slot": …, "term": …, "definition": …, "why": …} ]\n}\n```\n\n`<field>`: a field the fact coding\'s `fields` says drives the story (in units, the unit): `genetic` ·\n`reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study`; `none`\nonly where no field drives it (then `not_applicable`).\n'),
+('  "proposals": [ {"slot": …, "term": …, "definition": …, "why": …} ]\n}\n```\n', '  "proposals": [ {"slot": …, "term": …, "definition": …, "why": …} ]\n}\n```\n\n`<field>`: a field the fact coding\'s `fields` says drives the story (in units, the unit): `genetic` ·\n`reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study` · `nature_practice`; `none`\nonly where no field drives it (then `not_applicable`).\n'),
 ('`<direction>`: `{"element": "action"|"participant", "ref", "unit", "direction": 1|0|-1, "reason": "one line"}`.\nOne per judged action, judged abstract participant, and judged practitioner (sheet §9 defines it);\n', '`<direction>`: `{"element": "action"|"participant", "ref", "unit", "field": <field>, "direction": 1|0|-1, "reason": "one line"}`.\nOne per judged action, judged abstract participant, and judged practitioner (sheet §9 defines it), for\neach field that drives the story (`0` toward a field it says nothing about);\n'),
 ('`{"participant", "unit", "weighs_people_first":', '`{"participant", "unit", "fields": [the driving fields they are a practitioner of, or "none"; two records, one with `medical` and one with `medical_research`, for a person who does both, each with "presented": "endorsed"|"condemned"|"contested"|"unmarked"], "weighs_people_first":'),
 ("has a\ndirection;", "has a\ndirection toward each driving field;"),
@@ -73,6 +73,13 @@ edit("B/judgements_appendix_directions.md", [
 | an attack by the animal studied or explained, and killing or driving it off to be safe | `0`; the act of the study that brought, provoked or freed the animal is judged by itself (`1`) | |
 | somebody destroys, hunts or sells what is studied, for another end | `0`; `-1` when the aim is to stop the study or its people | |
 | freeing an animal from those who study it, ending an expedition, refusing to go on with it | `-1` when that is the aim | |
+| controlling a pest, growing by a method, releasing, managing, protecting or restoring living nature with knowledge of it | toward `nature_practice`, `1`, whatever comes of it; the judgement says how the work sees it | |
+| someone does that work for a bad end (grows flowers on the bodies of those they kill) | `1`, and the judgement condemns it | |
+| the harm done by the plague, or by what was grown or released | `0`; the act that released or made it grow is judged by itself (`1`) | |
+| somebody stops, sabotages or forbids the work on nature | `-1` when that is the aim | |
+| a dispute over who may use the land or the water | `0` toward `nature_practice`: the field is only its topic | |
+| arguing for one way of working nature against another (with or without chemicals) | `1` toward `nature_practice` | |
+| an act the facts give only to `nature_study`, or only to `nature_practice` | `0` toward the other | |
 
 ## D. Readings that set the judgement, for the portrayal of any field [3 §14.4]
 """),

@@ -1,0 +1,46 @@
+{
+  "imdb_id": "tt0421672",
+  "agent": "scope-b11-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "medical_research",
+      "relevance": "central",
+      "identification": "no",
+      "content": "Scientists develop the GT medicine and its version Two, and quarrel over its side effects and its use without permission; without it the killer has nothing to come for and there is no story"
+    },
+    {
+      "field": "nature_practice",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Spoken of only: the substance makes animals grow ten times faster, would be spread on the ground to make plants grow faster, and saved people from famine; without these lines the chase for the substance stands"
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A man from the future kills the researchers of the GT medicine to get it and to stop them making version Two, so its development creates the premise and drives the plot to the end. The story calls it a medicine with side effects, which makes its development medical_research, although the only uses named are growth and food. Nobody speaks of genes, DNA or heredity, and the evolution of the future race from space bacteria is not put in genetic terms, so there is no genetic field.",
+  "evidence": [
+    "[dialogue] \"The GT medicine is still incomplete.\"",
+    "[dialogue] \"The GT medicine... can have big side effects... Unless those problems are solved... it can't be shown to the public.\"",
+    "[dialogue] \"at the same time kill the creators of it and... to stop them from making GT \\\"Two\\\"\"",
+    "[dialogue] \"In GT medicine liquid, animals grow ten time faster then normal\""
+  ],
+  "doubts": [
+    {
+      "question": "Which field does developing the GT medicine belong to, when no source says it treats people?",
+      "scenes": "\"animals grow ten time faster\"; \"If you try to make the plant's grow faster with it\"; \"saved them from famine many times\"; enrich_4 calls it a food growth hormone",
+      "chose": "medical_research, central, because the story presents it as a medicine with side effects. Read by its uses it would be nature_practice instead, and central; the work is in scope either way"
+    },
+    {
+      "question": "Is the substance genetic?",
+      "scenes": "enrich_1 describes it as driving rapid biological evolution; the future race \"evolved from bacteria from space\"; GT Two destroys the future man's cells",
+      "chose": "Not genetic: no genes, DNA, mutation or heredity in the dialogue or the pages"
+    },
+    {
+      "question": "Is the plan to make the creatures of the ocean extinct with the substance nature_practice?",
+      "scenes": "\"I will change the ocean's wit the GT medicine and make all creatures extinct. So we can start our generation even earlier.\"",
+      "chose": "Not counted, by analogy with aliens who change the Earth for themselves; if counted, nature_practice would be relevant"
+    }
+  ]
+}

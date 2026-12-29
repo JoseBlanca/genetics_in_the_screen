@@ -3,7 +3,7 @@
  "entries": [
   {
    "code": "MV-dignity",
-   "conflict": "InGen captures the living dinosaurs as its property, for a park",
+   "conflict": "InGen captures the dinosaurs for a park",
    "unit": "not_applicable",
    "centrality": "central",
    "poles": [],
@@ -11,38 +11,35 @@
     "LU",
     "IG",
     "RO",
-    "HU",
-    "BU"
+    "HU"
    ],
    "victims": [
     "DN",
     "TM",
-    "TI",
-    "TF"
+    "TI"
    ],
    "acts": [
-    11,
-    13,
-    20
+    8,
+    17
    ],
    "answer": "not_applicable",
    "borne_out": "not_applicable",
    "mode": "not_applicable",
    "evidence": {
     "actions": [
-     11,
+     1,
+     8,
+     10,
      13,
-     14,
      17,
-     18,
      19,
-     20,
      22,
-     26,
-     27,
-     28
+     23,
+     24
     ],
-    "dossier": []
+    "dossier": [
+     "Roland declines Ludlow’s job offer, reflecting on Ajay’s death and the morality of the scheme"
+    ]
    },
    "other": {
     "framing_disputed": "no",
@@ -54,24 +51,24 @@
      "LU": "defeated",
      "IG": "defeated",
      "RO": "redeemed",
-     "HU": "defeated",
-     "BU": "defeated"
+     "HU": "defeated"
     },
     "torn": "no",
     "cites": {
      "relations": [
       "LU member_of IG",
-      "RO works_under LU"
+      "RO works_under LU",
+      "HU works_under RO"
      ],
      "abstract": [
-      "IP"
+      "IO"
      ]
     }
    }
   },
   {
    "code": "MV-welfare",
-   "conflict": "Ludlow puts profit before lives: the hunt and the rex shipped to the city",
+   "conflict": "the capture and the rex brought to the city cost lives",
    "unit": "not_applicable",
    "centrality": "central",
    "poles": [],
@@ -80,37 +77,38 @@
     "IG"
    ],
    "victims": [
-    "SD",
-    "LU",
-    "BU",
-    "AJ",
+    "CT",
     "HU",
-    "ED"
+    "BU",
+    "ED",
+    "LU"
    ],
    "acts": [
-    11,
-    20
+    8,
+    17,
+    18
    ],
    "answer": "not_applicable",
    "borne_out": "not_applicable",
    "mode": "not_applicable",
    "evidence": {
     "actions": [
-     11,
+     8,
+     14,
+     15,
      16,
+     17,
      18,
      19,
      20,
-     23,
-     24,
-     26
+     22
     ],
     "dossier": []
    },
    "other": {
     "framing_disputed": "no",
-    "claimed_good": "welfare",
-    "vice": "greed",
+    "claimed_good": "possession",
+    "vice": "recklessness",
     "by_omission": "no",
     "outcome": "defeated",
     "outcomes": {},
@@ -119,44 +117,178 @@
      "relations": [
       "LU member_of IG"
      ],
-     "abstract": [
-      "ID"
-     ]
+     "abstract": []
     }
    }
   },
   {
-   "code": "MV-knowledge",
-   "conflict": "Ludlow covers up the Isla Nublar disaster and discredits Malcolm",
+   "code": "MV-belonging",
+   "conflict": "the infant rex taken from its parents",
    "unit": "not_applicable",
-   "centrality": "secondary",
+   "centrality": "central",
    "poles": [],
    "violator": [
-    "LU",
-    "IG"
+    "RO",
+    "LU"
    ],
    "victims": [
-    "PU",
-    "MA"
+    "TI",
+    "TM",
+    "TF"
    ],
    "acts": [
-    3
+    11,
+    17
    ],
    "answer": "not_applicable",
    "borne_out": "not_applicable",
    "mode": "not_applicable",
    "evidence": {
     "actions": [
-     3,
-     24,
-     26,
-     29
+     11,
+     14,
+     17,
+     21,
+     22,
+     23
     ],
     "dossier": []
    },
    "other": {
     "framing_disputed": "no",
-    "claimed_good": "welfare",
+    "claimed_good": "possession",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "TM genetic_parent_of TI",
+      "TF genetic_parent_of TI"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Roland uses the infant rex as bait",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "RO"
+   ],
+   "victims": [
+    "TI"
+   ],
+   "acts": [
+    11
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     11,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "TM genetic_parent_of TI",
+      "TF genetic_parent_of TI"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "InGen made dangerous animals and left them loose",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "IG",
+    "HM"
+   ],
+   "victims": [
+    "CB"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     25
+    ],
+    "dossier": [
+     "\"You were right, and I was wrong\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "mixed",
+    "outcomes": {
+     "IG": "defeated",
+     "HM": "redeemed"
+    },
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "IL"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "Ludlow discredits Malcolm to hide the disaster",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "LU"
+   ],
+   "victims": [
+    "MA"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     20
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "possession",
     "vice": "cover-up",
     "by_omission": "no",
     "outcome": "defeated",
@@ -167,34 +299,100 @@
       "LU member_of IG"
      ],
      "abstract": [
-      "KN"
+      "KD"
      ]
     }
    }
   },
   {
+   "code": "AC-G1",
+   "conflict": "is a cloned dinosaur property or a being with a claim of its own?",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "thing",
+     "whose": "not_applicable",
+     "at_stake": "a patented product without rights",
+     "bearers": [
+      "LU"
+     ],
+     "acts": [
+      13
+     ]
+    },
+    {
+     "value": "person",
+     "whose": "not_applicable",
+     "at_stake": "living creatures with their own lives, to be left alone",
+     "bearers": [
+      "SA",
+      "NV",
+      "HM"
+     ],
+     "acts": [
+      10,
+      25
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "pole_2",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     10,
+     13,
+     23,
+     24,
+     25
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "IO"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "IL"
+      ]
+     }
+    ],
+    "situation": "made"
+   }
+  },
+  {
    "code": "MT-B3",
-   "conflict": "saving the infant rex puts the team in danger",
+   "conflict": "saving the injured infant against the team's safety",
    "unit": "not_applicable",
    "centrality": "secondary",
    "poles": [
     {
      "value": "welfare",
-     "whose": "made_being",
-     "at_stake": "the infant's life (its leg broken)",
+     "whose": "one_person",
+     "at_stake": "the infant rex's life",
      "bearers": [
       "SA",
-      "NI"
+      "NV"
      ],
      "acts": [
-      14,
-      15
+      12
      ]
     },
     {
      "value": "welfare",
      "whose": "many_people",
-     "at_stake": "the lives of the team in the trailer; Eddie's is lost",
+     "at_stake": "the lives of the team in the trailer",
      "bearers": [],
      "acts": []
     }
@@ -207,18 +405,15 @@
    "mode": "implicit",
    "evidence": {
     "actions": [
+     11,
+     12,
      14,
-     15,
-     16,
-     27
+     23
     ],
-    "dossier": [
-     "this baby's gonna die"
-    ]
+    "dossier": []
    },
    "other": {
     "framing_disputed": "no",
-    "remainder": "yes",
     "pole_cites": [
      {
       "relations": [],
@@ -228,19 +423,20 @@
       "relations": [],
       "abstract": []
      }
-    ]
+    ],
+    "remainder": "yes"
    }
   },
   {
    "code": "WK",
-   "conflict": "do rexes rear their young? the received view against watching them alive",
+   "conflict": "do rexes rear their young? watching them against received doctrine",
    "unit": "not_applicable",
    "centrality": "secondary",
    "poles": [
     {
      "value": "orthodoxy",
      "whose": "not_applicable",
-     "at_stake": "the entrenched view, deduced from fossils: rexes abandon their young",
+     "at_stake": "the T. rex as a vicious animal that abandons its young",
      "bearers": [
       "BU"
      ],
@@ -249,12 +445,12 @@
     {
      "value": "evidence",
      "whose": "not_applicable",
-     "at_stake": "how living dinosaurs behave, seen in the field",
+     "at_stake": "the T. rex as a parent, seen by watching it live",
      "bearers": [
       "SA"
      ],
      "acts": [
-      6
+      5
      ]
     }
    ],
@@ -266,18 +462,17 @@
    "mode": "opposition",
    "evidence": {
     "actions": [
-     6,
-     16,
-     18,
-     27
+     5,
+     14,
+     21,
+     23
     ],
     "dossier": [
-     "Holds that the T. rex would abandon its young, the view Sarah sets out to disprove"
+     "\"I'm trying to change a hundred years of entrenched dogma.\""
     ]
    },
    "other": {
     "framing_disputed": "no",
-    "remainder": "no",
     "pole_cites": [
      {
       "relations": [],
@@ -286,146 +481,106 @@
      {
       "relations": [],
       "abstract": [
-       "KY"
+       "KR"
       ]
      }
-    ]
-   }
-  },
-  {
-   "code": "AC-G1",
-   "conflict": "is an animal brought back by science a being with rights or a patented thing",
-   "unit": "not_applicable",
-   "centrality": "secondary",
-   "poles": [
-    {
-     "value": "thing",
-     "whose": "not_applicable",
-     "at_stake": "a patented product that has no rights",
-     "bearers": [
-      "LU"
-     ],
-     "acts": [
-      17
-     ]
-    },
-    {
-     "value": "person",
-     "whose": "not_applicable",
-     "at_stake": "a creature with a life and a family of its own",
-     "bearers": [
-      "SA",
-      "NI"
-     ],
-     "acts": [
-      14
-     ]
-    }
-   ],
-   "violator": [],
-   "victims": [],
-   "acts": [],
-   "answer": "not_applicable",
-   "borne_out": "pole_2",
-   "mode": "not_applicable",
-   "evidence": {
-    "actions": [
-     14,
-     17,
-     27,
-     28
     ],
-    "dossier": []
-   },
-   "other": {
-    "framing_disputed": "no",
-    "situation": "made",
-    "pole_cites": [
-     {
-      "relations": [],
-      "abstract": [
-       "IP"
-      ]
-     },
-     {
-      "relations": [],
-      "abstract": []
-     }
-    ]
+    "remainder": "no"
    }
   }
  ],
  "doubts": [
-  "MT-A1 or MV-received_order for the cloning: not coded; it is backstory, nobody in this film names the making as wrong in itself, and the disasters follow from the capture",
-  "MV-dignity, outcome mixed: Roland's refusal of the job, reflecting on Ajay's death and the scheme, is read as regret",
-  "MV-welfare: Eddie's death also follows from the heroes bringing the infant to the trailer (MT-B3); he belongs to both chains",
-  "MT-B3: thin; the sources show the rescue and its cost but nobody weighing the risk; MT-B1 was the alternative",
-  "WK: Burke's view is in the enrichment but in no action of the facts, so his pole has no act",
-  "AC-G1: 'person' in the sheet's wide sense, an animal the work treats as someone; the reply to Ludlow is in acts, not in argument"
+  "the capture: MV-dignity over MT-C1, since only Ludlow argues for the park and the work condemns him",
+  "no MT-A1 or MV-received_order for the cloning: it is backstory, and the lines against it speak of danger and mistakes, not of a wrong in itself",
+  "the capture, Roland: refusing the job after thinking of the morality of the scheme is taken as regret; his regret for the infant itself is not stated, so it does not count in the two entries about the infant",
+  "the infant's taking to San Diego (by plane) has no action of its own; MV-belonging cites the bait and the capture of the male",
+  "MV-belonging: no vice of the list fits a tearing apart by outsiders; ruthlessness taken",
+  "the making of the animals: kept on Cathy Bowman's injury and Hammond's admission; a borderline entry, as the attack serves the plot mainly as the pretext to oust him",
+  "MT-B3: nobody is shown arguing for the team's safety; granted because Eddie's death is shown as a loss",
+  "AC-G1: 'person' stands for a being with a claim of its own; nobody argues that dinosaurs are persons",
+  "WK: Burke's view on the young has no action in the facts, so his pole cites none"
  ],
  "adjudication": [
   {
    "code": "MV-dignity",
-   "conflict": "InGen captures the living dinosaurs as its property, for a park",
+   "conflict": "InGen captures the dinosaurs for a park",
    "issue": "participants",
-   "analyst_1": "victims DN, TM, TI",
-   "analyst_2": "victims DN, TI, TM, TF",
-   "decision": "TF added",
-   "reason": "The female's infant is taken as bait and her mate shipped away, and the ending shows the family reunited (facts, actions 13, 20, 27), so the work shows her harmed by the capture."
+   "analyst_1": "victims DN, TM, TF, TI",
+   "analyst_2": "victims DN, TM, TI",
+   "decision": "DN, TM, TI",
+   "reason": "A member of a listed group counts only when harmed in particular, and no act takes the female; what she suffers is the loss of her young, in MV-belonging."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Roland uses the infant rex as bait",
+   "issue": "presence",
+   "analyst_1": "a separate entry, secondary",
+   "analyst_2": "action 11 inside the capture entry",
+   "decision": "kept separate",
+   "reason": "Roland takes the infant for a hunt of his own (action 11: motive pleasure, beneficiary Roland), not for the park, and K7 gives different violators with different aims separate entries."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Roland uses the infant rex as bait",
+   "issue": "participants",
+   "analyst_1": "victims TI, TM, TF",
+   "analyst_2": "no entry of its own",
+   "decision": "TI",
+   "reason": "Only the infant is used as bait (action 11); the parents' loss is the MV-belonging entry."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Roland uses the infant rex as bait",
+   "issue": "outcome",
+   "analyst_1": "unpunished",
+   "analyst_2": "no entry of its own",
+   "decision": "defeated",
+   "reason": "Nick rescues the infant and the facts give the act as failed (action 11): the plan is foiled, and that is defeated even when the violator himself does not pay."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "the infant rex taken from its parents",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "MV-belonging, central",
+   "decision": "kept, central",
+   "reason": "K7 keeps apart a child taken from its family when the work shows it: the parents track and reclaim the infant (action 14), it draws the male back to the ship (action 21), and the family reunited is the closing image (action 23)."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "the infant rex taken from its parents",
+   "issue": "outcome",
+   "analyst_1": "no entry",
+   "analyst_2": "mixed (LU defeated, RO redeemed)",
+   "decision": "defeated",
+   "reason": "The dossier gives Roland's reflection as on Ajay's death and the scheme, not on the infant, and redeemed needs regret about this wrong; the infant is rescued and the family reunited, so the wrong is foiled for both."
   },
   {
    "code": "MV-welfare",
-   "conflict": "Ludlow puts profit before lives: the hunt and the rex shipped to the city",
-   "issue": "participants",
-   "analyst_1": "victims include LU, not ED",
-   "analyst_2": "victims include ED, not LU",
-   "decision": "both listed",
-   "reason": "Ludlow is killed by the animals he took (action 26), which the sheet counts as a victim; Eddie's death (16) comes from the infant used as bait (13, 15), the same chain both analysts accept for Burke (18)."
-  },
-  {
-   "code": "MV-welfare",
-   "conflict": "Ludlow puts profit before lives: the hunt and the rex shipped to the city",
-   "issue": "claimed_good",
-   "analyst_1": "welfare",
-   "analyst_2": "possession",
-   "decision": "welfare",
-   "reason": "The dossier gives the aim of the capture as saving InGen from bankruptcy, a need the money serves; 'We own it' answers the animals' rights and belongs to MV-dignity."
-  },
-  {
-   "code": "MV-knowledge",
-   "conflict": "Ludlow covers up the Isla Nublar disaster and discredits Malcolm",
-   "issue": "participants",
-   "analyst_1": "violators LU, IG",
-   "analyst_2": "violator LU",
-   "decision": "LU, IG",
-   "reason": "Malcolm was disbelieved under a non-disclosure agreement (enrichment) and InGen is the beneficiary of action 3, so the company is responsible with Ludlow."
-  },
-  {
-   "code": "MV-knowledge",
-   "conflict": "Ludlow covers up the Isla Nublar disaster and discredits Malcolm",
-   "issue": "claimed_good",
-   "analyst_1": "welfare",
-   "analyst_2": "possession",
-   "decision": "welfare",
-   "reason": "A cover-up takes the claimed good of the wrong it protects, here the company's survival, coded as welfare in the MV-welfare entry."
+   "conflict": "InGen made dangerous animals and left them loose",
+   "issue": "presence",
+   "analyst_1": "MV-welfare, secondary",
+   "analyst_2": "no entry (a doubt)",
+   "decision": "kept, secondary",
+   "reason": "A named girl is hurt by the made animals (action 3), and the work condemns the making through Hammond's 'You were right, and I was wrong' and his 'last chance... at redemption' (enrichment); its author and outcome differ from Ludlow's wrong."
   },
   {
    "code": "MT-B3",
-   "conflict": "saving the infant rex puts the team in danger",
-   "issue": "presence",
-   "analyst_1": "no entry (a doubt: no one weighs the risk)",
-   "analyst_2": "secondary, implicit, pole_1",
-   "decision": "kept as analyst 2 coded it",
-   "reason": "Sarah and Nick act for the infant in a scene of its own ('this baby's gonna die', enrichment) and the cost is shown as a loss in Eddie's death (action 16), which is what the implicit mode covers."
+   "conflict": "saving the injured infant against the team's safety",
+   "issue": "poles",
+   "analyst_1": "pole 1 whose: one_person",
+   "analyst_2": "pole 1 whose: made_being",
+   "decision": "one_person",
+   "reason": "The entry is decided by a count, one against the many of pole 2, and the sheet's value for the one counted is one_person; that the infant descends from made animals is not what is weighed."
   },
   {
-   "code": "AC-G1",
-   "conflict": "is an animal brought back by science a being with rights or a patented thing",
-   "issue": "participants",
-   "analyst_1": "person pole borne by SA, NI, HA (acts 14, 29)",
-   "analyst_2": "borne by SA, NI (act 14)",
-   "decision": "SA, NI",
-   "reason": "Hammond's speech (action 29) is about leaving the animals alone (idea ID), not about whether they are owned things (idea IP)."
+   "code": "MT-B3",
+   "conflict": "saving the injured infant against the team's safety",
+   "issue": "answer",
+   "analyst_1": "pole_1, remainder yes",
+   "analyst_2": "open",
+   "decision": "pole_1, remainder yes",
+   "reason": "The work sides with the rescuers: the infant is healed (action 12) and the film closes on its family reunited (action 23), with Eddie's death (action 14) as the loss borne."
   }
  ]
 }

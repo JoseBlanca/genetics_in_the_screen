@@ -1,0 +1,222 @@
+{
+ "imdb_id": "tt0167203",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Emanuele killed by a snake bite (his welfare, his mother's loss)",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "EM",
+    "KU"
+   ],
+   "acts": [
+    12
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "dossier": [
+     "Declan and others try to keep him breathing, and he dies"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [
+      "KU genetic_parent_of EM"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "poachers kill the ranch's wild animals for ivory",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "PO"
+   ],
+   "victims": [
+    "WA"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     7,
+     8,
+     10,
+     14
+    ],
+    "dossier": [
+     "Poachers, for the ivory."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "a mother forbids her son to keep venomous snakes",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "his life, guarded by his mother",
+     "bearers": [
+      "KU"
+     ],
+     "acts": []
+    },
+    {
+     "value": "freedom",
+     "whose": "own",
+     "at_stake": "keeping the snakes he studies",
+     "bearers": [
+      "EM"
+     ],
+     "acts": [
+      11
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     11,
+     12
+    ],
+    "dossier": [
+     "I said no poisonous snakes!"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "KU genetic_parent_of EM"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the Pokot cattle's need of the ranch's water against the health of the ranch's herd",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the Pokot's cattle, without water",
+     "bearers": [
+      "PK"
+     ],
+     "acts": [
+      4
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the ranch's cattle, infected by theirs",
+     "bearers": [
+      "DE"
+     ],
+     "acts": [
+      5
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "dossier": [
+     "Without its water, our cattle will sicken and die."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "PW"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KD"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "NV: the dossier does not say whether the puff adder was one he kept; no one is blamed for it",
+  "MV-welfare (poachers), outcome: the animals are killed and nobody is shown to pay; guards are set up but their result is not told, so no_ending is the alternative",
+  "MV-welfare (poachers): the victims are animals, which the work treats as beings in Kuki's care; the good is their life",
+  "MT-D2, answer: the son's death bears out the mother's ban; tragic is the alternative, since both are ruined by it",
+  "MT-D2: the mother's order has no action of its own in the fact coding (only `defies` on 11), so pole 1 cites none",
+  "MT-D1, answer: the dam follows the dispute, but the dossier says its purpose is not told; compromise is the alternative",
+  "the infection of the cattle (2) could be an NV; only talked of, with no suffering in scenes of its own: no entry, used as evidence in MT-D1",
+  "Paolo's death on the road, his hunting and the goring are off the thread"
+ ]
+}

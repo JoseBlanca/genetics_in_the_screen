@@ -118,3 +118,14 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     (`selection/scripts/effort.py`); no work is added by hand or selected for how it turns out. Folder `runs/mind/`.
     Outcome (2026-12-28): both lists complete, 189 different works, 11 in both. In 40 of the psychologists' works the psychology is done by a psychiatrist or by somebody else, nearly always an experiment:
     whether they stay is open (`runs/mind/handoff.md`).
+18. **Applied knowledge of nature** (2026-12-28). The curator agreed to a batch of 100 works on it, beside the naturalists', and decided what is in and out and how unintended harm
+    counts (`runs/nature_applied/rules_draft.md`). The curator then left the choice of the works and the start of the coding to the session.
+    What the session settled alone is listed in `runs/shared/sheets/CHANGES.md` §10, for the curator to confirm.
+19. **After the batch on applied knowledge of nature** (2026-12-29; `runs/shared/run_p/doubts.md`). The curator agreed with the session's five recommendations:
+    1. Two new warnings, F3 (what people release, grow or disturb in nature gets out of hand) and F4 (the way the land is worked, or the remedy against pests, poisons or exhausts it). The 26 settled entries
+       that had these sentences under `other` were moved without coding them again (`runs/nature_applied/move_nature_warnings.py`). F1 stays for the study of nature.
+    2. The rules the session settled alone on 28 December (`runs/shared/sheets/CHANGES.md` §10) are confirmed.
+    3. Guarding animals from poachers, or hunting poachers down, is not applied knowledge of nature when no knowledge of nature used for it can be named.
+    4. Tending one plant for itself is a kind of its own, `one_plant`, as one animal is; it was coded as farming.
+    5. *Twin Peaks* 2.17 stays out, as its readers decided.
+    Points 3 and 4 are in the shared sheets. The nine works they touched were coded again (`runs/shared/run_t`): *Nairobi Affair* and *Endangered Species* fell out, seven stay.

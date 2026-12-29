@@ -4,7 +4,7 @@ R=Path("/Users/jose/analyses/film_and_genetics"); O=R/"docs/agent_docs/prompts";
 def one(t,a,b,n=1):
     if t.count(a)!=n: raise SystemExit(f"{n}!={t.count(a)}: {a[:80]}")
     return t.replace(a,b)
-FI="genetics, assisted reproduction, medicine, the mind, the care of animals and the study of nature"
+FI="genetics, assisted reproduction, medicine, the mind, the care of animals, the study of nature and the knowledge of nature applied"
 for f in sorted(O.glob("*.md")):
     t=f.read_text(); n=f.stem
     t=one(t,"fiction films and TV about genetics","fiction films and TV about "+FI)

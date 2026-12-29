@@ -1,0 +1,250 @@
+{
+ "imdb_id": "tt0167203",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Emanuele is killed by a puff adder",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "EM",
+    "KU"
+   ],
+   "acts": [
+    12
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [
+      "KU genetic_parent_of EM"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "a mother forbids her son to keep venomous snakes",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the boy's life, guarded by his mother",
+     "bearers": [
+      "KU"
+     ],
+     "acts": []
+    },
+    {
+     "value": "freedom",
+     "whose": "own",
+     "at_stake": "his choice to keep and handle the snakes he loves",
+     "bearers": [
+      "EM"
+     ],
+     "acts": [
+      11
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     11,
+     12
+    ],
+    "dossier": [
+     "Kuki to Emanuele (snakes): \"I said no poisonous snakes!\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "KU genetic_parent_of EM"
+      ],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "poachers kill the animals of the ranch",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "PO"
+   ],
+   "victims": [
+    "WA"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     7,
+     8,
+     10,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "the ranch's water: the Pokot's cattle against the ranch's",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "community",
+     "at_stake": "the Pokot's cattle, which will die without the water",
+     "bearers": [
+      "PK"
+     ],
+     "acts": [
+      4
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the ranch's cattle, which the Pokot's infect",
+     "bearers": [
+      "DE"
+     ],
+     "acts": [
+      5
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "PW"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KD"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "infections kill the ranch's cattle",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "RC",
+    "KU"
+   ],
+   "acts": [
+    2
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "snake-bite entry: it is not said whether the puff adder was one he kept; the facts tie it to his keeping of snakes",
+  "MT-D2, answer: pole_1 because the death proves the mother's warning right; no regret or reproach is reported, so open is the alternative",
+  "MT-D2: the mother's order has no action in the facts (only `defies` on action 11), so pole 1 has a bearer and no act; the dossier line is quoted instead",
+  "poachers entry, outcome: prevails (animals killed, nobody pays); the arming of guards leaves the fight going, so no_ending is the alternative",
+  "water entry, answer: the dam may be a compromise, but its purpose is not said, so open",
+  "cattle entry: thin; the deaths and the dipping are told briefly and the end of the infection is not told",
+  "Paolo's death on the road, the buffalo's goring on a hunt and Franca's plea to return to Italy are off the thread of the fields that drive the story: no entry"
+ ]
+}

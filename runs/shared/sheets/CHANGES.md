@@ -248,8 +248,33 @@ Decision 16 of `runs/medical/decisions.md`. Every change is in rows of `nature_s
   `disturbance` whoever keeps the animal; `regime` takes the study as the intervention; who takes part once for another job is no practitioner; a bad practitioner's act has direction `1`.
 - **Left for a general revision:** the doubts on shared rules in `runs/shared/run_j/doubts.md`; changing them now would set these works apart from the medical ones.
 
+## 10. A ninth field: applied knowledge of nature (`nature_practice`, 2026-12-28)
+
+- **Decided by the curator:** what the field is (`runs/nature_applied/rules_draft.md`): biological knowledge applied to animals, plants or a place, whoever does it and however it turns
+  out; vets apart; breeding and genes out; one animal's rescue only when knowledge of it is applied; protest without that knowledge out; aliens who invade or change the Earth for themselves
+  out; a herd's disease in. Harm nobody meant counts against the field, but it depends on the context, and the coder decides.
+- **Settled by the session, while the curator slept** (to be confirmed): the id; the slot `practice_kind`; `cost_to_animal` asked of these acts too; seven professions; the harm of the pest or of what is
+  released on the facts' thread (S1 f) and the conflicts' thread; the acts table; who is a practitioner, from the curator's rule for the study of nature; `capacity` `other` for farmers,
+  exterminators and amateurs; killing pests not against the field by itself; directions. These rows say "session" in the sheets, not "curator".
+- **Border with `nature_study`:** its definition did not change, so the works coded before stay comparable. An act may take both fields.
+- **No new warning yet:** candidates are collected in the trial (`runs/shared/run_o`).
+- **Checked:** the 447 settled codings give the same errors and warnings before and after; `practice_kind` may be missing in them.
+- **Corrected after the trial's scope check** (session; the two checkers gave `nature_practice` the same relevance in all 8 works, and asked for these): the water of the fields counts when the story turns
+  on it; a stated project to make a planet live is enough; a pest used as a weapon counts; pairing the last animals of a species is practice, not `genetic`, as in the settled coding of *Rio*.
+- **Corrected after the whole trial, and frozen** (session, 2026-12-28 at night): acts for water, changed places, animals caught and pests set on crops; poisons on crops are the practice and
+  their harm its outcome; `species_introduction` for whatever end; who only orders or sells: `other`; a misused practice and able work with no result (portrayal); directions of disputes over water and
+  land, of one way of working against another, and between the two fields of nature. Dangers of the new field go under `other` with three shared sentences: whether they become warnings, and whether F1
+  covers this field, is the curator's to decide; they can then be moved without coding again, as F2 was. The doubts on rules shared by all fields are in `runs/shared/run_o/doubts.md`, unchanged here.
+
 ## 11. Weapon, property and appropriation (warnings, 2026-12-29)
 
 The curator's rule of 28 December (`runs/codification/pending_problems.md`, "From the pilot on made beings"), to be applied before the next batch: `warnings.md` §3, pairs "B4, B5" (rewritten), "B3, B4"
 and "B4, B6" (new), and the mention of B4 in "F2, B5, B4". Applied after the warnings of `run_p` were settled and before the scope and the coding of `run_r`. Works coded before were not coded
 with it. The genetics sheet in `docs/agent_docs/sheets/` still waits. Nothing else changed.
+
+## 12. After the batch on applied knowledge of nature (2026-12-29)
+
+Decision 19 of `runs/medical/decisions.md`, made when no run was using these sheets. Rows marked "session, 2026-12-28" now say "curator, 2026-12-29".
+- **Warnings:** F3 and F4, how F3, F1 and A1 are told apart, and what F4 covers; the sentence on who controls the land or the water stays under `other`. 26 settled entries moved.
+- **Facts, scope and enrichment:** poachers with no knowledge of nature named are not `nature_practice`. **Facts:** `practice_kind` gains `one_plant`.
+- **Checked:** all 635 settled codings of warnings give the same result as before; 491 shared tests pass. Works coded before do not have the last two rules.

@@ -1,0 +1,209 @@
+{
+ "imdb_id": "tt2833788",
+ "entries": [
+  {
+   "code": "MT-B3",
+   "conflict": "saving the unknown bug against the safety of the habitat and the city",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "the wounded bug's life",
+     "bearers": [
+      "DX"
+     ],
+     "acts": [
+      8,
+      9,
+      11,
+      19
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "many_people",
+     "at_stake": "the people of the habitat and the city, exposed to a bug nobody controls",
+     "bearers": [
+      "JE",
+      "MY",
+      "HU"
+     ],
+     "acts": [
+      3,
+      7,
+      13
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     3,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     19
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Hunter charges the bug to explode and kill every insect of the habitat",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "HU"
+   ],
+   "victims": [
+    "BG",
+    "HB"
+   ],
+   "acts": [
+    17
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     13,
+     17,
+     18,
+     19
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "security",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "HU rival_of DX"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "the wild bug and its swarm endanger the team and the city",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "ZP",
+    "OS",
+    "CI"
+   ],
+   "acts": [
+    5,
+    12,
+    14
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     12,
+     14,
+     15,
+     19
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "overcome",
+    "cites": {
+     "relations": [
+      "BG member_of SW"
+     ],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MT-B3 answer: compromise is close, since returning the bug (19) saves both it and the city",
+  "MT-B3 whose: one_person used for a single animal; no listed value names an animal",
+  "MT-B3 pole 2: granted through Jenny (7) and the mayor (13); Hunter (3) argues it too but alone would grant nothing",
+  "MV-welfare: the bug used as a bomb (MV-dignity) is the same killing (K7): no entry of its own",
+  "MV-welfare vice: cruelty is the alternative, as Hunter calls bugs \"disgusting, foul things\"",
+  "NV: Dex brought the bug in and drew the swarm, but the work does not hold him to blame in the end; Tung turns up alive and is left out of the victims"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-B3",
+   "conflict": "saving the unknown bug against the safety of the habitat and the city",
+   "issue": "answer",
+   "analyst_1": "compromise",
+   "analyst_2": "pole_1 (remainder no)",
+   "decision": "pole_1, remainder no",
+   "reason": "The answer is the work's ranking, not the outcome (§1): Dex's idea is borne out (fact ID), Hunter ends disgraced and Dex closes with \"It's always better to learn\" (enrichment); that the city is saved too (19) is the outcome."
+  },
+  {
+   "code": "MT-B3",
+   "conflict": "saving the unknown bug against the safety of the habitat and the city",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers JE, MY",
+   "analyst_2": "pole 2 bearers JE, MY, HU",
+   "decision": "JE, MY, HU, with action 3",
+   "reason": "Hunter tells the reporter that the habitat endangers the city (action 3); §7 makes a bearer of whoever argues for the pole in a scene, and being condemned only bars him from granting it (K5)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Hunter charges the bug to explode and kill every insect of the habitat",
+   "issue": "vice",
+   "analyst_1": "cruelty",
+   "analyst_2": "ruthlessness",
+   "decision": "ruthlessness",
+   "reason": "Hunter kills as a means to an end he names, \"I save people by killing bugs\" (enrichment), which both analysts record as claimed security; cruelty is harm sought for its own sake (§4)."
+  },
+  {
+   "code": "NV",
+   "conflict": "the wild bug and its swarm endanger the team and the city",
+   "issue": "participants",
+   "analyst_1": "victims ZP, OS, CI (act 5 included)",
+   "analyst_2": "victims ZP, CI",
+   "decision": "ZP, OS, CI, with action 5",
+   "reason": "\"A bug has attacked the silicon mining outpost on Shibata 4\" (dossier; action 5): the outpost suffers the same force, and is shown harmed no less than the city."
+  }
+ ]
+}

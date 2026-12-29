@@ -3,16 +3,40 @@
  "by_field": [
   {
    "field": "veterinary",
+   "count_check": "mixed",
+   "portrayal": "positive",
+   "intervention_outcome": "positive",
+   "working": {
+    "tier": 1,
+    "pos": 3,
+    "neg": 2,
+    "elements": [
+     7,
+     8,
+     11
+    ]
+   }
+  },
+  {
+   "field": "nature_practice",
    "count_check": "positive",
    "portrayal": "positive",
    "intervention_outcome": "positive",
    "working": {
     "tier": 1,
-    "pos": 2,
-    "neg": 0,
+    "pos": 10,
+    "neg": 1,
     "elements": [
-     7,
-     4
+     2,
+     3,
+     4,
+     5,
+     11,
+     12,
+     13,
+     14,
+     18,
+     19
     ]
    }
   }
@@ -30,19 +54,44 @@
  "identity_stance": "unmarked",
  "scientist_ethics": [
   {
-   "participant": "VT",
+   "participant": "HA",
    "fields": [
-    "veterinary"
+    "nature_practice"
    ],
    "value": "unmarked",
    "changes": []
   },
   {
+   "participant": "JS",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "JH",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "BK",
+   "fields": [
+    "nature_practice"
+   ],
+   "value": "indifferent",
+   "changes": []
+  },
+  {
    "participant": "OY",
    "fields": [
-    "veterinary"
+    "veterinary",
+    "nature_practice"
    ],
-   "value": "scrupulous",
+   "value": "unmarked",
    "changes": []
   },
   {
@@ -54,7 +103,23 @@
    "changes": []
   },
   {
-   "participant": "CP",
+   "participant": "VT",
+   "fields": [
+    "veterinary"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "BV",
+   "fields": [
+    "veterinary"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "CO",
    "fields": [
     "none"
    ],
@@ -72,45 +137,144 @@
     "benevolent"
    ],
    "purpose_valence": "positive",
-   "framing": "not_applicable",
+   "framing": "hero",
    "affiliation": "government",
    "rationale": [
-    4
+    7,
+    "FA"
+   ]
+  },
+  {
+   "participant": "BV",
+   "field": "veterinary",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "not_applicable",
+   "affiliation": "not_stated",
+   "rationale": []
+  },
+  {
+   "participant": "OY",
+   "field": "veterinary",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    11,
+    "OY"
    ]
   },
   {
    "participant": "VT",
    "field": "veterinary",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    11
+   ]
+  },
+  {
+   "participant": "HA",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "commercial",
+    "ideological"
+   ],
+   "purpose_valence": "mixed",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    3,
+    14,
+    "HA"
+   ]
+  },
+  {
+   "participant": "JS",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "commercial",
+    "ideological"
+   ],
+   "purpose_valence": "mixed",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    3,
+    14,
+    "JS"
+   ]
+  },
+  {
+   "participant": "JH",
+   "field": "nature_practice",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "commercial",
+    "ideological"
+   ],
+   "purpose_valence": "mixed",
+   "framing": "hero",
+   "affiliation": "independent",
+   "rationale": [
+    3,
+    14,
+    "JH"
+   ]
+  },
+  {
+   "participant": "BK",
+   "field": "nature_practice",
    "central": "yes",
    "role": "deployer",
    "research_purpose": [
     "benevolent",
-    "curiosity"
+    "commercial"
    ],
-   "purpose_valence": "positive",
-   "framing": "hero",
-   "affiliation": "government",
+   "purpose_valence": "mixed",
+   "framing": "villain",
+   "affiliation": "independent",
    "rationale": [
-    "MT-D1: the fever inspection: the cattle's safety against Hayes's herd",
-    7,
-    "VT"
+    10,
+    11,
+    "BK"
    ]
   },
   {
    "participant": "OY",
-   "field": "veterinary",
-   "central": "yes",
+   "field": "nature_practice",
+   "central": "no",
    "role": "deployer",
    "research_purpose": [
     "benevolent",
-    "curiosity"
+    "power"
    ],
-   "purpose_valence": "positive",
+   "purpose_valence": "mixed",
    "framing": "hero",
    "affiliation": "government",
    "rationale": [
-    "MT-D1: the fever inspection: the cattle's safety against Hayes's herd",
-    7,
+    11,
+    13,
     "OY"
    ]
   }
@@ -119,20 +283,12 @@
  "confidence": "high",
  "by_unit": [],
  "for_curator": {
-  "overrides": [
-   1,
-   7,
-   2,
-   "HY",
-   "OY",
-   "VT",
-   "ID",
-   "GR"
-  ],
-  "clashes": [
-   "BK"
-  ],
-  "reading_differs": "no",
-  "flags": []
+  "overrides": [],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner BK [not_applicable]: acts in veterinary but is recorded only for nature_practice",
+   "practitioner VT [not_applicable]: acts in nature_practice but is recorded only for veterinary"
+  ]
  }
 }

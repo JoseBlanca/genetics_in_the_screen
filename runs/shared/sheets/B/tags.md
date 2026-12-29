@@ -6,7 +6,7 @@ Sources: [TR] `tags_review.md` · [PS4] `pipeline_spec.md` §4 · [F-Ev] / [F-Un
 Evidence / Units · [2§5] `2_facts.md` §5 · [Rub] the site rubric's theme rule · [Dr] the draft tag list.
 
 The same list is used for every work, whichever fields drive its story (genetics, assisted reproduction,
-medicine, psychiatry, psychology, the care of animals, the study of nature): a tag is about what the story contains, and
+medicine, psychiatry, psychology, the care of animals, the study of nature, applied knowledge of nature): a tag is about what the story contains, and
 many works will have few tags [shared §1].
 
 The definitions and examples below are guidance, not a closed list: judge each case in its context
