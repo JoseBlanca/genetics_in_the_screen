@@ -1,0 +1,27 @@
+{
+  "imdb_id": "tt8907992",
+  "agent": "scope-b20-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychiatric", "relevance": "relevant", "identification": "no", "content": "Dr. Hamid treats Nusrat in regular recorded sessions; without them the police and Mira lose a suspect, and Mira loses the clue, told to him by Nusrat, that the husband is not the father."},
+    {"field": "mind_not_stated", "relevance": "mention", "identification": "no", "content": "Mira's doctor names her amnesia, warns her about drinking and gives the police a statement; without this the amnesia and the other evidence against her remain."},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "A gynaecologist's opinion on another pregnancy, misreported by Shekhar, and an abortion he asks for and Nusrat refuses; the affair, the threat and the murder stand without them."},
+    {"field": "genetic", "relevance": "mention", "identification": "no", "content": "Mira tells Shekhar by phone that his DNA will confirm he fathered Nusrat's child; no test is shown and the plot stands without the line."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A murder mystery moved by an affair, a revenge and Mira's memory loss. The victim's psychiatrist is a suspect for part of it and what she told him in treatment turns Mira towards the child's father, so psychiatric is relevant. The amnesia itself is an illness, not an act of a field, and her doctor's acts change little; medicine and the DNA threat are single scenes or lines.",
+  "evidence": [
+    "[dialogue] cache/opus/texts/tt8907992.txt.gz: \"she visited a psychiatrist regularly. We need to question him.\"",
+    "[dialogue] cache/opus/texts/tt8907992.txt.gz: \"All the recordings between Dr. Hamid and Nusrat.\"",
+    "[dossier] \"confronts Hamid, who says Nusrat told him that her husband was not the father [dialogue] [enrich_1]\"",
+    "[dialogue] cache/opus/texts/tt8907992.txt.gz: \"Your DNA will confirm that you fathered Nusrat's child.\""
+  ],
+  "doubts": [
+    {"question": "Is the psychiatric field relevant or only a mention?", "scenes": "Hamid is questioned, his recordings are taken, Mira confronts him; he turns out not to be the killer.", "chose": "relevant: a recurring suspect and the source of the clue about the father; the work is in scope only by this"},
+    {"question": "Do the acts of Mira's doctor drive the story?", "scenes": "Diagnosis of anterograde amnesia, the warning about drinking, and the statement used by the inspector against Mira.", "chose": "mention: ID card, blood and camera images already point to her, and the memory loss exists without the doctor"},
+    {"question": "Which field does Mira's doctor belong to?", "scenes": "\"In your case, amnesia is due to a psychological trauma\"; another line speaks of brain damage; the profession is never stated.", "chose": "mind_not_stated"},
+    {"question": "Is the refused abortion a turning point that makes medical relevant?", "scenes": "Shekhar: \"She told me she's pregnant, and I asked her to abort\"; she refuses and threatens to tell, and he strangles her.", "chose": "mention: it is only asked for, and the affair and her threat to tell carry the quarrel"}
+  ]
+}

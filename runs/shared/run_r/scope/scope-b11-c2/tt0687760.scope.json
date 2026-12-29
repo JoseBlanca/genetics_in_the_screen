@@ -1,0 +1,40 @@
+{
+  "imdb_id": "tt0687760",
+  "agent": "scope-b11-c2",
+  "in_scope": "no",
+  "fields": [
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "The opening titles replay doctors declaring Officer Murphy dead; the episode's plot stands without it."
+    },
+    {
+      "field": "mind_not_stated",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "One source says a psychological evaluation identifies Mallardo as a paranoid psychopath; who made it is not stated, and the plot stands without it."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The episode is about a plot to kill the President with a bomb hidden in RoboCop's leg, and about a prisoner who pretends to foresee crimes. Nobody does the work of any field in it. The only acts are the doctors in the opening titles and an evaluation reported by one source, both in the background, and nothing is genetic, so the work is out of scope.",
+  "evidence": [
+    "\"No physician, psychiatrist or other practitioner of a field acts in the episode.\" [dossier]",
+    "\"The opening titles replay doctors declaring Officer Murphy dead\" [dossier, from the dialogue]",
+    "\"his psychological evaluation identifies him as a paranoid psychopath\" [dossier, from enrich_2]"
+  ],
+  "doubts": [
+    {
+      "question": "RoboCop is a dead policeman rebuilt as a cyborg. Does the rule that what created the main character counts make medical_research at least relevant?",
+      "scenes": "The opening titles; RoboCop's replacement parts destroyed; the bomb in one of the weapons inside his leg.",
+      "chose": "not listed: the dossier describes no act of rebuilding him in this episode, and what is known of it comes from the series, which is context and not evidence. If the curator applies the premise rule to each episode, this would be medical_research, relevant, and the work in scope."
+    },
+    {
+      "question": "Is Mallardo's psychological evaluation an act in the episode, and of which field?",
+      "scenes": "RoboCop looks at Mallardo's profile [enrich_1]; the evaluation and the IQ of 210 [enrich_2]; the dossier says the dialogue does not speak of it.",
+      "chose": "mind_not_stated, mention: an assessment by someone whose profession is not stated."
+    }
+  ]
+}

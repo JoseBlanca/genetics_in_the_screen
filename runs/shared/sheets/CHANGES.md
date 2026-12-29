@@ -247,3 +247,9 @@ Decision 16 of `runs/medical/decisions.md`. Every change is in rows of `nature_s
   please somebody are not; teaching a finding is a `reveal`; what follows directly from an attack of the studied animal is on the facts' thread; captivity counts as
   `disturbance` whoever keeps the animal; `regime` takes the study as the intervention; who takes part once for another job is no practitioner; a bad practitioner's act has direction `1`.
 - **Left for a general revision:** the doubts on shared rules in `runs/shared/run_j/doubts.md`; changing them now would set these works apart from the medical ones.
+
+## 11. Weapon, property and appropriation (warnings, 2026-12-29)
+
+The curator's rule of 28 December (`runs/codification/pending_problems.md`, "From the pilot on made beings"), to be applied before the next batch: `warnings.md` §3, pairs "B4, B5" (rewritten), "B3, B4"
+and "B4, B6" (new), and the mention of B4 in "F2, B5, B4". Applied after the warnings of `run_p` were settled and before the scope and the coding of `run_r`. Works coded before were not coded
+with it. The genetics sheet in `docs/agent_docs/sheets/` still waits. Nothing else changed.

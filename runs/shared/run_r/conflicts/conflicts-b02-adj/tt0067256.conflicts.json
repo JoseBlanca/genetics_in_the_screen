@@ -1,0 +1,164 @@
+{
+ "imdb_id": "tt0067256",
+ "entries": [
+  {
+   "code": "MV-freedom",
+   "conflict": "psychiatric commitment used to remove inconvenient prisoners",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "PR",
+    "OP"
+   ],
+   "victims": [
+    "VE",
+    "PE"
+   ],
+   "acts": [
+    2,
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "coercion",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KP"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Vanzi between the truth about Pesenti and his own safety",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "Pesenti's safety from the asylum, then the truth about his mind and death",
+     "bearers": [
+      "VA",
+      "SA"
+     ],
+     "acts": [
+      6
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "his safety and his release from prison",
+     "bearers": [
+      "VA"
+     ],
+     "acts": [
+      10,
+      11
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "PE genetic_parent_of SA"
+      ],
+      "abstract": [
+       "KP"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-freedom: who ordered Ventura's removal is not stated; the prison's staff act, and the prisoners' statements serve the same end against Pesenti",
+  "MV-freedom: `claimed_good` welfare rests on the pretext of a medical examination; the real motive is not stated in the facts",
+  "MV-freedom: `central` because the attempt to have Pesenti declared mad returns in the false account of his mind; the plot's climax is the murder, so `secondary` is the alternative",
+  "MT-D1: on the thread because what Vanzi first says and then falsifies is whether Pesenti was sane; the final lie also covers a murder",
+  "MT-D1, mode: that he is torn is inferred from his two opposite acts and his contempt for the sergeant",
+  "the murder (8) and its cover-up (9) are left out as off the psychiatric thread; the facts do link the murder to the refused commitment, so MV-welfare and MV-knowledge are the alternatives"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-freedom",
+   "conflict": "psychiatric commitment used to remove inconvenient prisoners",
+   "issue": "outcome",
+   "analyst_1": "unpunished",
+   "analyst_2": "prevails",
+   "decision": "unpunished",
+   "reason": "The harm is only partly done: Ventura is committed (action 2), but the doctor refuses to commit Pesenti (action 7, stopped), and nobody pays."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Pesenti murdered once he is not committed",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "central entry, violators PI and SG",
+   "decision": "dropped",
+   "reason": "Pesenti is killed to stop his testimony on the dam, by ordinary means (action 8, field none), and the enrichment says that without the attempted commitment 'the murder stands': it is not done to make, hide, use or stop a psychiatric act."
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "the murder passed off as the suicide of a disturbed man",
+   "issue": "presence",
+   "analyst_1": "no entry",
+   "analyst_2": "central entry, violators SG and PI",
+   "decision": "dropped",
+   "reason": "What is hidden is an ordinary murder (KM and action 9 have no field), and the lie about his mind is a layman's, told by Vanzi (action 10), whose choice is already the MT-D1 entry."
+  },
+  {
+   "code": "MT-D1",
+   "conflict": "Vanzi between the truth about Pesenti and his own safety",
+   "issue": "participants",
+   "analyst_1": "pole 1 bearers VA",
+   "analyst_2": "pole 1 bearers VA, SA",
+   "decision": "pole 1 bearers VA, SA",
+   "reason": "In the last scene Sabina says she does not believe her father killed himself and asks Vanzi for the truth (action 11): she argues for the pole in a scene the dossier describes."
+  }
+ ]
+}

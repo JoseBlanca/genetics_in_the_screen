@@ -1,0 +1,270 @@
+{
+ "imdb_id": "tt1140918",
+ "by_field": [
+  {
+   "field": "medical",
+   "count_check": "positive",
+   "portrayal": "positive",
+   "intervention_outcome": "mixed",
+   "working": {
+    "tier": 1,
+    "pos": 7,
+    "neg": 0,
+    "elements": [
+     6,
+     14,
+     10,
+     15,
+     17,
+     2,
+     13
+    ]
+   }
+  },
+  {
+   "field": "medical_research",
+   "count_check": "mixed",
+   "portrayal": "negative",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 2,
+    "neg": 3,
+    "elements": [
+     3,
+     12,
+     1
+    ]
+   }
+  },
+  {
+   "field": "psychiatric",
+   "count_check": "mixed",
+   "portrayal": "mixed",
+   "intervention_outcome": "negative",
+   "working": {
+    "tier": 1,
+    "pos": 1,
+    "neg": 1,
+    "elements": [
+     5
+    ]
+   }
+  }
+ ],
+ "count_check": "not_applicable",
+ "science_valence": "not_applicable",
+ "overall_portrayal": "not_applicable",
+ "working": {
+  "tier": "none",
+  "pos": 0,
+  "neg": 0,
+  "elements": []
+ },
+ "what_makes_us": "none",
+ "identity_stance": "unmarked",
+ "scientist_ethics": [
+  {
+   "participant": "DL",
+   "fields": [
+    "psychiatric",
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "DU",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "AB",
+   "fields": [
+    "medical"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "SU",
+   "fields": [
+    "medical"
+   ],
+   "value": "scrupulous",
+   "changes": []
+  },
+  {
+   "participant": "SU",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "conflicted",
+   "changes": []
+  },
+  {
+   "participant": "BI",
+   "fields": [
+    "medical_research"
+   ],
+   "value": "unmarked",
+   "changes": []
+  },
+  {
+   "participant": "JE",
+   "fields": [
+    "medical"
+   ],
+   "value": "indifferent",
+   "changes": []
+  }
+ ],
+ "practitioners": [
+  {
+   "participant": "SU",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "hero",
+   "affiliation": "corporation",
+   "rationale": [
+    2,
+    "SU"
+   ]
+  },
+  {
+   "participant": "JE",
+   "field": "medical",
+   "central": "yes",
+   "role": "deployer",
+   "research_purpose": [
+    "commercial"
+   ],
+   "purpose_valence": "negative",
+   "framing": "villain",
+   "affiliation": "medical",
+   "rationale": [
+    "MV-welfare: Jenkins raises the drip to silence Werth",
+    "MV-welfare: Jenkins sells stolen steroids to patients",
+    6,
+    14,
+    "JE"
+   ]
+  },
+  {
+   "participant": "DU",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "government",
+   "rationale": [
+    10,
+    "DU"
+   ]
+  },
+  {
+   "participant": "AB",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "not_applicable",
+   "affiliation": "government",
+   "rationale": [
+    10
+   ]
+  },
+  {
+   "participant": "DL",
+   "field": "medical",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "medical",
+   "rationale": [
+    13
+   ]
+  },
+  {
+   "participant": "BI",
+   "field": "medical_research",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "curiosity"
+   ],
+   "purpose_valence": "neutral",
+   "framing": "not_applicable",
+   "affiliation": "corporation",
+   "rationale": [
+    1
+   ]
+  },
+  {
+   "participant": "SU",
+   "field": "medical_research",
+   "central": "no",
+   "role": "flagged",
+   "research_purpose": [
+    "not_stated"
+   ],
+   "purpose_valence": "not_applicable",
+   "framing": "hero",
+   "affiliation": "corporation",
+   "rationale": [
+    12,
+    18,
+    "SU"
+   ]
+  },
+  {
+   "participant": "DL",
+   "field": "psychiatric",
+   "central": "no",
+   "role": "deployer",
+   "research_purpose": [
+    "benevolent"
+   ],
+   "purpose_valence": "positive",
+   "framing": "not_applicable",
+   "affiliation": "medical",
+   "rationale": [
+    5
+   ]
+  }
+ ],
+ "nature_nurture": "not_applicable",
+ "confidence": "high",
+ "by_unit": [],
+ "for_curator": {
+  "overrides": [
+   3,
+   "SU",
+   "KB"
+  ],
+  "clashes": [],
+  "reading_differs": "yes",
+  "flags": [
+   "practitioner SU [not_applicable]: role: its medical_research acts as agent (['conceal', 'reveal']) match no D11 clause"
+  ]
+ }
+}

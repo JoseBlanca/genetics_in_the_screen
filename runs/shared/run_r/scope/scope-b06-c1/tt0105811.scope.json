@@ -1,0 +1,41 @@
+{
+  "imdb_id": "tt0105811",
+  "agent": "scope-b06-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "central",
+      "identification": "no",
+      "content": "The psychiatrist Ann Hecker treats Eve and Johnny, records the sessions and refuses the police her notes; without the treatments there is no premise, no link to the victim and no first suspect."
+    },
+    {
+      "field": "psychological",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Leo was Ann's therapist when she was a student, taped the sessions and fell in love with her; without that therapy the killer has no motive and the final discovery goes."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The thriller grows out of a psychiatrist's practice: what Eve tells in her sessions, the stolen tapes, the notes withheld from the police and the patient suspected of the murder, so psychiatry is central. Leo's past therapy of Ann is a separate treatment that gives the killer his motive and the climax its discovery, so it is relevant. The dialogue calls him only her 'therapist', which the sheet assigns to psychology. There is no genetics.",
+  "evidence": [
+    "dialogue: \"I understand that you were her psychiatrist.\"",
+    "dialogue: \"I'm his psychiatrist, lieutenant.\"",
+    "dialogue: \"You were a medical student and you got in trouble and I was your therapist.\"",
+    "dialogue (Leo's tape): \"I may be getting a bit too emotionally involved.\""
+  ],
+  "doubts": [
+    {
+      "question": "Is Leo a psychiatrist or a psychologist?",
+      "scenes": "Ann asks to resume therapy; Leo's tapes. Dialogue: 'I was your therapist'. enrich_1 says psychologist, enrich_3 psychiatrist.",
+      "chose": "psychological: the dialogue states no profession and 'therapist' goes there by the table; enrich_1 agrees."
+    },
+    {
+      "question": "Is Doug's hospital care medical?",
+      "scenes": "Dialogue: 'McDowell is off the critical list'.",
+      "chose": "Not listed: only his condition is reported, no act of care."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "imdb_id": "tt0855822",
+  "analyst": "judgements-b11-c2",
+  "units": [],
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "the patient the film sides with says the drugs did not let him read or think, others say he was ruined, and nobody speaks for the treatment",
+      "evidence": {
+        "actions": [
+          2,
+          5,
+          6
+        ],
+        "relations": [],
+        "dossier": [
+          "The medications did not let me read, or think."
+        ]
+      }
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-esteem",
+          "conflict": "Raša puts Ivan's illness and treatment on show for a laugh"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-esteem",
+          "conflict": "Raša puts Ivan's illness and treatment on show for a laugh"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "RA",
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "overridden",
+      "entries": [
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "carried_value": "endorsed",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "endorsed only for the last act (9); over the violating acts (4, 7) he humiliates the one person who cares for him, so the start is condemned and the turn is a change",
+      "evidence": {
+        "actions": [
+          4,
+          7,
+          9
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "IV",
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "source": "overridden",
+      "entries": [
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "carried_value": "contested",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "the wronged man who apologises, comforts and forgives (9): the film's moral centre, with no blame for his reproach (8)",
+      "evidence": {
+        "actions": [
+          5,
+          8,
+          9
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "directions": [
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "direction": 1,
+      "reason": "doctors treating, confining and medicating"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "direction": 0,
+      "reason": "a neighbour's use of a patient's story for a laugh"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "direction": 0,
+      "reason": "aimed at Ivan and his faith, not at the treatment"
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "direction": 0,
+      "reason": "a reproach for an insult"
+    },
+    {
+      "element": "action",
+      "ref": 9,
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "direction": 0,
+      "reason": "a reconciliation between friends"
+    }
+  ],
+  "fates": [
+    {
+      "participant": "RA",
+      "unit": "not_applicable",
+      "ending_action": 9,
+      "fate_earned": "no",
+      "fate_just": "yes",
+      "entries": [
+        {
+          "code": "MV-esteem",
+          "conflict": "Raša puts Ivan's illness and treatment on show for a laugh"
+        },
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          4,
+          7,
+          9
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "participant": "IV",
+      "unit": "not_applicable",
+      "ending_action": 9,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "entries": [
+        {
+          "code": "MV-esteem",
+          "conflict": "Raša puts Ivan's illness and treatment on show for a laugh"
+        },
+        {
+          "code": "MT-E3",
+          "conflict": "Ivan judges Raša for the insult, then comforts him"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          8,
+          9
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "participant": "RA",
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "after": 9,
+      "because_of": [
+        8,
+        9
+      ]
+    }
+  ],
+  "scientists": [
+    {
+      "participant": "DO",
+      "unit": "not_applicable",
+      "fields": [
+        "psychiatric"
+      ],
+      "weighs_people_first": "no",
+      "turn_after": "none",
+      "expertise": [
+        "clinician"
+      ],
+      "description": "The doctors who treated Ivan never appear and are not named; everything about them is told by him or said at the party [dialogue]. After his army discharge they treated him in Belgrade and again at 19, told him to keep away from books, yoga, Kabala and tarot, and kept him for seven or eight years on \"407mg a day\", later reduced to a low dose of haloperidol [dialogue]. Ivan says without anger that the medications did not let him read or think [dialogue]. Others are harsher: \"They ruined the guy\", they \"should be put away\" [dialogue]. Of ward life he recalls a nurse switching on the light at 5:45 every morning and the clay work he did there [dialogue]. The sources give neither their reasons nor their profession.",
+      "evidence": {
+        "actions": [
+          2,
+          5,
+          6
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "intervention_outcome": [
+    {
+      "field": "psychiatric",
+      "value": "negative",
+      "reason": "years of heavy medication took away his reading, thinking and strength; only the later low dose and life at home stand on the other side"
+    }
+  ],
+  "portrayal": [
+    {
+      "unit": "not_applicable",
+      "field": "psychiatric",
+      "value": "negative",
+      "reason": "Psychiatry is known only through what it did to Ivan: hospital, bans on books and years on a dose that kept him from reading or thinking, which the others call ruin. The film's subject is his humiliation by friends rather than his treatment, and the illness itself is not the doctors' fault, but nobody defends the care and no good of it is told beyond a dose now low enough to live with. The testimony of the man the film sides with decides the value."
+    }
+  ],
+  "doubts": [
+    "action 2 and the portrayal: the blame is spoken at a drunken party and the harm may be a side effect of accepted care; unmarked and neutral are the alternative",
+    "RA: the redeemed MV carries nothing to him and MT-E3 carries endorsed, so the starting value condemned is recorded as an override with a change after 9",
+    "AR (the army) sent Ivan to treatment and is the instigator of action 2, but it neither runs nor funds the care: not recorded as a practitioner",
+    "action 8: the night voice is only apparently Ivan's"
+  ],
+  "proposals": []
+}

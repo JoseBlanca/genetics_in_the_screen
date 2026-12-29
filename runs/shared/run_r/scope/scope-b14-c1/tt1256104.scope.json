@@ -1,0 +1,64 @@
+{
+  "imdb_id": "tt1256104",
+  "agent": "scope-b14-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychological",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Dr. Mohikian hypnotizes Reid to recover a childhood memory; without it he would not see his father burning bloody clothes, on which the accusation rests."
+    },
+    {
+      "field": "psychiatric",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Diana is calmed with a drug, and later her doctor lets her hold off her medication so that she can remember; without it her account, which closes the case, would lose its condition."
+    },
+    {
+      "field": "genetic",
+      "relevance": "relevant",
+      "identification": "yes",
+      "content": "A CODIS query on Michaels, swabbed in 1985, leads to a body dug up and typed years before; without it Michaels would stay a missing suspect and the inquiry would not turn to who killed him."
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "JJ goes into labour, is checked into hospital and gives birth; the murder plot stands without it."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The plot is a cold case about Reid's father. Hypnosis gives the image that drives the accusation, a pause in Diana's medication precedes the account that solves the case, and a DNA identification turns the search for Michaels into the search for his killer. The DNA identification is the only genetic element, so no group applies; the father and son theme is never argued as heredity against upbringing.",
+  "evidence": [
+    "[dialogue] \"I'M AWARE OF THE LIMITATIONS OF HYPNOTHERAPY.\"",
+    "[dialogue] \"BUT BEFORE THAT, WHEN THE FOG LIFTS, A WINDOW OF CLARITY.\" / \"I CAN GIVE YOU SOME LATITUDE HERE.\"",
+    "[dialogue] \"THEY SWABBED HIM IN '85 FOR THE EXPOSURE BEEF, SO I'M SENDING UP BALLOONS THROUGH VICAP AND CODIS.\"",
+    "[dialogue] \"WHEN WE DUG THIS ONE UP, WE WENT AHEAD AND HAD HIM TYPED\" / \"MIGHT NEVER HAVE I.D.ed HIM OTHERWISE.\"",
+    "[enrich_3] \"Reid's therapist, Dr. Jan Mohikian\""
+  ],
+  "doubts": [
+    {
+      "question": "Is Dr. Mohikian's hypnosis psychological or mind_not_stated?",
+      "scenes": "The hypnosis session; the dialogue gives no profession, one source calls her a therapist",
+      "chose": "psychological: the sheet sends a \"therapist\" there when no profession is stated"
+    },
+    {
+      "question": "Is the DNA identification a turning point or only a scene?",
+      "scenes": "Garcia's CODIS query; the call on the typed body; the scene with the officer who dug it up",
+      "chose": "relevant with identification yes: it takes a few lines, but the case turns on it; the final match is a fingerprint, not DNA"
+    },
+    {
+      "question": "Is JJ's labour more than a mention?",
+      "scenes": "The start of the labour; the birth and the godfather scene",
+      "chose": "mention: a side story in which hardly any care is shown"
+    },
+    {
+      "question": "Does the father and son theme make it nature_nurture?",
+      "scenes": "The opening quotation, \"What was silent in the father speaks in the son\"",
+      "chose": "no: a quotation, not a main topic"
+    }
+  ]
+}

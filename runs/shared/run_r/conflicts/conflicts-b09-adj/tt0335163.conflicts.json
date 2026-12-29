@@ -1,0 +1,204 @@
+{
+  "imdb_id": "tt0335163",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "Shelly's anorexia and depression kill her despite the care",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "SH",
+        "FR",
+        "MR"
+      ],
+      "acts": [
+        2,
+        12
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          15
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "lost",
+        "cites": {
+          "relations": [
+            "FR genetic_sibling_of SH",
+            "MR genetic_parent_of SH"
+          ],
+          "abstract": [
+            "K1"
+          ]
+        }
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "the family's fear of fat made the daughters' relation to food",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "nurture",
+          "whose": "not_applicable",
+          "at_stake": "the daughters' obsession with food comes from how they were raised",
+          "bearers": [
+            "MR",
+            "FR"
+          ],
+          "acts": [
+            1
+          ]
+        },
+        {
+          "value": "not_applicable",
+          "whose": "not_applicable",
+          "at_stake": "not_applicable",
+          "bearers": [],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          16
+        ],
+        "dossier": [
+          "fat in the family \"assumed a meaning as deadly as cancer\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "MR genetic_parent_of SH",
+              "MR genetic_parent_of FR"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "the mother opposes Shelly's entry into the mental hospital",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Shelly's internship and Harvard application, kept out of a mental hospital",
+          "bearers": [
+            "MR"
+          ],
+          "acts": [
+            4
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "Shelly's own decision to check in",
+          "bearers": [
+            "SH",
+            "ML"
+          ],
+          "acts": [
+            3
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          3,
+          4,
+          5
+        ],
+        "dossier": [
+          "That's not your decision, Marsha."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "MR genetic_parent_of SH"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": [
+              "PR"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "NV: the overdose (action 10) is Shelly's own act and precedes the death, but the dossier puts the death down to the damage of anorexia; cited as evidence only",
+    "NV or MV-welfare by the hospital and Marilyn (actions 14, 15): the professional accepts only a certain responsibility and the idea is left open; an illness that kills despite care is NV",
+    "AC-H1: no line states the cause of the anorexia; nurture is inferred from the narration, the mother's account of her own childhood and the trait shared by both daughters, so borne_out could be open",
+    "AC-H1: Marsha's 'I killed Shelly' and Frannie's answer that nobody thinks that are read as about guilt, not as a contest of the account",
+    "MT-D2, answer: rests on the reply to Marsha and on the family being asked to support the decision; the hospital then fails Shelly, so open is the alternative",
+    "MT-D2: the mother's side is granted because the story treats her with sympathy; if it is held to be only denial, the entry falls"
+  ],
+  "adjudication": [
+    {
+      "code": "AC-H1",
+      "conflict": "the family's fear of fat made the daughters' relation to food",
+      "issue": "centrality",
+      "analyst_1": "central",
+      "analyst_2": "secondary",
+      "decision": "central",
+      "reason": "The narration opens on the family's fear of fat (action 1, given as a cause of 2), and it comes back at the admission meeting and in Marsha's 'I killed Shelly', so it launches the plot and returns."
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "the mother opposes Shelly's entry into the mental hospital",
+      "issue": "poles",
+      "analyst_1": "pole 1 whose: own",
+      "analyst_2": "pole 1 whose: kin",
+      "decision": "own",
+      "reason": "Sheet §5 defines the pole as my welfare guarded by another; the one who chooses is Shelly ('Shelly checks in'), so the welfare Marsha guards is Shelly's own."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "imdb_id": "tt0120001",
+  "agent": "scope-b06-c2",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "central",
+      "identification": "no",
+      "content": "Rivers treats officers with war neuroses at Craiglockhart by talk and hypnosis, Yealland forces a mute man to speak with electric shocks, and boards return men to the front; without it there is no story"
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Rivers's heartbeat, Prior's asthma and Sassoon's shoulder are examined or weighed for fitness; the plot largely stands without them"
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Rivers tells how he cut a colleague's radial nerve and tested sensation for four years; without it only his nightmare goes"
+    },
+    {
+      "field": "genetic",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "a board member says \"hybrid vigor\" of Sassoon's parentage; nothing depends on it"
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The film is set in a war hospital for mental breakdown and is about Rivers's treatment of Sassoon, Prior and others and what it means to cure men for the front, so psychiatric is central. The bodily examinations, the old nerve experiment and the remark on heredity are background. A passing remark puts the work in no genetic group.",
+  "evidence": [
+    "[dialogue] \"they can say Sassoon is suffering from mental breakdown and is now undergoing treatment by the eminent Dr. William Rivers.\"",
+    "[dialogue] \"I think we could try hypnosis now.\"",
+    "[dialogue] \"This time, the electrical charge will be applied to the larynx.\"",
+    "[enrich_1] \"a Freudian psychiatrist\" (Rivers)"
+  ],
+  "doubts": [
+    {
+      "question": "Is Yealland's treatment psychiatric or mind_not_stated?",
+      "scenes": "Electric current applied to Callan's mouth and larynx until he speaks; the profession is not stated",
+      "chose": "psychiatric: with no profession stated, the sheet sends shock treatment there"
+    },
+    {
+      "question": "Is Prior's asthma more than a mention?",
+      "scenes": "\"I can still hear the asthma.\"; he is given home service",
+      "chose": "mention: it is one ground among others for a decision of the board"
+    },
+    {
+      "question": "Does \"hybrid vigor\" count as genetic at all?",
+      "scenes": "The second medical board, on Sassoon's Spanish Jewish father",
+      "chose": "genetic, mention: a passing reference to heredity"
+    }
+  ]
+}

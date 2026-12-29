@@ -1,0 +1,205 @@
+{
+ "imdb_id": "tt0069698",
+ "entries": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "McBurney passes as a psychiatrist and sells sex as therapy",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MC"
+   ],
+   "victims": [
+    "WO",
+    "SO",
+    "AL"
+   ],
+   "acts": [
+    1,
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     5,
+     6,
+     10,
+     12,
+     14
+    ],
+    "dossier": [
+     "It emerges that McBurney was never a qualified medical practitioner"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "fraud",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "SO works_under MC",
+      "AL works_under MC"
+     ],
+     "abstract": [
+      "KQ"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "McBurney secretly films Alvin with the patients and sells the films",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "MC"
+   ],
+   "victims": [
+    "AL",
+    "WO"
+   ],
+   "acts": [
+    7
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     7,
+     10,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AL works_under MC"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Dr Sort extorts sex from her former patient",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "SO"
+   ],
+   "victims": [
+    "AL"
+   ],
+   "acts": [
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     8
+    ],
+    "dossier": [
+     "Alvin answers \"That's blackmail.\" and she says \"That's right.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MV-knowledge and MV-dignity (films) kept apart: one deceives about the treatment, the other uses bodies unaware; the trial brings out each",
+  "sex comedy that mocks everyone: the wrongs are played for laughs, but the court names McBurney a charlatan and Alvin names the blackmail",
+  "MC defeated because the clinic is exposed and ended; he leaves the country before the trial, so unpunished is possible",
+  "AL is an agent of action 6 but not a violator: he works under McBurney, the work sides with him and the jury clears him",
+  "MV-dignity (Sort): MV-freedom by coercion is the close alternative"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "McBurney passes as a psychiatrist and sells sex as therapy",
+   "issue": "presence",
+   "analyst_1": "MV-knowledge, central, acts 1 and 6",
+   "analyst_2": "no entry; the imposture kept inside a single central MV-dignity as the lie that brings the patients in (K7)",
+   "decision": "kept as its own central entry",
+   "reason": "The deceit is not only a lure: the sex is itself sold to the women as therapy under a false psychiatrist (facts action 6, consent deceived), and the trial exposes it on its own (\"never been a qualified medical practitioner\", \"a charlatan, a quack\")."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "McBurney secretly films Alvin with the patients and sells the films",
+   "issue": "acts",
+   "analyst_1": "the filming only (act 7)",
+   "analyst_2": "the imposture, the clinic and the filming together (acts 1, 6, 7)",
+   "decision": "the filming only (act 7)",
+   "reason": "Alvin agreed to the clinic work and the women's harm there is the deceit, coded as MV-knowledge; the use without a choice is the secret filming and sale (facts action 7, consent unaware)."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "McBurney secretly films Alvin with the patients and sells the films",
+   "issue": "centrality",
+   "analyst_1": "secondary",
+   "analyst_2": "central (as part of the wider entry)",
+   "decision": "secondary",
+   "reason": "With the clinic coded under MV-knowledge, the films are a wrong that comes out only at the trial (dossier, synopsis); they neither launch the plot nor settle it."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Dr Sort extorts sex from her former patient",
+   "issue": "code",
+   "analyst_1": "MV-freedom",
+   "analyst_2": "MV-dignity",
+   "decision": "MV-dignity",
+   "reason": "Sort makes his body the tool of her pleasure without a choice he could refuse, the sheet's definition of dignity (facts action 8: act use, consent coerced, motive pleasure)."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Dr Sort extorts sex from her former patient",
+   "issue": "vice",
+   "analyst_1": "coercion",
+   "analyst_2": "exploitation",
+   "decision": "exploitation",
+   "reason": "The vice follows the good: the threat (\"That's blackmail.\") is the means and the use of him for sex is the wrong (dossier, synopsis; facts action 8)."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Dr Sort extorts sex from her former patient",
+   "issue": "outcome",
+   "analyst_1": "prevails",
+   "analyst_2": "unpunished",
+   "decision": "prevails",
+   "reason": "The dossier says she \"later extorts sex from him\", so the intended harm is done, and nothing shows her paying for it."
+  }
+ ]
+}

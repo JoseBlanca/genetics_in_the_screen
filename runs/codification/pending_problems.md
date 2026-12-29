@@ -302,3 +302,15 @@ conflicts, judgements, practitioners_warnings). Decided so far:
   No settled coding needs redoing. Checked on 2026-12-27 in `works/codings/`: the beings of origin `assembled`, the acts with technique `none`, and the acts of making or
   changing that mention the dead. The nearest cases: *Ben 10* (the revived mammoth: the story's machine works on genes and cells, so genetic) and *Godzilla vs. King
   Ghidorah* (the cyborg made from the monster's remains: technique `none`, but judged as machine engineering, direction 0, so it counts for nothing).
+
+## From the psychiatrists' works (2026-12-29)
+
+Raised by the coders of `runs/shared/run_r`, none ruled; examples, counts and the lesser ones are in `runs/shared/run_r/doubts.md`.
+
+1. **Facts:** how much of a crime plot belongs to the psychiatric story when a therapy only starts it or shares its people.
+2. **Warnings:** no shared sentence for someone declared mad to be silenced, for a dangerous patient misjudged or released, or for harm to those who treat.
+3. **Warnings:** consent "never stated" for people locked up, which read literally takes out forced treatment.
+4. **Conflicts, AC-H1:** whether a mental illness is `nature`, and whether "ill, so not responsible" is an account of what someone is.
+5. **Scope and facts:** a psychiatrist who experiments on patients: `psychiatric` alone, or research too.
+6. **Scope:** "therapist" with no profession stated. The curator keeps such works out of both lists; the sheet puts them in psychology.
+7. **Derived tag `dystopia`:** its rule fires on ordinary commitment; the adjudicators overruled it in all 25 cases.

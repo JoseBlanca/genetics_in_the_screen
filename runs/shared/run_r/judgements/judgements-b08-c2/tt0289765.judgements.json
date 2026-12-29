@@ -1,0 +1,330 @@
+{
+ "imdb_id": "tt0289765",
+ "analyst": "judgements-b08-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "participant",
+   "ref": "LE",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "from his cell in the state hospital Lecter sets the killer on Graham's family"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "GR",
+   "unit": "not_applicable",
+   "value": "endorsed",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the hero who catches Lecter, returns to stop the killer and protects his family",
+   "evidence": {
+    "actions": [
+     1,
+     7
+    ],
+    "relations": [],
+    "dossier": [
+     "Crawford persuades Graham to help"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "DO",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a murderer of families whom the work also shows as made by abuse and unable to shoot Reba",
+   "evidence": {
+    "actions": [
+     7
+    ],
+    "relations": [],
+    "dossier": [
+     "\"He wasn't born a monster. This guy was made one through years of abuse.\""
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "CI",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "shown as vain and out of his depth, after a publication while his tests fail",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": [
+     "asks Graham for his impressions so that he can publish (\"a publisher's wet dream\"), offering credit"
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "HO",
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the setting of the confinement; the work does not judge the institution",
+   "evidence": {
+    "actions": [
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a murderer's attack on the man who has found him out",
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the field's main act: holding him is taken as necessary, but he still does harm from the cell, and the work does not weigh the confinement itself",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "from his cell in the state hospital Lecter sets the killer on Graham's family"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "participant",
+   "ref": "CI",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "directs the hospital and tests its patient"
+  },
+  {
+   "element": "participant",
+   "ref": "HO",
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "confines and guards the insane"
+  },
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "a crime to escape arrest, no act of psychiatry"
+  },
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "confinement in a hospital for the criminally insane"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "a patient's crime with the hospital as its setting, not aimed at the practice"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "LE",
+   "unit": "not_applicable",
+   "ending_action": 3,
+   "fate_earned": "yes",
+   "fate_just": "yes",
+   "entries": [],
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "LE",
+   "unit": "not_applicable",
+   "fields": [
+    "none"
+   ],
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     6,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "CI",
+   "unit": "not_applicable",
+   "fields": [
+    "psychiatric"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "scientist",
+    "authority"
+   ],
+   "description": "Chilton directs the Baltimore State Hospital for the Criminally Insane, where Lecter is held [enrich_1]; his profession is not stated. He reports that Lecter is 'impenetrable to psychological testing' and controls his books and privileges [dialogue]. He wants to be the first to publish an analysis of him, 'a publisher's wet dream', and asks Graham for his impressions, offering credit [dialogue]. Lecter says he fumbles 'like a freshman' [dialogue]. At the end he is still in his post, announcing a young woman visitor to Lecter who is 'far too pretty' [dialogue].",
+   "evidence": {
+    "actions": [
+     3,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "HO",
+   "unit": "not_applicable",
+   "fields": [
+    "psychiatric"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "description": "The hospital holds Lecter after the court finds him not guilty by reason of insanity [enrich_1]. Its staff guard him, give him standard tests that fail and control his books and privileges, which Graham uses to pay for his help [dialogue]. Its hold is imperfect: a note from the killer is found in his cell, and he sends out Graham's address in a coded message [dialogue]. The sources hold no more on the institution, and the story passes no judgement on it.",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     7
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "psychiatric",
+   "value": "neutral",
+   "reason": "the confinement holds a murderer but learns nothing from him; the harm done from the cell is Lecter's own"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "value": "negative",
+   "reason": "The one brilliant psychiatrist is a cannibal who hides behind his profession, and the man in charge of him is vain, seeks a publication and learns nothing: tests and drug interview fail. No scene shows the field understanding or helping anybody; it only locks up, and not tightly. The elements alone would suggest neutral, since the confinement is not faulted, but the figures who stand for psychiatry decide the value."
+  }
+ ],
+ "doubts": [
+  "LE: a psychiatrist by profession, but the facts give him no act of the field, so he is recorded as not a practitioner (§9); if he were one he would be condemned, with a direction 1",
+  "psychiatric portrayal: neutral is the alternative, on the coded acts alone",
+  "Dolarhyde's killings, his attack on the family and his death are not coded, so he has no fate and his judgement rests on the dossier",
+  "MV-welfare is not cited for Lecter's captivity: the crime comes after it, and no new penalty is told",
+  "CT: instigator of action 3, but a court is not a practitioner of the field; not judged"
+ ],
+ "proposals": []
+}

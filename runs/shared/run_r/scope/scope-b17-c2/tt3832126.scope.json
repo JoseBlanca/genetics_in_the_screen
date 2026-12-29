@@ -1,0 +1,51 @@
+{
+  "imdb_id": "tt3832126",
+  "agent": "scope-b17-c2",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Bob is confined, assessed and put on suicide watch in a mental institution; Smith is held there, drugged and shocked to make him talk; at the end the men are to be kept drugged and shocked. Without it they would not meet, there would be nothing to escape from and the ending would change."
+    },
+    {
+      "field": "medical",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "A doctor and a nurse on their way to a house call are stopped and impersonated; no treatment is shown. The men could reach bin Laden another way."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "A news item says a urologist has moved to a research facility to work on the 'Bladder Project', a clue to where bin Laden is; no research is shown."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The confinement in the institution creates the situation, brings the men together and closes the story, and the drugging and shocks of Smith give the reason to escape. The plot itself is an escape and a hunt for bin Laden, so psychiatric is relevant and not central. The urologist and the house call are only means to find the target. No genetics.",
+  "evidence": [
+    "dialogue: 'I'M GONNA MAKE SURE YOU SPEND / THE REST OF YOUR WORTHLESS LIVES / DRUGGED UP IN THIS ASYLUM.'",
+    "dialogue: 'TIME FOR A NEW BATCH OF DELUSIONS. / YOU ARE AWARE THAT HYPNOTIC DRUGS / HAVE PROVEN RATHER INEFFECTUAL / IN CONVENTIONAL INTERROGATION.'",
+    "dossier [enrich_1; enrich_2]: Bob is taken to a mental institution, Montgomery, after jumping the fence at Camp David"
+  ],
+  "doubts": [
+    {
+      "question": "Is psychiatric central or relevant?",
+      "scenes": "Bob's intake and suicide watch, Smith's shocks, the escape, the bin Laden hunt, the return to the institution",
+      "chose": "relevant: it creates the situation and the ending, but the plot is an escape and a hunt (§3)"
+    },
+    {
+      "question": "Is drugging and shocking Smith a psychiatric act when it is an interrogation, by someone whose profession is not stated?",
+      "scenes": "Smith in the observation room; 'IT'S NOT IN MY JOB DESCRIPTION'",
+      "chose": "psychiatric, because it is done to a confined patient in a psychiatric institution with drugs and shock; Bob's confinement would make the field relevant without it"
+    },
+    {
+      "question": "Does the patient who calls himself Dr. Phil and diagnoses the others bring in a field of the mind?",
+      "scenes": "'Dr. Phil' naming disorders of fellow patients; group therapy called",
+      "chose": "no separate field: he is a patient with a persona, treated by nobody as a practitioner; the group therapy is part of the institution (psychiatric)"
+    }
+  ]
+}

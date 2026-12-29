@@ -1,0 +1,27 @@
+{
+  "imdb_id": "tt0038202",
+  "agent": "scope-b01-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychiatric", "relevance": "relevant", "identification": "no", "content": "Dr Lestrade, a psychiatrist, keeps and cares for mental patients in his home and passes off maquisards as patients; without it the hiding place, the feigned madness and the unmasking would be lost, though the plot is about the Resistance"},
+    {"field": "medical", "relevance": "relevant", "identification": "no", "content": "Lestrade diagnoses Pierre's abdominal wound and prepares an operation, for which the supposed surgeon Tiller is called; without it Tiller would not be exposed as a German agent in this way"},
+    {"field": "nature_study", "relevance": "mention", "identification": "no", "content": "The resident Lemaret watches insects with a magnifying glass to see their hearts beat; without it only the scene of the missing glass is lost"},
+    {"field": "genetic", "relevance": "mention", "identification": "no", "content": "One ironic line on 'industrial methods of sterilization', in answer to Brandt's view of patients as a burden; nothing in the plot changes without it"},
+    {"field": "medical_research", "relevance": "mention", "identification": "no", "content": "The same line speaks of 'vivisection performed on humans'; nothing in the plot changes without it"}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "A Resistance and spy story set in a mental care home. The psychiatrist's cover, with fighters feigning madness among real patients, creates the situation, so psychiatric is relevant, but the conflict is the war, so it is not central. The wounded man who needs an operation is the turning point that unmasks the false surgeon, so medical is relevant. Sterilisation and human vivisection are only one line, so there is no eugenics group.",
+  "evidence": [
+    "[dialogue] \"The brave lunatics are all fakes, the eminent psychiatrist and his nurse are conspirators\"",
+    "[dialogue] \"Even a first-year student knows that a surgeon's gown is closed from the back!\"",
+    "[dialogue] \"We only know through hear-say about industrial methods of sterilization, and vivisection performed on humans, especially those famous extermination camps.\"",
+    "[enrich_1, in the dossier] Commander Gérard and his maquisards have hidden in a mental care home, mixed with the real patients"
+  ],
+  "doubts": [
+    {"question": "Is psychiatry relevant, or only the setting (mention)?", "scenes": "Lestrade keeps real patients, sets rules, confines Lemaret to his room; the maquisards feign illness under his cover", "chose": "relevant: the psychiatrist's cover makes the hiding possible, and the German search checks the patients one by one"},
+    {"question": "Is the medical field relevant when the operation is never done?", "scenes": "Pierre's wound is diagnosed and the operation prepared; Tiller cannot put on the gown", "chose": "relevant: the attempt to treat Pierre is the turning point that exposes Brandt"},
+    {"question": "Does one line on sterilisation and vivisection bring in genetic and medical_research?", "scenes": "The answer to Brandt after his capture", "chose": "both as mentions, since an act only spoken of is a mention; no eugenics group, since it is a passing remark and no heredity is named"}
+  ]
+}

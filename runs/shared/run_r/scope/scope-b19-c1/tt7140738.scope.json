@@ -1,0 +1,60 @@
+{
+  "imdb_id": "tt7140738",
+  "agent": "scope-b19-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychiatric",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Mendel, a psychiatrist, treats Marvin, sees Trina and treats Jason at home; without the sessions he would not enter the family, marry Trina and provoke Marvin's rage."
+    },
+    {
+      "field": "medical",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Dr. Charlotte, an internist, sees young men arrive with an unnamed illness and treats Whizzer in hospital, where a doctor tells him he will die; without it the hospital part of the second act would change."
+    },
+    {
+      "field": "medical_research",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "A sung line says a virus has been found; nobody in the story does the research and the plot stands without it."
+    },
+    {
+      "field": "genetic",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "Jason asks whether chromosomes will carry his father's homosexuality to him, and is told that baseball skill is not genetic; the plot stands without these lines."
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The musical is about a family remade around Marvin, his lover, his ex-wife and his son. The psychiatrist's sessions bring him into the family, and the hospital care of Whizzer carries the second act to its end, so both fields are relevant and neither is what the whole story is about. Jason's fear of inheriting homosexuality is one passing question, so there is no group.",
+  "evidence": [
+    "[enrich_1, in the dossier] Marvin sends Trina to see his psychiatrist, Mendel; Mendel treats Jason at home and proposes to Trina",
+    "[dialogue] \"THEN SHE RAN OFF WITH MY SHRINK\"",
+    "[dialogue] \"BACHELORS ARRIVE SICK AND FRIGHTENED / THEY LEAVE WEEKS LATER UNENLIGHTENED\"",
+    "[dialogue] \"SHE WITH HER MEDICATION\"",
+    "[dialogue] \"WHAT ABOUT CHROMO-SOMES? / DO THEY CARRY? / WILL THEY CARRY?\"",
+    "[dialogue] \"LOOK, A VIRUS HAS BEEN FOUND\""
+  ],
+  "doubts": [
+    {
+      "question": "Is medicine relevant, or only the background of an illness?",
+      "scenes": "Charlotte's song about the new illness, the hospital visits, the doctor's prognosis, the bar mitzvah in the hospital room.",
+      "chose": "relevant: diagnosis, prognosis and hospital care recur through the second act, although the illness itself moves it more than the treatment."
+    },
+    {
+      "question": "Does the line about a virus being found count as medical_research?",
+      "scenes": "\"Look, a virus has been found\", sung among rumours.",
+      "chose": "mention: finding the cause of an epidemic, only spoken of."
+    },
+    {
+      "question": "Is Jason's fear of becoming like his father nature_nurture?",
+      "scenes": "Jason's question about chromosomes; later he finds that he likes girls.",
+      "chose": "No: a passing question, not a main topic; genetic mention."
+    }
+  ]
+}

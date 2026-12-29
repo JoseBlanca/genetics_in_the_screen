@@ -55,8 +55,16 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
   getting rid of the unfit; B1 when the powerful breed or remake people to rule a society.
 - **B1, B9.** B9 is forced childbearing: a woman made to bear a child for someone else's plan,
   whoever's plan it is; B1 is about the power over a society. A woman who agrees to carry a child for others is not B9.
-- **B4, B5.** B4 when the beings were made in order to be used; B5 when existing people are taken
-  and tested.
+- **B4, B5.** B4 when a being is treated as property, whatever it was made for, also when it is claimed later or by
+  somebody who did not make it; B5 when existing people are taken and tested [curator 2026-12-28].
+- **B3, B4.** Independent; enter both when the evidence supports both. B3: the being is made or changed as a weapon or
+  soldier. B4: it is treated as property, as a disposable resource, or as something whose existence is entirely at
+  somebody else's disposal (owned, sold, claimed, kept as stock, ordered destroyed when no longer wanted). Being commanded as
+  a soldier is not enough for B4, nor is the purpose it was made for; do not leave B4 out because B3 is entered [curator 2026-12-28].
+- **B4, B6: two warnings for one being need two distinct violations**, not one harm seen twice. B4: somebody claims to
+  possess, transfer, exploit or dispose of it. B6: something that belongs to it (its body, organs, genes, capacities) is taken
+  or used without its authorisation. A body taken over is B6; B4 too only when a claim of possession or disposal is
+  shown. Its will overridden or restricted is neither [curator 2026-12-28].
 - **C1** covers labels of badness, criminality or madness, and the fear a genetic warning puts in a
   family; not the inherited condition itself (W3).
 - **B or D: decide by the motive, not by who acts.** D is hostility to people or beings because of
@@ -96,7 +104,7 @@ write `<imdb_id>.warnings.json` as `warnings_format.md` says.
 - **F1, A1.** F1 for a living thing that nobody made: it was there, and the study wakes, provokes, keeps or brings it home;
   A1 when genetics made or changed it.
 - **F2, B5, B4.** F2 for animals, whatever the field that tests or studies them; B5 for people, and for beings the work treats
-  as people; B4 for beings made in order to be used. F2 needs a harm the work dwells on, regrets or argues over: insects
+  as people; B4 for made beings treated as property. F2 needs a harm the work dwells on, regrets or argues over: insects
   collected or rats tested with nobody minding are none.
 - **A8 also covers** the powerful remaking their own kind with human genes into a master species.
 

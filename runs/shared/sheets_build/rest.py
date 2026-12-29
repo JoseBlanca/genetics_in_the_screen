@@ -45,6 +45,16 @@ edit("warnings/warnings.md", [
 ("| W3 | **An inherited illness,", "| W2b | **The other fields** are as wide as the facts sheet makes them: treatments, operations, tests, drugs, confinement for the mind, therapy, conception by technical means, the care of animals, research on any of them, the study of nature (an animal provoked, brought home or kept; a wild place disturbed, or opened to exploitation by its discovery; an attack by a wild animal only when the story traces it to the study; not the harm that comes because somebody ignores what a scientist warns of [curator 2026-12-27]), and the institutions that do them [shared §2]. |\n| W3 | **An illness is not in itself a harm done by the field that treats it**, nor is a death that proper care could not prevent, or the harm of an insurer, a law, a war or a prejudice, unless the work makes the practice part of it; but care kept from a patient counts, whoever keeps it (E2). A treatment, an error, neglect or arrogance that harms a patient counts; a side effect or an accident of proper care with nobody at fault does not, unless the work blames the practice or asks whether the treatment is worth its cost (E5) [shared §5]. Likewise **an inherited illness,"),
 ("**Not when genetics is only a prize:** leave out harms where genetics is something valuable", "**Not when the field is only a prize:** leave out harms where it is something valuable"),
 ("are not a reaction to genes (the germ's making and escape may still count).", "are not a reaction to genes or to treatment (a germ's making and escape may still count)."),
+("- **B4, B5.** B4 when the beings were made in order to be used; B5 when existing people are taken\n  and tested.", """- **B4, B5.** B4 when a being is treated as property, whatever it was made for, also when it is claimed later or by
+  somebody who did not make it; B5 when existing people are taken and tested [curator 2026-12-28].
+- **B3, B4.** Independent; enter both when the evidence supports both. B3: the being is made or changed as a weapon or
+  soldier. B4: it is treated as property, as a disposable resource, or as something whose existence is entirely at
+  somebody else's disposal (owned, sold, claimed, kept as stock, ordered destroyed when no longer wanted). Being commanded as
+  a soldier is not enough for B4, nor is the purpose it was made for; do not leave B4 out because B3 is entered [curator 2026-12-28].
+- **B4, B6: two warnings for one being need two distinct violations**, not one harm seen twice. B4: somebody claims to
+  possess, transfer, exploit or dispose of it. B6: something that belongs to it (its body, organs, genes, capacities) is taken
+  or used without its authorisation. A body taken over is B6; B4 too only when a claim of possession or disposal is
+  shown. Its will overridden or restricted is neither [curator 2026-12-28]."""),
 ("**Not a harm the work presents as a rescue:** genetics the heroes use against the threat", "**Not a harm the work presents as a rescue:** genetics or medicine the heroes use against the threat"),
 ("(\"Genetics will...\" or \"People will...\"); else `not_applicable` |", "(\"Genetics will...\", \"Doctors will...\", \"People will...\"); else `not_applicable` |\n| `field` (several) | the driving field or fields the danger is attached to, with the facts sheet's ids: `genetic` · `reproductive` · `medical` · `medical_research` · `psychiatric` · `psychological` · `mind_not_stated` · `veterinary` · `nature_study` [shared §5] |"),
 ("`family` (parents, children, partners)", "`animals` (animals not made or altered: those studied, tested, kept or treated) · `family` (parents, children, partners)"),
@@ -67,7 +77,7 @@ edit("warnings/warnings.md", [
 - **F1, A1.** F1 for a living thing that nobody made: it was there, and the study wakes, provokes, keeps or brings it home;
   A1 when genetics made or changed it.
 - **F2, B5, B4.** F2 for animals, whatever the field that tests or studies them; B5 for people, and for beings the work treats
-  as people; B4 for beings made in order to be used. F2 needs a harm the work dwells on, regrets or argues over: insects
+  as people; B4 for made beings treated as property. F2 needs a harm the work dwells on, regrets or argues over: insects
   collected or rats tested with nobody minding are none.
 - **A8 also covers**"""),
 ("| D3 | People will turn on scientists and science (laws that punish the scientists included) |", """| D3 | People will turn on scientists and science (laws that punish the scientists included) |

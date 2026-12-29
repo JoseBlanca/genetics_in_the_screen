@@ -1,0 +1,26 @@
+{
+  "imdb_id": "tt1256104",
+  "agent": "scope-b14-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychological", "relevance": "relevant", "identification": "no", "content": "Dr. Mohikian, a therapist, hypnotizes Reid to recover a childhood memory; without it he would not recall his father burning bloody clothes, the ground for accusing and holding him."},
+    {"field": "psychiatric", "relevance": "relevant", "identification": "no", "content": "Diana Reid, who has schizophrenia, is calmed with a drug and later refuses her medication, with her doctor's leave, to have a clear spell and remember; without it her account, which solves the case, would lose its cause."},
+    {"field": "genetic", "relevance": "relevant", "identification": "yes", "content": "A CODIS query matches Gary Michaels' DNA to a body dug up and typed years earlier; without it he would stay a missing suspect and the inquiry would not turn from Riley's murder to that of Michaels."},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "JJ goes into labour and gives birth in hospital; the murder plot stands without it."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "Reid looks into a child's murder that he half remembers and suspects his father. Three acts turn the inquiry: the hypnosis that gives the false lead, the DNA identification that shows the suspect was himself murdered, and Diana's pause in medication that lets her tell the truth. DNA identification is the only genetic element, so no group applies. The birth is a side story.",
+  "evidence": [
+    "\"I'm aware of the limitations of hypnotherapy.\" [dialogue]",
+    "\"Reid's therapist, Dr. Jan Mohikian\" [enrich_3]",
+    "\"I got a thing back from California on your CODIS query.\" ... \"When we dug this one up, we went ahead and had him typed\" ... \"Might never have I.D.ed him otherwise.\" [dialogue]",
+    "\"I'm told you're refusing medication.\" ... \"A window of clarity.\" ... \"I want to remember.\" [dialogue]"
+  ],
+  "doubts": [
+    {"question": "Is the hypnosis psychological or mind_not_stated?", "scenes": "The session with Dr. Mohikian: the dialogue searched names no profession, only \"hypnotherapy\"; the episode summary calls her Reid's therapist.", "chose": "psychological, by the rule for a therapist"},
+    {"question": "Is the DNA identification relevant or a mention?", "scenes": "The CODIS query and the talk with the sheriff about the typed body.", "chose": "relevant, with identification yes: it takes few lines but turns the case towards the killing of Michaels"},
+    {"question": "Is Diana's medication relevant or a mention?", "scenes": "She is given something to relax; she refuses her medication and her doctor gives her latitude; she then tells what happened.", "chose": "relevant: the pause in treatment is given as the condition of her testimony"}
+  ]
+}

@@ -1,0 +1,181 @@
+{
+ "imdb_id": "tt0098184",
+ "analyst": "judgements-b05-c1",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the main act of the field: a routine refusal told only by the man refused; the work neither praises nor blames it, though the killings bear it out",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Buck kills after the police psychiatrist turns him down"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "BU",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Buck kills after the police psychiatrist turns him down"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 2,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 1,
+   "reason": "the practice's judgement of an applicant's mind, applied"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "direction": 0,
+   "reason": "murders, a response to the refusal that is itself no act of the field"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "VI",
+   "unit": "not_applicable",
+   "ending_action": 4,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Buck kills after the police psychiatrist turns him down"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "PS",
+   "unit": "not_applicable",
+   "fields": [
+    "psychiatric"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "Never seen or named: only Buck speaks of \"the psychiatrist\" who said no to his joining the police [dialogue]. He answers \"I'm not sick.\" [dialogue], and one source gives the rejection, with his sense of failing his father, as his motive for killing [enrich_1]. The story does not show the examination or comment on it. The sources hold no more.",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "PO",
+   "unit": "not_applicable",
+   "fields": [
+    "psychiatric"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "authority",
+    "investigator"
+   ],
+   "description": "The police force has its applicants examined by a psychiatrist and turned Buck down on that word, told as a matter of course [dialogue]. In the rest of the story it is the detectives' institution, slow to act on a victim's report and wary of warning the public [dialogue]. Nothing shows how it regards the screening, and the ending is not told in the sources.",
+   "evidence": {
+    "actions": [
+     1,
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "psychiatric",
+   "value": "neutral",
+   "reason": "the refusal keeps an unfit man out of the police; the killings that follow are laid at Buck's door, not at the psychiatrist's"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "psychiatric",
+   "value": "neutral",
+   "reason": "The practice is one refusal told in a line, as a matter of course. It sets Buck's grievance going, and his killings suggest that it was right, but the film neither credits nor blames the psychiatrist. It serves the killer's motive and says nothing about the field."
+  }
+ ],
+ "doubts": [
+  "thin: the psychiatric thread is four actions and the ending is not told, so BU has no fate",
+  "PO as a practitioner: it orders the screening and acts on it; an employer who only uses the result is the other reading",
+  "Dr. Park is not a participant of the facts; Park is shown as calm and helpful, which would lean the portrayal slightly positive if coded",
+  "VI has no story_end in the facts; the killing (4) is used, since it ends the whole group's story",
+  "MV-welfare outcome defeated rests on an ending the sources do not tell"
+ ],
+ "proposals": []
+}
