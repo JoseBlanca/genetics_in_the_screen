@@ -1,0 +1,8 @@
+# Feedback, wbeings-b5-c1
+
+- **`present`, weapon or property** (tt0094074 Superman IV, tt8707622 Rogue Trooper): the sheet counts a being made as a weapon "only if also treated as property", but does not say what is enough. I took as enough a maker who claims ownership or a right to destroy (Nuclear Man) and interchangeable, replaceable bodies (the infantrymen). Rogue Trooper also rests on thin sources: two or three reviews and no dialogue.
+- **`present`, made for a purpose** (tt0201391 Roswell): "made in order to be used" is hard to separate from "made for a mission". I left out the four hybrids (a mission, given with love) and coded yes, passing, for the protector Langley, who cannot refuse an order. That his obedience is genetic is only his own supposition.
+- **`present`, changed for one reason and used for another** (tt6656238 The Rain): Rasmus is infected to save his life, and later claimed as a creation and wanted for his brain and marrow. The sheet asks that beings be changed in order to be used, so I coded no. A line on later use would help.
+- **`present`, laboratory animals** (tt0052969 The Killer Shrews): animals bred for research are literally made to be used. I coded no because the story traces no harm to that use. The sheet could say whether ordinary laboratory breeding counts.
+- **`stance`** (tt0201391, tt0094074): for a passing case the work seldom takes a position on the danger itself; I used `endorsed` when the harm is shown as real.
+- **`about`** (tt0094074, tt0201391, tt5515212): there is no guidance for human-looking aliens or for people changed into animals. I used `other` for the aliens and `part_human` for the changed people.

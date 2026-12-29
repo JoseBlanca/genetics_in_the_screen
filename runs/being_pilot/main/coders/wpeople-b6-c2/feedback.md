@@ -1,0 +1,9 @@
+# Feedback, wpeople-b6-c2
+
+- **`present`, made for use against used afterwards.** tt3450958 (War for the Planet of the Apes): engineered beings are enslaved, but were not made for that. The sheet's "made or changed in order to be used" forced a no, though slavery is central to the film.
+- **`present`, raw material taken from existing people.** tt6638240 (Evolution Rock): captives are drained as "genetic clay". The warning says "raw material", but the rule leaves out existing people who are only taken. Coded no. The sheet speaks of testing and experimenting, not of harvesting, so a line on harvesting would help.
+- **`present`, soldiers who are also property.** tt0123816, tt0374455 and tt1483013: the hybrids or clones are both an army and servants or tools. "Also treated as property" has no test (being called slaves? being discarded?). I counted them when the files show ownership, servitude or disposal besides fighting.
+- **`present`, who does the genetics.** The sheet says "what people do with genetics". In tt1483013 an alien machine does it, and in tt0123816 and tt0374455 mostly aliens. I counted them.
+- **`present` and `about`, who counts as people.** Made beings that are not human: the turtles and Slash (tt0131613), the skrills (tt0123816), the Dorats (tt0101962), the Genesect (tt3257582). The warning says "people" but `about` offers `animal` and `other`. I counted beings shown with a mind and will of their own, and left out monsters used only as weapons.
+- **`weight` in long series.** tt0131613: a motif that returns in single episodes, coded passing. tt0123816 and tt0374455: an arc rests on it, coded central. The sheet does not say how to treat a recurring motif without an arc.
+- **Missing file.** tt0123816: the episode Crackdown (tt0568645) is named in the enrichment's table but has no dossier in `episodes/`; it was not read.

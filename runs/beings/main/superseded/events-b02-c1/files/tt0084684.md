@@ -1,0 +1,16 @@
+<!-- dossier: tt0084684; model: claude-opus; sources: https://en.wikipedia.org/wiki/Silent_Rage, https://es.wikipedia.org/wiki/Furia_silenciosa -->
+# Silent Rage (1982)
+
+American sci-fi action horror film directed by Michael Miller, starring Chuck Norris as a sheriff who must stop a mentally ill man (Brian Libby) who goes on a rampage after being made indestructible in a medical experiment [https://en.wikipedia.org/wiki/Silent_Rage].
+
+## Synopsis
+After John Kirby, a psychotic man, commits murders in a small Texas town, he is shot by Sheriff Dan Stevens and his deputy Charlie and is taken, near death, to an institute where his psychiatrist Dr. Tom Halman works with Dr. Phillip Spires and Dr. Paul Vaughn, "two doctors and geneticists" [https://en.wikipedia.org/wiki/Silent_Rage]. Phillip proposes saving him with a formula he and Paul created to enhance cellular strength and regeneration; Tom objects because of John's psychosis, but Phillip administers it anyway [https://en.wikipedia.org/wiki/Silent_Rage]. Revived, nearly mute and virtually invulnerable, John escapes and kills Tom and his wife; he returns to the institute, kills Paul after Paul tries to kill him with an acid injection, and snaps Phillip's neck [https://en.wikipedia.org/wiki/Silent_Rage]. He also kills Charlie, and Dan, who is romancing Tom's sister Alison, fights him; Dan finally kicks John into a well, but John resurfaces at the end [https://en.wikipedia.org/wiki/Silent_Rage]. Spanish Wikipedia describes the experiment as an attempt to achieve "la mejora genética y regeneración celular" [https://es.wikipedia.org/wiki/Furia_silenciosa].
+
+## Genetic content
+The institute does "research and molecular medicine such as genetic engineering", and the formula, "Mitogen 35", had never been tested on a human [dialogue]. After the treatment the doctors compare John's "genetic structure" before and after: "Completely altered", "as beautiful a genetic structure as anything created by nature. And as grotesque as anything created by man"; his cells regenerate [dialogue]. Tom calls the experiment "illegal" and "immoral", and Paul later accuses Phillip of rushing to secure "a new patent" and "licensing arrangement with some chemical companies" [dialogue]. The scientists' genetic manipulation creates the unstoppable killer, and they become his victims.
+
+## Dialogue
+- Doctor to the sheriff: "it's not only a hospital, you know. We do research and molecular medicine such as genetic engineering, things like that." [dialogue]
+- "But our formula isn't perfected yet. I mean, we never tested it on a human being before." ... "Phil, you can't use the Mitogen 35 on a human being." [dialogue]
+- "That used to be our patient's genetic structure." ... "Completely altered, right?" ... "This is beautiful a genetic structure as anything created by nature." / "And as grotesque as anything created by man." ... "I mean, you can't expect to interpret behavior from genetic structure." ... "We started with a social mutant to begin with." [dialogue]
+- "You saw his cellular structure, it's completely deranged. It's regenerating new cells." ... "What, are you afraid someone's gonna beat you to a new patent? Make some licensing arrangement with some chemical companies?" [dialogue]

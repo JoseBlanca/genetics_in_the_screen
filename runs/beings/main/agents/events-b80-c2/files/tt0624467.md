@@ -1,0 +1,18 @@
+<!-- dossier: tt0624467; model: claude-opus; sources: https://en.wikipedia.org/wiki/List_of_Land_of_the_Giants_episodes, https://en.wikipedia.org/wiki/Land_of_the_Giants -->
+# The Clones (1969)
+
+Land of the Giants, season 2, episode 11 (37th overall); directed by Nathan Juran, teleplay by Bob and Esther Mitchell, story and teleplay by Oliver Crawford, first aired 30 November 1969 [https://en.wikipedia.org/wiki/List_of_Land_of_the_Giants_episodes].
+
+## Synopsis
+Irwin Allen's series follows the passengers and crew of the suborbital airliner Spindrift, which crashes on an Earth-like planet where everything is twelve times larger, inhabited by a race of "Giants" [https://en.wikipedia.org/wiki/Land_of_the_Giants]. In this episode, "a giant scientist abducts some of the little people and begins making clones of them. After the duplicates of Valerie and Barry sabotage the ship and try to kill the others, Steve, Mark, and Dan try to rescue the originals who are being held in a lab. The near-perfect clones have a flaw, however, as they become violent and then die within hours of being created. They can also be identified by dark spots on their skin, but the scientist has a special plan for Dan when he realizes the spots are invisible on Dan's dark skin and his clone will make a better spy." [https://en.wikipedia.org/wiki/List_of_Land_of_the_Giants_episodes] The giant scientists are Dr. Gault and Dr. Arno; at the end the captives escape from the lab [dialogue].
+
+## Genetic content
+Cloning is the episode's subject. The giant scientists place the captives in a glass tube in an "incubator" and produce exact adult duplicates, first tried on mice; they try to overcome the clones' violent phase and short life span [dialogue; https://en.wikipedia.org/wiki/List_of_Land_of_the_Giants_episodes]. The castaways discuss "the clone theory": "In biology, it means duplicating something over and over again", likened to orchard cuttings and to frog experiments of twenty years earlier [dialogue]. One scientist reveals that the process is under review by a "ministry of social evolution", and that, if perfected, it would be used to "duplicate the best minds and bodies of our race over and over" [dialogue]. The episode also raises the question of identity: duplicates who believe they are the originals [dialogue].
+
+## Dialogue
+- "I'm anxious to know if we've overcome that pattern of violence with the new adjustments, or if we've extended the life span of the clones. It's a shame that I lost the first two clones at the gopher hole." [dialogue]
+- "So that's what the glass tube did. It made copies of us." "I know who I am, so you must be the copy." ... "We have succeeded in duplicating you so completely that even you can't be certain which is the original and which is the clone." [dialogue]
+- "It's been quite a shock, but let's not forget they were only copies." "Only copies? Steve, they thought they were the real thing." [dialogue]
+- "The clone theory." "What-what is this clone business anyway?" "In biology, it means duplicating something over and over again." "You mean like cuttings like they have in orchards?" "Yeah, they tried it with frogs about 20 years ago." [dialogue]
+- Scientist to a captive: "fear and anger seem to be reflected as a violent phase in the clones' behavior pattern. It must be eliminated. ... But if this process is not perfected soon, the ministry of social evolution will scrap it. In the interest of science, I just can't let that happen." "Well, what if it is perfected?" "We'll use it on our own people. We'll duplicate the best minds and bodies of our race... Over and over." [dialogue]
+- "What if i'm... a-a copy, a clone?" [dialogue]

@@ -1,0 +1,27 @@
+<!-- dossier: tt1659175; model: claude-opus; sources: https://en.wikipedia.org/wiki/Transformers%3A_Prime, https://en.wikipedia.org/wiki/List_of_Transformers:_Prime_episodes, https://transformers.fandom.com/api.php?action=parse&page=CyberNucleicAcid&prop=wikitext&format=json&redirects=1, https://transformers.fandom.com/api.php?action=parse&page=Project_Predacon_(project)&prop=wikitext&format=json&redirects=1, https://transformers.fandom.com/api.php?action=parse&page=Predaking_TFP&prop=wikitext&format=json&redirects=1, https://transformers.fandom.com/api.php?action=parse&page=Shockwave_TFP&prop=wikitext&format=json&redirects=1, https://transformers.fandom.com/api.php?action=parse&page=Cloning_TFP&prop=wikitext&format=json&redirects=1, https://transformers.fandom.com/api.php?action=parse&page=Starscream_clone_TFP&prop=wikitext&format=json&redirects=1 -->
+# Transformers: Prime (2010)
+
+## Synopsis
+
+*Transformers: Prime* (titled *Transformers: Prime – Beast Hunters* in its third and final season) is an American computer-animated series based on Hasbro's Transformers toys, created by Alex Kurtzman and Roberto Orci, that aired on the Hub Network from November 2010 to July 2013 in 65 episodes over three seasons; it concluded with the television film *Transformers Prime Beast Hunters: Predacons Rising* (October 2013) [https://en.wikipedia.org/wiki/Transformers%3A_Prime; https://en.wikipedia.org/wiki/List_of_Transformers:_Prime_episodes]. The Autobots of "Team Prime" (Optimus Prime, Ratchet, Arcee, Bumblebee, Bulkhead) and their human allies protect the Earth from Megatron's Decepticons; the first seasons revolve around Dark Energon, which can raise the dead as mindless "Terrorcons", and a race for Cybertronian relics [Wikipedia].
+
+In season 3 the Decepticon scientist Shockwave returns from Cybertron and introduces Predaking, a dragon-like beast bred in his laboratory to hunt Autobots; the Decepticons then collect fossilized Predacon bones on Earth to clone an army of Predacons, and the Autobots (now including Ultra Magnus, Wheeljack and Smokescreen) race to stop them [List of episodes]. When Predaking reveals that he can transform and is intelligent, Megatron, fearing a revolt, has the Autobots led to the lab so that they destroy the clones ("Evolution"); the explosion of Predacon CNA and Synthetic Energon produces cyber-matter, which the Decepticons plan to use to restore Cybertron and cyberform Earth; Ratchet reveals the betrayal to Predaking, who turns on Megatron, and the Autobots defeat the Decepticons [List of episodes; Project_Predacon]. In the closing film Shockwave and Starscream clone two more Predacons, Skylynx and Darksteel, who with Predaking end up helping the Autobots against Unicron [Project_Predacon; Cloning_TFP].
+
+## Genetic content
+
+The series invents a Cybertronian equivalent of DNA: Cyber Nucleic Acid (CNA), "the genetic blueprint of a Cybertronian's biological system" [CyberNucleicAcid]. Shockwave extracts CNA from fossilized Predacon remains (the bones on Earth are those of Predacon clones he had made during the Great War and sent to guard Energon) and clones Predaking, then a batch of Predacon clones grown in tanks for Megatron's army ("Project Predacon") [Project_Predacon; Predaking_TFP; Shockwave_TFP]. The clones "evolve", and Predaking develops the ability to transform, which Shockwave explains as a stage the extinct species was never known to reach [Shockwave_TFP; dialogue]. The project is terminated out of fear of the clones, and its CNA becomes the basis of cyber-matter that revives Cybertron [CyberNucleicAcid; Project_Predacon]. Cloning also appears in season 2: in "Armada" Starscream uses a cloning laboratory on a crashed ship to make five clones of himself [Cloning_TFP; Starscream_clone_TFP] (MECH's "Nemesis Prime" is a copy built from schematics and parts, not grown from CNA [Cloning_TFP]). The CNA cloning is the arc of season 3 (13 episodes) and of the closing film; seasons 1 and 2 have no CNA cloning.
+
+Shockwave is "bereft of any morality or ethics" in Megatron's eyes, a coldly logical scientist devoted to his experiments, with fatherly feelings for his Predacon creations [Shockwave_TFP].
+
+## Dialogue
+
+"Project Predacon" (S3E5, tt2854766) [dialogue]:
+- Autobots: "It would stand to reason that Shockwave cloned the beast from one such find. And now Megatron's looking to clone another." "And if Shockwave only requires a single strand of CNA from which to clone a beast..."
+- Megatron's backstory: "They are not the remains of Predacons, Starscream. But, rather, the remains of Predacon clones." "I sanctioned the dispatch of a small army of these preda-clones to Earth."
+- Shockwave: "From which I am logically able to extract their very CNA." "I shall leave the fetching of bones to Starscream, and confine myself to my laboratory."
+
+"Evolution" (S3E9, tt2952580) [dialogue]:
+- Shockwave: "The Predacon clones have almost fully evolved and will be combat-ready within three solar cycles."
+- Megatron to Predaking: "Yet you are unique, a miracle of science, cloned by Shockwave from cybernucleic acid, recovered from the remains of your mighty ancestors."
+- Megatron: "I am left with no choice but to eradicate the Predacon clones before they are provided the opportunity to eradicate us."
+- After the explosion: "Project Predacon has been rendered null and void..." "Indeed, yet the cybernucleic acid alone cannot account for these... cyber-forms."

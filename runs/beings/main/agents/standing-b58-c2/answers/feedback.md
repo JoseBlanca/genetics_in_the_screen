@@ -1,0 +1,9 @@
+# Feedback, standing-b58-c2
+
+- **Groups whose members are the main characters** (tt0142032 `LN`; `told`, all signs, `by_the_work`). The sheet says to answer a group as a whole. The bloodlines as such are only mentioned, while Paul, a member, is the hero. I coded the group as `barely` / `not_shown` and put Paul in `doubts`. A rule is needed for when a group is a line or a stock and not a set of persons.
+- **Order of the story or order of the telling** (tt0374407 `RA`, tt0429416 `EX`, tt12809988 `MU`; `first_sign`, `at_first`). "First event of its story" and "when it first appears" can point to different scenes when an origin is told late. I generally took the order of the being's life, but for tt7588054 `JON` and tt0429416 `RC` the order of the telling, because the change lies in what the viewer learns.
+- **A being absent while changed** (tt0709000 `NE`, `TV`; `perspective`, `suffering`). Merged into Tuvix, they are not there to be seen. I used `not_shown` and did not credit them with what Tuvix feels.
+- **`no` or `not_shown` for villains and monsters** (tt1159984 `HY`, tt0374407 `RA`, tt7588054 `JON`; `wishes`, `loss`). The files often report a death or a wish without saying how it is told. `no` then rests on the lack of any regret in a summary.
+- **Threat of death without a death** (tt0112319 `GI`, `GN`; tt0142032 `JE`; tt1159984 `JK`; `loss`). "Is, or would be, a loss" allows `yes`, but the moment column names only death or loss. I used `yes` where others act to prevent it.
+- **Changed late in a long series** (tt7588054 `LIZ`, `MIC`). I coded only what follows the change and used `from_the_start` for `first_sign`.
+- **`by_characters` when `told` is `barely`** (tt0078062 `JC`, tt0142032 `LN`). I answered it from the few lines there are, although `by_the_work` is `not_shown`.

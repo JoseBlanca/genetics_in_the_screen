@@ -1,0 +1,19 @@
+<!-- dossier: tt0592582; model: claude-opus; sources: https://en.wikipedia.org/wiki/List_of_The_Greatest_American_Hero_episodes, https://themindreels.com/2015/08/18/the-greatest-american-hero-1983-heaven-is-in-your-genes-and-live-at-eleven/, https://www.thegreatestamericanheroarchives.com/season-three.html -->
+# Heaven Is in Your Genes (1983)
+
+*The Greatest American Hero*, season 3, episode 6, directed by Christian I. Nyby II and written by Patrick Hasburgh, aired 13 January 1983 [https://en.wikipedia.org/wiki/List_of_The_Greatest_American_Hero_episodes] [https://www.thegreatestamericanheroarchives.com/season-three.html]. André the Giant guest stars [https://en.wikipedia.org/wiki/List_of_The_Greatest_American_Hero_episodes].
+
+## Synopsis
+Ralph must rescue Bill from kidnapping by a crazed scientist who wants to experiment on him to find out what makes him such a successful agent [https://en.wikipedia.org/wiki/List_of_The_Greatest_American_Hero_episodes]. The Bureau believes Bill is dead; after the funeral Ralph locates him with the suit and tracks him through Mexico. Dr. Striegel (William Prince) has been conducting genetic experiments to perfect modern *Homo sapiens* and plans to use Bill's genetic structure to create a new man; one of his earlier, failed experiments escapes, played by André the Giant, and Ralph has to save Bill and face the creature [https://themindreels.com/2015/08/18/the-greatest-american-hero-1983-heaven-is-in-your-genes-and-live-at-eleven/].
+From the dialogue: Striegel runs an island "outpost for genetic research" (subtitles spell him "Streigel"). He infects Bill with a virus "discovered during our genetic engineering" and promises the antidote only if Bill brings back Dr. Gardner, a scientist who fled the project; Gardner tells Bill that Striegel was thrown out of a university after a football player died in his muscle-enlargement experiments, and that he has created a still-human "aberration" locked in Building A. Ralph and Bill subdue the creature without hurting it and the staff are arrested [dialogue].
+
+## Genetic content
+Genetics is the whole premise: a mad scientist, who admires Mengele, plans the "scientific manufacturing of human beings", combining the best traits of outstanding people through "genetic slicings" to breed an obedient race of superhuman soldiers, and wants Bill's genes as material [dialogue]. This is both genetic engineering and a eugenic breeding project. The episode also has a weaponised engineered virus and the monstrous failed experiment, who is treated with sympathy ("It's still human") [dialogue]. One colleague speaks for the episode's view: Striegel is "playing God" [dialogue].
+
+## Dialogue
+- A member of Striegel's staff, Tom: "illegal research is one thing, but I'm not up for kidnapping, not murder." ... "he's playing God, and I want no more to do with it." ... "You can't just take life and twist it... into some scientific experiment." [dialogue]
+- Striegel: "Dr. Mengele. He literally built the foundation for today's genetic discoveries. And now we can do things... once only reserved for the gods." ... "I am talking about the scientific manufacturing of human beings." [dialogue]
+- Striegel: "Take the finest characteristics of any number of outstanding humans, marry them with genetic slicings, and breed a race of superhumans. Think of it... a hundred and fifty thousand giant soldiers... willing to obey any orders genetically fixed in their personalities." [dialogue]
+- Striegel: "Inform Dr. Peterson that I would like a primary workup... of Maxwell's gene samplings." [dialogue]
+- On the injection: "A rather unique viral bacteria... we discovered during our genetic engineering. You have approximately 24 hours to find Dr. Gardner." [dialogue]
+- Gardner: "I'm afraid Streigel has given birth to... something" ... "this is still some type of human, and it's locked up in Building 'A.'" [dialogue]

@@ -1,0 +1,6 @@
+# Feedback, order-b10-c2 (field: `order`)
+
+- **Events told or recalled** (tt2660734 KM, tt4600952 GU). The sheet does not say whether a line such as "John tells Stephen what was done to McCrane" or "one of them recalls agreeing" is dated by the telling or by the thing told. I dated both by the thing told, because the sheet asks for story order and not telling order. KM was first coded `A_first` (by the telling) and changed to `B_first` when GU raised the same question. By the telling, KM would be `A_first` and GU `not_shown`.
+- **Frame scene** (tt1216520 TC). The files do not say which pregnancy the opening shows. `B_first` is inferred from the flashback frame and "the one you gave to me at the end". Line A also calls the "you" of the voice-over the child, while in the files it seems to be the absent father.
+- **Nearly the same event** (tt0088083 WO, tt2215797 VI). In each, one line adds an earlier step (the sabotage; leaving the laboratory) to the event of the other. I coded `together`; the sheet could say whether such a step makes it `A_first`.
+- **A state joined to an event** (tt13721828 JY). Line B joins a condition (independent) to an act (having the laboratory destroyed). I dated it by the act.

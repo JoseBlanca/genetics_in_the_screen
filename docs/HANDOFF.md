@@ -105,8 +105,10 @@ A database and static website of fiction films, series and TV episodes in which 
     `deeds/`, `creation/`: 718 -> 716 cases; who alter 253 -> 220, villains 55% -> 57%. Effects: `runs/beings/results/deeds_correction.md`.
   - **Not corrected:** `results/plots/moves.csv` (`code/analysis/plot_moves.py`), a cross-check of the trial that nothing
     else reads; it has the old reading.
-- **Beings regarded as somebody, and resistance: two pilots, 2026-12-28.** The curator approved the full coding of the
-  beings (416 works, `runs/beings/private/plan_main.md`), now running; the one on resistance waits for its results.
+- **Beings regarded as somebody, and resistance: two pilots, 2026-12-28.** The full coding of the beings (416 works, `runs/beings/private/plan_main.md`) was
+  finished on 2026-12-29: `runs/beings/results/main_results.md` (results, reliability, limits, figures to replace). Resistance is **not launched**: it waits for the
+  curator's review. Open: the settled `mind` of four beings looks wrong (tt0131613 TU and DO, tt1659175 PK, tt0158772 MA). Kept apart from the settled coding.
+  The pilots:
   `runs/beings/results/validation2.md` and `runs/resistance/results/pilot.md` (results, sheet changes, costs). The settled coding misses escapes, so the
   works to code twice are not chosen by it alone. The earlier reading of 78 scientists (`chain.md`: 22/0, 24/0, 1/14) leaned on the verdicts: do not use it.
 - **Do good intentions turn out well?, 2026-12-28.** `results/why_they_fear_us/v1/intentions/`: how the work of each field

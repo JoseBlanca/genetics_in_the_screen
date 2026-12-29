@@ -1,0 +1,10 @@
+# Feedback, wbeings-b1-c2
+
+- **`present`, beings made for use when the harm is something else** (tt1587807 Mega Piranha, tt15360764 Mutation on Mars). The sheet says the beings must be made in order to be used, but not whether the harm must come from that use. Fish redesigned as food that escape and kill meet the first condition only. I required the harm to lie in the being made or treated as a thing, and coded `no`.
+- **`present`, beings made by one party and used by another** (tt8589698 Mutant Mayhem, tt5884052 Detective Pikachu). The Turtles were changed by accident and Mewtwo was made earlier, for a purpose not stated; others then claim and use them. The rule "made or changed in order to be used" does not settle this. I coded `yes` because in both works the user also makes, or plans to make, beings for use.
+- **`present`, breeding a supply of test animals** (tt0109791 Felidae). Experiments on strays do not count, but a breeding programme that supplies them seems to. It is a brief mention; I coded `yes`, `passing`.
+- **`present`, soldiers versus property** (tt0096804 American Ninja 3, tt8589698, tt1234462 The Middleman). The sheet does not say what evidence shows "treated as property". I asked for something explicit: ownership claimed, bodies milked, minds controlled. The ninja clones have none, so `no`.
+- **`present`, purpose left vague** (tt0260136 The Avenging Fist). The children are made as an "experimental product", with no use stated beyond their brain powers. I coded `yes`, helped by the villain taking the daughter's genes.
+- **`about`**: no guidance for humanoid mutant animals (tt8589698: I gave `animal` and `part_human`) or for invented creatures such as Pokémon (tt5884052: I gave `other`).
+- **`weight`**: "a whole arc" is hard to judge when the use frames the film but is not its main conflict (tt8589698).
+- **`how`**: unclear whether `both` is meant when the same danger is shown and also planned on a larger scale (tt8589698, tt0260136) or when it is partly only told (tt0109791). I used `both` for these.

@@ -1,0 +1,17 @@
+<!-- dossier: tt0050723; model: claude-opus; sources: https://en.wikipedia.org/wiki/Monster_from_Green_Hell -->
+# Monster from Green Hell (1957)
+
+American adventure horror B movie directed by Kenneth G. Crane, starring Jim Davis and Barbara Turner, released on 22 May 1957 as a double feature with the English version of *Half Human*; the giant wasps were animated in stop motion by Gene Warren [https://en.wikipedia.org/wiki/Monster_from_Green_Hell].
+
+## Synopsis
+Preparing for a crewed space flight, American scientists Dr. Quent Brady and Dan Morgan run a programme that sends animals and insects into space to test their survival. A rocket carrying wasps goes off course and is calculated to have landed off the coast of Africa. In Africa, Dr. Lorentz finds that a native died of a massive injection of venom, and his assistant Arobi reports a monster terrorising the area called Green Hell. Months later Brady reads of gigantic monsters in Central Africa and surmises that the wasps were exposed to huge amounts of cosmic radiation, since an earlier, minimal overexposure had produced a spider crab twice the size of its mother [https://en.wikipedia.org/wiki/Monster_from_Green_Hell]. Brady and Morgan travel to Africa, find that Lorentz has been killed, and with his daughter Lorna reach the volcano where the queen wasp and giant workers live. Their grenades only anger the wasps; the volcano erupts and its lava destroys them all, and Morgan notes that nature has a way of destroying its mistakes [https://en.wikipedia.org/wiki/Monster_from_Green_Hell].
+
+## Genetic content
+The monsters are mutants, and the film frames the mutation genetically, in its scientist hero's explanation: a mother spider crab exposed to cosmic rays had offspring nearly twice her size, "in one generation, mutation of the genes" [dialogue; https://en.wikipedia.org/wiki/Monster_from_Green_Hell for the crab]. Brady then argues that wasps exposed for 40 hours rather than 40 seconds could have mutated much further, because mutation sometimes "jumps" instead of advancing in small steps, and warns that the giant wasps will "multiply as rapidly as the tiny insects from which they sprang" [dialogue]. The radiation exposure is an unintended result of the space programme's animal tests; no one sets out to alter genes. Brady compares the effect of radiation to the survivors of Hiroshima [dialogue]. The genetic framing amounts to these few lines, but it is the stated cause of the central threat.
+
+## Dialogue
+- Lab scene: "Now here, there's mama, spider crab. On the left, we have baby." — "Oh, baby's a whole lot bigger!" — "Mama was exposed to cosmic rays before she had baby. Result, in one generation, mutation of the genes, resulting in practically doubling the size of the offspring." [dialogue]
+- "40 hours exposure is what the wasp in the lost rocket got." ... "Look, you've seen pictures of the survivors at Hiroshima, haven't you?" ... "Radiation did that, Dan." [dialogue]
+- Dan: "You're forgetting mutation." / Quent: "Nah, I'm remembering mutation. Now, suppose your mutated wasps are twice as big, three times..." ... "Sure, sure, if mutation always worked the same. Small steps, one at a time, but sometimes, it just jumps." [dialogue]
+- Brady: "The creatures we pursue are wasps. No matter how changed their shapes, no matter how large they've grown. They will multiply as rapidly as the tiny insects from which they sprang." [dialogue]
+- Ending: "Well, it took a volcano to do what we failed to do. Nature has a way of correcting its own mistakes." [dialogue]

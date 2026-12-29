@@ -1,0 +1,17 @@
+<!-- dossier: tt1543920; model: claude-opus; sources: https://en.wikipedia.org/wiki/Turtles_Forever, https://turtlepedia.fandom.com/wiki/Turtles_Forever -->
+# Turtles Forever (2009)
+
+American animated television film based on the Teenage Mutant Ninja Turtles franchise, a crossover between the 1987 and 2003 television series that serves as the series finale of the 2003 series; directed by Roy Burdine and Lloyd Goldfine, it premiered on The CW4Kids on 21 November 2009 [https://en.wikipedia.org/wiki/Turtles_Forever].
+
+## Synopsis
+The 1987 Turtles, fighting their Shredder and Krang over mutagen in the Technodrome, are sent by a malfunctioning dimensional teleporter into the world of the 2003 Turtles [https://en.wikipedia.org/wiki/Turtles_Forever]. The 1987 Shredder and Krang revive Ch'rell, the Utrom Shredder of the 2003 series, who takes over the Technodrome with his adopted daughter Karai [https://en.wikipedia.org/wiki/Turtles_Forever]. Hun, who wants the Turtles' mutagen, is accidentally exposed to it and turns into a mutant turtle [https://en.wikipedia.org/wiki/Turtles_Forever]. Ch'rell rebuilds the Technodrome with Utrom science and, analysing the mutagen that affected Hun, reverse-engineers it to turn the Cyber Foot into Mutant Foot Soldiers [https://en.wikipedia.org/wiki/Turtles_Forever] [https://turtlepedia.fandom.com/wiki/Turtles_Forever]. Learning that the multiverse holds many Turtle worlds, he captures the two Turtle teams and scans their DNA to locate the source dimension, "Turtle Prime", which he plans to destroy to wipe out all Turtles; Karai frees them, and the twelve Turtles, joined by former enemies, defeat Ch'rell in Turtle Prime, where he is vaporised by the Technodrome's laser [https://en.wikipedia.org/wiki/Turtles_Forever].
+
+## Genetic content
+The mutagen that created the Turtles is a plot device throughout: the villains fight over it, it mutates Hun (and a Purple Dragons dog) on contact, and Ch'rell reverse-engineers it to make a mutant army [https://en.wikipedia.org/wiki/Turtles_Forever] [dialogue]. The climax hinges on a DNA scan: the Turtles are "broken down" to find their "source DNA", whose shared traits point to Turtle Prime [https://en.wikipedia.org/wiki/Turtles_Forever] [dialogue]. The genetics is comic-book science: the mutagen turns a person into "the last thing I touched", and DNA locates a dimension.
+
+## Dialogue
+- After the 1987 Turtles arrive: "Like Michelangelo said, it's just some mutagen we stopped Shred-head from getting his claws on." [dialogue]
+- Hun, after the mutagen splatters his dog: "And you didn't tell me your doppelgangers were carrying super-powered mutagen." ... "That stuff barely splattered my man here. Imagine what I could do with more." [dialogue]
+- Karai presenting the rebuilt Technodrome: "Our human troops have also been upgraded. By analyzing the mutagen that infected Hun, we have successfully engineered our own mutant army!" [dialogue]
+- Hun, now a turtle: "That mutagen turned me into the last thing I touched." [dialogue]
+- Ch'rell, with the captured Turtles: "It seems that like branches hanging off a single tree, each of these dimensions sprang from a common source. Destroy the source and you would set off a chain reaction that would destroy Ninja Turtles everywhere-- forever more. ... And so, you are being scanned. Broken down for the sole purpose of discovering your source DNA. ... And those similarities shall point the path to the source dimension-- Turtle Prime." The computer then reports: "Turtle Prime located." [dialogue]
