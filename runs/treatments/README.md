@@ -1,6 +1,6 @@
 # One pair of sheets for treatments in four fields: result of the pilot
 
-2026-12-30. Plan, fixed before coding: `private/plan.md`. Not for coders. No full round is approved.
+2026-12-30. Plan, fixed before coding: `private/plan.md`. Not for coders. Jose approved a full round later the same day, to be run in another session (`private/full_round_prompt.md`).
 
 **The plan's condition for a full round is not met, narrowly.** Medicine, psychology and genetics pass every criterion; psychiatry fails. The sheets nearly work, and the gaps are known. No person has checked the coding, and all coders are the same language model, so agreement shows that the sheets are read alike, not that the answers are right.
 
