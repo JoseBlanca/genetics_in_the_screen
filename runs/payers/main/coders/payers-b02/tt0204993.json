@@ -1,0 +1,63 @@
+{
+  "imdb_id": "tt0204993",
+  "payer": "taken",
+  "payers": [
+    {
+      "who": "Zack (X5), for his heart",
+      "role": "source",
+      "loss": ["life", "health_or_body"],
+      "agreed": "yes",
+      "evidence": "Madame X says only another X5's heart can be transplanted successfully, and Zack shoots himself in the head \"to provide an X5 donor heart for Max\"; the transplant succeeds"
+    },
+    {
+      "who": "Zack (X5), for his other organs",
+      "role": "source",
+      "loss": ["health_or_body"],
+      "agreed": "no",
+      "evidence": "Renfro shows Max his body, eyes still blinking, scarred from the harvest; his liver and kidneys went to a wounded X5 (\"They'd been harvesting his organs\"). He had offered only his heart, to Max, and nobody asked him"
+    },
+    {
+      "who": "Max Guevara (X5-452)",
+      "role": "source",
+      "loss": ["material_only"],
+      "agreed": "yes",
+      "evidence": "\"Lucky for you I'm a universal donor\": Max connects herself to Logan and transfuses him until she passes out; later she and Logan perform another transfusion in his apartment"
+    },
+    {
+      "who": "Joshua",
+      "role": "source",
+      "loss": ["material_only"],
+      "agreed": "yes",
+      "evidence": "Max brings Joshua to the hospital in Alec's place, and the antibodies in his transfused blood neutralise the virus; Logan recovers"
+    }
+  ],
+  "features": {
+    "patient_deceived_or_forced": {
+      "answer": "yes",
+      "evidence": "Manticore keeps Zack alive after the harvest and rebuilds him with biosynthetic organs, a cranial implant and conditioning that nobody asked him about: \"What did they do to me? What am I?\""
+    },
+    "only_for_a_few": {
+      "answer": "no",
+      "evidence": "none"
+    },
+    "other_end": {
+      "answer": "yes",
+      "evidence": "Manticore repairs Brin's genes to get its soldier back: \"A weapons system like Brin\", \"How long till she's operational?\", \"She'll require reindoctrination\""
+    },
+    "later_harm": {
+      "answer": "yes",
+      "evidence": "Once cured, Brin is re-brainwashed and serves Manticore: she leads the operation against Tinga's family, knocks Tinga out and hands her to Madame X, whose experiment kills her"
+    }
+  },
+  "doubts": [
+    "payer: 'taken' rests on Zack's liver and kidneys, harvested for a wounded X5 while he could not agree; if only the heart is counted, the value would be 'given'",
+    "Zack is split into two records because he agreed to give his heart but not his other organs; the alternative is one record",
+    "Zack's heart, loss: 'life' because season 1 tells it as his death and he meant to die; season 2 shows he was kept alive, so the alternative is 'health_or_body' alone",
+    "Max's blood: 'material_only' although she passes out, since she recovers at once; the alternative is 'health_or_body'",
+    "Joshua, agreed: 'yes' follows facts.json (action 119); the episode file says only that Max brings him, so the alternative is 'not_told'",
+    "The 'downstairs people', kept in Manticore's basement 'in case Manticore needs to cut him up for spare parts' (Joshua), are left out because no treatment made from them is told; the alternative is a further 'source' record with loss 'liberty', agreed 'no'",
+    "Brin's return to captivity is not a payer record because she is the patient",
+    "patient_deceived_or_forced: 'yes' takes the rebuilt Zack as a patient; if he is only a source and a weapon, the alternative is 'no', as Brin chose to be cured and Logan and Max were saved while unconscious",
+    "only_for_a_few: 'no', although the scientists who work on Max's virus ask $10,000 and $20,000, because the story does not say that wealth decides who is treated; the alternative is 'yes'"
+  ]
+}

@@ -1,0 +1,506 @@
+{
+ "title": "Camp Dread",
+ "activity_acts": [
+  1,
+  5,
+  8
+ ],
+ "participants": [
+  {
+   "id": "JU",
+   "name": "Julian Barrett",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "RS",
+   "name": "Rachel Steel",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "JH",
+   "name": "John Hill",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "CM",
+   "name": "the young people sent to the camp",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "AD",
+   "name": "Adrienne",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "PA",
+   "name": "the parents",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "that the rehabilitation camp is a cover for paid killings"
+  },
+  {
+   "id": "PR",
+   "name": "counseling troubled young people inside a reality show"
+  },
+  {
+   "id": "KP",
+   "name": "the young people's troubled pasts"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "JU",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "outcomes": []
+    },
+    {
+     "id": "CM",
+     "role": "addressee",
+     "outcomes": []
+    },
+    {
+     "id": "AD",
+     "role": "addressee",
+     "outcomes": []
+    }
+   ],
+   "evidence": "It is a cover: the parents paid to have the young people killed (Julian, at the end) [dialogue].",
+   "evidence_extra": [
+    "Julian and the sheriff speak of the parents paying two million each, twenty million in all, of her cut",
+    "They expected an outward-bound program"
+   ],
+   "caused_by": [],
+   "purpose": [
+    "acquire",
+    "evade"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "beneficiary": [
+    "JU",
+    "PA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "RS"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "topic",
+     "outcomes": []
+    },
+    {
+     "id": "JU",
+     "role": "addressee",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She says she left films and studied counseling, and objects to messing with their minds [dialogue].",
+   "evidence_extra": [
+    "Before the contestants arrive she raises concerns: \"these people have some serious issues\" and asks why those were picked [dialogue]."
+   ],
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "topic",
+     "outcomes": []
+    },
+    {
+     "id": "JU",
+     "role": "addressee",
+     "outcomes": []
+    }
+   ],
+   "evidence": "John objects that they need licensed therapists and that this is mental abuse, and leaves [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic",
+     "outcomes": []
+    },
+    {
+     "id": "CM",
+     "role": "addressee",
+     "outcomes": []
+    },
+    {
+     "id": "AD",
+     "role": "addressee",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Julian reads out each one's past, among them Katie's abortion, Sarah's coming out, and Adrienne's breakdown and committal to Byberry [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "spectacle"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "outcomes": []
+    },
+    {
+     "id": "AD",
+     "role": "affected",
+     "outcomes": []
+    }
+   ],
+   "evidence": "all are required to have counseling sessions with her [dialogue]",
+   "evidence_extra": [
+    "\"I'm really here to help you guys, to deal with all of those issues that brought you here.\" (Rachel to the group) [dialogue]",
+    "have been sent by their parents, most with the choice of this, jail or rehab [dialogue]",
+    "\"They need real counselors. Licensed therapists.\" (John to Julian) [dialogue]"
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "CM",
+    "AD"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "JU"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RS",
+     "role": "affected",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Julian confronts Rachel over an offer she had from a studio to produce a remake without him, says he now directs it and \"All I need is an ending\", and she is attacked [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "JU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Julian praises her ending and tells her that all the parents, hers included, paid to have their children killed",
+   "evidence_extra": [
+    "the parents paying two million each, twenty million in all"
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "beneficiary": [
+    "JU",
+    "PA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PA"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "outcomes": []
+    },
+    {
+     "id": "AD",
+     "role": "addressee",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Julian praises her ending and tells her that all the parents, hers included, paid to have their children killed; a shot follows and the line \"Fucking actors.\" [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ]
+  }
+ ]
+}

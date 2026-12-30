@@ -1,0 +1,34 @@
+{
+  "imdb_id": "tt1408101",
+  "payer": "taken",
+  "payers": [
+    {
+      "who": "Khan Noonien Singh (John Harrison)",
+      "role": "source",
+      "loss": ["material_only"],
+      "agreed": "no",
+      "evidence": "McCoy takes his blood while he is a prisoner in the brig (\"Put your arm through the hole. I'm gonna take a blood sample.\"), to learn what explains his strength, and later makes from it the serum that revives Kirk; the summary says he saves Kirk \"unintentionally, via McCoy's discovery\". The vial for Harewood's daughter, by contrast, he offers himself."
+    },
+    {
+      "who": "Thomas Harewood",
+      "role": "price",
+      "loss": ["life"],
+      "agreed": "yes",
+      "evidence": "He accepts Khan's blood for his sick daughter \"in exchange for the bombing\", and drops the explosive ring into a glass at his own workstation, causing the explosion."
+    }
+  ],
+  "features": {
+    "patient_deceived_or_forced": {"answer": "no", "evidence": "none"},
+    "only_for_a_few": {"answer": "no", "evidence": "none"},
+    "other_end": {"answer": "yes", "evidence": "Khan gives the blood that saves Harewood's daughter in exchange for the bombing of the Section 31 installation; McCoy, in contrast, treats Kirk only to save him."},
+    "later_harm": {"answer": "no", "evidence": "none"}
+  },
+  "doubts": [
+    "payer: taken because Khan was not told of the use of his blood for Kirk; the files do not say whether he objected to the sample, so given (or unclear) is the alternative",
+    "Khan, agreed: no for Kirk's serum, though he freely gave the blood for the daughter; one record holds both, alternative yes or not_told",
+    "Harewood, loss: life is inferred from the explosion at his own workstation; the summary says his fate is not stated (dead or arrested), alternative liberty or no record",
+    "Harewood, agreed: yes because he accepts the exchange; the enrichment says Khan coerces him with the offer of a cure, alternative no",
+    "People in the bombed Section 31 installation: no record because the files name no casualties; alternative a record with role price and agreed no",
+    "patient_deceived_or_forced: no, as Kirk is dead or in a cryo tube when treated and is told on waking; alternative yes, since nobody could ask him"
+  ]
+}

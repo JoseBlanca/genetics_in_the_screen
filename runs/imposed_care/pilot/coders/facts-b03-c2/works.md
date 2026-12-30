@@ -1,0 +1,4 @@
+- tt0185371 House on Haunted Hill (1999): `runs/imposed_care/pilot/packets/tt0185371/`
+- tt0082425 Full Moon High (1981): `runs/imposed_care/pilot/packets/tt0082425/`
+- tt0116192 The Empty Mirror (1996): `runs/imposed_care/pilot/packets/tt0116192/`
+- tt8806104 The Dead Center (2018): `runs/imposed_care/pilot/packets/tt8806104/`

@@ -1,0 +1,42 @@
+AGREEMENT, acts
+  both 71 main stance 61 {'stance': 60, 'imposed_by': 66, 'serves': 63, 'confined': 63, 'by_whom': 70, 'patient_outcome': 60, 'others_harmed': 69} | view 62
+  psychiatry 42 main stance 34 {'stance': 33, 'imposed_by': 37, 'serves': 39, 'confined': 36, 'by_whom': 42, 'patient_outcome': 34, 'others_harmed': 40} | view 38
+  psychology 29 main stance 27 {'stance': 27, 'imposed_by': 29, 'serves': 24, 'confined': 27, 'by_whom': 28, 'patient_outcome': 26, 'others_harmed': 29} | view 24
+  stance confusions [(('not_stated', 'refused'), 2), (('deceived_within', 'no_patient'), 1), (('agreed', 'reluctant'), 1), (('agreed', 'no_patient'), 1), (('deceived_within', 'tricked_in'), 1), (('no_patient', 'not_stated'), 1), (('deceived_within', 'not_told'), 1), (('no_patient', 'not_told'), 1), (('agreed', 'not_stated'), 1)]
+DEFINITIONS, acts that serve the patient
+  coder 1 both 40 {'psychiatry narrow': 13, 'psychiatry wide': 14, 'psychology': 14, 'common': 14} definitions differ in 1
+  coder 1 psychiatry 19 {'psychiatry narrow': 4, 'psychiatry wide': 5, 'psychology': 5, 'common': 5} definitions differ in 1
+  coder 1 psychology 21 {'psychiatry narrow': 9, 'psychiatry wide': 9, 'psychology': 9, 'common': 9} definitions differ in 0
+  coder 2 both 42 {'psychiatry narrow': 14, 'psychiatry wide': 16, 'psychology': 16, 'common': 16} definitions differ in 2
+  coder 2 psychiatry 21 {'psychiatry narrow': 5, 'psychiatry wide': 7, 'psychology': 7, 'common': 7} definitions differ in 2
+  coder 2 psychology 21 {'psychiatry narrow': 9, 'psychiatry wide': 9, 'psychology': 9, 'common': 9} definitions differ in 0
+  both coders alike on imposed, psychiatry narrow 39 of 40
+  both coders alike on imposed, psychiatry wide 39 of 40
+  both coders alike on imposed, psychology 39 of 40
+  both coders alike on imposed, common 39 of 40
+OLD SORTING against the new facts, common definition; acts sorted before as care or imposed care that serve the patient
+  coder 1 8 of 37 change: 6 no longer imposed, 2 newly imposed
+  coder 2 8 of 39 change: 6 no longer imposed, 2 newly imposed
+  the same for both coders 7
+VIEW BY MAIN STANCE (number of works, then ACTS by view, where both coders give the stance and the view; not one vote per work)
+  agreed {'psychiatry': (4, {'positive': 3, 'negative': 2}), 'psychology': (4, {'neutral': 4, 'mixed': 2, 'positive': 2})}
+  cannot_decide {'psychology': (1, {'negative': 2}), 'psychiatry': (1, {'mixed': 1})}
+  deceived_within {'psychiatry': (2, {'mixed': 2, 'neutral': 1})}
+  declined {'psychology': (1, {'positive': 1})}
+  no_patient {'psychiatry': (2, {'negative': 2, 'mixed': 1})}
+  not_stated {'psychiatry': (6, {'mixed': 2, 'negative': 4, 'neutral': 1, 'positive': 4}), 'psychology': (3, {'negative': 3, 'mixed': 1})}
+  not_told {'psychiatry': (1, {'positive': 1}), 'psychology': (1, {'neutral': 1})}
+  pressed {'psychiatry': (1, {'negative': 1}), 'psychology': (3, {'negative': 2, 'mixed': 2})}
+  refused {'psychiatry': (5, {'mixed': 2, 'negative': 3, 'positive': 1}), 'psychology': (2, {'positive': 1, 'mixed': 1})}
+DIFFERENCES IN STANCE
+  Alvin Purple 1 ['no_patient'] ['deceived_within'] | McBurney hides from his colleague Sort that he was never a qualified medical practitioner; nobody is treated in the act. || It emerges only at the trial that McBurney, whom Alvin and the women took for a psychiatrist, was never a qualified medical practitioner.
+  Alvin Purple 2 ['agreed'] ['reluctant'] | Worn out and advised by a friend, Alvin himself consults Dr Sort and takes her word-association test. || Alvin consults Sort because a friend tells him "You should see a psychiatrist", a step he resists ("headshrink"), and Sort has to tell him "
+  Zelig 2 ['not_stated'] ['refused'] | Police take him in a straitjacket to Manhattan Hospital; the files do not say whether he resisted or what he said. || Police take Zelig from Chinatown to Manhattan Hospital in a straitjacket, that is, by force.
+  Zelig 16 ['refused'] ['refused', 'deceived_within'] | He insists he is a doctor and will not be hypnotised; she disorients him by pretending to be the false doctor and hypnotises him after he re || He insists he is a doctor and will not be hypnotised; Fletcher pretends to be a false doctor who needs his help, he breaks down, and she hyp
+  House on Haunted Hill 2 ['refused'] ['not_stated'] | The patients given electroshock and the saturation chamber by Vannacutt and his staff, whom Pritchett calls "sadists", rise in revolt, and t || The files tell only that Vannacutt 'liked to zap his patients in multiples of 18' and used the saturation chamber as his 'treatment for schi
+  An Unjust Death 9 ['no_patient'] ['agreed'] | Damien, armed and at large, asks Lloyd to repeat his old recommendation and Lloyd answers "My diagnosis was wrong on every account"; it is a || Damien, holding Lloyd at gunpoint, himself asks "What was your recommendation again?", and Lloyd answers "My diagnosis was wrong on every ac
+  Camp Dread 1 ['tricked_in'] ['deceived_within'] | The young people come to what they are told is a rehabilitation camp, while their parents have paid Julian to have them killed there. || The young people know they are sent to a rehabilitation camp ('we all signed up for rehab') and expected an outward-bound program, while Jul
+  Camp Dread 8 ['not_stated'] ['no_patient'] | Julian tells Adrienne that all the parents, hers included, paid to have their children killed; a shot follows and her answer is not told. || Julian, the show's director, tells Adrienne at the end that all the parents paid to have their children killed; it is a disclosure after the
+  The Dead Center 11 ['not_told'] ['deceived_within'] | Grey says Forrester gave the man Thiopental without his consent ("You didn't get his consent, did you?") and he admits "I was out of line". || Sarah says of the Thiopental 'You didn't get his consent, did you?' and Forrester admits 'I was out of line'.
+  The Dead Center 15 ['no_patient'] ['not_told'] | The measure falls on a colleague: Grey calls what Forrester did illegal, speaks of the risk to the hospital and tells him "You are not his d || Grey tells Forrester 'You are not his doctor anymore' and that the patient will be released when his hold ends; the decision is taken betwee
+  The Dead Center 18 ['not_stated'] ['agreed'] | Clark is released when his hold ends and his father collects him; the files say he had asked for his children but not how he takes the relea || Clark says he now remembers his name and asks for his children, and his father collects him when his hold ends.
