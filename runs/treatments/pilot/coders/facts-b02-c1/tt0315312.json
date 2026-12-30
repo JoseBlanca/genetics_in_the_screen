@@ -1,0 +1,110 @@
+{
+  "imdb_id": "tt0315312",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "three years of therapy with the prison psychiatrist",
+      "recipients": ["BA"],
+      "orders": [1],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "yes",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Lila thinks him well enough to recommend his release, but once free he murders Paul and Jennifer.",
+        "harm": "In the therapy he forms an attachment to Lila that he takes for a romance; he kills 'for her' and ends in handcuffs.",
+        "others_pay": "Paul and Jennifer are killed by the recipient after his treatment, which does not count; the files point to nobody else."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "talks with her own therapist",
+      "recipients": ["LI"],
+      "orders": [2],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "yes",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "She voices her anger at Paul, but nothing says whether the talks relieve her.",
+        "harm": "Baikman reads her file at Dr Burke's office, and Dr Burke tells the detective of her childhood abuse and that she tried to kill her father, before she is arrested.",
+        "others_pay": "The files point to nobody who loses anything to supply the talks."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "therapy and Mellaril as conditions of parole",
+      "recipients": ["BA"],
+      "orders": [4],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "He commits the murders while on parole under these conditions.",
+        "harm": "Nothing says whether the medication or the therapy after release does him any damage.",
+        "others_pay": "The files point to nobody who loses anything to supply it; what he does to others does not count."
+      }
+    },
+    {
+      "id": "T4",
+      "remedy": "therapy with a new therapist, Dr Kendler",
+      "recipients": ["BA"],
+      "orders": [14],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Baikman praises her 'natural compassion', but nothing says whether the therapy helps him.",
+        "harm": "No harm to him from this therapy is told or denied.",
+        "others_pay": "Lila fears for Kendler, but no loss of hers is told."
+      }
+    },
+    {
+      "id": "T5",
+      "remedy": "counselling of other inmates by the prison psychiatrist",
+      "recipients": ["other: other inmates Lila counsels, among them Marvin and Ciro Ruiz"],
+      "orders": [],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_told",
+      "lasts": "not_told",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "She calms Marvin in his delusion, Ciro is an inmate she had helped, and an inmate calls her 'the finest human being there is'.",
+        "harm": "No harm from the counselling is told or denied; Ciro's death by injected drugs is not explained.",
+        "others_pay": "The files point to nobody who loses anything to supply the counselling."
+      }
+    }
+  ],
+  "left_out": [3],
+  "doubts": [
+    "T1 benefit: no, since the murders belie the improvement; the alternative is yes and lost_later, since the enrichment says he improved under Lila by her own claim.",
+    "T1 harm: yes for the attachment born in the therapy; the alternative is not_told, if the obsession is taken as part of his illness.",
+    "T1 stance: agreed from his attachment to the therapy; the files never say in words that he consented.",
+    "T2 harm: yes, through the file and the therapist's disclosure; the alternative is no or not_told, since the talks themselves do her no damage.",
+    "T5 is not in treatment_acts and no act fits it; it was added from the summary and the enrichment.",
+    "Order 16 (Lila's last session with Baikman) is not taken as a treatment: it is meant to draw a confession out of him.",
+    "The prescription of phenothiazine for akathisia is mentioned without a recipient and is not listed."
+  ]
+}

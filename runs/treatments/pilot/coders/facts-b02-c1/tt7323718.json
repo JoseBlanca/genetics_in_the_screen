@@ -1,0 +1,107 @@
+{
+  "imdb_id": "tt7323718",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "the doctors' treatment for blood cancer",
+      "recipients": ["PI"],
+      "orders": [3],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Many renowned doctors treat Piklu without the fever falling, and he dies.",
+        "harm": "Nothing says whether the treatment does him any damage apart from the illness.",
+        "others_pay": "The files point to nobody who loses anything for his treatment."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "nursing at the orphanage",
+      "recipients": ["PI"],
+      "orders": [4],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_told",
+      "lasts": "lost_later",
+      "stance": "not_stated",
+      "familiar": "not_told",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Sarama is told 'Piklu is only living due to your care', though he dies later.",
+        "harm": "No harm from the nursing is told or denied.",
+        "others_pay": "The files point to nobody who loses health or liberty for it; Sarama's effort does not count."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "a doctor's care of the patients waiting in his chamber",
+      "recipients": ["PT"],
+      "orders": [5],
+      "given": "not_told",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The doctor is made to return to his patients, but his care of them is not told.",
+        "harm": "The care of the patients is not told, so neither is any harm.",
+        "others_pay": "The files point to nobody who loses anything for it."
+      }
+    },
+    {
+      "id": "T4",
+      "remedy": "operation for a gunshot wound, with donated blood",
+      "recipients": ["SA"],
+      "orders": [7, 8],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "no",
+      "lasts": "yes",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "given",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Sarama has a major operation, receives the orphans' blood and recovers.",
+        "harm": "She is seen recovered afterwards, choosing to stay with the orphans, with no complaint of the operation.",
+        "others_pay": "The orphans give their blood for her, and nothing suggests that they are forced."
+      }
+    },
+    {
+      "id": "T5",
+      "remedy": "an operation, to be paid for with the money from a killing",
+      "recipients": ["AW"],
+      "orders": [1],
+      "given": "not_told",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "not_told",
+      "others_pay": "taken",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Amal says that he needed money to operate on his wife; whether she was operated on is not told.",
+        "harm": "Whether the operation took place is not told, so neither is any harm.",
+        "others_pay": "Amal kills Animesh for the money that the operation needs."
+      }
+    }
+  ],
+  "left_out": [],
+  "doubts": [
+    "T5 is not in treatment_acts; it was added from the summary with order 1. The alternative is to leave it out, since the operation is only mentioned.",
+    "T5 others_pay: taken, since a man is killed to obtain the money for it; the alternative is nobody, if only what supplies the treatment directly counts.",
+    "T4 others_pay: given, since the orphans 'give blood'; the alternatives are nobody (a small loss) and taken (children unable to agree).",
+    "T1 and T2 are kept apart because the files give them different results; they could be one course of care."
+  ]
+}

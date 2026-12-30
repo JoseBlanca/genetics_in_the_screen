@@ -1,0 +1,7 @@
+# Feedback, view-b04-c2
+
+- **A treatment that fails without doing harm.** The sheet weighs good and bad, but does not say whether plain failure is bad. In The Last Client the session saves nobody, yet the harm comes from the patient: I gave `mixed`, and `negative` was close. In Princesse Marie (T2) opposition and failure together gave `negative`.
+- **The ending rule and `mixed`.** "The ending prevails, unless the work still values what came before" was hard to apply in Solitary (T1: thanks at the end, but the treatment did not wake her) and in Shoe Business (T1: the harm drives the plot and the comic ending settles it). I gave `mixed` in both; `positive` was possible.
+- **Treatments known from one line.** Inherited T3 (earlier transfusions, bone marrow, chemotherapy), Princesse Marie T4 and T6, World War Z T4 and Solitary T2. The line between `neutral`, `cannot_tell` and a weak value is unclear when the files give an outcome but no view. A rule for treatments only mentioned would help.
+- **The effect or the way it is done.** In Princesse Marie T3 and T5 the film, through Freud, criticises the breach of professional rules, not the effect on the patients, which is not told. I counted the criticism.
+- **Cost to others.** In Inherited T1 the kidnappings and the killing are done to get the therapy; it is unclear whether they "come from the treatment". It did not change the value there. In Shoe Business I counted the wife's and child's distress as the cost to others.

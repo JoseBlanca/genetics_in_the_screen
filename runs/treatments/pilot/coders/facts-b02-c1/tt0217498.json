@@ -1,0 +1,89 @@
+{
+  "imdb_id": "tt0217498",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "a new medication for Alzheimer's symptoms",
+      "recipients": ["DM"],
+      "orders": [7],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_told",
+      "lasts": "not_told",
+      "stance": "not_stated",
+      "familiar": "new",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The summary says the medication 'seems to relieve the worst symptoms', and the neurologist speaks of good results in her age group.",
+        "harm": "Nothing is said of side effects or of their absence.",
+        "others_pay": "The files mention other people who took it with good results, but nobody who loses anything for it."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "introduction to another patient of her age, for company",
+      "recipients": ["DM", "AL"],
+      "orders": [8],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "no",
+      "lasts": "lost_later",
+      "stance": "agreed",
+      "familiar": "not_told",
+      "others_pay": "nobody",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Diane finds the illness isolating; she and Albert walk, have coffee, help each other with money and places, and grow close.",
+        "harm": "The meetings are shown as company and mutual help; the later quarrel and Albert's decline come from the illness.",
+        "others_pay": "The files point to nobody who loses anything to arrange the meeting."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "a patients' meeting in Minneapolis, towards support groups",
+      "recipients": ["MP", "DM", "AL"],
+      "orders": [10],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "new",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Diane goes to talk to the patients, but nothing says what the meeting does for them or for her.",
+        "harm": "Albert refuses to speak and wanders at night on the trip, but no damage from the meeting is told or denied.",
+        "others_pay": "The files point to nobody who loses anything for the meeting."
+      }
+    },
+    {
+      "id": "T4",
+      "remedy": "placement in a care facility",
+      "recipients": ["AL"],
+      "orders": [13],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "He is placed there after a severe episode, and nothing says how he fares in it.",
+        "harm": "Diane says 'He's better with me', but nothing tells what the facility does to him.",
+        "others_pay": "The files point to nobody who loses anything for his care."
+      }
+    }
+  ],
+  "left_out": [],
+  "doubts": [
+    "T1 benefit: yes on the summary's 'seems to relieve the worst symptoms'; the alternative is not_told, since the only line quoted is the doctor's aim in prescribing it.",
+    "T2 lasts: lost_later, since Albert declines and no longer knows even his sister; the alternative is not_told for Diane.",
+    "T3 benefit: not_told; the alternative is yes, since Diane and Albert grow close on the trip.",
+    "T3 stance: agreed from Diane; Albert goes but refuses to speak, and the patients' stand is not told.",
+    "Main: T2, which has more of the story than the medication (T1)."
+  ]
+}

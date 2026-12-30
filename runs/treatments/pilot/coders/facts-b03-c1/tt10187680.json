@@ -1,0 +1,70 @@
+{
+  "imdb_id": "tt10187680",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "bone marrow transplant for blood cancer",
+      "recipients": ["AL"],
+      "orders": [3],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "no",
+      "lasts": "yes",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "unclear",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Nobody says he was cured, but the DNA of his blood has changed and he is alive and working about ten years after the murders that followed the cancer diagnosis.",
+        "harm": "He is seen well and active afterwards, with no complaint of the transplant; he dies thrown from a car.",
+        "others_pay": "The new DNA in his blood points to a marrow donor, but the files say nothing of who it was or whether they agreed or lost anything."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "childhood therapy and counselling with the clinical therapist and Alphonse",
+      "recipients": ["RE"],
+      "orders": [4],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The therapist says it took much time and effort, until after about a year he saw 'the fierceness in his eyes' again; Reuben later got away and is still delusional.",
+        "harm": "Alphonse later uses Reuben and drives him to suicide, but the files do not say that the therapy itself did him damage.",
+        "others_pay": "The files point to nobody who loses anything for the therapy."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "counselling sessions with Alphonse",
+      "recipients": ["NA"],
+      "orders": [5],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The files say only that Nayana attends counselling, not what it does for her.",
+        "harm": "Alphonse plots against her family, but no effect of the sessions on her is told.",
+        "others_pay": "The files point to nobody who loses anything for the counselling."
+      }
+    }
+  ],
+  "left_out": [],
+  "doubts": [
+    "T2 and T3 are not in treatment_acts; added from acts 4 and 5, since counselling is meant to relieve the mind.",
+    "T1 benefit: inferred from his long survival and changed blood DNA; the alternative is not_told, as nobody says the cancer was cured.",
+    "T1 others_pay: the donor is only implied; the alternative is nobody.",
+    "T2 harm: the alternative is yes, if Alphonse's later hold on Reuben is taken as part of the counselling.",
+    "T2 joins two therapists in one course of care; the order in which they treated him is ambiguous."
+  ]
+}

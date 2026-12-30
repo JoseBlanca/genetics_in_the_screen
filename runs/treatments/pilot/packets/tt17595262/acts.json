@@ -1,0 +1,744 @@
+{
+ "title": "The Last Client",
+ "treatment_acts": [
+  7,
+  9
+ ],
+ "participants": [
+  {
+   "id": "SU",
+   "name": "Susanne Hartmann",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MK",
+   "name": "Mark Zidenius",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "JO",
+   "name": "Johanne",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "RE",
+   "name": "Rebecca",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "WO",
+   "name": "the murdered pregnant women",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "UN",
+   "name": "their unborn children",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "unborn",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "AF",
+   "name": "Mark's adoptive father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "ID",
+   "name": "a psychologist can save a damaged person"
+  },
+  {
+   "id": "KP",
+   "name": "that Susanne is Mark's mother"
+  },
+  {
+   "id": "KG",
+   "name": "who is answerable for the murders"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Susanne says she was 16, her parents threw her out, and she signed him away",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "inference"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At 18 he traced his real mother: Susanne.",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "source"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "He then overheard the police say that he was adopted [dialogue]."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He calls himself protector of the unborn and says he \"freed\" the children of the women he killed [dialogue].",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected"
+    },
+    {
+     "id": "UN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "News reports tell of a murdered pregnant woman in Stockholm whose fetus was cut out, the same procedure as in cases in Copenhagen and Trondheim"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Mark says he bought the ticket in her name.",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "ferry surveillance shows someone she says is Mark in her clothes and a wig",
+    "that there is not a fingerprint that is not hers, and the question of how \"the accused\" answers the indictment [dialogue]"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Johanne is gone; he has killed her to show he is serious [enrich_5][enrich_2].",
+   "caused_by": [],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He gives Susanne half an hour: if she saves him, she goes free [dialogue]",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Tied up, she questions him"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Susanne, a psychologist, takes Mark as a client; under threat she questions him, takes him back to childhood and tries to talk him into turning himself in [dialogue]",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "heal",
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "MK"
+   ],
+   "patients": [
+    {
+     "id": "MK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "she offers help if he turns himself in; the story goes on to the abduction [dialogue]",
+    "Psychotherapy: routine work for Susanne (clients booked, lectures, a book) [dialogue]."
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Mark, in the session: \"some people cannot be fixed. They are not worth repairing.\" [dialogue]",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "At 18 he traced his real mother: Susanne.",
+   "caused_by": [
+    2,
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Result: Mark's history comes out"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Susanne says she was 16, her parents threw her out, and she signed him away",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MK",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he starts a call to the emergency centre, then says the murders may be hers, since she gave him away [dialogue]",
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "addressee"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "MK"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Mark then tells her how the unloved son will take the daughter, Rebecca, from the mother [dialogue].",
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    },
+    {
+     "id": "SU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Susanne wakes elsewhere, with her daughter in danger [dialogue]",
+    "the story goes on to the abduction [dialogue]"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She fights for Rebecca and Mark falls into the sea [dialogue].",
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MK",
+     "role": "affected"
+    },
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "molecular_test"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "her DNA hair was found in Stockholm and her blood at the Trondheim killing, where she had been at a conference; her diary holds the words on the wall; the police suspect she killed Johanne and the women [dialogue]",
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "source"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "imdb_id": "tt7140738",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "sessions with the psychiatrist",
+      "recipients": ["MV"],
+      "orders": [1],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Marvin discusses Whizzer, Trina and Jason in the sessions, but nothing says whether they help him.",
+        "harm": "Mendel presses him for intimate details of Trina and later marries her ('She ran off with my shrink'), but no harm is ascribed to the sessions themselves.",
+        "others_pay": "The files point to nobody who loses anything to supply the sessions."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "consultation with the psychiatrist",
+      "recipients": ["TR"],
+      "orders": [2],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "no",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Mendel reassures her, but she breaks down later and nothing says whether the consultation helped.",
+        "harm": "She says 'I think I like his shrink', asks him to treat her son, and is later seen married to him with no complaint of the consultation.",
+        "others_pay": "The files point to nobody who loses anything to supply the consultation."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "talking therapy at home with the psychiatrist",
+      "recipients": ["JA"],
+      "orders": [4],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "no",
+      "lasts": "not_applicable",
+      "stance": "agreed",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Mendel grows close to Jason through the visits, but nothing says that the therapy relieves his fears.",
+        "harm": "Jason is seen well afterwards, still confiding in Mendel, with no complaint of the therapy.",
+        "others_pay": "The files point to nobody who loses anything to supply the therapy."
+      }
+    },
+    {
+      "id": "T4",
+      "remedy": "hospital care with medication",
+      "recipients": ["WH"],
+      "orders": [8],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_told",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Whizzer is hospitalised and medicated, deteriorates and dies.",
+        "harm": "Nothing says whether the medication does him any damage apart from the illness.",
+        "others_pay": "The files point to nobody who loses anything to supply his care."
+      }
+    }
+  ],
+  "left_out": [],
+  "doubts": [
+    "T4 is not in treatment_acts; it was added from the summary with order 8.",
+    "Main: T4, on which the second act and the ending rest; the alternative is T3, which brings Mendel into the family.",
+    "T1 harm: not_told; the alternative is yes, since the sessions lead to Mendel marrying Marvin's former wife, which enrages him.",
+    "T3 stance: agreed, since Jason refuses at first but accepts on Whizzer's advice; the alternative is guardian_agreed."
+  ]
+}

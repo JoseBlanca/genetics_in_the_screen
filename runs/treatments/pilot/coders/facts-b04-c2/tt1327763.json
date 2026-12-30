@@ -1,0 +1,51 @@
+{
+  "imdb_id": "tt1327763",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "nano-bot pill linking her mind to the psychiatrist's computer, with sessions and memory exercises",
+      "recipients": ["SA"],
+      "orders": [3, 4, 5, 7, 8, 9, 11],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "no",
+      "lasts": "yes",
+      "stance": "deceived_or_not_told",
+      "familiar": "untested",
+      "others_pay": "nobody",
+      "weight": "main",
+      "evidence": {
+        "benefit": "She remembers the accident and Mark's death in the locked room, and in her last letter thanks Reznik for showing her she has a choice, though she is not said to wake.",
+        "harm": "Midway she says that since he came everything is worse, but at the end she thanks him and hopes his work helps others; he stops before pushing harder, which might kill her.",
+        "others_pay": "The files point to nobody else who loses anything to supply or test the therapy."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "life support during the coma",
+      "recipients": ["SA"],
+      "orders": [2],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_told",
+      "lasts": "not_told",
+      "stance": "cannot_decide",
+      "familiar": "ordinary",
+      "others_pay": "nobody",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "It keeps the comatose Sara alive after the accident, and Reznik says it can go on as long as Gina wants.",
+        "harm": "Nothing is said of any damage, or of its absence.",
+        "others_pay": "The files point to nobody."
+      }
+    }
+  ],
+  "left_out": [10],
+  "doubts": [
+    "T1 stance: she agrees to the pill and is told it is a new therapy being tested, but is not told until late that she is in a coma; alternative agreed.",
+    "T1 benefit: she regains the memory and a choice but does not wake; alternative no, if the aim is only to wake her.",
+    "T1 harm: her fear and distrust grow during the sessions, and she shoots herself inside the fantasy, with no lasting wound; alternative yes or not_told.",
+    "T1 lasts: her final letter still holds the insight, but the meaning of 'Time to go' is not told; alternative not_told.",
+    "T2 is added: act 2 is not in treatment_acts, but the summary tells the life support."
+  ]
+}

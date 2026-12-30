@@ -123,7 +123,9 @@ Coded facts, one value per work, the worst first (taken, unclear, given). Counts
 - **Medicine can grow at once:** 95 more works, coded for other reasons, have a judged act that helps and harms no patient, and in 81 nobody else pays (psychiatry 14 and 14, psychology 5 and 4). They were not drawn for medicine, so they would change the sample.
 - **I recommend no equivalence test,** only differences with their intervals. The margin is for the curator to fix, from what difference would matter, and not from this table.
 
-## 6. The pilot proposed (not launched)
+## 6. The pilot (as proposed; since run)
+
+**Run on 30 Dec with Jose's approval. Report: `runs/treatments/README.md`.** Its condition for a full round was narrowly not met: medicine, psychology and genetics pass, psychiatry does not. It also suggests that the earlier coding misses people who pay for genetic cures. The rest of this section is the proposal as written before the launch.
 
 - **Aim:** can blind coders record the outcome, who pays and the treatment's portrayal alike in the four fields? It estimates no difference.
 - **Sheets:** `pilot/sheet_facts.md` and `pilot/sheet_view.md`. One text for all fields. The unit is a treatment and its recipient; donors are never recipients; a mended bond counts when that is what the treatment is for; consent, familiarity and payers are separate slots. Different coders judge the portrayal, and nobody is told that fields are compared.
