@@ -314,3 +314,16 @@ Raised by the coders of `runs/shared/run_r`, none ruled; examples, counts and th
 5. **Scope and facts:** a psychiatrist who experiments on patients: `psychiatric` alone, or research too.
 6. **Scope:** "therapist" with no profession stated. The curator keeps such works out of both lists; the sheet puts them in psychology.
 7. **Derived tag `dystopia`:** its rule fires on ordinary commitment; the adjudicators overruled it in all 25 cases.
+
+## From the psychologists' works (2026-12-30)
+
+Raised by the coders of `runs/shared/run_u`, none ruled; examples, counts and the lesser ones are in `runs/shared/run_u/doubts.md`. The problems of the psychiatrists' works came up again.
+
+1. **Warnings:** no sentence for controlling people's minds or using psychology as a weapon; the existing ones name genetics.
+2. **Warnings:** what counts as a serious harm when somebody is deceived and not injured.
+3. **Judgements:** arguing against bad practice scores as if it were against the field; so does a criminal practitioner, for some coders and not for others.
+4. **Judgements:** which elements to list beyond the minimum, and what the "main act" of a field is.
+5. **Judgements sheet:** J3 says that `no_ending` carries nothing, §4 carries `condemned` for a violation.
+6. **Practitioners:** `method` does not suit therapists, `balanced` has no definition, and `capacity` is unclear for lay helpers.
+7. **Derived tags** `nature_nurture`, `human_experimentation` and `dystopia`: the adjudicators overruled the rule every time (6, 5 and 4).
+8. **Program:** `code/webget.py` is said to fail on addresses with letters outside ASCII (not tested).

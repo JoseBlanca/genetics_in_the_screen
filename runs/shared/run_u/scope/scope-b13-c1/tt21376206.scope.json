@@ -1,0 +1,41 @@
+{
+  "imdb_id": "tt21376206",
+  "agent": "scope-b13-c1",
+  "in_scope": "yes",
+  "fields": [
+    {
+      "field": "psychological",
+      "relevance": "relevant",
+      "identification": "no",
+      "content": "Psychologists' reports find Carlos unfit to testify and an evaluation finds that Blanca is not making it up; without them Carlos could be the witness and Blanca's account would lack its main support"
+    },
+    {
+      "field": "genetic",
+      "relevance": "mention",
+      "identification": "no",
+      "content": "A DNA test is announced to settle who is the father of Blanca's daughter; no result is told and the plot stands without it"
+    }
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The story is a girl's false or doubtful testimony in an abuse case, so no field is central. The psychological assessments are turning points: they shut Carlos out as a witness, which opens Blanca's place, and they make her believed. The physical examinations serve the legal case and treat nobody, so medical is not listed. The DNA paternity test is one line.",
+  "evidence": [
+    "\"This kid isn't fit to endure a criminal investigation.\" [dialogue]",
+    "\"I've read through the contents of the psychologists' second report. I can no longer include him as a witness, Manuel.\" [dialogue]",
+    "\"According to the psychologic evaluation [...] Everything indicates it's not a fabrication.\" [dialogue]",
+    "\"We'll be able to confirm it with a DNA test.\" [dialogue]"
+  ],
+  "doubts": [
+    {
+      "question": "Are those who first assess Carlos psychologists, psychiatrists or not stated?",
+      "scenes": "\"As medical professionals, we can't sign off on this\"; later \"the psychologists' second report\"",
+      "chose": "psychological: a second report by psychologists implies that the first was theirs too; mind_not_stated is not added"
+    },
+    {
+      "question": "Do the physical examinations of Blanca count as medical?",
+      "scenes": "\"Lesion on the inner thigh. Make a note of this.\"; \"The pelvic examination conducted on Blanca\"",
+      "chose": "not listed: forensic work for the prosecution, with no diagnosis for care and no treatment; if it counted it would be relevant at most as evidence in the case"
+    }
+  ]
+}

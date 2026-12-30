@@ -1,0 +1,340 @@
+{
+ "imdb_id": "tt13355630",
+ "analyst": "judgements-b11-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "Logan hypnotizes and drugs his guests to see what they will do"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hypnotized guests are set to violence and Nick dies"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "the hypnotized guests are set to violence and Nick dies"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "how Nick dies is known only from Logan's account, so no judgement of the act can be inferred",
+   "evidence": {
+    "actions": [
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": [
+     "Later Nick is found in the pool, dead"
+    ]
+   }
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "Logan defends the secret hypnosis after it has led to violence and a death",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LO",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "Logan hypnotizes and drugs his guests to see what they will do"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hypnotized guests are set to violence and Nick dies"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "AN",
+   "unit": "not_applicable",
+   "value": "unmarked",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "a victim of the weekend with a strong mind, but also a man who drove drunk with his sister and helps to keep the weekend secret; the ending is not told, so no clear view can be inferred",
+   "evidence": {
+    "actions": [
+     3,
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": [
+     "Later, pressed by Logan, he tells how this ended, and Logan says \"You killed your sister\""
+    ]
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "judged",
+   "entries": [],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "no",
+   "reason": "the idea that serves to justify drugging and hypnotizing the guests, voiced only by the antagonist",
+   "evidence": {
+    "actions": [
+     3,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 3,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "hypnotizes and drugs people in an experiment: the practice carried out"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "the fight Logan stages with his hypnotized guests: he exploits his subjects (D5)"
+  },
+  {
+   "element": "action",
+   "ref": 5,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 0,
+   "reason": "a death with no known agent; no act of the field"
+  },
+  {
+   "element": "action",
+   "ref": 8,
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "argues for directing people by hypnosis through art"
+  },
+  {
+   "element": "participant",
+   "ref": "LO",
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "runs the hypnosis experiment on the guests"
+  },
+  {
+   "element": "participant",
+   "ref": "ID",
+   "unit": "not_applicable",
+   "field": "psychological",
+   "direction": 1,
+   "reason": "proposes hypnosis as a way to direct what people think"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "NI",
+   "unit": "not_applicable",
+   "ending_action": 5,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "Logan hypnotizes and drugs his guests to see what they will do"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "the hypnotized guests are set to violence and Nick dies"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [],
+ "scientists": [
+  {
+   "participant": "LO",
+   "unit": "not_applicable",
+   "fields": [
+    "psychological"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "lay"
+   ],
+   "description": "Logan is a filmmaker, not a psychologist, who says he has \"learned about hypnosis\" and \"needed a little extra help\" [dialogue]. He invites four young artists for a weekend with the promise of a script, and hypnotizes them with the help of a drug that gives obedience, to see what \"the greatest creative minds at the zenith of their lives\" would do [dialogue]. He tells them nothing until the end, stages a fight in which Nick is badly hurt, presses Andrew about his sister's death, and has Nick buried in secret when he is found dead [dialogue]. He shows no regret and presents it all as spiritual art in the service of an Academy [dialogue]. The guests come to say that he has done something to them; whether he is the one shot at the end is not stated [dialogue].",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "DO",
+   "unit": "not_applicable",
+   "fields": [
+    "psychological"
+   ],
+   "weighs_people_first": "not_shown",
+   "turn_after": "none",
+   "expertise": [
+    "clinician"
+   ],
+   "description": "The Doctor is Logan's doctor or mentor, \"a psychologist, more or less\", who helps him through a troubled time with hypnotism that brings him \"to a place of peace and clear-mindedness\" [dialogue]. Logan calls him a bit antisocial and unorthodox and says that his methods are not always approved [dialogue]. He wears a mask, which Logan says separates him from the man's human side, and wanders the grounds at night [dialogue]. The guests find him unsettling (\"He's lurking, he's watching us\") and confront him with \"What are you doing to us?\" [dialogue]. The sources give him no identified lines and do not tell whether he takes part in Logan's plan or how he ends.",
+   "evidence": {
+    "actions": [
+     2
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "AC",
+   "unit": "not_applicable",
+   "fields": [
+    "psychological"
+   ],
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "authority"
+   ],
+   "description": "The Academy is known only from Logan's words: founded in 1800s France by one Josephin Paillat, it worshipped art and curates films and artworks to direct modern thought [dialogue]. Logan says that through it \"The world has been hypnotized\", without people knowing, and that only strong minds withstand it [dialogue]. It wants Andrew to make the script as a further link in a chain of \"hypnotic, spiritual art\" [dialogue]. No member but Logan is shown, and the story does not say whether his account is true or what becomes of it.",
+   "evidence": {
+    "actions": [
+     1,
+     8
+    ],
+    "relations": [
+     "LO member_of AC"
+    ],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": [
+  {
+   "field": "psychological",
+   "value": "negative",
+   "reason": "the hypnosis and the drug set the guests to violence and one of them dies; the Doctor's help to Logan is only told by Logan"
+  }
+ ],
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "field": "psychological",
+   "value": "negative",
+   "reason": "Hypnosis is shown as a secret means of control: Logan drugs and hypnotizes his guests to see what they will do, and the weekend turns to violence and a death. The only psychologist is a masked, unsettling figure whose methods are not always approved, and the peace he is said to give is only Logan's word. The dossier is thin and the ending unknown, but nothing in it shows the practice doing anybody good in a scene."
+  }
+ ],
+ "doubts": [
+  "thin dossier: who is shot at the end, how Nick dies and what becomes of Flynn and Arthur are not stated",
+  "both MV entries have outcome no_ending; the violating acts and the violator are taken as carried condemned (sheet §4, MV row), although J3 lists no_ending among what carries nothing",
+  "action 1 and AC: not judged, since the hypnotized world is known only from Logan's words and the work's stance on it is not clear; condemned is the alternative",
+  "action 2 and DO: not judged; Logan praises the Doctor and the guests fear him, and nothing settles it; he is no agent of an act cited by a central entry",
+  "AN: contested is the alternative (his guilt over his sister against the strength of mind that saves him)",
+  "action 6: not judged; what Arthur does to Flynn is not stated",
+  "the hidden burial of Nick has no action in the facts"
+ ],
+ "proposals": []
+}

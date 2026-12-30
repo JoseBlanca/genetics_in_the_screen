@@ -1,0 +1,200 @@
+{
+ "imdb_id": "tt2229377",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "Jim's schizophrenia and its voice, up to the shooting",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "JI",
+    "FA",
+    "WE"
+   ],
+   "acts": [
+    5,
+    14
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     6,
+     10,
+     11,
+     14,
+     15
+    ],
+    "dossier": [
+     "He's not a bad person. He's just... he's sick, right?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "lost",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KD"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "long-term confinement for treatment, or letting Jim go",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "Jim's treatment, beyond a 72-hour hold",
+     "bearers": [
+      "KE"
+     ],
+     "acts": [
+      12
+     ]
+    },
+    {
+     "value": "freedom",
+     "whose": "one_person",
+     "at_stake": "Jim's liberty beyond the 72-hour hold",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     8,
+     12,
+     13,
+     14
+    ],
+    "dossier": [
+     "Can't just keep him locked up."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "PL"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the half-brother tortures Jim and kills the other boy",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "JB"
+   ],
+   "victims": [
+    "JI",
+    "OB"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     5,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cruelty",
+    "by_omission": "no",
+    "outcome": "prevails",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "JB genetic_sibling_of JI"
+     ],
+     "abstract": [
+      "KH"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "NV: the shooting (action 14) is coded intentional in the facts and Wendy pleads with him not to obey; kept in the illness's harm because Jim acts under the voice and is presented as sick, not bad; the alternative is MV-welfare with JI as violator",
+  "NV source natural: the abuse stands behind the illness (action 5 caused by 1), but no one says that it made it",
+  "MT-D2, pole 2 is thinly granted: one unlabelled line ('Can't just keep him locked up') and a judge who needs evidence",
+  "MT-D2 or MT-B3: Kevin argues for the help Jim needs, not for a count of victims",
+  "MV-welfare: the half-brother's motive is not told; JB is cited only for the past, as the files do not say whether the Jake of the present is only the voice",
+  "AC-H1 not coded: nobody argues what made Jim ill"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-D2",
+   "conflict": "long-term confinement for treatment, or letting Jim go",
+   "issue": "other",
+   "analyst_1": "whose: own on both poles",
+   "analyst_2": "whose: one_person on both poles",
+   "decision": "one_person on both poles",
+   "reason": "Sheet §7 reads whose from the agent who chooses or acts: Kevin argues and the institution holds (actions 8, 12), and the welfare and liberty at stake are Jim's."
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "long-term confinement for treatment, or letting Jim go",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearer JI, act 4",
+   "analyst_2": "pole 2 without bearers",
+   "decision": "no bearers, no acts",
+   "reason": "Action 4 is Jim stopping earlier drugs for their side effects, in the backstory; in the hold he is polite to the doctor and no scene shows him arguing against confinement."
+  },
+  {
+   "code": "MT-D2",
+   "conflict": "long-term confinement for treatment, or letting Jim go",
+   "issue": "mode",
+   "analyst_1": "opposition",
+   "analyst_2": "implicit",
+   "decision": "implicit",
+   "reason": "Only the welfare pole has a bearer (Kevin, action 12); the line 'Can't just keep him locked up' is unlabelled and cannot be given to a participant."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the half-brother tortures Jim and kills the other boy",
+   "issue": "claimed_good",
+   "analyst_1": "none",
+   "analyst_2": "not_stated",
+   "decision": "none",
+   "reason": "The dossier tells torture, abuse and a killing, which both analysts code as cruelty, harm sought for its own sake; the format gives none for plain cruelty."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+You are practitioner coder practitioners-b13-c1 in the codification of fiction films and TV about genetics, assisted reproduction, medicine, the mind, the care of animals, the study of nature and the knowledge of nature applied (project root: /Users/jose/analyses/film_and_genetics; run Python only with `uv run`). For each work below you describe how the work presents each person who does the work of a field that drives the story, following your sheet exactly. Judge from the evidence, as carefully as you can, and never go beyond it.
+
+**Read, and read only:**
+1. `runs/shared/sheets/practitioners/practitioners.md` (your sheet: read it in full first);
+2. `runs/shared/sheets/practitioners/practitioners_format.md` (your output);
+3. for each work, the files listed with it: its enrichment file (start with its section on how each person doing the work is presented), its dossier, and for a series the episode dossiers the enrichment's table of stories lists, in `runs/shared/run_u/dossiers/episodes/<id>.md` (read them for each storyline: the series files summarise). A series' settled storylines, listed with it below, are the units of its people.
+
+Do not open any other file: not `works/entries/`, not `works/codings/`, not `source_data/`, not `docs/theory/`, not `docs/rulings.md`, nothing in `docs/agent_docs/`, nothing in `runs/` outside your own folder, the sheets named above and the files this prompt names or lists. Do not search the web or download anything.
+
+**Your works (5), each with the people to code (id, name, expertise, fields, units):**
+- tt18204048 — Episode #2.3 — dossier `runs/shared/run_u/dossiers/tt18204048.md`; enrichment `runs/shared/run_u/dossiers/tt18204048.enrichment.md`
+    PS (the psychologist Irina consults; clinician; fields: psychological)
+    PR (Isaac Abramovich, the professor; scientist; fields: psychological)
+    - a single episode: only what happens in it is coded; what its enrichment says under "The series" is context, not evidence
+    - fields: medical (mention), psychological (relevant)
+- tt18306248 — The Attraction Test — dossier `runs/shared/run_u/dossiers/tt18306248.md`; enrichment `runs/shared/run_u/dossiers/tt18306248.enrichment.md`
+    BR (Brooke Carver; scientist, clinician; fields: psychological)
+    RY (Ryan Bennett; clinician; fields: veterinary)
+    RE (Rebecca; authority; fields: psychological)
+    - fields: psychological (central), veterinary (relevant)
+- tt21376206 — Blanquita — dossier `runs/shared/run_u/dossiers/tt21376206.md`; enrichment `runs/shared/run_u/dossiers/tt21376206.enrichment.md`
+    CL (Claudia; clinician; fields: psychological)
+    - fields: genetic (mention), psychological (relevant)
+- tt2229377 — Enter the Dangerous Mind — dossier `runs/shared/run_u/dossiers/tt2229377.md`; enrichment `runs/shared/run_u/dossiers/tt2229377.enrichment.md`
+    KE (Kevin; clinician, authority; fields: psychiatric, psychological)
+    PY (the earlier psychiatrist; clinician; fields: psychiatric)
+    DU (Dr. Dubrow; clinician; fields: psychiatric)
+    - fields: psychiatric (relevant), psychological (relevant)
+- tt22938576 — The Lost Patient — dossier `runs/shared/run_u/dossiers/tt22938576.md`; enrichment `runs/shared/run_u/dossiers/tt22938576.enrichment.md`
+    AN (Anna Kieffer; clinician; fields: psychological)
+    NU (the nurse who opposes Anna; clinician; fields: none)
+    - fields: medical (mention), psychological (central)
+
+**Write**, in `runs/shared/run_u/practitioners/practitioners-b13-c1/` only:
+- one `<imdb_id>.practitioners.json` per work, exactly in the format of `practitioners_format.md` (every person on the list, and `"records": []` for a work whose list is empty; every trait; an evidence line for each value other than `not_shown` or `not_applicable`; no null); check that each file parses;
+- `feedback.md`: traits whose definition was unclear or overlapped another, with the works; minutes per work.
+
+Helper files only in `runs/shared/run_u/practitioners/practitioners-b13-c1/scratch/`. Edit no file outside your folder. Never commit.
+
+**Final message:** in under 150 words: works and people coded, the share of traits you left `not_shown`, and the three hardest calls.

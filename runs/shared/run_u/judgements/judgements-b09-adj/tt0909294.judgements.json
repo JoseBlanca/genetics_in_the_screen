@@ -1,0 +1,360 @@
+{
+  "imdb_id": "tt0909294",
+  "analyst": "judgements-b09-adj",
+  "units": [],
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-dignity",
+          "conflict": "the therapist makes her patient's delusion a weapon"
+        },
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith has her husband killed by her patient's hand"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith has her husband killed by her patient's hand"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith urges Neal to suicide and pulls the trigger on him"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "the hero exposes the murderer behind the patient and stops her",
+      "evidence": {
+        "actions": [
+          6,
+          8
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith urges Neal to suicide and pulls the trigger on him"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "ME",
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-dignity",
+          "conflict": "the therapist makes her patient's delusion a weapon"
+        },
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith has her husband killed by her patient's hand"
+        },
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith urges Neal to suicide and pulls the trigger on him"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "MA",
+      "unit": "not_applicable",
+      "value": "endorsed",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "the hero who tries to save hostages and patient, finds the truth, and is told he was not to blame",
+      "evidence": {
+        "actions": [
+          4,
+          6,
+          8
+        ],
+        "relations": [],
+        "dossier": [
+          "neither Neal nor Matt was responsible for what happened"
+        ]
+      }
+    }
+  ],
+  "directions": [
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": 1,
+      "reason": "a therapist uses hypnotic suggestion on her patient, a criminal use of the practice"
+    },
+    {
+      "element": "action",
+      "ref": 5,
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": 0,
+      "reason": "a patient's shot; the therapist's act that led to it is judged by itself (2)"
+    },
+    {
+      "element": "action",
+      "ref": 7,
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": 1,
+      "reason": "the therapist uses her hold on the patient's delusion; the practice is shown only in her hands"
+    },
+    {
+      "element": "action",
+      "ref": 8,
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": -1,
+      "reason": "exposes and ends the harmful use of therapy, the only treatment the episode shows"
+    },
+    {
+      "element": "action",
+      "ref": 10,
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": 0,
+      "reason": "a shot with a gun, no act of the field"
+    },
+    {
+      "element": "participant",
+      "ref": "ME",
+      "unit": "not_applicable",
+      "field": "psychological",
+      "direction": 1,
+      "reason": "the therapist who carries out the treatment and its misuse"
+    }
+  ],
+  "fates": [
+    {
+      "participant": "BR",
+      "unit": "not_applicable",
+      "ending_action": 5,
+      "fate_earned": "no",
+      "fate_just": "no",
+      "entries": [
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith has her husband killed by her patient's hand"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          2,
+          5
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "participant": "ME",
+      "unit": "not_applicable",
+      "ending_action": 8,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "entries": [
+        {
+          "code": "MV-dignity",
+          "conflict": "the therapist makes her patient's delusion a weapon"
+        },
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith has her husband killed by her patient's hand"
+        },
+        {
+          "code": "MV-welfare",
+          "conflict": "Meredith urges Neal to suicide and pulls the trigger on him"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          2,
+          7,
+          8,
+          10
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "changes": [],
+  "scientists": [
+    {
+      "participant": "ME",
+      "unit": "not_applicable",
+      "fields": [
+        "psychological"
+      ],
+      "weighs_people_first": "no",
+      "turn_after": "none",
+      "expertise": [
+        "clinician"
+      ],
+      "description": "\"Dr. Meredith\", a therapist with a psychology degree \"from some city college\" and a hypnotherapy licence, who works in her husband's practice [dialogue]. The receptionist says she \"shouldn't even be a shrink\", is there because she married Bruce, and hated taking the unpaid patients he sent her [dialogue]. Neal, her patient for almost two years, trusts her and had told his wife that she was helping him [dialogue]. Matt concludes that she fed his delusion after each appointment with a drawing of her husband's face, and moved his appointment to a day when Bruce was in, so that he would kill him [dialogue]. As Neal's hostage, she urges him to shoot himself, \"Because you're sick, and you know that\", and denies the charge as crazy [dialogue]. She pulls the trigger of the gun he hands her, which does not fire, and by Matt's account will go to trial [dialogue].",
+      "evidence": {
+        "actions": [
+          2,
+          7,
+          8,
+          9,
+          10
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "participant": "BR",
+      "unit": "not_applicable",
+      "fields": [
+        "psychological"
+      ],
+      "weighs_people_first": "not_shown",
+      "turn_after": "none",
+      "expertise": [
+        "clinician",
+        "authority"
+      ],
+      "description": "\"Dr. Bruce\", owner of the practice, who brought his wife into it and passes her the court-appointed patients [dialogue]. The receptionist supposes that he wrote the prescriptions; his exact profession is not stated [dialogue]. Their marriage had been cold for six months, but as a hostage he tells Neal he is not his enemy and, by the scene, tells Meredith that he has always loved her [dialogue]. Neal takes him for the CIA agent Sanborn and shoots him dead, the victim of his wife's plan [dialogue]. The sources show nothing of his own work with patients.",
+      "evidence": {
+        "actions": [
+          1,
+          5
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "intervention_outcome": [
+    {
+      "field": "psychological",
+      "value": "negative",
+      "reason": "the therapist's suggestion worsens the patient's delusion and leads to Bruce's death and nearly to Neal's"
+    }
+  ],
+  "portrayal": [
+    {
+      "unit": "not_applicable",
+      "field": "psychological",
+      "value": "negative",
+      "reason": "The therapy that drives the episode is a crime: a hypnotherapist feeds her patient's delusion to have her husband killed, then urges the patient to suicide. The good side is only spoken of (someone quit smoking with hypnotherapy; Neal said she was helping him), and the one who helps him is a police negotiator, not a clinician. What decides is that the practice is seen only in the hands of the villain, whose power over the patient comes from it."
+    }
+  ],
+  "doubts": [
+    "action 8, direction -1: 1 is the alternative (stopping a criminal practitioner so that good practice goes on), and then -1 for 2, 7 and ME, if the episode were held to show good practice apart from her (one line on quitting smoking, Bruce's practice)",
+    "action 7, direction 1: 0 is the alternative if urging suicide is read as plain violence; the facts give it the field",
+    "action 5: condemned as carried is the judgement on the killing Meredith brings about; Neal, who fires, is not blamed by the episode",
+    "IH (hypnotherapy can steer a deluded patient into killing) not judged: the story bears it out as a danger, which is a finding and neither an endorsement nor a condemnation of the claim",
+    "BR not judged: no act of his in the field is cited by an entry or in the minimum set, except as instigator of action 1, and the work shows him mainly as a victim",
+    "psychiatric is only a mention: no directions, outcome or portrayal"
+  ],
+  "proposals": [],
+  "adjudication": [
+    {
+      "item": "judgement",
+      "ref": "action 2",
+      "issue": "minimum_set",
+      "analyst_1": "no",
+      "analyst_2": "yes",
+      "decision": "yes",
+      "reason": "Its agent is the antagonist (ME) and the fact coding gives it an intended harm to the mind of another participant (NE), which is the minimum set's second case (§6); being backstory does not take it out."
+    }
+  ]
+}

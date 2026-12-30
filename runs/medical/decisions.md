@@ -118,6 +118,8 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     (`selection/scripts/effort.py`); no work is added by hand or selected for how it turns out. Folder `runs/mind/`.
     Outcome (2026-12-28): both lists complete, 189 different works, 11 in both. In 40 of the psychologists' works the psychology is done by a psychiatrist or by somebody else, nearly always an experiment:
     whether they stay is open (`runs/mind/handoff.md`).
+    Decided (the curator, 2026-12-29): the psychologists' list holds only works where a psychologist, psychoanalyst, counsellor or therapist does the psychology. The 40 are replaced as far as
+    more reading allows, and the list may stay short before 1990; the works where only others do it are kept as a list of their own (`runs/mind/mind_list.py`, `psychologists.json`).
 18. **Applied knowledge of nature** (2026-12-28). The curator agreed to a batch of 100 works on it, beside the naturalists', and decided what is in and out and how unintended harm
     counts (`runs/nature_applied/rules_draft.md`). The curator then left the choice of the works and the start of the coding to the session.
     What the session settled alone is listed in `runs/shared/sheets/CHANGES.md` §10, for the curator to confirm.

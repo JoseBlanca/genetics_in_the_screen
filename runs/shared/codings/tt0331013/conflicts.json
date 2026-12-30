@@ -1,0 +1,183 @@
+{
+ "imdb_id": "tt0331013",
+ "entries": [
+  {
+   "code": "MT-E3",
+   "conflict": "locking Yuko out by the rules or taking her in",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "punish",
+     "whose": "not_applicable",
+     "at_stake": "Yuko held to the rules, to save her from delinquency",
+     "bearers": [
+      "TA",
+      "KO",
+      "MC"
+     ],
+     "acts": [
+      4,
+      5,
+      7,
+      9
+     ]
+    },
+    {
+     "value": "help",
+     "whose": "not_applicable",
+     "at_stake": "the bond with Yuko, let in and forgiven",
+     "bearers": [
+      "MC",
+      "NB",
+      "KO"
+     ],
+     "acts": [
+      6,
+      10,
+      11
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14
+    ],
+    "dossier": [
+     "Aren't we making things worse for her?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "PR",
+       "ID"
+      ]
+     },
+     {
+      "relations": [
+       "MC genetic_parent_of YU",
+       "KO genetic_parent_of YU"
+      ],
+      "abstract": []
+     }
+    ],
+    "position": "wronged"
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "the family made Yuko a delinquent",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "nurture",
+     "whose": "not_applicable",
+     "at_stake": "Yuko's conduct comes from her family and what she lived through",
+     "bearers": [
+      "TA"
+     ],
+     "acts": [
+      3
+     ]
+    },
+    {
+     "value": "not_applicable",
+     "whose": "not_applicable",
+     "at_stake": "not_applicable",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nurture",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     9
+    ],
+    "dossier": [
+     "the reasons for juvenile delinquency in girls... are almost always found in the family."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "KO partner_of MC"
+      ],
+      "abstract": [
+       "KF"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MT-E3: the rules are meant to reform more than to punish; closest code for holding a child to account against letting her in",
+  "MT-E3, answer: Yuko softens after both the rules and her mother's giving in; the closing reconciliation leans to help, but no source says which the film credits",
+  "MT-E3, position: the parents hold Yuko to account for wrongs done to them and to herself; wronged is the closest",
+  "MT-D2 (her welfare against her freedom) not coded: the dossier shows nobody the work backs defending her freedom to stay out",
+  "AC-H1: Takeda also says her conduct is 'entirely due to her internal issues'; read as nurture because he traces it to the family and nobody sets birth against it",
+  "the father's affair: no act of the facts holds it; it stays as a cause inside AC-H1",
+  "the gang's beatings and the school's refusals: outside the field's acts, no entry"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-E3",
+   "conflict": "locking Yuko out by the rules or taking her in",
+   "issue": "code",
+   "analyst_1": "MT-E3 (punish · help)",
+   "analyst_2": "MT-D2 (welfare · freedom+belonging)",
+   "decision": "MT-E3",
+   "reason": "Mother, father and neighbours speak for letting Yuko in, not for her freedom (actions 6, 10, 11); the staged choice is to hold her to the curfew or forgive (\"a late return is forgiven once, after an apology\"), M1 comes first in the key, and MT-D2 has no belonging on pole 2."
+  },
+  {
+   "code": "MT-E3",
+   "conflict": "locking Yuko out by the rules or taking her in",
+   "issue": "answer",
+   "analyst_1": "open",
+   "analyst_2": "compromise",
+   "decision": "open",
+   "reason": "The enrichment says no source states how much of Yuko's change the film ascribes to the rules, and the facts give the idea behind them borne_out mixed; no scene keeps both."
+  },
+  {
+   "code": "MV-belonging",
+   "conflict": "the father's affair and the broken home",
+   "issue": "presence",
+   "analyst_1": "absent",
+   "analyst_2": "central entry, violator KO, no acts",
+   "decision": "dropped",
+   "reason": "The affair comes from no act of the field and has no action in the facts; the dossier gives only Yuko's accusation and a line on causes, which the AC-H1 entry already carries."
+  }
+ ]
+}

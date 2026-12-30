@@ -7,6 +7,9 @@ no run is set up**. Decision 1 below comes first, because it can change the list
 `runs/shared/run_r/doubts.md`. No trial was made first. Two works of `lists.json` were replaced, so the weights of the psychiatrists' central works of 1990-2009 have to be worked out again.
 The psychologists' list is not coded: decision 1 is still open. *From Beyond* 2006 (tt0865892), in that list too, has the subtitles of the 1986 film. The other works that are in both lists are already coded.
 
+**Update, 30 Dec 2026:** the curator took decision 1 as recommended, so the psychologists' list is now `psychologists.json` (90 works, short before 1990), and not the one in `lists.json`. All 90 are coded or
+settled: 84 in `runs/shared/run_u`, 2 out, and 4 coded before in `run_r` and `run_s`. Open points: `runs/shared/run_u/doubts.md`. What follows is kept as it was written.
+
 ## Read first
 
 `runs/medical/decisions.md` (17 is this search; 13 to 16 are the rules in force), `runs/shared/sheets/CHANGES.md`, `runs/codification/coordination.md`,

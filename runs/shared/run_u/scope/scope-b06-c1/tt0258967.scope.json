@@ -1,0 +1,32 @@
+{
+  "imdb_id": "tt0258967",
+  "agent": "scope-b06-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "psychological", "relevance": "central", "identification": "no",
+     "content": "The psychologist Michael Hunter assesses and treats Tommy in videotaped sessions and presses him until the truth about his mother's death comes out; the therapist Quinlan treated and abused Michael's son. Without them there is no story."},
+    {"field": "psychiatric", "relevance": "mention", "identification": "no",
+     "content": "Tommy is in a mental institution in the last scene; Kyle's mother had wanted him on medication. Without them the plot stands."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The story is a psychologist's treatment of a disturbed boy who reminds him of his dead son, and what the sessions uncover drives the violence and the climax. Michael comes from a university's psychology department, so the field is psychological, although one summary also calls him a psychiatrist. The mental institution appears only at the end. Nobody asks whether Tommy's violence is inherited.",
+  "evidence": [
+    "[dialogue] \"Today's guest speaker is a former shining star of this University's psychology department.\"",
+    "[dialogue] \"We can't let him go. He has to stay here indefinitely. Continued therapy.\"",
+    "[dialogue] \"I insisted that he go into therapy with my... With my college buddy named Harry Quinlan.\"",
+    "[enrich_1, in the dossier] At the end Michael and Tommy play handball at a mental institution."
+  ],
+  "doubts": [
+    {"question": "Is Michael a psychologist or a psychiatrist?",
+     "scenes": "The lecture introduction names the psychology department; Variety says psychologist; Wikipedia uses both words.",
+     "chose": "psychological, by the profession the dialogue gives."},
+    {"question": "Which field is Quinlan's treatment of Kyle, and Holly Hills' programme?",
+     "scenes": "Michael tells Tommy's father of the therapy, chosen instead of medication; Barbara, a caseworker, wants Tommy kept for 'continued therapy' and 'counselling'.",
+     "chose": "psychological (therapist or counselling, with no psychiatrist or psychiatric institution stated), not a separate mind_not_stated."},
+    {"question": "Is the final mental institution more than a mention?",
+     "scenes": "The last scene, a handball game; that it is a mental institution comes from the summary.",
+     "chose": "psychiatric, mention."}
+  ]
+}

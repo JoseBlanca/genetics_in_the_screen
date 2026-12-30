@@ -1,0 +1,227 @@
+{
+ "imdb_id": "tt22938576",
+ "entries": [
+  {
+   "code": "MT-A2",
+   "conflict": "Laura's death and the truth of the night kept from Thomas",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "one_person",
+     "at_stake": "Thomas's mind, which the truth told at once could lose again",
+     "bearers": [
+      "AN"
+     ],
+     "acts": [
+      4,
+      10
+     ]
+    },
+    {
+     "value": "knowledge",
+     "whose": "one_person",
+     "at_stake": "Thomas's knowledge of his sister's death and of what he did",
+     "bearers": [
+      "NU",
+      "TH"
+     ],
+     "acts": [
+      9,
+      11,
+      12
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_2",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "dossier": [
+     "You left him with his delusions by making him think his sister's alive."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": [
+       "KL",
+       "KM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "an unseen child whose suffering became violence",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nurture",
+     "whose": "not_applicable",
+     "at_stake": "Thomas's violence comes from a childhood in which his parents did not see him",
+     "bearers": [
+      "AN"
+     ],
+     "acts": [
+      7
+     ]
+    },
+    {
+     "value": "not_applicable",
+     "whose": "not_applicable",
+     "at_stake": "not_applicable",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nurture",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     7,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "PA genetic_parent_of TH"
+      ],
+      "abstract": [
+       "KC"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Thomas kills his parents and his cousin",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "TH"
+   ],
+   "victims": [
+    "PA",
+    "DY"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "PA genetic_parent_of TH"
+     ],
+     "abstract": [
+      "KM"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MT-A2, answer: pole_2 from Anna's apology and the attack on Bastien; open is the alternative, since her sessions do bring the memories back and his final state is not told",
+  "MT-A2: the only concealment in the facts (action 4) is of Laura's death; that he may be the killer is also kept from him by the facts' central_conflict, and the pole cites both",
+  "AC-H1: the nurse's 'He's a monster' is taken as a condemnation, not as a claim of nature; otherwise nature (NU) against nurture (AN)",
+  "MV-welfare, thread: the killings come from no act of the field, but they are what the sessions recover and assess",
+  "MV-welfare or NV: whether Thomas was responsible is asked and not answered; MV because the act is intentional and its harm is dwelt on",
+  "MV-welfare, vice not_stated: neither cruelty nor ruthlessness fits killings that follow an accusation and an exclusion",
+  "MV-welfare, claimed_good and outcome are inferred: the facts give no motive, and no punishment or regret is told",
+  "Anna's undisclosed second aim, finding out his responsibility (action 6; MV-dignity or MT-C1), is no entry: nobody weighs that use apart from the hidden death"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-A2",
+   "conflict": "Laura's death and the truth of the night kept from Thomas",
+   "issue": "participants",
+   "analyst_1": "pole 2 bearers NU, TH",
+   "analyst_2": "pole 2 bearer NU",
+   "decision": "NU, TH",
+   "reason": "Thomas works to recover the truth throughout and reaches it himself (action 12, purpose know); he is not only the one it is hidden from."
+  },
+  {
+   "code": "MT-A2",
+   "conflict": "Laura's death and the truth of the night kept from Thomas",
+   "issue": "other",
+   "analyst_1": "at stake: the sister's death and what he did",
+   "analyst_2": "at stake: only that Laura is dead",
+   "decision": "the sister's death and what he did",
+   "reason": "The fact coding's central_conflict has Anna hide both that the sister is dead and that he may be the killer, and she admits an aim he was not told (finding out if he was responsible)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Thomas kills his parents and his cousin",
+   "issue": "claimed_good",
+   "analyst_1": "esteem",
+   "analyst_2": "not_stated",
+   "decision": "esteem",
+   "reason": "The motive is shown: he kills after being accused of killing the dog and pushed out of the room, a child his parents did not see who turned his suffering into violence; the sheet codes a due collected as esteem."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Thomas kills his parents and his cousin",
+   "issue": "outcome",
+   "analyst_1": "defeated",
+   "analyst_2": "no_ending",
+   "decision": "defeated",
+   "reason": "Sheet §7 decides in order and an exposure at a cost comes first: the last memories reveal him as the killer with harm to his mind (action 12); an untold final fate does not prevent defeated."
+  }
+ ]
+}
