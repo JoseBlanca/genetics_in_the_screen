@@ -1,0 +1,8 @@
+# Feedback, read-c2-b07
+
+- **Long series (Roswell, New Mexico).** "The ending" is hard to apply to four seasons with separate arcs. I took the last season, which gives `later_use`; `means` runs through more of the series. A rule for series would help. It is also unclear how finely to divide points: the weapon, the serum, the revival of a dead child and the mist are four uses, and I made four entries.
+- **Edge of the research (Roswell; Yahrzeit: Part 2; Bagi).** I had to decide whether a later or parallel project is "plainly part of the same undertaking": Abigail's eugenics after Mengele, the poisonous rice beside the animals, the stem cell study beside the alien cells. I took in the first two and left out the third.
+- **Spoofs (Konga TNT).** A rampage with no blame attached could be an objection to `making` or a plain step of the plot. I entered it, with little confidence. The light line "a real shame though", about nothing being left to analyse, is as weak an approval.
+- **A made thing that is both let out on purpose and dangerous by itself (Help Me... I'm Possessed).** The question on `making` and `later_use` gives a different answer for different scenes. I went by the last scene.
+- **Good aim, bad result (Bagi).** The wish to feed the hungry is not blamed, but the product is a poison. `rejects` and `leaves_open` both seem defensible for the approval.
+- **A character's approval used as a justification of the means (Help Me... I'm Possessed).** The sheet says an objection and its reverse are one point, but also asks for approvals with the same care. I entered the defence as an approval of its own, with `means` in `also`.

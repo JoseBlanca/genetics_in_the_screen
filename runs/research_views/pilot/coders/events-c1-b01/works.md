@@ -1,0 +1,9 @@
+- tt13944642 Tickles the Clown: `runs/research_views/pilot/packets/tt13944642/`
+- tt0506494 A City Under Plague: `runs/research_views/pilot/packets/tt0506494/`
+- tt0097368 The Fly II: `runs/research_views/pilot/packets/tt0097368/`
+- tt0386741 Renaissance: `runs/research_views/pilot/packets/tt0386741/`
+- tt0434409 V for Vendetta: `runs/research_views/pilot/packets/tt0434409/`
+- tt1461321 Fringe "Night of Desirable Objects": `runs/research_views/pilot/packets/tt1461321/`
+- tt0113682 Loch Ness: `runs/research_views/pilot/packets/tt0113682/`
+- tt1920846 Another World: `runs/research_views/pilot/packets/tt1920846/`
+- tt0519606 Nothing to Fear: `runs/research_views/pilot/packets/tt0519606/`

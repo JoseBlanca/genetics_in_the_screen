@@ -1,0 +1,7 @@
+- tt0805960 Speed Grapher: `runs/research_views/main/packets/tt0805960/`
+- tt1229164 The Crossword Mystery: `runs/research_views/main/packets/tt1229164/`
+- tt5370828 The Art of Loving: Story of Michalina Wislocka: `runs/research_views/main/packets/tt5370828/`
+- tt5007434 Breakdown Forest: `runs/research_views/main/packets/tt5007434/`
+- tt0052969 The Killer Shrews: `runs/research_views/main/packets/tt0052969/`
+- tt0834714 Cane and Able: `runs/research_views/main/packets/tt0834714/`
+- tt0119279 Bleeders: `runs/research_views/main/packets/tt0119279/`

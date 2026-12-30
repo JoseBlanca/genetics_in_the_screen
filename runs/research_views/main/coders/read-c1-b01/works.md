@@ -1,0 +1,9 @@
+- tt0100904 Watchers II: `runs/research_views/main/packets/tt0100904/`
+- tt4560970 Showdown: `runs/research_views/main/packets/tt4560970/`
+- tt0818418 The Thin White Line: `runs/research_views/main/packets/tt0818418/`
+- tt1159984 Dr. Jekyll and Mr. Hyde: `runs/research_views/main/packets/tt1159984/`
+- tt0080904 Humanoids from the Deep: `runs/research_views/main/packets/tt0080904/`
+- tt0374454 The SoulTaker: `runs/research_views/main/packets/tt0374454/`
+- tt19766558 Zombae: `runs/research_views/main/packets/tt19766558/`
+- tt0091553 You'll Die at Midnight: `runs/research_views/main/packets/tt0091553/`
+- tt11006566 Toxica: `runs/research_views/main/packets/tt11006566/`

@@ -1,0 +1,7 @@
+- tt0951357 Devil Species: `runs/research_views/main/packets/tt0951357/`
+- tt0086637 Zelig: `runs/research_views/main/packets/tt0086637/`
+- tt1159984 Dr. Jekyll and Mr. Hyde: `runs/research_views/main/packets/tt1159984/`
+- tt0100904 Watchers II: `runs/research_views/main/packets/tt0100904/`
+- tt0866432 Painkiller Jane: `runs/research_views/main/packets/tt0866432/`
+- tt0065761 The Cat o' Nine Tails: `runs/research_views/main/packets/tt0065761/`
+- tt0818418 The Thin White Line: `runs/research_views/main/packets/tt0818418/`

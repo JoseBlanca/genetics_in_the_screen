@@ -1,0 +1,7 @@
+- tt0050718 The Aztec Mummy: `runs/research_views/pilot/packets/tt0050718/`
+- tt0113672 Doctor Mack: `runs/research_views/pilot/packets/tt0113672/`
+- tt19882022 Episode #1.7: `runs/research_views/pilot/packets/tt19882022/`
+- tt2903538 The Fly Room: `runs/research_views/pilot/packets/tt2903538/`
+- tt0386741 Renaissance: `runs/research_views/pilot/packets/tt0386741/`
+- tt18306248 The Attraction Test: `runs/research_views/pilot/packets/tt18306248/`
+- tt3400980 Therapy for a Vampire: `runs/research_views/pilot/packets/tt3400980/`

@@ -1,0 +1,10 @@
+- tt0548926 Cyborg: `runs/research_views/main/packets/tt0548926/`
+- tt0135444 Help Me... I'm Possessed: `runs/research_views/main/packets/tt0135444/`
+- tt0093286 It's Alive III: Island of the Alive: `runs/research_views/main/packets/tt0093286/`
+- tt2903538 The Fly Room: `runs/research_views/main/packets/tt2903538/`
+- tt0119279 Bleeders: `runs/research_views/main/packets/tt0119279/`
+- tt0091553 You'll Die at Midnight: `runs/research_views/main/packets/tt0091553/`
+- tt27331322 Le début du silence: `runs/research_views/main/packets/tt27331322/`
+- tt4058012 96 Souls: `runs/research_views/main/packets/tt4058012/`
+- tt0069372 The Thing with Two Heads: `runs/research_views/main/packets/tt0069372/`
+- tt0764037 Tankin' It to the Streets: `runs/research_views/main/packets/tt0764037/`

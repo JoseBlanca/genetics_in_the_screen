@@ -1,0 +1,9 @@
+- tt18306248 The Attraction Test: `runs/research_views/pilot/packets/tt18306248/`
+- tt0050718 The Aztec Mummy: `runs/research_views/pilot/packets/tt0050718/`
+- tt0620034 Buy Curious: `runs/research_views/pilot/packets/tt0620034/`
+- tt13944642 Tickles the Clown: `runs/research_views/pilot/packets/tt13944642/`
+- tt0113682 Loch Ness: `runs/research_views/pilot/packets/tt0113682/`
+- tt1920846 Another World: `runs/research_views/pilot/packets/tt1920846/`
+- tt8908432 Son of Monarchs: `runs/research_views/pilot/packets/tt8908432/`
+- tt0113672 Doctor Mack: `runs/research_views/pilot/packets/tt0113672/`
+- tt0519606 Nothing to Fear: `runs/research_views/pilot/packets/tt0519606/`

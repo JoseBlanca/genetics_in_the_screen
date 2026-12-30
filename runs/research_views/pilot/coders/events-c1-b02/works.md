@@ -1,0 +1,9 @@
+- tt0620034 Buy Curious: `runs/research_views/pilot/packets/tt0620034/`
+- tt0063442 Planet of the Apes: `runs/research_views/pilot/packets/tt0063442/`
+- tt0076190 The Incredible Hulk: `runs/research_views/pilot/packets/tt0076190/`
+- tt0050718 The Aztec Mummy: `runs/research_views/pilot/packets/tt0050718/`
+- tt2903538 The Fly Room: `runs/research_views/pilot/packets/tt2903538/`
+- tt0507201 Airwolf "X-Virus": `runs/research_views/pilot/packets/tt0507201/`
+- tt0058468 Die Physiker: `runs/research_views/pilot/packets/tt0058468/`
+- tt18306248 The Attraction Test: `runs/research_views/pilot/packets/tt18306248/`
+- tt3400980 Therapy for a Vampire: `runs/research_views/pilot/packets/tt3400980/`

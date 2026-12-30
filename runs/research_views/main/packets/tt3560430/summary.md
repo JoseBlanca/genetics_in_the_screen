@@ -1,0 +1,19 @@
+<!-- dossier: tt3560430; model: claude-opus; sources: https://en.wikipedia.org/wiki/Cordon_%28TV_series%29, https://www.tvmaze.com/shows/5211/cordon/episodeguide -->
+# Cordon (2014-2016)
+
+## Synopsis
+
+*Cordon* is a Belgian Dutch-language drama series written by Carl Joos and produced by Eyeworks, first broadcast on VTM in 2014; a second season of ten episodes aired from September to November 2016. An American remake, *Containment*, was made for The CW in 2016 [https://en.wikipedia.org/wiki/Cordon_%28TV_series%29] [https://www.tvmaze.com/shows/5211/cordon/episodeguide]. Doctors at Antwerp's National Institute for Infectious Diseases (NIID) discover a patient infected with a contagious and deadly disease, and the authorities seal off the centre of the city, trapping 5,000 people, among them lab assistant Jana, police officer Jokke, a teacher and her class and the ambitious Dr Cannaerts [https://www.tvmaze.com/shows/5211/cordon/episodeguide]. As people fall ill and die, order breaks down inside the cordon; Police Commissioner Lex Faes and a journalist blogging as "the Horseman" discover that the official story from the health minister, Sabine Lommers, is not the whole truth: the virus was not brought in by an Afghan immigrant but most likely came from the NIID itself. Jokke finds a boy whose natural antibodies stop the virus. The dying Jokke hears Dr Cannaerts confess that the outbreak was caused by a trainee who carelessly opened a package of "man-made mutated avian flu" from Brazil, a pathogen Cannaerts needed for his research and had delivered secretly [https://en.wikipedia.org/wiki/Cordon_%28TV_series%29].
+
+In the season 2 finale (subtitles), the cordon is still in place and the immune boy Tyl's genome has been studied; the company TradiPharma has a cure, NeoTyline, which has been kept for a privileged few, and a "smart" mutated variant of the virus found in Bangladesh that no longer kills its host is to become a mass vaccine. Cannaerts publicly confesses that "the virus broke out as a result of a human mistake while studying mutations" and describes the cover-up led by Lommers [dialogue].
+
+## Genetic content
+
+The series' premise is an outbreak caused by a laboratory: a man-made mutated avian flu virus held for research at the NIID escapes through negligence, and the state covers up its origin [https://en.wikipedia.org/wiki/Cordon_%28TV_series%29]. The scientist responsible, Cannaerts, is shown breaking protocols for his career and refusing to admit his culpability until the end of season 2 [https://en.wikipedia.org/wiki/Cordon_%28TV_series%29] [dialogue]. Season 2 adds the search for a cure through the genome of an immune boy and through a naturally attenuated viral mutant, and the commercial exploitation of the cure by a pharmaceutical company [dialogue]. The genetics is mainly the man-made virus and viral mutation, as the cause of the catastrophe the whole series is about.
+
+## Dialogue (season 2, episode 10)
+
+- "No, we've been blinded by Tyl and his genome all the time. We thought Tyl was special." "Well, Tyl is special, but they found a mutated form of the virus that is even more special." [dialogue]
+- "But viruses change. They mutate. All the time. Millions of times. And now they found a smart variant which doesn't kill its host anymore." "Found or made in a lab?" "No, found. In Bangladesh." [dialogue]
+- "There is a new vaccine ready to get mass distributed. The first 2000 doses are in production for the cordon. After that TradiPharma will deliver strategic doses to more or less every civilised country." [dialogue]
+- Cannaerts: "The virus broke out as a result of a human mistake while studying mutations. Eh, a human mistake in the first place of myself, and of an employee ... I went with the story that the virus was brought here by an Afghan terrorist." ... "The cure NeoTyline, we kept for ourselves. And for a few people who could afford it." [dialogue]

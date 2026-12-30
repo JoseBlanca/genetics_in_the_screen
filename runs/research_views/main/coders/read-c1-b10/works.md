@@ -1,0 +1,8 @@
+- tt0497532 Bagi, the Monster of Mighty Nature: `runs/research_views/main/packets/tt0497532/`
+- tt1137996 Anaconda 3: Offspring: `runs/research_views/main/packets/tt1137996/`
+- tt0112319 Alien Nation: Body and Soul: `runs/research_views/main/packets/tt0112319/`
+- tt0119279 Bleeders: `runs/research_views/main/packets/tt0119279/`
+- tt0099173 Brain Dead: `runs/research_views/main/packets/tt0099173/`
+- tt1010035 A Number: `runs/research_views/main/packets/tt1010035/`
+- tt1835955 Errors of the Human Body: `runs/research_views/main/packets/tt1835955/`
+- tt3174338 Patient Zero: `runs/research_views/main/packets/tt3174338/`

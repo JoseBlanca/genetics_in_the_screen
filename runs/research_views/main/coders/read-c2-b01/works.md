@@ -1,0 +1,8 @@
+- tt0764037 Tankin' It to the Streets: `runs/research_views/main/packets/tt0764037/`
+- tt1137996 Anaconda 3: Offspring: `runs/research_views/main/packets/tt1137996/`
+- tt0374454 The SoulTaker: `runs/research_views/main/packets/tt0374454/`
+- tt0099173 Brain Dead: `runs/research_views/main/packets/tt0099173/`
+- tt5884052 Pokémon: Detective Pikachu: `runs/research_views/main/packets/tt5884052/`
+- tt5544224 Flashburn: `runs/research_views/main/packets/tt5544224/`
+- tt0063442 Planet of the Apes: `runs/research_views/main/packets/tt0063442/`
+- tt4058012 96 Souls: `runs/research_views/main/packets/tt4058012/`

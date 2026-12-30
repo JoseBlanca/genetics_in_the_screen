@@ -1,0 +1,6 @@
+- tt0087522 The Other Side of Gentleman: `runs/research_views/main/packets/tt0087522/`
+- tt0805960 Speed Grapher: `runs/research_views/main/packets/tt0805960/`
+- tt1220634 Resident Evil: Afterlife: `runs/research_views/main/packets/tt1220634/`
+- tt0052969 The Killer Shrews: `runs/research_views/main/packets/tt0052969/`
+- tt5007434 Breakdown Forest: `runs/research_views/main/packets/tt5007434/`
+- tt11829316 Vampires: `runs/research_views/main/packets/tt11829316/`

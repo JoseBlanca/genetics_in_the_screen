@@ -1,0 +1,9 @@
+- tt0076190 The Incredible Hulk: `runs/research_views/pilot/packets/tt0076190/`
+- tt1920846 Another World: `runs/research_views/pilot/packets/tt1920846/`
+- tt0113682 Loch Ness: `runs/research_views/pilot/packets/tt0113682/`
+- tt8908432 Son of Monarchs: `runs/research_views/pilot/packets/tt8908432/`
+- tt0097368 The Fly II: `runs/research_views/pilot/packets/tt0097368/`
+- tt0119143 Forgotten Sins: `runs/research_views/pilot/packets/tt0119143/`
+- tt0620034 Buy Curious: `runs/research_views/pilot/packets/tt0620034/`
+- tt2099556 Antiviral: `runs/research_views/pilot/packets/tt2099556/`
+- tt0507201 Airwolf "X-Virus": `runs/research_views/pilot/packets/tt0507201/`

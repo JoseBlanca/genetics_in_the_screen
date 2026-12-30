@@ -1,0 +1,8 @@
+- tt19882022 Episode #1.7: `runs/research_views/pilot/packets/tt19882022/`
+- tt0097368 The Fly II: `runs/research_views/pilot/packets/tt0097368/`
+- tt0076190 The Incredible Hulk: `runs/research_views/pilot/packets/tt0076190/`
+- tt0507201 Airwolf "X-Virus": `runs/research_views/pilot/packets/tt0507201/`
+- tt2903538 The Fly Room: `runs/research_views/pilot/packets/tt2903538/`
+- tt1461321 Fringe "Night of Desirable Objects": `runs/research_views/pilot/packets/tt1461321/`
+- tt2099556 Antiviral: `runs/research_views/pilot/packets/tt2099556/`
+- tt3400980 Therapy for a Vampire: `runs/research_views/pilot/packets/tt3400980/`

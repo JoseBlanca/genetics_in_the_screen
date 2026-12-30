@@ -1,0 +1,7 @@
+- tt2903538 The Fly Room: `runs/research_views/pilot/packets/tt2903538/`
+- tt0076190 The Incredible Hulk: `runs/research_views/pilot/packets/tt0076190/`
+- tt0434409 V for Vendetta: `runs/research_views/pilot/packets/tt0434409/`
+- tt0506494 A City Under Plague: `runs/research_views/pilot/packets/tt0506494/`
+- tt0119143 Forgotten Sins: `runs/research_views/pilot/packets/tt0119143/`
+- tt1461321 Fringe "Night of Desirable Objects": `runs/research_views/pilot/packets/tt1461321/`
+- tt18306248 The Attraction Test: `runs/research_views/pilot/packets/tt18306248/`

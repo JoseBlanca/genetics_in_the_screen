@@ -1,0 +1,8 @@
+- tt0058468 Die Physiker: `runs/research_views/pilot/packets/tt0058468/`
+- tt1461321 Fringe "Night of Desirable Objects": `runs/research_views/pilot/packets/tt1461321/`
+- tt0830161 Grand Star: `runs/research_views/pilot/packets/tt0830161/`
+- tt0434409 V for Vendetta: `runs/research_views/pilot/packets/tt0434409/`
+- tt0063442 Planet of the Apes: `runs/research_views/pilot/packets/tt0063442/`
+- tt13944642 Tickles the Clown: `runs/research_views/pilot/packets/tt13944642/`
+- tt0506494 A City Under Plague: `runs/research_views/pilot/packets/tt0506494/`
+- tt0519606 Nothing to Fear: `runs/research_views/pilot/packets/tt0519606/`
