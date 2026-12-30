@@ -1,0 +1,8 @@
+# Feedback, split-b05-c2
+
+- **Psychiatrists who practise psychoanalysis (tt0349995 The Soul Keeper).** The sheet includes psychoanalysts and leaves out psychiatry, but does not say what to do with one person who is both. Jung is a psychiatrist in `acts.json`, works in a psychiatric hospital and uses Freud's talking cure. I left his acts out, as `activity_acts` does. Counting them would change `care`, and would add `imposed_care`, `experiment` or `other_ends` (the affair).- **Outsiders who uncover (tt0508907 The Red Room, act 13).** "Telling, hiding, stopping, freeing takes the kind of what it is about" conflicts with "those by somebody who fights psychology from outside are `not_sorted`" when police, one of them a former victim, uncover a project. I used `not_sorted`.
+- **Hiding a project of two kinds (tt0508907).** I gave the hiding and the halting both kinds of the project; the sheet does not say whether to.
+- **Mandatory evaluation by an employer (tt0508907, act 8).** It is `other_ends` by the rule on assessments, though the psychologist says she is there to help.
+- **Harm that follows from a success (tt1039085 In Therapy).** The phobia patient is cured and so dies on the bus. It is unclear whether this is harm "that comes from" the therapy or only bad luck. I counted it in part, since the episode tells it as a parallel to the therapist's guilt: `mixed`.
+- **Irony about the practitioner (tt0113965 Never Talk to Strangers).** The psychologist who assesses a claimed multiple personality has the disorder and kills. "The activity, not the people" led me to `neutral`; a line on such ironies would help.
+- **Therapist turned friend (tt0325655 The Eye).** It is unclear where the treatment ends and private help begins on the journey to find the donor.

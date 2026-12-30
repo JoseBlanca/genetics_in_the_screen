@@ -1,0 +1,7 @@
+# Feedback, split-b12-c1
+
+- **Nothing to Fear (tt0519606):** the sheet does not say whether a dismissed psychologist who uses his science as a criminal weapon, on people who are not patients, does psychological acts. I took the fear toxin as `other_ends`; "what a psychologist does as a private person, to somebody who is not a patient" could make it `not_sorted`. The practitioner struck by his own gas, by accident, has no clear place either (`not_sorted`).
+- **The Missing Page (tt7339172):** a principal moves a pupil into a coping class. The files show an argument but no refusal, so `care`; how much unwillingness is needed when a school orders something could be clearer. The value was also a choice: the work condemns the counselling given but imagines a good one. I gave `negative`, since the good is only imagined.
+- **Generic Thriller (tt0910555):** two schools of therapy inside `care`, one mocked and one that works. I gave `positive` by the outcome; `mixed` is close.
+- **Welcome to Bernie's (tt0710300):** the orderer's private end (being near the psychologist) is partly served by sessions given in good faith. "Added only when the act really serves it" was hard to apply; I left `other_ends` out. Judging `care` apart for the one willing member of a group gave nearly the same evidence twice.
+- **Trial and Error (tt0120373):** a short comic part of a paid expert: "passing joke" (`neutral`) or a view (`negative`)? I chose `negative`, because every line on him mocks him.

@@ -1,0 +1,5 @@
+- tt0116192 The Empty Mirror (1996): `runs/psychology_split/main/packets/tt0116192/`
+- tt22938576 The Lost Patient (2022): `runs/psychology_split/main/packets/tt22938576/`
+- tt0109086 Almost Dead (1994): `runs/psychology_split/main/packets/tt0109086/`
+- tt0212275 A Killer in Every Corner (1974): `runs/psychology_split/main/packets/tt0212275/`
+- tt0708498 Afterimage (1998): `runs/psychology_split/main/packets/tt0708498/`

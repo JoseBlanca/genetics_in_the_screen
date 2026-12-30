@@ -1,0 +1,594 @@
+{
+ "title": "Almost Dead",
+ "activity_acts": [
+  1,
+  5
+ ],
+ "participants": [
+  {
+   "id": "KA",
+   "name": "Katherine Roshak",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "T1",
+   "name": "David Effenbeck, the twin who is stabbed",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "T2",
+   "name": "the other Effenbeck twin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "TP",
+   "name": "the pairs of identical twins of Katherine's study",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "SC",
+   "name": "Dr. James Schneider",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "DO",
+   "name": "Detective Dominic Dellasara",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "MO",
+   "name": "Katherine's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "IC",
+   "name": "identical twins share mental illness, deficiency and criminality"
+  },
+  {
+   "id": "IF",
+   "name": "what one identical twin feels the other feels"
+  },
+  {
+   "id": "KD",
+   "name": "that Katherine's tormentors are the \"D twins\" of her own study"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "experiment"
+   ],
+   "patients": [
+    {
+     "id": "TP",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "T1",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "T2",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Katherine runs a long-term study of identical twins, talking with the pairs four times a year under code names and opening up to them so that they open up to her",
+   "evidence_extra": [
+    {
+     "slot": "by_heredity",
+     "quote": "Her study and lecture concern concordance of mental traits in identical twins"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Twin study: an ordinary academic study going on for years, with a control group"
+    },
+    {
+     "slot": "experimental",
+     "quote": "A reviewer says she gives \"massive doses of electricity\" to research subjects she calls her closest friends"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Her lecture states that studies show high concordance in identical twins for mental deficiency, manic-depressive psychosis and criminality",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "T1",
+    "T2"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "A voice in her mother's form tells her to burn her father's money in the grave; Katherine withdraws 2,712,892 dollars.",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "The Effenbeck twins turn out to be the \"D twins\" of her study: \"You thought you were studying us, but we were studying you.\""
+    },
+    {
+     "slot": "revealed_late",
+     "quote": "A reviewer says the twist reveals the haunting to be of mundane cause"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "State of mind: asks whether she is going crazy"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Jim hears a patient's feeling that everyone was out to get them, and calms Katherine with breathing and Kubler-Ross's stages of grief",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "He says she needs rest; she accuses him of wanting her under observation and medicated"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Grief counselling: routine"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "T1",
+    "T2"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The Effenbeck twins turn out to be the \"D twins\" of her study: \"You thought you were studying us, but we were studying you.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "T1",
+    "T2"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Dom is attacked and Katherine is put in a grave; she says Father Ambrose dug her out and had given her a letter opener.",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "T1",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "T2",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "One twin is stabbed and the other dies; she explains that what one felt the other felt, and the shock caused cardiac arrest.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IF",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "DO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she explains that what one felt the other felt, and the shock caused cardiac arrest.",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

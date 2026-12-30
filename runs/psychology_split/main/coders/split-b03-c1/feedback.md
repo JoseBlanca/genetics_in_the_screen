@@ -1,0 +1,8 @@
+# Feedback, split-b03-c1
+
+- **Opinions given behind a patient's back.** The rule makes them `imposed_care`, but does not say whether it covers a former therapist pleading with a doctor (tt2229377, act 12), a therapist telling relatives and colleagues of a patient's attachment (tt15170164, act 9), or questioning the family without saying whether the patient knows (tt15170164, act 5). I sorted the first two as `imposed_care` and the third as `care`. In both works the value of `imposed_care` rests on one small act, so it is fragile.
+- **Therapy that only fails.** The sheet says that the illness it could not stop is no harm, but also that what the work says of the activity counts. When a work says that therapy is powerless and nobody is hurt by it (tt2229377), `negative` and `neutral` are both defensible. I chose `negative`.
+- **Cover run by a lay person.** In tt2419354 a film director runs a false rehabilitation camp with a real counselor. It is unclear whether hiding and revealing the cover is psychology "done in its name". I took it as `other_ends`.
+- **Programs for offenders.** "To reform" is under `other_ends`, while treating somebody to cure them under a court's order is `imposed_care`. A therapy group for violent men (tt0118041) fits both. I took it as care, imposed on Paul until he asks to return.
+- **A crisis that leads to the cure.** In tt0118041 forced confrontation nearly ends in suicide and is also the turning point. The sheet does not say how to weigh harm that the work makes part of the benefit. I chose `positive`; `mixed` is close.
+- **Practice behind the crime.** In tt2475226 the women "were in psychotherapy", with no session told. I took it as a mere mention, not as care with `cannot_tell`.

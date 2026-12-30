@@ -1,0 +1,600 @@
+{
+ "title": "R20",
+ "activity_acts": [
+  2,
+  4,
+  5
+ ],
+ "participants": [
+  {
+   "id": "FO",
+   "name": "Foti",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "FI",
+   "name": "Fotini",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "GR",
+   "name": "Gregory",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TH",
+   "name": "Thomas (R20)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "IR",
+   "name": "Irma Esbenhower",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "healer"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KI",
+   "name": "the cause of Foti's impotence"
+  },
+  {
+   "id": "KA",
+   "name": "who the woman behind the pane is"
+  },
+  {
+   "id": "ID",
+   "name": "another woman cures a husband's mental impotence"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "FI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Foti has not managed an erection with her for two years",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "They want a child and their sex life is almost non-existent"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KI",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Gregory asks about the marriage, orders tests and names \"R20\" as the hope",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "\"The doctor was right after all.\""
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Sexology: an ordinary medical practice"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "IR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "FI",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The couple try a woman called Irma Esbenhower, \"Feng Sui professor. Arizona University\", who has the household move furniture to free the energy flow, without result",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "FO",
+    "FI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KI",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Gregory, with the tests, says Foti is fine and his impotence is \"mental\": he can have sex with any woman except his wife; to check he should try another woman; from here R20 takes over",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform",
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Thomas reads the tests, says he will \"fix\" him, and offers his lorries as the remedy",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "he talks with woman number 77, who calls herself Anna, and gets an erection"
+    },
+    {
+     "slot": "success",
+     "quote": "In the end he still cannot manage at home, only in the lorries"
+    },
+    {
+     "slot": "motive",
+     "quote": "now runs his late father's meat business, using lorries as travelling brothels"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "not presented as a recognised treatment"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "FO",
+    "TH"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GR"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "FI"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "works there as number 77 with a wig like Nina's hair; she tells Nina that the first man she met there was her husband, who did not recognise her",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Foti begins going back and falls in love with the woman behind the pane"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Number 77 quits; Foti is then told that Anna is Fotini",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "He is furious that she \"was fooling around\" and first says he will kill her"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FO",
+    "FI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "reproduction",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "FI",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "reproduction",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "a month later number 77 is back and he goes to her in the lorry",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Seven months later Foti says that their child was conceived \"on four wheels\""
+    }
+   ],
+   "caused_by": [
+    5,
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FO",
+    "FI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

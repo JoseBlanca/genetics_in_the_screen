@@ -1,0 +1,4 @@
+- tt22938576 The Lost Patient (2022): `runs/psychology_split/pilot/packets/tt22938576/`
+- tt9675324 En lykkelig barndom (2019): `runs/psychology_split/pilot/packets/tt9675324/`
+- tt10887736 Trip (2022): `runs/psychology_split/pilot/packets/tt10887736/`
+- tt0233910 Isola: Multiple Personality Girl (2000): `runs/psychology_split/pilot/packets/tt0233910/`

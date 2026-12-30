@@ -1,0 +1,7 @@
+# Feedback, split-b02-c1
+
+- **Hollow Triumph:** the sheet does not say how to weigh an imposture that harms no patient. The deceit and the murder that makes it possible belong to the crime; the only effect on a patient is a small good. I chose `negative` for how the story frames the fraud; `mixed` was close. It is also unclear where a layman's reading of confidential files goes when it prepares the imposture (`not_sorted` here).
+- **83 Hours 'Til Dawn:** an evaluation for a court that reaches the right verdict: is being right a benefit (`positive`) or only competence (`neutral`)? The line "a clever practitioner is not a benefit" pulls to `neutral`; I took unmasking a false plea as a real good.
+- **The Crossword Mystery:** the "experiment" may only have been a cover for the crime. I gave it both kinds. The rule for people who fight psychology from outside worked well, but a layman who undoes a hypnosis also looks like care.
+- **Isola:** act 11 (Manabe draws the spirit into himself) fits no kind well: care of Chihiro, containment of Yayoi, or the last step of the experiment. The sheet also says that undoing a harm of the same activity is no benefit, but not whether this holds across kinds. Volunteers who give emotional care are not named in the sheet; I judged Yukari's.
+- **Every Time I Die:** one short therapy scene with a kind manner and no clear result. The border between `neutral` and `positive` depends on whether a patient's acceptance within the scene is a "real good".

@@ -1,0 +1,359 @@
+{
+ "title": "Every Time I Die",
+ "activity_acts": [
+  2
+ ],
+ "participants": [
+  {
+   "id": "SA",
+   "name": "Sam",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 4,
+     "fate": "transformation"
+    }
+   ]
+  },
+  {
+   "id": "SR",
+   "name": "Sara, Sam's sister",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 1,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "PS",
+   "name": "the child psychologist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TY",
+   "name": "Tyler",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "PO",
+   "name": "Poppy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MI",
+   "name": "Mia",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "SR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "his sister Sara drowned at a lake when he was eight and she six, and he blames himself",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Sam tells the others that he killed his sister, then that she fell in and he jumped after her"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "PS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "a psychologist has the nine-year-old Sam repeat that Sara drowned, that he could not save her and that it was not his fault, and tells him that pretending to be Sara will not bring her back and that he must stop believing he is Sara",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Sam has blackouts and memories of childhood"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "The child's sessions: an ordinary treatment"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "praises the answer (\"That's wonderful, Sam. I believed you.\")"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "SA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "TY"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Tyler has seen Sam and Mia kissing; he confronts Sam, they fight, and Tyler kills him",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "jealousy"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TY"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the end Sam, now in Tyler's body, brings Poppy out and Mia has her sister again",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Sam goes into the lake in Tyler's truck and ends up inhabiting Tyler to save one of the sisters"
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PO",
+    "MI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

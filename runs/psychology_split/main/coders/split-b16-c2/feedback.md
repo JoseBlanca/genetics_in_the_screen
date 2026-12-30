@@ -1,0 +1,8 @@
+# Feedback, split-b16-c2
+
+- **Afterimage (tt0708498).** "The orderer's own end is added only when the act really serves it": the commander wants the patient well and also back at war work. I added `other_ends`, but the counsellor's own end is only care. The sheet could say whether an employer's ordinary interest in a recovered worker is enough. Acts such as resigning or being appointed counsellor also have no clear rule; I gave them the kind of the counselling.
+- **Heir (tt13355630).** The hypnosis and drugging of the guests is done by a filmmaker. I applied "another profession and not in the name of psychology" and put it in `not_sorted`, so the most important mind-control acts of the work are not judged. A rule for hypnosis by laymen would help.
+- **Control Factor (tt0330171).** The controllers' profession is not told; only one defector is a psychologist. I sorted their acts because the program is called behavioural modification. The line with Heir is thin. Experiment and control are also hard to separate act by act when the method is tested in order to govern people.
+- **Control Factor, acts of quitting and telling.** Unclear whether a defector counts as "somebody who fights psychology from outside".
+- **Double Trouble (tt0087481).** The analyst is a spy, but since when is not told, so the regular analysis stayed `care`. A few jokes were the only evidence of a view: `negative` or `neutral` was a close call ("steadily" against "passing").
+- **Next of Kin (tt0087789).** One patient is tricked into the session by his wife, not by the therapist. I read "tricked" as whoever does the tricking. Irony about therapists is hard to weigh from dialogue alone.

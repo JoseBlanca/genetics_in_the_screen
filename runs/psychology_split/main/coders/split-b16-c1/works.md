@@ -1,0 +1,5 @@
+- tt0708498 Afterimage (1998): `runs/psychology_split/main/packets/tt0708498/`
+- tt13355630 Heir (2021): `runs/psychology_split/main/packets/tt13355630/`
+- tt0330171 Control Factor (2003): `runs/psychology_split/main/packets/tt0330171/`
+- tt0087481 Double Trouble (1984): `runs/psychology_split/main/packets/tt0087481/`
+- tt0087789 Next of Kin (1984): `runs/psychology_split/main/packets/tt0087789/`

@@ -1,0 +1,5 @@
+- tt0870984 Antichrist (2009): `runs/psychology_split/main/packets/tt0870984/`
+- tt0258967 The Unsaid (2001): `runs/psychology_split/main/packets/tt0258967/`
+- tt2459792 Eye for an Eye (2013): `runs/psychology_split/main/packets/tt2459792/`
+- tt0420133 R20 (2004): `runs/psychology_split/main/packets/tt0420133/`
+- tt9892276 Episode #1.1 (2019): `runs/psychology_split/main/packets/tt9892276/`

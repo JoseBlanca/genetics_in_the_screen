@@ -1,0 +1,5 @@
+- tt0040444 Hollow Triumph (1948): `runs/psychology_split/main/packets/tt0040444/`
+- tt0098968 83 Hours 'Til Dawn (1990): `runs/psychology_split/main/packets/tt0098968/`
+- tt1229164 The Crossword Mystery (1983): `runs/psychology_split/main/packets/tt1229164/`
+- tt0233910 Isola: Multiple Personality Girl (2000): `runs/psychology_split/main/packets/tt0233910/`
+- tt6659936 Every Time I Die (2019): `runs/psychology_split/main/packets/tt6659936/`

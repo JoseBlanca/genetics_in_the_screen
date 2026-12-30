@@ -1,0 +1,727 @@
+{
+ "title": "The Crossword Mystery",
+ "activity_acts": [
+  1,
+  2,
+  4,
+  6,
+  7,
+  8,
+  11
+ ],
+ "participants": [
+  {
+   "id": "RI",
+   "name": "Professor Richards",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "BI",
+   "name": "Miss Priscilla Bisby",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "RP",
+   "name": "Professors Reyes and Phelps",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "AC",
+   "name": "Richards's accomplice",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MT",
+   "name": "Mister T",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "JK",
+   "name": "Jeff and Kim",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TM",
+   "name": "the gymnastics team",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "what Richards did to his subjects and what he commands them to do"
+  },
+  {
+   "id": "KC",
+   "name": "the word that ends the hypnosis"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "experiment",
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "RP",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Hypnotized subjects in an experiment two years earlier and uses the trigger word to have them steal a crown",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "They find pictures and biography sheets of Miss Bisby and of Professors Reyes and Phelps, and a file showing that Miss Bisby was in a psychology experiment two years earlier: on hearing or reading a trigger word, the subjects carry out post-hypnotic commands"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "control",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RI"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "RP",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Professor Richards plants post-hypnotic commands tied to a trigger word in three subjects, one of them Miss Bisby; two years later the word makes them carry out a theft",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "At the Smithsonian the lights go out and an alarm rings while Miss Bisby steals \"the crown of a thousand jewels\"; her two companions worked the lights and alarm"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "RI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BI"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The team finds Miss Bisby near the Lincoln Memorial; scaffolding is pulled down toward the youngsters, and a team member later says Miss Bisby did it",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "They find pictures and biography sheets of Miss Bisby and of Professors Reyes and Phelps, and a file showing that Miss Bisby was in a psychology experiment two years earlier: on hearing or reading a trigger word, the subjects carry out post-hypnotic commands",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Meanwhile Jeff and Kim reason that the crossword started her behaviour"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Richards arrives, takes the file, says they are too late, and orders an attack; Dozer and the young people get out",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "RI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The file says Miss Bisby is to meet Richards at Penn Station in New York, and her last command is to destroy herself, far from the crime so that there is no connection",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "At the statue Mister T shouts the word and she wakes, not knowing where she is"
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "RI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MT",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Mister T gets the information that Miss Bisby is on her way to the Statue of Liberty to jump, and that saying \"cancel\" will bring her out of it",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the statue Mister T shouts the word and she wakes, not knowing where she is",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RP",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The other two hypnotized people are caught",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AC",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Afterwards the team explains that Richards had waited for the crown jewel exhibit to reach the United States, set others up to commit the theft and meant to get rid of them; he and his accomplice are going to jail",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    6
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "TM"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Afterwards the team explains that Richards had waited for the crown jewel exhibit to reach the United States, set others up to commit the theft and meant to get rid of them; he and his accomplice are going to jail",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Feedback, split-b02-c2
+
+- **Isola (tt0233910).** The sheet has no clear place for act 11: a scientist takes the experiment's drug himself to draw a dangerous spirit out of a girl. I chose `other_ends` (to be rid of somebody and protect others); care of the girl is also possible. It is also unclear whether his suicide straight afterwards counts as harm of the act. The experimenters are a psychopharmacologist and a researcher of unstated profession; I judged them because the acts are listed.
+- **Isola, act 3.** Abandoning the subject in the middle of an experiment was not listed; I added it to `experiment`. The sheet could say whether leaving a subject is an act of the activity.
+- **The Crossword Mystery (tt1229164).** An "experiment" whose planted commands serve a theft two years later: I gave act 1 both kinds, but the files do not show whether there was ever a wish to learn. Undoing the hypnosis by laymen went to `not_sorted`; the rule covers "somebody who fights psychology from outside", which fits only loosely.
+- **83 Hours 'Til Dawn (tt0098968).** Is a correct court evaluation that sees through a criminal a benefit (`positive`), or just ordinary work (`neutral`)? I chose `positive`. The sheet could say whether serving justice well counts as a good.
+- **Hollow Triumph (tt0040444).** An impostor hides in a practice and no patient is hurt. I chose `negative` for the crime around it; it is unclear how much a murder committed to take the practice weighs on the activity itself.
+- **Every Time I Die (tt6659936).** One short scene of ordinary child therapy, with an answer praised but no lasting relief: `neutral` or `positive` was close.

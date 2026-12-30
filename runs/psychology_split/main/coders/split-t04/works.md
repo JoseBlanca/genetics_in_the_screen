@@ -1,0 +1,2 @@
+- tt0087789 Next of Kin (1984): `runs/psychology_split/main/packets/tt0087789/`
+- tt5017936 Prodigy (2017): `runs/psychology_split/main/packets/tt5017936/`

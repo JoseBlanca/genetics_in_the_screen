@@ -1,0 +1,769 @@
+{
+ "title": "Next of Kin",
+ "activity_acts": [
+  2,
+  4,
+  6
+ ],
+ "participants": [
+  {
+   "id": "PE",
+   "name": "Peter Foster",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "FF",
+   "name": "Mr and Mrs Foster",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "GE",
+   "name": "George Deryan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "SO",
+   "name": "Sonya Deryan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "AZ",
+   "name": "Azah Deryan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "BE",
+   "name": "Bedros, the Deryans' lost son",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TF",
+   "name": "the Fosters' therapist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TD",
+   "name": "the Deryans' therapist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "the story of the Deryans and their lost son"
+  },
+  {
+   "id": "ID",
+   "name": "acting the part a family needs can mend its bonds"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "GE",
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "They explain that they gave him up because they had no money, no doctor, no friends and no house",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "TD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the therapist then plays the son, insults the parents, and George is heard being told to hit him",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "George did not know what the visit was; Azah says her mother \"CONVINCED HIM THAT IT WAS FOR A CHECK-UP\""
+    },
+    {
+     "slot": "success",
+     "quote": "says the session was quite effective \"in releasing the tyranny of their missing son\""
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "GE",
+    "SO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the counsellor was beaten by George",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "George is heard being told to hit him"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "TD"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "TF"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "PE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "FF",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "His mother, worried by his playacting, enlists a family counsellor, who videotapes the sessions so that the family can watch them",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "says at the start that cameras will tape the conversation and how the tapes are to be used, and asks \"OKAY?\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "PE",
+    "FF"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "FF"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the clinic, after watching his family's tape, Peter comes across the tape and file of an Armenian family, the Deryans",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Peter's access to another family's tape is not presented in the dialogue as authorised"
+    }
+   ],
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "TF"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "PE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the therapist approves, asks his parents to pay for the trip, and asks him to keep a diary, which may be spoken into a tape recorder, to be discussed on his return",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Outcome for the Fosters: Peter leaves and decides not to return"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AZ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Peter travels, telephones the Deryans and says he is their son",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "GE",
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "They welcome him as Bedros",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "The Deryans give a surprise birthday party for Bedros, with relatives"
+    }
+   ],
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PE",
+    "GE",
+    "SO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AZ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Peter suggests that she act the daughter her father wants, as a gift to show she loves him",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Azah plays the daughter her parents want"
+    }
+   ],
+   "caused_by": [
+    2,
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GE",
+    "AZ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FF",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "PE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Peter records a message to the Fosters saying that he has never been so happy and has decided to remain where he is, and that he will always be their son",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "pleasure"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

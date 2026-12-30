@@ -1,0 +1,19 @@
+{
+  "imdb_id": "tt10887736",
+  "acts": {"care": [], "imposed_care": [], "experiment": [], "other_ends": [1, 4, 5, 6, 12, 15], "not_sorted": [3]},
+  "care": {"value": "positive", "reason": "Ally's own work with patients is told as a vocation worth recovering: 'I got in this business to help people, and I wanna get that back', and her former patient Kate speaks of her warmly. Against it stands only her reproach to herself for missing the warning signs."},
+  "imposed_care": {"value": "not_shown", "reason": "The nearest is Jan's therapy by deceit, but the story ends by tying her to the being that preys on the family, so it is not shown as done for Ally's good."},
+  "experiment": {"value": "not_shown", "reason": "The nearest is Jan's unconventional tea, but she offers it as something she knows works, not to learn from it."},
+  "other_ends": {"value": "negative", "reason": "Under a false name and a false recommendation Jan gives the grieving Ally the tea, after which a vision urges her to cut out her eyes, sows distrust of Michael, and on tape presses Samantha on whether her mother loved her. Ally concludes that 'drugs and ghost stories are not good therapy', Michael calls Jan 'that quack', and Jan's form dies with the being."},
+  "doubts": [
+    "Who Jan is and what she wants stay open: if she honestly means to help, orders 4, 5, 6, 12 and 15 would be imposed_care by deceit, also negative, and order 1 care.",
+    "care rests on Ally's call to her former patient Kate and her plans for a practice, told in the summary but missing from acts.json; it could be neutral, since little of her work is shown.",
+    "Order 3 is an employer's decision about a member of staff, not something done to a patient; it could be care, as it moves the patients' therapy to a colleague.",
+    "Much of what Ally sees may be imagined, and the tea turns out to be iced tea."
+  ],
+  "adjudication": [
+    {"answer": "care", "coder1": "mixed", "coder2": "positive", "decision": "positive", "reason": "Coder 1's harm comes from Jan's taped session with Samantha, which goes with the rest of Jan's acts under other_ends. What is left is Ally's own work, which the story presents as helping people and as the goal of her recovery.", "sheet_settles_it": "yes"},
+    {"answer": "imposed_care", "coder1": "negative", "coder2": "not_shown", "decision": "not_shown", "reason": "The sheet says that what the work shows decides over what the agent says. Jan claims to heal, but she lies about who she is, sows distrust, and her form dies when the being is killed, so her therapy is not shown as meant for Ally's good.", "sheet_settles_it": "no"},
+    {"answer": "other_ends", "coder1": "not_shown", "coder2": "negative", "decision": "negative", "reason": "The same acts, sorted here because the ending ties Jan to the predatory being; they use a patient's trust for a design of her own. Both coders find them negative: visions, distrust and rejection by Ally.", "sheet_settles_it": "no"}
+  ]
+}

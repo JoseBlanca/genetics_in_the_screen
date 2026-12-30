@@ -1,0 +1,630 @@
+{
+ "title": "Backfire",
+ "activity_acts": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "ME",
+   "name": "Meredith Golden",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "BR",
+   "name": "Bruce Golden",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "NE",
+   "name": "Neal Polniaczek",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MA",
+   "name": "Matt Flannery",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator",
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "KM",
+   "name": "that Meredith fed Neal's delusion so that he would kill Bruce"
+  },
+  {
+   "id": "IH",
+   "name": "hypnotherapy can steer a deluded patient into killing"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Treats Neal for almost two years",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "sent the court-appointed patients to Meredith"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "NE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "BR"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Matt states that she used autosuggestion to change and stimulate his delusions",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "feeds his delusion with a picture of her husband so that Neal shoots him"
+    },
+    {
+     "slot": "revealed_late",
+     "quote": "There would be no killing and no second plot twist"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "NE"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "when Bruce walks in, Neal pulls a gun and takes both hostage, ordering one of them to call the FBI",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Neal believes Bruce is \"Agent Sanborn\", a CIA agent who uses psychic powers to see through other people and send them after him"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Matt negotiates inside the delusion: an identity test by riddle, a number \"code\" that Neal cracks, and a countdown with \"return all curses to sender\" that is meant to drive Sanborn out of the hostage's body",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BR",
+    "ME",
+    "NE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "NE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "contested"
+      }
+     ]
+    },
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the end of the countdown Neal shoots Bruce and is horrified",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "ME"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Meredith is a licensed hypnotherapist, had moved Neal's appointment to a day when Bruce was in, and, Matt concludes, fed the delusion",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "identify",
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "NE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Over the microphone Meredith urges Neal to kill himself, saying Sanborn will otherwise kill his wife and daughters",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ME",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Matt breaches and accuses her of using Neal to kill her husband",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Stopped and, per Matt, to be tried"
+    }
+   ],
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "protect",
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "NE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Manipulates him into shooting her husband, as Matt states; she denies it",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she pulls the trigger, and the gun does not fire because the safety was on",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Neal hands Meredith the gun so that she can shoot him."
+    }
+   ],
+   "caused_by": [
+    7,
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

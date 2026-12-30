@@ -1,0 +1,54 @@
+{
+  "imdb_id": "tt0144900",
+  "acts": {
+    "care": [
+      2
+    ],
+    "imposed_care": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      13
+    ],
+    "experiment": [],
+    "other_ends": [
+      7
+    ],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "neutral",
+    "reason": "Liz's sessions with other patients and her taking on Toni, unpaid, after the suicide attempt are shown as routine work: rules explained, sessions of fixed length. Toni says she has 'never been able to speak so openly', but nobody is shown cured or hurt by this part, and the work blames what follows on the gallery and the secret, not on the therapy itself."
+  },
+  "imposed_care": {
+    "value": "negative",
+    "reason": "Liz sends Toni to a gallery without saying that its owner is her husband and goes on treating her while hiding it. Shelley calls it wrong and a risk to her career, and Liz refuses supervision; it strains the marriage and ends with Toni, who says she was 'passed off' to him, attacking Liz with a knife. The sale of Toni's paintings is a small good beside this."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nothing near it: the therapy is routine and nothing is tried in order to learn."
+  },
+  "other_ends": {
+    "value": "negative",
+    "reason": "After hearing of the affair Liz keeps seeing Toni, and the sessions also serve her to find out about her own husband. Shelley says it jeopardises her career and that someone else should be objective, Liz is shaken by what she hears, and Toni's charge at the end is 'You helped yourself!'."
+  },
+  "doubts": [
+    "Acts 3, 4, 7, 8, 10 and 13 are imposed_care because Liz hides that the gallery owner is her husband; Toni knew from the first day, so they could be read as care.",
+    "Act 8 added: Liz tells her patient to end the affair. The coders differed on whether it is also other_ends; kept as imposed_care only, since the files give only Toni's safety as its end.",
+    "Act 7 is also other_ends because the files show Liz learning of her own husband's affair from the sessions; none says outright that she goes on for her own sake.",
+    "Sessions with unnamed patients, told in the summary, are missing from acts.json; judged as care.",
+    "care: mixed is the alternative, for Toni's words about speaking openly and her final turn against the therapy."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "neutral",
+      "coder2": "mixed",
+      "decision": "neutral",
+      "reason": "The sessions with other patients and the taking on of Toni are shown as routine work, with nobody told to be cured or hurt by them. The harm that follows comes from the gallery and the secret, which belong to imposed_care, and harm of one kind does not count against another.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

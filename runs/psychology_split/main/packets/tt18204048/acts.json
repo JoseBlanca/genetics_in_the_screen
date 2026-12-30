@@ -1,0 +1,353 @@
+{
+ "title": "Episode #2.3",
+ "activity_acts": [
+  1,
+  3,
+  5
+ ],
+ "participants": [
+  {
+   "id": "PS",
+   "name": "the psychologist Irina consults",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "IR",
+   "name": "Irina",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "KO",
+   "name": "Kostya",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "PR",
+   "name": "Isaac Abramovich, the professor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "ID",
+   "name": "a wife's prescribed silence can turn a henpecked man into one who decides"
+  },
+  {
+   "id": "KS",
+   "name": "the true reason for Irina's silence"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "PS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "IR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In a session with a specialist, who speaks of a stalker–victim relationship and anger management, she says his voice infuriates her.",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "admits being \"at a dead end\" and asks the professor"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Seeing a psychologist is shown as ordinary and fashionable on Patriarch Ponds"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "IR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PS",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "offers students a credit for a good answer to the case; endorses the idea as possibly \"revolutionary\"",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "How to turn a henpecked man into a normal man."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "PS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "IR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen",
+       "after": 5
+      }
+     ]
+    },
+    {
+     "id": "KO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended",
+       "after": 5
+      }
+     ]
+    }
+   ],
+   "evidence": "the advice that follows is that Irina stop talking (\"asceticism of silence\") so he has to decide.",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Kostya makes a list and checks 124 points, then mixes up the airports, and Irina says he has ruined the holiday and her therapy"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "The \"asceticism of silence\" is presented as a new idea of the psychologist and the professor"
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "reform",
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "IR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "IR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She calls it nonsense and complains of the price (15 thousand a session), then does it.",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "IR"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the advice has her tell him a false reason for her silence (problems with her vocal cords)",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PS"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

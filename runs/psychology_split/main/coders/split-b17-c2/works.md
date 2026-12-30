@@ -1,0 +1,4 @@
+- tt0091553 You'll Die at Midnight (1986): `runs/psychology_split/main/packets/tt0091553/`
+- tt5017936 Prodigy (2017): `runs/psychology_split/main/packets/tt5017936/`
+- tt0163799 Psy-Warriors (1981): `runs/psychology_split/main/packets/tt0163799/`
+- tt3249968 Episode #1.1 (2011): `runs/psychology_split/main/packets/tt3249968/`

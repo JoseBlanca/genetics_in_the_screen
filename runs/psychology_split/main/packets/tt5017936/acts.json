@@ -1,0 +1,981 @@
+{
+ "title": "Prodigy",
+ "activity_acts": [
+  5,
+  9,
+  14,
+  15
+ ],
+ "participants": [
+  {
+   "id": "FO",
+   "name": "Dr. James Fonda",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "EL",
+   "name": "Ellie",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "MO",
+   "name": "Ellie's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 1,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "PR",
+   "name": "Agent Olivia Price",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority",
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "BI",
+   "name": "Colonel Birch",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority",
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "KE",
+   "name": "Dr. Keaton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "WE",
+   "name": "Dr. Werner",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AN",
+   "name": "the earlier analysts",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TE",
+   "name": "the team that holds and studies Ellie",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "ID",
+   "name": "Ellie's nature makes her a killer who feels nothing for others"
+  },
+  {
+   "id": "IS",
+   "name": "a child so different and dangerous may be killed to be studied"
+  },
+  {
+   "id": "KM",
+   "name": "the truth about how Ellie's mother died"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    },
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ellie sobs that it was her fault, that she did not mean it, and Fonda says it was an accident",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "She says she put her mother down."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "TE"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ellie, a nine-year-old of great intelligence, is held strapped in a straitjacket in a military compound",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Says she is a threat to national security"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "contain",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "TE",
+    "KE",
+    "WE",
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A team that includes a psychiatrist (Keaton) and a biochemist (Werner) has studied her for about a year",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Birch made \"dozens of unsuccessful probes\""
+    },
+    {
+     "slot": "purpose",
+     "quote": "she says they want to look at her brain chemistry and how to control her"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know",
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "TE"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AN",
+    "KE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "earlier analysts concluded she has social detachment, lack of empathy and manipulative tendencies, \"a sociopath\"",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "States the severe superiority complex"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "TE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PR"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "FO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment",
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Agent Olivia Price calls in Dr. James Fonda, a psychologist and old university friend who works with troubled youths, to assess her",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "Fonda shows her ink blots; she answers with images of blood and death."
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PR"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ellie reveals what Fonda had not been told: the others mean to cut her open to study her brain, and the execution is the next day",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_stated"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "TE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"This mutation is something the scientific community and the world can't afford to ignore.\"",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "\"The only way to be thorough in such matters... / Is from the inside out.\""
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Fonda: \"Euthanasia is a method reserved for animals.\"",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Aim: to reach her and keep her from being killed"
+    }
+   ],
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "FO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Fonda takes a chessboard in and frees her hands against the rules",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Fonda wins by exploiting her protection of her queen, and she throws the table."
+    }
+   ],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "know",
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "FO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He argues that she linked the queen to a fox pendant she made as a child, which her mother wore, and so shows attachment",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "says Fonda's idea of her attachment is \"not entirely without merit\""
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ellie then takes a pen and turns it on Birch, who she says once unbound her and probed her.",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The pulse is raised to 75 percent and more; windows crack; Birch takes command from Price, Ellie is knocked out and prepared for transport.",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "TE",
+    "BI",
+    "KE",
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the team plans an autopsy to examine her brain",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Ellie is knocked out and prepared for transport"
+    },
+    {
+     "slot": "success",
+     "quote": "At the end Ellie is alive and Fonda and she play chess"
+    }
+   ],
+   "caused_by": [
+    3,
+    4,
+    12
+   ],
+   "purpose": [
+    "know",
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "TE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "FO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He presses Ellie: she says she murdered her mother; he says she is lying out of guilt and loved her.",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "goes back in without permission and says \"I'll take full responsibility\""
+    },
+    {
+     "slot": "patients",
+     "quote": "Result: she says her mother's death was her fault and lives"
+    }
+   ],
+   "caused_by": [
+    10,
+    13
+   ],
+   "purpose": [
+    "heal",
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "EL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ellie sobs that it was her fault, that she did not mean it, and Fonda says it was an accident",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

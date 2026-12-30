@@ -1,0 +1,5 @@
+- tt0120373 Trial and Error (1997): `runs/psychology_split/main/packets/tt0120373/`
+- tt0710300 Welcome to Bernie's (1998): `runs/psychology_split/main/packets/tt0710300/`
+- tt0910555 Generic Thriller (2009): `runs/psychology_split/main/packets/tt0910555/`
+- tt7339172 The Missing Page (2018): `runs/psychology_split/main/packets/tt7339172/`
+- tt0519606 Nothing to Fear (1992): `runs/psychology_split/main/packets/tt0519606/`

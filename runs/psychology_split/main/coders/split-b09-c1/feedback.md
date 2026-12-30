@@ -1,0 +1,7 @@
+# Feedback, split-b09-c1
+
+- **Human Nature:** the sheet defines `experiment` as trying something "on people"; it does not say what to do with animals (mice taught manners as a step towards people). I sorted it as `experiment`. Lila, a lay person who uses the psychologist's collar to undo his work, is `not_sorted`, but "in the name of psychology" leaves room for doubt. "Civilising" somebody for their supposed good lies between `imposed_care` and `other_ends` ("reform"); I followed what the psychologist believes.
+- **Chi lavora è perduto:** the verdict of a job test ("rejected, schizoid") was coded as an act of its own and left out of `activity_acts`; I added it. The view of the tests comes mostly from the hero's scorn, and it is not easy to say how far the story backs it.
+- **The Reincarnation of Peter Proud:** pressing a patient to let his case be published is not covered: for fame and money it is `other_ends`, to prove something it could be `experiment`. It was also unclear whether harm that meets a patient while following the therapist's advice (killed by a third person) counts against the care; I gave it some weight.
+- **Daphne:** a small benefit, a patient who mocks therapy, and a good that comes partly from elsewhere: `positive` against `mixed` was close.
+- **The Last Client:** the sheet covers unwilling patients but not a psychologist forced to treat under threat. I kept it as `care`, since the patient demands it. It is also unclear whether therapy that simply fails, with no harm of its own, weighs as bad.

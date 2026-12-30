@@ -1,0 +1,5 @@
+- tt0508907 The Red Room (1989): `runs/psychology_split/main/packets/tt0508907/`
+- tt0325655 The Eye (2002): `runs/psychology_split/main/packets/tt0325655/`
+- tt0113965 Never Talk to Strangers (1995): `runs/psychology_split/main/packets/tt0113965/`
+- tt0349995 The Soul Keeper (2002): `runs/psychology_split/main/packets/tt0349995/`
+- tt1039085 Episode #1.36 (2005): `runs/psychology_split/main/packets/tt1039085/`

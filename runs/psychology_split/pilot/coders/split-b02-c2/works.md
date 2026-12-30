@@ -1,0 +1,5 @@
+- tt0233910 Isola: Multiple Personality Girl (2000): `runs/psychology_split/pilot/packets/tt0233910/`
+- tt0330171 Control Factor (2003): `runs/psychology_split/pilot/packets/tt0330171/`
+- tt10887736 Trip (2022): `runs/psychology_split/pilot/packets/tt10887736/`
+- tt0710300 Welcome to Bernie's (1998): `runs/psychology_split/pilot/packets/tt0710300/`
+- tt9675324 En lykkelig barndom (2019): `runs/psychology_split/pilot/packets/tt9675324/`

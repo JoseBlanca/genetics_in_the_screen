@@ -1,0 +1,5 @@
+- tt0919672 Jarlens død (2006): `runs/psychology_split/main/packets/tt0919672/`
+- tt0119143 Forgotten Sins (1996): `runs/psychology_split/main/packets/tt0119143/`
+- tt7821116 Case 347 (2020): `runs/psychology_split/main/packets/tt7821116/`
+- tt0425395 Relative Strangers (2006): `runs/psychology_split/main/packets/tt0425395/`
+- tt0075923 The Death of Richie (1977): `runs/psychology_split/main/packets/tt0075923/`

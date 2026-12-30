@@ -1,0 +1,5 @@
+- tt0331013 Stacked Wood Scraps (1983): `runs/psychology_split/main/packets/tt0331013/`
+- tt0167404 The Sixth Sense (1999): `runs/psychology_split/main/packets/tt0167404/`
+- tt0258967 The Unsaid (2001): `runs/psychology_split/main/packets/tt0258967/`
+- tt0073615 The Reincarnation of Peter Proud (1975): `runs/psychology_split/main/packets/tt0073615/`
+- tt17595262 The Last Client (2022): `runs/psychology_split/main/packets/tt17595262/`

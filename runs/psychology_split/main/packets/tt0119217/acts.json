@@ -1,0 +1,882 @@
+{
+ "title": "Good Will Hunting",
+ "activity_acts": [
+  2,
+  4,
+  5,
+  6,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "WI",
+   "name": "Will Hunting",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "SE",
+   "name": "Sean Maguire",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "LA",
+   "name": "Gerald Lambeau",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SK",
+   "name": "Skylar",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HL",
+   "name": "Henry Lipkin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BT",
+   "name": "the therapist with a book",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RI",
+   "name": "Rich, the hypnotherapist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JU",
+   "name": "the judge",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "FF",
+   "name": "Will's foster father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KA",
+   "name": "Will's childhood abuse"
+  },
+  {
+   "id": "KC",
+   "name": "Will's condition after the therapy"
+  },
+  {
+   "id": "IT",
+   "name": "therapy can help this man"
+  },
+  {
+   "id": "IP",
+   "name": "a gifted patient should be pushed towards the use of his gift"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FF"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "the state removed him from three foster homes for abuse",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Will speaks of his foster father"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Lambeau gets him released under his supervision on two conditions: weekly mathematics and a therapist",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Court-ordered therapy: given as a routine condition of release"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "LA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Judge's condition, relayed by Lambeau: \"that you see a therapist.\" Will: \"I'm not gonna meet with any fuckin' therapist.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BT",
+    "HL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Will mocks the therapists: one who wrote a book, one (Henry) he tells is gay",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "a book-writing therapist, Henry Lipkin and a hypnotist each try and give up"
+    },
+    {
+     "slot": "consent",
+     "quote": "Court-ordered counselling as a condition of release"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "LA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    }
+   ],
+   "evidence": "one who hypnotizes him, to whom he invents a memory and then breaks into song",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "the hypnotist leaves: \"I have better things to do with my time.\""
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "LA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Sean treats Will over weekly sessions, challenges him, shares his own life",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "After five, Lambeau asks Sean Maguire, his college room-mate"
+    },
+    {
+     "slot": "patients",
+     "quote": "After an hour of silence, Will begins to talk"
+    },
+    {
+     "slot": "success",
+     "quote": "Sean asks what he wants; Will cannot answer and Sean ends the session"
+    },
+    {
+     "slot": "motive",
+     "quote": "\"I'm proud of what I do. It was a conscious choice.\""
+    }
+   ],
+   "caused_by": [
+    2,
+    4,
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "LA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Lambeau and Sean quarrel over whether to push him",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "IP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "refuses to push him; says \"Why don't we give him time to figure out what he wants?\"",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "Sean to Lambeau: \"Direction's one thing. Manipulation's another.\""
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "SK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "he tells her he is an orphan and was abused, says he does not love her, and leaves",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Sean on Will: \"He pushes people away before they have a chance to leave him.\""
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Sean then tells Will that his own father was an alcoholic who beat him, Will speaks of his foster father",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Sean repeats \"It's not your fault\" until Will breaks down",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Will's facing his past and going after Skylar turns on it"
+    },
+    {
+     "slot": "motive",
+     "quote": "embraces Will in the last sessions; calls him \"son\""
+    }
+   ],
+   "caused_by": [
+    6,
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Sean sends Will's file back to the judge",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Will leaves a note asking Sean to tell the professor he had to go see about a girl, and drives to California",
+   "evidence_extra": [],
+   "caused_by": [
+    9,
+    11
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "WI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

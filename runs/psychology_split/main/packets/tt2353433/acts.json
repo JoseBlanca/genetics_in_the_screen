@@ -1,0 +1,810 @@
+{
+ "title": "Journey to the Center of Twayne",
+ "activity_acts": [
+  2,
+  3,
+  5,
+  10,
+  11
+ ],
+ "participants": [
+  {
+   "id": "ML",
+   "name": "Mark Lilly",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "JE",
+   "name": "Jerry \"the Fire Ant\" McMillan",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "GR",
+   "name": "Francis Grimes",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TW",
+   "name": "Twayne Boneraper",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "RA",
+   "name": "Randall",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "CA",
+   "name": "Callie",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EM",
+   "name": "Emily, the stripper Portia",
+   "kind": [
+    "not_stated"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "the truth about Jerry's past and his rage"
+  },
+  {
+   "id": "ID",
+   "name": "counseling can reform an offender"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ML"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Mark Lilly, a social worker at the Department of Integration [enrich_4], argues that Jerry has a right to a week of counseling before his punishment is decided [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "agrees to release Jerry into Mark's class [enrich_1] [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "ML"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "JE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He runs the class, takes Jerry as a client, pursues him and talks him down [enrich_1] [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "He agrees to talk if Mark takes him to a Yankees game [dialogue]."
+    },
+    {
+     "slot": "defies",
+     "quote": "\"The only therapist Jerry needs is the electric chair.\" (unlabelled, same meeting) [dialogue]"
+    },
+    {
+     "slot": "success",
+     "quote": "He accepts the orphan story as a breakthrough; it is false [dialogue] [enrich_1]."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "reform",
+    "heal"
+   ],
+   "motive": [
+    "compassion",
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "JE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ML",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jerry gives a false life story and is declared rehabilitated",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"I call bull crap. He just doesn't want to go back to the dungeon.\" (unlabelled, same scene) [dialogue]"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "JE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Back at the department Jerry is presented as reformed and hands over the arson tools hidden across the city; release on probation is recommended and ordered [enrich_1] [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "JE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ML",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Then it is shown from the Hall of Records that Jerry is not an orphan and that his father was a Lutheran minister [dialogue]; the wiki says Randall exposes this [enrich_1].",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "\"I have proof that Jerry's a fraud and Mark's an idiot.\""
+    }
+   ],
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TW",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jerry goes up Twayne's nose and threatens to burn him from inside [enrich_1] [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "he was enraged that she changed for Twayne [enrich_1] [dialogue]"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "jealousy"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "JE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "ML"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"maybe Grimes is right. Maybe counseling is all just bull poo.\" (Mark, in the village) [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CA",
+    "RA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Outside, Callie and Randall question Jerry's former cellmate, get an unsent love letter to a stripper, Portia (spelt Porsha or Porsche in the pages), and find at the club that she is Twayne's girlfriend Emily [enrich_1] [enrich_2] [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "CA",
+    "RA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ML",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "They phone Mark, who finds Jerry at Twayne's eye [enrich_1].",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ML"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ML",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jerry tells him that she wrote to him in prison, that they were together after his release, that she would not give up stripping, and that he left her; he was enraged that she changed for Twayne [enrich_1] [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "ML"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "JE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "later, inside Twayne, Mark learns the true story and persuades him to give up his anger [enrich_1] [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Jerry says he will turn himself in [dialogue]."
+    },
+    {
+     "slot": "motive",
+     "quote": "\"I can still save Jerry. It's my destiny.\" [dialogue]"
+    }
+   ],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "reform",
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JE",
+    "TW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "JE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Grimes kills him with a bone spear [enrich_1] [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ML",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "\"Guess I was wrong. Your job isn't complete bull[bleep].\" (to Mark at the end; Mark answers \"Thanks, Grimes\") [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ML"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

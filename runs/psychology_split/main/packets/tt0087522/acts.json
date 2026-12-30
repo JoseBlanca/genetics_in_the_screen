@@ -1,0 +1,634 @@
+{
+ "title": "The Other Side of Gentleman",
+ "activity_acts": [
+  1,
+  3,
+  4
+ ],
+ "participants": [
+  {
+   "id": "CM",
+   "name": "the committee",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "scientist",
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "community",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "UC",
+   "name": "Uncle Chiu",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "JJ",
+   "name": "Jo Jo",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "community",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "AL",
+   "name": "Alan Ng",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "PR",
+   "name": "Professor Cheung, Jo Jo's fiancé",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EX",
+   "name": "the love experiment"
+  },
+  {
+   "id": "KN",
+   "name": "that the relationship is an experiment"
+  },
+  {
+   "id": "KD",
+   "name": "that Jo Jo is alive"
+  },
+  {
+   "id": "ID",
+   "name": "being given love can motivate an aimless young man"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "CM",
+    "JJ"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "experiment"
+   ],
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "JJ",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "set out to give love to a young man and see whether it motivates him [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "An experiment on a man who does not know of it: a woman is assigned to win his love, under watch, to see whether this changes his conduct, in stages (love, self-esteem, a third stage)"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "He begins studying Japanese and works to match her, and sits in on a psychology class"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Jo Jo then refuses to go on, calling the experiment cruel to her"
+    },
+    {
+     "slot": "instigator",
+     "quote": "A committee funded by a rich patron, Uncle Chiu, wants to cure what it sees as the lack of motivation of modern youth."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know",
+    "reform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "UC"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "JJ"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "EX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "then quits, asking \"Don't you think that this experiment is very cruel?\" and saying it is cruel to her",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "conscience",
+    "self_preservation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "JJ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JJ"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique_mind": [
+    "experiment"
+   ],
+   "patients": [
+    {
+     "id": "EX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jo Jo then refuses to go on, calling the experiment cruel to her",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "conscience",
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JJ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Her fiancé tells Alan the relationship was only an experiment, and Alan is heartbroken",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JJ"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "is told by a priest that she is getting married; she returns his ring",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JJ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "EX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Alan: \"But how about the consequences? You don't give a darn to the consequences.\"",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "He interrupts the wedding, tells a parable about a girl who had his jeans altered and then did not want them, and says he cannot live without her"
+    }
+   ],
+   "caused_by": [
+    1,
+    4,
+    5
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love",
+    "redress"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "JJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "After the wedding he rides his motorcycle at the couple's car and causes a large accident that sends Jo Jo to hospital",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CM",
+    "JJ"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The committee tries to make him believe she is dead",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Jo Jo runs out of the hospital, says she was faking her death"
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JJ",
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "JJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "As he leaves, Jo Jo runs out of the hospital, says she was faking her death, gets on his motorcycle and they ride off to his home",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "She finds herself increasingly attracted to Alan"
+    }
+   ],
+   "caused_by": [
+    1,
+    8
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JJ",
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

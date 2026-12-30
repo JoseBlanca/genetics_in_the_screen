@@ -1,0 +1,606 @@
+{
+ "title": "Heir",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  7
+ ],
+ "participants": [
+  {
+   "id": "LO",
+   "name": "Logan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "DO",
+   "name": "the masked Doctor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "AN",
+   "name": "Andrew Atlas",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "AR",
+   "name": "Arthur Chrone",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "FL",
+   "name": "Flynn Percy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "NI",
+   "name": "Nick",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "AC",
+   "name": "the Academy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "WO",
+   "name": "the world",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KH",
+   "name": "that the guests have been hypnotized and drugged, and why"
+  },
+  {
+   "id": "ID",
+   "name": "hypnosis through art can direct what people think, and only strong minds withstand it"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Logan explains to Andrew that the project is called HEIR; that an Academy founded in 1800s France by one Josephin Paillat worshipped art and curates films and artworks to direct modern thought; that the world, and the guests, have been hypnotised; and that the vial in Andrew's bedroom contains \"scipolomi\", which makes the taker obedient",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Logan: \"The world has been hypnotized.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The man wears a mask and wanders at night; Logan says he uses hypnotism and that his methods are not always approved",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "\"He uses hypnotism, brings me to a place of peace and clear-mindedness.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "hypnosis",
+    "drug",
+    "experiment"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "FL",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "NI",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Logan hypnotises and drugs his guests to see what they will do",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "He says he wanted to see what the best creative minds would do, that Andrew survived by the strength of his mind, and that the Academy wants Andrew to make the script, which is a further link in a chain of \"hypnotic, spiritual art\""
+    },
+    {
+     "slot": "consent",
+     "quote": "Tells the guests nothing of it until the end; the drug is in a vial in the bedroom"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know",
+    "control"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AC"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "A fight is staged at Logan's word; Arthur hurts Nick badly, and Andrew takes Nick to lie by the pool",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "LO"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Later Nick is found in the pool, dead",
+   "evidence_extra": [
+    {
+     "slot": "agency",
+     "quote": "How Nick dies (Logan's account is the only one)"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Arthur then does something to Flynn (the dialogue has only \"Arthur, what have you done?\"), saying Logan has done something to them; a gun is cocked and clicks",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Logan explains to Andrew that the project is called HEIR; that an Academy founded in 1800s France by one Josephin Paillat worshipped art and curates films and artworks to direct modern thought; that the world, and the guests, have been hypnotised; and that the vial in Andrew's bedroom contains \"scipolomi\", which makes the taker obedient",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He says he wanted to see what the best creative minds would do, that Andrew survived by the strength of his mind, and that the Academy wants Andrew to make the script, which is a further link in a chain of \"hypnotic, spiritual art\"",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Logan: \"There is no escaping the hypnosis for the ordinary.\""
+    }
+   ],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

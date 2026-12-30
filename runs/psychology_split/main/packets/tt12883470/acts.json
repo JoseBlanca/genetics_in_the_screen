@@ -1,0 +1,888 @@
+{
+ "title": "Valentines Date",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  6,
+  7,
+  10
+ ],
+ "participants": [
+  {
+   "id": "DA",
+   "name": "Daryl",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "LO",
+   "name": "Lola",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "BA",
+   "name": "Dr. Barrabi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SV",
+   "name": "Mr. Savelove",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SL",
+   "name": "Save Love Industries",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "BO",
+   "name": "Bobby",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "ST",
+   "name": "the state",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "PC",
+   "name": "compulsory marriage therapy"
+  },
+  {
+   "id": "KR",
+   "name": "what the retreat is and where it has left them"
+  },
+  {
+   "id": "KA",
+   "name": "that each has cheated on the other"
+  },
+  {
+   "id": "KP",
+   "name": "that their therapy is certified as completed"
+  },
+  {
+   "id": "ID",
+   "name": "living through real decisions and dangers can bring a couple back together"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "a law requires therapy before a marriage can be dissolved",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The law has just been raised to 50 hours with the same counselor, about three years of waiting"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Years later they are in marriage therapy with Dr. Barrabi",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "\"we're here because the state says we have to be here in order to file for divorce\""
+    },
+    {
+     "slot": "purpose",
+     "quote": "calls it the counselor's job \"to bring you back to marital bliss\""
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "hypnosis"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Barrabi hypnotizes them although they do not believe it works; they wake crying, and Barrabi explains that they were told to live for a year in a world where the other did not exist",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "one says \"I didn't sign up for this\" and then \"Just play along with it\" is said; one of them asks \"What did you do to us?\" and the explanation comes after"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DA",
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "They offer $20,000; Barrabi then proposes a secret, intensive, experimental retreat that will get them their paperwork",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Barrabi then proposes a secret, intensive, experimental retreat that will get them their paperwork",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "\"There's an experimental intensive therapy program. / It's very hush hush\""
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SV",
+    "SL",
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "experiment",
+    "drug",
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended",
+       "after": 8
+      }
+     ]
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended",
+       "after": 8
+      }
+     ]
+    }
+   ],
+   "evidence": "Mr. Savelove, on a screen, says 614 couples have taken its experiential therapy and gives them truffles that are sedatives",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "an experimental intensive program of \"experiential therapy\", with personality assessments and a sedative, that puts the couple in staged and real danger"
+    },
+    {
+     "slot": "consent",
+     "quote": "tells them to eat truffles that are sedatives, and they wake abroad"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DA",
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A script found on the body says they are to survive until Monday and may quit by lighting a flare",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "find a cache and suspect the route was calculated from their personality assessments"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "DA",
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "That night each admits to having cheated",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DA",
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Lola apologizes, says she wants nothing in the divorce but friendship, and Daryl forgives her",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dr. Barrabi hands them the signed paperwork certifying completed therapy",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "DA",
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "LO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "they refuse it, tear the papers and leave by helicopter",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "A rap about their story plays, saying they stay married"
+    }
+   ],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA",
+    "LO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "SL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "DA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "then Daryl greets someone as their guide to the Save Love Adventure",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

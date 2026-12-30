@@ -1,0 +1,5 @@
+- tt3400980 Therapy for a Vampire (2014): `runs/psychology_split/main/packets/tt3400980/`
+- tt18204048 Episode #2.3 (2021): `runs/psychology_split/main/packets/tt18204048/`
+- tt0144900 Error in Judgment (1999): `runs/psychology_split/main/packets/tt0144900/`
+- tt18306248 The Attraction Test (2022): `runs/psychology_split/main/packets/tt18306248/`
+- tt0747852 There's No Business Like Shoe Business (1986): `runs/psychology_split/main/packets/tt0747852/`

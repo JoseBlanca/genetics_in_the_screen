@@ -1,0 +1,5 @@
+- tt22938576 The Lost Patient (2022): `runs/psychology_split/pilot/packets/tt22938576/`
+- tt0120373 Trial and Error (1997): `runs/psychology_split/pilot/packets/tt0120373/`
+- tt5467554 Daphne (2017): `runs/psychology_split/pilot/packets/tt5467554/`
+- tt7339172 The Missing Page (2018): `runs/psychology_split/pilot/packets/tt7339172/`
+- tt0910555 Generic Thriller (2009): `runs/psychology_split/pilot/packets/tt0910555/`
