@@ -1,0 +1,275 @@
+{
+ "title": "Dog Day Afternoon",
+ "treatment_acts": [
+  5
+ ],
+ "participants": [
+  {
+   "id": "OD",
+   "name": "Odd",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "KI",
+   "name": "Kiwi, Odd's dog",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "JE",
+   "name": "Jeremie Belpois",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "engineer"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "YU",
+   "name": "Yumi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "AE",
+   "name": "Aelita",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KF",
+   "name": "that Odd and Kiwi are fused in one body"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "OD"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "unexplained"
+   ],
+   "evidence": "Odd secretly takes Kiwi into the scanner with him when he is virtualized",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "OD",
+     "role": "affected"
+    },
+    {
+     "id": "KI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Odd asks to take his dog Kiwi to Lyoko, which Jeremie refuses",
+    "Odd absorbed Kiwi during virtualization and that the two are fighting for control of one body"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "Jeremie theorizes that Odd absorbed Kiwi during virtualization",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "OD",
+     "role": "source"
+    },
+    {
+     "id": "KF",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Jeremie to Yumi: \"according to my diagnosis, Odd absorbed Kiwi during virtualization.\"",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "YU",
+     "role": "addressee"
+    },
+    {
+     "id": "OD",
+     "role": "addressee"
+    },
+    {
+     "id": "KF",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Warns Odd not to leave before he is done"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "OD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Odd, despite the incomplete separation, helps Aelita against William",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "If you devirtualize before I finish, you'll be a dog forever."
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Jeremie finishes just as Odd is devirtualized, and Odd and Kiwi return in separate scanners",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "OD",
+     "role": "affected"
+    },
+    {
+     "id": "KI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Odd, I've reconstructed your separate DNA sequences.",
+    "Odd keeps a little of Kiwi's sense of smell at the end",
+    "asked whether the scanners can separate them, \"I think we can.\""
+   ]
+  }
+ ]
+}

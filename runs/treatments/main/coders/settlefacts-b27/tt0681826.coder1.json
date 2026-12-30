@@ -1,0 +1,19 @@
+{
+  "imdb_id": "tt0681826",
+  "treatments": [
+    {"id": "T1", "remedy": "engineered anti-cancer virus injected into a terminal cancer patient", "recipients": ["OL"], "orders": [1, 2], "care": ["genetic"], "given": "yes", "benefit": "no", "harm": "yes", "harm_from": "remedy", "died": "yes", "death_meant": "no", "other_end": [], "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "unknown_to_all", "familiar": "untested", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "She leaves hospital and dies; no effect on her cancer is told.", "harm": "She dies and is the first of the three deaths laid to the virus that Quincy finds in the tissue samples.", "pay": "The people who die or fall ill caught the virus from her once she was treated; they are not used to make, test or get the treatment."}},
+    {"id": "T2", "remedy": "engineered anti-cancer virus given to four terminal cancer volunteers", "recipients": ["VO"], "orders": [1, 5], "care": ["genetic"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "risk": "unknown_to_all", "familiar": "untested", "pay_supply": "nobody", "pay_test": "unclear", "pay_crime": "nobody", "pay_note": [], "pay_risk": "unknown_to_all", "weight": "minor", "evidence": {"benefit": "The files do not say whether their cancer improves.", "harm": "They become carriers and agree to stay in hospital, but no illness from the virus is told in them.", "pay": "The virus was tried before on Cindy Oliver, who died; the files do not say whether she agreed."}},
+    {"id": "T3", "remedy": "antiserum from the volunteers' blood for the infected child", "recipients": ["KD"], "orders": [9], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "not_stated", "risk": "not_applicable", "familiar": "untested", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "The child, infected with the deadly virus, recovers.", "harm": "The child recovers and no damage is told.", "pay": "The volunteers give only blood, and no loss to them is told."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 died: the files count Oliver among the deaths from the virus, but she was terminally ill and Flynn says there is no proof; alternative not_told.",
+    "T1 benefit: no because she dies of it; alternative not_told, as the effect on the tumour is not described.",
+    "T2 harm: being left infectious and kept in hospital might count as harm; alternative yes, from the remedy.",
+    "T2 pay_test: Oliver is herself a recipient of the same remedy, in an earlier trial; alternative nobody.",
+    "T2 risk: a volunteer asks about serious side effects, but the danger of infection is found later; alternative accepted or not_understood.",
+    "T3 is added: its act, order 9, is not in treatment_acts, but it is given and the child recovers.",
+    "T3 familiar: untested is inferred from the antiserum being newly isolated against a new virus; alternative not_told."
+  ]
+}

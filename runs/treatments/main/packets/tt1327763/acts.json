@@ -1,0 +1,650 @@
+{
+ "title": "Solitary",
+ "treatment_acts": [
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "participants": [
+  {
+   "id": "SA",
+   "name": "Sara Ballard",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "RZ",
+   "name": "Dr. Seymour Reznik",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "GI",
+   "name": "Gina, Sara's sister",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MA",
+   "name": "Mark, Sara's husband",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KD",
+   "name": "the accident and Mark's death"
+  },
+  {
+   "id": "KC",
+   "name": "that Sara is in a coma and lives in a fantasy"
+  },
+  {
+   "id": "KP",
+   "name": "that Sara cannot be woken and pushing harder might kill her"
+  },
+  {
+   "id": "IT",
+   "name": "entering a patient's mind and pushing her to remember can bring her back"
+  },
+  {
+   "id": "IC",
+   "name": "the choice between the fantasy and the truth belongs to the patient"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "on her birthday, driving to Santa Barbara, their car was hit and she could not save Mark",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    },
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sara, comatose after a car accident, is kept on life support",
+    "In the locked room she remembers"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sara, comatose after a car accident, is kept on life support; Gina has a say in it",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "RZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "Reznik asks Sara to swallow a pill of \"millions of tiny machines\" that link her mind wirelessly to his computer during sessions, and she agrees",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GI"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "visits and urges her to see a specialist, Dr. Seymour Reznik",
+    "He did not tell her she was in a coma until late",
+    "Nano-bot therapy: new and being tested",
+    "Reznik treats Sara at home in sessions with memory exercises",
+    "It ends with her remembering the accident, still unable to leave"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "RZ",
+    "GI"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "He did not tell her she was in a coma until late; Gina says he held that she had to remember on her own",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic"
+    },
+    {
+     "id": "SA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "When she refuses: she skips the pill and throws him out; he warns \"we'll lose everything we've accomplished\"",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "finds what she takes to be Reznik's card in Mark's shirt, and suspects a conspiracy"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sara to Reznik: \"Since you came, everything's worse.\" [dialogue]; \"You don't know what you're doing.\"",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IT",
+     "role": "topic"
+    },
+    {
+     "id": "RZ",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "In the locked room she remembers: on her birthday, driving to Santa Barbara, their car was hit and she could not save Mark",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RZ"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Reznik tells her she never recovered, is still in a coma, and that this is a subconscious fantasy in which she has a choice to make; she shoots at him",
+   "caused_by": [
+    4,
+    7
+   ],
+   "purpose": [
+    "inform",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic"
+    },
+    {
+     "id": "SA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "she shoots at him [dialogue]. Outside her mind, Reznik tells Gina that Sara broke the connection",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RZ",
+     "role": "affected"
+    },
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "RZ"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Reznik tells Gina that Sara broke the connection, does not know she cannot be woken, and that pushing harder might kill her",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic"
+    },
+    {
+     "id": "GI",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "RZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "he will not go back, but life support can be kept as long as Gina wants",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "GI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Gina wants Sara to choose",
+   "caused_by": [
+    10,
+    11
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IC",
+     "role": "topic"
+    },
+    {
+     "id": "RZ",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "She shows worry (\"I'm here because I'm worried about you.\"), comforts Sara, and insists that Sara make her own choice"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Finally she writes to Reznik and Gina that she cannot live a lie, \"even a perfect one\", thanks him for showing her she has a choice, and says \"Time to go\"",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IC",
+     "role": "topic"
+    },
+    {
+     "id": "RZ",
+     "role": "addressee"
+    },
+    {
+     "id": "GI",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,793 @@
+{
+ "title": "Therapy for a Vampire",
+ "treatment_acts": [
+  2,
+  3,
+  4,
+  7,
+  8,
+  12
+ ],
+ "participants": [
+  {
+   "id": "FR",
+   "name": "Sigmund Freud",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "GE",
+   "name": "Count Geza von Közsnöm",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "EL",
+   "name": "Countess Elsa",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "VI",
+   "name": "Viktor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "LU",
+   "name": "Lucy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SE",
+   "name": "the Count's servant (Ignaz)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PA",
+   "name": "Freud's patients",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KD",
+   "name": "the dreams and fantasies of Freud's patients"
+  },
+  {
+   "id": "KM",
+   "name": "what the Countess looks like, and why she does not see herself in mirrors"
+  },
+  {
+   "id": "KA",
+   "name": "where the Count lives"
+  },
+  {
+   "id": "IM",
+   "name": "accounts of vampires are the mind mixing what it has heard with what it has lived"
+  },
+  {
+   "id": "IC",
+   "name": "medicine can cure someone of turning into a vampire"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FR",
+    "VI"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "other"
+   ],
+   "evidence": "The young painter Viktor draws the dreams of Freud's patients for him",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PA",
+     "role": "source"
+    },
+    {
+     "id": "KD",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Freud takes the Count as a patient for a paid course of evening sessions",
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "tells Freud he is old and tired, has lost his thirst for life and cannot bear his wife; Freud sets a fee of 100 schillings an hour",
+    "No cure of the Count is reported."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "On the Countess and mirrors he speaks of \"A scopophobia of herself.\"",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "source"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Vampire lore as stated: no reflection"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The professor suggests that a painter might portray her, and names Viktor",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "He tells the Countess of a painter with a special method, which sends her to Viktor at night"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Viktor, attacked by the Countess, goes to Freud",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The Countess discovers him, later threatens Viktor to finish the portrait, and bites Lucy, who begins to turn into a vampire",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Freud, who says the mind mixes what it has heard with what it has experienced and gives him a sedative",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "addressee"
+    },
+    {
+     "id": "IM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Viktor: \"But it all happened!\""
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "drug"
+   ],
+   "evidence": "He reassures and sedates Viktor",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "VI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lucy, lying in the Count's bed, tells Viktor she is turning into a vampire and can fly; Viktor says doctors will have a cure",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "addressee"
+    },
+    {
+     "id": "IC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "other"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "the Count's assistant Ignaz kidnaps her and transfuses her, apparently stopping the change",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GE"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The Count says Lucy needs a transfusion, that she cannot go to a hospital because it would draw attention, and goes to find his servant, who knows about transfusions",
+    "it works only for a time",
+    "she did not ask for it and protests being changed back and forth"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "LU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lucy: \"What if I want to stay the way I am?\"",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Viktor asks Freud for the Count's address; Freud first refuses because the Count is his patient, then gives it",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "addressee"
+    },
+    {
+     "id": "KA",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "tells Viktor he is \"extremely concerned\" about him, and then gives the address"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At the Count's palace the Count offers Lucy a Byzantine neckpiece and a dress and wants to turn her into Nadila; she insists she is Lucy",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "replicate"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The Count breaks a fang on the neckpiece and flies off as a bat; Lucy falls and Viktor catches her"
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "EL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The Countess attacks, impales herself on a stake and turns to dust",
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 15,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lucy is still a vampire, the transfusion having helped only for a time",
+   "caused_by": [
+    6,
+    10
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 16,
+   "agents": [
+    "LU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Freud has acquired slight vampire abilities because Lucy bit him",
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

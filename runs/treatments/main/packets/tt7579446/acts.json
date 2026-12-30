@@ -1,0 +1,579 @@
+{
+ "title": "Tuscaloosa",
+ "treatment_acts": [
+  3,
+  7
+ ],
+ "participants": [
+  {
+   "id": "BI",
+   "name": "Billy Mitchell",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "VR",
+   "name": "Virginia",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "VF",
+   "name": "Virginia's father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DR",
+   "name": "Dr. Mitchell",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "AS",
+   "name": "the Tuscaloosa mental institution",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "NB",
+   "name": "Nurse Bickerty",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "FC",
+   "name": "the child of Virginia's earlier pregnancy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "unborn",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "ID",
+   "name": "Virginia is mad and must be held and treated"
+  },
+  {
+   "id": "KP",
+   "name": "what the doctor plans for Virginia"
+  },
+  {
+   "id": "KA",
+   "name": "how Virginia's earlier pregnancy ended"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DR",
+    "AS"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "Virginia is confined at her father's word",
+   "caused_by": [],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "VF"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Virginia asks Billy to rescue her, saying she is not crazy",
+    "she says her father had her confined as a \"nymphomaniac\"",
+    "\"the fact that my daddy says I'm crazy is the law.\""
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "prevent",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_stated"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She says she was pregnant by a Black man when her father brought her to Tuscaloosa, that the doctor gave her gas and she woke \"empty\", and that she thought they had \"fixed\" her",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "VF"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    },
+    {
+     "id": "FC",
+     "role": "prevented"
+    }
+   ],
+   "evidence_extra": [
+    "the doctor gave her gas and ended the pregnancy her father objected to",
+    "nothing shows he asked her",
+    "a third-act revelation about Virginia"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "drug",
+    "confinement"
+   ],
+   "evidence": "His father warns him off, says he had to sedate her and that she came in suicidal",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Billy meets Virginia, a patient; orderlies seize her",
+    "Sedation and stronger medication: routine; the doctor and nurse offer them as a matter of course"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Says Virginia came in suicidal and is in the state's care \"for good reason\"",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "warns Billy that nothing breaks a person \"like loving a crazy person\""
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "VR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Virginia asks Billy to rescue her, saying she is not crazy",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Billy brings Virginia out of the ward at night, to a drive-in and the river",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    },
+    {
+     "id": "BI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "He takes her out fishing",
+    "His father warns him off"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement",
+    "other"
+   ],
+   "evidence": "The doctor later tells Billy that Virginia is not stable, that he is considering moving her to a more controlled institution and that her case \"may involve a surgical procedure\"",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "VR"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Virginia says the doctor means to send her to an asylum in Ohio and that she struck Nurse Bickerty to get away",
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    },
+    {
+     "id": "NB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "VR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "\"your daddy laid me down on the table and gave me some gas.\"",
+   "caused_by": [
+    2,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BI",
+     "role": "addressee"
+    },
+    {
+     "id": "KA",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Billy denies that \"they\" do that sort of thing"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "VR",
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Billy tells Papa they are leaving for California",
+   "caused_by": [
+    2,
+    8
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VR",
+     "role": "affected"
+    },
+    {
+     "id": "BI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "she says she is pregnant by Billy",
+    "She means to keep this child"
+   ]
+  }
+ ]
+}

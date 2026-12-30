@@ -1,0 +1,490 @@
+{
+ "title": "A Parting Shot",
+ "treatment_acts": [
+  2,
+  3,
+  7
+ ],
+ "participants": [
+  {
+   "id": "FR",
+   "name": "Frédérique (Fred)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MO",
+   "name": "Marco",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "HS",
+   "name": "the doctors and nurses of the hospital",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor",
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CL",
+   "name": "Claude",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "K1",
+   "name": "who shot Marco, and why"
+  },
+  {
+   "id": "K2",
+   "name": "that Marco aimed at his friend on purpose"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Two boys are quarrelling nearby; one shoots at the other with a catapult and hurts his eye; Fred fires at the aggressor",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The boy, Marco, 14, is badly wounded in the leg (the knee)"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "examination",
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Marco is admitted to the hospital where she works",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Marco's surgery (a first operation implied, a second to rebuild the knee), blood test, antibiotics if infected, pain relief",
+    "In a few days we'll operate again and start building up your broken knee."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Fred at first refuses to look after him and asks to be moved, then becomes his night nurse",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    },
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Fred gradually wins the boy's confidence"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She says she no longer has it, having left it in a late grandmother's attic",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "addressee"
+    },
+    {
+     "id": "PO",
+     "role": "addressee"
+    },
+    {
+     "id": "K1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "she does not tell Marco she shot him until he works it out"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He admits that he aimed at his friend Jérémy [dialogue], and in tears in her arms admits his fault",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "addressee"
+    },
+    {
+     "id": "K2",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "On the way to the operating room she lets slip that she knows he shoots birds, which only Jérémy knew; he concludes that she was in the woods and fired",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "addressee"
+    },
+    {
+     "id": "K1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "She leaves him clues that point to her",
+    "He is very angry [enrich_1]. She tells him she wanted to shoot herself"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "HS",
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The operation goes well, though he may limp",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Claude: says \"I'll put you to sleep\" before Marco's operation"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He gradually forgives her, but she goes to the police",
+   "caused_by": [
+    3,
+    6
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "He has not told anyone"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He gradually forgives her, but she goes to the police [enrich_1]; he tells her nobody is forcing her, and she says she knows",
+   "caused_by": [
+    1,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PO",
+     "role": "addressee"
+    },
+    {
+     "id": "K1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

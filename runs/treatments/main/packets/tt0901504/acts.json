@@ -1,0 +1,681 @@
+{
+ "title": "Psych:9",
+ "treatment_acts": [
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  11
+ ],
+ "participants": [
+  {
+   "id": "RO",
+   "name": "Roslyn Hanniger",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "CL",
+   "name": "Dr. Irvin Clement",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HO",
+   "name": "St. John's hospital, its psychiatric staff",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "FA",
+   "name": "Roslyn's father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PA",
+   "name": "the psychiatric patient who killed Clement",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "BE",
+   "name": "Beth",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MA",
+   "name": "Detective Marling",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CO",
+   "name": "Cole Hanniger",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "RE",
+   "name": "the hospital files",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "KP",
+   "name": "Roslyn's past and state of mind"
+  },
+  {
+   "id": "KI",
+   "name": "why Roslyn cannot conceive"
+  },
+  {
+   "id": "KC",
+   "name": "who Clement is"
+  },
+  {
+   "id": "ID",
+   "name": "the abused child becomes an abuser"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She killed her father at ten; her mother died 13 days later, after trying to take Roslyn's life with her own in a car",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "he has read her file: a psychiatric evaluation at this hospital, transfer to a state mental facility and a juvenile conviction for manslaughter",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "source"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "recorded in a file as a matter of course"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "CL",
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "As a child she was evaluated at this hospital, admitted to the psychiatric ward and moved to a state facility",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Dr. Clement is the doctor who admitted her as a child"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "that he had unorthodox ways, and that a psychiatric patient killed him with a scalpel to the head",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Her past would not come out this way, and the twist on Clement would be lost"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "gynaecologists have found no physical reason why she cannot conceive, and Clement tells her the problem is most likely in her mind",
+   "caused_by": [],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "source"
+    },
+    {
+     "id": "KI",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Clement tells her the problem is most likely in her mind",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee"
+    },
+    {
+     "id": "KI",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "In sessions that Clement records, he asks about her dream of a door and her childhood; she tells of being sexually abused and choked by her father",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Asks before going on: \"Whenever you feel ready\"; switches on a tape recorder and offers to turn it off",
+    "Talk sessions: ordinary psychiatric talk, held informally at night during filing"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "she tells of being sexually abused and choked by her father",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Marling says Cole has been checked, and that he has read her file: a psychiatric evaluation at this hospital, transfer to a state mental facility and a juvenile conviction for manslaughter",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"an allegation from a woman with a history of mental illness and a juvenile conviction for manslaughter\" is of no help"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "her mother wanted her dead, he says, because she knew Roslyn would carry on the cycle of abuse, and she must never be allowed to have children",
+   "caused_by": [
+    7,
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"You see, you must never be allowed to have children\" while she begs him to stop"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Beth tells her that Dr. Clement is the doctor who admitted her as a child, that he had unorthodox ways, and that a psychiatric patient killed him with a scalpel to the head",
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Her past would not come out this way, and the twist on Clement would be lost"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Roslyn sets out to destroy the files",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "A fire starts in the old incinerator; someone calls \"Ros\" and pulls her away; no casualties are reported"
+   ]
+  }
+ ]
+}

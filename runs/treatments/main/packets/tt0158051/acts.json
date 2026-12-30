@@ -1,0 +1,408 @@
+{
+ "title": "Only Love",
+ "treatment_acts": [
+  3,
+  4,
+  6,
+  8
+ ],
+ "participants": [
+  {
+   "id": "MH",
+   "name": "Matthew Heller",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SI",
+   "name": "Silvia Dallesandro Rinaldi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "NI",
+   "name": "Nico Rinaldi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "EV",
+   "name": "Evie",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "JO",
+   "name": "Josh Lipton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PT",
+   "name": "Heller's other patients",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "FD",
+   "name": "the FDA",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "HP",
+   "name": "the speakers at the press conference",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "not_stated"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "GT",
+   "name": "gene therapy for brain tumours"
+  },
+  {
+   "id": "ID",
+   "name": "all diseases can be cured by repairing the genes"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "MH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Heller: people including him \"believed that all diseases would ultimately be cured by the infusion of a repaired version of whatever gene was defective\" [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SI",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "FD"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Persistence: pressed the FDA for about two years; allowed one patient; acknowledges the risk of activating the wrong gene [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"There was always the chance we could have activated the wrong gene and created... some kind of neoplastic nightmare. But they finally gave in. Up to a point. They gave me one shot.\""
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MH"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "\"Since that time, he has been undergoing experimental gene therapy, under Doctor Matthew Heller. It has turned out remarkably well and the odds are now that the recovery will be permanent.\" [dialogue]",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MH"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "His first patient, a boy named Josh Lipton with a supposedly universally fatal brain tumour, is infused on 10 November 1990; a press conference announces \"a dramatic medical breakthrough\" and a probably permanent recovery.",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected"
+    },
+    {
+     "id": "MH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"I explained to him that I had come up with a way to reprogram the cells in his blood, in the lab, so that when we put them back inside they'd gobble up the tumor like it was Pac-Man.\""
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "HP"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "\"Since that time, he has been undergoing experimental gene therapy, under Doctor Matthew Heller. It has turned out remarkably well and the odds are now that the recovery will be permanent.\" [dialogue]",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MH"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Success and public standing: a press conference announces \"a dramatic medical breakthrough\"; years later the boy is at university; Silvia is the 16th patient and nine are alive [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "NI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Years later Silvia's husband begs him to treat her inoperable brain tumour, and Matthew must try to save his lost love while holding on to his marriage",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MH",
+     "role": "addressee"
+    },
+    {
+     "id": "GT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MH"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "He treats Silvia's tumour; the procedure is \"unpredictable\", one result is disappointing, later there is a 20% reduction.",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The first infusion is discouraging (positive on first infusion in no more than a third); then \"It's begun to work\" with a 20% reduction; later only \"a slight gain\" and \"today's results are disappointing\" [dialogue].",
+    "a colleague says \"I think you may lose this one, Matt\"; he answers that it is \"kind of personal\", as she saved his life [dialogue]",
+    "Says she was a doctor once and asks him to explain his procedure"
+   ]
+  }
+ ]
+}

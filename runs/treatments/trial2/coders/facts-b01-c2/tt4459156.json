@@ -1,0 +1,19 @@
+{
+  "imdb_id": "tt4459156",
+  "treatments": [
+    {"id": "T1", "remedy": "antipsychotic drugs, injections and seclusion on the psychiatric ward", "recipients": ["EL"], "orders": [1, 2, 3], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "yes", "harm_from": "remedy", "no_harm_sign": "not_applicable", "breach": "yes", "lasts": "not_applicable", "stance": "against_will", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "main",
+     "evidence": {"benefit": "The hospital's counsel says such drugs are the only effective treatment, but nothing tells whether they did Eleanor any good.", "harm": "Her record and Colette say the drugs damaged her bladder; she later falls ill of bladder and kidneys and dies, by one review killed by the medication.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T2", "remedy": "antipsychotic drugs given after consulting the patient", "recipients": ["PT"], "orders": [14], "care": ["psychiatric"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_told", "stance": "agreed", "familiar": "new", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "The unnamed doctor reports improvement and a better relationship between doctor and patient.", "harm": "Nothing is said of harm to these patients.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T3", "remedy": "hospital care for bladder and kidney illness at St. Abbon's", "recipients": ["EL"], "orders": [16], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "lost_later", "stance": "not_stated", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "She recovers enough to go home, and dies later.", "harm": "No harm from this care is told; she goes home better.", "pay": "Nobody else is said to lose anything for it."}}
+  ],
+  "left_out": [6, 9, 11, 17],
+  "doubts": [
+    "T3 is added: order 16 is not in treatment_acts, but the care is given and its result told.",
+    "T1 breach: yes for drugging her knowing her bladder was damaged and locking her in without a bathroom; alternative not_shown, as this is open force rather than betrayal.",
+    "T1 harm_from: remedy; alternative both, since the prescriber is said to have known of the bladder damage.",
+    "T2 familiar: new; alternative untested, as one doctor is said to be experimenting with it.",
+    "T1 joins the self-commitment (order 1) with the forced stay; the stance is that of the drugging."
+  ]
+}

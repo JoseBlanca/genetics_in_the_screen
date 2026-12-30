@@ -1,0 +1,540 @@
+{
+ "title": "Désiré",
+ "treatment_acts": [
+  1,
+  2,
+  3
+ ],
+ "participants": [
+  {
+   "id": "DO",
+   "name": "the doctor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ST",
+   "name": "the staff of the birth block",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor",
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MJ",
+   "name": "Mrs. Jacquinot",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "BB",
+   "name": "Désiré Jacquinot",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "unborn",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SI",
+   "name": "Simon, the delivery man",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CR",
+   "name": "the people gathered at the birth block",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PI",
+   "name": "Mr. Pisson, the security man",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SU",
+   "name": "the superior on the telephone",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "BR",
+   "name": "refusing to be born"
+  },
+  {
+   "id": "KN",
+   "name": "why the child does not come out"
+  },
+  {
+   "id": "IK",
+   "name": "someone who refuses to live may be killed"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DO",
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The delivery is run by a countdown and an automated chain",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MJ",
+     "role": "affected"
+    },
+    {
+     "id": "BB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "In 2050 childbirth has become a mere formality",
+    "But the baby has stayed inside"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "BB"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The case is then called a \"birth refusal\", very rare: the child is afraid, and \"In the baby's eyes, society is already guilty\"",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing",
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The doctor says he will get him out \"the old-fashioned way\" and has the mother push; then he announces a cut (the subtitles say \"mesarean\"), asks for \"something sharp\", and hesitates over how to do it",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MJ",
+     "role": "affected"
+    },
+    {
+     "id": "BB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "treated as out of the ordinary: \"A late birth in June?\" and the \"old-fashioned way\""
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "someone asks to try something and speaks to the unborn child, threatening him with a dragon, with iron poles and with grafting oysters onto him if he does not come out",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BB",
+     "role": "addressee"
+    },
+    {
+     "id": "BR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "It is named NLI, \"Non-Life Instinct\"",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BB",
+     "role": "source"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "**Birth refusal / NLI:** \"extremely rare\", cause \"unknown\""
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A man who calls himself a cripple, Simon, says it is unfair: had he been told he would be disabled, he would have refused to be born too",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "he has an outburst of jealousy towards the baby"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CR",
+    "SI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "People gather shouting \"Out with the baby!\", Simon threatens to break the door and to eat a hostage, and security asks them to disperse",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he is told that killing someone who refuses to live is no crime and that he must do it or be fired",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PI",
+     "role": "addressee"
+    },
+    {
+     "id": "IK",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "PI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He orders everyone out, says \"Pardon me, I have to. It might sting a little.\", and something is done with a rifle: \"What is this procedure with the rifle? Great job, you really botched it!\"",
+   "caused_by": [
+    7,
+    8
+   ],
+   "purpose": [
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "SU"
+   ],
+   "patients": [
+    {
+     "id": "BB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Begs not to do it (\"No please, I beg you. Not a baby...\") and is told to do it or be fired",
+    "Whether the child is born alive or dies is not stated."
+   ]
+  }
+ ]
+}

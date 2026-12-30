@@ -1,0 +1,462 @@
+{
+ "title": "The Violet Hour",
+ "treatment_acts": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "participants": [
+  {
+   "id": "CY",
+   "name": "President Johnny Cyclops",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DE",
+   "name": "the Deacon",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "WE",
+   "name": "Dr. Horace Weinigger",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SI",
+   "name": "the ward sister",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "NR",
+   "name": "the newsreader Jay Garrick",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "VW",
+   "name": "the viewers of the news",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KM",
+   "name": "whether the president's mind is sound"
+  },
+  {
+   "id": "KS",
+   "name": "the brain surgery planned for the president"
+  },
+  {
+   "id": "PT",
+   "name": "testing the president's mind before he returns to work"
+  },
+  {
+   "id": "PL",
+   "name": "lobotomy of the president"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A man with the nuclear options is assigned to him, and a psychiatrist, Dr. Weinigger, is announced by the Deacon, who says they are not certain his mental ability has not been impaired [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "addressee"
+    },
+    {
+     "id": "PT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Tests before the president may return to duty: something the hospital must do (\"they have to carry out certain tests\") [dialogue]."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "Weinigger pours a vase of water over the president's head, checks his eyes and asks what he sees and what object he holds and sits on; the president insists he is sane, and Weinigger says he is perhaps not ready for normal work [dialogue].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "source"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Cyclops, on the tests: \"Well, they won't catch me out. I'll behave as if I'm completely normal.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "\"Well, I'm not sure that you are quite ready for the rigours of normal work.\" [dialogue]",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "NR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "brain_surgery"
+   ],
+   "evidence": "The news reports that the president will stay in hospital because \"psychoneurologist\" Weinigger plans \"a little routine brain surgery\" [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VW",
+     "role": "addressee"
+    },
+    {
+     "id": "KS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "brain_surgery"
+   ],
+   "evidence": "The Deacon tells the president that Weinigger found nothing wrong and the lobotomy was not necessary [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Brain surgery: called \"routine\" by the newsreader [dialogue]; whether with the president's consent is not stated, and he rejects a lobotomy [dialogue]."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "The Deacon, to Cyclops: \"Dr Weinigger could find nothing wrong with you, sir. The lobotomy was not necessary.\" [dialogue]",
+   "caused_by": [
+    2,
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CY"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Cyclops: \"If anybody tries to give me a lobotomy, they'll get a piece of my mind!\" [dialogue]",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SI",
+    "DE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "drug"
+   ],
+   "evidence": "A nurse's pills are given to the president to calm him, Weinigger being nowhere to be found; he signs an authorisation to select nuclear targets in the United Kingdom [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Pills from the ward sister, offered by the Deacon in Weinigger's absence [dialogue]",
+    "Calming pills: offered as a matter of course [dialogue]."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "title": "Teenage Mutant Leela's Hurdles",
+ "treatment_acts": [
+  4,
+  6
+ ],
+ "participants": [
+  {
+   "id": "FW",
+   "name": "Professor Hubert Farnsworth",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "LE",
+   "name": "Leela",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "CR",
+   "name": "the rest of the crew (Fry, Amy, Hermes, Zoidberg, Bender)",
+   "kind": [
+    "human",
+    "alien",
+    "machine"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "BE",
+   "name": "Bender",
+   "kind": [
+    "machine"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HE",
+   "name": "Heather, the spa attendant",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "BA",
+   "name": "the oil-eating bacterium",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_applicable",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "PZ",
+   "name": "Pazuzu, the gargoyle",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KC",
+   "name": "what keeps the crew young"
+  },
+  {
+   "id": "KF",
+   "name": "the Fountain of Aging"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "HE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "administers a massage and then bathes the 161-year-old Professor in blistering hot tar",
+   "caused_by": [],
+   "purpose": [
+    "enhance"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CR",
+    "LE"
+   ],
+   "patients": [
+    {
+     "id": "FW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the Planet Express crew kidnaps him and takes him to an age-reducing spa in Florida"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Bender operates the tar pit pump too violently, causing the pit's edges to collapse and the entire crew to fall in",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FW",
+     "role": "affected"
+    },
+    {
+     "id": "CR",
+     "role": "affected"
+    },
+    {
+     "id": "LE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The tar reverts the Professor to his mid-fifties (specifically 53 years old) and the rest of the crew to teenagers",
+    "to experience a normal teenage life she never had"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "FW"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "He discovers time-altering chronitons stuck to their DNA (and Bender's RNA) and concocts a bacterium to clear their DNA",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CR",
+     "role": "source"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "A thin layer is still stuck to our DNA as well as Bender's \"Robo,\" or \"RNA.\""
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "FW"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "The Professor attempts to reverse the de-aging by removing time-altering chronitons stuck to their DNA (and Bender's RNA) using a genetically modified bacterium",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "product"
+    }
+   ],
+   "evidence_extra": [
+    "he explains the bacteria \"pigged out on the tar\" and are spreading chronitons"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Leela refuses the treatment to remain a teenager",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "FW"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "The treatment backfires, causing everyone except Leela to grow younger by the minute, threatening them with \"pre-life\" and death",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CR",
+     "role": "affected"
+    },
+    {
+     "id": "FW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Gives the treatment as \"controlled infection\" in a \"Bacterial Spew Chamber\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Leela discovers the mythical Fountain of Aging in a storybook",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KF",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FW",
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The crew returns to their original ages through the Fountain of Aging and Pazuzu's intervention",
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CR",
+     "role": "affected"
+    },
+    {
+     "id": "FW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The Professor is delighted to find he is a few years older than before"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The current is too strong for the young crew; Leela jumps in to save them, sacrificing her chance at a teenage life",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CR",
+     "role": "affected"
+    },
+    {
+     "id": "LE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "She pulls everyone to safety except the Professor, who is trapped in the whirlpool."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "PZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Pazuzu returns to save the Professor",
+   "caused_by": [
+    8,
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "imdb_id": "tt0061409",
+  "treatments": [
+    {"id": "T1", "remedy": "commitment to the psychiatrist's asylum on his expert report", "recipients": ["DA", "IN"], "orders": [1, 3, 4, 5], "care": ["psychiatric"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "not_applicable", "stance": "against_will", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "taken", "pay_note": [], "pay_risk": "deceived", "weight": "main", "evidence": {"benefit": "Nurse Dairen's report finds Dave not insane and the reports are bought to put people out of the way, so there was nothing to cure.", "harm": "Dave is locked up without limit of time but escapes and acts soundly to the end; no damage to the body or mind of those committed is told.", "pay": "Nurse Dairen is killed after writing that Dave is not insane, and nurse Harris is confined and driven mad when she finds the files."}},
+    {"id": "T2", "remedy": "drugs given by Mangrove to Myrna, held in his asylum, as something to calm her nerves", "recipients": ["MY"], "orders": [12], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["abuse", "control"], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "against_will", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "He says he will give her something to calm down her nerves; the files do not say whether it calmed her.", "harm": "He uses drugs, snakes and rats to make her sign; she refuses and is freed, and no notable damage is told.", "pay": "The files point to nobody who loses anything for the drugs."}}
+  ],
+  "left_out": [9],
+  "beyond_six": [],
+  "doubts": [
+    "T1: nobody in the files says that the commitment will heal; it is kept because both coders take commitment on a psychiatrist's report as presented as care. The alternative is no treatment.",
+    "T1 harm: loss of liberty without limit of time could be read as harm to their lives; it is entered as control in other_end.",
+    "T2 is not in treatment_acts; added because Mangrove presents it as calming her nerves. The alternative is coercion and no treatment.",
+    "Mangrove's stomach pumping (act 18) is left out: it is ordered, and the files do not tell what came of it."
+  ],
+  "adjudication": [
+    {"what": "the list: Dave's commitment and that of the others, one treatment or two", "decision": "one treatment, recipients DA and IN", "reason": "It is the same remedy by the same carer, on the same kind of bought report and with the same result, so they are several treated alike.", "sheet_settles_it": "yes"},
+    {"what": "T1 orders and left_out", "decision": "orders 1, 3, 4 and 5; act 9 left out", "reason": "The escape, the nurse's telling the police and what is done to Harris are the story around the commitment, not acts that make it up; the assessment made in the asylum is part of the care.", "sheet_settles_it": "yes"},
+    {"what": "T1 harm, harm_from and no_harm_sign", "decision": "not_shown, not_applicable, unharmed", "reason": "Only the confinement is told, which is recorded as control; no damage to body or mind follows, and Dave is seen sound to the end.", "sheet_settles_it": "no"},
+    {"what": "T1 risk", "decision": "not_applicable", "reason": "The story shows no danger of the commitment to the health of those committed about which they could be deceived.", "sheet_settles_it": "no"},
+    {"what": "T2 (Myrna's drugs) orders", "decision": "act 12 only", "reason": "The abduction and the rescue are not part of giving the drugs.", "sheet_settles_it": "yes"},
+    {"what": "T2 (Myrna's drugs) benefit", "decision": "not_told", "reason": "A benefit of no needs a sign that nothing changed; that the drugs served another end is not such a sign.", "sheet_settles_it": "yes"},
+    {"what": "T2 (Myrna's drugs) risk", "decision": "not_applicable", "reason": "She is forced, but the files show no danger of the drugs to her.", "sheet_settles_it": "yes"}
+  ]
+}

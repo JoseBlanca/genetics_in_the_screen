@@ -1,0 +1,476 @@
+{
+ "title": "Blood",
+ "treatment_acts": [
+  1
+ ],
+ "participants": [
+  {
+   "id": "DY",
+   "name": "Dr. Carl Dyson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "LX",
+   "name": "Lix",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "TE",
+   "name": "the three lab technicians who hold Lix",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "HE",
+   "name": "Heather Dyson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "not_stated"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "VI",
+   "name": "the people Dyson and Lix kill for blood",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "not_stated"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "HU",
+   "name": "the sick of the world, whom the elixir blood was to cure",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "RI",
+   "name": "the RICA Institute",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PE",
+   "name": "Project Elixir",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "TO",
+   "name": "who and what Lix really is"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DY"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "The aim of this project was to genetically engineer a young girl, named Lix, with the hope of producing a person whose bloodstream contained a \"universal panacea to all human ills\"",
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "shape_heredity",
+    "material"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "product"
+    }
+   ],
+   "evidence_extra": [
+    "the experiment did not yield the intended cure-all; instead, it produced a person whose blood acted as a highly addictive narcotic",
+    "Carl had a vision that within a few generations there would be enough people with this elixir blood, born naturally, to keep the world healthy",
+    "Every time someone drinks from her blood, Lix needs to replenish nine times the amount consumed"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Gave Lix to three lab technicians to save her from termination when the project closed 15 years earlier",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DY"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Gave Lix to three lab technicians to save her from termination when the project closed 15 years earlier",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "TE"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Received Lix to save her, then held her and used her blood as a drug",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "material"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "affected"
+    },
+    {
+     "id": "TE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "they then locked her in a cellar",
+    "Lix, his creation, is being held prisoner by addicts who are hooked on her blood"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DY"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Dyson engineers a rescue mission to save her from these captives",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DY"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Rescues her, takes her home and forges documents giving her a new identity as his sister",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DY"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Dyson is soon tempted to try Lix's blood himself. He becomes addicted to it",
+   "caused_by": [
+    1,
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "affected"
+    },
+    {
+     "id": "DY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "a lecture where he slowly dissolves into disconnected ramblings, showing how far he has succumbed to the narcotic effects of Lix's blood",
+    "Every time someone drinks from her blood, Lix needs to replenish nine times the amount consumed"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "HE"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "When Heather discovers the situation, she moves out, disgusted by Dyson's behavior and his relationship with Lix",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DY",
+    "LX"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Following Heather's departure, Dyson and Lix become lovers",
+   "caused_by": [
+    7,
+    8
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LX",
+     "role": "affected"
+    },
+    {
+     "id": "DY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "DY",
+    "LX"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "They begin hijacking blood vans and killing people to obtain the necessary blood supply",
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "acquire",
+    "food"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "To feed their mutual need—Dyson's addiction and Lix's physiological requirement for replenishment—the couple is forced into criminal activities"
+   ]
+  }
+ ]
+}

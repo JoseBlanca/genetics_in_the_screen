@@ -1,0 +1,25 @@
+{
+  "imdb_id": "tt0105811",
+  "treatments": [
+    {"id": "T1", "remedy": "sessions with the psychiatrist Ann, with tranquillizers", "recipients": ["EV"], "orders": [3, 6], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "The files describe the sessions but do not say whether Eve is better or no better; Ann only says afterwards that she should have put her in a hospital.", "harm": "Eve feels jilted and angry when Ann moves to end the work, but no lasting damage from the care is told; Leo murders her. Ann spies on her lover and does not say why she ends the work (breach).", "pay": "The files point to nobody who pays for Eve's care."}},
+    {"id": "T2", "remedy": "sessions with the psychiatrist Ann, with free association", "recipients": ["JO"], "orders": [4], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "He tells of violent fantasies and is offered more sessions; what they do for him is not told.", "harm": "He falls to his death when the police come for him, not because of the sessions.", "pay": "The files point to nobody who pays."}},
+    {"id": "T3", "remedy": "Leo's taped therapy of Ann when she was a medical student", "recipients": ["AN"], "orders": [1, 2, 15], "care": ["psychological"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "deceived", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "She asks to resume therapy with him and nobody else, but no result of the old therapy is told.", "harm": "On the tapes Leo says he has fallen in love with her; years later he tries to drown her, but she escapes and is well at the end, flying solo.", "pay": "Leo kills Eve to get Ann's tapes, and then Morgenstern, out of his obsession, not to give or keep the therapy."}}
+  ],
+  "left_out": [9],
+  "beyond_six": [],
+  "doubts": [
+    "T3 is not in treatment_acts; added with orders 1, 2 and 15 because the tapes tell what came of it.",
+    "T3 harm: yes, from the carer, is the alternative, since the obsession born in the therapy ends in the attempt to drown her.",
+    "T3 pay_crime: taken is the alternative, if the killings are read as protecting what the therapy began.",
+    "T1 harm: yes, from the carer, is the alternative, since Eve feels jilted, steals the tapes and is killed over them."
+  ],
+  "adjudication": [
+    {"what": "T1 orders, order 5", "decision": "left out of the treatment", "reason": "Spying on Eve's lover is no part of preparing or giving the care; it stands as evidence of the breach.", "sheet_settles_it": "yes"},
+    {"what": "T1 and T2 orders, order 9", "decision": "in left_out", "reason": "Refusing the notes to the police after Eve's death protects a confidence and is no act of care.", "sheet_settles_it": "yes"},
+    {"what": "T2 orders, order 3", "decision": "left out of T2", "reason": "The act has Eve as its patient; Johnny's sessions are order 4.", "sheet_settles_it": "yes"},
+    {"what": "T2 stance", "decision": "agreed", "reason": "He comes to a private practice and shows her his new picture, with no sign that he is made to; going to one's own treatment freely is agreed.", "sheet_settles_it": "yes"},
+    {"what": "T3 orders, orders 13 and 16", "decision": "left out of the treatment", "reason": "Passing on what Ann told him as a friend and attacking her come years after the therapy and are no part of it.", "sheet_settles_it": "yes"},
+    {"what": "T3 harm, harm_from and no_harm_sign", "decision": "not_shown, not_applicable, unharmed", "reason": "No damage from the sessions is told; the attack comes years later, when she has found the tapes, and she escapes it and is seen well at the end. How far the care is still the occasion of a later attack is a judgement.", "sheet_settles_it": "no"},
+    {"what": "T3 risk", "decision": "deceived", "reason": "Leo knew of his involvement, which was the danger, and deliberately hid it.", "sheet_settles_it": "yes"}
+  ]
+}

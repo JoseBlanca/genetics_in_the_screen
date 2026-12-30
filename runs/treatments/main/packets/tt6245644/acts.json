@@ -1,0 +1,631 @@
+{
+ "title": "Before All Others",
+ "treatment_acts": [
+  1,
+  5,
+  6,
+  8
+ ],
+ "participants": [
+  {
+   "id": "RAC",
+   "name": "Rachel Whitman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ROS",
+   "name": "Rose Whitman, Rachel's grandmother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DOC",
+   "name": "Dr. Brennan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "BEN",
+   "name": "Ben",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CHA",
+   "name": "Charles, Rose's dead husband",
+   "kind": [
+    "human",
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MOT",
+   "name": "Rachel's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KID",
+   "name": "the children Rachel treats",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KG",
+   "name": "Rachel's illness and whether she will recover"
+  },
+  {
+   "id": "IG",
+   "name": "whether the sick get better depends on their accepting God"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "RAC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "other",
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rachel does dental work on children and relieves pain with medication [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KID",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She collapses while seeing a young patient [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "her hands and feet feel numb, and a test shows slow nerve conduction, so more tests are ordered [dialogue]."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DOC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She is examined, tested and diagnosed with Guillain-Barré syndrome;",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "source"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Diagnosis, nerve test and physical therapy are presented as routine; the disorder as rare but usually followed by recovery [dialogue]."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DOC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor tells Rachel she has Guillain-Barré syndrome, an autoimmune disorder from which most patients recover with physical therapy over months.",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "addressee"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RAC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Questions whether Rose can manage and offers a care facility; Rachel refuses it and the doctor suggests phoning the grandmother [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "ROS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rose collects her and takes her to a cabin, against the doctor's concern about her age; Rose says God will give Rachel strength [dialogue].",
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "RAC"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "affected"
+    },
+    {
+     "id": "ROS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Rachel needs full-time supervision; her friends work, so she calls the grandmother she has not seen in years rather than go to a care facility [dialogue] [enrich_1].",
+    "Rachel improves, getting into bed and to the bathroom by herself [dialogue].",
+    "Looks after Rachel day and night, sleeping on the couch; says she is exhausted and may have taken on too much [dialogue]."
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rachel relapses [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RAC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Then Rachel cannot move and refuses an ambulance;",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "RAC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rachel says she lied, that she is going to get worse, and sends him away [dialogue].",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BEN",
+     "role": "addressee"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"I'm not going to get better, I'm going to get worse.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "RAC"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rachel says she lied, that she is going to get worse, and sends him away [dialogue].",
+   "caused_by": [
+    7,
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BEN",
+     "role": "affected"
+    },
+    {
+     "id": "RAC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Ben, who has turned to drink, says God has taken love from him again;"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "CHA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Charles tells Rose it will only get worse because the two have not accepted God; Rose asks Rachel to give herself to the Lord and Rachel promises [dialogue] [enrich_2].",
+   "caused_by": [
+    7,
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ROS",
+     "role": "addressee"
+    },
+    {
+     "id": "IG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "ROS"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Charles tells Rose it will only get worse because the two have not accepted God; Rose asks Rachel to give herself to the Lord and Rachel promises [dialogue] [enrich_2].",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RAC",
+     "role": "addressee"
+    },
+    {
+     "id": "IG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

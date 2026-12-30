@@ -1,0 +1,26 @@
+{
+ "imdb_id": "tt0053775",
+ "treatments": [
+  {"id": "T1", "remedy": "bed rest, injections, diet and sedation for jaundice", "recipients": ["HR"], "orders": [2], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+   "evidence": {"benefit": "Hare is a ward patient with jaundice, and afterwards he is well enough to volunteer at the cold unit and work as a doctor to the end.", "harm": "He is seen well for the rest of the story.", "pay": "The files point to nobody."}},
+  {"id": "T2", "remedy": "new serum, still on the experimental list, for the child's high fever", "recipients": ["CH"], "orders": [7, 8, 9, 10], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "not_told", "stance": "guardian_agreed", "risk": "accepted", "familiar": "untested", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main",
+   "evidence": {"benefit": "Hare says that the boy is dying, and after the serum his temperature falls.", "harm": "The drug is called highly dangerous, but the child improves and no damage is told.", "pay": "Spratt threatens Dr. Mincing with a knife and the newspapers to get the drug, but nobody is hurt, and nobody is named as an earlier test subject."}},
+  {"id": "T3", "remedy": "operation for acute appendicitis, with Burke as disguised anaesthetist", "recipients": ["SP"], "orders": [12, 13], "care": ["medical"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+   "evidence": {"benefit": "The operation is done, but the files do not say how Spratt is afterwards.", "harm": "The files tell no damage, and nothing of his state afterwards.", "pay": "The files point to nobody."}}
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T3 stance: Spratt insists that Hare operate, but Burke hides who he is, and Spratt protests; the alternative is agreed.",
+  "T3 benefit: a recovery is likely but not told; the alternative is yes.",
+  "T3 breach: the alternative is not_shown, as a comic disguise that Spratt sees through.",
+  "T2 risk: it is the father, not the child, who is told the risks and accepts them; the alternative is not_told.",
+  "T1 breach: only a review says that Hinxman prescribes out of revenge, so it is not counted.",
+  "The cold unit is research on volunteers and no treatment of theirs."
+ ],
+ "adjudication": [
+  {"what": "T1, T2 and T3 orders: the diagnoses (1, 6, 11)", "decision": "left out of the orders", "reason": "The sheet lists preparing the remedy, getting what it needs and giving it; finding out the illness is none of these, and these acts are not in treatment_acts.", "sheet_settles_it": "no"},
+  {"what": "T2 orders: act 7", "decision": "included", "reason": "Hare asks for the serum in it, which is part of getting what the treatment needs.", "sheet_settles_it": "yes"},
+  {"what": "T3 stance", "decision": "deceived_or_not_told", "reason": "Spratt wants the operation, but the anaesthetist's identity, which matters to him because he once threw Burke out of the theatre, is hidden from him, and he protests.", "sheet_settles_it": "yes"}
+ ]
+}

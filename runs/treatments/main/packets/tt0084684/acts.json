@@ -1,0 +1,784 @@
+{
+ "title": "Silent Rage",
+ "treatment_acts": [
+  4,
+  5
+ ],
+ "participants": [
+  {
+   "id": "JK",
+   "name": "John Kirby",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "SP",
+   "name": "Dr. Phillip Spires",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "VA",
+   "name": "Dr. Paul Vaughn",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HA",
+   "name": "Dr. Tom Halman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "NH",
+   "name": "Nancy Halman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "AL",
+   "name": "Alison Halman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DA",
+   "name": "Sheriff Dan Stevens",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "CH",
+   "name": "Charlie, the deputy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "IN",
+   "name": "the institute",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KG",
+   "name": "what the formula did to Kirby's genetic structure"
+  },
+  {
+   "id": "PR",
+   "name": "giving the untested formula to a person"
+  },
+  {
+   "id": "NO",
+   "name": "altering a man's genes is wrong and cannot be controlled"
+  },
+  {
+   "id": "GB",
+   "name": "a man's genetic structure decides how he behaves"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DA",
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "After John Kirby, a psychotic man, commits murders in a small Texas town, he is shot by Sheriff Dan Stevens and his deputy Charlie and is taken, near death, to an institute",
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Tom objects because of John's psychosis, but Phillip administers it anyway",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SP",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "This isn't right, this is illegal and this is immoral.",
+    "I say let this man die in peace."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SP"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "pretends to accept Tom's objection, and gives it once Tom has left",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SP",
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Phillip proposes saving him with a formula he and Paul created to enhance cellular strength and regeneration",
+   "caused_by": [
+    1,
+    2,
+    3
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "I mean, we never tested it on a human being before.",
+    "This isn't right, this is illegal and this is immoral.",
+    "I made history.",
+    "Takes part in giving it",
+    "We have living proof that our formula works."
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "SP",
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "After the treatment the doctors compare John's \"genetic structure\" before and after: \"Completely altered\"",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "enhance",
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "his cells regenerate",
+    "Revived, nearly mute and virtually invulnerable",
+    "they do not know what the formula will do to it"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SP",
+    "VA",
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "molecular_test"
+   ],
+   "evidence": "After the treatment the doctors compare John's \"genetic structure\" before and after: \"Completely altered\"",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "source"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "I mean, you can't expect to interpret behavior from genetic structure.",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GB",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Blames Phillip for interfering with bodies for their own experiments and asks whether he means to make a new breed of man",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SP",
+     "role": "addressee"
+    },
+    {
+     "id": "NO",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "He demands that Kirby be terminated, by Phillip or by himself"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Revived, nearly mute and virtually invulnerable, John escapes and kills Tom and his wife; he returns to the institute, kills Paul after Paul tries to kill him with an acid injection, and snaps Phillip's neck",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Revived, nearly mute and virtually invulnerable, John escapes and kills Tom and his wife; he returns to the institute, kills Paul after Paul tries to kill him with an acid injection, and snaps Phillip's neck",
+   "caused_by": [
+    5,
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HA",
+     "role": "affected"
+    },
+    {
+     "id": "NH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Warns Phillip that \"things are getting out of hand\" [dialogue] and proposes ending the experiment: \"We could always terminate him.\"",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SP",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SP"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "His stated view of his work: \"We're scientists, were not moralists.\" [dialogue] (to Paul, after the murders)",
+   "caused_by": [
+    10,
+    11
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VA",
+     "role": "addressee"
+    },
+    {
+     "id": "NO",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"John Kirby is the future\""
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Tries to kill Kirby with an injection of acid and is killed by him",
+   "caused_by": [
+    10,
+    11,
+    12
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Revived, nearly mute and virtually invulnerable, John escapes and kills Tom and his wife; he returns to the institute, kills Paul after Paul tries to kill him with an acid injection, and snaps Phillip's neck",
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 15,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "After Paul is killed he tells Kirby of the success: \"I did it, John.\" and \"I made history.\" [dialogue] Kirby then snaps his neck",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SP",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 16,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "He also kills Charlie",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 17,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Dan finally kicks John into a well, but John resurfaces at the end",
+   "caused_by": [
+    10,
+    16
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 18,
+   "agents": [
+    "JK"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Dan finally kicks John into a well, but John resurfaces at the end",
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "title": "Warriors of Terra",
+ "treatment_acts": [
+  1,
+  2,
+  3,
+  5
+ ],
+ "participants": [
+  {
+   "id": "WO",
+   "name": "Dr. Sydney Woods",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MA",
+   "name": "Maya (Mia)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "TC",
+   "name": "the human test cases",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "VE",
+   "name": "the weakened Ebola strain carrying the spliced sequences",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_applicable",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "CP",
+   "name": "Chapel Pritchard",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "IS",
+   "name": "Peter Isaacs",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "AL",
+   "name": "Ali",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "CH",
+   "name": "Chris",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "AC",
+   "name": "the animal-rights activists",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "TU",
+   "name": "Turner, the security chief",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PU",
+   "name": "the public",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KN",
+   "name": "what the company did to Maya and what she is"
+  },
+  {
+   "id": "ID",
+   "name": "a being made by a genetic experiment is an experiment, not a person"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "after pig trials, he used \"a weakened strain of Ebola\" as the vector in humans",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "product"
+    }
+   ],
+   "evidence_extra": [
+    "I spliced new sequences into the host DNA employing a common virus as the vector via a 10CC injection.",
+    "Aim of the work: a cure for cancer"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "WO",
+    "CP"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "engineering",
+    "biologic"
+   ],
+   "evidence": "a girl's cancer treatment was based on \"harvesting gene sequences\" from organisms studied for their regenerative capabilities and ability to survive harsh conditions",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    },
+    {
+     "id": "TC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "early success in pigs, then failure in human test cases"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering",
+    "biologic"
+   ],
+   "evidence": "The cancer was cured in a day, but the girl's \"DNA mutated in ways we didn't predict\": her immune system and regeneration became extreme, and she now liquefies people's tissues to feed",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"I was trying to save her!\""
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CP"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "none"
+   ],
+   "evidence": "The company kept her caged for ten years as an experiment while Woods tried to cure her",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know",
+    "contain"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the executive treats her as a failed experiment owed to \"the shareholders\""
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "\"Ten years you've tried to cure her.\"",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "We did this. We are obligated to try and undo it."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AL",
+    "CH",
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "Inside they find the true nature of the experiments",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know",
+    "prove"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Ali, a teenager who believes her scientist father carries out animal experiments in his cancer research, joins her boyfriend Chris and a group of animal-rights activists in a raid on the biotech company using her father's stolen key card",
+    "his daughter says she wanted to \"give my Dad the finger / Make him notice me for once\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "a genetically mutated human with a taste for human flesh gets released; they become trapped in the lab and struggle to survive",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    },
+    {
+     "id": "AL",
+     "role": "affected"
+    },
+    {
+     "id": "AC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MA"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "She injects people with a toxin that converts their tissues to liquid in order to feed.",
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "affected"
+    },
+    {
+     "id": "AC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "demands that a door be opened to what he calls very expensive stuff, and is killed by the creature"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "\"We are obligated to the shareholders. This experiment has provided no new data for far too long.\" / \"This experiment is a person.\"",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "none"
+   ],
+   "evidence": "its executive Peter Isaacs orders the \"experiment\" to be killed",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Orders her killed if she has left containment, prepares nerve gas (\"decontamination\") for the whole lab, with Woods's daughter inside",
+    "the executive treats her as a failed experiment owed to \"the shareholders\""
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "\"I decided on a hunch to use a weakened strain of Ebola... as the vector.\" (Woods, journal)",
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "addressee"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "(Woods, journal, watched by Woods and Chris)"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "Woods to the security chief: \"It isn't a virus. It's a girl. She injects people with a toxin that converts their tissues to liquid in order to feed.\"",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TU",
+     "role": "addressee"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Ali's father, Dr. Sydney Woods, tries to lure the creature back into a containment tank to be gassed",
+   "caused_by": [
+    8,
+    10
+   ],
+   "purpose": [
+    "protect",
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "stays behind to lure the creature into the containment tank so that the others are safe",
+    "This is our mess, not theirs."
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "MA"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "the dialogue shows him attacked while trying to inject the creature, then only sounds; no source states whether he survives",
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 15,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "At the end Ali shouts at her: \"You're just a failed, fucking experiment!\"",
+   "caused_by": [
+    8,
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 16,
+   "agents": [
+    "AL",
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "the survivors ask how much was webcast and hear \"Enough. / Everybody's gonna know about it.\"",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform",
+    "prove"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PU",
+     "role": "addressee"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    },
+    {
+     "id": "CP",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

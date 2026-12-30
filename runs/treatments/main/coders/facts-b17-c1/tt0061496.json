@@ -1,0 +1,41 @@
+{
+  "imdb_id": "tt0061496",
+  "treatments": [
+    {
+      "id": "T1", "remedy": "about a year of psychiatric care of Joan by Dr. Flemming, with sleeping pills", "recipients": ["JO"], "orders": [1, 3],
+      "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "yes", "harm_from": "carer",
+      "died": "no", "death_meant": "no", "other_end": ["abuse"], "no_harm_sign": "not_applicable", "breach": "yes",
+      "lasts": "not_applicable", "stance": "agreed", "risk": "deceived", "familiar": "ordinary",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Joan says that she had gnawed nails and every neurosis in the book when they met, but the files do not say that the care made her better.",
+        "harm": "Her psychiatrist takes her as lover and uses her trust to make her his accomplice in a murder; she ends in fear, hears that he never loved her and was only using her as an alibi.",
+        "pay": "Carol is killed for money and to avoid a divorce, not for the treatment."
+      }
+    },
+    {
+      "id": "T2", "remedy": "hospital care of the strangled Carol in a coma", "recipients": ["CA"], "orders": [7],
+      "care": ["medical"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "cannot_decide", "risk": "not_applicable", "familiar": "ordinary",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "She briefly regains consciousness and dies.",
+        "harm": "She dies of the strangling, and nothing is told of any damage by the care.",
+        "pay": "The files point to nobody else who loses anything."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 harm: the care is the occasion for making her an accomplice, and her fear and betrayal are shown; the alternative is not_shown, if this is seen as happening around the treatment.",
+    "T1 benefit: her words on her state when they met may imply that she improved; the alternative is yes.",
+    "T1 joins the sleeping pills (order 3) to the year of care, as the same carer with the same patient; the alternative is a separate treatment.",
+    "T1 risk: the danger is the carer himself, about whom she is deceived; the alternative is not_applicable.",
+    "T2 is added with order 7, which is not in treatment_acts: it is given and its outcome is told.",
+    "Columbo asking to be taken as a patient (order 11) is not added: it is a ruse in the investigation, and no care is given."
+  ]
+}

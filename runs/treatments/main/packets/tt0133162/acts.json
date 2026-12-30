@@ -1,0 +1,790 @@
+{
+ "title": "Some Birds Can't Fly",
+ "treatment_acts": [
+  7,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "VE",
+   "name": "Vesna (Lela)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ZD",
+   "name": "Zdravko Nikodinović",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "lay"
+   ],
+   "profession": [
+    "healer"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "VI",
+   "name": "Vida",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DU",
+   "name": "Dušan Božić",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MR",
+   "name": "Dr. Mrvaljević",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HO",
+   "name": "the hospital's other doctors and nurses",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor",
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the poachers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "KL",
+   "name": "that Vesna has leukemia"
+  },
+  {
+   "id": "KI",
+   "name": "that Vesna's illness has improved"
+  },
+  {
+   "id": "KM",
+   "name": "whether a relative can give her bone marrow"
+  },
+  {
+   "id": "ID",
+   "name": "nature heals what a hospital cannot"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She has repeated nosebleeds, bruises and dizzy spells [dialogue][enrich_2].",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor examines her and orders a blood test; a sample is reported broken and the test repeated [dialogue].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "source"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The parents are then told it is leukemia [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "addressee"
+    },
+    {
+     "id": "DU",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Her father Dušan refuses to believe it and demands another test [dialogue].",
+    "He gives the diagnosis or prognosis, names the treatments, warns about infection, and supports letting her go [dialogue]."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "VI",
+    "DU",
+    "MR"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Vesna is told she has a smog allergy [dialogue].",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "joins in not telling her the diagnosis",
+    "she tells him she knew from the beginning she had leukemia"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination",
+    "transplant"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "No tested relative is a match as bone-marrow donor [dialogue][enrich_2].",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ZD",
+     "role": "source"
+    },
+    {
+     "id": "VI",
+     "role": "source"
+    },
+    {
+     "id": "DU",
+     "role": "source"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "He does not match either [enrich_2]."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "ZD"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Zdravko, same scene: \"You don't cure a bird in a cage.\" [dialogue]",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MR",
+     "role": "addressee"
+    },
+    {
+     "id": "HO",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "ZD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "other",
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Zdravko treats her with life in the forest, food, goat's milk and a remedy of his own",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected"
+    },
+    {
+     "id": "ZD",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "a doctor objects, and Dr. Mrvaljević warns that her immune system is weakened and a cold could be fatal [dialogue]",
+    "The family agrees [dialogue][enrich_4].",
+    "\"She's not cured, but the improvement is amazing.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "ZD"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Zdravko tells her the truth that her illness is not a smog allergy and cannot be cured in a city [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The doctors find a marked improvement: her father says she is cured, and a speaker answers that she is not cured but the improvement is amazing [dialogue].",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "source"
+    },
+    {
+     "id": "KI",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Before the music test she collapses; it is called a relapse [dialogue][enrich_4].",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_stated"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A speaker says she has to stay and finish the treatment; Zdravko takes her from the hospital without a discharge, past the staff [dialogue][enrich_4].",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "ZD"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Zdravko takes her from the hospital without a discharge, past the staff [dialogue][enrich_4].",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "a staff member says she cannot leave without a discharge sheet [dialogue]"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "VE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Back in the mountains she tells him she knew from the beginning she had leukemia and asks to be buried there if she dies [dialogue].",
+   "caused_by": [
+    4,
+    12
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ZD",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "VE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "she would have stayed healthy if she had not been taken back to the city [dialogue]",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"I know that my illness can't be cured here.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He is shot and buried in the forest [enrich_2][enrich_4].",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ZD",
+     "role": "affected"
+    },
+    {
+     "id": "VE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Who shoots Zdravko: \"local poachers\" [enrich_2], \"someone\" [enrich_4]."
+   ]
+  }
+ ]
+}

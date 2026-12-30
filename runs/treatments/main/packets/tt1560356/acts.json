@@ -1,0 +1,518 @@
+{
+ "title": "Episode #1.2",
+ "treatment_acts": [
+  8
+ ],
+ "participants": [
+  {
+   "id": "SA",
+   "name": "Saz Paley",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DA",
+   "name": "Dan Paley",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "LN",
+   "name": "Len",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MO",
+   "name": "Saz's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HS",
+   "name": "the surgeon and the other hospital staff who test, scan and operate on Len",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KL",
+   "name": "what is wrong with Len"
+  },
+  {
+   "id": "ID",
+   "name": "survival statistics tell what will happen to a patient"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "HS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Len, her stepfather figure, has had tests on his prostate",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LN",
+     "role": "source"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "LN"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "has had tests on his prostate and had not wanted her told",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Saz searches the internet for survival rates and brings the figures to Dan at the hospital",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Saz discovers that Len, her stepfather figure, has had tests on his prostate"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dan says the internet is the last place to look, asks whether Len has a diagnosis, and offers to help",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Len has collapsed on the kitchen floor and lost a lot of blood",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Meckel's diverticulum, a pouch in the bowel that became infected and burst"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "HS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "a mass in the abdomen on the scan",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LN",
+     "role": "source"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "a mass \"anyone's guess\" until opened"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dan, on shift, reports internal bleeding, stabilised blood pressure, a surgeon working, and a mass in the abdomen on the scan",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee"
+    },
+    {
+     "id": "MO",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "HS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "emergency"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The operation shows Meckel's diverticulum, a pouch in the bowel that became infected and burst",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Len wakes and jokes about the stitching"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "it has nothing to do with cancer, though it explains Len's earlier trouble",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Who reports the operation's result is not labelled."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SA",
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dan and Saz apologise to each other and reunite",
+   "caused_by": [],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected"
+    },
+    {
+     "id": "DA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

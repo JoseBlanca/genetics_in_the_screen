@@ -1,0 +1,601 @@
+{
+ "title": "Daphne",
+ "treatment_acts": [
+  6
+ ],
+ "participants": [
+  {
+   "id": "DA",
+   "name": "Daphne Vitale",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "RI",
+   "name": "Rita, Daphne's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "AD",
+   "name": "Adam",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SK",
+   "name": "the shopkeeper (Benny)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "RO",
+   "name": "the robber",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the Metropolitan Police and its victim support scheme",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DO",
+   "name": "Rita's doctors",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "IT",
+   "name": "therapy works"
+  },
+  {
+   "id": "IM",
+   "name": "mindfulness and other alternatives can heal cancer"
+  },
+  {
+   "id": "KF",
+   "name": "what Daphne feels about the stabbed man"
+  },
+  {
+   "id": "KH",
+   "name": "what Daphne did for the stabbed man"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rita: has had cancer; thyroid removed; alternative practices",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rita has had her thyroid out and is exploring mindfulness and other alternatives; Daphne tells her to take chemotherapy again if the doctors say so",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Chemotherapy and thyroid surgery: spoken of as ordinary treatment",
+    "Whether Rita's cancer is cured is not stated"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "other"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Rita has had her thyroid out and is exploring mindfulness and other alternatives",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal",
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A robber demands the till and stabs the shopkeeper.",
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SK",
+     "role": "affected"
+    },
+    {
+     "id": "DA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "On a bus she tells a stranger she is not so good and saw something bad"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She calls an ambulance, stays with the man, and finds him the photograph of his family he asks for",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "she later says \"we had to stop the bleeding\"",
+    "he says she saved him and did take his hand"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "A psychologist holds two sessions with Daphne after she witnesses the stabbing",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PO"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "a voicemail tells her she is entitled to counselling under a victim support scheme",
+    "Daphne calls his advice \"surprisingly good advice\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "\"You can't heal cancer with fucking mindfulness.\" Daphne to Rita (medical)",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "addressee"
+    },
+    {
+     "id": "IM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"If they did tell you to do more chemo, then do it.\" Daphne to Rita (medical)",
+    "Daphne says she is proud of her mother for trying"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At a second session she tells Adam she feels little for the stabbed man and has got his address to visit him",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AD",
+     "role": "addressee"
+    },
+    {
+     "id": "KF",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She says therapy is mostly bullshit and they sit without talking",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AD",
+     "role": "addressee"
+    },
+    {
+     "id": "IT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "\"I know now that you're trying it is probably a good thing.\" Daphne to Rita (medical, alternative practice)",
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RI",
+     "role": "addressee"
+    },
+    {
+     "id": "IM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Daphne says she is proud of her mother for trying"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "SK"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he says she saved him and did take his hand, though she remembers pulling hers away",
+   "caused_by": [
+    5,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee"
+    },
+    {
+     "id": "KH",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

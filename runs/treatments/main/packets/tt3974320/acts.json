@@ -1,0 +1,604 @@
+{
+ "title": "Origin",
+ "treatment_acts": [
+  5,
+  11
+ ],
+ "participants": [
+  {
+   "id": "JU",
+   "name": "Julia",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ER",
+   "name": "Erik",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "RE",
+   "name": "Rebecca",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CC",
+   "name": "the modified cell cultures",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "VI",
+   "name": "the reprogrammed H5N1 virus",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_applicable",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "HU",
+   "name": "humanity",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "KC",
+   "name": "Erik's cancer"
+  },
+  {
+   "id": "KI",
+   "name": "Erik's immune system is destroying the new genes"
+  },
+  {
+   "id": "PR",
+   "name": "changing people's genes against disease and ageing"
+  },
+  {
+   "id": "ID",
+   "name": "rewriting our genes cannot be controlled"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "the_work"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Opening voice-over: \"Our genome contains over 20,000 genes ... They are genetic switches ... That tell the genes to be on or off. 1 or 0. Imagine a future ... Where you won't have to worry about diseases ... Like Parkinson's and Alzheimer's.\"",
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "JU",
+    "ER",
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "cell cultures modified with properties of the influenza virus keep dividing past the Hayflick limit",
+   "caused_by": [],
+   "purpose": [
+    "know",
+    "enhance"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CC",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "do research together at Lund University and are on the brink of a new method to make cells age more slowly",
+    "To reduce hunger and starvation!"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Hid his cancer from Julia: \"I didn't want to scare you!\"",
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JU",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "they learn that Erik has cancer and has little time left"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "once Erik is dying she proposes using the enzyme on him despite no animal trials being near: \"We could... we could use the enzyme on...\"",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JU",
+    "RE",
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "The young scientists \"hack Erik's genetic code in hopes of curing an otherwise fatal illness\"; Erik recovers, but \"superhuman results are only the first of many side effects\"",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Do it. What is the worst that could happen?",
+    "he gains heightened senses and strength, but his immune system starts attacking the new genes, he turns violent and feverish",
+    "I didn't have any other choice! I didn't know this would happen.",
+    "Julia facing the dilemma of stretching ethical limits to save her love"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Julia and Rebecca also take the serum",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Draws back from the experiment (\"We could have died!\"... \"I don't want to die, Julia!\") after taking the serum"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Accuses Julia of using Erik as a guinea pig (\"You're using Erik as a fucking guinea pig.\")",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JU",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "Your immune system is attacking the new genes ... But it won't stop until it has destroyed all the modified genes.",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "addressee"
+    },
+    {
+     "id": "KI",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "But it's part of my DNA now ... My body is trying to kill me?"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "offers help for Erik's immune attack [dialogue]; the offer is rejected",
+   "caused_by": [
+    5,
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "A character rejecting outside help: \"What do you think would happen... If anyone finds out what's happening inside your cells?\""
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "a transfusion from Julia buys a few days",
+   "caused_by": [
+    5,
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "To bypass the immune system Erik reprograms the H5N1 virus as a carrier of the modification, believing that cells renewed indefinitely mean \"eternal life\"",
+   "caused_by": [
+    5,
+    8,
+    10
+   ],
+   "purpose": [
+    "heal",
+    "mastery"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "product"
+    }
+   ],
+   "evidence_extra": [
+    "It will be able to bind to our DNA ... Before the immune system has time to react."
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The cells ... Are renewed infinitely! Eternal life!",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "mastery"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JU",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "A mutated virus ... With the same side effects, you and Rebecca have ... Would be the end of everything.",
+   "caused_by": [
+    11,
+    12
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Julia, fearing that \"a mutated virus ... would be the end of everything\", confronts him to stop him",
+   "caused_by": [
+    11,
+    13
+   ],
+   "purpose": [
+    "protect",
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "What happens to Julia and to humanity is left open, according to the directors"
+   ]
+  }
+ ]
+}

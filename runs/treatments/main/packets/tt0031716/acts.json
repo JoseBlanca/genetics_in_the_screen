@@ -1,0 +1,502 @@
+{
+ "title": "Never Say Die",
+ "treatment_acts": [
+  1
+ ],
+ "participants": [
+  {
+   "id": "KI",
+   "name": "John Kidley",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SC",
+   "name": "Dr. Schmidt",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CM",
+   "name": "the chemist of Bad Gaswasser",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DG",
+   "name": "Kipper, the dog",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "MI",
+   "name": "Mickey Hawkins",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "HE",
+   "name": "Henry Munch",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "JM",
+   "name": "Mrs. Juno Marko",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "PS",
+   "name": "Prince Smirnov",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "KN",
+   "name": "the truth about Kidley's health"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "KI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "drug",
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He takes his temperature, swallows aspirins and drinks the spa water; Jeepers tells him he is \"as healthy as a fire horse\"",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "the diagnosis is false because the test was mixed with a dog's, which the chemist reports by letter",
+   "caused_by": [],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "source"
+    },
+    {
+     "id": "DG",
+     "role": "source"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "At the chemist's, a woman waits for the analysis of her dog Kipper, and the names Kipper and Kidley stand side by side among the reports",
+    "Acidity test: ordered at a chemist's as an errand; Jeepers offers to collect it"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dr. Schmidt examines Kidley, then reads the acidity test Jeepers brings: a figure three times normal.",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "source"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He says Kidley has \"acidatus canis, the acidity of a dog\", that he will digest himself, and has 10 to 30 days to live; he names it \"Schmidt's Disease\" and means to send it to the journal and the newspapers",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "addressee"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "To Kidley's distress he answers that in the history of medicine Kidley will live forever as \"the first human dog\", and turns to the naming, the journal and the newspapers"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "KI",
+    "MI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He proposes that they marry: he escapes Mrs. Marko, she escapes the prince, and after his death she can marry Henry with Kidley's money",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected"
+    },
+    {
+     "id": "MI",
+     "role": "affected"
+    },
+    {
+     "id": "JM",
+     "role": "affected"
+    },
+    {
+     "id": "PS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "They marry just before the prince's wedding hour"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A letter from the druggist says Kidley's test was mixed with a dog's and that both are normal",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "addressee"
+    },
+    {
+     "id": "KN",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Kidley fears what the others will do if he does not die"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "KI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He then tells Mickey he does not love her and offers a divorce",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Kidley and Mickey stay together"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "KI",
+    "MI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Henry and Mrs. Marko are to marry, and Kidley and Mickey stay together",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected"
+    },
+    {
+     "id": "MI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Kidley and Mickey grow close while Henry grows jealous"
+   ]
+  }
+ ]
+}

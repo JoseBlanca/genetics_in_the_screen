@@ -1,0 +1,67 @@
+{
+  "imdb_id": "tt0105215",
+  "treatments": [
+    {
+      "id": "T1", "remedy": "removing improvised devices from poor women and treating their poisonings and infections", "recipients": ["PW"], "orders": [4],
+      "care": ["medical"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "The doctor shows the devices removed and explains the infections, but the files do not say how the women fared.",
+        "harm": "The injuries told of come from the improvised methods, not from the doctor's care.",
+        "pay": "The files point to nobody else who loses anything."
+      }
+    },
+    {
+      "id": "T2", "remedy": "hospital care of a comatose pregnant woman and her unborn child, to bring the child to birth", "recipients": ["other_group"], "orders": [4],
+      "care": ["medical"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "cannot_decide", "risk": "not_applicable", "familiar": "not_told",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The doctor says that they are doing everything they can to birth the child; the outcome is not told.",
+        "harm": "Nothing is told of any damage by the care.",
+        "pay": "The woman is taken as a recipient, and the files point to nobody else."
+      }
+    },
+    {
+      "id": "T3", "remedy": "a sham device put on the neck of Angela Q (a prisoner) against her belief that she has worms in her head", "recipients": ["other_person"], "orders": [],
+      "care": ["psychiatric"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes",
+      "lasts": "not_told", "stance": "deceived_or_not_told", "risk": "not_applicable", "familiar": "not_told",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "A member of staff says that the fake device eradicates her negative hallucination.",
+        "harm": "Nothing is told of any damage by it.",
+        "pay": "The files point to nobody else who loses anything."
+      }
+    },
+    {
+      "id": "T4", "remedy": "drugs given to prisoners of Walker Point for violent or abusive behaviour", "recipients": ["other_group"], "orders": [],
+      "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Staff say that drugs are used occasionally for violent or abusive behaviour; no result is told.",
+        "harm": "Allison has headaches and nightmares, but the files do not tie them to drugs.",
+        "pay": "The files point to nobody else who loses anything."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "The abortion in Stockholm (order 9), with its counselling, and the illegal ones (order 3) are not added: they are not in treatment_acts and the files give them no purpose of curing, relieving or protecting. The alternative is to count abortion as medical care; the Stockholm one would then be the main treatment (given yes, stance agreed, no harm shown), and the baby bomb one with harm = yes from the remedy.",
+    "T2 shares order 4 with T1, whose evidence includes it; the alternative is the child as only recipient and the woman's body as pay_supply = unclear.",
+    "T3 is added with no order: it is given and staff tell its result. Benefit: she is also told of as believing in the worms; the alternative is not_told.",
+    "T3 breach: the device is a fake, and that she is not told is inferred from its being a sham.",
+    "T4 is added with no order: the prison is called more a hospital than a prison, for rehabilitation, so the drugs are taken as presented as care; the alternative is no treatment. Beverly's suspicion that food is drugged is not settled, so breach is not_shown.",
+    "Max Sinclair drugged, shackled and put in a padded room after attacking a nurse is not added: no claim to heal is told; the alternative is a psychiatric treatment with other_end = control."
+  ]
+}

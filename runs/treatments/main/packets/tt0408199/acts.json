@@ -1,0 +1,741 @@
+{
+ "title": "Cry in the Woods",
+ "treatment_acts": [
+  3,
+  4,
+  9
+ ],
+ "participants": [
+  {
+   "id": "ER",
+   "name": "Erkki Johrma",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SA",
+   "name": "Sara Rask",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "KA",
+   "name": "Karsten Skov",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "KN",
+   "name": "Kannick",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MO",
+   "name": "Morgan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "MM",
+   "name": "Erkki's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "LB",
+   "name": "Lingberg Psychiatric Clinic",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PL",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "KH",
+   "name": "what happened to Haldis Horn"
+  },
+  {
+   "id": "KM",
+   "name": "how Erkki's mother died"
+  },
+  {
+   "id": "KT",
+   "name": "what passed in Erkki's therapy"
+  },
+  {
+   "id": "ID",
+   "name": "a mental patient is dangerous and so must be the killer"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "who held a razor blade in her mouth while unstitching a bridal gown and fell down the stairs, and says he pushed her",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "LB"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "he has lived mostly in a psychiatric institution since, as a child, he caused his mother's death",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "an established clinic with a name; Erkki has been there for a long time"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Sara's sessions with Erkki (silence as a method, 50-minute hour)",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "after which his trust in her was damaged",
+    "routine sessions by a clinic psychologist"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "other"
+   ],
+   "evidence": "a week before the escape she patted him on the shoulder, after which his trust in her was damaged",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "she patted him on the shoulder although he does not tolerate being touched"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he escapes during a power cut",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "KN"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A boy, Kannick, says he saw Erkki Johrma at her house",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PL",
+     "role": "addressee"
+    },
+    {
+     "id": "KH",
+     "role": "topic"
+    },
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "says that he lied: Erkki saw him shoot at Haldis' door, as he always did"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "PL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The National Bureau takes over and treats Erkki as the culprit",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic"
+    },
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "she tells an officer that they have already convicted Erkki",
+    "\"Your Erkki may be a nut case or schizophrenic or whatever.\""
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sara does not believe he killed Haldis and works with Karsten to find him",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"I take responsibilty for him.\"",
+    "she says he is no killer"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "She tells Karsten how her sessions with Erkki began",
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "addressee"
+    },
+    {
+     "id": "KT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "She also goes to talk with Kannick",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "source"
+    },
+    {
+     "id": "KH",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "she says she is a psychologist and has been speaking with the son; the mother says she did not call for her"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Erkki hears voices; he tells Morgan about his mother",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Morgan wants to leave him behind or deal with him, and Erkki says the boy is his responsibility",
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A funeral follows; the talk there shows that Erkki is dead",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "How Erkki dies (arrow, police shot or other) is not stated"
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "someone notices that Kannick wears gloves on both hands and has new shoes and new gloves, and says that he lied",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "addressee"
+    },
+    {
+     "id": "KH",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Kannick cries \"No more!\"",
+    "Who confronts Kannick at the end, and who speaks at the funeral, is not certain"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "title": "En lykkelig barndom",
+ "treatment_acts": [
+  4,
+  6,
+  7
+ ],
+ "participants": [
+  {
+   "id": "EW",
+   "name": "Edward Weyse",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "BO",
+   "name": "Professor Bach-Olsen, the psychologist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MO",
+   "name": "Mrs. Molin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HE",
+   "name": "Helene",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KS",
+   "name": "what took away Weyse's drive on the day he forgot his line"
+  },
+  {
+   "id": "ID",
+   "name": "talking to a psychologist about childhood and repressed shocks can cure stage fright"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Weyse has stage fright: in the spring he left the stage when he lost his line",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Weyse first says he will not waste time on a psychologist, then goes on when Mrs. Molin offers to tell the theatre he has changed his mind",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EW",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "I'm sure your stage fright will go away once you've talked to the professor."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "HE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "On the telephone Helene urges him to meet the man with an open mind",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EW",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "assessment"
+   ],
+   "evidence": "a psychologist treats the actor Weyse for stage fright: questions on symptoms and childhood, a memory Weyse invents, the idea of repression, a proposal of hypnosis for next time",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "MO"
+   ],
+   "patients": [
+    {
+     "id": "EW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Aim as stated: to find what took away Weyse's drive on the day he forgot his line",
+    "a psychologist has been arranged for him, after Mrs. Molin, an actress, contacted the theatre",
+    "talked of as something new by guests: \"modern psychoanalysis\"",
+    "Weyse's stage fright is not resolved in this episode"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "EW"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Weyse maintains he only needs a rest",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "I just need some time, not psychotherapy."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "EW"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Next morning Weyse tells the professor a childhood memory: he overheard his father say that a second child might be as hopeless as the first. He then admits he can make up something else, and the professor says he is a great actor",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "addressee"
+    },
+    {
+     "id": "KS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "the professor answers that he still performs for the hotel guests, that something gave him a shock which he has repressed, and asks whether he has ever been hypnotised",
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "heal",
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EW",
+     "role": "addressee"
+    },
+    {
+     "id": "KS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "imdb_id": "tt0242424",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "automated delivery on a timed chain",
+   "recipients": [
+    "MJ",
+    "BB"
+   ],
+   "orders": [
+    1,
+    2
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "against_will",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "main",
+   "evidence": {
+    "benefit": "The voice announces the birth of Désiré, but the baby has stayed inside.",
+    "harm": "No damage to mother or child from the automated chain is told.",
+    "pay": "Nobody else loses anything for it."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "delivery the old-fashioned way: pushing, then a cut prepared by the doctor",
+   "recipients": [
+    "MJ",
+    "BB"
+   ],
+   "orders": [
+    3
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "against_will",
+   "risk": "not_applicable",
+   "familiar": "new",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "The mother pushes and the child still does not come out; the case is then called a birth refusal.",
+    "harm": "The doctor fumbles over the cut, but the files do not tell that it is made or that it hurts anybody.",
+    "pay": "Nobody else loses anything for it."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "The act with the rifle (order 9) is not added: it is ordered as a killing for refusing to live, with no claim to heal, although somebody calls it a 'procedure'. As a treatment it would be given against the child's will, with harm likely but its result untold.",
+  "Stance of T1 and T2 follows the child, whom the story shows refusing to be born; the mother's stand is not stated, and cannot_decide is possible for an unborn child.",
+  "T2 given: the pushing is done, the cut is only announced and prepared.",
+  "T2 familiar: new stands for known but rare in the story's 2050.",
+  "T1 and T2 could be joined as one course of care by the same doctor."
+ ],
+ "adjudication": [
+  {
+   "what": "list of treatments: the delivery as one course (coder 2) or two (coder 1)",
+   "decision": "two: T1 the automated delivery, T2 the old-fashioned way with its own familiar = new",
+   "reason": "The sheet keeps one carer with one patient together unless the remedy changes, and it does: when the automated chain fails the doctor turns to pushing and a cut, which the story treats as out of the ordinary.",
+   "sheet_settles_it": "yes"
+  }
+ ]
+}

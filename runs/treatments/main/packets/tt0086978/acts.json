@@ -1,0 +1,559 @@
+{
+ "title": "Blind Date",
+ "treatment_acts": [
+  4
+ ],
+ "participants": [
+  {
+   "id": "JN",
+   "name": "Jonathon Ratcliff",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ST",
+   "name": "Dr Steiger",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HD",
+   "name": "the hospital doctors",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DV",
+   "name": "David",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "RA",
+   "name": "Rachel",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SG",
+   "name": "the subway gang",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_applicable",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "WV",
+   "name": "the women the killer may still attack",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KN1",
+   "name": "why Jonathon is blind"
+  },
+  {
+   "id": "KN2",
+   "name": "who the killer is"
+  },
+  {
+   "id": "KN3",
+   "name": "what overloading the device does to memory"
+  },
+  {
+   "id": "ID",
+   "name": "a device wired to the brain can give a blind man sight"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He spies on Rachel, is noticed by her boyfriend David, flees and is injured",
+   "caused_by": [],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "He wakes in hospital blind; tests find no cause"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He wakes in hospital blind; tests find no cause",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "source"
+    },
+    {
+     "id": "KN1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Steiger finds the optic nerve apparently undamaged, mentions blindness induced by trauma",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "source"
+    },
+    {
+     "id": "KN1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Through a friend's inquiries he reaches Dr Steiger"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Steiger cuts a small hole in his skull with a laser and implants an electrode plate",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "It has never been tested on a human, and the operation will end any chance of regaining his eyes' sight; Jonathon asks to try it",
+    "Jonathon now sees outlines; he is told that long use may damage the brain",
+    "First human trial of an experimental device, by Steiger on Jonathon"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "With the device he returns to watching Rachel, takes his revenge on the subway gang with his cane",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SG",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "one night comes upon the killer leaving a murdered woman's home",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KN2",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "The device records what it perceives, and he notes the sound of the killer's car"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Having earlier fed a video game into the device and had a seizure that brought back a forgotten childhood memory",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he records a message for Steiger and does it again on purpose, to remember where he heard the car",
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "will try because someone's life may depend on it",
+    "he is told that long use may damage the brain",
+    "He sees the taxi, the killer with surgical gloves, and understands Rachel is in danger",
+    "He then tries on himself its use as a trigger of memories and records the effect for Steiger"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He does not appear to learn of the outcome: Jonathon's message is recorded \"in case I can't tell him myself\"",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ST",
+     "role": "addressee"
+    },
+    {
+     "id": "KN3",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He taunts David into hunting him; David dies",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RA",
+     "role": "affected"
+    },
+    {
+     "id": "DV",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Jonathon drives to them through the night, cuts the lights, and tells Rachel that David is no doctor but drives a taxi to pick up victims",
+    "Jonathon leaves with her, telling her the girl is all right"
+   ]
+  }
+ ]
+}

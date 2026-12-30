@@ -1,0 +1,115 @@
+{
+  "imdb_id": "tt1408101",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "injection of Khan's blood, given by Harewood to his terminally ill daughter",
+      "recipients": [
+        "DA"
+      ],
+      "orders": [
+        4
+      ],
+      "care": [
+        "genetic"
+      ],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_told",
+      "stance": "guardian_agreed",
+      "risk": "not_applicable",
+      "familiar": "not_told",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "taken",
+      "pay_note": [],
+      "pay_risk": "deceived",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The daughter was terminally ill and the summary says that she is saved by Khan's blood.",
+        "harm": "The files say nothing of any damage to her.",
+        "pay": "Khan gives his blood freely, but the price is that Harewood bombs the Section 31 installation in London."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "serum made by McCoy from Khan's blood, with a stay in a cryo tube, given to Kirk after his death by radiation",
+      "recipients": [
+        "KI"
+      ],
+      "orders": [
+        8,
+        17
+      ],
+      "care": [
+        "genetic"
+      ],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "unharmed",
+      "breach": "not_shown",
+      "lasts": "yes",
+      "stance": "cannot_decide",
+      "risk": "not_applicable",
+      "familiar": "untested",
+      "pay_supply": "taken",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_told",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Kirk, dead of radiation poisoning, is revived and a year later leads the Enterprise on a five-year mission.",
+        "harm": "McCoy asks whether he feels homicidal or despotic and Kirk answers no more than usual; he is well afterwards.",
+        "pay": "The serum is made from the blood that McCoy takes from Khan while he is a prisoner in the brig, and no agreement to this use is told; the tribble used in the trial was already dead."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T2 pay_supply: taken because the prisoner Khan loses the use of his cells without being asked; nobody is possible if a blood sample is no loss.",
+    "T2 familiar: untested because McCoy had tried it only on a dead tribble; the daughter had received the blood itself earlier, so new is possible.",
+    "T1 pay_crime: the files tell of the bombing but not of its victims; they are taken as harmed; alternative unclear.",
+    "T1 familiar: untested is the alternative, since McCoy later finds the cells unlike anything he has seen.",
+    "Kirk's entry into the reactor (act 15) saves the ship and is not a treatment."
+  ],
+  "adjudication": [
+    {
+      "what": "T1 and T2, care",
+      "decision": "genetic only",
+      "reason": "Both use the blood of a person engineered in his genes, which is genetic; medical is defined as any other care of the body.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T1 (blood for Harewood's daughter), stance",
+      "decision": "guardian_agreed",
+      "reason": "The recipient is a sick child, and her father accepts the blood and injects it himself.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2 (serum for Kirk), orders",
+      "decision": "8 and 17",
+      "reason": "In act 8 McCoy takes the blood and finds what it does; the sheet puts getting what the treatment needs with it.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2 (serum for Kirk), pay_supply",
+      "decision": "taken",
+      "reason": "The cells of a prisoner are used for a serum and no agreement is told; silence is never agreement, and a sample drawn in the brig is not an ordinary gift of blood. The sheet does not say whether a mere sample is a loss.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

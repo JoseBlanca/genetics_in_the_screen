@@ -1,0 +1,7 @@
+# Feedback, view-b35-c2
+
+- **Help withheld by the carer.** The sheet covers a treatment "offered and never given", but not one that the carer denies. In Broken Vessels (T4) the work condemns leaving the man who overdoses: is the help `positive` (it was owed) or the abandonment `negative`? I judged the help. In Intentions of Murder (T2) the ampoule is not given and the work leaves it open: `neutral`.
+- **Crimes around the care.** "What only happens around it does not count" was hard to apply when the carer uses the call to steal. In Broken Vessels I left the extortion out of T2, but in T3 the poor care serves the robbery, so I counted it.
+- **Remedies that work with no comment.** For Hiraoka's medicine on the train (Intentions of Murder, T1) I chose `neutral`; a coder who gives weight to the effect would say `positive`. The burnet ointment (Episode #1.15, T2) is the reverse: praised, with no effect told; I chose `positive`.
+- **Counselling inside a harmful system.** In God of Dreams (T1, T2) the therapist is kind, but her work serves the law that the film condemns. The sheet does not say how much of the system's harm belongs to the counselling. I chose `negative`.
+- **Consultations about somebody else, or with a false patient.** In Bhari Taraganam (T2, T3) hardly any treatment takes place; I judged the mockery of the psychologist's practice, which is close to judging the person.

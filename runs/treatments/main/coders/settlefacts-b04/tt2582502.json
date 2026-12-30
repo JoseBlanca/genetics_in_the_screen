@@ -1,0 +1,150 @@
+{
+ "imdb_id": "tt2582502",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "seven months in the mental hospital St. Francis, with electroshock",
+   "recipients": [
+    "JA"
+   ],
+   "orders": [
+    3,
+    4
+   ],
+   "care": [
+    "psychiatric"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "lost_later",
+   "stance": "agreed",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "main",
+   "evidence": {
+    "benefit": "He is discharged (\"I'm proud of you, Jake\"), jokes that electroshock agrees with him and takes his daughter home, but the seizures return.",
+    "harm": "No damage by the hospital or the electroshock is told; his death comes from a seizure of the illness.",
+    "pay": "Katie spends the months with her aunt and uncle; nobody loses body, life or liberty for it."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "talks with a therapist",
+   "recipients": [
+    "KA"
+   ],
+   "orders": [
+    9
+   ],
+   "care": [
+    "psychological"
+   ],
+   "given": "yes",
+   "benefit": "not_told",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "agreed",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "She tells the therapist that she cannot love; she comes to love Cameron, but nothing links that to the sessions.",
+    "harm": "Nothing is said of any damage.",
+    "pay": "Nobody loses anything for it."
+   }
+  },
+  {
+   "id": "T3",
+   "remedy": "Katie's work with the mute girl: talks, the park, learning to ride a bike",
+   "recipients": [
+    "LU"
+   ],
+   "orders": [
+    10,
+    11,
+    13
+   ],
+   "care": [
+    "psychological"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "unharmed",
+   "breach": "not_shown",
+   "lasts": "yes",
+   "stance": "agreed",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "Lucy, silent since her mother's funeral, begins to speak, and is later adopted by a family.",
+    "harm": "The clean break at the adoption hurts, but she is speaking and goes to a new family with no damage told.",
+    "pay": "Nobody loses anything for it."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T1 is not in treatment_acts (order 4 is in the acts); added because the files tell what came of it.",
+  "T1 benefit: could be no, since William says the hospital did nothing and the seizures return; coded yes, lost_later, from the discharge and Jake's own remark.",
+  "T1 stance: he first refuses and then reluctantly agrees; could be against_will.",
+  "T1 main: Lucy's care (T3) could be the main one of the adult strand.",
+  "T2 stance: agreed is read from her being an adult who talks freely there; not_stated is the alternative.",
+  "T3 order 13 (the forced goodbye) is taken as the end of the care; it could be left out.",
+  "T3 lasts: could be not_told, as nothing is told of Lucy after the goodbye."
+ ],
+ "adjudication": [
+  {
+   "what": "weight: which treatment is the main one",
+   "decision": "Jake's stay in the mental hospital",
+   "reason": "The files say that Katie's months with her aunt and uncle, the adoption proposal and the custody suit all follow from it, while Lucy's care fills one part of the adult strand. The sheet does not say whether weight goes by consequences or by length.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T1 (mental hospital), orders",
+   "decision": "[3, 4]",
+   "reason": "Act 3 is the doctor urging the stay and act 4 the stay itself; act 2 is the diagnosis. The sheet does not say whether a diagnosis is part of the treatment that follows.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T2 (Katie's therapist), stance",
+   "decision": "agreed",
+   "reason": "She is an adult who tells the therapist her troubles and nobody is said to send her; going to one's own treatment freely is agreed in the sheet.",
+   "sheet_settles_it": "yes"
+  }
+ ]
+}

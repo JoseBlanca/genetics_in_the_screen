@@ -1,0 +1,73 @@
+{
+  "imdb_id": "tt26424286",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "medicines and life support during the coma",
+      "recipients": ["FR"],
+      "orders": [4],
+      "care": ["medical"],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "lost_later",
+      "stance": "cannot_decide",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "\"The doctors said the medicines are the only things keeping him alive\"; his state then turns critical and he dies.",
+        "harm": "A son says \"We're just putting him through more pain\", an opinion in the brothers' dispute; no damage by the treatment is shown.",
+        "pay": "The files point to nobody who loses anything."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "resuscitation for 45 minutes with adrenaline shots, until a son has it stopped",
+      "recipients": ["FR"],
+      "orders": [9, 11],
+      "care": ["medical"],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "cannot_decide",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "After five adrenaline shots the doctor says \"I'm sorry to say... your father is brain-dead.\"",
+        "harm": "No damage by the attempts is told; he dies of the cardiac arrest and its effects.",
+        "pay": "The files point to nobody who loses anything."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "Pulling the plug (order 11) is coded as the end of T2, since he is already declared brain-dead; the alternative is a third treatment, easing his death, with died = yes, death_meant = not_asked and harm = yes.",
+    "T1 is added (order 4); its benefit rests on his being kept alive for a time, and the alternative is no, since he never leaves the coma."
+  ]
+}

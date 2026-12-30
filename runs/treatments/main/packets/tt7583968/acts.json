@@ -1,0 +1,692 @@
+{
+ "title": "Night Howl",
+ "treatment_acts": [
+  1,
+  2,
+  4,
+  6,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "KA",
+   "name": "Kaci Evans",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "EZ",
+   "name": "Dr. Ezay",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MN",
+   "name": "Dr. Mennik",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "EM",
+   "name": "Ema",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DV",
+   "name": "Devin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "VI",
+   "name": "the people attacked by the creature",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the police officer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SO",
+   "name": "Kaci and Ema's son",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "MD",
+   "name": "medication for Kaci's mind"
+  },
+  {
+   "id": "TR",
+   "name": "what Kaci's illness is and what he does in his blackouts"
+  },
+  {
+   "id": "BW",
+   "name": "one is born with the illness of the mind"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "drug"
+   ],
+   "evidence": "Dr. Ezay sees Kaci about his nightmares, prescribes medication, orders him back on it, then refuses to go on with him [dialogue]",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Talk sessions and medication are ordinary treatment, with an appointment book and a receptionist [dialogue]."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "drug"
+   ],
+   "evidence": "Kaci to Ema, on stopping the medicine: \"the nightmares get worse but I feel like it's my job to kinda control that.\" [dialogue]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Warns \"I don't need to remind you what happens if you go off your meds\" [dialogue]."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "KA"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Attacks by a growling creature follow [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "has blackouts, and has apparently been putting on a costume without knowing what he does [dialogue]."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The doctor tells him to take it and rest [dialogue].",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "topic"
+    },
+    {
+     "id": "KA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Kaci to Dr. Ezay: \"I really don't think that the medicine is the problem.\" [dialogue]",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "topic"
+    },
+    {
+     "id": "EZ",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "drug"
+   ],
+   "evidence": "Kaci threatens to blackmail him, as he later says himself, and the doctor tells his receptionist to send him elsewhere in future [dialogue].",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "KA"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Devin is found dead; police say a neighbour's dog mauled him, and Kaci believes it was something bigger [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DV",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "EM",
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Ema proposes investigating the wolf so that Kaci is no longer \"the boy who cried wolf\" [dialogue].",
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "KA"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "In an abandoned building they split up; a woman is attacked, a police officer shoots the creature and is attacked, and Ema cries out Kaci's name [dialogue].",
+   "caused_by": [
+    2,
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    },
+    {
+     "id": "PO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "In an abandoned building they split up; a woman is attacked, a police officer shoots the creature and is attacked, and Ema cries out Kaci's name [dialogue].",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "MN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "After the attacks a psychiatrist states the diagnosis and expects an insanity plea [dialogue].",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "source"
+    },
+    {
+     "id": "TR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "MN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "A Dr. Mennik, who calls himself Kaci's previous psychiatrist, tells Ema that Kaci has paranoid schizophrenia and multiple personality disorder, has blackouts, and has apparently been putting on a costume without knowing what he does [dialogue].",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "KA"
+   ],
+   "patients": [
+    {
+     "id": "TR",
+     "role": "topic"
+    },
+    {
+     "id": "EM",
+     "role": "addressee"
+    },
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Explains the diagnosis to Ema and says Kaci asked him to; she asks whether he is even allowed to [dialogue]."
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "MN"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dr. Mennik to Ema (heredity or innateness): \"Something like that, you're born with it.\" [dialogue]",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BW",
+     "role": "topic"
+    },
+    {
+     "id": "EM",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

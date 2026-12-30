@@ -1,0 +1,630 @@
+{
+ "title": "Paper Covers Rock",
+ "treatment_acts": [
+  2,
+  3,
+  4,
+  6,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "SAM",
+   "name": "Sam",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ED",
+   "name": "Ed, Sam's elder sister",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "LO",
+   "name": "Lola, Sam's daughter",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "GE",
+   "name": "Geoffrey, Lola's father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "GO",
+   "name": "Dr. Gold",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HO",
+   "name": "the psychiatric hospital and its discharge clinician",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KD",
+   "name": "Sam's illness and state of mind"
+  },
+  {
+   "id": "KL",
+   "name": "whether and when Sam may be with her daughter"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "SAM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Kindergarten-age Lola gets up, makes her own breakfast and finds her mother motionless in bed with a plastic bag tied round her head [enrich_1]; Sam had also taken pills [enrich_3].",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    },
+    {
+     "id": "LO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "for six weeks the child woke screaming, thinking she had killed her mother [dialogue]",
+    "she wanted both to wake up and not to wake up [dialogue]"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_stated"
+   ],
+   "evidence": "After a suicide attempt Sam spends about two months in psychiatric care [enrich_1; dialogue: \"It's been two months\"]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Tells Sam that her asking Ed to be involved shows \"how far she's come\", gives the diagnosis, says a long road remains"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "At the discharge a clinician tells her that Sam asked for Ed to be there, that she suffers from severe chronic depression with self-destructive ideations, and that at least six months of outpatient therapy lie ahead [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic"
+    },
+    {
+     "id": "SAM",
+     "role": "addressee"
+    },
+    {
+     "id": "ED",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "Two months later Sam is discharged from psychiatric care [enrich_1].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ED"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sam moves in with Ed in Manhattan under house rules [enrich_1; dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sam calls her \"sick, twisted\", and leaves for good [dialogue]"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "drug"
+   ],
+   "evidence": "She sees Dr. Gold, to whom she speaks of a first depression after her mother's death, of her pregnancy at nineteen, of Geoffrey, and of the attempt: she wanted both to wake up and not to wake up [dialogue].",
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Judges progress by medication: \"your meds are finally kicking in\" [dialogue].",
+    "Sam tells Gold she feels better and wants to see her daughter; he advises against haste, and she walks out on his advice [dialogue].",
+    "Discharge to outpatient therapy and medication is presented as a set course"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "ED"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Gold asks why she is collecting used plastic wrap, which Ed has reported finding in her drawer; Sam says it wrapped the muffins Ed brought to the hospital [dialogue].",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic"
+    },
+    {
+     "id": "GO",
+     "role": "addressee"
+    },
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sam accuses Ed of searching her things and says she is not crazy [dialogue]."
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sam tells Gold she feels better and wants to see her daughter; he advises against haste, and she walks out on his advice [dialogue].",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    },
+    {
+     "id": "SAM",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "Advises patience about Lola, points to the child's own state and suggests she check with Geoffrey [dialogue]."
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SAM"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Sam tells Gold she feels better and wants to see her daughter; he advises against haste, and she walks out on his advice [dialogue].",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SAM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sam answers \"I don't need your fucking permission\" and leaves [dialogue]."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She meets Geoffrey, who says he is suing for full custody, that she abandoned Lola, and that for six weeks the child woke screaming, thinking she had killed her mother [dialogue].",
+   "caused_by": [
+    1,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    },
+    {
+     "id": "SAM",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "SAM"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Back at Ed's, Ed admits she knew of the custody move; Sam calls her \"sick, twisted\", and leaves for good [dialogue].",
+   "caused_by": [
+    5,
+    10
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SAM"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sam goes to see Lola on a school outing, tells her she has to go away for a while, not to a hospital, and promises to come back soon [dialogue].",
+   "caused_by": [
+    9,
+    10,
+    11
+   ],
+   "purpose": [
+    "inform",
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    },
+    {
+     "id": "LO",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

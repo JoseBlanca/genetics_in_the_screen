@@ -1,0 +1,509 @@
+{
+ "title": "Catch the Heat",
+ "treatment_acts": [],
+ "participants": [
+  {
+   "id": "CK",
+   "name": "Checkers Goldberg (\"Cinderella Pu\")",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "HA",
+   "name": "Jason Hannibal",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "DO",
+   "name": "the doctor at the estate",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "UD",
+   "name": "the doctor in the United States",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "WO",
+   "name": "the women Hannibal sends to the United States",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "MR",
+   "name": "Maria",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PJ",
+   "name": "the smuggling of heroin in breast implants",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "KH",
+   "name": "that the implants are heroin"
+  },
+  {
+   "id": "IB",
+   "name": "larger breasts by implants would improve a dancer's career"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "the women believe they receive silicone implants but are filled with heroin",
+   "caused_by": [],
+   "purpose": [
+    "acquire",
+    "evade"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "HA"
+   ],
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected"
+    },
+    {
+     "id": "MR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"Maria was in pain. It had to be the surgery.\" [dialogue]",
+    "Jason Hannibal (orders the operations; not a practitioner)",
+    "Cosmetic breast implants: a known procedure in cosmetic surgery"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "UD"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "in the United States a doctor tells them they have an infection, takes out the heroin and puts in silicone [dialogue]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire",
+    "evade"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "HA"
+   ],
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"without the girls ever knowing\" [dialogue]"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Maria, whom Hannibal is about to send to the United States, says she must first go to hospital to see her doctor; Hannibal tells his men to make sure she does not get there [dialogue].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade",
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Her body washes ashore, raped, with her breasts mutilated [dialogue][enrich_2].",
+    "Hannibal's man Dozu arrives with flowers and attacks her [dialogue]."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Hannibal tells Cinderella she would do better in the United States with larger breasts and advises implants; she says she will think about it [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CK",
+     "role": "addressee"
+    },
+    {
+     "id": "IB",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "She insists on going through with it as bait"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CK"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She works out the scheme: the women believe they receive silicone implants but are filled with heroin",
+   "caused_by": [
+    1,
+    3,
+    4
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KH",
+     "role": "topic"
+    },
+    {
+     "id": "MR",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor and nurses are ready to operate; she asks what is inside the implants and is told silicone [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CK",
+     "role": "addressee"
+    },
+    {
+     "id": "KH",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "She works out the scheme"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A surgeon and nurses prepare to operate on Cinderella; the operation is not carried out [dialogue].",
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "acquire",
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "HA"
+   ],
+   "patients": [
+    {
+     "id": "CK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "She insists on going through with it as bait, over Waldo's objections"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "PO",
+    "CK"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "device"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Police storm the estate and Checkers fights her guard [dialogue].",
+   "caused_by": [
+    5,
+    7
+   ],
+   "purpose": [
+    "contain",
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PJ",
+     "role": "affected"
+    },
+    {
+     "id": "HA",
+     "role": "affected"
+    },
+    {
+     "id": "CK",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "She learns she has been promoted to head the western division"
+   ]
+  }
+ ]
+}

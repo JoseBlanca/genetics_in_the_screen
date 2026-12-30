@@ -1,0 +1,18 @@
+{
+  "imdb_id": "tt18413900",
+  "treatments": [
+    {"id": "T1", "remedy": "care by Aunt Mei with gene induction solution", "recipients": ["WQ"], "orders": [10], "care": ["genetic"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "taken", "pay_crime": "nobody", "pay_note": [], "pay_risk": "deceived", "weight": "main", "evidence": {"benefit": "\"Only if we continue injecting gene induction solution can we live\", and she is alive at the end to report the evidence and close the story.", "harm": "No damage from the solution is told; she fights on and narrates the close.", "pay": "The subjects must 'continue injecting' the solution, which the enrichment takes as the serum that Medusa tries on abducted people."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "pay_test: the files do not say outright that the solution and Medusa's serum are the same; the alternative is unclear, with pay_risk not_told.",
+    "pay_crime: people 'can do anything illegal' for the drug, but nobody harmed for hers is named; the alternative is unclear.",
+    "benefit rests on a subject's line and on her survival; the alternative is not_told.",
+    "Medusa's injection of the serum (4, 5) is not a treatment: it is meant to make fighters."
+  ],
+  "adjudication": [
+    {"what": "T1 pay_test", "decision": "taken, as coder 1", "reason": "A subject says they must 'continue injecting' the solution, and the enrichment calls it the serum that must be injected repeatedly; that serum is tried on abducted people who signed nothing.", "sheet_settles_it": "no"},
+    {"what": "T1 pay_risk", "decision": "deceived, as coder 1", "reason": "It follows from pay_test: they were abducted, and forced counts as deceived.", "sheet_settles_it": "yes"}
+  ]
+}

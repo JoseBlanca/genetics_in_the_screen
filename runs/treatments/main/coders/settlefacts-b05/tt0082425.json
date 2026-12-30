@@ -1,0 +1,22 @@
+{
+  "imdb_id": "tt0082425",
+  "treatments": [
+    {"id": "T1", "remedy": "the psychiatrist's insults to a man threatening to jump from a roof", "recipients": ["LE"], "orders": [4], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "not_told", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "against_will", "risk": "not_told", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "A bystander says 'He shamed him down', but the man comes down by falling and what becomes of him is not told.", "harm": "He attacks Brand and a firefighter and they fall; no injury or death is told.", "pay": "The firefighter falls through what the recipient does, and no loss is told."}},
+    {"id": "T2", "remedy": "the psychiatrist's taped session with Tony in the county jail", "recipients": ["TO"], "orders": [5], "care": ["psychiatric"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["abuse"], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "deceived", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "Tony changes into a wolf in front of Brand and is still a werewolf at the end.", "harm": "Brand tries to get his body by a paper he tells him not to read, and means to skin him, but Tony escapes unhurt.", "pay": "The files point to nobody who pays."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T2 is added, since order 5 is not in treatment_acts; it could be left out as an assessment with no claim to heal, and T1 would then be main.",
+    "T1 benefit: yes is the alternative, from the bystander's words.",
+    "T1 stance: not_stated is the alternative, as 'Can I get another doctor, please?' rejects this carer rather than all care."
+  ],
+  "adjudication": [
+    {"what": "T2, whether to add it", "decision": "added", "reason": "Jack offers Tony 'the services of America's greatest abnormal psychiatrist', the session is held, and the files tell what comes of it and what Tony thinks of such a doctor.", "sheet_settles_it": "no"},
+    {"what": "T2 orders, orders 6 and 7", "decision": "left out of the treatment", "reason": "Asking for his body and the hypodermic to skin him are not done to heal; the deceit over the paper stands as evidence of the breach.", "sheet_settles_it": "yes"},
+    {"what": "T1 benefit and lasts", "decision": "not_told, not_applicable", "reason": "The bystander's joke does not say that he was saved: he falls from the roof, and his state afterwards is not told.", "sheet_settles_it": "no"},
+    {"what": "T1 died", "decision": "not_told", "reason": "A fall from a roof points to a possible death, and the files do not say how it ends.", "sheet_settles_it": "yes"},
+    {"what": "T1 risk", "decision": "not_told", "reason": "The insults lead to a fall, so the story shows a danger, and the files do not show what he knew of it.", "sheet_settles_it": "no"},
+    {"what": "weight", "decision": "T2 main, T1 minor", "reason": "Tony is the protagonist and Brand's hold on him drives the last part, while the scene on the roof only introduces Brand.", "sheet_settles_it": "yes"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "imdb_id": "tt12280196",
+  "treatments": [
+    {"id": "T1", "remedy": "the doula Bea's birth preparation and home delivery", "recipients": ["HA", "MI"], "orders": [5, 13], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "yes", "stance": "agreed", "risk": "accepted", "familiar": "disputed", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "Bea coaches her through an early labour and delivers a healthy girl, whose birthday closes the film.", "harm": "The device gives her a shock and the pain session goes on when she says stop, but mother and child are well afterwards.", "pay": "Jade's attacks on Bea and Joe are made to take the baby, not for the care."}},
+    {"id": "T2", "remedy": "the doula Riley's care of Jade's pregnancy", "recipients": ["JA", "LB"], "orders": [1], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "disputed", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "Riley could not arrive in time for the early labour and the baby died.", "harm": "Jade says that Riley left her baby to die; Hailey answers that it was a miscarriage nobody could have prevented.", "pay": "Jade kills Riley in revenge, not to get or protect the care."}},
+    {"id": "T3", "remedy": "foot surgery under anaesthetic, given to Hailey's mother", "recipients": ["other_person"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "yes", "harm_from": "remedy", "died": "yes", "death_meant": "no", "other_end": [], "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_told", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "She dies in the operation.", "harm": "Hailey fears hospitals because her mother died from the anaesthetic in foot surgery.", "pay": "The files point to nobody."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 breach: Bea keeps back that Hailey is her first client, giving clients' privacy as the reason for no references; the alternative is not_shown, since she says so when asked.",
+    "T1 stance: in labour Hailey asks for the hospital and is overruled; she agreed for most of it.",
+    "T1 joins preparation and delivery, although Bea is dismissed in between; the alternative is two treatments.",
+    "T2 harm: Jade blames the carer's absence; the alternative is yes, from the carer.",
+    "T2 stance: Jade is Riley's client, but nothing more is said; the alternative is not_stated.",
+    "T3 is not in treatment_acts and has no act: orders is [].",
+    "Joe's hospital care is not added: only a phone report of his condition is told."
+  ],
+  "adjudication": [
+    {"what": "list: foot surgery of Hailey's mother", "decision": "added, as coder 1", "reason": "It was given and the files tell what came of it: she died from the anaesthetic, which is why Hailey fears hospitals. The sheet asks for no more, though it is told in one line.", "sheet_settles_it": "yes"},
+    {"what": "T2 stance", "decision": "agreed, as coder 2", "reason": "Jade was a client of the doula, and going to one's own care freely is agreed; nothing points to force or deceit.", "sheet_settles_it": "no"},
+    {"what": "T2 familiar", "decision": "disputed, as coder 1", "reason": "It is the same practice as in T1, which both coders give as disputed: a doula's care, used by others but doubted by Joe and scorned by Jade.", "sheet_settles_it": "no"}
+  ]
+}

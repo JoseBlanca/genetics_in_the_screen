@@ -1,0 +1,23 @@
+{
+  "imdb_id": "tt5989336",
+  "treatments": [
+    {"id": "T1", "remedy": "four years in the asylum, with medication", "recipients": ["AM"], "orders": [2, 5], "care": ["psychiatric"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "lost_later", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "The doctor tells Amy they have made 'fantastic progress', although there are incidents and nightmares, and she leaves; at the manor she sees the demon again and kills.", "harm": "No damage from the stay or the medication is told.", "pay": "The files point to nobody."}},
+    {"id": "T2", "remedy": "hypnosis with electric shocks and a butterfly formula", "recipients": ["AM"], "orders": [3], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "yes", "harm_from": "remedy", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_told", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "The voice promises that the caterpillar will emerge a butterfly, but no result of the sessions themselves is told.", "harm": "Niklaus recites the formula of the sessions and with it makes Amy kill her mother Jane.", "pay": "Jane dies by what the recipient does once treated, which does not count; the files point to nobody else."}},
+    {"id": "T3", "remedy": "a day programme after leaving the asylum", "recipients": ["AM"], "orders": [4], "care": ["psychiatric"], "given": "refused", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "against_will", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "Amy declines it, so it never acts.", "harm": "It is never given.", "pay": "The files point to nobody."}},
+    {"id": "T4", "remedy": "her pills and bed, given by her mother after a panic at the manor", "recipients": ["AM"], "orders": [7], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "The files do not say whether the pills calm her.", "harm": "No damage from the pills is told.", "pay": "The files point to nobody."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 benefit: the progress is only the doctor's word, with incidents and nightmares; alternatives no or not_told.",
+    "T2 harm: how Niklaus knows the formula is not explained; alternative not_shown, laying it all on him.",
+    "T2 stance: she grunts at the shocks and no asking of consent is heard; alternative against_will.",
+    "T4 could be part of T1, as the same medication carried on."
+  ],
+  "adjudication": [
+    {"what": "T1 benefit (and lasts)", "decision": "yes, lost_later", "reason": "The sheet accepts the word of somebody the story lets us believe, and the doctor speaks of fantastic progress while admitting the incidents; the return of the visions afterwards goes in lasts.", "sheet_settles_it": "no"},
+    {"what": "act 7, the pills at the manor: own treatment or part of T1", "decision": "a treatment of its own (T4)", "reason": "Another carer gives it, on another occasion, and its result is not that of the stay; one course of care is the same carer with the same patient.", "sheet_settles_it": "no"},
+    {"what": "T2 benefit", "decision": "not_told", "reason": "No result of the sessions themselves is told, and benefit = no needs a sign that they changed nothing.", "sheet_settles_it": "yes"},
+    {"what": "T2 orders", "decision": "[3]", "reason": "Niklaus's use of the formula and the killing are consequences told in the harm, not acts that make up the treatment.", "sheet_settles_it": "yes"}
+  ]
+}

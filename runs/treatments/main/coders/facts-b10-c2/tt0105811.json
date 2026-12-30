@@ -1,0 +1,19 @@
+{
+ "imdb_id": "tt0105811",
+ "treatments": [
+  {"id": "T1", "remedy": "psychiatric sessions with Ann, with tranquillizers prescribed", "recipients": ["EV"], "orders": [3, 6], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "The files describe the sessions but never say whether Eve is better or no better for them.", "harm": "Eve feels jilted when Ann proposes to review their work and takes the tapes; no lasting damage by the care is told, and her death is a murder by Leo, not the suicide Ann first blames herself for.", "pay": "Nobody loses anything for Eve's treatment."}},
+  {"id": "T2", "remedy": "psychiatric sessions with Ann, with free association", "recipients": ["JO"], "orders": [4], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "Ann changes his day and proposes more sessions; no effect on him is told.", "harm": "He accuses Ann of helping to frame him, but she refused his notes to the police; his fall comes from the police pursuit, not the sessions.", "pay": "Nobody loses anything for it."}},
+  {"id": "T3", "remedy": "Leo's taped therapy of Ann when she was a medical student", "recipients": ["AN"], "orders": [1, 2, 15], "care": ["psychological"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "not_understood", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "She wants to resume therapy with him and nobody else, but no good that it did is told.", "harm": "On the tapes Leo says he has fallen in love with her; years later he tries to drown her, but she escapes and is well at the end, flying solo.", "pay": "Leo kills Eve over Ann's tapes and out of obsession, not to get or keep a treatment."}}
+ ],
+ "left_out": [9],
+ "beyond_six": [],
+ "doubts": [
+  "T3 is not in treatment_acts (order 1 is in the acts); added because the tapes tell what came of it.",
+  "T3 harm: could be yes/carer, since the obsession born in the therapy ends in the attempt to drown her; coded not_shown because the attack comes years after and she ends well.",
+  "T3 stance: could be agreed; coded deceived_or_not_told because Leo's love was kept from her.",
+  "T3 care: could be psychiatric; sources differ on Leo's profession, the dialogue says therapist.",
+  "T3 pay_crime: could be taken (Eve, Morgenstern) if the killings are read as protecting the therapy.",
+  "T1 breach: rests on Ann spying on the lover, dating him and ending the work without saying why.",
+  "Order 9 (refusing the notes to the police) left out as confidentiality, not care; it could belong to T1 and T2."
+ ]
+}

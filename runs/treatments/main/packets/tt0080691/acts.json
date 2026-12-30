@@ -1,0 +1,473 @@
+{
+ "title": "The Inventor",
+ "treatment_acts": [
+  2,
+  3,
+  8
+ ],
+ "participants": [
+  {
+   "id": "JA",
+   "name": "Jakob Nüssli",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "engineer",
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MA",
+   "name": "Martha",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PH",
+   "name": "Philipp Nüssli, Jakob's brother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "HA",
+   "name": "Dr Haberli",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "CO",
+   "name": "the municipal council and its mayor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "PS",
+   "name": "the asylum's pastor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SE",
+   "name": "Seppli, son of Jakob and Martha",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KJ",
+   "name": "whether Jakob is mad"
+  },
+  {
+   "id": "KD",
+   "name": "the council's decision to remove Jakob"
+  },
+  {
+   "id": "PC",
+   "name": "locking a person up in the asylum"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Jakob loses an index finger and collects 1,000 francs of insurance for it, and leaves the factory, which makes ammunition boxes.",
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "How the finger is lost is not shown in words; the doctor's remark says he cut it off."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "Dr Haberli's opinion, relayed by a relative, is that the self-injury may be a sign of madness and that Jakob should be observed; the council decides on his removal; Jakob is taken to the asylum.",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PH"
+   ],
+   "patients": [
+    {
+     "id": "KJ",
+     "role": "topic"
+    },
+    {
+     "id": "JA",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "His relative (apparently his brother Philipp) tells Martha that Jakob is sick, like their father before he became depressed, that a Dr Haberli of the asylum says cutting off a finger may show madness, and that Jakob should be watched or locked up; Martha refuses and says she is his wife.",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KJ",
+     "role": "topic"
+    },
+    {
+     "id": "MA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "that Jakob should be watched or locked up; Martha refuses and says she is his wife.",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PC",
+     "role": "topic"
+    },
+    {
+     "id": "MA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "\"Do you want him locked up? Put in the asylum? Your own brother?\"",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PC",
+     "role": "topic"
+    },
+    {
+     "id": "PH",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "CO",
+    "PS"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "The council and the asylum's pastor decide that Jakob should be removed for the safety of Martha and of his son Seppli.",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Jakob's consent is not asked in the lines; Martha objects"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "while he is away the mayor comes to tell Martha of the council's decision.",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic"
+    },
+    {
+     "id": "MA",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "He is taken to the asylum \"just for an investigation... until you're well again\".",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect",
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

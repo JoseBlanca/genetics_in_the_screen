@@ -1,0 +1,126 @@
+{
+  "imdb_id": "tt4935110",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "Dr. Byun's means of turning Gu back from a fish into a man",
+      "recipients": ["GU"],
+      "orders": [8, 15],
+      "care": ["medical"],
+      "given": "refused",
+      "benefit": "no",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "yes",
+      "lasts": "not_applicable",
+      "stance": "against_will",
+      "risk": "not_applicable",
+      "familiar": "not_told",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "It is never given: Gu, told of it, chooses to live as a fish and walks into the ocean.",
+        "harm": "It is never given, so it does no damage; for long Byun kept from Gu that he \"could've turned you back since the beginning\".",
+        "pay": "The files point to nobody who loses anything for the way back; the experiments on Gu are on the recipient."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "attempts of several doctors to find the cause of Gu's change and treat it",
+      "recipients": ["GU"],
+      "orders": [7],
+      "care": ["medical"],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "not_told",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The doctors find no cause and give up, others offer their expertise and fail: \"Untreatable.\"",
+        "harm": "No damage from these attempts is told.",
+        "pay": "The files point to nobody who loses anything for it."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "healing by prayer in a church",
+      "recipients": ["GU"],
+      "orders": [],
+      "care": ["other"],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "not_told",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Gu is still a fish to the end of the story.",
+        "harm": "No damage from the prayer is told.",
+        "pay": "The files point to nobody who loses anything for it."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 breach: the alternative is not_shown, if Byun is taken as Gu's experimenter and not his carer.",
+    "T1 care: what the way back is made of is not told; the alternative is genetic.",
+    "T2 is added with order 7, which is not in the list; T3 is added with no orders, and its result is taken from Gu staying a fish.",
+    "The protein trial and the experiments on Gu are not entered: nobody presents them as a treatment."
+  ],
+  "adjudication": [
+    {
+      "what": "T2, orders",
+      "decision": "[7]",
+      "reason": "Order 7 tells these very attempts (\"others offer their expertise and fail\") with the purpose of healing, and the sheet asks to use the orders of other acts if they fit.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "healing by prayer in the church (coder 1's T3), in the list or not",
+      "decision": "entered, with benefit no",
+      "reason": "A rite done to heal counts, and it was given; what came of it is seen in Gu remaining a fish, though the files do not say so of the prayer itself.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "what": "emergency room after the hanging attempt (coder 1's T4), in the list or not",
+      "decision": "not entered",
+      "reason": "The files tell only the finding that it was not life threatening, neither a result of any care nor an opinion of it, so it does not meet the condition for adding a treatment.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

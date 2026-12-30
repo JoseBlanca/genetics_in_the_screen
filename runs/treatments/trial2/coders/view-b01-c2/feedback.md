@@ -1,0 +1,8 @@
+# Feedback, view-b01-c2
+
+- **Treatments planned but not shown** (Vinodhaya Sitham T2, Quills T3). The sheet covers a treatment "told in a line", not one that is advised, arranged or refused and never given. I judged how it is spoken of and by whom: positive for the brain stimulation the doctor recommends, negative for the chair and leeches the abbé rejects.
+- **Bad conditions of care: from the treatment or around it?** (55 Steps T3). Eleanor recovers, but is put in the wrong wing out of prejudice. "What a carer does through the care" counts and "what only happens around it" does not; this falls between the two. I chose mixed.
+- **Works that reject every option** (Lunacy T3, T4, T6). The prologue condemns both methods, yet the plot makes one far worse. The sheet does not say whether a treatment is judged by itself or against its rival in the story. I chose mixed for the free regime, and negative for Jean's own stay, since nothing good comes to him from it. The same regime therefore has two values, which another coder may not accept.
+- **A practitioner's portrayal as evidence** (Quills T2). The files do not describe the treatment, only the doctor's line and his villainy. The sheet says to judge the treatment and not the profession or the people, but here little else shows the view. `cannot_tell` was the alternative.
+- **Background treatments with a hinted success** (The Seven-Per-Cent Solution T2). "He thought her cured" is a character's belief, not clearly the work's view. I chose neutral.
+- **Second answer.** It never differed from the first in my six works, not even where others pay (Lunacy T3 and T6), because what remained was still mixed.

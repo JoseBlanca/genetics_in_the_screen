@@ -1,0 +1,6 @@
+- tt10887736 Trip: `runs/treatments/main/packets/tt10887736/`
+- tt0432021 Resident Evil: Extinction: `runs/treatments/main/packets/tt0432021/`
+- tt0183355 Killing Moon: `runs/treatments/main/packets/tt0183355/`
+- tt1181919 20th Century Boys 3: Redemption: `runs/treatments/main/packets/tt1181919/`
+- tt0076361 Mansion of the Doomed: `runs/treatments/main/packets/tt0076361/`
+- tt2243399 Manasaare: `runs/treatments/main/packets/tt2243399/`

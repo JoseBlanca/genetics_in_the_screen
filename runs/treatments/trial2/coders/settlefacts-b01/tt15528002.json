@@ -1,0 +1,23 @@
+{
+  "imdb_id": "tt15528002",
+  "treatments": [
+    {"id": "T1", "remedy": "ninety more days of life granted by Time after the fatal accident", "recipients": ["PA"], "orders": [4], "care": ["other"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "lost_later", "stance": "agreed", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "main", "evidence": {"benefit": "He gets up in the hospital after all his vital signs were down, and dies when the days are over.", "harm": "He is up and well enough to decline observation and return to his life.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T2", "remedy": "treatment in the United States, with deep brain stimulation, arranged for Parkinson's disease", "recipients": ["EA"], "orders": [11], "care": ["medical"], "given": "not_told", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor", "evidence": {"benefit": "Reports are sent and a visa applied for, but whether she is treated is not shown.", "harm": "Nothing is told of the treatment being done.", "pay": "Only its high cost in money is mentioned."}},
+    {"id": "T3", "remedy": "transplants of Parasuram's organs to five people", "recipients": ["RE"], "orders": [14], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "not_stated", "familiar": "ordinary", "pay_supply": "given", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": ["mindless_only"], "weight": "minor", "evidence": {"benefit": "The closing text says five people have been given a new lease of life.", "harm": "The closing text presents the five as living anew.", "pay": "Parasuram asked beforehand that his body be given to the hospital, and the organs are taken after he is declared brain dead."}}
+  ],
+  "left_out": [],
+  "doubts": [
+    "T1 is added: order 4 is not in treatment_acts. A supernatural reprieve might not be counted as a treatment; then the main one would be T2 or T3.",
+    "T3 pay_note could be [], as the donor decided while conscious.",
+    "T3 lasts: yes from the closing text; alternative not_told.",
+    "T2 familiar: ordinary for 'very common in USA'; alternative new, as it is also called an advanced treatment.",
+    "Easwari's medicines at home are not added: she is said to be stable, but what was given is hardly told.",
+    "The abortion pills (order 1) are not added: nothing gives them a healing or protective purpose."
+  ],
+  "adjudication": [
+    {"what": "whether Time's grant of ninety days (order 4) is a treatment", "decision": "added as T1", "reason": "The sheet counts anything done to protect somebody's body, whoever does it; it is given, and the files tell that he revives and later dies. The sheet does not say whether a supernatural reprieve is a remedy.", "sheet_settles_it": "no"},
+    {"what": "weight", "decision": "main is T1, the grant of days; the stimulation is minor", "reason": "Once it is counted, the whole story hangs on the grant, while the stimulation is only being arranged.", "sheet_settles_it": "yes"},
+    {"what": "T3 (transplants) no_harm_sign", "decision": "unharmed", "reason": "The text that five people have a new lease of life says that the recipients are well.", "sheet_settles_it": "yes"},
+    {"what": "T3 (transplants) pay_note", "decision": "mindless_only", "reason": "The only one who pays is a brain-dead body when the organs are taken, which is what the words of the sheet describe; it does not say what to do when he agreed earlier as a person.", "sheet_settles_it": "no"}
+  ]
+}

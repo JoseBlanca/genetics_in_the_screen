@@ -1,0 +1,174 @@
+{
+  "imdb_id": "tt19899752",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "DNA vaccine against fish disease, given to the farmed salmon",
+      "recipients": [
+        "SM"
+      ],
+      "orders": [
+        2,
+        3
+      ],
+      "care": [
+        "genetic"
+      ],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "yes",
+      "harm_from": "remedy",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "not_applicable",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "cannot_decide",
+      "risk": "unknown_to_all",
+      "familiar": "new",
+      "pay_supply": "given",
+      "pay_test": "nobody",
+      "pay_crime": "taken",
+      "pay_note": [],
+      "pay_risk": "deceived",
+      "weight": "main",
+      "evidence": {
+        "benefit": "The vaccinated salmon fall ill, and Moen says that Stefan worked to find out why the vaccine fails.",
+        "harm": "The frozen salmon contain the plague bacterium: 'The vaccine must have made the bacteria mutate in the salmon.'",
+        "pay": "Stefan pricks himself while vaccinating by hand and dies; refugees are secretly infected so that they are blamed instead of the vaccine."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "injection of the refugees, presented to Charlie as antibodies",
+      "recipients": [
+        "CO",
+        "RF",
+        "US"
+      ],
+      "orders": [
+        12
+      ],
+      "care": [
+        "genetic"
+      ],
+      "given": "yes",
+      "benefit": "no",
+      "harm": "yes",
+      "harm_from": "both",
+      "died": "not_told",
+      "death_meant": "no",
+      "other_end": [
+        "abuse"
+      ],
+      "no_harm_sign": "not_applicable",
+      "breach": "yes",
+      "lasts": "not_applicable",
+      "stance": "deceived_or_not_told",
+      "risk": "deceived",
+      "familiar": "not_told",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Charlie 'was injected with what he thought were antibodies', but the injection infected him instead.",
+        "harm": "He is infected with Yersinia pestis by the injection, on an order to infect the refugees and blame them.",
+        "pay": "The files point to nobody but the recipients."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "medicine from a virus found in Charlie's blood that destroys the plague bacterium",
+      "recipients": [
+        "JO",
+        "NP"
+      ],
+      "orders": [
+        30,
+        31
+      ],
+      "care": [
+        "medical"
+      ],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "unharmed",
+      "breach": "not_shown",
+      "lasts": "yes",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "untested",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Johannes, who was dying of the plague, recovers, and the new Prime Minister announces the medicine.",
+        "harm": "Johannes recovers and lives with his family seven months later; no damage is told.",
+        "pay": "Charlie gives only a sample of blood; no loss to him is told, and Esther seeks the medicine of her own will, for her son."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 pay_supply: Stefan's fatal needle prick is counted as a cost of giving it, freely run; alternative nobody, as an accident.",
+    "T1 pay_crime: the infection of the refugees is counted as a crime to protect the vaccine; alternative nobody, if it only protects the politicians.",
+    "T1 died: the salmon are slaughtered on orders, and no death from the vaccine is hinted; alternative not_told.",
+    "T1 familiar: a new vaccine by a known kind of method; alternative untested.",
+    "T2 is added from act 12: Charlie was told it was antibodies; what the other refugees were told is not said.",
+    "T2 harm_from: both, because the carers infect on purpose; alternative remedy.",
+    "T3 is added from acts 30 and 31, which are outside treatment_acts.",
+    "T3 pay_supply: Esther is still confined and in the service of the state when the medicine is found; alternative taken.",
+    "Not added: the plague vaccine and antibiotic of act 24 and the human multi-vaccine of act 1, made but not told to be given to anybody, and the painkillers Charlie had in custody."
+  ],
+  "adjudication": [
+    {
+      "what": "T1 (salmon vaccine), orders",
+      "decision": "2 and 3, without 4",
+      "reason": "Act 4 is what the vaccine causes in the bacteria, not an act that makes up the treatment.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T1 (salmon vaccine), died",
+      "decision": "no",
+      "reason": "not_told needs a hint of death by the treatment; the files tell only of sick fish and of a slaughter on orders.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2 (injections to the refugees), recipients and orders",
+      "decision": "CO, RF and US; act 12 only",
+      "reason": "Act 12 lists Uma among those injected, and the comparison of the bacteria shows that she was infected on purpose. Act 29 only tells of it later.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2 (injections to the refugees), care",
+      "decision": "genetic",
+      "reason": "What is injected is material of the altered bacterium, which is genetic; medical is for any other care of the body.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T3 (medicine from the virus), pay_supply and pay_risk",
+      "decision": "nobody, not_applicable",
+      "reason": "Charlie gives a blood sample, which the sheet does not count as a loss. The threats to Esther were made for the vaccine, and she seeks this medicine herself; whether forced work for one remedy counts for the next is not said in the sheet.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "what": "vaccine and antibiotic prepared by Esther (T4 of coder 1)",
+      "decision": "not included",
+      "reason": "It is not in treatment_acts, and the sheet adds a treatment only when it is given, tried or refused; here it is only prepared.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

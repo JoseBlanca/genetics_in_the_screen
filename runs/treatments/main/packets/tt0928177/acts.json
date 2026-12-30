@@ -1,0 +1,602 @@
+{
+ "title": "One Out of Two",
+ "treatment_acts": [
+  2,
+  7,
+  9
+ ],
+ "participants": [
+  {
+   "id": "LO",
+   "name": "Lorenzo Maggi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "legal"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "GI",
+   "name": "Giovanni",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "TR",
+   "name": "Tresy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SI",
+   "name": "Silvia",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DR",
+   "name": "the hospital doctors",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "HN",
+   "name": "the head of neurosurgery",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KL",
+   "name": "what Lorenzo has: whether he has a malignant tumour"
+  },
+  {
+   "id": "KG",
+   "name": "Giovanni's brain cancer"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "His neighbour in the ward is Giovanni, a truck driver who has had several operations for brain cancer and whose tumour has grown back",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Surgeons have operated on him several times; the tumour grows back; emergency surgery and intensive care",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Biopsy, brain surgery, anaesthetic, anti-epileptics, intensive care: handled as ordinary hospital practice"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "GI"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Giovanni gets no visitors and has not told his former wife and daughter",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TR",
+     "role": "addressee"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "In the street, talking with Paolo, Lorenzo collapses",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination",
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "it was a brain biopsy, and the doctors fear a tumour; he is kept in the neurosurgery ward to await the result",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "source"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Lorenzo cannot taste or smell, which is put down to the anaesthetic",
+    "reads symptoms into himself, and his relationship with Silvia breaks down"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lorenzo wants the illness kept secret: officially he has flu",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He is discharged to wait for the results, with anti-epileptic drugs to take and the advice not to look up tumours on the Internet",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Back home he resents being treated as a \"poor thing\" [dialogue], reads symptoms into himself, and his relationship with Silvia breaks down; she leaves the flat",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "nursing"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he finds that Giovanni has had emergency surgery and is in intensive care",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Whether Giovanni survives is not stated."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he tells her about his biopsy and then that her father is ill; she is angry, saying her father beat her mother",
+   "caused_by": [
+    3,
+    9
+   ],
+   "purpose": [
+    "inform",
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TR",
+     "role": "addressee"
+    },
+    {
+     "id": "KG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "persuades her to come to Genoa despite her mother's objection"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At the hospital Giovanni wakes and sees his daughter",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "persuades her to come to Genoa despite her mother's objection"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "HN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The doctor has not yet read them and they read them together [dialogue]. The result is negative: Lorenzo is in the \"one of two\" whose tumours are benign and survivable",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

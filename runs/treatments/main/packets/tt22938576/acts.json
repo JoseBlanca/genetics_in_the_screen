@@ -1,0 +1,662 @@
+{
+ "title": "The Lost Patient",
+ "treatment_acts": [
+  3,
+  4,
+  5,
+  7,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "TH",
+   "name": "Thomas Grimaud",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "AN",
+   "name": "Anna Kieffer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "NU",
+   "name": "the nurse who opposes Anna",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PA",
+   "name": "Betty and Marc, Thomas's parents",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DY",
+   "name": "Dylan, Thomas's cousin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "LA",
+   "name": "Laura, Thomas's sister",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "BA",
+   "name": "Bastien",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KM",
+   "name": "what happened on the night of the killings, and who did it"
+  },
+  {
+   "id": "KL",
+   "name": "that Laura died before Thomas was born"
+  },
+  {
+   "id": "KC",
+   "name": "what Thomas's childhood made of him"
+  },
+  {
+   "id": "ID",
+   "name": "a patient led to remember by himself, his delusion left uncorrected, comes to the truth and is helped by it"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "after being accused of killing the dog and pushed out of the room, Thomas shot his father, his mother and Dylan (whom he also strangled) and then stabbed himself",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PA",
+     "role": "affected"
+    },
+    {
+     "id": "DY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The last memories show what happened"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "and then stabbed himself",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Thomas, 16, found near death with a knife in his stomach."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "The psychologist Anna Kieffer tells him what happened and that his sister Laura is missing",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Offers her hand when Thomas weeps"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Withholds what she knows (the sister's death) and questions him as if she were missing",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "protect",
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Anna says she was finding out whether he was responsible for his actions, and that telling him at once risked losing him again."
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "she proposes to recover his memories in sessions, telling him not to force recall without her.",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Fragments return",
+    "Thomas has panic attacks, sees the hooded man in the hospital, and is sedated at night by a nurse.",
+    "You left him with his delusions by making him think his sister's alive."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "Aim as she states it at the end: to find out whether Thomas was responsible for his actions.",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "source"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Anna tells Thomas that Laura had behavioural problems and then that he was a child his traumatized parents did not see and who turned his suffering into violence.",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Thomas, now able to walk, sees Anna with a nurse in the car park, stops trusting her and attacks Bastien while saying they must leave.",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The nurse says he nearly killed Bastien."
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "From the beginning, you've gone about him all wrong.",
+   "caused_by": [
+    4,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Says of Thomas \"He's a monster.\" and demands that he be told his sister is dead"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Anna says she was finding out whether he was responsible for his actions, and that telling him at once risked losing him again.",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NU",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "defends his right to treatment and to be heard"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "The nurse, arguing with Anna, says Thomas's sister was hit by a car before he was born and that Anna fed his delusion that she was alive",
+   "caused_by": [
+    4,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "addressee"
+    },
+    {
+     "id": "KL",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "The confrontation that forces the truth on Thomas goes"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "The last memories show what happened: after being accused of killing the dog and pushed out of the room, Thomas shot his father, his mother and Dylan",
+   "caused_by": [
+    5,
+    11
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "source"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

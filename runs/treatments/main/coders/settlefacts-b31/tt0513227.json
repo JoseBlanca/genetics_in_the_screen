@@ -1,0 +1,22 @@
+{
+  "imdb_id": "tt0513227",
+  "treatments": [
+    {"id": "T1", "remedy": "sessions of Scratchansniff with Yakko, Wakko and Dot, together and one by one (puppet, inkblots, questions, word association)", "recipients": ["YA", "WA", "DO"], "orders": [3, 4, 6], "care": ["psychiatric", "psychological"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "At the end of his account he says that they are still not dezanitized.", "harm": "The three go on joking and playing as before.", "pay": "Scratchansniff loses his hair and his calm, but that is what the recipients do to him."}},
+    {"id": "T2", "remedy": "sessions of Scratchansniff with film stars over years", "recipients": ["ST"], "orders": [1], "care": ["psychiatric", "psychological"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "He calls himself one of the most successful psychoanalysts in Hollywood, but no effect on a star is told.", "harm": "He tells his listener what named stars told him, but no damage to them is told.", "pay": "The files point to nobody."}},
+    {"id": "T3", "remedy": "Scratchansniff's talk with the listener whom he calls doctor, who gives him a diagnosis", "recipients": ["SC"], "orders": [7, 8, 9], "care": ["psychological"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "He is told that he has acute Warneritis and screams; what comes of the talk is not told.", "harm": "The scream is distress at the diagnosis, and no damage is told.", "pay": "The files point to nobody."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 is not in treatment_acts; added with acts 3, 4 and 6 because it is given and its failure is told.",
+    "T1 stance: they are not asked and they mock him, but no refusal is told; the alternative is against_will.",
+    "T2 breach: he retells what named stars confided, but to somebody he consults as a doctor; the alternative is not_shown.",
+    "T3 care: the listener is called doctor and gives a diagnosis, but the files do not say what he or she is; the alternative is psychiatric."
+  ],
+  "adjudication": [
+    {"what": "T1 and T2 care", "decision": "psychiatric and psychological", "reason": "The files call him both a psychiatrist and a psychoanalyst, the sheet puts the one under psychiatric and the other under psychological, and the slot takes more than one value.", "sheet_settles_it": "no"},
+    {"what": "T1 orders", "decision": "3, 4 and 6", "reason": "Act 7 is his telling the listener that it failed; it belongs to the talk with the listener (T3) and is no part of the sessions.", "sheet_settles_it": "yes"},
+    {"what": "T1 pay_supply and pay_risk", "decision": "nobody and not_applicable", "reason": "His lost hair and nerves are effort, worry and what the recipients do to him, not something that the treatment is made of or takes from him to be given.", "sheet_settles_it": "no"},
+    {"what": "T2 breach", "decision": "yes", "reason": "He says that the stars told him their secrets and then retells the sessions of named stars; telling what was confided is a breach even when no damage is told.", "sheet_settles_it": "no"}
+  ]
+}

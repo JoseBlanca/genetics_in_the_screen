@@ -1,0 +1,153 @@
+{
+  "imdb_id": "tt0928177",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "Giovanni's earlier operations for brain cancer",
+      "recipients": [
+        "GI"
+      ],
+      "orders": [
+        2
+      ],
+      "care": [
+        "medical"
+      ],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "lost_later",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Giovanni says of the tumour 'They say it's grown back, that's unusual', so it had been removed before it returned.",
+        "harm": "He shows his scar, but no damage from the operations is told.",
+        "pay": "Nobody else loses anything for it."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "Giovanni's emergency brain surgery and intensive care",
+      "recipients": [
+        "GI"
+      ],
+      "orders": [
+        9
+      ],
+      "care": [
+        "medical"
+      ],
+      "given": "yes",
+      "benefit": "yes",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_told",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "After the emergency operation Giovanni wakes in the hospital and sees his daughter; whether he survives in the end is not stated.",
+        "harm": "No damage from the surgery is told.",
+        "pay": "Nobody else loses anything for it."
+      }
+    },
+    {
+      "id": "T3",
+      "remedy": "Lorenzo's hospital care after his collapse: biopsy, anti-epileptic drugs and rest",
+      "recipients": [
+        "LO"
+      ],
+      "orders": [
+        5,
+        7
+      ],
+      "care": [
+        "medical"
+      ],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "A doctor says that medication will very probably take care of it and the result is benign, but nothing says what the drugs did for him.",
+        "harm": "He loses taste and smell for a time, put down to the anaesthetic; no notable damage is told.",
+        "pay": "Nobody else loses anything for it."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 and T2 could be one course of care by the same doctors; they are split because the result changes.",
+    "T1 benefit: 'grown back' read as a benefit lost later; alternative 'no', since the cancer was not cured.",
+    "T2 benefit: waking after emergency surgery is taken as being saved for the moment; alternative not_told.",
+    "T3 breach: the doctors tell him little and he has to demand the truth, but no concealment is clearly told; alternative 'yes'.",
+    "Main: T3 drives the plot, though the drugs themselves weigh little; alternative T2, which leads to the search for the daughter.",
+    "Not added: the teacher's two bowel operations, whose result is not told."
+  ],
+  "adjudication": [
+    {
+      "what": "T1 (Giovanni's earlier operations), benefit and lasts",
+      "decision": "yes, lost_later",
+      "reason": "A benefit of no needs a sign that the treatment changed nothing; a tumour that has 'grown back', which is called unusual, had been removed, and lost_later exists for this case.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2 (Giovanni's emergency surgery), benefit and lasts",
+      "decision": "yes, not_told",
+      "reason": "He wakes from intensive care and sees his daughter, which is what emergency surgery is for; that his later fate is unknown belongs in lasts. The sheet does not say whether surviving the moment is enough.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "what": "T3 (Lorenzo's hospital care), the biopsy and act 5",
+      "decision": "included, orders 5 and 7",
+      "reason": "The same doctors treat the same patient, which is one course of care, and act 5 has healing among its purposes. The sheet does not say what to do with a diagnostic operation.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "what": "weight",
+      "decision": "main is T3, Lorenzo's care",
+      "reason": "The biopsy and the wait at home that follows carry the whole plot of the protagonist; Giovanni's surgery serves the second story.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

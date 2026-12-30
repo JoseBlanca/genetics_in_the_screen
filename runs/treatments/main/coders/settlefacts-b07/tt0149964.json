@@ -1,0 +1,176 @@
+{
+ "imdb_id": "tt0149964",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "emergency care and transport on the ambulance calls",
+   "recipients": [
+    "PA"
+   ],
+   "orders": [
+    1
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "not_told",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "yes",
+   "lasts": "not_applicable",
+   "stance": "not_stated",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "main",
+   "evidence": {
+    "benefit": "What becomes of the patients after most calls is not told; 'We save people's lives' is only said in a quarrel over pay.",
+    "harm": "Tom tags a living casualty as dead, but no damage from the error is told.",
+    "pay": "The files point to nobody who loses anything for the care."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "Jimmy's emergency care, with a drug, of the man passed out at the party",
+   "recipients": [
+    "PM"
+   ],
+   "orders": [
+    4
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "not_told",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "cannot_decide",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "The files say that Jimmy treats him and not how he is afterwards.",
+    "harm": "No harm to the man is told.",
+    "pay": "Jimmy takes the organiser's drugs for his own gain and not for the treatment."
+   }
+  },
+  {
+   "id": "T3",
+   "remedy": "Anacin given to the elderly man with chest pain",
+   "recipients": [
+    "EC"
+   ],
+   "orders": [
+    6
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "not_told",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "yes",
+   "lasts": "not_applicable",
+   "stance": "deceived_or_not_told",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "What becomes of the man is not told.",
+    "harm": "He is robbed during the call, but no damage to body, mind or life is told.",
+    "pay": "The theft is for Jimmy's gain and falls on the patients themselves; the files point to nobody who pays for the care."
+   }
+  },
+  {
+   "id": "T4",
+   "remedy": "help for the man who overdoses at the drug house",
+   "recipients": [
+    "OD"
+   ],
+   "orders": [
+    11
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "stopped",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "cannot_decide",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "Jimmy forces Tom to leave without helping, so no care is given.",
+    "harm": "The danger comes from the overdose, and his fate is not told.",
+    "pay": "The files point to nobody who loses anything for it."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T1 benefit: not_told; alternative yes, if 'We save people's lives' is believed",
+  "T1 breach: yes because act 1 says that patients are cheated or robbed, and a review tells that Jimmy exposes an unconscious patient; alternative not_shown, keeping the theft to T3",
+  "T3 stance: the man is told it is heartburn while Jimmy robs the house; alternative not_stated",
+  "T4 breach: abandoning the man is coded as stopped and not as a betrayal; alternative yes",
+  "Not added: the restraint of the man off his medication (result not told, taken as part of the calls in T1), the drugs supplied to Gramps (no claim to heal in the files), and the place to get clean that Elizabeth urges on Tom (only named)"
+ ],
+ "adjudication": [
+  {
+   "what": "T2 (man passed out at the party) and T4 (man who overdoses), stance",
+   "decision": "cannot_decide in both",
+   "reason": "One has passed out and the other has overdosed and may die: they are in no state to take a stand, which says more than silence. The sheet names the value without defining it.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T3 (Anacin for the elderly man) and T4 (help for the overdose), familiar",
+   "decision": "ordinary in both",
+   "reason": "The files describe the ambulance work as routine emergency work done by ordinary crews, and say that nothing is presented as new; the Anacin is given as a matter of course.",
+   "sheet_settles_it": "yes"
+  }
+ ]
+}

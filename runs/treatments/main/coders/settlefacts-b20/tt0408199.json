@@ -1,0 +1,96 @@
+{
+  "imdb_id": "tt0408199",
+  "treatments": [
+    {
+      "id": "T1",
+      "remedy": "sessions with the clinic psychologist, with silence as a method",
+      "recipients": ["ER"],
+      "orders": [3, 4, 9],
+      "care": ["psychological"],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": [],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "not_stated",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "Only a hostile remark says that no progress can have been made; Sara tells of no result.",
+        "harm": "A pat on the shoulder damaged his trust in her, but no notable damage to him is told.",
+        "pay": "The files point to nobody who loses anything for the sessions."
+      }
+    },
+    {
+      "id": "T2",
+      "remedy": "long confinement in Lingberg Psychiatric Clinic, lately in a \"bunker\", with medication mentioned",
+      "recipients": ["ER"],
+      "orders": [2],
+      "care": ["psychiatric"],
+      "given": "yes",
+      "benefit": "not_told",
+      "harm": "not_shown",
+      "harm_from": "not_applicable",
+      "died": "no",
+      "death_meant": "no",
+      "other_end": ["control"],
+      "no_harm_sign": "silent",
+      "breach": "not_shown",
+      "lasts": "not_applicable",
+      "stance": "against_will",
+      "risk": "not_applicable",
+      "familiar": "ordinary",
+      "pay_supply": "nobody",
+      "pay_test": "nobody",
+      "pay_crime": "nobody",
+      "pay_note": [],
+      "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "He hears voices after his escape, but nothing says how he was before or whether the clinic changed anything.",
+        "harm": "Sara did not want the \"bunker\" for him, but no damage from it is told.",
+        "pay": "The files point to nobody who loses anything for it."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 harm: the damaged trust is not counted as notable harm; the alternative is yes, from the carer.",
+    "T1 breach: Sara tells Karsten how the sessions went; the alternative is yes.",
+    "T2 is not in treatment_acts; it is added because it is given and Sara judges the bunker; its stance is taken from his escape.",
+    "T2 benefit: the alternative is no, as he still hears voices.",
+    "Sara's talks with Kannick (order 10) are not entered: they serve to know what he saw."
+  ],
+  "adjudication": [
+    {
+      "what": "T1, breach",
+      "decision": "not_shown",
+      "reason": "What Sara tells Karsten is how the sessions went and her own mistake, not something Erkki confided; the pat on the shoulder is a clumsy gesture, not abuse or deceit.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "what": "T2, orders",
+      "decision": "[2]",
+      "reason": "The escape (order 5) is Erkki leaving the treatment, not an act that makes it up.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "what": "T2, benefit",
+      "decision": "not_told",
+      "reason": "A no needs a sign that it changed nothing; the files say that he hears voices but not how he was before or what the clinic treated.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

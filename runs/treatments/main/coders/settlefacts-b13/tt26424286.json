@@ -1,0 +1,102 @@
+{
+ "imdb_id": "tt26424286",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "life support and medicines for Freddie in his coma, until a son has them stopped",
+   "recipients": [
+    "FR"
+   ],
+   "orders": [
+    4,
+    11
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "lost_later",
+   "stance": "cannot_decide",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "main",
+   "evidence": {
+    "benefit": "'The doctors said the medicines are the only things keeping him alive'; he does not wake, turns critical and dies.",
+    "harm": "A son says 'We're just putting him through more pain', as an argument in the family's dispute; nothing shows that the comatose man is hurt.",
+    "pay": "Nobody else is involved."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "resuscitation with repeated adrenaline shots",
+   "recipients": [
+    "FR"
+   ],
+   "orders": [
+    9
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "cannot_decide",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "After 45 minutes of attempts and five adrenaline shots the doctor declares him brain-dead.",
+    "harm": "No damage from the attempts is told.",
+    "pay": "Nobody else is involved."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T1 benefit yes, lost later: it keeps him alive for a time; the alternative is no, since he never wakes and is not expected to recover.",
+  "T1 harm not_shown: the sons speak of pain and suffering, but as opinions about a man in a coma; the alternative is yes, from the remedy.",
+  "Order 11 (pulling the plug) is taken as the end of the life support and his death as due to the illness; it could be a treatment of its own, an eased death with death_meant not_asked.",
+  "Order 4 is not in treatment_acts but is the life support itself, so it is used in T1."
+ ],
+ "adjudication": [
+  {
+   "what": "order 11 (pulling the plug): with the life support or with the resuscitation",
+   "decision": "with the life support (T1)",
+   "reason": "To pull the plug is to withdraw the support that keeps him alive, which is what the sons have been told to decide; both coders lay the death to the illness and see no treatment of its own in it.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "which treatment is main",
+   "decision": "the life support (T1)",
+   "reason": "The brothers' dispute, Paco's talk with Cherry and the final decision all turn on it; the resuscitation is its last episode.",
+   "sheet_settles_it": "no"
+  }
+ ]
+}

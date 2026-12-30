@@ -1,0 +1,144 @@
+{
+ "imdb_id": "tt0076590",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "surgery with \"neutral field\" grafts made from Rose's own tissue to replace her burned skin and organs",
+   "recipients": [
+    "RO"
+   ],
+   "orders": [
+    2
+   ],
+   "care": [
+    "genetic"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "yes",
+   "harm_from": "remedy",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "not_applicable",
+   "breach": "not_shown",
+   "lasts": "lost_later",
+   "stance": "cannot_decide",
+   "risk": "not_understood",
+   "familiar": "untested",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "main",
+   "evidence": {
+    "benefit": "Severely injured and burned in the accident, Rose survives, the grafts are \"doing well\", and she wakes and walks out of the clinic.",
+    "harm": "The procedure makes her mutate: she grows a stinger and can live only on human blood (\"What did they turn you into?\").",
+    "pay": "The grafts come from her own healthy tissue; those she infects are harmed by the recipient once treated, which does not count."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "rabies treatments for the infected",
+   "recipients": [
+    "IN"
+   ],
+   "orders": [
+    6
+   ],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "not_stated",
+   "risk": "not_applicable",
+   "familiar": "not_told",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "The rabies treatments are said to be failing as the outbreak worsens.",
+    "harm": "No damage from these treatments is told.",
+    "pay": "The files point to nobody."
+   }
+  },
+  {
+   "id": "T3",
+   "remedy": "a month of care at the clinic for Hart's broken hand, shoulder and concussion",
+   "recipients": [
+    "HA"
+   ],
+   "orders": [],
+   "care": [
+    "medical"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "unharmed",
+   "breach": "not_shown",
+   "lasts": "yes",
+   "stance": "not_stated",
+   "risk": "not_applicable",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "Hart is released after a month and is active for the rest of the story.",
+    "harm": "He is well afterwards.",
+    "pay": "The files point to nobody."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T1 lasts could be yes: she is killed by a man she infected, not by a failure of the grafts",
+  "T1 risk could be unknown_to_all: the surgeons knew of a danger of cancer and not of the one that came; that she was not told is read from her state at the time",
+  "T1 breach could be yes, as nothing shows that she was told of the untested grafts when she woke; the files are silent",
+  "T3 is added (not in the list, no act for it)",
+  "The treatment that Hart begs Rose to seek is not added: it is only proposed and no remedy is named",
+  "Shooting the infected is not taken as a treatment: it is done to contain the disease"
+ ],
+ "adjudication": [
+  {
+   "what": "T1 orders",
+   "decision": "[2], without 1",
+   "reason": "Act 1 is a colleague's objection to the grafts; it does not prepare, supply or give them.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T1 care",
+   "decision": "['genetic']",
+   "reason": "`medical` is defined as any other care of the body, and the only care told for Rose is the graft of altered tissue. The sheet does not say outright whether a genetic operation is also `medical`.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T3, Hart's care at the clinic",
+   "decision": "kept",
+   "reason": "He is taken to the clinic with three injuries, is released after a month and is active afterwards: it is given and the files tell what came of it, which is what the sheet asks of an added treatment.",
+   "sheet_settles_it": "yes"
+  }
+ ]
+}

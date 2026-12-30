@@ -1,0 +1,463 @@
+{
+ "title": "Kung Fu Master Is My Grandma!",
+ "treatment_acts": [
+  4,
+  5
+ ],
+ "participants": [
+  {
+   "id": "GR",
+   "name": "the grandmother, Wong Fei Hung",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "GU",
+   "name": "Gucci",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MO",
+   "name": "Gucci's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DC",
+   "name": "the doctor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KC",
+   "name": "the grandmother's lung cancer and the refused operation"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "the grandmother was diagnosed with lung cancer a few years ago",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor diagnoses it and arranges an operation; she refuses, has chemotherapy for a year, and dies",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GR",
+     "role": "source"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Two weeks before her release her mother dies in a traffic accident",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    },
+    {
+     "id": "GU",
+     "role": "affected"
+    },
+    {
+     "id": "GR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "her daughter died the day before the arranged operation and she then refused it",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The grandmother says she did not want to risk not waking from an operation and so missing the happy time with Gucci",
+    "Says the operation should be done as soon as possible",
+    "presented as ordinary hospital care: arranged, scheduled, signed for"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "the cancer has spread, that she has been on chemotherapy for the past year",
+   "caused_by": [
+    1,
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"she's been on chemotherapy and that brought a lot of pain\""
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The last part of the film, the hidden illness, the farewell and death, would be lost",
+   "caused_by": [
+    1,
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GU",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"why did you have to suffer all by yourself?\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor tells Gucci that the grandmother was diagnosed with lung cancer a few years ago, that an earlier operation would have left hope",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "inform",
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GU",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "and asks her to spend time with her"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "GU",
+    "GR"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Gucci asks forgiveness",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GU",
+     "role": "affected"
+    },
+    {
+     "id": "GR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "gives Gucci two red packets and tells her to be a useful person and not to give up"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The grandmother dies surrounded by family and friends",
+   "caused_by": [
+    1,
+    4
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GR",
+     "role": "affected"
+    },
+    {
+     "id": "GU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "imdb_id": "tt2069189",
+  "treatments": [
+    {"id": "T1", "remedy": "prescribed medication for the mind, taken when she feels she needs it", "recipients": ["JU"], "orders": [5, 6], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "She says she takes it when she feels she needs it; the files do not say what it does for her.", "harm": "Lloyd is concerned at her stopping it and speaks of a temporary euphoria; no damage from the drug is told.", "pay": "The files point to nobody."}},
+    {"id": "T2", "remedy": "a sweater pressed on the gunshot wound", "recipients": ["CH"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "Lloyd says there is nothing else to do, and Charlie dies.", "harm": "Charlie dies of the shot, not of the first aid.", "pay": "The files point to nobody."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T2 is not in treatment_acts: added because it is given and the files tell that Charlie dies; the shooting (8) is no part of it, so orders is [].",
+    "The psychiatric confinement and drugs recommended for Damien are not added: they are proposed to stop him, with no claim to heal; the alternative is a refused treatment (orders 2, 3, 4).",
+    "Main could be T1, the only one in the list; T2 belongs to the climax."
+  ],
+  "adjudication": [
+    {"what": "list: psychiatric confinement and drugs recommended for Damien", "decision": "not a treatment, as coder 1", "reason": "Lloyd offers it as 'the only way you could stop someone with a drive to kill'; the sheet says that without a claim to heal locking up is no treatment, and nobody makes that claim.", "sheet_settles_it": "no"},
+    {"what": "Julianne's medication, familiar", "decision": "ordinary, as coder 2", "reason": "It is prescribed medication, spoken of as a matter of course; only her taking it irregularly is remarked on.", "sheet_settles_it": "yes"},
+    {"what": "weight", "decision": "main is the first aid to Charlie, as coder 1", "reason": "Coder 2's main treatment is not kept; of the two left, the first aid belongs to the death of a lead, while the medication is a side strand.", "sheet_settles_it": "yes"}
+  ]
+}

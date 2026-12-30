@@ -1,0 +1,850 @@
+{
+ "title": "Blade",
+ "treatment_acts": [
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "BL",
+   "name": "Blade",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "unborn",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MO",
+   "name": "Blade's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "FR",
+   "name": "Deacon Frost",
+   "kind": [
+    "human",
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "PB",
+   "name": "the pure-blood vampires",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "VA",
+   "name": "the vampire who bites Karen",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "QU",
+   "name": "Quinn",
+   "kind": [
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "WB",
+   "name": "Dr. Curtis Webb",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KA",
+   "name": "Dr. Karen Jenson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "WH",
+   "name": "Abraham Whistler",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "engineer"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "RV",
+   "name": "Karen's retrovirus vaccine",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_applicable",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "K1",
+   "name": "Blade's origin and his inborn condition"
+  },
+  {
+   "id": "K2",
+   "name": "what vampirism is"
+  },
+  {
+   "id": "K3",
+   "name": "what EDTA does to vampire blood"
+  },
+  {
+   "id": "ID",
+   "name": "vampires are a new race, favoured by natural selection"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "contagion"
+   ],
+   "evidence": "Blade's mother was attacked by a vampire while she was pregnant. She died, but he lived. Unfortunately, he'd undergone certain genetic changes. He can withstand garlic, silver, even sunlight, and he's got their strength.",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected"
+    },
+    {
+     "id": "BL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "It leaves out that Frost is the vampire who bit Blade's mother [wikipedia_en], which is the source of Blade's inherited condition.",
+    "he also inherited their thirst."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "WH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "It leaves out Whistler's own failed search for a cure [dialogue] and Curtis Webb, the second doctor [dialogue; wikipedia_en].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "PB"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Frost and his turned vampires are looked down on by the pure-blood elders",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "I was born a vampire, as was every other member of this house, butyou, Frost... you were merely turned."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "QU"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "contagion"
+   ],
+   "evidence": "Killed by Quinn, he returns as a zombie-like creature, a failed transformation [wikipedia_en; dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "contagion"
+   ],
+   "evidence": "A vampire feeds on the hematologist Karen Jenson, and Blade takes her to the safe house of his mentor Whistler.",
+   "caused_by": [],
+   "purpose": [
+    "food"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "She expects the cure to work on herself, since she was infected by a bite"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "A vampire feeds on the hematologist Karen Jenson, and Blade takes her to the safe house of his mentor Whistler.",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "WH"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "Whistler explains that because Blade's mother was bitten while pregnant, \"he'd undergone certain genetic changes\" and \"inherited their thirst\" [dialogue].",
+   "caused_by": [
+    1,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "addressee"
+    },
+    {
+     "id": "K1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "BL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Blade injects himself with a serum that suppresses his thirst, but it is losing effectiveness.",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "Karen, a hematologist, reasons that vampires need blood because their own blood \"can't sustain haemoglobin\", so \"it's a genetic defect, just like haemolytic anaemia\"",
+   "caused_by": [
+    5,
+    7
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "K2",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "It's the only way that I'll stay alive long enough to find a cure for myself."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Experimenting with the anticoagulant EDTA, Karen discovers that it explodes when combined with vampire blood",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "K3",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "she synthesises a vaccine that can cure the infected, but learns that it will not work on Blade",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RV",
+     "role": "product"
+    }
+   ],
+   "evidence_extra": [
+    "That means that we have to treat it with gene therapy, rewrite the victim's DNA with a retrovirus."
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering",
+    "biologic"
+   ],
+   "evidence": "She takes a risk on herself with a retrovirus: \"I have no idea, but I don't have a choice, do I?\" [dialogue]",
+   "caused_by": [
+    5,
+    11
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Wikipedia describes the result as a vaccine that can cure the infected but not Blade"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Frost calls his kind \"a function of natural selection ... the new race\"",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "inference"
+   ],
+   "evidence": "There's one catch. If it works, you'll lose your strength and your ability to regenerate. You'll be completely human.",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "addressee"
+    },
+    {
+     "id": "K1",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "He was born with it. It's--it's part of his DNA."
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Frost bites Whistler, abducts Karen, and drains Blade, who recovers by drinking Karen's blood",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Bitten and beyond treatment, he asks for Blade's gun and dies [dialogue; wikipedia_en]."
+   ]
+  },
+  {
+   "order": 16,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Karen to Frost: \"Vampires like you aren'ta species. You're just...infected, a virus... a sexually transmitted disease.\" [dialogue]",
+   "caused_by": [
+    9,
+    13
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 17,
+   "agents": [
+    "FR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Deacon Frost, a turned (not pure-blood) vampire, plans a ritual using twelve pure-bloods and Blade's blood to awaken the blood god La Magra.",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "mastery",
+    "material"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    },
+    {
+     "id": "PB",
+     "role": "affected"
+    },
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Frost gains La Magra's powers, but Blade kills him with an overdose of EDTA."
+   ]
+  },
+  {
+   "order": 18,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "She gives Blade her blood to save him [dialogue; wikipedia_en] and at the end wants to go back to the lab to cure him [dialogue].",
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "heal",
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 19,
+   "agents": [
+    "BL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Frost gains La Magra's powers, but Blade kills him with an overdose of EDTA.",
+   "caused_by": [
+    10,
+    15,
+    17,
+    18
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 20,
+   "agents": [
+    "BL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Karen offers to cure Blade; he asks her instead for an improved serum so that he can continue his crusade",
+   "caused_by": [
+    14,
+    19
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "You keep your cure. There's still a war going on, and I have a job to do."
+   ]
+  }
+ ]
+}

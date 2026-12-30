@@ -1,0 +1,390 @@
+{
+ "title": "The Girl on the Train",
+ "treatment_acts": [
+  1,
+  5
+ ],
+ "participants": [
+  {
+   "id": "HM",
+   "name": "Dr. Hamid",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "NU",
+   "name": "Nusrat",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MI",
+   "name": "Mira Kapoor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "legal"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SH",
+   "name": "Dr. Shekhar Kapoor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "DB",
+   "name": "Inspector Dalbir Kaur Bagga",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "AN",
+   "name": "Anand, Nusrat's husband",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "UC",
+   "name": "Nusrat's unborn child",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "unborn",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PT",
+   "name": "who the father of Nusrat's child is"
+  },
+  {
+   "id": "WH",
+   "name": "what happened to Nusrat"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "HM"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Dr. Hamid held regular sessions with Nusrat, recorded them, and is questioned about her; the police obtain the recordings [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NU",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Psychiatric sessions: regular, ordinary [dialogue]."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Mira escapes, gets a phone, money and a gun from a former client's family, and confronts Hamid, who says Nusrat told him that her husband was not the father [dialogue] [enrich_1].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "topic"
+    },
+    {
+     "id": "HM",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DB"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Inspector Dalbir Kaur Bagga, Jimmy Bagga's daughter, who blames Mira for his suicide in prison and caused the car accident, had followed Mira into the forest, tried to strangle her, was seen by Nusrat, and killed Nusrat to frame Mira [dialogue] [enrich_1] [enrich_2].",
+   "caused_by": [],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NU",
+     "role": "affected"
+    },
+    {
+     "id": "UC",
+     "role": "affected"
+    },
+    {
+     "id": "MI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DB"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Inspector Kaur questions Rajiv, the husband Anand and Nusrat's psychiatrist Dr. Hamid, and obtains the recordings of Nusrat's sessions [dialogue].",
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WH",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "HM"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Mira escapes, gets a phone, money and a gun from a former client's family, and confronts Hamid, who says Nusrat told him that her husband was not the father [dialogue] [enrich_1].",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "topic"
+    },
+    {
+     "id": "MI",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "molecular_test"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Mira phones Shekhar from Nusrat's number and says DNA will confirm he fathered the child [dialogue].",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "prove"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "topic"
+    },
+    {
+     "id": "SH",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "At Walter's house Shekhar admits the affair: Nusrat told him she was pregnant, he asked her to abort, she refused and threatened to tell, and he strangled her and left [dialogue]"
+   ]
+  }
+ ]
+}

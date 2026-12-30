@@ -1,0 +1,721 @@
+{
+ "title": "Finding Normal",
+ "treatment_acts": [
+  3,
+  6,
+  9
+ ],
+ "participants": [
+  {
+   "id": "LI",
+   "name": "Dr. Lisa Leland",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DS",
+   "name": "Doc Shelby",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority",
+    "legal"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "ON",
+   "name": "the chief of oncology at Duke",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "TO",
+   "name": "the people of Normal",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KI",
+   "name": "Kimberly",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "LU",
+   "name": "Lucas Craig",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "legal"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "ST",
+   "name": "Dr. Steve",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KC",
+   "name": "Doc's cancer"
+  },
+  {
+   "id": "ID",
+   "name": "a doctor should serve the whole person, heart and soul, and not only treat the body"
+  },
+  {
+   "id": "PT",
+   "name": "being the doctor of a small town"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Doc then tells Lisa he has cancer, confirmed by the chief of oncology at Duke, with a five-year prognosis under 12% even if caught in time, which it was not",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "ON"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he has cancer, confirmed by the chief of oncology at Duke",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DS",
+     "role": "source"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_stated"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Doc's cancer, diagnosed elsewhere, for which he declines to pursue treatment",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "I'm not spending my remaining days on this earth in a bed, hoping for a medical breakthrough that may never come."
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "goes fishing instead of pursuing treatment, keeps it secret, worries for the town",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "on learning she is a general surgeon he orders community service instead, as the town's doctor",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "punish",
+    "labour"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "affected"
+    },
+    {
+     "id": "TO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Has cancer and seeks a successor"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She makes house calls. A patient, Rita Caffey, wants to pray before being examined",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DS"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At a church pancake breakfast Doc tells her that medicine is his \"avocation\" and serving others his vocation",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "I minister to bodies, but I also minister to hearts and souls.",
+    "On her wedding day Lisa says she has glimpsed the life God wants for her"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lucas's young niece Kimberly, daughter of Mandy (Doc's adopted daughter), suddenly cannot breathe",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "recognises an allergic reaction to a bee sting"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency",
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lisa carries her off, recognises an allergic reaction to a bee sting and injects an EpiPen. The girl recovers",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "after saving Kimberly she says \"this time it was different\""
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Doc then tells Lisa he has cancer",
+   "caused_by": [
+    2,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "asks her to stay as the town's doctor and to keep the secret"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he will not spend his last days in a bed, and asks her to stay as the town's doctor and to keep the secret",
+   "caused_by": [
+    1,
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "addressee"
+    },
+    {
+     "id": "PT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Lisa, small towns need doctors.",
+    "Whether Lisa formally takes over the practice, and what becomes of Doc, are not stated"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "DS"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Doc commutes the rest of her sentence",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "On her wedding day Lisa says she has glimpsed the life God wants for her and calls the wedding off",
+   "caused_by": [
+    7,
+    9
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ST",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She returns to Normal and to Lucas",
+   "caused_by": [
+    11,
+    13
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LU",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

@@ -1,0 +1,631 @@
+{
+ "title": "The Manor",
+ "treatment_acts": [
+  2,
+  3,
+  4,
+  5,
+  7
+ ],
+ "participants": [
+  {
+   "id": "AM",
+   "name": "Amy Hunter",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "JH",
+   "name": "Jane's husband",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "JA",
+   "name": "Jane, Amy's adoptive mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "TR",
+   "name": "Doctor Tryvniak",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "FV",
+   "name": "Fairview, the asylum",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "TH",
+   "name": "Reverend Thomas",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "religious",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "NK",
+   "name": "Niklaus Anders, who is Aka Manah",
+   "kind": [
+    "contested",
+    "human",
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "ID",
+   "name": "the demon Amy sees is only her illness"
+  },
+  {
+   "id": "KP",
+   "name": "who Amy's parents are"
+  },
+  {
+   "id": "KD",
+   "name": "what happened at the manor"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "It emerges that Amy is adopted and that she killed Jane's husband, believing him a demon",
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JH",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Amy tells Thomas of the demon Aka Manah, who told her \"kill him, or die\""
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "FV"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "confinement"
+   ],
+   "evidence": "An institution has held Amy for four years; her doctor proposes further care; she leaves medicated",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal",
+    "contain"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Hospitalisation, medication and day programmes: presented as ordinary care",
+    "worries that her \"episodes may turn dangerous if you are not in a controlled environment\""
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "hypnosis",
+    "shock",
+    "drug"
+   ],
+   "evidence": "Flashbacks show her being hypnotised with electric shocks and told she is a caterpillar who will emerge a butterfly",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the review calls it \"shock treatment from Doc\"",
+    "Tells Amy they have made \"fantastic progress\" but there have been incidents and nightmares"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_stated"
+   ],
+   "evidence": "The doctor tells her mother Jane of worries and proposes a day programme, which Amy declines",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 5,
+   "agents": [
+    "FV"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "On her eighteenth birthday Amy Hunter leaves the asylum where she has been for four years",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "proposes a day programme and says nobody is forcing her"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "TH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he says Aka Manah is not made up, that the name means \"evil mind\", and gives her his card",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "JA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "drug"
+   ],
+   "evidence": "Amy strikes relatives in a panic and her mother takes her to bed and gets her pills",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "NK"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Niklaus is Aka Manah: he says he is her father, that her mother was his cousin Elizabeth Rosen, that his father made them give her up, and that the dead were game pieces",
+   "caused_by": [],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "NK"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He recites the butterfly formula and tells her to remove the black queen; Amy kills Jane",
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "control",
+    "weapon"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Niklaus later uses the formula to make her kill"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He recites the butterfly formula and tells her to remove the black queen; Amy kills Jane",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "NK"
+   ],
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The review says she then kills Niklaus, burns the bodies and the identity papers, and takes over the manor",
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NK",
+     "role": "affected"
+    },
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "She telephones Reverend Thomas, says her mother left her there to recover and Nik has gone south, and invites him to work with her",
+   "caused_by": [
+    10,
+    11
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "addressee"
+    },
+    {
+     "id": "KD",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

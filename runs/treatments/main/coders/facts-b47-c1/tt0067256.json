@@ -1,0 +1,15 @@
+{
+  "imdb_id": "tt0067256",
+  "treatments": [
+    {"id": "T1", "remedy": "committing Pesenti to a psychiatric hospital for observation", "recipients": ["PE"], "orders": [5, 7], "care": ["psychiatric"], "given": "stopped", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "The doctor decides 'I will not send Pesenti anywhere' and only keeps him under observation in the prison.", "harm": "No damage from the examination or the observation is told; Pesenti is later killed by other prisoners.", "pay": "The files point to nobody who loses anything for it."}},
+    {"id": "T2", "remedy": "taking Ventura to a psychiatric hospital after the riot", "recipients": ["VE"], "orders": [2], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "against_will", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "Nothing is told of Ventura after he is taken away.", "harm": "He is held down and taken off by force, but no lasting damage is told.", "pay": "The files point to nobody who loses anything for it."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1: the commitment is coded as the treatment, stopped by the doctor; the alternative is to code the observation in the prison as given, with benefit not_told.",
+    "T2 is added: it is not in treatment_acts, but it is presented as medical care and the prisoners fear it; the alternative is to leave it out as mere confinement.",
+    "T2 breach: he is told it is an ordinary medical examination, but whether a carer or only the guards tell him so is not clear; the alternative is not_shown.",
+    "Vanzi's stay in the infirmary 'for observation' and Campoloni's last days there are not added: no remedy is told, nor its result."
+  ]
+}

@@ -1,0 +1,656 @@
+{
+ "title": "Toc Toc",
+ "treatment_acts": [
+  1,
+  2,
+  4,
+  6,
+  7,
+  9
+ ],
+ "participants": [
+  {
+   "id": "PA",
+   "name": "Doctor Palomero, who poses as the patient Federico",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "TI",
+   "name": "Tiffany, the hired receptionist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "BL",
+   "name": "Blanca",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "AM",
+   "name": "Ana María",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "EM",
+   "name": "Emilio",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "OT",
+   "name": "Otto",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "LI",
+   "name": "Lili",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "NG",
+   "name": "the next groups of patients",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "IG",
+   "name": "a group of patients can treat itself"
+  },
+  {
+   "id": "KS",
+   "name": "that the wait is an arranged session and Federico is the doctor"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "PA",
+    "TI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "A psychologist arranges, without telling them, for six patients to wait together and work on their own disorders, while he takes part as one of them",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    },
+    {
+     "id": "AM",
+     "role": "affected"
+    },
+    {
+     "id": "EM",
+     "role": "affected"
+    },
+    {
+     "id": "OT",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Does not tell the patients who he is or that the session is arranged",
+    "Is not known as the doctor until the end",
+    "Whether other psychologists do it is not stated."
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "PA",
+    "TI"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "The receptionist blames an appointment application that gave everyone the same hour, and says the doctor's flight from London is delayed by a hurricane",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "addressee"
+    },
+    {
+     "id": "AM",
+     "role": "addressee"
+    },
+    {
+     "id": "EM",
+     "role": "addressee"
+    },
+    {
+     "id": "OT",
+     "role": "addressee"
+    },
+    {
+     "id": "LI",
+     "role": "addressee"
+    },
+    {
+     "id": "KS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Does not tell the patients who he is or that the session is arranged"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "It is proposed that the group itself act as the doctor",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BL",
+    "AM",
+    "EM",
+    "OT",
+    "LI",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "other"
+   ],
+   "evidence": "each in turn tries to go three minutes without the compulsion while the others help",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    },
+    {
+     "id": "AM",
+     "role": "affected"
+    },
+    {
+     "id": "EM",
+     "role": "affected"
+    },
+    {
+     "id": "OT",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    },
+    {
+     "id": "PA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Ana María cannot bear not checking for her keys, has a breathing or fainting attack and recovers",
+    "Lili cannot stop repeating; Blanca cannot stop washing",
+    "The exercise the patients devise is improvised"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "BL",
+    "OT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Otto walked on lines to fetch water, Blanca loosened Ana María's clothes without washing her hands",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BL",
+    "AM",
+    "EM",
+    "OT",
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "assessment"
+   ],
+   "evidence": "Then they notice that each has, for a moment, forgotten the compulsion while attending to someone else",
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "source"
+    },
+    {
+     "id": "AM",
+     "role": "source"
+    },
+    {
+     "id": "EM",
+     "role": "source"
+    },
+    {
+     "id": "OT",
+     "role": "source"
+    },
+    {
+     "id": "LI",
+     "role": "source"
+    },
+    {
+     "id": "IG",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "They conclude that the way is to think less about themselves"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BL",
+    "AM",
+    "EM",
+    "OT",
+    "LI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "When the receptionist says the doctor will arrive from the airport in about half an hour, they decide not to wait",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    },
+    {
+     "id": "AM",
+     "role": "affected"
+    },
+    {
+     "id": "EM",
+     "role": "affected"
+    },
+    {
+     "id": "OT",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"we didn't need his therapy, we worked it out ourselves.\""
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "BL",
+    "AM",
+    "EM",
+    "OT",
+    "LI",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "agree to meet again on their own and form a phone chat group",
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "bond",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BL",
+     "role": "affected"
+    },
+    {
+     "id": "AM",
+     "role": "affected"
+    },
+    {
+     "id": "EM",
+     "role": "affected"
+    },
+    {
+     "id": "OT",
+     "role": "affected"
+    },
+    {
+     "id": "LI",
+     "role": "affected"
+    },
+    {
+     "id": "PA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Lili and Otto go on seeing each other that evening, Ana María invites Federico to dinner, and Emilio offers free rides in his taxi"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "PA",
+    "TI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "evidence": "he praises her performance and gives her the job, and she has the next week's group arranged",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NG",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "at a later session one patient tells another that the receptionist says the doctor's flight is delayed"
+   ]
+  }
+ ]
+}

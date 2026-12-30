@@ -1,0 +1,795 @@
+{
+ "title": "Blackenstein",
+ "treatment_acts": [
+  3,
+  4,
+  6,
+  16
+ ],
+ "participants": [
+  {
+   "id": "ST",
+   "name": "Dr. Stein",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "WI",
+   "name": "Dr. Winifred Walker",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "MA",
+   "name": "Malcomb",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "ED",
+   "name": "Eddie Turner",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "EL",
+   "name": "Eleanor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "BR",
+   "name": "Bruno",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "VI",
+   "name": "the people Eddie kills at night",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PO",
+   "name": "the Los Angeles police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority",
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KC",
+   "name": "the DNA genetic code"
+  },
+  {
+   "id": "KR",
+   "name": "what caused Bruno's striped leg"
+  },
+  {
+   "id": "KE",
+   "name": "what was done to the solutions used on Eddie"
+  },
+  {
+   "id": "KL",
+   "name": "the true nature of Eleanor's case"
+  },
+  {
+   "id": "KM",
+   "name": "that Eddie is the killer"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "Dr. Stein, a white physicist and former teacher/colleague of Winifred who recently won a Nobel Prize in Physiology or Medicine for \"solving the DNA genetic code\"",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic"
+    },
+    {
+     "id": "ST",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Eleanor, a 90-year-old woman who appears to be 50 due to Stein's treatments",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "enhance"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "that she needs an injection every 12 hours, that the formula \"just isn't taking hold\" and that \"We must work on a locking feature.\""
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Bruno, whose lower legs were re-attached via \"laser beam fusion\" and Stein's \"DNA solution\"",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the leg was grafted by laser beam fusion, \"supplemented by massive injections of my DNA formula.\""
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic",
+    "evolution"
+   ],
+   "evidence": "He calls Bruno's striped leg the result of an unsolved RNA injection, says he is working on the RNA formula and hopes it will not need daily injections as the DNA does",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"Sort of a part of the primeval theory, a kind of throwback to the jungle.\""
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "evidence": "Winifred is startled to see that one of Bruno's legs is tiger-striped, which Stein attributes to an \"unknown RNA problem\" he hopes to correct",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KR",
+     "role": "topic"
+    },
+    {
+     "id": "WI",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "ST",
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Stein gives Eddie new arms using his DNA solution, and Eddie initially recovers well",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "When Doctors Stein and Walker offer Eddie experimental limb transplant surgery, he immediately consents",
+    "\"I've got to help him in whatever way I can.\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Malcomb, who is attracted to Winifred, is rejected when she states her intention to marry Eddie",
+   "caused_by": [],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic",
+    "evolution"
+   ],
+   "evidence": "In revenge, Malcomb sabotages the DNA solution used for Eddie's leg surgeries by contaminating it with RNA",
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "This causes Eddie to devolve into a primitive, brutish state with hairy hands and a Neanderthal-like brow ridge, losing his capacity for speech and rational thought"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "ED"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "by night, he leaves the house to hunt, dismember, disembowel, and devour victims in a zombie-like manner, returning each morning for DNA injections without the doctors knowing",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "none"
+   ],
+   "evidence": "He tells the police that the woman in his care has a rare blood disease (Stein, answering Captain Tucker). Earlier he had presented her case as one of age treated with the DNA formula",
+   "caused_by": [
+    2,
+    9
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic"
+    },
+    {
+     "id": "PO",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "Winifred becomes suspicious of Malcomb and examines the surgical solutions",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KE",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "One night, Eddie returns from a rampage and interrupts Malcomb attempting to rape Winifred",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Malcomb shoots Eddie, but Eddie remains unaffected, strangles Malcomb",
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "ED"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Malcomb shoots Eddie, but Eddie remains unaffected, strangles Malcomb, and then kills Bruno and Eleanor (who ages rapidly upon death)",
+   "caused_by": [
+    8,
+    12,
+    13
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    },
+    {
+     "id": "BR",
+     "role": "affected"
+    },
+    {
+     "id": "EL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 15,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Winifred informs Stein that Eddie is the monster, and they flee to the lab",
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic"
+    },
+    {
+     "id": "ST",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 16,
+   "agents": [
+    "WI"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Winifred prepares a DNA injection to cure Eddie. When Eddie approaches, he seems moved by her terror and backs away, possibly remembering she is his fiancée",
+   "caused_by": [
+    8,
+    11,
+    15
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 17,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "However, Stein attacks Eddie from behind, provoking a violent response",
+   "caused_by": [
+    14,
+    15
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "says it must be stopped and that he will call the police"
+   ]
+  },
+  {
+   "order": 18,
+   "agents": [
+    "ED"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "During the struggle, Stein is fatally knocked into high-voltage electrical equipment",
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ST",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 19,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Eddie chases a brunette woman in an industrial warehouse until the Los Angeles County Canine Corps surrounds him with Doberman Pinschers, which tear him to pieces, mirroring how he killed his victims",
+   "caused_by": [
+    9,
+    18
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ED",
+     "role": "affected"
+    },
+    {
+     "id": "WI",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Survives; consoled by police after Stein's death and Eddie's demise"
+   ]
+  }
+ ]
+}

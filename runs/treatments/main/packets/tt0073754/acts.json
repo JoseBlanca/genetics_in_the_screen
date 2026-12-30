@@ -1,0 +1,690 @@
+{
+ "title": "Strange New World",
+ "treatment_acts": [
+  4,
+  5
+ ],
+ "participants": [
+  {
+   "id": "SU",
+   "name": "the Surgeon",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "community",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "SC",
+   "name": "William Scott",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "VI",
+   "name": "Anthony Vico",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "CR",
+   "name": "Allison Crowley",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "ET",
+   "name": "the people of Eterna",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "CL",
+   "name": "the clones of Eterna",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "adult",
+   "mind": "not_stated",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PJ",
+   "name": "Eterna's cloning laboratories, the collective womb",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "PR",
+   "name": "cloning people from a single cell"
+  },
+  {
+   "id": "ID",
+   "name": "making copies of people to live on is against nature"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "In our time, we knew that a single cell from a living creature had the genetic code to create an exact duplicate of the total being",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "Eterna's leader, the Surgeon, was once a research assistant in Scott's seminar at the \"World Genetic Center\" on \"applications of single cell growth\"",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "prevent",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The population lost its ability to reproduce in the \"holocaust\", and there are no children",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ET",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "cloning"
+   ],
+   "evidence": "each person's clone, grown \"from a single cell to full growth in 4 days\" in a \"collective womb\", is a reservoir of spare organs for transplants",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "spare_parts",
+    "preserve"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "product"
+    },
+    {
+     "id": "ET",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": [
+    "We were faced with extinction. There was no choice.",
+    "Each time this happens the host organism loses a small fraction of its immunity to disease and infection.",
+    "They're defectives. Nobody likes to see his mirror image less than perfect."
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "in the dialogue the dead man is revived by an organ transplant taken from his clone",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "spare_parts",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected"
+    },
+    {
+     "id": "ET",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The visitors are kept in and their vehicle disabled",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SC",
+     "role": "affected"
+    },
+    {
+     "id": "VI",
+     "role": "affected"
+    },
+    {
+     "id": "CR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "He brought the visitors by sending the PAX signal: \"Your presence was long hoped for and carefully planned.\""
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "SU",
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "You mean you succeeded in cloning humans and growing them from a single cell?",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "addressee"
+    },
+    {
+     "id": "CR",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Why don't you explain, Dr. Scott. Since in a way you're partially responsible.",
+    "Behold and believe! A complete complex human organism grown from a single cell of the human body."
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "I think that's horrible. And unnatural.",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SU",
+     "role": "addressee"
+    },
+    {
+     "id": "SC",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "He defends the past work by necessity",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CR",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Either develop this method or perish."
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "cloning"
+   ],
+   "evidence": "We're going to run a test to see if the pre-holocaust blood is clonable.",
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "know",
+    "material"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "source"
+    },
+    {
+     "id": "CR",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": [
+    "Unfortunately, the embryonic blood isn't clonable."
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "he wants Scott to take over the laboratories, and says he has \"prayed and plotted\" for it",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SC",
+     "role": "addressee"
+    },
+    {
+     "id": "PR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "then preparing to drain Vico and Crowley completely, while trying to make Scott his successor",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "material",
+    "preserve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected"
+    },
+    {
+     "id": "CR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the next lines are the friends' protests",
+    "Now your blood has no such weakness."
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "SC",
+    "VI",
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "In the end the clones are destroyed (\"Your clones are gone! No more spare parts!\")",
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "SC",
+    "VI",
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "cloning"
+   ],
+   "evidence": "the visitors bring it all crashing down",
+   "caused_by": [
+    12,
+    13
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PJ",
+     "role": "affected"
+    },
+    {
+     "id": "SU",
+     "role": "affected"
+    },
+    {
+     "id": "ET",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the travellers \"ensure that death makes a cleansing return to Eterna\""
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "SC",
+    "VI",
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "and the team escapes",
+   "caused_by": [
+    6,
+    14
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SC",
+     "role": "affected"
+    },
+    {
+     "id": "VI",
+     "role": "affected"
+    },
+    {
+     "id": "CR",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

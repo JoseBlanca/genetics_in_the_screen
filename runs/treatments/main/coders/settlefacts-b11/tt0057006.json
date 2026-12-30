@@ -1,0 +1,17 @@
+{
+  "imdb_id": "tt0057006",
+  "treatments": [
+    {"id": "T1", "remedy": "hospital care of mother and child around the birth, with an incubator", "recipients": ["MA", "CH"], "orders": [11], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "In Ferreri's ending the doctor says that the child died and that there are few hopes for the mother, and she dies.", "harm": "The deaths follow the birth; nobody says that the care caused them.", "pay": "Nobody else loses anything for the care."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "Coded on Ferreri's ending, as acts.json does; in the French version mother and child live, so benefit would be yes or not_told, and Antonio accuses the doctor of having changed his wife.",
+    "The abortion that Maria refuses (acts 8, 9) is not added; the alternative is a minor treatment with given = refused and stance = against_will.",
+    "The picture of a beautiful baby (act 10) is not added: it is meant to shape the child's looks and the files do not tell what came of it; the alternative is a minor treatment of the child, of care other."
+  ],
+  "adjudication": [
+    {"what": "list: the abortion advised by the Paris doctor", "decision": "not a treatment, left out", "reason": "It is advised so that a child with Maria's condition is not born; the files give no claim that it would cure, relieve or protect her or the child, which is what the sheet's definition asks for.", "sheet_settles_it": "no"},
+    {"what": "T1 orders", "decision": "[11]", "reason": "Act 12 is the talk of a study and acts 13 and 15 are the deaths: they tell the story around the care and do not make it up.", "sheet_settles_it": "yes"}
+  ]
+}

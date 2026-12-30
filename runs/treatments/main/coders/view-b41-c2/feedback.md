@@ -1,0 +1,8 @@
+# Feedback, view-b41-c2
+
+- **Brief remedies backed by a sympathetic character, with no result told.** The sheet says `neutral` when the files "give no view", but not how much backing makes a view. I gave `positive` to the iron tablets in Funeral March (tt0313579 T3), where the hero acts to get her to take them, and `neutral` to Julianne's medication in An Unjust Death (tt2069189 T1), where a colleague only voices concern about how she takes it. The line between them is thin.
+- **A treatment the patient refuses.** The rule for a treatment "offered and never given" helped with The Empty Mirror (tt0116192 T1), but there the questioning does take place and achieves nothing. I judged it by who mocks it (a condemned Hitler) and gave `positive`; `neutral` is defensible.
+- **`without_cost_to_others` when little evidence is left.** In Science for Sale (tt0681826 T1, T2) and Altered (tt32123395 T1) the harm to others is nearly all the files tell, and the effect on the recipients is hardly told. The sheet says `neutral` when nothing is left, but not what to do when a doubtful remainder is left.
+- **A cost to the recipients that exists only to protect others**, such as the volunteers kept in hospital as carriers (tt0681826 T2): I counted it as the recipients' own.
+- **A remedy and what society later builds on it.** In Altered T4 the flower cures the children, and the caste system comes with the later enhancements. I counted part of that harm (`mixed`); the sheet does not say how far consequences reach.
+- **A trial with no patient shown** (Inherited, tt15478076 T2): the good rests on what characters say. I took them as backed by the story.

@@ -1,0 +1,67 @@
+{
+  "imdb_id": "tt3974320",
+  "treatments": [
+    {
+      "id": "T1", "remedy": "a serum that changes Erik's genes against his cancer", "recipients": ["ER"], "orders": [5],
+      "care": ["genetic"], "given": "yes", "benefit": "yes", "harm": "yes", "harm_from": "remedy",
+      "died": "not_told", "death_meant": "no", "other_end": [], "no_harm_sign": "not_applicable", "breach": "not_shown",
+      "lasts": "lost_later", "stance": "agreed", "risk": "unknown_to_all", "familiar": "untested",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "main",
+      "evidence": {
+        "benefit": "The modified genes kill the cancer cells faster than they multiply and Erik recovers, but then his immune system sets about destroying them.",
+        "harm": "He turns violent and feverish, his immune system attacks the new genes and he says that his body is trying to kill him.",
+        "pay": "The method is worked out on cell cultures; Rebecca also takes the serum and suffers side effects, but the files do not say that it was to test it for Erik."
+      }
+    },
+    {
+      "id": "T2", "remedy": "a transfusion of Julia's blood to Erik against the immune attack", "recipients": ["ER"], "orders": [10],
+      "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "lost_later", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The transfusion buys him a few days.",
+        "harm": "Nothing is told of any damage by it.",
+        "pay": "Julia makes an ordinary gift of blood."
+      }
+    },
+    {
+      "id": "T3", "remedy": "the H5N1 virus reprogrammed to carry the gene change past the immune system", "recipients": ["ER"], "orders": [11],
+      "care": ["genetic"], "given": "not_told", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "agreed", "risk": "accepted", "familiar": "untested",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "Erik expects eternal life from it, but the ending is left open.",
+        "harm": "Julia fears that a mutated virus would be the end of everything, but nothing is shown to come of it.",
+        "pay": "Humanity is put in danger, but no loss is told."
+      }
+    },
+    {
+      "id": "T4", "remedy": "outside help offered for Erik's immune attack", "recipients": ["ER"], "orders": [9],
+      "care": ["medical"], "given": "refused", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable",
+      "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown",
+      "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told",
+      "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable",
+      "weight": "minor",
+      "evidence": {
+        "benefit": "The offer is rejected and never acts.",
+        "harm": "It is never given.",
+        "pay": "The files point to nobody."
+      }
+    }
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 died: he says that he and another have been killed by it, but no death is told; the alternative is no.",
+    "T1 lasts: the cancer is beaten, but the genes that beat it are being destroyed and he is dying again; the alternative is not_told.",
+    "T1 risk: Julia says she did not know this would happen; the alternative is accepted, as Erik knew that it was untested and said 'What is the worst that could happen?'.",
+    "T1 pay_test: Rebecca takes the serum (order 6) for a purpose that is not stated and is harmed; the alternative is unclear. Her taking it is not added as a treatment, since nothing says that it is to heal her.",
+    "T3 risk: he already has the side effects and Julia tells him of the danger; the alternative is not_told. Whether he uses the virus on himself is not told.",
+    "T2 and T4 are added with orders 10 and 9, which are not in treatment_acts. In T4 it is not told whether Erik or Julia turns the offer down, so the stance is not_stated; the alternative is against_will."
+  ]
+}

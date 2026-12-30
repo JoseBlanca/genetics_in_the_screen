@@ -1,0 +1,185 @@
+{
+ "imdb_id": "tt0135444",
+ "treatments": [
+  {
+   "id": "T1",
+   "remedy": "Blackwood's drug to isolate and remove the sense of evil, given to Melody",
+   "recipients": [
+    "ME"
+   ],
+   "orders": [
+    3,
+    4
+   ],
+   "care": [
+    "psychiatric"
+   ],
+   "given": "yes",
+   "benefit": "yes",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_told",
+   "stance": "not_stated",
+   "risk": "not_applicable",
+   "familiar": "untested",
+   "pay_supply": "nobody",
+   "pay_test": "taken",
+   "pay_crime": "taken",
+   "pay_note": [],
+   "pay_risk": "deceived",
+   "weight": "main",
+   "evidence": {
+    "benefit": "His notes say that only Melody has responded to the drug, and he says he has isolated the sense of evil.",
+    "harm": "No damage to her from the drug is told; at the end Diane still plans to care for her until she is well.",
+    "pay": "The drug is also tried on patients held in a dungeon, and the nurse Eleanor is locked up when she wants to call the sheriff."
+   }
+  },
+  {
+   "id": "T2",
+   "remedy": "the same drug, tried on the patients of the sanitarium",
+   "recipients": [
+    "PA"
+   ],
+   "orders": [
+    3
+   ],
+   "care": [
+    "psychiatric"
+   ],
+   "given": "yes",
+   "benefit": "no",
+   "harm": "not_shown",
+   "harm_from": "not_applicable",
+   "died": "no",
+   "death_meant": "no",
+   "other_end": [],
+   "no_harm_sign": "silent",
+   "breach": "not_shown",
+   "lasts": "not_applicable",
+   "stance": "not_stated",
+   "risk": "not_applicable",
+   "familiar": "untested",
+   "pay_supply": "nobody",
+   "pay_test": "unclear",
+   "pay_crime": "taken",
+   "pay_note": [],
+   "pay_risk": "deceived",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "His notes say that so far only Melody has responded to the drug.",
+    "harm": "What the drug itself does to the patients is not told.",
+    "pay": "Eleanor is locked up to protect the experiment; a cat is torn apart in an experiment whose link with the drug is not told."
+   }
+  },
+  {
+   "id": "T3",
+   "remedy": "confinement in the sanitarium, presented as a rest home for disturbed people",
+   "recipients": [
+    "PA"
+   ],
+   "orders": [
+    5,
+    9
+   ],
+   "care": [
+    "psychiatric"
+   ],
+   "given": "yes",
+   "benefit": "not_told",
+   "harm": "yes",
+   "harm_from": "carer",
+   "died": "not_told",
+   "death_meant": "no",
+   "other_end": [
+    "abuse",
+    "control",
+    "punishment"
+   ],
+   "no_harm_sign": "not_applicable",
+   "breach": "yes",
+   "lasts": "not_applicable",
+   "stance": "against_will",
+   "risk": "deceived",
+   "familiar": "ordinary",
+   "pay_supply": "nobody",
+   "pay_test": "nobody",
+   "pay_crime": "nobody",
+   "pay_note": [],
+   "pay_risk": "not_applicable",
+   "weight": "minor",
+   "evidence": {
+    "benefit": "The files do not say whether the stay helps any patient.",
+    "harm": "Women are held in dungeon cells and whipped, and he kills the patient Zolock.",
+    "pay": "The files point to nobody else who loses anything for the confinement."
+   }
+  }
+ ],
+ "left_out": [],
+ "beyond_six": [],
+ "doubts": [
+  "T1 benefit: yes rests on 'responded'; not_told is the alternative, since she is still to be made well.",
+  "T3 is not in treatment_acts; added because he presents the place as a rest home, 'for their own protection'.",
+  "Zolock's beheading (order 10) is read as a killing; if it were a treatment, it would be one that kills him unasked."
+ ],
+ "adjudication": [
+  {
+   "what": "T1 benefit and lasts",
+   "decision": "yes, not_told",
+   "reason": "The notes say that she responded to the drug, which is enough of a sign that it did what it was meant to do; nothing tells how she is in that respect at the end.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T1 stance",
+   "decision": "not_stated",
+   "reason": "The files say only that consent is never sought in general; nothing tells what Melody knows or wants, and silence is not_stated.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T1 and T2 risk",
+   "decision": "not_applicable",
+   "reason": "The story shows no danger of the drug to those who take it.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T2 stance",
+   "decision": "not_stated",
+   "reason": "Being captives tells their stand on the confinement (T3), not on the drug, of which nothing is told. Neither coder's value has a sign in the files.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T2 breach",
+   "decision": "not_shown",
+   "reason": "No deceit or betrayal over the drug is told; the abuse belongs to T3.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T2 pay_test",
+   "decision": "unclear",
+   "reason": "The cat is lost in an experiment of his, but the files do not tie it to the drug.",
+   "sheet_settles_it": "no"
+  },
+  {
+   "what": "T3 died",
+   "decision": "not_told",
+   "reason": "A woman dies inside the sanitarium and the files do not say of what: a hint of a death by the treatment she gets there.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "T3 other_end",
+   "decision": "abuse, control, punishment",
+   "reason": "The enrichment says that he punishes patients, besides holding and whipping them.",
+   "sheet_settles_it": "yes"
+  },
+  {
+   "what": "the blade over Zolock as a treatment",
+   "decision": "left out",
+   "reason": "He urges him to repent and punishes him; no claim to heal body or mind is made in the scene, and saving a soul is not among what the sheet calls a treatment.",
+   "sheet_settles_it": "no"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "imdb_id": "tt0708634",
+  "treatments": [
+    {"id": "T1", "remedy": "Bashir's antigen and instrument scans, meant to cure the infected volunteers", "recipients": ["EP", "VO", "EK"], "orders": [7, 8, 9], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "yes", "harm_from": "remedy", "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "not_applicable", "stance": "deceived_or_not_told", "familiar": "untested", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "The antigen cures none of the infected; Epran and others die, and no trace of it is found in Ekoria's blood.", "harm": "The fields of Bashir's instruments make the virus mutate, speeding the disease, and patients die in agony.", "pay": "Those who lose by it are the recipients themselves; nobody else is said to."}},
+    {"id": "T2", "remedy": "the antigen given to pregnant women as a vaccine for the unborn", "recipients": ["CH", "NG"], "orders": [7, 8, 16], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "cannot_decide", "familiar": "untested", "pay_supply": "nobody", "pay_test": "taken", "pay_crime": "nobody", "pay_note": [], "weight": "main",
+     "evidence": {"benefit": "Ekoria's son is born without lesions, and the next generation will be free of the Blight.", "harm": "The child is born healthy.", "pay": "The antigen was developed and tried on Epran and other volunteers, who died when the instruments made the virus mutate; they had volunteered, but the injected antigen was not disclosed."}},
+    {"id": "T3", "remedy": "Trevean's poisonous herbs for those who have quickened", "recipients": ["TE"], "orders": [4], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "yes", "harm_from": "remedy", "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "yes", "stance": "agreed", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "They spare the quickened a slow agony: 'I take away pain'.", "harm": "The herbs kill within minutes; Bashir asks 'You killed her?'", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T4", "remedy": "Trevean's offer of a painless death to Ekoria", "recipients": ["EK"], "orders": [12], "care": ["medical"], "given": "refused", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "against_will", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "She turns it down, wishing to live to see her child born.", "harm": "It is never given.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T5", "remedy": "Bashir's salve and simple non-electric care of the quickened Ekoria until the birth", "recipients": ["EK"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "She lives to give birth and dies shortly after; nobody says that the care relieved or prolonged her life.", "harm": "Her death comes from the Blight, and no harm from the care is told.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T6", "remedy": "a boy's (other_person) broken arm mended with an osteogenic stimulator", "recipients": ["other_person"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_told", "stance": "not_stated", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor",
+     "evidence": {"benefit": "Bashir mends the boy's fracture.", "harm": "Nothing is said of any harm.", "pay": "Nobody else is said to lose anything for it."}}
+  ],
+  "left_out": [],
+  "doubts": [
+    "T3 to T6 are added: orders 4 and 12 are not in treatment_acts, and T5 and T6 rest on no act.",
+    "T3 harm: yes because it takes their lives; alternative not_shown, as death is what they ask for.",
+    "T1 stance: deceived_or_not_told because Ekoria, who injects everyone, is not told it is the antigen; alternative agreed, as they volunteered.",
+    "T1 breach: not_shown; alternative yes for keeping the antigen from Ekoria.",
+    "T2 pay_test: taken because the volunteers were not told of the antigen; alternative given, as they came as volunteers with no promises made.",
+    "T5: the files hardly tell what came of it; it could be left out.",
+    "Main: T2 for the outcome; alternative T1, which fills more of the story."
+  ]
+}

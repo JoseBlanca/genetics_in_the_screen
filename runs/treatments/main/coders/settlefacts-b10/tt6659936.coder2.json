@@ -1,0 +1,25 @@
+{
+  "imdb_id": "tt6659936",
+  "treatments": [
+    {"id": "T1", "remedy": "sessions of the child Sam with a psychologist after the sister's drowning", "recipients": ["SA"], "orders": [2], "care": ["psychological"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main",
+     "evidence": {"benefit": "The psychologist praises the child's answers, but the adult Sam still blames themself, says that they killed the sister, and has blackouts.", "harm": "Nobody ties Sam's later troubles to the sessions.", "pay": "The files point to nobody."}},
+    {"id": "T2", "remedy": "doctors' attempt to revive the drowned Sara with a defibrillator", "recipients": ["SR"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "cannot_decide", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+     "evidence": {"benefit": "Sara is dead of the drowning in spite of it.", "harm": "No damage from the attempt is told.", "pay": "The files point to nobody."}},
+    {"id": "T3", "remedy": "shocks given by the paramedics Sam and Jay to a man of 28 who took an overdose", "recipients": ["other_person"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "cannot_decide", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+     "evidence": {"benefit": "Jay says that the man is gone and Sam insists on one more shock; the outcome is not clearly stated.", "harm": "No damage from the shocks is told.", "pay": "The files point to nobody."}},
+    {"id": "T4", "remedy": "pills and rest given by Poppy to Jay (Sam in Jay's body) for a supposed dissociative episode", "recipients": ["other_person"], "orders": [], "care": ["psychiatric"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_applicable", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+     "evidence": {"benefit": "Afterwards the patient takes a gun and has Tyler tied, and Poppy says that they are having a psychotic break and need a doctor.", "harm": "No damage from the pills is told.", "pay": "The files point to nobody."}},
+    {"id": "T5", "remedy": "Poppy's help to Jay in an asthma attack", "recipients": ["other_person"], "orders": [], "care": ["medical"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "not_shown", "lasts": "not_told", "stance": "not_stated", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor",
+     "evidence": {"benefit": "Poppy helps Jay through the attack.", "harm": "No damage from it is told.", "pay": "The files point to nobody."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T1 benefit no because the guilt goes on in the adult; alternatives not_told, or yes with lost_later, since the child gives the answers the psychologist praises",
+    "T2, T3, T4 and T5 are not in the list: added because they are given in the story and the files tell a result or what somebody thinks of it; no act of acts.json fits them, so orders are empty",
+    "T4 recipient other_person (Jay's body, with Sam's mind in it); alternative SA",
+    "T4 benefit no because the story shows that the illness is not there and nothing changes; alternative not_told",
+    "T5 is told in one line of the files; alternative not added",
+    "Sam's rescue of Poppy (order 4) is no treatment"
+  ]
+}

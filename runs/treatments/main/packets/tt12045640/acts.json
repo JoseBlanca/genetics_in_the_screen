@@ -1,0 +1,490 @@
+{
+ "title": "Episode #1.9",
+ "treatment_acts": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  9
+ ],
+ "participants": [
+  {
+   "id": "SW",
+   "name": "Ji Sun-woo",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "YG",
+   "name": "Dr. Kim Yoon-gi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "JY",
+   "name": "Joon-young",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adolescent",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SE",
+   "name": "Dr. Seol Myung-suk",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "HO",
+   "name": "Family Love Hospital",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KT",
+   "name": "Joon-young's counselling and what troubles him"
+  },
+  {
+   "id": "KY",
+   "name": "why Yoon-gi came to treat the boy, and whether he can be trusted"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Yoon-gi has counselled Joon-young (for six months, according to a line said to Sun-woo) [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "saw the boy in the street and judged him anxious; he denies that he began because the boy was Sun-woo's son [dialogue]",
+    "a specialist of the hospital has done it for some months; nothing presents it as new [dialogue]"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Myung-suk to Sun-woo: why does she never doubt Yoon-gi, who counselled her son and kept it from her (paraphrase) [dialogue].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "Unlabelled, to Sun-woo after the search: \"He's been seeing a psychiatrist for six months, and yet you didn't know.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SW"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Joon-young asks her what Yoon-gi tells her; she says Yoon-gi will not repeat things even to her.",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    },
+    {
+     "id": "JY",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "She brings up the son's counselling in the meeting and seeks the post [dialogue][enrich_1]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sun-woo tells Gong her family matters will not affect her work, and accuses Myung-suk of spreading that her son is in therapy"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "In this episode he talks with the boy in his room and calms him, then advises the mother [enrich_1][dialogue].",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JY",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "At the house he asks her to leave the boy to him and proposes to \"sort out all of your negative emotions\", then to talk \"man to man\" [dialogue][enrich_1]."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "At home Joon-young shuts himself in his room; Yoon-gi arrives, talks with him, then tells Sun-woo it was a quarrel with friends and advises her to reduce her hours.",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At home Joon-young shuts himself in his room; Yoon-gi arrives, talks with him, then tells Sun-woo it was a quarrel with friends and advises her to reduce her hours.",
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "She refuses.",
+    "she must choose between material wealth and her son's mental health (paraphrased) [dialogue]"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Sun-woo tells Gong her family matters will not affect her work, and accuses Myung-suk of spreading that her son is in therapy; Myung-suk tells her to suspect Yoon-gi.",
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KY",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": [
+    "Sun-woo asks Yoon-gi how he came to treat Joon-young; he says he saw the boy was anxious."
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "YG"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Sun-woo asks Yoon-gi how he came to treat Joon-young; he says he saw the boy was anxious.",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KY",
+     "role": "topic"
+    },
+    {
+     "id": "SW",
+     "role": "addressee"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

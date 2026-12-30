@@ -1,0 +1,905 @@
+{
+ "title": "Mafia Doctor",
+ "treatment_acts": [
+  1,
+  4,
+  6,
+  9,
+  10
+ ],
+ "participants": [
+  {
+   "id": "FS",
+   "name": "Frank Siena",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DE",
+   "name": "Nicola Dellarusso",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "CR",
+   "name": "Dellarusso's crew",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "RO",
+   "name": "Rose Dellarusso",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "GE",
+   "name": "Genaro, Frank's father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "DN",
+   "name": "Danny Keegan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "LO",
+   "name": "Lorina",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "MA",
+   "name": "Paul Maury",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "NB",
+   "name": "the newborn with a heart defect",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "WM",
+   "name": "the wounded man of the opening",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "not_stated"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SD",
+   "name": "the surgeons who operate on Rose",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "DT",
+   "name": "DeSante",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KR",
+   "name": "Rose's illness"
+  },
+  {
+   "id": "KM",
+   "name": "Frank's paid work as a doctor for the mob"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "stops his men working on an unsafe bridge built with Dellarusso's concrete and is beaten; Frank stitches the wound",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DE"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "He refuses and offers to work for Dellarusso for life in exchange for his father's life",
+   "caused_by": [],
+   "purpose": [
+    "labour"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The union, whose dues pay for it, gives Frank a full scholarship to medical school in Italy",
+    "Yes, you made me a doctor, Nicky! But at what price?"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank persuades Rose, who avoids hospitals, to have tests",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DE"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "source"
+    },
+    {
+     "id": "KR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Dellarusso asks him to be family doctor to himself and his wife Rose"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At the hospital he operates on a newborn with tetralogy of Fallot, and the baby does well",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "NB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Heart operations: known and done by surgeons, difficult"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Danny brings an order: Paul Maury, a union man on whom Frank is to do a double bypass, must not get off the table. Frank refuses.",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Nicky wants to cancel that lease. He doesn't want him to get up off your table."
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery",
+    "reanimation"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Maury goes into arrest and Frank revives him",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Bypass: routine for Frank (\"I've done a lot of these\")",
+    "Ordered to let him die, Frank operates and revives him"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank is taken in a car during a \"transfer\" of Maury, who is still alive; Frank wants to get him to hospital and is stopped; teeth are then thrown out of the window so that there is no body to identify",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DE"
+   ],
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The order, his refusal and the killing that follows would lose their setting"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank tells Rose she has ovarian cancer",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee"
+    },
+    {
+     "id": "KR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "she is operated on, the tumour is removed, and it may have spread",
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Cancer surgery: ordinary, with uncertain outcome"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he works on a wounded man who has lost much blood; someone says the man must go to a hospital; he is robbed of hidden diamonds and dies",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CR"
+   ],
+   "patients": [
+    {
+     "id": "WM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Frank works on a bleeding man outside hospital at the mob's call"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he works on a wounded man who has lost much blood; someone says the man must go to a hospital; he is robbed of hidden diamonds and dies",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "WM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank earns money from Dellarusso and lies about it to Lorina",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LO",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Lorina leaves him after he admits to the money"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "LO"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Lorina leaves him after he admits to the money",
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "FS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 14,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "His father, ill with emphysema, dies after making him promise to get out",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected"
+    },
+    {
+     "id": "FS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 15,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank tells Dellarusso he wants out and confronts him",
+   "caused_by": [
+    2,
+    5,
+    14
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 16,
+   "agents": [
+    "FS"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Frank becomes the government's witness with his family in protection",
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "DT",
+     "role": "addressee"
+    },
+    {
+     "id": "KM",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Frank tells Danny he is getting out and going to DeSante"
+   ]
+  },
+  {
+   "order": 17,
+   "agents": [
+    "DN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Danny has been waiting for him, sent to kill him, and speaks of his envy",
+   "caused_by": [
+    16
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "not_stated"
+   ],
+   "patients": [
+    {
+     "id": "FS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The last words are \"Don't do it, Danny\""
+   ]
+  }
+ ]
+}

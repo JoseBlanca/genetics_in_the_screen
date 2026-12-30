@@ -1,0 +1,20 @@
+{
+  "imdb_id": "tt0112883",
+  "treatments": [
+    {"id": "T1", "remedy": "talks with the psychiatrist, who enters the patient's story, from the billboard to the last session", "recipients": ["JO"], "orders": [2, 4, 5, 6, 12], "care": ["psychiatric"], "given": "yes", "benefit": "yes", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "yes", "stance": "agreed", "familiar": "disputed", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "main", "evidence": {"benefit": "Mickler talks him down from the billboard where he meant to die, and after the sessions the judge finds him a normal young man and lets him go.", "harm": "He is seen well at the hearing and flies to the island with Mickler and Marilyn.", "pay": "Nobody else is said to lose anything for it."}},
+    {"id": "T2", "remedy": "antipsychotic medication, offered, held back and at last accepted", "recipients": ["JO"], "orders": [8, 9, 10, 13], "care": ["psychiatric"], "given": "not_told", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "no_harm_sign": "unharmed", "breach": "not_shown", "lasts": "not_applicable", "stance": "agreed", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "weight": "minor", "evidence": {"benefit": "An unlabelled line after the hearing thanks God for medication, but the files do not settle whether he takes it or whether it changes him.", "harm": "Mickler warns that such drugs would drive him mad, but John is seen well at the end.", "pay": "Nobody else is said to lose anything for it."}}
+  ],
+  "left_out": [3, 15],
+  "doubts": [
+    "T1: talking him down from the billboard (2) could be a treatment of its own, with stance deceived_or_not_told for the false name.",
+    "T1 familiar: Mickler's own way, to which colleagues object; could be new or not_told.",
+    "T2 given: one source says he is convinced to take the pills; could be yes.",
+    "T2 stance: he refuses the pills at first and agrees at the end.",
+    "Orders 3 and 15, the ten-day hold and the release, could be joined to T1 or be a treatment with stance against_will."
+  ],
+  "adjudication": [
+    {"what": "whether talking him down from the billboard (order 2) is a treatment of its own", "decision": "part of T1; the separate treatment, with its stance deceived_or_not_told, is dropped", "reason": "The same carer with the same patient is one course of care unless the remedy or its result changes; Mickler enters the fantasy in the same way on the billboard and in the sessions, with a good result in both.", "sheet_settles_it": "yes"},
+    {"what": "T1 orders and left_out: orders 3 and 15", "decision": "left_out", "reason": "The files give the ten-day hold the purposes of protecting and evaluating him, not of healing; the release by the judge ends the hold, not the talks.", "sheet_settles_it": "yes"},
+    {"what": "T2 (medication) no_harm_sign", "decision": "unharmed", "reason": "The sheet asks whether the story shows the recipient well, and he is seen well at the hearing and on the journey.", "sheet_settles_it": "yes"}
+  ]
+}

@@ -1,0 +1,779 @@
+{
+ "title": "The Last Chance",
+ "treatment_acts": [
+  1,
+  2,
+  6
+ ],
+ "participants": [
+  {
+   "id": "SC",
+   "name": "the scientists who made the vaccine",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SV",
+   "name": "the Scavenger virus",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_applicable",
+   "mind": "non_sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "DG",
+   "name": "the test dogs",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "population",
+   "life_stage": "not_stated",
+   "mind": "sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SCAV",
+   "name": "the vaccinated, later the infected Scavs",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "HUM",
+   "name": "the uninfected humans in the bunkers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KE",
+   "name": "Sergeant Daniel Kelly",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SER",
+   "name": "the protective serum",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "RE",
+   "name": "Dr. Gene Reinold",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "community",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "PAT",
+   "name": "Reinold's infected patients",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_stated",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "HB",
+   "name": "the people of Hudson Bunker, Reinold's family among them",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "mixed",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "CR",
+   "name": "the meteorite crystal",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SQ",
+   "name": "Kelly's squad",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "KR",
+   "name": "that Reinold has stopped taking his serum"
+  },
+  {
+   "id": "ID",
+   "name": "humans made the virus by meddling with DNA and brought ruin on themselves"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "Opening narration: \"Desperate scientists combined rapidly mutating viruses with DNA, attempting to create the perfect vaccine. The first tests on dogs were incredibly promising.\"",
+   "caused_by": [],
+   "purpose": [
+    "protect",
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SV",
+     "role": "product"
+    },
+    {
+     "id": "DG",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"You remember all those animals they experimented on before they screwed up and created the Scav virus?... wild dogs mutated by the virus\" [dialogue]"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "biologic"
+   ],
+   "evidence": "Thousands of people lined up for vaccinations and paid the price. Within months, they became horribly mutated and insane. We had created something new, a manmade bloodborne virus. The Scavenger virus. [dialogue]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SCAV",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SV"
+   ],
+   "agency": "nonvolitional",
+   "act": "modify",
+   "technique": [
+    "contagion"
+   ],
+   "evidence": "In a future world humanity is about to be wiped out by a super virus; people hide underground",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HUM",
+     "role": "affected"
+    },
+    {
+     "id": "KE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"he was attacked by wild dogs mutated by the virus. He was infected, almost killed.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "A soldier says the virus \"was created from human DNA\", so no vaccine works; the protective serum is made from the antibodies of an infected sergeant [dialogue].",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SER",
+     "role": "product"
+    },
+    {
+     "id": "KE",
+     "role": "source"
+    }
+   ],
+   "evidence_extra": [
+    "\"everyone was treating me different like, like a hero or like a freak\" [dialogue]"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "the protective serum is made from the antibodies of an infected sergeant [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HUM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "unexplained"
+   ],
+   "evidence": "Reinold says the crystal cured his patients, but the infected \"Scavs\" stole it [dialogue].",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PAT",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Reinold, on the crystal: \"it wasn't just slowing the virus down, it was stopping it completely, destroying it at a genetic level and repairing the damaged cells.\" [dialogue]",
+    "\"all my infected patients, who had any good DNA left, started to get better\" [dialogue; Reinold]"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "SCAV"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "His bunker was overrun by Scavs, \"they killed everybody, including my family, and they took the crystal\" [dialogue].",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HB",
+     "role": "affected"
+    },
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CR"
+   ],
+   "agency": "nonvolitional",
+   "act": "modify",
+   "technique": [
+    "unexplained",
+    "evolution"
+   ],
+   "evidence": "The crystal is said to destroy the virus \"at a genetic level\" and repair damaged cells, and it makes the infected more intelligent [dialogue].",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SCAV",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "the crystal \"isn't curing them, it's evolving them... speeding up the virus' evolution, it's making them less barbaric, it's making them smarter\" [dialogue]"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "On the expedition Reinold, who has secretly stopped taking the protective serum, turns into a Scav and leads the now more intelligent infected",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SV"
+   ],
+   "agency": "nonvolitional",
+   "act": "modify",
+   "technique": [
+    "contagion"
+   ],
+   "evidence": "On the expedition Reinold, who has secretly stopped taking the protective serum, turns into a Scav and leads the now more intelligent infected",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"As you can see, I was too late to be cured, but now I know the truth\" [dialogue]"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "he says he has taken his serum (\"No, I'm also keeping time, I already did it, thank you\"), but Kelly later learns \"his serum vials are full, he hasn't been injecting his doses\" [dialogue].",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KE",
+     "role": "addressee"
+    },
+    {
+     "id": "KR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "KE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Kelly later learns \"his serum vials are full, he hasn't been injecting his doses\" [dialogue].",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KR",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 13,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Reinold, transformed: \"Humans created this virus and humans must pay the price.\" [dialogue]",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "punish",
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KE",
+     "role": "addressee"
+    },
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "\"The surface is ours now. My army will grow bigger and stronger and we will take our place as God's chosen children!\" [dialogue]"
+   ]
+  },
+  {
+   "order": 14,
+   "agents": [
+    "RE",
+    "SCAV"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "turns into a Scav and leads the now more intelligent infected, declaring that \"humans created this virus and humans must pay the price\"",
+   "caused_by": [
+    8,
+    10
+   ],
+   "purpose": [
+    "punish",
+    "control"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SQ",
+     "role": "affected"
+    },
+    {
+     "id": "KE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sal disappears; Reinold re-appears as a Scav leader."
+   ]
+  },
+  {
+   "order": 15,
+   "agents": [
+    "KE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Kelly overcomes him and keeps the crystal",
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RE",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "in the last fight Kelly says \"Time for your shot, Doc\", the serum device whirs and the dialogue file records \"(Reinold wheezing)\" and \"(skin crackling)\" [dialogue; sound cues]"
+   ]
+  },
+  {
+   "order": 16,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The dialogue shows the last announcement: \"all community personnel must evacuate the United Bunker. The last elevator to the surface is currently boarding. The bunker will be closed permanently.\" [dialogue]",
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HUM",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 17,
+   "agents": [
+    "the_work"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "The film frames the catastrophe as humanity's own doing (\"We did it to ourselves\") [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Final line, unlabelled couple: \"whatever we call it, let's hope this generation learned from our mistakes.\" [dialogue]"
+   ]
+  }
+ ]
+}

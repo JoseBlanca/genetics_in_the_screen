@@ -1,0 +1,15 @@
+{
+  "imdb_id": "tt0223154",
+  "treatments": [
+    {"id": "T1", "remedy": "keeping the amnesiac in the psychiatric ward and showing him slides, the girl, records and specimens to bring back his memory", "recipients": ["YM"], "orders": [8, 14, 15], "care": ["psychiatric"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": ["control"], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "against_will", "risk": "not_applicable", "familiar": "not_told", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "At the end he wakes in the cell again without memory.", "harm": "He objects to the doctors' experiments, but no damage from the memory work is told.", "pay": "Nobody is said to lose anything for it."}},
+    {"id": "T2", "remedy": "the freedom cure: letting mental patients move about an enclosed ground instead of locking them in rooms", "recipients": ["PT", "YM", "PW"], "orders": [10, 12], "care": ["psychiatric"], "given": "yes", "benefit": "not_told", "harm": "yes", "harm_from": "remedy", "died": "yes", "death_meant": "no", "other_end": [], "no_harm_sign": "not_applicable", "breach": "not_shown", "lasts": "not_applicable", "stance": "not_stated", "risk": "not_told", "familiar": "untested", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "Masaki says the experiment succeeded until the incident, as proof of his theory; no patient is said to be better.", "harm": "Ichiro, loose in the grounds, kills a woman patient there with a mattock, and Masaki calls not preventing it a failure.", "pay": "Those harmed are the patients treated; nobody else pays."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": ["T1: the confinement (8) could be a treatment of its own.", "T2: the killed patient is taken as a death brought by the treatment; the alternative is died = no, since another patient kills her."],
+  "adjudication": [
+    {"what": "list: committal to the cell (act 8) as a treatment of its own, or part of T1", "decision": "part of T1", "reason": "The files show one stay on the ward, in which the memory work is done, and nobody presents the cell as a remedy of its own.", "sheet_settles_it": "no"},
+    {"what": "T1 other_end", "decision": "[control]", "reason": "With the cell inside T1, the patient is held behind bars, which both coders read as control.", "sheet_settles_it": "yes"},
+    {"what": "T1 stance", "decision": "against_will", "reason": "He is held in a barred cell and says 'I want no part of your experiments'; what is kept from him is already in breach.", "sheet_settles_it": "no"}
+  ]
+}

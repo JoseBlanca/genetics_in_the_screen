@@ -1,0 +1,542 @@
+{
+ "title": "Brilliant",
+ "treatment_acts": [
+  8
+ ],
+ "participants": [
+  {
+   "id": "EB",
+   "name": "Elizabeth Braden",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "DI",
+   "name": "Dr. Dietrich",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician",
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "LA",
+   "name": "Dietrich's research lab",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "JO",
+   "name": "Joel",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "SO",
+   "name": "Somox (rival company)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "AN",
+   "name": "the laboratory animal",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_stated",
+   "mind": "sentient",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "SQ",
+   "name": "the hyper-dopamine gene sequence data",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable"
+  },
+  {
+   "id": "KV",
+   "name": "Elizabeth produces hyper-dopamine in large quantities (the basis of her photographic memory)"
+  },
+  {
+   "id": "GS",
+   "name": "the gene sequence for hyper-dopamine"
+  },
+  {
+   "id": "KT",
+   "name": "who stole the sequence and erased Elizabeth's week"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DI"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_stated"
+   ],
+   "evidence": "A friend, to Elizabeth: \"you said that Dietrich determined that the only difference between people like you and the rest of us is that you produce hyper-dopamine in larger quantities\" [dialogue].",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "source"
+    },
+    {
+     "id": "KV",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "EB",
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "molecular_test"
+   ],
+   "evidence": "Elizabeth: \"We found a new restriction enzyme that allowed us to isolate the suspected base pairs responsible for its production in the brain. There are numerous possibilities for treating such degenerative disorders like Alzheimer's.\" [dialogue]",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "The dialogue says her whole research is \"two and half years\" of work and \"It's because of you that you've had this break-through\" (a friend, to her) [dialogue]."
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "the treatment, first tried on a laboratory animal, is then used on Elizabeth herself and restores her memory, including the complete sequence [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "none"
+   ],
+   "evidence": "She remembers that, during the lost week, she was kept drugged and hypnotised while the sequence was extracted \"letter by letter\" from her memory, and that Adam was made to believe he had spent the week with her [dialogue].",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "not_stated"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "source"
+    },
+    {
+     "id": "GS",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Joel blames Ricki, but in the final twist he reveals that it was he, not Ricki, who stole the sequence; he leaves on a one-way ticket to Cancún [dialogue].",
+    "Under hypnosis: \"Now, I want you to make a picture in your mind of the first screen showing the ATGC sequence of the hyper-dopamine gene.\" / \"You're stealing the gene sequence.\" [dialogue]"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Elizabeth is hypnotised to think she went with Adam (\"you went down south with Adam and... fell in love with him\") [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "addressee"
+    },
+    {
+     "id": "KT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "evidence": "In the dialogue the report that \"Somox Industries submitted the same data\" and the accusation (\"Sold it, more likely\"; \"You recited it from memory\") come from unlabelled speakers in a meeting that includes Dietrich [dialogue].",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "SQ",
+     "role": "affected"
+    },
+    {
+     "id": "LA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "His reaction when Somox files first: \"Well, luckily the data was flawed\" [dialogue]",
+    "A rival company wants the sequence before the lab files it with the patent office [dialogue]."
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Dietrich accuses her of selling the sequence to a rival company, Somox, and a colleague, Adam, who was in love with her, hangs himself [dialogue].",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "addressee"
+    },
+    {
+     "id": "KT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "EB"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "engineering"
+   ],
+   "evidence": "To recover her memories Elizabeth has Ricki inject the experimental treatment into her brain [dialogue].",
+   "caused_by": [
+    4,
+    7
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "\"It was your idea to apply the technique to a human being... It could be a medical breakthrough... This is your chance to make history\" [dialogue]",
+    "\"I remembered everything... including the entire gene sequence with crystal clarity\" [dialogue]"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Joel blames Ricki, but in the final twist he reveals that it was he, not Ricki, who stole the sequence; he leaves on a one-way ticket to Cancún [dialogue].",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "addressee"
+    },
+    {
+     "id": "KT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "Final twist: \"It was me, not Ricki.\" / \"Let's see if your new treatment can help you remember the complete genome sequence, okay?\" [dialogue]",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KT",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 11,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "in the end is shown at an airline counter with \"A reservation for Joel Fisher... One way ticket to Cancun\" and the line \"The power of suggestion is even stronger\" [dialogue].",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "DI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "evidence": "At the end he says \"We will make the first complete submission and make medical history!\" and offers Elizabeth the residency and legal support against Somox [dialogue].",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "reward",
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EB",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

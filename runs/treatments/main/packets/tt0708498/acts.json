@@ -1,0 +1,593 @@
+{
+ "title": "Afterimage",
+ "treatment_acts": [
+  4,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "EZ",
+   "name": "Ezri Dax",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychologist",
+    "student"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "GA",
+   "name": "Garak",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "single",
+   "life_stage": "child",
+   "mind": "person",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "SS",
+   "name": "Benjamin Sisko",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "BA",
+   "name": "Dr. Julian Bashir",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "FT",
+   "name": "Garak's father",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KC",
+   "name": "the cause of Garak's attacks"
+  },
+  {
+   "id": "IE",
+   "name": "a counselor who cannot help herself can still help others"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FT"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "she learns that Garak's father, head of the Obsidian Order, locked him in a closet as punishment",
+   "caused_by": [],
+   "purpose": [
+    "punish"
+   ],
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 2,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "snaps at people who crowd him and has a claustrophobic attack in his shop",
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Dr. Bashir finds nothing physically wrong",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "source"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 4,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "proposes that both of them are punishing themselves. Both feel worse",
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "SS"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    },
+    {
+     "id": "EZ",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Sisko asks Ezri, who says she is still in training, to work with him",
+    "asks before entering (\"Is that all right?\")"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "GA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Garak is found trying to open an airlock's outer door with no ship behind it",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 6,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "other"
+   ],
+   "evidence": "Ezri takes him to a holosuite view of open sky; he says he knows it is an illusion",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "offers the holosuite whenever needed, leaves when he asks"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "GA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "When Ezri asks about his father he dismisses her \"insipid psychobabble\" and calls her a confused child unworthy of the name Dax",
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    },
+    {
+     "id": "EZ",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "She goes to the Bajoran temple and sobs"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "then gives Sisko her resignation",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EZ",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "resigns (\"Because I can't do my job\"), then withdraws",
+    "Sisko never sent her resignation"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SS"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "he tells her sharply she does not deserve the symbiont or the uniform, and accepts it",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EZ",
+     "role": "addressee"
+    },
+    {
+     "id": "IE",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "having meant his harsh words to move her"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "EZ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "Ezri visits Garak to apologise and mentions that his decoding helped plan an offensive at Kalandra",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "GA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Garak grows agitated, says the Cardassians will die because of him, that he has betrayed everything, and has another attack"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "GA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "evidence": "In the infirmary Garak says he was looking for a way out and the claustrophobia gave him an excuse to stop fighting his people",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EZ",
+     "role": "addressee"
+    },
+    {
+     "id": "KC",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 12,
+   "agents": [
+    "EZ",
+    "SS"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "none"
+   ],
+   "evidence": "Worf tells her to stay; she accepts, is made lieutenant and station counselor",
+   "caused_by": [
+    9,
+    11
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "EZ",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  }
+ ]
+}

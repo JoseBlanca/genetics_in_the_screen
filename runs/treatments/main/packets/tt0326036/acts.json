@@ -1,0 +1,669 @@
+{
+ "title": "Who Killed Bambi?",
+ "treatment_acts": [
+  4,
+  7,
+  12
+ ],
+ "participants": [
+  {
+   "id": "IS",
+   "name": "Isabelle (\"Bambi\")",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "student"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist"
+  },
+  {
+   "id": "PH",
+   "name": "Dr. Philipp",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist"
+  },
+  {
+   "id": "VE",
+   "name": "Véronique",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "EN",
+   "name": "the ENT specialist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "TN",
+   "name": "the nurse who trains the students",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "HO",
+   "name": "the hospital and its staff",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "life_stage": "not_applicable",
+   "mind": "not_applicable",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting"
+  },
+  {
+   "id": "PW",
+   "name": "the patients who wake during operations",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_applicable",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "PA",
+   "name": "the patients abused under anaesthetic",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "life_stage": "not_applicable",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "YP",
+   "name": "the 20-year-old patient who dies",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "life_stage": "adult",
+   "mind": "person",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor"
+  },
+  {
+   "id": "KE",
+   "name": "what makes Isabelle dizzy"
+  },
+  {
+   "id": "KP",
+   "name": "who tampers with the anaesthetic, and what for"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "EN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "examination"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "A doctor finds that she has \"Cooper's syndrome\", a malformation of the inside of the ear, and advises an operation",
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "source"
+    },
+    {
+     "id": "KE",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "an ENT specialist makes the diagnosis"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "In the same week two patients wake during operations because of an anomaly in the dilution of the anaesthetic",
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PW",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Isabelle begins to suspect him of taking anaesthetic from the stock bottles with a syringe",
+    "there are two holes in its cap, and Dr. Philipp has looked at it and put it in his pocket"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "drug"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "The French article's cast list speaks of a \"first patient raped under anaesthetic\"",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PA",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "says she believes a surgeon puts patients to sleep to abuse them sexually"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PH",
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "surgery"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Isabelle has her ear operated on by a team led by him, although she tells Véronique she would rather not have him; the operation is called successful",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "Not much more than an appendicitis operation"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "there are two holes in its cap, and Dr. Philipp has looked at it and put it in his pocket",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HO",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "Dr. Philipp says there was nothing wrong with the product and that the rest of the bottle was probably thrown away"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Isabelle begins to suspect him of taking anaesthetic from the stock bottles with a syringe",
+   "caused_by": [
+    2,
+    5
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 7,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "emergency",
+    "reanimation"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "when she returns the patient is in a crisis and dies despite his attempts to revive her",
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "YP",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 8,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "when she returns the patient is in a crisis and dies despite his attempts to revive her",
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "YP",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": []
+  },
+  {
+   "order": 9,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At the inquiry meeting Isabelle suggests that someone may be diluting the anaesthetic and asks for the analysis of the bottle",
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HO",
+     "role": "addressee"
+    },
+    {
+     "id": "PH",
+     "role": "addressee"
+    },
+    {
+     "id": "VE",
+     "role": "addressee"
+    },
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "She says she is accusing him",
+    "Véronique, angry, refuses to believe her, also when Isabelle shows her a pendant that belonged to the vanished patient"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_applicable"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "Isabelle is then taken somewhere against her will by a man who says she has to disappear out of his life",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "At the end someone tells her through a yes-or-no dream game that she is not dead and has been saved"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "VE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "none"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "says she believes a surgeon puts patients to sleep to abuse them sexually, and that the niece she told is the nurse who has disappeared",
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic"
+    }
+   ],
+   "evidence_extra": [
+    "from the content this is Véronique speaking of Isabelle"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "TN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique": [
+    "not_applicable"
+   ],
+   "technique_care": [
+    "not_stated"
+   ],
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "evidence": "At the end someone tells her through a yes-or-no dream game that she is not dead and has been saved",
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected"
+    }
+   ],
+   "evidence_extra": [
+    "The last scene takes place in an ambulance, with the nurse who trains the students accompanying her trainee"
+   ]
+  }
+ ]
+}

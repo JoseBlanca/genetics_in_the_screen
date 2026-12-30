@@ -1,0 +1,15 @@
+{
+  "imdb_id": "tt0087481",
+  "treatments": [
+    {"id": "T1", "remedy": "Antonio's regular sessions with his psychoanalyst, twice a week", "recipients": ["AN"], "orders": [1], "care": ["psychological"], "given": "yes", "benefit": "not_told", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "silent", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "deceived", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "minor", "evidence": {"benefit": "The files give the fee and frequency of the sessions but not whether they help Antonio.", "harm": "Von Eisenberg spies on Antonio for the attackers, but no damage to Antonio from the sessions is told.", "pay": "The files point to nobody who loses anything for it."}},
+    {"id": "T2", "remedy": "a session of dream analysis and hypnosis given to Greg, taken for Antonio", "recipients": ["GR"], "orders": [4], "care": ["psychological"], "given": "yes", "benefit": "no", "harm": "not_shown", "harm_from": "not_applicable", "died": "no", "death_meant": "no", "other_end": [], "no_harm_sign": "unharmed", "breach": "yes", "lasts": "not_applicable", "stance": "deceived_or_not_told", "risk": "deceived", "familiar": "ordinary", "pay_supply": "nobody", "pay_test": "nobody", "pay_crime": "nobody", "pay_note": [], "pay_risk": "not_applicable", "weight": "main", "evidence": {"benefit": "The hypnosis fails and only serves to ask about the contract, though the analyst calls it 'part of the normal therapy'.", "harm": "Greg is not under hypnosis, seizes the analyst and makes him confess; he comes to no damage.", "pay": "The files point to nobody who loses anything for it."}}
+  ],
+  "left_out": [],
+  "beyond_six": [],
+  "doubts": [
+    "T2 is not in treatment_acts (order 4, purpose acquire); added because the analyst presents it as normal therapy. Alternative: one single treatment, T1, with order 4 in it.",
+    "T1 and T2 risk: the danger is the spying carer, hence deceived; alternative not_applicable.",
+    "T2 other_end is [] because spying for information fits none of the values; alternative control.",
+    "Antonio's diet, which Greg refuses, is not added: no illness is named and Greg is not the one it is meant for."
+  ]
+}

@@ -1,0 +1,8 @@
+# Feedback, view-b22-c1
+
+- **An ending that reverses the story** (tt0095689, Nina Chéreau). The sheet lets the ending prevail unless the work still values what came before. For the asylum (T1) and the refused clinic (T4) I judged that both halves keep weight (`mixed`); for the sessions and the café meeting (T2, T3), `negative`. The line between the two is thin.
+- **Danger to others as a cost** (same work, T4). The clinic was never given, so nobody lost anything by it; I treated the risk to others that the ending reveals as a cost to others. The sheet does not say whether a possible loss counts.
+- **Unsuccessful counselling with a defended principle** (tt9892276, Green Door, T1). The counselling fails and two characters fault it, while the protagonist defends telling the truth. I chose `negative`; `mixed` is close. It is not clear how far a protagonist's own defence of their method counts as the word of "those the story backs".
+- **An offer of death that is refused** (tt0708634, The Quickening, T5). The same practice is `mixed` when given to others (T4) and I made it `negative` when offered to Ekoria, because the story vindicates her refusal. A rule on whether the two should agree would help.
+- **A treatment withheld or replaced** (tt0212275, A Killer in Every Corner, T2). The deaths come from the missing sedative more than from the treatment. I counted them, since withholding is part of the experiment.
+- **Small successful care told in a line** (tt0708634, T6). The sheet gives `neutral` for a line with no view; a cure that shows the doctor's skill could be `positive`. I chose `positive`.
