@@ -1,0 +1,8 @@
+# Feedback, activity-b21-c1
+
+- **Research on things near genetics.** The sheet does not say whether identifying a germ by its genes is research or an identifying test, which it calls application. In Yasha (tt1160699) this decides between `mixed` and `negative` for research: the hero's gene analysis of the virus is valued, while the twins' experiment is condemned. I took it as research.
+- **Diagnostic tests.** The rule covers tests of identity and kinship, not a test for a hereditary disease (CRISPR SISTR, tt11580602, act 11). I put it in research.
+- **First of its kind.** In Replicant (tt0238552) the clone is made to be used, but is also "our first" and a test case. I put the cloning in both; seen only as a tool, research would be `not_shown`.
+- **A treatment without trials.** In Grand Star (tt0830161) Palidor's graft is called an "experiment", but he wants the trait and skips the tests. I took it as application only, which leaves one small act of research (watching Cal's reaction to sunlight) and a `neutral`. If the graft is a trial, research is `negative`.
+- **Backstory against present story.** In The Death of the Incredible Hulk (tt0099387) the research shown is noble and the experiment in the past is the cause of the tragedy. The sheet does not say how to weigh them; I chose `mixed` over `positive`.
+- **Which acts to list.** It is unclear whether to list means to an activity (abducting a mother or donors), acts of releasing an engineered germ, and treatments declined. I listed the last two and the capture of donors in Grand Star, but not the abduction in The Witch: Part 2 (tt13721828).

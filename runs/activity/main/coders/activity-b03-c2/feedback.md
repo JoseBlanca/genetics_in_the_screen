@@ -1,0 +1,8 @@
+# Feedback, activity-b03-c2
+
+- **Diagnosis (Sanctuary, Species: The Awakening).** The sheet does not say whether examining a patient's DNA in order to treat them is research. I counted it as research, since it seeks to find something out. In Sanctuary this decides the value: without Magnus's analyses, research would lean to negative.
+- **Untested cures.** "A therapy tried on a patient to cure them and to learn whether it works" is in both, but an emergency treatment is often untested and given only to save. I counted these as application only (Sanctuary 107, 123; Species 14, 15). Another coder could well put them in both.
+- **"Experiment" without a trial.** Project Montana (Sanctuary 9) is called an experiment, but the files describe only the alteration of the orphans. I kept it as application only.
+- **Acting on a hereditary trait without genetic technique.** Drugs that suppress a hereditary nature (the Lycans in Sanctuary, Tom's hormones in Species), and sterilising a hybrid, are not clearly covered by "genetic knowledge or technique, or beliefs about heredity". I counted them as application. I left out locking up a mutant (Alexei), which seemed a reaction to danger.
+- **Long series.** Weighing storylines "by their place in the series" is hard when the villains hold the long arcs and the heroine's good uses fall in single episodes. For Sanctuary's application I chose negative over mixed on that ground; it was my least certain value.
+- **The Fly Room.** The files are thin on how the film itself frames the research, and some of the praise comes from the publicity page. The sheet could say how far to trust such wording.

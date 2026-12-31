@@ -1,0 +1,6 @@
+- tt0080859 The Henderson Monster (1980): `runs/activity/main/packets/tt0080859/`
+- tt9896768 The Immortal Wars: Rebirth (2021): `runs/activity/main/packets/tt9896768/`
+- tt1321713 Os Mutantes: Caminhos do Coração (2008): `runs/activity/main/packets/tt1321713/`
+- tt0088083 Sexmission (1984): `runs/activity/main/packets/tt0088083/`
+- tt0427392 The Invasion (2007): `runs/activity/main/packets/tt0427392/`
+- tt0155425 Black Scorpion (2001): `runs/activity/main/packets/tt0155425/`

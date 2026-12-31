@@ -1,0 +1,8 @@
+# Feedback, activity-b10-c1
+
+- **First-time procedures done for a practical aim.** The sheet does not say whether a first attempt that takes "several attempts" is a trial. In El Clon (tt1596029) the cloning is meant to bring back Diego, but it is tried on a deceived woman and followed up in a diary; I put it in both. If it is application only, research rests on one thin act and might be `cannot_tell`.
+- **Investigation as research.** Is analysing an unknown protein or a patient's drug (Utopia, tt2384811, acts 42, 53, 58) "finding something out about heredity or genes"? I counted these acts loosely. The same doubt holds for finding that a queen rules the Cagasters (tt9288892, act 2).
+- **Police use of a twin** (Reflections, tt1071203, act 8): a profile made to identify a killer, but also a new study of what twins share. I put it in both. Both values were hard to choose there: no trusted voice condemns the clinic or the profile, and the sheet warns against judging by outcome alone, yet the outcome is most of the evidence.
+- **Argued cases.** When a work gives a villain's plan a serious argument but its story opposes it (Utopia), the line between `negative` and `mixed` ("real weight to both sides") is unclear. I chose `negative`, because of how the plan is carried out and how the story ends.
+- **Preparatory acts.** Kidnapping or confining someone for their genes (She Demons, tt0052187, acts 2 and 6; Cagaster, act 18): I counted them as application (selection). The sheet could say.
+- **Weapon germs with no stated technique** (Utopia, acts 1, 15, 54) and devices "coded with DNA" (The Anomaly, tt2962726): the sheet does not say how genetic an act must be to count.

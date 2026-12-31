@@ -1,0 +1,7 @@
+- tt0088590 Patrik Pacard (1984): `runs/activity_pilot/packets/tt0088590/`
+- tt18413900 Mutant Ghost Wargirl (2022): `runs/activity_pilot/packets/tt18413900/`
+- tt12057580 Amityville Island (2020): `runs/activity_pilot/packets/tt12057580/`
+- tt0233298 Batman Beyond: Return of the Joker (2000): `runs/activity_pilot/packets/tt0233298/`
+- tt0272880 Tekken: The Motion Picture (1998): `runs/activity_pilot/packets/tt0272880/`
+- tt0359013 Blade: Trinity (2004): `runs/activity_pilot/packets/tt0359013/`
+- tt0439533 Dead Leaves (2004): `runs/activity_pilot/packets/tt0439533/`

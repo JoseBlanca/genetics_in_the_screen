@@ -1,0 +1,18 @@
+<!-- dossier: tt0866432; model: claude-opus; sources: https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series), https://variety.com/2007/tv/reviews/painkiller-jane-2-1200560197/, https://www.hollywoodreporter.com/review/painkiller-jane-158606 -->
+# Painkiller Jane (2007)
+
+American-Canadian science fiction series based on the comic book character by Jimmy Palmiotti and Joe Quesada, starring Kristanna Loken; one season of 22 episodes on the Sci Fi Channel and Global, April to September 2007 [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)]. It discards the back-story of the 2005 TV film *Painkiller Jane* (a separate entry) [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)].
+
+## Synopsis
+DEA agent Jane Vasco is drawn into a covert government team led by Andre McBride, based in a disused subway station, whose mission is to identify and neutralise "neurological aberrants" ("Neuros"), human mutants with supernormal mental powers; the pilot theorises that the aberrations interfere with the brain's ability to distinguish right from wrong [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)]. In the pilot Jane survives a forty-storey fall: she has regenerative powers that the team's doctor, Seth Carpenter, says are not like the Neuros' but "something else" [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)]. Each episode is built around a Neuro power (illusions, mind control, memory manipulation, precognition, shapeshifting and others); late episodes take the team to NICO, a facility holding Neuros, and in "Jane 113" Jane learns the truth about her own abilities [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)].
+
+## Genetic content
+The series' premise is a hunt for genetic mutants. Wikipedia's synopsis of the pilot calls Neuros "genetically altered humans with special and extraordinary powers" [https://en.wikipedia.org/wiki/Painkiller_Jane_(TV_series)]; Variety describes them as "a strain of genetically advanced humans" [https://variety.com/2007/tv/reviews/painkiller-jane-2-1200560197/] and The Hollywood Reporter as "genetically enhanced folks with superhuman neurological powers because of an undisclosed aberration" [https://www.hollywoodreporter.com/review/painkiller-jane-158606]. In "The Amazing Howie" (S1E14) the team's tech specialist Riley suspects that a stage magician, Howie, is a Neuro; he has Seth run a DNA test on eggshells from Howie's mouth, which comes back "Neuro positive". Riley tells Howie that his power comes from "a genetic mutation", not from his late father's wand, and that "if you have a genetic anomaly, it needs to be dealt with", meaning a chip implanted to suppress his ability; Howie objects that he is not dangerous [dialogue]. The team is presented as the protagonists; the sources do not say who or what altered the Neuros.
+
+## Dialogue
+From "The Amazing Howie" (S1E14) [dialogue]:
+- Jane (voice-over): "I work for a secret government agency that hunts Neuros. People who can do dangerous things with their minds."
+- Riley: "Seth, I need you to run a DNA sample." ... Later: "Those eggshells tested Neuro positive."
+- Riley: "You're what we call a Neuro. You have a genetic mutation and that's what gives you your power." Howie: "That's absurd!"
+- Howie: "And that if it wasn't for some random mutation, I'd still be... a marginally talented hack pulling a quarter out of nine years old's ear."
+- Howie: "Maybe my abilities did come from some... mutant gene." Riley: "If you have a genetic anomaly, it needs to be dealt with." ... "We can chip you!" ... Howie: "Why would you want to 'chip' somebody like me? I'm not dangerous."

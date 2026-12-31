@@ -1,0 +1,6 @@
+- tt0519112 The DNA Story (1979): `runs/activity_pilot/packets/tt0519112/`
+- tt3314228 The Lottery (2014): `runs/activity_pilot/packets/tt3314228/`
+- tt0088590 Patrik Pacard (1984): `runs/activity_pilot/packets/tt0088590/`
+- tt0592582 Heaven Is in Your Genes (1983): `runs/activity_pilot/packets/tt0592582/`
+- tt22084616 Spider-Man: Brand New Day (2026): `runs/activity_pilot/packets/tt22084616/`
+- tt0439533 Dead Leaves (2004): `runs/activity_pilot/packets/tt0439533/`

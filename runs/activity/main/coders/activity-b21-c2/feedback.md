@@ -1,0 +1,8 @@
+# Feedback, activity-b21-c2
+
+- **First uses that are also trials.** The sheet separates "tried to see what happens" from "a product with no trial", but a first, untested use falls between them. In *Replicant* (tt0238552) the first clone is a test case for later use on terrorists: I counted both. In *Grand Star* (tt0830161) Palidor's graft is called "a bold experiment" but is done only to transform him, with "no time for tests": I counted application only. That choice decides the research value (neutral instead of negative).
+- **Uses wanted but never carried out.** In *The Death of the Incredible Hulk* (tt0099387) the soldiers the board wants are never made, yet the film argues against them at length. The sheet says a mere mention is not enough, but not how much a rejected plan weighs. I gave it weight (mixed); without it, positive.
+- **Diagnostic tests.** The sheet settles tests of identity and kinship (application), not a test for a hereditary disease in one person. In *CRISPR SISTR* (tt11580602) I treated it the same way.
+- **Preparing the means of research.** Breeding diseased rats for study (tt11580602) is selection done to learn; I counted it as research only.
+- **Genes of pathogens.** The sheet speaks of "heredity or genes". In *Yasha* (tt1160699) I took the gene analysis of a virus as research; it is what makes the value mixed and not negative.
+- **Captivity and abduction of engineered people or donors.** It was unclear whether acts such as seizing, owning or confining them are application (tt13721828, tt0830161, tt1160699). I included them when done because of their heredity or for their genetic material.

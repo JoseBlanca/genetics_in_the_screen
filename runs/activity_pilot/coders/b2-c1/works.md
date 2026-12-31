@@ -1,0 +1,6 @@
+- tt0056931 Children of the Damned (1964): `runs/activity_pilot/packets/tt0056931/`
+- tt2177461 A Discovery of Witches (2018): `runs/activity_pilot/packets/tt2177461/`
+- tt0218791 Sherlock Holmes in the 22nd Century (1999): `runs/activity_pilot/packets/tt0218791/`
+- tt0805576 Jar City (2006): `runs/activity_pilot/packets/tt0805576/`
+- tt1509125 Virus X (2010): `runs/activity_pilot/packets/tt1509125/`
+- tt1461321 Night of Desirable Objects (2009): `runs/activity_pilot/packets/tt1461321/`

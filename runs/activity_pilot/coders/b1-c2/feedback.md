@@ -1,0 +1,8 @@
+# Feedback, b1-c2
+
+- **Making a being whose aim is not stated** (Closer to God, act 1; Resident Evil: Extinction, act 1). Cloning or altering someone is at once an experiment and a use of technique. I put most such acts in both, so the two values rest on nearly the same acts and differ only by which scenes speak to each. In Closer to God (research negative, application mixed) this was the hardest split.
+- **"Experimental" therapy** (Tekken, act 8). The sheet puts a therapy in both when it is also meant to learn whether it works. When the files only call it experimental, it is unclear whether that is enough. I took it as application only; the other reading would move research to mixed.
+- **Development work towards a weapon or cure** (Blade: Trinity, Daystar). A year of laboratory work with a practical aim is application by the aim rule, so research rests on the villains' minor experiments alone. A coder who counts development as research would reach mixed.
+- **Comic works** (Konga TNT). The rule that harm by an escaped being counts against research gives negative, though the spoof blames nobody. The sheet could say how much tone counts as "presents it otherwise".
+- **Cloning to identify someone** (Oxalis). An identification is application, but the clone also works as a trial of nature and nurture for the audience. I coded research `not_shown` because no character seeks to learn about heredity. The sheet could say whether an experiment only the work itself makes counts.
+- **A promised benefit not carried out** (Resident Evil: Extinction, the cure). Unclear how much weight it has for `mixed`; I gave it little.

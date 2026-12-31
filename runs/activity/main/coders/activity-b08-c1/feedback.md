@@ -1,0 +1,9 @@
+# Feedback, activity-b08-c1
+
+- **Diagnostic tests** (tt10880910 Flesh of My Flesh; also Liz's blood test in tt0201391 Roswell). The definition of research, "seeking to find something out about heredity or genes, by ... test", literally covers a test on a patient, but the sheet names only tests of identity or kinship as application. I took a test done for a patient's care as application, so research is `not_shown`; `neutral` was the other reading. A line on this would help.
+- **"Experiment" with only the word** (tt0092548 American Ninja 2). People are said to be "used in experiments", but the files show only the making of soldiers. I followed "the word is not enough" and gave `not_shown`; another coder may give `negative`.
+- **Trials told in one line** (tt5544224 Flashburn, "the initial tests were successful"; tt14906826 Dogs in Space, "They experimented on you?"). It is unclear when a trial told in dialogue is "shown" and when it is "a mere mention". I counted both, because the result of the trial drives the story.
+- **Selection refused** (tt10880910). The application at the centre of the debate is not carried out. I listed the act and judged the debate.
+- **Working out one's own origin** (tt0201391). Michael's conclusion from the book and Liz's hypothesis on the succession are inferences about how the clones were made. I listed them as research, with some doubt.
+- **Which acts to list**: whether acts that use a being already made (demonstrating the ninjas, tt0092548) or that sort by descent (rejecting Zan as heir, tt0201391) belong to application was not always clear. I included them.
+- **Study of an alien substance** (tt3949660 Ninja Turtles). Donatello's analysis is small and sympathetic beside the villains' trial; I weighed by importance and gave `negative`, not `mixed`.

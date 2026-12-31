@@ -1,0 +1,8 @@
+# Feedback, activity-b54-c2
+
+- **Small acts of research (Antiviral).** One analysis of an engineered virus, done to treat a patient, is all the research there is. The sheet says that an activity in the background is usually `neutral`, but not whether a diagnostic test of a pathogen's modified genome is "finding something out about heredity or genes". I took it as research; `not_shown` was the alternative.
+- **One act, two values (My Zoe).** The same cloning is the whole of both activities. I separated what is said of it as an experiment (`mixed`) from what is said of having the child back (`positive`). Both were unsure: the objections are argued at length, but the ending and the framing favour the mother. The sheet could say how to split the evidence when almost every act is in both.
+- **A cure that comes from condemned research (Speed Grapher).** The rule on a cure that only repairs what the same activity caused decided `negative`. It is less clear when the harm comes from one group's work and the cure from another's notes.
+- **The `experimental` slot (Speed Grapher act 3, Project ARMS act 18).** It is marked "yes" where the files show no trial. I followed the sheet for act 3 and left it out of research; for act 18 I kept it in both because the soldiers are called an experimental unit.
+- **Technology on genetic subjects (Project ARMS).** Implants tried on clones or on bred carriers are not genetic technique. I counted them because the subjects were made or chosen by their genes. A line on this would help.
+- **Working out what an enemy is (Project ARMS acts 37, 40).** The sheet does not say whether an inference by the heroes counts as research; I left them out.

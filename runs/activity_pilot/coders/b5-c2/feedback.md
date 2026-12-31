@@ -1,0 +1,8 @@
+# Feedback, b5-c2
+
+- **Acts in both.** "What an act is done for decides" sits uneasily with projects called experiments whose final aim is a product (Piranha act 1, Proteus act 1, Amityville Island acts 2 and 5). I counted them in both when the files give a research motive or test subjects. A rule for "trials on the way to a product" would help: a strict reading makes them application only, and might leave the research judgement with few or no acts.
+- **Beings that act by their nature.** Proteus: the creature takes over its victims' DNA. The sheet does not say whether that is application, since "it does not matter who does the act". I left it out, as in Light Years for the brain that absorbs cells.
+- **Disposing of the products of an experiment.** Light Years: banishing the Deformed. Is it the aftermath of research, or sorting people by an inborn trait? I left it out of both lists; it could move application from positive to mixed.
+- **Testimony that reports a study.** Skin: telling is "neither", but the geneticist's testimony is the only trace of his study of the case. I listed it as research. The value rests on one scene, so positive or neutral was a close call.
+- **Demonstrations.** The Fast White Mouse: is a classroom experiment with a known result research? I said yes. `neutral` against `mixed` was hard, because a comedy can like the scientist and make light of his result.
+- **Arguing for an application.** The Fast White Mouse: urging someone to choose a mate by heredity is talk, but it is most of the application shown. I kept it out of `acts` and used it in the reason.

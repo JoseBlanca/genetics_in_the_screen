@@ -1,0 +1,16 @@
+<!-- dossier: tt0065761; model: claude-opus; sources: https://en.wikipedia.org/wiki/The_Cat_o%27_Nine_Tails -->
+# The Cat o' Nine Tails (1971)
+
+Italian giallo (*Il gatto a nove code*) directed by Dario Argento, starring James Franciscus, Karl Malden and Catherine Spaak; the middle film of Argento's "Animal Trilogy" [https://en.wikipedia.org/wiki/The_Cat_o%27_Nine_Tails].
+
+## Synopsis
+Someone breaks into the Terzi Medical Institute, apparently taking nothing. Dr. Calabresi, one of its doctors, knows who did it and why; he tries blackmail and is pushed under a train. Reporter Carlo Giordani and Franco Arnò, a blind former reporter, with his niece Lori, follow nine leads, among them the Institute's scientists. Anna Terzi, the director's daughter, reveals that the Institute has been researching "XYY syndrome", which its study links to a "criminal tendency"; everyone at the Institute gave blood for the XYY research, and Dr. Casoni suggests XYY testing could be used for crime prevention. The killer strangles Calabresi's fiancée and others. Franco and Carlo trace the killer to the Institute, where Casoni, wounded and holding Lori hostage, confesses he broke in to replace the record showing he had tested positive for XYY. Franco sends him down an elevator shaft to his death [https://en.wikipedia.org/wiki/The_Cat_o%27_Nine_Tails].
+
+## Genetic content
+Genetics is the motive and setting of the murders. The Terzi Institute for genetic research employs "specialists in genetics" on two projects: a drug that Terzi says will "solve the problems of hereditary diseases and malformations once and for all", and a confidential government study of the XYY chromosome pattern, "which apparently indicates a criminal tendency in the individual" [dialogue]. A scientist explains the karyotype and cites an American study of murderers in a federal penitentiary with a high rate of XYY, and imagines "examining all children at birth ... and isolating all those with the X-Y-Y triad" [dialogue]. The killer is a geneticist who murders to hide his own positive test ("Me, of all people! After all his years of research! I would have been ruined!") [dialogue]. The film builds its mystery on the idea of an XYY "criminal chromosome": a genetic test, and a scientist's fear of being labelled by it.
+
+## Dialogue
+- Anna: "Now he's taken on four research assistants, specialists in genetics. ... It's a highly confidential investigation... into the chromosome alteration knows as X-Y-Y, which apparently indicates a criminal tendency in the individual. ... It's already been brought into several criminal trials as an extenuating circumstance." [dialogue]
+- Terzi: "We're well on our way to developing a new wonder drug... which will solve the problems of hereditary diseases and malformations once and for all." [dialogue]
+- A scientist: "Of the 200 convicted murderers they examined, an extraordinarily high percentage had this X-Y-Y pattern which is usually so rare. ... Eliminating most crimes of violence would seem to be simply... a matter of examining all children at birth... and isolating all those with the X-Y-Y triad." [dialogue]
+- Casoni's confession: "Calabresi was the only one who knew I had the X-Y-Y triad. Me, of all people! ... I broke into the lab and replaced my report sheet with a negative one." [dialogue]

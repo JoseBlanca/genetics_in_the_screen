@@ -1,0 +1,8 @@
+# Feedback, activity-b09-c1
+
+- **Pathogens (tt7020164 The Fatal Mission, tt0826593 Pandemic).** The sheet defines both activities by heredity or genes. In these works the only "genetic" content is a germ used as a weapon, and nobody says it was engineered; one packet says that no episode mentions genes. Taken literally the answer would be `not_shown` for both. I judged them on the germ-warfare acts because the packets count them. The sheet should say which is right.
+- **Finding out about a crime (tt7020164, tt0826593).** Heroes investigate whether an epidemic is man-made. I left this out of research: it is inquiry, but not into heredity. If it counts, The Fatal Mission's research could become `mixed`.
+- **"Experiment" without a trial (tt0224759 Skyscraper Hunting, tt0254814 Ten Zan, tt0091343 The Kindred).** The sheet says the word is not enough, but the files often give only the word. For Skyscraper Hunting, `not_shown` for research is a real alternative.
+- **First use of a product (tt0466391 Painkiller Jane).** The recreated virus is given to an assassin, and the facts mark it experimental. I took it as use, not trial. The line between "trying it" and "using it for the first time" is thin.
+- **Supplying acts.** Is abducting people for an experiment (tt0254814, act 1), or confining them for tests (tt0466391, act 8), an act of the activity? I left out the first and counted the second, whose stated aim is to find out more. A rule would help.
+- When one act carries both activities, the two reasons rest on nearly the same evidence and the separation is mostly verbal (Ten Zan, The Kindred).

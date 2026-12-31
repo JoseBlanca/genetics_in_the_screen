@@ -1,0 +1,9 @@
+# Feedback, activity-p02-c2
+
+- **Study mentioned through testimony (Skin).** A geneticist reports in court the result of a study that is never shown. The sheet says that telling is neither activity and that a mere mention does not count, but also that background activity is shown. I chose `not_shown`; `positive` is defensible. A rule for expert testimony would help.
+- **"Experiment" in the villain's mouth (Batman Beyond).** The sheet's warning about the word settled it as application only, but an implant in a captive called "my greatest experiment" will tempt other coders to code research.
+- **A clone made to find something out (Oxalis).** The clone is made to learn who the killer is. I took this as identification, so application. The sheet speaks of identifying "by a test"; it could say that making a being to identify someone is the same.
+- **Breeding or engineering for a client, called "pure research" (Piranha).** Hoak's own words and the many mutants bred made me put the weapon in both, although no trial is shown directly.
+- **Ending against the rest (Patrik Pacard, Spider-Man).** "The ending prevails, unless the work still values what came before" leaves a real choice between `negative` and `mixed` when a device or discovery has been useful or admired until the last act. I let the ending prevail for both applications. For Patrik Pacard's research I chose `mixed`, because the maker regrets the search but still calls it a miracle.
+- **Powers not said to be genetic (Spider-Man).** The experiments on the Grey sisters decide the research value, yet the dialogue never calls their powers genetic. The sheet does not say whether to follow the facts file in such cases; I did.
+- **Orders not carried out (Patrik Pacard, act 13).** Unclear whether an order to apply a formula, refused, belongs in `acts`; I left it out.

@@ -1,0 +1,8 @@
+# Feedback, activity-b22-c2
+
+- **Trials on the way to a product, when no product is reached** (tt0052969 The Killer Shrews). The rule puts the shrew experiments in both, so one act decides both values. It is unclear whether a purpose that is only planned (smaller humans) is enough for application to be "shown".
+- **A first use on a patient with no stated wish to learn** (tt0289658 No Ordinary Baby). The files call the cloning an "experiment", but the aim is a child for the parents. The sheet says that the word is not enough, and also that something tried to see what happens counts. I counted it as research; `not_shown` is defensible.- **Investigation of germs or of clones** (tt0663234 Vector, tt6917250 Duel). Identifying a person is application, but the sheet does not say where identifying a strain's laboratory of origin, or working out that somebody is a clone, belongs. I put both in research. In Vector this decides `mixed` against `negative`.
+- **A crime described as a test** (Vector). Weaver releases the viruses to prove which is deadlier. I put it in both, but it could be a demonstration and so application only.
+- **Tests on clones that are not genetic** (tt0457239 The Fugitives, intelligence tests; Duel, treatment trials). I counted them as research because the subjects are tested as clones. A line on this would help.
+- **Works that never mention genes** (tt0096063 Search and Destroy). I took the designed pathogen as genetics because the work is in the study; the sheet does not say so.
+- **Acts of support** (keeping a body for its genes, forcing a scientist to work, passing a clone off as the original): it is unclear whether they go in `acts`. The values do not depend on them.

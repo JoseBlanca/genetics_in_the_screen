@@ -1,0 +1,16 @@
+<!-- dossier: tt0076458; model: claude-opus; sources: https://en.wikipedia.org/wiki/The_Night_They_Took_Miss_Beautiful, https://www.allmovie.com/movie/the-night-they-took-miss-beautiful-v127788 -->
+# The Night They Took Miss Beautiful (1977)
+
+American made-for-television film broadcast on NBC, produced by Don Kirshner, with Chuck Connors, Stella Stevens, Phil Silvers, Sheree North and Gary Collins [https://en.wikipedia.org/wiki/The_Night_They_Took_Miss_Beautiful]. AllMovie tags it "Bacterial Warfare, Hijacking, Mutation" [https://www.allmovie.com/movie/the-night-they-took-miss-beautiful-v127788].
+
+## Synopsis
+After a Miss Universe-style contest in Miami, five finalists and their entourage are flown towards Nassau in a flying boat. Two members of a revolutionary terrorist group hijack the aircraft and land on a small uninhabited island, where their leader Layla Burden threatens to kill the captives one by one until a $5 million ransom is paid. What the terrorists do not know is that a secret agent on board is carrying a vial of a highly fatal biological warfare agent [https://en.wikipedia.org/wiki/The_Night_They_Took_Miss_Beautiful]. At the Miami airport, security manager Mike O'Toole learns that the government agents in charge have no intention of paying: they plan to locate the hostages and destroy them all from the air [https://en.wikipedia.org/wiki/The_Night_They_Took_Miss_Beautiful]. In the dialogue, the agency's man Faulkner explains the virus to O'Toole; a strike destroys a fishing boat from which the hijackers were transmitting, the hostages are freed during the ransom exchange, and the plane carrying the last hijacker and the cylinder crashes and explodes [dialogue].
+
+## Genetic content
+The genetic element is a lab-made bioweapon virus, the reason for the government's lethal plan. Faulkner reveals that a defence agency courier was carrying "a specimen of virus" so lethal that "it could destroy the entire population of the United States", developed "in an unfriendly nation", captured at the cost of six agents, and being sent to a friendly nation "doing research on anti-toxins against biological weapons" so the United States can say it does not develop such weapons [dialogue]. Fear that the cylinder could be opened justifies "preventive murder" of the hostages, which O'Toole condemns [dialogue]. No genetic engineering is described beyond the virus having been developed as a weapon.
+
+## Dialogue
+- Faulkner: "That cylinder contained a specimen of virus. A virus so lethal that, in sufficient quantities, it could destroy the entire population of the United States." — "I thought we weren't developing biological weapons." — "We didn't develop it. It was developed in an unfriendly nation. In fact, six of our men died getting that sample." [dialogue]
+- "The virus was being sent to a friendly nation which is doing research on anti-toxins against biological weapons." — "So we could still say we don't develop biological weapons in this country." [dialogue]
+- "If that container had been opened in an unsealed area, the virus would have spread like wildfire. It had to be totally destroyed." — O'Toole: "I don't believe in preventive murder." [dialogue]
+- On the plane: "That cylinder contains enough virus to kill both of us in six hours." [dialogue]

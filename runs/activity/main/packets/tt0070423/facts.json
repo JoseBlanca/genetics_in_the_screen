@@ -1,0 +1,1314 @@
+{
+ "imdb_id": "tt0070423",
+ "title": "The Mutations",
+ "coder": "facts-b01-c1",
+ "central_conflict": "A professor bent on fusing people and plants into a new race turns his own abducted students into monsters, until his victims, their friends and the freak show that supplies him bring his work to an end.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "\"deranged\" is a source's characterisation, stated as fact",
+   "quote": "Professor Nolter is a deranged geneticist whose goal is to break through to the next stage of human evolution by crossing carnivorous plants with students abducted from his own class",
+   "replacement": "Professor Nolter is a geneticist and lecturer whose goal is to break through to the next stage of human evolution by crossing carnivorous plants with students abducted from his own class"
+  },
+  {
+   "field": "genetics_summary",
+   "problem": "the line about famine and population is Redford's; Nolter speaks of a world without hunger",
+   "quote": "His experiments aim at a plant–animal hybrid and \"a new race of man\", which he justifies as an answer to famine and overpopulation",
+   "replacement": "His experiments aim at a plant–animal hybrid and \"a new race of man\", which he says would give \"a world without hunger\""
+  },
+  {
+   "field": "genetics_summary",
+   "problem": "the hereditary conditions of the sideshow performers are left out",
+   "quote": "He is a mad-scientist villain, and his victims become monsters.",
+   "replacement": "His victims become monsters, set beside sideshow performers with real conditions: one tells her audience that her ichthyosis is shared with a brother but not with her seven children."
+  }
+ ],
+ "proposals": [
+  {
+   "slot": "motive",
+   "term": "health",
+   "definition": "the agent seeks a cure or a normal body for himself",
+   "why": "Mr. Lynch, the deformed owner of a circus freak show, who helps him obtain victims in the hope that the professor will cure him"
+  }
+ ],
+ "doubts": [
+  {
+   "where": "actions 12, 13, story_end of LY and NO",
+   "chosen": "no outcome for Lynch, both story_end []",
+   "alternative": "death",
+   "why": "the sources say only that the performers turn on Lynch and that the laboratory burns; Nolter's fate is not stated"
+  },
+  {
+   "where": "action 9",
+   "chosen": "agency not_stated",
+   "alternative": "instinctive",
+   "why": "the transformed Tony attacks Hedi but also speaks to her"
+  },
+  {
+   "where": "action 6",
+   "chosen": "create, unresolved",
+   "alternative": "care{biologic} for Lynch",
+   "why": "the virus is still being developed; no treatment is described, and Lynch suspects an empty promise"
+  },
+  {
+   "where": "action 3, motive",
+   "chosen": "self_preservation",
+   "alternative": "not_stated",
+   "why": "he hopes to be cured of a deformity; no value names health sought for oneself"
+  },
+  {
+   "where": "PF, genetic_status",
+   "chosen": "disease_variant",
+   "alternative": "none",
+   "why": "only one performer's condition is shown as running in a family"
+  },
+  {
+   "where": "ID, decided_by",
+   "chosen": "not_stated",
+   "alternative": "chance",
+   "why": "the makings fail and turn on their maker, without a reason given"
+  },
+  {
+   "where": "action 2",
+   "chosen": "one argue for the lecture and the talk with Redford",
+   "alternative": "two actions",
+   "why": "the same idea, voiced twice by the same man"
+  }
+ ],
+ "participants": [
+  {
+   "id": "NO",
+   "name": "Professor Nolter",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "geneticist and lecturer",
+    "Tony, Lauren, Hedi and Bridget are Nolter's students"
+   ]
+  },
+  {
+   "id": "LY",
+   "name": "Mr. Lynch",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Mr. Lynch, the deformed owner of a circus freak show",
+    "to reverse \"your, eh, glandular disease\""
+   ]
+  },
+  {
+   "id": "RE",
+   "name": "Brian Redford",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "An Army major who left a military career to study biochemistry"
+   ]
+  },
+  {
+   "id": "TO",
+   "name": "Tony",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "changes": [
+    {
+     "trait": "origin",
+     "value": "altered",
+     "after": 8,
+     "because_of": [
+      8
+     ]
+    },
+    {
+     "trait": "kind",
+     "value": [
+      "human",
+      "animal",
+      "plant"
+     ],
+     "after": 8,
+     "because_of": [
+      8
+     ]
+    },
+    {
+     "trait": "hybrid",
+     "value": "yes",
+     "after": 8,
+     "because_of": [
+      8
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "transformation"
+    }
+   ],
+   "evidence": [
+    "is later seized and turned into a cross of man-lizard and Venus flytrap"
+   ]
+  },
+  {
+   "id": "HE",
+   "name": "Hedi",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "MU",
+   "name": "the abducted students and Nolter's failed mutants",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [
+    {
+     "trait": "origin",
+     "value": "altered",
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    },
+    {
+     "trait": "kind",
+     "value": [
+      "human",
+      "plant"
+     ],
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    },
+    {
+     "trait": "hybrid",
+     "value": "yes",
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 4,
+     "fate": "transformation"
+    }
+   ],
+   "evidence": [
+    "crossing carnivorous plants with students abducted from his own class"
+   ]
+  },
+  {
+   "id": "PF",
+   "name": "the freak-show performers",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "not_stated",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "one brother born with the same \"very dry rough skin\" known to doctors as ichthyosis"
+   ]
+  },
+  {
+   "id": "PL",
+   "name": "Nolter's plant-animal creatures",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "plant",
+    "animal"
+   ],
+   "hybrid": "yes",
+   "collectivity": "population",
+   "origin": "engineered",
+   "genetic_status": [
+    "trait_variant"
+   ],
+   "variant_origin": "induced",
+   "knows_origin": "not_applicable",
+   "mind": "non_sentient",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "feeds one a rabbit and calls it regrettably necessary"
+   ]
+  },
+  {
+   "id": "VI",
+   "name": "the new virus meant for Lynch",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "microbe"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "engineered",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "non_sentient",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "LA",
+   "name": "Nolter's laboratory and its work",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "thing"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "KN",
+   "name": "that Nolter experiments on human beings",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "ID",
+   "name": "people can direct mutation and make a new and better race of man",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "idea",
+   "claim": "natural_order",
+   "polarity": "denies",
+   "borne_out": "no",
+   "decided_by": [
+    "not_stated"
+   ],
+   "built_to_test": "yes"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "NO"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "PL",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "shows Redford giant plants at his house that took him years to grow and says he achieved animal-plant fusion \"10 years ago\"",
+   "backstory": "yes",
+   "expression": "as_predicted",
+   "purpose": [
+    "mastery",
+    "know"
+   ],
+   "success": "achieved",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "I have spent my life trying to achieve the synthesis of two life forms"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "NO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "HE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "we may be able to create the mutations of our choice and change our species... or improve it.",
+   "stance": "for",
+   "purpose": [
+    "enhance"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "partly",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "In class he recalls that Einstein demonstrated that matter is related, and answers Nolter politely"
+    },
+    {
+     "slot": "agents",
+     "quote": "I have spent my life trying to achieve the synthesis of two life forms, Mr. Redford, the creation of a new race of man"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "LY"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MU",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended",
+       "after": 7
+      }
+     ]
+    }
+   ],
+   "evidence": "Mr. Lynch, the deformed owner of a circus freak show, who helps him obtain victims in the hope that the professor will cure him",
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "NO"
+   ],
+   "beneficiary": [
+    "NO",
+    "LY"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "He asks Lynch for another subject, a strong and healthy one"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "NO"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "MU",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "whose goal is to break through to the next stage of human evolution by crossing carnivorous plants with students abducted from his own class",
+   "caused_by": [
+    3
+   ],
+   "defies": [
+    "ban"
+   ],
+   "expression": "contrary",
+   "experimental": "yes",
+   "purpose": [
+    "mastery",
+    "enhance",
+    "know"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "performing \"cutting-edge but illegal experiments\""
+    },
+    {
+     "slot": "success",
+     "quote": "His failed experimental mutants go to Mr. Lynch"
+    },
+    {
+     "slot": "patients",
+     "quote": "he keeps killing his subjects or turns them into \"freaks\""
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "NO",
+    "LY"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "appearance"
+   ],
+   "patients": [
+    {
+     "id": "MU",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "His failed experimental mutants go to Mr. Lynch, the deformed owner of a circus freak show",
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "spectacle"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "LY"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "NO"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "mutagenesis"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "This is a new virus, I'm developing a mutation I hope it will, eh, reverse the effects of your deformity.",
+   "caused_by": [
+    3
+   ],
+   "expression": "not_shown",
+   "purpose": [
+    "heal",
+    "reward"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "LY"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Maybe there's no way to cure me and you just said that to keep me working for you"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "TO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "to act like a scientist is to try to change for the better, the lot of mankind and not man himself",
+   "caused_by": [
+    2
+   ],
+   "stance": "against",
+   "motive": [
+    "conscience"
+   ],
+   "success": "not_stated",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "I think that ultimately he is wrong and he's dangerous"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "NO"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "His cells and also my plants, a new species at last... an influenced mutation.",
+   "caused_by": [
+    3
+   ],
+   "defies": [
+    "ban"
+   ],
+   "expression": "partly",
+   "experimental": "yes",
+   "purpose": [
+    "mastery",
+    "enhance",
+    "know"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "partly",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "One of the students, Tony, falls victim to Nolter"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "TO"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "HE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Hedi has to fight off the mutated Tony",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "failed",
+   "defies": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "caused_by": [
+    8
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "TO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "HE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "transformed, he asks Hedi to write down that Nolter is experimenting on human beings",
+   "stance": "not_applicable",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "RE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique": [
+    "inference"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the inquiries of the visiting American Redford expose what is happening",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "know"
+   ],
+   "success": "achieved",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "PF"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "LY",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The freak-show performers turn on Lynch",
+   "success": "not_stated",
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "halt",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "whole_genome"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the laboratory ends in flames",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_stated",
+   "defies": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable"
+  }
+ ],
+ "relations": [
+  {
+   "a": "LY",
+   "relation": "works_under",
+   "b": "NO",
+   "known_at_start": "secret_to_others",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lynch brings him the victims"
+  },
+  {
+   "a": "PF",
+   "relation": "works_under",
+   "b": "LY",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Mr. Lynch, the deformed owner of a circus freak show"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "clandestine",
+  "access": "imposed",
+  "realism": "impossible",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "disability_health"
+  ]
+ }
+}

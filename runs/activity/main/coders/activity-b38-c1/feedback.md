@@ -1,0 +1,9 @@
+# Feedback, activity-b38-c1
+
+- **An untested cure given only to heal** (The Rain, acts 29 and 31; The Incredible Hulk, act 10). The sheet puts a therapy in both when it is tried "to cure them and to learn whether it works", but the facts rarely state the second aim. I put it in both when somebody then checks the result (blood tests, DNA scans).
+- **Tests on a victim after the change** (Collective Invention, acts 7 and 14). I took them as research only. They may also serve the product, and the sheet does not say how much of a link is needed.
+- **A made pathogen used by its carrier** (The Rain, acts 35, 47, 49). Rasmus kills with the virus in his body. I left these out of application, but "to arm" could cover them.
+- **Upbringing meant to complete a copy** (Pantheon, acts 2 and 5). I counted it as application, as acting on a belief about nature and nurture. The sheet does not mention it.
+- **Stored DNA of everyone** (Pantheon, act 46). Told in one line as already done. I was unsure between a mention, background research and application.
+- **A late favourable strand in a long series** (Pantheon). The finale uses DNA kindly, but in one episode against a condemned cloning story that runs through both seasons. The rule on endings and the rule on weighing storylines pull apart; I followed the second and chose negative over mixed.
+- **Sympathetic researchers in a story of disaster** (The Rain, The Incredible Hulk). "Not whether the people are likeable" is clear, but separating the work's sympathy for the person from its view of the inquiry was hard. I chose negative for the first and mixed for the second.
