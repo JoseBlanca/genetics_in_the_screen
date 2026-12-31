@@ -35,3 +35,19 @@ source_data/success/pageviews.tsv
 # 141 and 80 MB: extracts of IMDb's public tables, made again by the scripts of the same folder
 runs/medical/early_search/work/pre1990.tsv
 runs/medical/early_search/work/episodes_pre1990.tsv
+
+/.agent_collaboration/
+
+# the project's .claude is also the config folder of the second account (sessions, credentials): only our own agents and skills go in git
+/.claude/*
+!/.claude/agents/
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/coding/
+!/.claude/skills/reviewing-code/
+# launcher error logs: empty, or a harmless warning on stdin
+runs/**/logs/*.err
+# texts of other people: web pages and subtitle lines
+runs/**/*_scratch/
+runs/creators_intent/works/*/scratch_*
+runs/explore/diagnosis_identity/dialogue_hits.txt
