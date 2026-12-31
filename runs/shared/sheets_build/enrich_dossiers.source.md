@@ -14,7 +14,7 @@ about.
 | Field | What belongs to it |
 |---|---|
 | genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons |
-| reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
+| reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}}; {{REPRODUCTION_LIMITS}} |
 | medical | {{MEDICAL}} |
 | medical_research | {{MEDICAL_RESEARCH}} |
 | psychiatric | a psychiatrist or a psychiatric institution assessing, treating or confining someone for their mind; brain surgery done to change the mind |
@@ -43,6 +43,7 @@ treatment.
 |---|---|
 | film, TV film, short | `<dossiers>/<id>.enrichment.md` |
 | a single episode | `<dossiers>/<id>.enrichment.md`, with the section "The series"; about this episode only |
+| one story of a series (your folder of dossiers has `<id>.story.md`) | first `<dossiers>/<id>.md`, then `<dossiers>/<id>.enrichment.md`, both as for a film: they tell **that story only**, from its beginning to its end, over all its episodes, with what of the rest of the series is needed to understand it. Another story of the series is left out, even if it is on the same field, except where the two meet. The story file says where older evidence on the whole series is: start from it, and check it in the sources |
 | any of them with no dossier yet | first `<dossiers>/<id>.md` |
 | series | `<dossiers>/<id>.enrichment.md` for the series as a whole, and one **episode dossier** `<dossiers>/episodes/<episode_id>.md` for each episode with a story on a field |
 

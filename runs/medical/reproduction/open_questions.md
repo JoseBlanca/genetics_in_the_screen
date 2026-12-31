@@ -1,7 +1,7 @@
 # Assisted reproduction: questions from the evidence (not for coders)
 
 From the reports of the 76 evidence agents (24 Dec 2026), grouped by the session. They decide which episodes of a series can be drawn, so they
-are to be settled before one story per series is taken at random. None is ruled yet.
+are to be settled before one story per series is taken at random. **Ruled on 2026-12-29: see `rulings.md`.**
 
 1. **Only the consequences are shown** (the donor claims to be the father, a child learns of the donor, the IVF twins fall ill). Examples:
    90210 10.26, the disclosure episodes in b64's report, The Resident 6.1-6.4, Golden Girls 6.1, Law & Order 24.4.

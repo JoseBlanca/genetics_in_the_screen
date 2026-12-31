@@ -1,0 +1,224 @@
+{
+  "imdb_id": "tt0113832",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "Diana's ovary problem and the couple's childlessness",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "DI",
+        "AN"
+      ],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "dossier": [
+          "they have tried to have a baby for eleven months without result"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "overcome",
+        "cites": {
+          "relations": [
+            "DI partner_of AN"
+          ],
+          "abstract": [
+            "KD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Charlie's sterility",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "CH"
+      ],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "dossier": [
+          "Charlie, an orphan who always wanted children"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "survived_at_cost",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KC"
+          ]
+        }
+      }
+    },
+    {
+      "code": "NV",
+      "conflict": "Pilar's miscarriage and the death of a twin",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "PI",
+        "BR",
+        "TD"
+      ],
+      "acts": [
+        11,
+        14
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "survived_at_cost",
+        "cites": {
+          "relations": [
+            "PI genetic_parent_of EP",
+            "BR genetic_parent_of EP",
+            "PI genetic_parent_of TD"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Diana gives up her marriage so that Andy can have children",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "partner",
+          "at_stake": "Andy's dream of a child",
+          "bearers": [
+            "DI"
+          ],
+          "acts": [
+            3
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Diana's happiness in her marriage",
+          "bearers": [
+            "AN"
+          ],
+          "acts": [
+            5
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "compromise",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          5
+        ],
+        "dossier": [
+          "Andy convinces her that he only wants to be with her"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "DI partner_of AN"
+            ],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "Three NV entries (K8): each couple has its own trouble, bearers and outcome.",
+    "NV Diana: overcome because she ends with two children; how the pregnancy comes is not told.",
+    "NV Charlie: his suffering is little described; survived_at_cost because he stays sterile and becomes a father by marriage and adoption.",
+    "MT-D3: what Andy defends is the bond, which the sheet does not list for pole 2 (a gap); his plea has no action of its own, so the adoption (5) stands for his side.",
+    "Barbie's infidelity: no MV-belonging; the medical finding only exposes it.",
+    "Jane claiming the baby back: not coded; no act of a field, not in the facts, and garbled in the source."
+  ],
+  "adjudication": [
+    {
+      "code": "NV",
+      "conflict": "Pilar's miscarriage and the death of a twin",
+      "issue": "participants",
+      "analyst_1": "victims PI, BR, TD",
+      "analyst_2": "victims PI, BR, EP, TD",
+      "decision": "PI, BR, TD",
+      "reason": "The harm the dossier tells is Pilar's ('Crushed'); the facts code the miscarried child as non_sentient, and nothing shows the work treating it as someone harmed."
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Diana gives up her marriage so that Andy can have children",
+      "issue": "poles",
+      "analyst_1": "pole 2 welfare",
+      "analyst_2": "pole 2 belonging",
+      "decision": "welfare",
+      "reason": "§5 lists the goods of this pole for MT-D3 and belonging is not among them; her happiness in the marriage is the closest listed good."
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Diana gives up her marriage so that Andy can have children",
+      "issue": "answer",
+      "analyst_1": "pole_2, remainder no",
+      "analyst_2": "compromise, remainder no",
+      "decision": "compromise, remainder not_applicable",
+      "reason": "Andy 'convinces her that he only wants to be with her, and they decide to adopt': the same decision keeps the marriage and gives him children (5); remainder is recorded only for pole_1 or pole_2."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ about.
 | Field | What belongs to it |
 |---|---|
 | genetic | engineering, cloning, breeding or selection programmes, eugenics, genetic tests, sequencing, gene therapy, identification by DNA, studies of heredity, anything the story describes as affecting genes, DNA, mutation or heredity; germs made, held in a laboratory or used as weapons |
-| reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos, artificial wombs and hatcheries (without cloning); the technique used decides, never its purpose or outcome: insemination done for a cruel experiment is `reproductive` as much as a couple's treatment |
+| reproductive | IVF, insemination, egg and sperm donation, frozen or exchanged embryos, artificial wombs and hatcheries (without cloning); the technique used decides, never its purpose or outcome: insemination done for a cruel experiment is `reproductive` as much as a couple's treatment; rare techniques in people count (ovarian tissue frozen, a womb transplanted to receive an embryo, embryos made for research), techniques used on animals do not; a technique planned, refused, called off, faked or only claimed counts when the plot turns on it; so does a story that exists because of a technique used before it began (a child looks for the donor); infertility with only tests, drugs or timed intercourse does not (treating it is `medical`), nor does a surrogate whose IVF is only implied |
 | medical | **treating people**: diagnosing, treating, operating on or nursing a living human patient, or deciding not to; an untried treatment given only to save this patient; treating and containing a natural epidemic; reviving a patient who has just died, as a doctor does; abortion, contraception and ordinary births |
 | medical_research | **trying to learn or develop something** about the human body, its diseases or their remedies, beyond one patient's care, with or without a patient: looking for the cause of a disease or an epidemic; developing a drug, a vaccine, an operation or a device put in the body; a trial or an experiment on people, on animals or on oneself; a drug or an operation tried on healthy people to change or strengthen them |
 | psychiatric | a psychiatrist or a psychiatric institution assessing, treating or confining someone for their mind; brain surgery done to change the mind |
@@ -43,6 +43,7 @@ treatment.
 |---|---|
 | film, TV film, short | `<dossiers>/<id>.enrichment.md` |
 | a single episode | `<dossiers>/<id>.enrichment.md`, with the section "The series"; about this episode only |
+| one story of a series (your folder of dossiers has `<id>.story.md`) | first `<dossiers>/<id>.md`, then `<dossiers>/<id>.enrichment.md`, both as for a film: they tell **that story only**, from its beginning to its end, over all its episodes, with what of the rest of the series is needed to understand it. Another story of the series is left out, even if it is on the same field, except where the two meet. The story file says where older evidence on the whole series is: start from it, and check it in the sources |
 | any of them with no dossier yet | first `<dossiers>/<id>.md` |
 | series | `<dossiers>/<id>.enrichment.md` for the series as a whole, and one **episode dossier** `<dossiers>/episodes/<episode_id>.md` for each episode with a story on a field |
 

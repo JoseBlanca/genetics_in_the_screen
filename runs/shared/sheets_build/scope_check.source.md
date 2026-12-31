@@ -40,7 +40,7 @@ dinosaur clone is genetics.
 | Field (id) | What belongs to it |
 |---|---|
 | `genetic` | what §4.1 counts as genetic, and eugenics (§4.2) |
-| `reproductive` | bringing about a pregnancy or a birth by technical means: IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}} |
+| `reproductive` | bringing about a pregnancy or a birth by technical means: IVF, insemination, egg and sperm donation, frozen or exchanged embryos{{ARTIFICIAL_WOMBS}}; {{BY_TECHNIQUE}}; {{REPRODUCTION_LIMITS}} |
 | `medical` | {{MEDICAL}} |
 | `medical_research` | {{MEDICAL_RESEARCH}} |
 | `psychiatric` | a psychiatrist or a psychiatric institution assessing, treating or confining a person for their mind: therapy, drugs, shock treatment, commitment to an asylum; brain surgery done to change the mind |
@@ -58,7 +58,8 @@ dinosaur clone is genetics.
 | beings made from corpses, the dead raised | not `medical`, unless the person is trying to cure a patient (reviving someone who has just died, as a doctor does, is). Making a being out of dead bodies is `medical_research` when somebody experiments to do it, and belongs to no field otherwise; it is never `genetic`, unless the story puts it in genetic terms. Raising a dead person otherwise belongs to no field, unless the story puts it in genetic terms |
 | cloning | `genetic` only, never `reproductive`, also when the story shows the pregnancy or an artificial womb |
 | impregnation by an alien or a supernatural being | no field, unless a human doctor or laboratory uses the technique, even if aliens are involved |
-| assisted reproduction | ordinary IVF is `reproductive` only, never also `medical`, although doctors do it |
+| assisted reproduction | ordinary IVF is `reproductive` only, never also `medical`, although doctors do it; {{AROUND_REPRODUCTION}} |
+| one story of a series | when the dossier says that it tells one story of a series, judge that story as the whole work; what the dossier gives to another story is at most a `mention`, also when it touches this one |
 | the mind | psychiatry and psychology are fields of their own, never also `medical` or `medical_research` for the same act. Which one: a profession the story states decides, also in the cast list; else a psychiatric institution, shock, brain surgery or drugs for the mind: `psychiatric`; else "therapist" or "counsellor", or an experiment on the mind: `psychological`; else `mind_not_stated` |
 | germs | a germ made, held or used as a weapon: `genetic` (§4.1); a natural epidemic: `medical` for treating and containing it, `medical_research` for finding its cause or a remedy; a vaccine or cure is not `genetic` unless the story makes it so |
 | no living patient | autopsies and the work of police doctors belong to no field, unless done to understand a disease (`medical_research`) |

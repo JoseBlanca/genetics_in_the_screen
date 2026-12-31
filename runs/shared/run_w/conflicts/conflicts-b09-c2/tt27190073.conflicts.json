@@ -1,0 +1,237 @@
+{
+  "imdb_id": "tt27190073",
+  "entries": [
+    {
+      "code": "MV-belonging",
+      "conflict": "the donor sets out to take Ruby from the parents who raised her",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "TA"
+      ],
+      "victims": [
+        "ME",
+        "CA",
+        "RU",
+        "JM"
+      ],
+      "acts": [
+        6,
+        9,
+        11,
+        17
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          6,
+          9,
+          11,
+          15,
+          16,
+          17,
+          20
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "belonging",
+        "vice": "betrayal",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "TA genetic_parent_of RU",
+            "ME rearing_parent_of RU",
+            "CA partner_of ME"
+          ],
+          "abstract": [
+            "ID1"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Taylor kills those who would expose her",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": [
+        "TA"
+      ],
+      "victims": [
+        "JM",
+        "GE"
+      ],
+      "acts": [
+        13,
+        14
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          12,
+          13,
+          14,
+          20
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "GE genetic_parent_of TA"
+          ],
+          "abstract": [
+            "KN1"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Taylor tries to kill Ruby and Melissa when she cannot keep the girl",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "TA"
+      ],
+      "victims": [
+        "RU",
+        "ME",
+        "CA"
+      ],
+      "acts": [
+        19
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          17,
+          19,
+          20
+        ],
+        "dossier": [
+          "Taylor tells Caleb she has killed them and her own baby"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "cruelty",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "TA genetic_parent_of RU"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "whether the egg or the raising makes the mother",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "nature",
+          "whose": "not_applicable",
+          "at_stake": "Ruby's mother is the woman whose egg made her",
+          "bearers": [
+            "TA"
+          ],
+          "acts": [
+            8,
+            9
+          ]
+        },
+        {
+          "value": "nurture",
+          "whose": "not_applicable",
+          "at_stake": "Ruby's mother is the one who raised her",
+          "bearers": [
+            "GE",
+            "ME",
+            "CA"
+          ],
+          "acts": [
+            7,
+            16
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          2,
+          7,
+          8,
+          9,
+          16,
+          17,
+          19
+        ],
+        "dossier": [
+          "Don't do what she says, she's not your mother!"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {
+            "relations": [
+              "TA genetic_parent_of RU"
+            ],
+            "abstract": [
+              "ID1"
+            ]
+          },
+          {
+            "relations": [
+              "ME rearing_parent_of RU"
+            ],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-belonging: the false name, the hidden tie, the pills and the forged messages are steps of the taking, so no separate MV-knowledge; the abduction is the taking itself, so no separate MV-freedom",
+    "MV-belonging vice: betrayal (of the family's trust and of the no-contact agreement) is the closest listed; none names taking a child",
+    "Veronica (action 5) helps find the family but is not listed as a violator: nothing shows that she knows of the plan to take the girl",
+    "killings of Jamal and Georgina: claimed_good welfare from the facts' motive (self_preservation); belonging is possible if they are read as covering the plan",
+    "attempted killing: neither the dossier nor the facts give its motive, so claimed_good not_stated; vice cruelty is the closest",
+    "the killing of Abbie (action 4) is not coded: she was not born of an act of the field, and her death only sets off the search for Ruby",
+    "AC-H1 pole 2: Dr. Emerson's 'Biologically, the baby is yours' (action 2) rests on the pregnancy, not on raising, so the doctor is no bearer"
+  ]
+}

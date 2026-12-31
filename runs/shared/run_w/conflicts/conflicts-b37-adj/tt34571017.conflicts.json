@@ -1,0 +1,197 @@
+{
+  "imdb_id": "tt34571017",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Megan kills John when the pregnancy does not win him back",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "MG"
+      ],
+      "victims": [
+        "JO"
+      ],
+      "acts": [
+        7
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          3,
+          5,
+          6,
+          7,
+          9
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "not_stated",
+        "vice": "not_stated",
+        "by_omission": "no",
+        "outcome": "unpunished",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "MG partner_of JO"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the sisters blame the robot for the killing",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "MG",
+        "LI"
+      ],
+      "victims": [
+        "CT"
+      ],
+      "acts": [
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          7,
+          8,
+          9
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "yes",
+        "cites": {
+          "relations": [
+            "LI genetic_sibling_of MG",
+            "MG genetic_parent_of TW"
+          ],
+          "abstract": [
+            "KD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "John's wish for children against Megan's business",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "partner",
+          "at_stake": "John's wish for children",
+          "bearers": [
+            "JO",
+            "LI"
+          ],
+          "acts": [
+            2
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Megan's work and energy for it",
+          "bearers": [
+            "MG"
+          ],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "dossier": [
+          "He wants children; she has no time or energy, for that or for sex"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [
+              "MG partner_of JO"
+            ],
+            "abstract": [
+              "PC"
+            ]
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "thin dossier: no dialogue, everything rests on recaps",
+    "both violations are on the thread through the pregnancy: its failure to win him back sets off the killing, and the twins are the reason given for the lie; a stricter reading would leave both off as ordinary crime around a robot",
+    "MV-welfare: a blow struck in anger, with no aim told: no listed vice fits; esteem (a due collected from the man who leaves her) possible as claimed good",
+    "MV-knowledge: it is Lila who hesitates; she loses her job over the robot's supposed fault, not for the lie; Humanix takes the blame but is not a participant",
+    "MT-D3: no source tells what the episode makes of Megan's choice; Lila calls her selfish",
+    "the IVF hidden from John, and John leaving her: no entry, no source reports the work weighing either as a wrong",
+    "what Eve is belongs to robotics, not to a field: no AC-G1"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Megan kills John when the pregnancy does not win him back",
+      "issue": "claimed_good",
+      "analyst_1": "not_stated",
+      "analyst_2": "esteem",
+      "decision": "not_stated",
+      "reason": "The fact coding gives neither motive nor purpose for the blow (action 7), and the only reason reported is her hormones (enrichment); revenge would be inferred from the situation, and §7 says not to invent."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the sisters blame the robot for the killing",
+      "issue": "vice",
+      "analyst_1": "deceit",
+      "analyst_2": "cover-up",
+      "decision": "cover-up",
+      "reason": "The video is falsified to hide who killed John (action 8, purpose evade): the lie protects an earlier wrong, which is what a cover-up is."
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "John's wish for children against Megan's business",
+      "issue": "poles",
+      "analyst_1": "pole 1 welfare",
+      "analyst_2": "pole 1 belonging",
+      "decision": "pole 1 welfare",
+      "reason": "John 'wants children' (dossier): children not yet there are an aim to be fulfilled, which §6.1 gives to welfare, not a bond already owed."
+    }
+  ]
+}

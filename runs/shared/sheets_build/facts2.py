@@ -37,6 +37,9 @@ edit("facts_appendix_examples.md", [
 | children are grown in a hatchery, with no cloning | `create`, `reproductive`, {artificial_womb}; `genetic` too when they are selected or designed |
 | a clone is grown in a woman or in an artificial womb | `create`, `genetic`, {cloning}; never `reproductive`, technique_reproduction `not_applicable` |
 | an alien makes a woman pregnant | field `none`; a human laboratory that fertilises her with alien sperm: `create`, `reproductive` {insemination} |
+| a sister offers an egg to a couple, and they call it off | `use` of the donor, `reproductive`, {donation}, `stopped`, when the plot turns on it |
+| a grown child looks for the sperm donor and finds him | `discover`, `reproductive`, technique_reproduction {none}; the insemination, before the story, a `create` {insemination, donation}, `backstory: yes` |
+| a scientist makes human embryos to study them | `create`, `reproductive` and `medical_research`, {ivf}, `know`, `experimental: yes` |
 | a couple pick the embryo without the family's disease | `create`, `reproductive` and `genetic`: {ivf, embryo_choice} and {assisted_reproduction, selection; disease} |
 | a psychiatrist signs a sane woman into an asylum at her husband's request | `discover` {assessment} `failed`; `confine` {confinement}, `psychiatric`, instigator the husband, `overridden` |
 | a psychiatrist's drug lets a man leave the hospital and go back to work | `care`, `psychiatric`, {drug}, `achieved` |

@@ -1,0 +1,42 @@
+{
+  "imdb_id": "tt0074475",
+  "agent": "scope-b01-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no",
+     "content": "Holliston takes a 14 to 15 week foetus from a dying woman and brings it to birth on artificial life support outside the womb; without it Victoria would not exist and there is no story."},
+    {"field": "medical_research", "relevance": "central", "identification": "no",
+     "content": "Holliston tests placental lactogen on a dog foetus and then on a human one, with a timed log, to learn how to save miscarried infants; without the experiment there is no story."},
+    {"field": "medical", "relevance": "relevant", "identification": "no",
+     "content": "Holliston treats Victoria's runaway aging with successive drugs until methotrexate works, and offers her more at the end; without it she would not survive, become addicted, relapse and look for another antidote."},
+    {"field": "veterinary", "relevance": "relevant", "identification": "no",
+     "content": "Holliston operates on the pregnant dog he has run over and tries to save her and her pups; without it there is no first experiment and no Number 1."},
+    {"field": "genetic", "relevance": "mention", "identification": "no",
+     "content": "The log speaks of 'DNA blocking agents' against the aging, and the miscarried children are called 'genetically perfect'; without these lines the plot stands."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The plot runs on a human foetus grown outside the womb and on the growth hormone experiment done on it, first tried on a dog: reproductive and medical_research are both central. The operation on the dog starts the experiment and the drug treatment of Victoria's aging leads to her addiction and killings, so veterinary and medical are relevant. The growth comes from a hormone that the story does not frame in genetic terms, so genetics is only a mention and there is no group.",
+  "evidence": [
+    "[dialogue] \"I have decided to attempt under controlled conditions. a similar experiment, with a human embryo.\"",
+    "[dialogue] \"it's possible that within a few years, placental lactogen can be used to save miscarried infants, and allow them to live.\"",
+    "[dialogue] \"Looks like we are going to have to operate. Get me some K-9 plasma out of the refrigerator\"",
+    "[dialogue] \"Administering 50cc of Methotrexate, a risk because it's a very strong drug, and highly addictive.\"",
+    "[dialogue] \"Preliminary tests indicate rapid aging may be receptive to certain combinations of DNA blocking agents.\""
+  ],
+  "doubts": [
+    {"question": "Is the work in the group genetics because Holliston is a geneticist?",
+     "scenes": "[wikipedia_en] calls him 'a geneticist'; the dialogue never does: he is a doctor with a lab who works on foetuses and a growth hormone. [web_1] lists 'Genetic Engineering' among its themes.",
+     "chose": "no group: the only source for the profession is a summary, the dialogue does not present him so, and his work in the story is not genetic. If the curator takes the summary as enough, the group genetics would apply"},
+    {"question": "Is the genetic field a mention or relevant?",
+     "scenes": "'DNA blocking agents' are named once as a line of treatment; the drug that works is methotrexate. The cause of growth and aging is a hormone acting on cells.",
+     "chose": "mention: hormones and drugs do not count without genetic framing"},
+    {"question": "Is the drug treatment of Victoria medical as well as medical_research?",
+     "scenes": "Holliston calls her both 'the patient' and 'the subject', and gives the drugs only to stop her aging.",
+     "chose": "both fields; medical is relevant, not central"},
+    {"question": "Is Victoria's removal of Helen's baby an act of a field?",
+     "scenes": "She operates on Helen to obtain pituitary extract for herself, as the computer advised.",
+     "chose": "not counted as treating Helen; it is a consequence of the medical storyline of her aging"}
+  ]
+}

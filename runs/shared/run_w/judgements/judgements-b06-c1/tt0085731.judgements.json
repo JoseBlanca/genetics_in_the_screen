@@ -1,0 +1,325 @@
+{
+  "imdb_id": "tt0085731",
+  "analyst": "judgements-b06-c1",
+  "units": [],
+  "judgements": [
+    {
+      "element": "action",
+      "ref": 1,
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MV-knowledge",
+          "conflict": "Armando hides from Alicia that he is sterile"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          2,
+          3
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "unit": "not_applicable",
+      "value": "unmarked",
+      "source": "judged",
+      "entries": [],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "his jealousy brings the break-up, but one synopsis says that both destroy the marriage; no clear judgement of the act",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "AL",
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "yes",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          2,
+          3
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "participant",
+      "ref": "AR",
+      "unit": "not_applicable",
+      "value": "condemned",
+      "source": "judged",
+      "entries": [
+        {
+          "code": "MV-knowledge",
+          "conflict": "Armando hides from Alicia that he is sterile"
+        },
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "yes",
+      "minimum_set": "yes",
+      "reason": "clash: MV-knowledge carries condemned, MT-D3 contested; condemned, since his deceit starts the trouble, his jealousy ends the marriage and his return comes too late",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "relation",
+      "ref": "AR partner_of AL",
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    },
+    {
+      "element": "relation",
+      "ref": "AL genetic_parent_of SO",
+      "unit": "not_applicable",
+      "value": "contested",
+      "source": "carried",
+      "entries": [
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "carried_value": "not_applicable",
+      "clash": "no",
+      "minimum_set": "no",
+      "reason": "none",
+      "evidence": {
+        "actions": [
+          2
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "directions": [
+    {
+      "element": "action",
+      "ref": 1,
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "direction": 0,
+      "reason": "hides a diagnosis, with nothing in it that urges or stops a treatment (D2c)"
+    },
+    {
+      "element": "action",
+      "ref": 2,
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "direction": 1,
+      "reason": "conceives a child by artificial insemination"
+    },
+    {
+      "element": "action",
+      "ref": 3,
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "direction": 0,
+      "reason": "a couple's break-up over the consequences, no act of the field (D5b)"
+    },
+    {
+      "element": "action",
+      "ref": 4,
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "direction": 0,
+      "reason": "tries to win back wife and child; says nothing about the practice"
+    },
+    {
+      "element": "participant",
+      "ref": "AL",
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "direction": 1,
+      "reason": "decides on a child by insemination"
+    }
+  ],
+  "fates": [
+    {
+      "participant": "AR",
+      "unit": "not_applicable",
+      "ending_action": 4,
+      "fate_earned": "yes",
+      "fate_just": "yes",
+      "entries": [
+        {
+          "code": "MV-knowledge",
+          "conflict": "Armando hides from Alicia that he is sterile"
+        },
+        {
+          "code": "MT-D3",
+          "conflict": "Alicia's child by insemination against the marriage"
+        }
+      ],
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "changes": [],
+  "scientists": [
+    {
+      "participant": "AL",
+      "unit": "not_applicable",
+      "fields": [
+        "reproductive"
+      ],
+      "weighs_people_first": "not_shown",
+      "turn_after": "none",
+      "expertise": [
+        "lay"
+      ],
+      "description": "The owner of a publishing house inherited from her father, who marries another publisher for love [enrich_2]. After four years without children, not knowing that her husband is sterile, she decides to have a child by artificial insemination [enrich_2]; a short synopsis says she looks for the child she wants at all costs [enrich_1]. It brings his jealousy and the end of the marriage, which one synopsis lays on both of them [enrich_1][enrich_2]. She has the child, and when he wants them back it is too late [enrich_2]. The sources do not say who carries out the insemination, nor whether she told him beforehand.",
+      "evidence": {
+        "actions": [
+          2,
+          3,
+          4
+        ],
+        "relations": [],
+        "dossier": []
+      }
+    }
+  ],
+  "intervention_outcome": [
+    {
+      "field": "reproductive",
+      "value": "mixed",
+      "reason": "gives Alicia the child she wants and sets off the jealousy that breaks the marriage"
+    }
+  ],
+  "portrayal": [
+    {
+      "unit": "not_applicable",
+      "field": "reproductive",
+      "value": "mixed",
+      "reason": "The insemination gives a woman the child she longs for, and she keeps him. It also sets off the jealousy and the break-up that the drama is about, though a good part of the blame lies with the husband's lie. The synopses give no judgement of the practice itself, so both sides stand."
+    }
+  ],
+  "doubts": [
+    "very thin sources: two short synopses; every judgement is inferred from the plot they state",
+    "portrayal: neutral was the alternative if the break-up is laid wholly on the husband's deceit and jealousy",
+    "action 3: condemned (jealousy) was the alternative",
+    "coding_basis is complete in the facts; thin would describe the evidence better"
+  ],
+  "proposals": []
+}

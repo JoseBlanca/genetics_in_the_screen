@@ -131,3 +131,5 @@ Taken one by one with the first session, from 2026-12-24. They settle section 9 
     4. Tending one plant for itself is a kind of its own, `one_plant`, as one animal is; it was coded as farming.
     5. *Twin Peaks* 2.17 stays out, as its readers decided.
     Points 3 and 4 are in the shared sheets. The nine works they touched were coded again (`runs/shared/run_t`): *Nairobi Affair* and *Endangered Species* fell out, seven stay.
+20. **Assisted reproduction** (2026-12-29). The curator's rulings are in `runs/medical/reproduction/rulings.md`: works selected by technique, one story drawn for each series, what counts at the edges.
+    The session settled seven smaller points alone after the trial (`runs/shared/run_v/doubts.md`), **for the curator to confirm**. Both are in the shared sheets since 30 December (`runs/shared/sheets/CHANGES.md` §13).

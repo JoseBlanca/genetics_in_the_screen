@@ -1,0 +1,26 @@
+{
+  "imdb_id": "tt37923446",
+  "agent": "scope-b36-c2",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "medical", "relevance": "central", "identification": "no", "content": "Frost treats Cora's immune deficiency and seeks a stem cell transplant; Archer reattaches a severed hand; Lenox treats a beaten woman. Without it there is no episode."},
+    {"field": "reproductive", "relevance": "relevant", "identification": "no", "content": "Ten years before, an IVF clinic exchanged two women's embryos, and Vivienne Cooper bore Lily Patrick's child. Without it there would be no second mother and no conflict in the main case."},
+    {"field": "genetic", "relevance": "relevant", "identification": "yes", "content": "Tests show that Cora and her mother are not related, and then that Patrick is the biological mother and a match. Without them the exchange would not come to light and this donor would not be found."},
+    {"field": "psychiatric", "relevance": "relevant", "identification": "no", "content": "Dr. Charles assesses Lionel Blake, who cut off his hand for fear of killing, as obsessive-compulsive, and disputes Rabari's diagnosis by brain scan. Without it this storyline would go."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The episode is made of patients' cases, and the search for Cora's transplant is the main one, so medicine is central. The exchange of embryos and the tests that uncover it drive that case, and Blake's case with the quarrel over brain scans is a second storyline. Identification by kinship tests is the only genetic element, and the story asks who counts as a mother, so there are no groups.",
+  "evidence": [
+    "dossier: 'the clinic mixed up her embryo with another woman's' [enrich_1]",
+    "dossier: 'The tests show that she is the biological mother, and a match.' [enrich_1]",
+    "enrichment: 'Frost treats Cora's immune deficiency and seeks a stem cell transplant' [enrich_1] [enrich_4]",
+    "enrichment: 'Charles assesses Lionel Blake, who cut off his hand for fear of killing, judges it OCD and shows him a scan of his brain' [enrich_1] [enrich_4]"
+  ],
+  "doubts": [
+    {"question": "Is Rabari's diagnosis by brain scan also medical research?", "scenes": "Rabari presents automated diagnosis by fMRI, and Charles in the end lets the research go on at the hospital", "chose": "psychiatric only: the sheet says that psychiatry is never also medical_research for the same act"},
+    {"question": "Is the reproductive field central or relevant?", "scenes": "The exchange of embryos creates the conflict of the main case", "chose": "relevant: it drives one of several storylines; the episode would keep Cora's illness, Blake and Faye"},
+    {"question": "Is it nature versus nurture?", "scenes": "The inherited streak of hair; Frost says that a mother is not always defined by blood", "chose": "no: it is only about who counts as family"}
+  ]
+}

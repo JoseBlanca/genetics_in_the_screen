@@ -1,0 +1,217 @@
+{
+  "imdb_id": "tt5536610",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "the couple's infertility",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "RA",
+        "RI"
+      ],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          5,
+          15,
+          17
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "RI partner_of RA"
+          ],
+          "abstract": [
+            "KB",
+            "PT"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "going on trying for a child or having their life back",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "partner",
+          "at_stake": "Rachel's hope of a child",
+          "bearers": [
+            "RA"
+          ],
+          "acts": [
+            13,
+            17
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "Richard's relief and life with his wife",
+          "bearers": [
+            "RI"
+          ],
+          "acts": [
+            16
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          5,
+          13,
+          15,
+          16,
+          17
+        ],
+        "dossier": [
+          "I'm actually kinda glad that the cycle didn't work"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": [
+              "PT"
+            ]
+          },
+          {
+            "relations": [
+              "RI partner_of RA"
+            ],
+            "abstract": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Cynthia guards Sadie's fertility against Sadie's choice to give her eggs",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "kin",
+          "at_stake": "Sadie's own fertility and health",
+          "bearers": [
+            "CY"
+          ],
+          "acts": [
+            9
+          ]
+        },
+        {
+          "value": "freedom",
+          "whose": "own",
+          "at_stake": "Sadie's choice to be the donor",
+          "bearers": [
+            "SA"
+          ],
+          "acts": [
+            12
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "dossier": [
+          "Cynthia: \"you should be freezing your eggs, not selling them\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [
+              "CY genetic_parent_of SA"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": [
+              "PD"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "NV: outcome no_ending, not lost: every treatment shown fails, but the film ends with the couple waiting for a possible adoption",
+    "MT-D3: that Rachel still wants to go on at the time of 16 is inferred from the adoption trip (17), which Richard joins; compromise is the alternative answer",
+    "MT-D2: Sadie is an adult and nobody can forbid her; coded because her mother argues for her welfare against her choice and both are granted; open because Cynthia gives way but Sadie falls ill",
+    "MT-D2: Sadie is an agent only of the raised dose (12); her announcement at Thanksgiving is no action in the facts",
+    "AC-H1 dropped: nature, open, would be the entry if a dispute over accepting a donor's egg were enough",
+    "MT-C1 or MV-dignity for Sadie not coded: 'failed factory farm animal' is said, but she consents and could refuse",
+    "Cynthia's objection to the loan (4) not coded: a single objection"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D3",
+      "conflict": "going on trying for a child or having their life back",
+      "issue": "poles",
+      "analyst_1": "belonging (partner; RI, the couple's life) against welfare (own; RA, hope of a child)",
+      "analyst_2": "welfare (partner; RA, hope of a child) against welfare (own; RI, his relief)",
+      "decision": "as analyst 2",
+      "reason": "whose is seen from the one who chooses, Richard, who halts the project (16) for reasons of his own: he is relieved, does not think he wants a child any more, and complains of the lack of sex."
+    },
+    {
+      "code": "MT-D2",
+      "conflict": "Cynthia guards Sadie's fertility against Sadie's choice to give her eggs",
+      "issue": "centrality",
+      "analyst_1": "secondary",
+      "analyst_2": "central",
+      "decision": "secondary",
+      "reason": "The main plot is the couple's trying for a child; Cynthia's objection (9) neither launches it nor is settled by the ending, where they wait for the woman in Virginia (17)."
+    },
+    {
+      "code": "AC-H1",
+      "conflict": "whether a child from a donor's egg would be Rachel's",
+      "issue": "presence",
+      "analyst_1": "secondary entry, nature against nurture, open",
+      "analyst_2": "not coded",
+      "decision": "dropped",
+      "reason": "Rachel and Richard differ on what an egg counts for (7, 8), but nobody argues for another force, the facts mark ID1 not_tested, and the story takes no stance."
+    }
+  ]
+}

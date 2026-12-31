@@ -5,6 +5,14 @@ ARTIFICIAL_WOMBS = ", artificial wombs and hatcheries (without cloning)"
 BY_TECHNIQUE = ("the technique used decides, never its purpose or outcome: insemination done for a cruel experiment "
                 "is `reproductive` as much as a couple's treatment")
 
+# The curator, 2026-12-29 (runs/medical/reproduction/rulings.md): what counts at the edges of the technique; that
+# treating infertility without a technique is `medical`: confirmed by the curator the same day
+REPRODUCTION_LIMITS = ("rare techniques in people count (ovarian tissue frozen, a womb transplanted to receive an embryo, embryos made "
+                       "for research), techniques used on animals do not; a technique planned, refused, called off, faked or only claimed "
+                       "counts when the plot turns on it; so does a story that exists because of a technique used before it began (a child "
+                       "looks for the donor); infertility with only tests, drugs or timed intercourse does not (treating it is `medical`), "
+                       "nor does a surrogate whose IVF is only implied")
+
 # The curator, 2026-12-26 (runs/medical/decisions.md, 13): treating and research are judged apart, so each
 # is a field; research counts without a patient, and so does changing healthy people; learning does not.
 MEDICAL = ("**treating people**: diagnosing, treating, operating on or nursing a living human patient, or deciding not "
@@ -51,12 +59,18 @@ NOT_PRACTICE = ("a farm, a ranch, a vineyard or a garden as only the setting; hu
 STUDY_OR_PRACTICE = ("finding out is `nature_study`, using what is known is `nature_practice` (testing what kills a pest: study; spraying it: "
                      "practice); an act that does both takes both fields; so does the defence of nature by those who study it, when they act on "
                      "nature with what they know")
+# The session, 2026-12-29, after the trial of assisted reproduction (runs/shared/run_v/doubts.md): to be confirmed
+AROUND_REPRODUCTION = ("an operation that is a step of an IVF (eggs or sperm taken out) belongs to it, `reproductive` only; care for a harm "
+                       "the technique does, and the reduction of a multiple pregnancy, are `medical`, as abortion is; developing or testing a "
+                       "technique of reproduction takes both `reproductive` and `medical_research`")
 RULINGS = {
+    "{{AROUND_REPRODUCTION}}": AROUND_REPRODUCTION,
     "{{NATURE_PRACTICE}}": NATURE_PRACTICE,
     "{{NOT_PRACTICE}}": NOT_PRACTICE,
     "{{STUDY_OR_PRACTICE}}": STUDY_OR_PRACTICE,
     "{{ARTIFICIAL_WOMBS}}": ARTIFICIAL_WOMBS,
     "{{BY_TECHNIQUE}}": BY_TECHNIQUE,
+    "{{REPRODUCTION_LIMITS}}": REPRODUCTION_LIMITS,
     "{{MEDICAL}}": MEDICAL,
     "{{MEDICAL_RESEARCH}}": MEDICAL_RESEARCH,
     "{{TREAT_OR_STUDY}}": TREAT_OR_STUDY,

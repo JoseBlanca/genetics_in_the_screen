@@ -278,3 +278,13 @@ Decision 19 of `runs/medical/decisions.md`, made when no run was using these she
 - **Warnings:** F3 and F4, how F3, F1 and A1 are told apart, and what F4 covers; the sentence on who controls the land or the water stays under `other`. 26 settled entries moved.
 - **Facts, scope and enrichment:** poachers with no knowledge of nature named are not `nature_practice`. **Facts:** `practice_kind` gains `one_plant`.
 - **Checked:** all 635 settled codings of warnings give the same result as before; 491 shared tests pass. Works coded before do not have the last two rules.
+
+## 13. Assisted reproduction (2026-12-29; merged here on 30 December)
+
+Decision 20 of `runs/medical/decisions.md`. Tried in `runs/shared/run_v`, used in `run_w` and `run_x` from their own copies (`rules/`), and merged when the psychologists' session released these sheets.
+Sheets and prompts are the same as in `run_w/rules/`.
+- **Decided by the curator** (`REPRODUCTION_LIMITS` in `rulings.py`): rare techniques in people count, on animals not; a technique planned, refused or faked counts when the plot turns on it, called off or refused
+  as a stopped or declined act, faked as a deception (`conceal`); a story that exists because of a technique used before counts; infertility without a technique is `medical`; a surrogate whose IVF is only implied is out.
+- **Settled by the session, to be confirmed by the curator:** the seven points of `runs/shared/run_v/doubts.md` (`AROUND_REPRODUCTION` in `rulings.py`, and rows of facts, scope and judgements).
+- **Enrichment and scope:** one story of a series, with its file `<id>.story.md`.
+- **Checked:** no code, slot or value changed; 491 shared tests pass; the 93 works of batch 5 give the same derivation. Works coded before do not have these rules.

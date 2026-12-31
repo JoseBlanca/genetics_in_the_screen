@@ -57,6 +57,7 @@ for f in sorted(O.glob("*.md")):
         t=one(t,"(`works/dossiers/<id>.enrichment.md`, episode dossiers in `works/dossiers/episodes/`, fetched pages in `works/sources/<id>/`)","(`{DOSSIERS}/<id>.enrichment.md`, `{DOSSIERS}/<id>.md` for a title listed as \"no dossier yet\", episode dossiers in `{DOSSIERS}/episodes/`, fetched pages in `works/sources/<id>/`)")
     if n=="enrich": t=one(t,"; read its CLAUDE.md; run Python","; run Python")  # it leads to the project's notes, not for agents who work blind
     t=t.replace("`works/dossiers/","`{DOSSIERS}/")
+    if n=="enrich": t=one(t,"For each title, start with","A title with a file `{DOSSIERS}/<id>.story.md` is one story of a series: read that file first; your brief says what to write.\n\nFor each title, start with")
     # the coders run the programs of the shared rules, not those in code/
     t=re.sub(r"(?<![\w/])code/(validate_coding|warning_coding|codify|practitioners|enrich_context)\.py",r"runs/shared/code/\1.py",t)
     t=re.sub(r"(nothing in `runs/`(?: or `results/`)? outside your own folder),? (?:and )?the sheets named above(?: and [^.]*)?\.",r"\1, the sheets named above and the files this prompt names or lists.",t)

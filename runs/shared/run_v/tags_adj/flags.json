@@ -1,0 +1,58 @@
+{
+ "tt0053200": [
+  {
+   "tag": "nature_nurture",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "AC-H1 'whether blood, or his consent and acceptance, makes Mark the child's father'"
+  }
+ ],
+ "tt0074475": [
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 HO use{not_applicable; none} → PU | know: subject PU, consent no_one"
+  }
+ ],
+ "tt12923632": [
+  {
+   "tag": "donor_conception",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 14 EL create{not_applicable; none} → E58,TO,BE | reproduce,know (third-party source TO); action 14 EL create{not_applicable; none} → E58,TO,BE | reproduce,know (third-party source BE)"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 3 EL use{not_applicable; none} → E16 | know: subject E16, consent no_one; action 12 EL create{not_applicable; none} → LS,LE | reproduce,know: subject LE, consent not_stated; action 14 EL create{not_applicable; none} → E58,TO,BE | reproduce,know: subject TO, consent deceived; action 14 EL create{not_applicable; none} → E58,TO,BE | reproduce,know: subject BE, consent unaware; action 22 EL create{not_applicable; none} → FE,BE | reproduce: subject BE, consent unaware"
+  },
+  {
+   "tag": "animal_experimentation",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 9 EL use{not_applicable; none} → LA | know,heal: subject LA, consent no_one"
+  }
+ ],
+ "tt10096842": [
+  {
+   "tag": "eugenics",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 HI create{assisted_reproduction,selection; whole_genome} → PC,PT,HI | shape_heredity,reproduce; action 2 HI create{assisted_reproduction,selection; whole_genome} → BO,WE,LU,HI,AD | shape_heredity,reproduce; action 4 HI argue{not_applicable; none} → LU,AD,PR | shape_heredity; action 6 HI prevent{selection; sex} → WE,LU | shape_heredity; action 1 HI create{assisted_reproduction,selection; whole_genome} → PC,PT,HI | shape_heredity,reproduce (selection for a population)"
+  },
+  {
+   "tag": "predictive_testing",
+   "tagger": "no",
+   "rule": "yes",
+   "basis": "action 1 HI create{assisted_reproduction,selection; whole_genome} → PC,PT,HI | shape_heredity,reproduce (selection); action 2 HI create{assisted_reproduction,selection; whole_genome} → BO,WE,LU,HI,AD | shape_heredity,reproduce (selection); action 21 LU halt{assisted_reproduction,selection; whole_genome} → VI,HI | punish (selection)"
+  },
+  {
+   "tag": "human_experimentation",
+   "tagger": "yes",
+   "rule": "no",
+   "basis": "no research act on a person without valid consent or with harm"
+  }
+ ]
+}

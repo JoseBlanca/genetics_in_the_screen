@@ -1,0 +1,29 @@
+{
+  "imdb_id": "tt11003228",
+  "agent": "scope-b20-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "medical_research", "relevance": "central", "identification": "no", "content": "Dr. Ruben develops an anti-ageing treatment, barely past phase one, by experimenting on imprisoned women and with material from their babies; without it there is no facility, no captives and no story"},
+    {"field": "reproductive", "relevance": "central", "identification": "no", "content": "Captive women are inseminated with rich clients' semen to produce the babies the treatment needs, and Mia is put under anaesthesia to have her eggs taken; without it nobody would be held captive and the horror of the facility would be gone"},
+    {"field": "genetic", "relevance": "relevant", "identification": "no", "content": "The treatment is built on each client's DNA, Ruben will add a client's DNA to an egg to make it work for women, and a DNA match with Ruben makes Mia the donor she was looking for; without it the treatment loses its stated mechanism and Mia is not taken for the procedure"},
+    {"field": "medical", "relevance": "mention", "identification": "no", "content": "A captive's birth is attended in the facility before the baby is taken away; without the attendance the plot stands"}
+  ],
+  "groups": ["genetics"],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The story is about a secret laboratory where a scientist develops a rejuvenation treatment by making captive women pregnant and experimenting on them, so medical research and reproductive are both central. The treatment is presented in genetic terms (the client's unique DNA, telomeres, the client's DNA added to an egg) and a DNA match turns Mia into a donor, which makes genetic relevant and puts the work in the genetics group. The DNA match finds a compatible donor and does not identify anyone, so forensics does not apply; no aim for a people or a line is stated, so eugenics does not apply.",
+  "evidence": [
+    "\"You imprison women and experiment on them.\" [dialogue]",
+    "\"Your trials are barely past phase one.\" [dialogue]",
+    "\"Using information from your unique DNA, Resurrecta will make you younger and stronger every day\" [dialogue]",
+    "\"I have found a method that also works for women. It's simple. I just add some of the client's DNA to the egg.\" / \"I'm having trouble finding a suitable donor.\" [dialogue]",
+    "\"We have a DNA match.\" ... \"For you.\" [dialogue]",
+    "\"What a nice egg you have there! ... You have a very nice ovarian reserve.\" [dialogue]",
+    "Captive women are made pregnant by artificial insemination [enrich_2] with rich clients' semen [enrich_13] (enrichment file)"
+  ],
+  "doubts": [
+    {"question": "Is genetic central or relevant?", "scenes": "The advertisement about the client's unique DNA; the bio bag scene; the DNA match for Ruben", "chose": "relevant: DNA is the stated mechanism and a turning point, but the conflict runs on the captivity, the forced pregnancies and the experiments; central is defensible, since the treatment that drives everything is DNA-based"},
+    {"question": "Is the treatment given to paying clients medical as well as medical_research?", "scenes": "Johansson's appointment; the photograph of the rejuvenated client; \"Aging is a disease\"", "chose": "medical_research only: an untested treatment tried on healthy people to rejuvenate them; medical is listed only for the attended birth"},
+    {"question": "Is the insemination certain, since the dialogue never says it?", "scenes": "Elly: \"I was two months pregnant\"; the captive who gives birth; Mia's egg procedure", "chose": "yes, on two reviews that state it, consistent with the dialogue"}
+  ]
+}

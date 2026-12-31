@@ -1,0 +1,37 @@
+{
+  "imdb_id": "tt5536610",
+  "agent": "scope-b01-c1",
+  "in_scope": "yes",
+  "fields": [
+    {"field": "reproductive", "relevance": "central", "identification": "no",
+     "content": "The couple's IVF with ICSI, then Sadie's egg donation, retrieval and the transfer to Rachel, both failed; without them there is no story."},
+    {"field": "medical", "relevance": "mention", "identification": "no",
+     "content": "Sadie is taken ill after raising her own hormone dose and is kept in hospital for observation; without it her confession would come another way and the donation would still fail."},
+    {"field": "mind_not_stated", "relevance": "mention", "identification": "no",
+     "content": "An unnamed evaluator tests Sadie and approves her as a donor; without this step the plot stands."}
+  ],
+  "groups": [],
+  "nature_nurture": "not_applicable",
+  "storylines": [],
+  "reason": "The film follows a couple through IVF and an egg donation by their step-niece, and its conflicts with the family and in the marriage come from the treatment: reproductive is central. The hospital stay and the evaluation of the donor are single steps in that story, so they are mentions. Talk of a genetic link and of chromosomes explains what is lost with a donor egg, but no genetic act takes place and the story does not ask whether blood or upbringing makes a person.",
+  "evidence": [
+    "[dialogue] \"We're in the middle of an IVF.\"",
+    "[dialogue] \"In conclusion, Ms. Barrett is approved as a candidate for oocyte donation.\"",
+    "[dialogue] \"I increased the dosage on my own.\"",
+    "[dialogue] \"They're just observing.\""
+  ],
+  "doubts": [
+    {"question": "Is medical a mention or relevant?",
+     "scenes": "Sadie in hospital after the retrieval: she admits the higher dose, Cynthia arrives, and [wikipedia_en] says she then moves out.",
+     "chose": "mention: the hospital only observes her; what moves the story is the dose she took and the failed transfer, which are reproductive"},
+    {"question": "Is Richard's testicular sperm extraction also medical?",
+     "scenes": "The doctor explains the blockage and proposes TESE so that ICSI can be done; $10,000 is borrowed for it.",
+     "chose": "reproductive only: it is a step of the IVF, not a treatment of the blockage"},
+    {"question": "Psychiatric, psychological or not stated for the evaluation of Sadie?",
+     "scenes": "The couple call it 'a psychiatric evaluation', Dordick 'her psychological evaluation'; the report speaks of 'psychological testing' and the evaluator's profession is never given.",
+     "chose": "mind_not_stated"},
+    {"question": "Should genetic be listed as a mention?",
+     "scenes": "Dordick on 'the loss of a genetic link'; Rachel: 'One cell that would contain half the chromosomes of our child-to-be'; Cynthia on 'her genetic material'.",
+     "chose": "not listed: no genetic act, only talk of descent and a schoolbook fact"}
+  ]
+}
