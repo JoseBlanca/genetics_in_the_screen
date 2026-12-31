@@ -1,0 +1,255 @@
+# Queries of R011 Phase A. Patterns are matched on lower-case dialogue; a space matches any white space,
+# line breaks included. {name} is replaced by the list of that name in [lists].
+# \x20 is one plain space, needed where a pattern looks back.
+# needs: one of these strings must be in the dialogue. It only saves time.
+# level: the most the words can establish: product, practice, test (a named or described test).
+
+[attribution]
+# Matched on the original case, so that the name Gene does not count.
+pattern = '\b(?:DNA|RNA|genes|gene|[Gg]enetic\w*|GENETIC\w*|[Gg]enom\w*|[Cc]hromosom\w*|[Hh]eredit\w*|[Mm]endel\w*|[Mm]utat\w*|[Mm]utant\w*|[Rr]ecombinant|CRISPR|[Tt]ransgenic|[Bb]ioengineer\w*)\b'
+
+[lists]
+farm_animal = '(?:cows?|cattle|bulls?|calf|calves|heifers?|sheep|ewes?|rams?|lambs?|pigs?|sows?|boars?|hogs?|goats?|chickens?|hens?|livestock|herds?|flocks?|mares?|stallions?|foals?|colts?|horses?)'
+crop = '(?:wheat|corn|maize|rice|barley|oats|rye|potato(?:es)?|tomato(?:es)?|cotton|tobacco|soybeans?|soy|grapes?|vines?|apples?|roses?|orchids?|tulips?|seeds?|crops?|beans?|peas)'
+ferment = '(?:beer|ale|lager|brew\w*|wine|winery|whisk(?:e)?y|distill\w*|ferment\w*|bread|dough|bakery|sourdough|sake)'
+
+# ------------------------------------------------------------------ breeding
+[domain.breeding]
+loose = '\b(?:farm\w*|breed\w*|bred|herd|flock|crops?|harvest|seeds?|livestock|cattle|stallion|orchard|greenhouse)\b'
+[domain.breeding.opportunity]
+strong = ['\bharvest(?:s|ed|ing)?\b', '\bcrops?\b', '\blivestock\b', '\bcattle\b', '\bherds?\b', '\bfarm(?:s|ers?|ing|land)?\b', '\branch(?:es|ers?|ing)?\b', '\bgreenhouses?\b', '\borchards?\b', '\bvineyards?\b', '\bstud farm\b']
+other = ['\bplough\w*|\bplow\w*', '\bmilk(?:ing|ed)\b', '\bcal(?:f|ves|ving)\b', '\blambs?\b|\blambing\b|\bewes?\b', '\bbarns?\b', '\bseeds?\b|\bseedlings?\b', '\bsow(?:n|ing)\b', '\btractors?\b', '\bacres?\b', '\bwheat\b|\bcorn\b|\bbarley\b|\bmaize\b', '\bpigs?\b|\bhogs?\b', '\bcows?\b|\bheifers?\b|\bbulls?\b', '\bfields?\b', '\bmares?\b|\bfoals?\b|\bstallions?\b', '\bmanure\b|\bfertili[sz]er\b', '\birrigat\w*']
+[[domain.breeding.application]]
+id = "cross"
+needs = ["cross", "bre"]
+level = "practice"
+pattern = '\bcross-? ?bre(?:ed|eds|eding|d)\b|\bcross-? ?pollinat\w*|\binterbre(?:ed|eding|d)\b|\bcross(?:ed|ing)? (?:it|them|him|her|this|these|two|a|the) (?:\w+ ){0,3}with (?:a|an|the|another|some) (?:\w+ ){0,2}(?:{farm_animal}|{crop})\b|\bcross between (?:a|an|the|two) (?:\w+ ){0,2}(?:{farm_animal}|{crop}|dogs?|breeds?)\b'
+context = '\b(?:{farm_animal}|{crop}|plants?|flowers?|dogs?|breeds?|breeders?)\b'
+[[domain.breeding.application]]
+id = "selective_breeding"
+needs = ["bred", "breed"]
+level = "practice"
+pattern = '\bselective(?:ly)? bre(?:ed|eding|d)\b|\bbre(?:ed|eding|d) (?:only )?(?:from|for) (?:the |their |its )?(?:best|strongest|speed|size|strength|stamina|milk|meat|temperament|fastest|healthiest|biggest)\b|\bspecially bred\b|\bbred (?:\w+ ){0,2}(?:to be|to resist|to withstand|to produce)\b'
+[[domain.breeding.application]]
+id = "improve_stock"
+needs = ["breed", "stud", "improv", "bull", "bred"]
+level = "practice"
+pattern = '\bimprov(?:e|ed|es|ing) (?:the |our |my |your |his |their )?(?:\w+ )?(?:breed|stock|herd|flock|strain|bloodlines?)\b|\bbreeding stock\b|\bbreeding programm?e?\b|\bstud (?:fees?|bulls?|farm|book|services?)\b|\bprize bulls?\b|\bput (?:him|her) (?:out )?to stud\b|\bpure-? ?bred (?:bull|cattle|herd|stock|cows?|ram|sheep|pigs?)\b'
+[[domain.breeding.application]]
+id = "variety"
+level = "practice"
+pattern = '\b(?:new|resistant|hardy|better|improved|different|rare|own|special|hybrid|high-yield) (?:variet(?:y|ies)|strains?|hybrids?|cultivars?)\b|\b(?:new|hardy|better|improved|rare) breeds? of {farm_animal}\b|\bhybrid (?:{crop}|plants?|flowers?)\b|\bseed (?:bank|selection)\b|\b(?:sav(?:e|ed|ing)|keep|kept|select(?:ed|ing)?|pick(?:ed|ing)?) the best (?:seeds?|ears|grain)\b'
+context = '\b(?:{farm_animal}|{crop}|plants?|flowers?|harvest|farm\w*)\b'
+[[domain.breeding.application]]
+id = "mate_livestock"
+needs = ["bre", "mate", "cover", "inseminat"]
+level = "practice"
+pattern = '\b(?:breed|bred|mate|mated|cover|covered) (?:him|her|them|the \w+|my \w+|our \w+|your \w+) (?:with|to) (?:a|an|the|my|our|your|his) (?:\w+ ){0,2}(?:bull|stallion|ram|boar|mare|cow|ewe|sow)\b|\bartificial(?:ly)? inseminat\w*'
+context = '\b{farm_animal}\b'
+[[domain.breeding.application]]
+id = "breed_animals"
+needs = ["bre", "bloodline", "pedigree", "sired"]
+level = "practice"
+pattern = '\bbre(?:ed|eds|eding|d) (?:\w+ ){0,2}{farm_animal}\b|\b{farm_animal} breed(?:ers?|ing)\b|\b(?:champion|good|fine|best|strong|pure|excellent) (?:\w+ )?(?:bloodlines?|breeding|pedigree)\b|\bsired by\b'
+context = '\b{farm_animal}\b'
+[[domain.breeding.comparison]]
+id = "farm_process"
+level = "practice"
+pattern = '\bfertili[sz]er\b|\bmanure\b|\birrigat\w*|\bpesticides?\b|\bcrop rotation\b|\bspray(?:ed|ing)? the (?:crops?|fields?|trees|vines)\b|\bplough\w*|\bplow(?:ed|ing)\b|\bweed(?:ed|ing) the\b'
+context = '\b(?:{farm_animal}|{crop}|fields?|farm\w*|land|soil)\b'
+
+# ------------------------------------------------------------------ brewing
+[domain.brewing]
+loose = '\b(?:yeast|brew\w*|ferment\w*|distill\w*|vintage|dough|moonshine|barley|hops)\b'
+[domain.brewing.opportunity]
+strong = ['\bbrewer(?:y|ies|s)?\b', '\bbrew(?:ing|ed|s)? (?:\w+ ){0,3}(?:beer|ale|lager)\b|\bhome-? ?brew\w*|\bmicro-?brew\w*', '\bdistiller(?:y|ies|s)?\b', '\bwiner(?:y|ies)\b|\bwine-?mak\w*|\bvintners?\b', '\bferment(?:s|ed|ing|ation|er)?\b', '\bmoonshin\w*', '\bbaker(?:y|ies)\b']
+other = ['\bbeers?\b|\bales?\b|\blagers?\b', '\bhops\b', '\bmalt\w*', '\bbarley\b', '\bvats?\b|\bkegs?\b|\bbarrels?\b|\bcasks?\b', '\bwines?\b|\bgrapes?\b', '\bwhisk(?:e)?y\b|\bbourbon\b|\bstills?\b', '\bdough\b|\bflour\b|\bloaf\b|\bloaves\b|\bbread\b', '\brecipes?\b', '\bbatch(?:es)?\b', '\bbottl(?:e|ed|ing)\b']
+[[domain.brewing.application]]
+id = "yeast_strain"
+needs = ["yeast"]
+level = "practice"
+pattern = '\b(?:strains?|cultures?|types?|kinds?|variet(?:y|ies)) of (?:\w+ ){0,2}yeasts?\b|\byeasts? (?:strains?|cultures?|bank)\b|\b(?:our|my|your|his|her|their|own|house|wild|special|original|secret|new|right|same|different) (?:own |special )?yeasts?\b'
+context = '\b{ferment}\b'
+[[domain.brewing.application]]
+id = "starter_kept"
+needs = ["yeast", "starter", "mother"]
+level = "practice"
+pattern = '\b(?:sourdough )?starter\b(?= (?:is|was|has|from|that|my|dough|yeast|culture))|\bmother dough\b|\b(?:keep|kept|save|saved|feed|fed) (?:the|my|our|your) (?:yeast|starter)\b|\bpitch(?:ed|ing)? the yeast\b'
+context = '\b{ferment}\b'
+[[domain.brewing.application]]
+id = "yeast_any"
+needs = ["yeast"]
+level = "product"
+pattern = '(?<!brewer.s\x20)(?<!brewers\x20)\byeasts?\b(?! infection)'
+context = '\b{ferment}\b'
+[[domain.brewing.application]]
+id = "other_culture"
+level = "product"
+pattern = '\b(?:live|starter|bacterial|fermentation|fermenting|fermented) (?:cultures?|agents?|bacteria)\b|\bkoji\b|\bnuruk\b|\blevain\b|\bleaven\b'
+context = '\b{ferment}\b'
+[[domain.brewing.comparison]]
+id = "brew_process"
+level = "practice"
+pattern = '\bmalt(?:ed|ing)?\b|\bhops\b|\bmash (?:tun|bill)\b|\bwort\b|\baged? in (?:\w+ ){0,2}(?:barrels?|casks?|oak)\b|\boak (?:barrels?|casks?)\b'
+context = '\b{ferment}\b'
+
+# ------------------------------------------------------------------ insulin
+[domain.insulin]
+loose = '\b(?:diabet\w*|insulin|blood sugar|hypoglyc\w*|sugar level\w*|syringe|glucose)\b'
+[domain.insulin.opportunity]
+strong = ['\bdiabet(?:es|ics?)\b', '\bhypo-?glyc\w*|\bhyper-?glyc\w*', '\bblood sugar\b|\bblood glucose\b|\bsugar levels?\b', '\bsugar (?:diabetes|sickness|disease)\b']
+other = ['\binject\w*|\bshots?\b|\bsyringes?\b|\bneedles?\b', '\bcoma\b|\bfaint\w*|\bcollaps\w*', '\bdiet\b|\bcand(?:y|ies)\b|\bchocolate\b|\bjuice\b|\bsweets?\b', '\bdoctors?\b|\bhospitals?\b|\bnurses?\b', '\bmedicines?\b|\bmedication\b|\bpills?\b', '\bpancreas\b|\bkidneys?\b', '\bamputat\w*|\bblind\w*', '\btype (?:1|2|one|two)\b']
+[[domain.insulin.application]]
+id = "insulin"
+needs = ["insulin"]
+level = "product"
+pattern = '\binsulin\b(?! (?:spikes?|sensitivity|resistan\w*|levels?|count|production))'
+[[domain.insulin.application]]
+id = "insulin_source"
+needs = ["insulin"]
+level = "practice"
+pattern = '\b(?:human|synthetic|pork|pig|beef|bovine|animal|artificial) insulin\b|\binsulin (?:\w+ ){0,3}(?:made|comes?|extracted|produced|manufactured|from (?:pigs?|cows?|cattle|bacteria|yeast))\b|\b(?:mak(?:e|es|ing)|produc(?:e|es|ing)|extract(?:ing)?|manufactur(?:e|ing)|discover\w*) (?:\w+ ){0,2}insulin\b'
+[[domain.insulin.comparison]]
+id = "sugar_test"
+level = "test"
+pattern = '\b(?:check|checked|test|tested|testing|measure|monitor|checking) (?:\w+ ){0,2}(?:blood )?(?:sugar|glucose)\b|\bblood sugar(?: level)? (?:is|was|\W?s)\b|\bdiabetic diet\b'
+
+# ------------------------------------------------------------------ tumour profiling
+[domain.tumour]
+loose = '\b(?:cancer\w*|tumou?rs?|chemo\w*|leuk(?:a)?emia|lymphoma|oncolog\w*|malignan\w*|metasta\w*|biops\w*)\b'
+[domain.tumour.opportunity]
+strong = ['\bchemo(?:therapy)?\b', '\boncolog\w*', '\btumou?rs?\b', '\bleuka?emia\b|\blymphoma\b|\bmelanoma\b|\bcarcinoma\b|\bsarcoma\b', '\b(?:breast|lung|brain|liver|bone|stomach|colon|prostate|ovarian|pancreatic|cervical|throat) cancer\b', '\bcancer (?:treatment|patients?|ward|specialist|surgery|drugs?)\b']
+other = ['\bcancer\b', '\bradiation\b|\bradiotherapy\b', '\bbiops\w*', '\bmalignan\w*|\bbenign\b|\bmetasta\w*', '\bremission\b|\brelapse\w*', '\bstage (?:1|2|3|4|one|two|three|four|i+v?)\b', '\bsurgery\b|\boperat(?:e|ion)\b|\bsurgeon\b', '\btreatments?\b|\btherapy\b', '\bdoctors?\b|\bhospitals?\b', '\bscans?\b|\bmri\b', '\bmonths to live\b|\bterminal\b']
+[[domain.tumour.application]]
+id = "marker"
+level = "test"
+pattern = '\bher-? ?2\b|\btriple[- ]negative\b|\b(?:o?estrogen|hormone|progesterone)[- ]?receptors?\b|\breceptor[- ]positive\b|\bphiladelphia[- ]positive\b|\bherceptin\b|\bgleevec\b|\btamoxifen\b|\bbrca\b'
+context = '\b(?:cancer|tumou?rs?|chemo\w*|leuka?emia|oncolog\w*|breast|trial|treatment)\b'
+[[domain.tumour.application]]
+id = "tailored"
+level = "practice"
+pattern = '\btarget(?:ed|s|ing) (?:therap(?:y|ies)|treatments?|drugs?|(?:the |your |his |her )?(?:cancer|tumou?r))\b|\bpersonali[sz]ed (?:medicine|treatment|therapy)\b|\b(?:treatment|drug|chemo|therapy) (?:\w+ ){0,3}(?:tailored|specific to|designed for|matched to)\b|\b(?:tailor|match)(?:ed)? (?:the |your |his |her )(?:treatment|chemo|drugs?)\b|\b(?:profil(?:e|ed|ing)|typ(?:e|ed|ing)|sequenc(?:e|ed|ing)) (?:of )?(?:the |your |his |her )tumou?r\b'
+context = '\b(?:cancer|tumou?rs?|chemo\w*|leuka?emia|oncolog\w*)\b'
+[[domain.tumour.application]]
+id = "tumour_kind"
+level = "practice"
+pattern = '\b(?:drugs?|treatments?|trial|chemo\w*|therapy) (?:\w+ ){0,6}(?:your|her|his|this|that|my|these|certain|specific) (?:types?|kinds?|forms?) of (?:\w+ )?(?:cancers?|tumou?rs?|leuka?emia|lymphoma)\b|\btest(?:ed|ing|s)? (?:the |your |his |her |on the )tumou?r\b|\b(?:cancer|tumou?r|leuka?emia) (?:\w+ ){0,3}(?:responds?|resistant) (?:\w+ )?to\b'
+[[domain.tumour.comparison]]
+id = "scan_biopsy"
+level = "test"
+pattern = '\bbiops\w*|\b(?:ct|cat|mri|pet|bone) scans?\b|\bmammogra\w*|\bx-?rays?\b'
+context = '\b(?:cancer|tumou?rs?|chemo\w*|leuka?emia|oncolog\w*|malignan\w*|lump)\b'
+
+# ------------------------------------------------------------------ prenatal
+[domain.prenatal]
+loose = '\b(?:pregnan\w*|f(?:o)?etus|unborn|ultrasound|obstetric\w*|gyn(?:a)?ecolog\w*|midwife|trimester|miscarr\w*|amnio\w*)\b'
+[domain.prenatal.opportunity]
+strong = ['\bpregnan(?:t|cy|cies)\b', '\bf(?:o)?etus\b|\bunborn\b', '\bobstetric\w*|\bob[-/ ]?gyn\b|\bgyna?ecolog\w*', '\bmidwi(?:fe|ves)\b', '\bprenatal\b|\bantenatal\b']
+other = ['\bultrasound\b|\bsonogra\w*', '\btrimester\b|\bweeks (?:along|pregnant)\b', '\bdoctors?\b|\bhospitals?\b|\bclinic\b|\bnurses?\b', '\bheartbeat\b', '\bmiscarr\w*', '\bdue date\b|\bdue in\b', '\babort\w*|\btermination\b', '\bcheck-?ups?\b|\bappointments?\b|\bexamin\w*|\btests?\b', '\bvitamins\b|\bmorning sickness\b']
+[[domain.prenatal.application]]
+id = "named_test"
+level = "test"
+pattern = '\bamnio(?:centesis|s)?\b(?! sulfate)|\bchorionic\b|\bcvs test\b|\bnuchal\b|\b(?:triple|quad) (?:screen|test)\b|\balpha-?f(?:o)?etoprotein\b|\b(?:prenatal|antenatal) (?:test\w*|screen\w*|diagnos\w*)\b'
+[[domain.prenatal.application]]
+id = "test_unborn"
+level = "practice"
+pattern = '\b(?:tests?|tested|testing|screen\w*|results?) (?:\w+ ){0,6}(?:down\W?s|spina bifida|tay[- ]sachs|cystic fibrosis|birth defects?|abnormalit\w*)\b|\bneedle (?:\w+ ){0,5}(?:womb|belly|uterus|amniotic)\b|\bamniotic fluid\b'
+context = '\b(?:pregnan\w*|f(?:o)?etus|unborn|baby|weeks)\b'
+[[domain.prenatal.application]]
+id = "condition_foreseen"
+needs = ["down", "spina", "tay", "cystic", "trisomy", "abnormalit", "defect"]
+level = "practice"
+pattern = '\b(?:baby|child|f(?:o)?etus) (?:\w+ ){0,4}(?:has|have|had|with|for) (?:\w+ ){0,2}(?:down\W?s|spina bifida|tay[- ]sachs|cystic fibrosis|trisomy|abnormalit\w*|defects?)\b'
+context = '\b(?:pregnan\w*|f(?:o)?etus|unborn|terminat\w*|abort\w*|ultrasound|womb)\b'
+[[domain.prenatal.application]]
+id = "something_wrong"
+level = "practice"
+pattern = "\\bsomething(?:'s| is| was| might be| could be)? wrong with (?:the|my|our|your|her|this) (?:baby|child|f(?:o)?etus)\\b"
+context = '\b(?:tests?|results|screening)\b'
+[[domain.prenatal.comparison]]
+id = "scan_pressure"
+level = "test"
+pattern = '\bultrasounds?\b|\bsonogra\w*|\bpregnancy tests?\b|\bblood pressure\b'
+context = '\b(?:pregnan\w*|f(?:o)?etus|unborn|baby)\b'
+
+# ------------------------------------------------------------------ transplant
+[domain.transplant]
+loose = '\b(?:transplant\w*|donors?|donat\w*|bone marrow|dialysis|kidneys?|leuk(?:a)?emia|organs?)\b'
+[domain.transplant.opportunity]
+strong = ['\btransplant\w*', '\b(?:organ|kidney|heart|liver|lung|marrow) (?:donors?|donation)\b', '\bbone marrow\b', '\bdonat(?:e|ed|ing) (?:\w+ ){0,3}(?:kidneys?|livers?|marrow|organs?|hearts?|lungs?)\b']
+other = ['\bdonors?\b', '\bkidneys?\b|\blivers?\b|\bhearts?\b|\blungs?\b', '\bdialysis\b', '\bwaiting list\b|\bon the list\b', '\breject\w*', '\bleuka?emia\b|\baplastic\b', '\bsurgery\b|\boperat(?:e|ion)\b|\bsurgeons?\b', '\bdoctors?\b|\bhospitals?\b', '\brecipients?\b', '\bbrain[- ]dead\b']
+[[domain.transplant.application]]
+id = "tissue_typing"
+needs = ["match", "tissue", "hla", "histo", "registry"]
+level = "test"
+pattern = '\btissue[- ](?:typ\w*|match\w*|compatib\w*|samples? match\w*)\b|\bhla\b|\bhistocompat\w*|(?<!type\x20and\x20)(?<!typed\x20and\x20)\bcross-?match\w*|\b(?:marrow|donor) registry\b|\bantigens? (?:\w+ ){0,3}match\w*|\bmatch\w* (?:\w+ ){0,3}antigens?\b'
+context = '\b(?:transplant\w*|donors?|marrow|kidneys?|livers?|hearts?|organs?)\b'
+[[domain.transplant.application]]
+id = "a_match"
+needs = ["match", "compatib"]
+level = "practice"
+pattern = '\b(?:a|the|perfect|good|suitable|close|possible|potential|exact|no|not a|only) match\b|\b(?:donors?|kidneys?|livers?|hearts?|marrow) (?:\w+ ){0,3}match(?:es|ed)?\b|\bmatch(?:es|ed|ing)? (?:donors?|kidneys?|marrow|organs?)\b|\b(?:in)?compatible\b|\bcompatib\w*'
+context = '\b(?:transplant\w*|donors?|bone marrow|kidneys?|organ donat\w*)\b'
+[[domain.transplant.application]]
+id = "get_tested"
+needs = ["test"]
+level = "practice"
+pattern = '\b(?:get|got|getting|be|been|was|were|being|have|had) (?:\w+ )?tested\b|\b(?:test|tested) (?:the |his |her |your |my |all )(?:whole )?(?:family|brothers?|sisters?|siblings?|relatives|parents)\b'
+context = '\b(?:transplant\w*|bone marrow|organ donors?|kidneys?)\b'
+[[domain.transplant.application]]
+id = "blood_group_only"
+level = "test"
+pattern = '\bblood (?:type|group)s?\b|\brare blood\b|\b(?:ab|o|b)[- ](?:negative|positive)\b|\btype (?:ab|o|a|b)\b'
+context = '\b(?:transplant\w*|bone marrow|organ donors?|kidneys?)\b'
+[[domain.transplant.comparison]]
+id = "transplant_care"
+level = "practice"
+pattern = '\bdialysis\b|\bwaiting list\b|\bdonor list\b|\btransplant list\b|\bimmuno-?suppress\w*|\banti-?rejection\b'
+context = '\b(?:transplant\w*|donors?|bone marrow|kidneys?|livers?|hearts?)\b'
+
+# ------------------------------------------------------------------ forensic (positive control)
+[domain.forensic]
+loose = '\b(?:murder\w*|police|detective|suspects?|corpse|crime|evidence|coroner|autopsy|dna|paternity)\b'
+[domain.forensic.opportunity]
+strong = ['\bcrime scenes?\b', '\bforensic\w*', '\bautops\w*|\bpost-?mortem\b|\bcoroner\w*|\bmedical examiner\b', '\bhomicides?\b', '\bsuspects?\b', '\bmurder (?:weapon|investigation|case|suspect|victim|scene)\b']
+other = ['\bmurder(?:s|ed|er|ers)?\b', '\bevidence\b', '\bdetectives?\b|\binspector\b', '\bvictims?\b', '\bpolice\b|\bcops?\b', '\bwitness(?:es)?\b', '\balibis?\b', '\bbod(?:y|ies)\b|\bcorpses?\b|\bremains\b', '\bblood\b', '\bfingerprints?\b|\bprints\b', '\bkiller\b', '\brape\w*']
+[[domain.forensic.application]]
+id = "trace_compared"
+needs = ["match", "belong", "came", "identified"]
+level = "practice"
+pattern = '\b(?:blood|semen|sperm|saliva|hairs?|skin|tissue|sample|samples|swabs?) (?:\w+ ){0,5}(?:match(?:es|ed)?|matching|belong(?:s|ed)? to|came back|identified)\b|\bmatch(?:es|ed|ing)? (?:\w+ ){0,5}(?:blood|semen|sperm|saliva|hairs?|skin|swabs?|samples?)\b'
+context = '\b(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|lab|corpse|body|forensic\w*)\b'
+[[domain.forensic.application]]
+id = "sample_taken"
+level = "practice"
+pattern = '\b(?:cheek|mouth|buccal|oral) swabs?\b|\bswabbed\b|\b(?:a|took|take|taking|those|these) swabs?\b|\bthe swabs\b(?! (?:the|that) (?:deck|floor))|\bswabs from\b|\bswab (?:his|her|your|him|them|everyone|for)\b|\brape kits?\b|\b(?:blood|hair|saliva|semen|tissue|skin) samples?\b|\bsamples? of (?:\w+ ){0,2}(?:blood|hair|saliva|semen|tissue|skin)\b|\bskin under (?:\w+ ){0,2}(?:finger)?nails\b'
+context = '\b(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|forensic\w*)\b'
+[[domain.forensic.application]]
+id = "blood_group_crime"
+level = "test"
+pattern = '\bblood (?:type|group)s?\b|\b(?:ab|o|b)[- ](?:negative|positive)\b|\btype (?:ab|o|a|b)\b'
+context = '\b(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|forensic\w*)\b'
+[[domain.forensic.application]]
+id = "lab_match"
+level = "practice"
+pattern = "\\bit(?:'s| is| was) a match\\b|\\b(?:got|have|found|get|find) (?:a|no) match\\b"
+context = '\b(?:blood|semen|saliva|sperm|hairs?|swabs?|samples?|rape\w*)\b'
+[[domain.forensic.application]]
+id = "body_traces"
+level = "practice"
+pattern = '\b(?:semen|saliva|sperm|bodily fluids?) (?:found|on|in|from|was|under)\b|\btraces? of (?:semen|saliva|sperm)\b|\bbiological (?:evidence|material|traces?)\b'
+context = '\b(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|forensic\w*)\b'
+[[domain.forensic.benchmark]]
+id = "dna_police"
+needs = ["dna"]
+level = "test"
+pattern = '\bdna\b'
+context = '\b(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|forensic\w*|samples?|match\w*|lab|remains)\b'
+[[domain.forensic.kinship]]
+id = "paternity"
+level = "test"
+pattern = '\bpaternity (?:tests?|suit|results?|case)\b|\b(?:maternity|parentage|sibling|kinship) tests?\b|\bblood tests? (?:\w+ ){0,6}(?:father|son|daughter|child)\b|\btests? (?:\w+ ){0,5}(?:prove|proves|proved|show|shows|say|says) (?:\w+ ){0,4}(?:father|son|daughter)\b|\bdna tests? (?:\w+ ){0,8}(?:father|son|daughter|brother|sister|related)\b'
+[[domain.forensic.comparison]]
+id = "fingerprints"
+level = "test"
+pattern = '\bfingerprints?\b|\bballistics?\b|\bprints (?:match\w*|on|from|off)\b|\bdental records?\b'

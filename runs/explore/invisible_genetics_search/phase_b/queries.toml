@@ -1,0 +1,472 @@
+# R011 Phase B: queries, corrected after Phase A. Same conventions: lower-case dialogue, a space is any white space,
+# {name} stands for a list. Lines with a match of `exclude` are dropped.
+#
+# level: the most the WORDS can establish. The reader decides in the end.
+#   product       a product or service whose making may depend on genetics (insulin, a vaccine, yeast)
+#   application   an identifiable use of genetic knowledge or technology (choosing the ram to breed from, tissue typing)
+# genetic_word: "yes" when the pattern itself needs a genetic word. Those queries are kept apart: whether they name
+#   genetics cannot be asked of them, because they were chosen for naming it.
+# family: main, police, kinship or coercion. Never added together.
+
+[attribution]
+pattern = '\b(?:DNA|RNA|genes|gene|[Gg]enetic\w*|GENETIC\w*|GMOs?|[Gg]enom\w*|[Cc]hromosom\w*|[Hh]eredit\w*|[Mm]endel\w*|[Mm]utat\w*|[Mm]utant\w*|[Rr]ecombinant|CRISPR|[Tt]ransgenic|[Bb]ioengineer\w*)\b'
+
+[lists]
+farm_animal = '(?:cows?|cattle|bulls?|calf|calves|heifers?|sheep|ewes?|rams?|lambs?|pigs?|sows?|boars?|hogs?|goats?|chickens?|hens?|livestock|herds?|flocks?|mares?|stallions?|foals?|colts?|horses?)'
+crop = '(?:wheat|corn|maize|rice|barley|oats|rye|potato(?:es)?|tomato(?:es)?|cotton|tobacco|soybeans?|soy|grapes?|vines?|apples?|roses?|orchids?|tulips?|seeds?|crops?|beans?|peas)'
+ferment = '(?:beer|ale|lager|brew\w*|wine|winery|whisk(?:e)?y|distill\w*|ferment\w*|bread|dough|bakery|sourdough|sake|makgeolli)'
+cancer = '(?:cancer|tumou?rs?|chemo\w*|leuka?emia|oncolog\w*|lymphoma)'
+crime = '(?:suspects?|murder\w*|victims?|police|detectives?|killer|crime|rape\w*|evidence|forensic\w*)'
+germs = '(?:salmonella|listeria|e\.? ?coli|botul\w*|food poisoning|cholera|typhoid)'
+
+# ================================================================== settings (a stratum, not yet a denominator)
+# The words of the comparison queries are not used here.
+[setting.farm]
+strong = ['\bharvest(?:s|ed|ing)?\b', '\bcrops?\b', '\blivestock\b', '\bcattle\b', '\bherds?\b', '\bfarm(?:s|ers?|ing|land)?\b', '\branch(?:es|ers?|ing)?\b', '\borchards?\b', '\bvineyards?\b']
+other = ['\bmilk(?:ing|ed)\b', '\bcal(?:f|ves|ving)\b', '\blambs?\b|\blambing\b|\bewes?\b', '\bbarns?\b', '\bseeds?\b|\bseedlings?\b', '\bsow(?:n|ing)\b', '\btractors?\b', '\bacres?\b', '\bwheat\b|\bcorn\b|\bbarley\b|\bmaize\b', '\bpigs?\b|\bhogs?\b', '\bcows?\b|\bheifers?\b|\bbulls?\b', '\bfields?\b', '\bmares?\b|\bfoals?\b|\bstallions?\b']
+[setting.brewing]
+strong = ['\bbrewer(?:y|ies|s)?\b', '\bbrew(?:ing|ed|s)? (?:\w+ ){0,3}(?:beer|ale|lager)\b|\bhome-? ?brew\w*|\bmicro-?brew\w*', '\bdistiller(?:y|ies|s)?\b', '\bwiner(?:y|ies)\b|\bwine-?mak\w*|\bvintners?\b', '\bferment(?:s|ed|ing|ation|er)?\b', '\bbaker(?:y|ies)\b']
+other = ['\bbeers?\b|\bales?\b|\blagers?\b', '\bvats?\b|\bkegs?\b', '\bwines?\b|\bgrapes?\b', '\bwhisk(?:e)?y\b|\bbourbon\b|\bstills?\b', '\bdough\b|\bflour\b|\bloaf\b|\bloaves\b|\bbread\b', '\brecipes?\b', '\bbatch(?:es)?\b', '\bbottl(?:e|ed|ing)\b']
+[setting.diabetes]
+strong = ['\bdiabet(?:es|ics?)\b', '\bhypo-?glyc\w*|\bhyper-?glyc\w*', '\bblood glucose\b|\bsugar levels?\b', '\bsugar (?:diabetes|sickness|disease)\b']
+other = ['\binject\w*|\bshots?\b|\bsyringes?\b|\bneedles?\b', '\bcoma\b|\bfaint\w*|\bcollaps\w*', '\bcand(?:y|ies)\b|\bchocolate\b|\bjuice\b|\bsweets?\b', '\bdoctors?\b|\bhospitals?\b|\bnurses?\b', '\bmedicines?\b|\bmedication\b|\bpills?\b', '\bpancreas\b|\bkidneys?\b', '\bamputat\w*|\bblind\w*']
+[setting.cancer]
+strong = ['\bchemo(?:therapy)?\b', '\boncolog\w*', '\btumou?rs?\b', '\bleuka?emia\b|\blymphoma\b|\bmelanoma\b|\bcarcinoma\b|\bsarcoma\b', '\b(?:breast|lung|brain|liver|bone|stomach|colon|prostate|ovarian|pancreatic|cervical|throat) cancer\b', '\bcancer (?:treatment|patients?|ward|specialist|surgery|drugs?)\b']
+other = ['\bradiation\b|\bradiotherapy\b', '\bmalignan\w*|\bbenign\b|\bmetasta\w*', '\bremission\b|\brelapse\w*', '\bstage (?:1|2|3|4|one|two|three|four|i+v?)\b', '\bsurgery\b|\boperat(?:e|ion)\b|\bsurgeon\b', '\btreatments?\b|\btherapy\b', '\bdoctors?\b|\bhospitals?\b', '\bmonths to live\b|\bterminal\b']
+[setting.pregnancy]
+strong = ['\bpregnan(?:t|cy|cies)\b', '\bf(?:o)?etus\b|\bunborn\b', '\bobstetric\w*|\bob[-/ ]?gyn\b|\bgyna?ecolog\w*', '\bmidwi(?:fe|ves)\b', '\bprenatal\b|\bantenatal\b']
+other = ['\btrimester\b|\bweeks (?:along|pregnant)\b', '\bdoctors?\b|\bhospitals?\b|\bclinic\b|\bnurses?\b', '\bheartbeat\b', '\bmiscarr\w*', '\bdue date\b|\bdue in\b', '\babort\w*|\btermination\b', '\bcheck-?ups?\b|\bappointments?\b|\bexamin\w*', '\bvitamins\b|\bmorning sickness\b']
+[setting.transplant]
+strong = ['\btransplant\w*', '\b(?:organ|kidney|heart|liver|lung|marrow) (?:donors?|donation)\b', '\bbone marrow\b', '\bdonat(?:e|ed|ing) (?:\w+ ){0,3}(?:kidneys?|livers?|marrow|organs?|hearts?|lungs?)\b']
+other = ['\bdonors?\b', '\bkidneys?\b|\blivers?\b|\bhearts?\b|\blungs?\b', '\bleuka?emia\b|\baplastic\b', '\bsurgery\b|\boperat(?:e|ion)\b|\bsurgeons?\b', '\bdoctors?\b|\bhospitals?\b', '\brecipients?\b', '\bbrain[- ]dead\b']
+[setting.crime]
+strong = ['\bcrime scenes?\b', '\bforensic\w*', '\bautops\w*|\bpost-?mortem\b|\bcoroner\w*|\bmedical examiner\b', '\bhomicides?\b', '\bsuspects?\b', '\bmurder (?:weapon|investigation|case|suspect|victim|scene)\b']
+other = ['\bmurder(?:s|ed|er|ers)?\b', '\bevidence\b', '\bdetectives?\b|\binspector\b', '\bvictims?\b', '\bpolice\b|\bcops?\b', '\bwitness(?:es)?\b', '\balibis?\b', '\bbod(?:y|ies)\b|\bcorpses?\b|\bremains\b', '\bblood\b', '\bkiller\b', '\brape\w*']
+[setting.vaccination]
+strong = ['\bvaccin\w*', '\bimmuni[sz](?:e|ed|ation|ing)\b', '\binoculat\w*']
+other = ['\bbab(?:y|ies)\b|\bchildren\b|\bkids\b', '\bdoctors?\b|\bnurses?\b|\bclinic\b|\bhospitals?\b', '\bshots?\b|\bjabs?\b|\bneedles?\b|\bsyringes?\b', '\bdisease\b|\bepidemic\b|\bvirus\w*', '\bschool\b']
+[setting.newborn]
+strong = ['\bnewborns?\b|\bnew-born\b', '\bmaternity (?:ward|unit|wing)\b', '\bneonat\w*|\bnicu\b', '\bjust (?:been )?born\b', '\bp(?:a)?ediatric\w*']
+other = ['\bbab(?:y|ies)\b|\binfants?\b', '\bdoctors?\b|\bnurses?\b|\bhospitals?\b|\bmidwife\b', '\bmother\b|\bmom\b|\bmum\b', '\bdeliver(?:y|ed)\b|\bbirth\b', '\bincubator\b', '\bbreast-?fe\w*|\bbottle\b']
+[setting.outbreak]
+strong = ['\boutbreaks?\b', '\bepidemics?\b', '\bfood poisoning\b|\bsalmonella\b|\blisteria\b|\be\.? ?coli\b', '\bquarantin\w*', '\bcontaminat\w*']
+other = ['\binfect\w*', '\bpatients?\b|\bcases\b', '\bdoctors?\b|\bhospitals?\b', '\bbacteri\w*|\bvirus\w*|\bgerms?\b', '\bsymptoms?\b|\bfever\b|\bvomit\w*', '\brestaurants?\b|\bmeat\b|\bwater supply\b|\bfood\b', '\bcdc\b|\bhealth (?:department|inspector|ministry|officials?)\b']
+
+# ================================================================== applications
+[application.livestock_breeding]
+family = "main"
+setting = "farm"
+eg_ids = ["EG-FOOD-04", "EG-FOOD-05", "EG-FOOD-06"]
+[application.crop_breeding]
+family = "main"
+setting = "farm"
+eg_ids = ["EG-FOOD-01", "EG-FOOD-02", "EG-FOOD-03", "EG-FOOD-08"]
+[application.modified_crops]
+family = "main"
+setting = "farm"
+eg_ids = ["EG-FOOD-07"]
+[application.bovine_hormone]
+family = "main"
+setting = "farm"
+eg_ids = ["EG-FOOD-09"]
+[application.yeast]
+family = "main"
+setting = "brewing"
+eg_ids = ["EG-INDU-01", "EG-INDU-02"]
+[application.insulin]
+family = "main"
+setting = "diabetes"
+eg_ids = ["EG-TREA-02"]
+[application.hepatitis_b_vaccine]
+family = "main"
+setting = "vaccination"
+eg_ids = ["EG-TREA-01"]
+[application.newborn_screening]
+family = "main"
+setting = "newborn"
+eg_ids = ["EG-TEST-01"]
+[application.germ_typing]
+family = "main"
+setting = "outbreak"
+eg_ids = ["EG-SURV-01", "EG-SURV-02", "EG-TREA-07"]
+[application.tumour_typing]
+family = "main"
+setting = "cancer"
+eg_ids = ["EG-TREA-04", "EG-TREA-05", "EG-TREA-06"]
+[application.inherited_cancer_risk]
+family = "main"
+setting = "cancer"
+eg_ids = ["EG-TEST-08"]
+[application.prenatal_test]
+family = "main"
+setting = "pregnancy"
+eg_ids = ["EG-TEST-06"]
+[application.carrier_test]
+family = "main"
+setting = "none"
+eg_ids = ["EG-TEST-03", "EG-TEST-04", "EG-TEST-05", "EG-TEST-07"]
+[application.donor_match]
+family = "main"
+setting = "transplant"
+eg_ids = ["EG-TREA-03"]
+[application.eugenic_sterilisation]
+family = "coercion"
+setting = "none"
+eg_ids = ["EG-TEST-09"]
+[application.police_identification]
+family = "police"
+setting = "crime"
+eg_ids = ["EG-IDEN-01", "EG-IDEN-04", "EG-IDEN-05"]
+[application.kinship]
+family = "kinship"
+setting = "none"
+eg_ids = ["EG-IDEN-02", "EG-IDEN-03"]
+
+# ================================================================== queries
+# ------------------------------------------------------------------ livestock
+[[query]]
+id = "cross_animals"
+application = "livestock_breeding"
+level = "application"
+pattern = '\bcross-? ?bre(?:ed|eds|eding|d)\b|\bcross(?:ed|ing)? (?:\w+ ){1,3}with (?:a|an|the|another) (?:\w+ ){0,2}{farm_animal}\b'
+context = '\b{farm_animal}\b'
+exclude = '\brivers?\b|\bborder\b|\broad\b|\bwhat do (?:you|ya) get\b|\blooks? like\b'
+[[query]]
+id = "breeding_stock"
+application = "livestock_breeding"
+level = "application"
+pattern = '\bbreeding stock\b'
+[[query]]
+id = "choose_parents"
+application = "livestock_breeding"
+level = "application"
+pattern = '\bselective(?:ly)? bre(?:ed|eding|d)\b|\bbre(?:ed|eding|d) (?:only )?(?:from|for) (?:the |their |its )?(?:best|strongest|speed|size|strength|stamina|milk|meat|temperament|fastest|healthiest|biggest)\b|\bimprov(?:e|ed|es|ing) (?:the |our |my |your |his |their )?(?:\w+ )?(?:breed|herd|flock|bloodlines?)\b|\bbreeding (?:stock|programm?e?|bulls?|rams?|stallions?)\b|\bstud (?:fees?|bulls?|book|services?)\b|\bherd sires?\b|\bsired by\b|\b(?:champion|good|fine|best|strong|pure|excellent) (?:\w+ )?bloodlines?\b|\bput (?:him|her) (?:out )?to stud\b'
+context = '\b{farm_animal}\b'
+[[query]]
+id = "inseminate_animals"
+application = "livestock_breeding"
+level = "application"
+pattern = '\bartificial(?:ly)? inseminat\w*|\binseminat\w*|\b(?:bull|stallion|boar|ram)(?:.s)? (?:semen|sperm)\b'
+context = '\b(?:cows?|cattle|bulls?|heifers?|mares?|stallions?|sows?|ewes?|herds?)\b'
+[[query]]
+id = "disease_resistant_flock"
+application = "livestock_breeding"
+level = "application"
+pattern = '\bscrapie\b|\bresistant (?:rams?|sheep|ewes?|flocks?|cattle|cows?|herds?|breeds?|chickens?)\b|\b(?:sheep|cattle|rams?|cows?) (?:\w+ ){0,3}(?:resistant|immune) to\b'
+[[query]]
+id = "animal_dna_test"
+application = "livestock_breeding"
+level = "application"
+genetic_word = "yes"
+pattern = '\bdna\b|\bgenom\w*|\bgenetic (?:merit|test\w*|stock|lines?)\b|\bgenes\b'
+context = '\b(?:cattle|heifers?|dairy cows?|prize bulls?|stud|breeding stock|ewes?|livestock)\b'
+[[query]]
+id = "breeding_trade"
+application = "livestock_breeding"
+level = "product"
+pattern = '\bbre(?:ed|eds|eding|d) (?:\w+ ){0,2}{farm_animal}\b|\b{farm_animal} breed(?:ers?|ing)\b|\bstud farm\b|\bprize bulls?\b|\bpure-? ?bred (?:bull|cattle|herd|stock|cows?|ram|sheep|pigs?|horses?)\b'
+# ------------------------------------------------------------------ crops
+[[query]]
+id = "hybrid_maize"
+application = "crop_breeding"
+level = "application"
+pattern = '\bhybrid (?:seed )?(?:corn|maize)\b|\bhybrid seeds?\b|\bdetassel\w*'
+[[query]]
+id = "bred_grain"
+application = "crop_breeding"
+level = "application"
+pattern = '\bmiracle (?:rice|wheat|seeds?)\b|\bdwarf (?:rice|wheat)\b|\bhybrid (?:rice|wheat)\b|\bhigh-? ?yield(?:ing)? (?:rice|wheat|variet\w*|seeds?|strains?)\b'
+[[query]]
+id = "green_revolution"
+application = "crop_breeding"
+level = "application"
+pattern = '\bgreen revolution\b'
+context = '\b(?:wheat|rice|seeds?|punjab|harvests?|yields?|farmers?|famine)\b'
+[[query]]
+id = "crop_variety"
+application = "crop_breeding"
+level = "application"
+pattern = '\bcross-? ?pollinat\w*|\b(?:new|resistant|hardy|better|improved|rare|own|special|hybrid) (?:variet(?:y|ies)|strains?|hybrids?|cultivars?) of (?:\w+ ){0,2}{crop}\b|\bhybrid (?:{crop}|plants?|flowers?)\b|\b(?:new|hardy|improved|resistant) (?:\w+ )?(?:{crop}) variet(?:y|ies)\b|\bcross(?:ed|ing)? (?:\w+ ){1,3}with (?:a|an|the|another) (?:\w+ ){0,2}{crop}\b|\b(?:sav(?:e|ed|ing)|keep|kept|select(?:ed|ing)?|pick(?:ed|ing)?) the best (?:seeds?|ears|grain)\b|\bseed bank\b|\bnew (?:strain|variety|hybrid)\b'
+context = '\b(?:{crop}|flowers?|plants?|garden\w*|orchard|harvest\w*)\b'
+exclude = '\bvirus\w*|\bflu\b|\bbacteri\w*|\bdisease\b'
+[[query]]
+id = "crop_mutation"
+application = "crop_breeding"
+level = "application"
+pattern = '\batomic garden\w*|\b(?:irradiat\w*|radiation on|x-ray(?:ed|ing)?) (?:\w+ ){0,3}(?:seeds?|seedlings?)\b|\bmutation breeding\b'
+[[query]]
+id = "modified_crop_plain"
+application = "modified_crops"
+level = "application"
+pattern = '\bmonsanto (?:\w+ ){0,3}(?:seeds?|corn|soy\w*|crops?)\b|\b(?:seeds?|corn|soy\w*|crops?) (?:\w+ ){0,3}monsanto\b|\bround-? ?up[- ]ready\b|\bterminator seeds?\b|\bfranken-?foods?\b|\bengineered (?:{crop}|foods?)\b'
+[[query]]
+id = "modified_crop_named"
+application = "modified_crops"
+level = "application"
+genetic_word = "yes"
+pattern = '\bgenetically[- ](?:modified|engineered|altered) (?:\w+ ){0,2}(?:{crop}|foods?|plants?|produce|vegetables?|fruits?)\b|\bgmos?\b|\bgm (?:foods?|crops?|corn|soy|seeds?)\b'
+[[query]]
+id = "bovine_hormone"
+application = "bovine_hormone"
+level = "product"
+pattern = '\bbovine (?:growth )?hormones?\b|\brbst\b|\brbgh\b|\b(?:growth )?hormones? (?:\w+ ){0,3}(?:milk|cows?|cattle)\b|\bhormone-free milk\b'
+# ------------------------------------------------------------------ yeast
+[[query]]
+id = "yeast_strain"
+application = "yeast"
+level = "application"
+pattern = '\b(?:strains?|cultures?|types?|kinds?|variet(?:y|ies)|descendants?) of (?:\w+ ){0,3}yeasts?\b|\byeasts? (?:strains?|cultures?|bank)\b|\b(?:our|my|your|his|her|their|own|house|wild|special|original|secret|same|different) (?:own |special )?yeasts?\b(?! infection)|\b(?:steal|stole|stolen|lost|lose|guard) (?:\w+ ){0,3}yeasts?\b|\byeasts? (?:that |which )?(?:i|we|they|he|she) (?:use|used|keep|kept|brought)\b|\b(?:pure|single[- ]cell) cultures?\b'
+context = '\b{ferment}\b'
+exclude = '\byeast infections?\b|\bbrewer.?s yeast\b'
+[[query]]
+id = "starter_kept"
+application = "yeast"
+level = "application"
+pattern = '\bsourdough starter\b|\bmother dough\b|\b(?:keep|kept|feed|fed|feeding) (?:the|my|our|your) (?:sourdough|starter)\b'
+context = '\b{ferment}\b'
+[[query]]
+id = "yeast_any"
+application = "yeast"
+level = "product"
+pattern = '\byeasts?\b'
+context = '\b{ferment}\b'
+exclude = '\byeast infections?\b|\bbrewer.?s yeast\b|\blike (?:the )?yeast\b|\bno yeast\b'
+# ------------------------------------------------------------------ insulin, vaccine, newborn
+[[query]]
+id = "insulin"
+application = "insulin"
+level = "product"
+pattern = '\binsulin\b'
+exclude = '\binsulin (?:spikes?|sensitivity|resistan\w*|levels?|count|production)\b|\b(?:produc|releas|secret)\w* (?:\w+ ){0,3}insulin\b|\bmak(?:e|es|ing) (?:any |enough |more |its own |natural )?insulin\b|\blike insulin\b'
+[[query]]
+id = "insulin_source"
+application = "insulin"
+level = "application"
+pattern = '\b(?:human|synthetic|pork|pig|beef|bovine|animal) insulin\b|\binsulin (?:is|was|used to be|comes?|came) (?:\w+ )?(?:made|extracted|manufactured|grown|from) (?:\w+ ){0,2}(?:pigs?|cows?|cattle|bacteria|yeast|animals?|humans?)\b|\binsulin from (?:\w+ ){0,2}(?:pigs?|cows?|cattle|bacteria|yeast|dogs?|animals?|calves)\b|\b(?:manufactur|extract|isolat)\w* (?:\w+ )?insulin\b'
+[[query]]
+id = "hepatitis_vaccine"
+application = "hepatitis_b_vaccine"
+level = "product"
+pattern = '\bhep(?:atitis)?[- ]?b? (?:\w+ ){0,2}(?:vaccin\w*|shots?|jabs?|boosters?)\b|\b(?:vaccin\w*|shots?|jabs?|immuni[sz]\w*|inoculat\w*) (?:\w+ ){0,4}hep(?:atitis)?\b'
+[[query]]
+id = "newborn_blood_test"
+application = "newborn_screening"
+level = "application"
+pattern = '\bheel[- ]?(?:prick|stick)\b|\bguthrie (?:test|card)\b|\bnewborn (?:blood )?(?:screen\w*|tests?)\b|\bphenylketonuria\b|\bpku (?:test|diet|baby|child|screen\w*)\b|\b(?:has|have|had|with|for) pku\b|\b(?:test|screen)(?:s|ed|ing)? (?:all |every |the )?(?:newborns?|new-born bab\w*)\b'
+# ------------------------------------------------------------------ germs
+[[query]]
+id = "food_germ_typed"
+application = "germ_typing"
+level = "application"
+pattern = '\b(?:same|matching|identical|exact) strains?\b|\bstrains? (?:\w+ ){0,4}match\w*|\bmatch\w* (?:\w+ ){0,4}strains?\b|\bpulsenet\b|\bserotyp\w*|\bphage[- ]typ\w*'
+context = '\b{germs}\b'
+[[query]]
+id = "germ_typed"
+application = "germ_typing"
+level = "application"
+pattern = '\b(?:same|matching|identical|exact) strains?\b|\bstrains? (?:\w+ ){0,4}match\w*|\bmatch\w* (?:\w+ ){0,4}strains?\b|\bserotyp\w*|\bsequenc(?:e|ed|es|ing) (?:the |this |of the |of this )?(?:\w+ )?(?:virus|bacteria|pathogen|strain)\b'
+context = '\b(?:outbreak|epidemic|virus\w*|infect\w*|bacteri\w*|quarantin\w*|vaccine)\b'
+[[query]]
+id = "hiv_resistance"
+application = "germ_typing"
+level = "application"
+pattern = '\b(?:drug-? ?)?resistan(?:t|ce) (?:\w+ ){0,2}(?:strain|test\w*|virus|hiv)\b|\bresistance test\w*'
+context = '\bhiv\b|\banti-?retroviral\w*'
+# ------------------------------------------------------------------ cancer
+[[query]]
+id = "tumour_marker"
+application = "tumour_typing"
+level = "application"
+pattern = '\bher-? ?2\b|\btriple[- ]negative\b|\b(?:o?estrogen|hormone|progesterone)[- ]?receptors?\b(?! modulat)|\breceptor[- ]positive\b|\bphiladelphia[- ]positive\b|\begfr\b|\balk (?:gene|mutation|inhibitor)\b|\bkras\b|\bbraf\b|\bbcr[- ]abl\b|\balk(?:[- ]positive)?(?: lung| cancer|[- ]positive)\b|\b(?:profil|typ|sequenc)(?:e|ed|ing) (?:of )?(?:the |your |his |her )tumou?r\b|\bmolecular (?:profil\w*|test\w*)\b'
+context = '\b{cancer}\b'
+[[query]]
+id = "treatment_fitted"
+application = "tumour_typing"
+level = "application"
+pattern = '\bpersonali[sz]ed (?:medicine|treatment|therapy)\b|\b(?:treatment|drug|chemo|therapy) (?:\w+ ){0,3}(?:tailored|matched) to\b|\b(?:tailor|match)(?:ed)? (?:the |your |his |her )(?:treatment|chemo|drugs?)\b|\b(?:cancers?|tumou?rs?|leuka?emia) (?:\w+ ){0,3}(?:responds?|resistant) (?:\w+ )?to\b|\b(?:drugs?|treatments?|trial|chemo\w*|therapy) (?:\w+ ){0,6}(?:your|her|his|this|certain|specific) (?:types?|kinds?|forms?) of (?:\w+ )?(?:cancers?|tumou?rs?|leuka?emia|lymphoma)\b'
+context = '\b{cancer}\b'
+[[query]]
+id = "typed_tumour_drug"
+application = "tumour_typing"
+level = "product"
+pattern = '\btarget(?:ed|ing) (?:therap(?:y|ies)|drugs?|medicines?)\b|\bherceptin\b|\btrastuzumab\b|\bgleevec\b|\bglivec\b|\bimatinib\b|\btarceva\b|\biressa\b|\balectinib\b|\btamoxifen\b'
+context = '\b(?:{cancer}|breast|patients?|treatment)\b'
+exclude = '\bsteroids?\b|\bmodulators?\b'
+[[query]]
+id = "cancer_risk"
+application = "inherited_cancer_risk"
+level = "application"
+pattern = '\bbrca ?(?:1|2|one|two)?\b|\b(?:preventi\w+|preventative|prophylactic|elective) (?:double )?mastectomy\b|\btest(?:ed|s|ing)? (?:\w+ ){0,5}(?:runs|run|ran) in (?:the|my|your|her|our) family\b'
+context = '\b(?:cancer|breasts?|ovarian|mastectomy)\b'
+# ------------------------------------------------------------------ pregnancy, carriers
+[[query]]
+id = "prenatal_cells"
+application = "prenatal_test"
+level = "application"
+pattern = '\bamnio(?:centesis|s)?\b(?! sulfate)|\bchorionic vill\w*|\bcvs test\b'
+[[query]]
+id = "prenatal_screen"
+application = "prenatal_test"
+level = "product"
+pattern = '\bnuchal (?:translucency|fold|scan)\b|\b(?:triple|quad) (?:screen|test)\b|\b(?:prenatal|antenatal) (?:test\w*|screen\w*|diagnos\w*)\b'
+[[query]]
+id = "prenatal_condition"
+application = "prenatal_test"
+level = "application"
+pattern = '\b(?:tests?|tested|testing|screen\w*|results?) (?:\w+ ){0,6}(?:down\W?s|spina bifida|tay[- ]sachs|cystic fibrosis|birth defects?|abnormalit\w*)\b|\b(?:baby|child|f(?:o)?etus) (?:\w+ ){0,4}(?:has|have|had|with|for) (?:\w+ ){0,2}(?:down\W?s|tay[- ]sachs|cystic fibrosis|trisomy|abnormalit\w*)\b'
+context = '\b(?:pregnan\w*|f(?:o)?etus|unborn|terminat\w*|abort\w*|ultrasound|womb)\b'
+[[query]]
+id = "carrier"
+application = "carrier_test"
+level = "application"
+pattern = '\bcarriers?\b|\b(?:test|tested|testing|screen\w*) (?:\w+ ){0,4}(?:tay[- ]sachs|sickle[- ]cell|thalass?(?:a)?emia|cystic fibrosis|h(?:a)?emophilia|huntington\W?s)\b'
+context = '\b(?:tay[- ]sachs|sickle[- ]cell|thalass?(?:a)?emia|cystic fibrosis|h(?:a)?emophilia\w*|huntington\W?s)\b'
+[[query]]
+id = "genetic_counsel"
+application = "carrier_test"
+level = "application"
+genetic_word = "yes"
+pattern = '\bgenetic (?:counsel\w*|screening)\b'
+# ------------------------------------------------------------------ donors
+[[query]]
+id = "marrow_match"
+application = "donor_match"
+level = "application"
+pattern = '\b(?:a|the|perfect|good|suitable|close|possible|potential|exact|no|not a|only) match\b|\bmatch(?:es|ed|ing)?\b|\bcompatib\w*|\bincompatib\w*|\bget tested\b|\bgot tested\b|\bregistry\b'
+context = '\b(?:bone marrow|stem[- ]cell (?:transplant|donor)\w*|marrow (?:transplant|donor)\w*)\b'
+[[query]]
+id = "tissue_typed"
+application = "donor_match"
+level = "application"
+pattern = '\btissue[- ](?:typ\w*|match\w*|compatib\w*)\b|\bhla\b|\bhistocompat\w*|(?<!type\x20and\x20)(?<!typed\x20and\x20)\bcross-?match\w*|\bantigens? (?:\w+ ){0,3}match\w*|\bmatch\w* (?:\w+ ){0,3}antigens?\b'
+context = '\b(?:transplant\w*|organ donors?|marrow|kidney|liver|donor)\b'
+[[query]]
+id = "organ_match"
+application = "donor_match"
+level = "product"
+pattern = '\b(?:a|the|perfect|good|suitable|close|possible|potential|exact|no|not a|only) match\b|\b(?:donors?|kidneys?|livers?|hearts?) (?:\w+ ){0,3}match(?:es|ed)?\b|\bmatch(?:es|ed|ing)? (?:donors?|kidneys?|organs?)\b|\b(?:in)?compatib\w*'
+context = '\b(?:transplant\w*|organ don\w*|donors?|donat(?:e|ed|ing) (?:\w+ ){0,2}(?:kidney|liver|organ)s?)\b'
+exclude = '\b(?:guns?|bullets?|prints?|dna|species)\b'
+[[query]]
+id = "organ_blood_group"
+application = "donor_match"
+level = "product"
+pattern = '\bblood (?:type|group)s?\b|\brare blood\b'
+context = '\b(?:transplant\w*|organ don\w*|bone marrow|kidneys?)\b'
+# ------------------------------------------------------------------ coercion
+[[query]]
+id = "sterilised"
+application = "eugenic_sterilisation"
+level = "application"
+pattern = '\bsterili[sz](?:e|ed|ing|ation|ations)\b'
+context = '\b(?:feeble\w*|unfit|asylums?|defectives?|nazis?|the reich|inferior|undesirables?|by force|forced|forcibly|without (?:her|their|his|my) (?:consent|knowledge)|court order|the state|retarded|castrat\w*|bear children|have children)\b'
+exclude = '\b(?:instruments?|needles?|syringes?|equipment|bottles?|scalpels?|wounds?|water|alcohol|room|keep these|had it|bandages?|milk|tools?|knife)\b'
+# ------------------------------------------------------------------ police
+[[query]]
+id = "trace_compared"
+application = "police_identification"
+level = "application"
+pattern = '\b(?:blood|semen|sperm|saliva|hairs?|skin|tissue|sample|samples|swabs?) (?:\w+ ){0,5}(?:match(?:es|ed)?|matching|belong(?:s|ed)? to|came back|identified)\b|\bmatch(?:es|ed|ing)? (?:\w+ ){0,5}(?:blood|semen|sperm|saliva|hairs?|skin|swabs?|samples?)\b'
+context = '\b{crime}\b'
+exclude = '\b(?:handwriting|mud|soil|medication|hair colou?r\w*|colou?ring|suntan)\b'
+[[query]]
+id = "sample_taken"
+application = "police_identification"
+level = "product"
+pattern = '\b(?:cheek|mouth|buccal|oral) swabs?\b|\bswabbed\b|\brape kits?\b|\b(?:blood|hair|saliva|semen|skin) samples?\b|\bskin under (?:\w+ ){0,2}(?:finger)?nails\b|\b(?:semen|saliva) (?:found|on|in|from|was|under)\b'
+context = '\b{crime}\b'
+[[query]]
+id = "blood_group_crime"
+application = "police_identification"
+level = "product"
+pattern = '\bblood (?:type|group)s?\b|\b(?:ab|o|b)[- ](?:negative|positive)\b|\btype (?:ab|o|a|b)\b'
+context = '\b{crime}\b'
+[[query]]
+id = "dna_police"
+application = "police_identification"
+level = "application"
+genetic_word = "yes"
+pattern = '\bdna\b'
+context = '\b(?:{crime}|samples?|match\w*|remains|codis)\b'
+exclude = '\bin (?:my|his|her|our|your|their|its) dna\b|\b(?:paternity|clon\w*|mutat\w*)\b'
+[[query]]
+id = "dna_exoneration"
+application = "police_identification"
+level = "application"
+genetic_word = "yes"
+pattern = '\bdna\b'
+context = '\b(?:exonerat\w*|innocence project|wrongly convicted|wrongful(?:ly)? convict\w*|overturn\w*)\b'
+[[query]]
+id = "dna_of_the_dead"
+application = "police_identification"
+level = "application"
+genetic_word = "yes"
+pattern = '\bdna\b'
+context = '\bmass graves?\b|\bidentif\w* (?:\w+ ){0,3}(?:remains|bones|the dead)\b'
+# ------------------------------------------------------------------ kinship
+[[query]]
+id = "paternity"
+application = "kinship"
+level = "application"
+pattern = '\bpaternity (?:tests?|testing|results?)\b|\b(?:maternity|parentage|sibling|kinship) tests?\b|\bblood tests? (?:\w+ ){0,6}(?:father|son|daughter|child)\b|\btests? (?:\w+ ){0,5}(?:prove|proves|proved|show|shows|say|says) (?:\w+ ){0,4}(?:father|son|daughter)\b'
+[[query]]
+id = "dna_kinship"
+application = "kinship"
+level = "application"
+genetic_word = "yes"
+pattern = '\bdna (?:tests?|results?|testing) (?:\w+ ){0,8}(?:father|mother|son|daughter|brother|sister|related|parents?|siblings?)\b|\b(?:father|mother|son|daughter|brother|sister|related|siblings?) (?:\w+ ){0,8}dna tests?\b'
+[[query]]
+id = "horse_parentage"
+application = "kinship"
+level = "application"
+pattern = '\bblood[- ]?typ(?:e|ed|ing)\b|\bstud ?book\b'
+context = '\b(?:foals?|thoroughbreds?|racehorses?)\b'
+
+# ================================================================== comparisons, without genetics
+[[comparison]]
+id = "farm_process"
+setting = "farm"
+pattern = '\bfertili[sz]er\b|\bmanure\b|\birrigat\w*|\bpesticides?\b|\bcrop rotation\b|\bspray(?:ed|ing)? the (?:crops?|fields?|trees|vines)\b'
+context = '\b(?:{farm_animal}|{crop}|fields?|farm\w*|land|soil)\b'
+[[comparison]]
+id = "brew_process"
+setting = "brewing"
+pattern = '\bmalt(?:ed|ing)?\b|\bhops\b|\bmash (?:tun|bill)\b|\bwort\b|\baged? in (?:\w+ ){0,2}(?:barrels?|casks?|oak)\b|\boak (?:barrels?|casks?)\b'
+context = '\b{ferment}\b'
+[[comparison]]
+id = "other_injected_medicine"
+setting = "diabetes"
+pattern = '\bpenicillin\b|\bmorphine\b|\bcortisone\b|\bheparin\b|\bepinephrine\b|\badrenalin(?:e)? (?:shot|injection)\b'
+context = '\b(?:doctors?|nurses?|hospitals?|inject\w*|shots?|dose|patients?)\b'
+[[comparison]]
+id = "tumour_scan"
+setting = "cancer"
+pattern = '\bbiops\w*|\b(?:ct|cat|mri|pet|bone) scans?\b|\bmammogra\w*|\bx-?rays?\b'
+context = '\b(?:{cancer}|malignan\w*|lump)\b'
+[[comparison]]
+id = "pregnancy_check"
+setting = "pregnancy"
+pattern = '\bultrasounds?\b|\bsonogra\w*|\bblood pressure\b'
+context = '\b(?:pregnan\w*|f(?:o)?etus|unborn|baby)\b'
+[[comparison]]
+id = "transplant_care"
+setting = "transplant"
+pattern = '\bdialysis\b|\bwaiting list\b|\b(?:donor|transplant) list\b|\bimmuno-?suppress\w*|\banti-?rejection\b'
+context = '\b(?:transplant\w*|donors?|bone marrow|kidneys?|livers?|hearts?)\b'
+[[comparison]]
+id = "other_vaccine"
+setting = "vaccination"
+pattern = '\b(?:polio|measles|flu|tetanus|smallpox|mmr|rabies|tb|tuberculosis) (?:vaccin\w*|shots?|jabs?|boosters?)\b|\b(?:vaccin\w*|inoculat\w*|immuni[sz]\w*) (?:\w+ ){0,3}(?:polio|measles|the flu|tetanus|smallpox|rabies|tuberculosis)\b'
+[[comparison]]
+id = "newborn_check"
+setting = "newborn"
+pattern = '\bapgar\b|\bbirth weight\b|\bjaundice\w*|\bweigh(?:s|ed|ing)? (?:\w+ )?(?:five|six|seven|eight|nine) pounds\b'
+context = '\b(?:bab(?:y|ies)|newborns?|infants?)\b'
+[[comparison]]
+id = "outbreak_tracing"
+setting = "outbreak"
+pattern = '\bcontact tracing\b|\bpatient zero\b|\bindex case\b|\bsource of (?:the |this )?(?:outbreak|infection|contamination|virus|poisoning|epidemic)\b'
+[[comparison]]
+id = "fingerprints"
+setting = "crime"
+pattern = '\bfingerprints?\b|\bballistics?\b|\bdental records?\b'

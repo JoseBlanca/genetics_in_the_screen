@@ -1,0 +1,102 @@
+# R011 Phase B: DRAFT queries for harmful or threatening uses, for the feasibility proposal only. Not frozen, not validated.
+# Run only on titles already used in Phase A. The rules are those of queries.toml.
+# product: the thing is on screen, its origin open. application: someone made or altered a living being on purpose.
+# genetic_word = "yes": clones, mutants and engineered genes name the technology, so they stay outside the comparison.
+
+[attribution]
+pattern = '\b(?:DNA|RNA|genes|gene|[Gg]enetic\w*|GENETIC\w*|GMOs?|[Gg]enom\w*|[Cc]hromosom\w*|[Hh]eredit\w*|[Mm]endel\w*|[Mm]utat\w*|[Mm]utant\w*|[Rr]ecombinant|CRISPR|[Tt]ransgenic|[Bb]ioengineer\w*)\b'
+
+[lists]
+lab = '(?:lab|labs|laborator(?:y|ies)|scientists?|experiments?|test tubes?|professor|specimens?)'
+being = '(?:creatures?|monsters?|beasts?|species|life-? ?forms?|animals?|hybrids?|organisms?)'
+disease = '(?:virus\w*|plague|pathogen|disease|germs?|bacteri\w*|strain|toxin|anthrax|smallpox|bug)'
+
+[setting.laboratory]
+strong = ['\blaborator(?:y|ies)\b', '\bscientists?\b', '\bexperiments?\b', '\bresearch (?:facility|centre|center|station|project)\b']
+other = ['\bspecimens?\b', '\bprofessor\b|\bdoctor\b', '\bsamples?\b', '\btest subjects?\b', '\bformula\b|\bserum\b', '\bmicroscopes?\b', '\bdiscover(?:y|ed)\b', '\bcells?\b', '\bmilitary\b|\bgovernment\b', '\bclassified\b|\btop secret\b']
+
+[application.made_creature]
+family = "harm"
+setting = "laboratory"
+eg_ids = []
+[application.made_soldier]
+family = "harm"
+setting = "laboratory"
+eg_ids = []
+[application.human_experiment]
+family = "harm"
+setting = "laboratory"
+eg_ids = []
+[application.made_disease]
+family = "harm"
+setting = "laboratory"
+eg_ids = []
+[application.birth_control_by_force]
+family = "harm"
+setting = "none"
+eg_ids = []
+[application.enhancement]
+family = "harm"
+setting = "laboratory"
+eg_ids = []
+
+[[query]]
+id = "creature_made"
+application = "made_creature"
+level = "application"
+pattern = '\b(?:creat|engineer|design|manufactur|grow|grew|grown|bred|breed|ma[dk]e)\w* (?:\w+ ){0,4}{being}\b|\b{being} (?:\w+ ){0,3}(?:was|were|is|are|been) (?:\w+ )?(?:created|engineered|manufactured|designed|grown|bred|made) (?:in|by)\b|\bcross(?:ed|ing)? (?:human|animal|alien)s? (?:\w+ ){0,3}with\b|\bhalf[- ](?:man|human)\b'
+context = '\b{lab}\b'
+[[query]]
+id = "creature_loose"
+application = "made_creature"
+level = "product"
+pattern = '\b{being} (?:\w+ ){0,3}(?:escaped|got out|broke out|is loose|got loose|on the loose)\b'
+context = '\b{lab}\b'
+[[query]]
+id = "creature_named"
+application = "made_creature"
+level = "application"
+genetic_word = "yes"
+pattern = '\bclon(?:e|es|ed|ing)\b|\bmutants?\b|\bmutat(?:ed|ion|ions)\b|\bgenetic(?:ally)? (?:engineer\w*|modif\w*|altered|experiments?|enhanc\w*)\b|\bspliced?\b'
+context = '\b(?:{lab}|{being})\b'
+[[query]]
+id = "soldier_made"
+application = "made_soldier"
+level = "application"
+pattern = '\bsuper[- ]?soldiers?\b|\bperfect (?:soldiers?|warriors?|killers?|killing machines?)\b|\b(?:creat|engineer|design|build|breed|bred|manufactur)\w* (?:\w+ ){0,4}(?:soldiers?|warriors?|army of)\b|\bliving weapons?\b'
+context = '\b(?:{lab}|project|program(?:me)?|serum|subjects?)\b'
+[[query]]
+id = "experiment_on_people"
+application = "human_experiment"
+level = "application"
+pattern = '\bexperiment(?:ed|ing|s)? (?:\w+ )?on (?:\w+ ){0,3}(?:people|humans?|children|kids|prisoners?|patients?|me|us|him|her|them|babies|women|inmates)\b|\bhuman (?:experiment\w*|test subjects?|guinea pigs?|trials?|testing)\b|\blab rats?\b|\btest subjects?\b'
+context = '\b(?:{lab}|doctors?|hospital|facility|camp|drug)\b'
+[[query]]
+id = "disease_made"
+application = "made_disease"
+level = "application"
+pattern = '\b(?:creat|engineer|design|manufactur|develop|weaponi[sz]|modif|synthesi[sz]|ma[dk]e)\w* (?:\w+ ){0,3}{disease}\b|\b{disease} (?:\w+ ){0,3}(?:was|is|been) (?:\w+ )?(?:created|engineered|manufactured|designed|weaponi[sz]ed|man-made)\b|\b(?:man-made|engineered|weaponi[sz]ed|synthetic|designer) {disease}\b'
+context = '\b(?:{lab}|weapon\w*|military|terrorist\w*|vaccine|antidote|outbreak)\b'
+[[query]]
+id = "disease_weapon"
+application = "made_disease"
+level = "product"
+pattern = '\b(?:biological|germ|bio-?) ?(?:weapons?|warfare|agents?|attack)\b|\bbio-?weapons?\b|\bbio-?terror\w*'
+[[query]]
+id = "births_controlled"
+application = "birth_control_by_force"
+level = "application"
+pattern = '\bbreeding (?:programm?e?|facility|camp|centre|center|farm)\b|\b(?:licen[cs]e|permission|permit|allowed|forbidden|illegal) (?:\w+ ){0,3}(?:to have|to bear|to conceive|having) (?:\w+ ){0,2}(?:children|babies|a child|a baby)\b|\bforced (?:to breed|sterili[sz]ation|pregnanc\w*)\b|\bdesigner bab(?:y|ies)\b|\b(?:fit|unfit) to (?:breed|reproduce)\b|\bmaster race\b|\bsuperior (?:race|breed|bloodlines?)\b'
+context = '\b(?:humans?|women|people|population|children|babies|race|state|government)\b'
+[[query]]
+id = "body_enhanced"
+application = "enhancement"
+level = "application"
+pattern = '\b(?:serum|formula|injection|treatment|procedure|drug) (?:\w+ ){0,6}(?:stronger|faster|smarter|superhuman|strength|intelligence|immortal\w*|powers)\b|\b(?:enhanced|augmented|superhuman) (?:humans?|soldiers?|strength|abilit\w*|speed|intelligence|subjects?)\b'
+context = '\b(?:{lab}|subjects?|doctor|army|military)\b'
+
+[[comparison]]
+id = "machine_threat"
+setting = "laboratory"
+pattern = '\b(?:robots?|androids?|cyborgs?|death ray|killer satellite|doomsday (?:machine|device)|artificial intelligence|atomic bombs?|nuclear (?:weapons?|warheads?)|nerve gas)\b'
+context = '\b(?:{lab}|weapon\w*|destroy\w*)\b'
