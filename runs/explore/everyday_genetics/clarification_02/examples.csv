@@ -1,0 +1,53 @@
+example_id,app_id,application,case,invented_example,mechanism_recognised,genetic_terminology,terms_quoted,genetics_attribution,comment,status
+EG-FOOD-06a,EG-FOOD-06,Sheep bred for scrapie resistance,mechanism_conveyed,A breeder keeps only rams whose lambs resist the disease,yes,none,none,related_only,none,coding_changed
+EG-FOOD-06b,EG-FOOD-06,Sheep bred for scrapie resistance,term_or_credit,A vet says the ram's gene test shows it will pass on resistance,yes,genetic_term,gene,related_only,none,unchanged
+EG-FOOD-06c,EG-FOOD-06,Sheep bred for scrapie resistance,borderline,"A certificate is needed before a ram may be used, with no reason given",no,none,none,none,"A flock is culled for scrapie: the application is absent, so not_applicable",unchanged
+EG-INDU-01a,EG-INDU-01,Lager brewing with maintained strains,mechanism_conveyed,A brewer guards a yeast because each batch grown from it keeps the same character,yes,none,none,related_only,none,coding_changed
+EG-INDU-01b,EG-INDU-01,Lager brewing with maintained strains,term_or_credit,"'We sequenced the genome of your yeast, and it is ours,' says the laboratory",unclear,genetic_term,genome,related_only,none,wording_changed
+EG-INDU-01c,EG-INDU-01,Lager brewing with maintained strains,borderline,'We have used the same strain since my grandfather',unclear,breeding_term,strain,none,"'Strain' names a kept lineage, but not that its traits are passed on. People drinking lager show the product only",unchanged
+EG-TREA-01a,EG-TREA-01,Recombinant hepatitis B vaccine,mechanism_conveyed,A nurse explains that yeast was given a gene of the virus to make the vaccine,yes,genetic_term,gene,related_only,none,unchanged
+EG-TREA-01b,EG-TREA-01,Recombinant hepatitis B vaccine,term_or_credit,The leaflet says 'recombinant vaccine',no,genetic_term,recombinant,none,none,unchanged
+EG-TREA-01c,EG-TREA-01,Recombinant hepatitis B vaccine,borderline,A baby gets the hepatitis B vaccine,no,none,none,none,"'Recombinant' is a genetic term, but it explains nothing to a general audience",unchanged
+EG-TEST-01a,EG-TEST-01,Newborn blood screening,mechanism_conveyed,Parents learn that both passed the condition to the child,yes,none,none,none,none,coding_changed
+EG-TEST-01b,EG-TEST-01,Newborn blood screening,term_or_credit,'The heel-prick test found a genetic disease',unclear,genetic_term,genetic,none,none,unchanged
+EG-TEST-01c,EG-TEST-01,Newborn blood screening,borderline,'The PKU test came back positive',no,abbreviation_only,PKU,none,'Genetic disease' names the kind of illness. Mechanism is yes only if the work conveys that the defect is in the genes or was passed on,unchanged
+EG-IDEN-01a,EG-IDEN-01,Police DNA database,mechanism_conveyed,An officer explains that nobody but an identical twin shares the profile because it comes from the parents,yes,none,none,related_only,none,coding_changed
+EG-IDEN-01b,EG-IDEN-01,Police DNA database,term_or_credit,'His DNA is in the database',no,genetic_term,DNA,none,none,unchanged
+EG-IDEN-01c,EG-IDEN-01,Police DNA database,borderline,'Forensics got a hit',no,none,none,related_only,"If no DNA is mentioned or shown, first check that the application is present. A search for relatives of a suspect who share DNA is mechanism yes",unchanged
+EG-SURV-01a,EG-SURV-01,Molecular typing of food-borne bacteria,mechanism_conveyed,"'These bacteria are almost identical, so they descend from one source'",yes,none,none,none,none,unchanged
+EG-SURV-01b,EG-SURV-01,Molecular typing of food-borne bacteria,term_or_credit,'The genetic fingerprint matches the salad',no,genetic_term,genetic,none,none,unchanged
+EG-SURV-01c,EG-SURV-01,Molecular typing of food-borne bacteria,borderline,'It is the same strain in all the patients',unclear,none,strain [classification],none,'Same strain' may rest on culture alone. It shows the application only if DNA typing is shown or stated,coding_changed
+EG-FOOD-01a,EG-FOOD-01,Hybrid maize,mechanism_conveyed,A salesman says the seed comes from two crossed lines and will not come true if replanted,yes,breeding_term,crossed; lines,related_only,none,unchanged
+EG-FOOD-01b,EG-FOOD-01,Hybrid maize,term_or_credit,"'I bred this cross,' says a woman known from an earlier scene as a geneticist",unclear,breeding_term,bred; cross,yes,none,coding_changed
+EG-FOOD-01c,EG-FOOD-01,Hybrid maize,borderline,A sign reads 'Hybrid seed sold here',no,breeding_term,Hybrid,none,'Hybrid' alone is a trade label. Buying new seed each year conveys the mechanism only if the reason is given,unchanged
+EG-TREA-02a,EG-TREA-02,Recombinant insulin,mechanism_conveyed,'Bacteria carrying the human gene make it now',yes,genetic_term,gene,none,none,unchanged
+EG-TREA-02b,EG-TREA-02,Recombinant insulin,term_or_credit,'This is the new genetically engineered insulin',no,genetic_term,genetically,none,none,unchanged
+EG-TREA-02c,EG-TREA-02,Recombinant insulin,borderline,'I switched from pork insulin to human insulin',no,none,none,none,'Human insulin' does not tell the audience that a gene was moved. An injection alone shows the product only,unchanged
+EG-TREA-03a,EG-TREA-03,Stem-cell donor matching,mechanism_conveyed,"'A brother has one chance in four of the same tissue type, because you get it from your parents'",yes,none,none,none,none,unchanged
+EG-TREA-03b,EG-TREA-03,Stem-cell donor matching,term_or_credit,'The registry has a donor with the same HLA',no,abbreviation_only,HLA,related_only,none,unchanged
+EG-TREA-03c,EG-TREA-03,Stem-cell donor matching,borderline,'We are testing the whole family for a match',unclear,none,none,none,Testing relatives hints at inheritance but does not state it,unchanged
+EG-ADD-01a,EG-ADD-01,Kidney matching,mechanism_conveyed,"'Your sister is the likeliest match, you share the same inherited markers'",yes,genetic_term,inherited,none,none,unchanged
+EG-ADD-01b,EG-ADD-01,Kidney matching,term_or_credit,'Six out of six on the HLA',no,abbreviation_only,HLA,none,none,unchanged
+EG-ADD-01c,EG-ADD-01,Kidney matching,borderline,'He is compatible',no,none,none,none,"If only the blood group is named, this application is absent: code not_applicable",unchanged
+EG-TREA-05a,EG-TREA-05,Tumour profiling (HER2),mechanism_conveyed,"'Your tumour has too many copies of one gene, and this drug targets it'",yes,genetic_term,gene,none,none,unchanged
+EG-TREA-05b,EG-TREA-05,Tumour profiling (HER2),term_or_credit,'We sent the tumour for genetic testing',no,genetic_term,genetic,none,none,unchanged
+EG-TREA-05c,EG-TREA-05,Tumour profiling (HER2),borderline,"'It is HER2-positive, so we can use the new drug'",no,abbreviation_only,HER2,none,"If a character takes the tumour result to mean that her daughters are at risk, note the confusion with inherited risk",unchanged
+EG-TEST-08a,EG-TEST-08,Inherited cancer susceptibility (BRCA),mechanism_conveyed,"'You have your mother's mutation, and your daughter may have it'",yes,genetic_term,mutation,none,none,unchanged
+EG-TEST-08b,EG-TEST-08,Inherited cancer susceptibility (BRCA),term_or_credit,'I took the genetic test and I am having surgery',no,genetic_term,genetic,none,none,unchanged
+EG-TEST-08c,EG-TEST-08,Inherited cancer susceptibility (BRCA),borderline,'I'm BRCA-positive',no,abbreviation_only,BRCA,none,"Several relatives with cancer and no test: application absent. 'BRCA gene' is a genetic term, unlike 'BRCA' alone",unchanged
+EG-FOOD-01n1,EG-FOOD-01,Hybrid maize,divergence,'Save seed from these and the crop comes up uneven: the young do not all take after the parents',yes,none,none,none,A clear mechanism with no term and no credit,new
+EG-SURV-01n1,EG-SURV-01,Molecular typing of food-borne bacteria,divergence,"A doctor on television: 'The germ changes a little each time it is copied, so patients with the same changes caught it in one place'",yes,none,none,related_only,Mechanism in everyday words,new
+EG-TREA-02n1,EG-TREA-02,Recombinant insulin,divergence,An insulin box reads 'genetically engineered',no,genetic_term,genetically,none,A term with no explanation,new
+EG-IDEN-01n1,EG-IDEN-01,Police DNA database,divergence,Someone known from an earlier scene as a geneticist says: 'The two samples match',no,none,none,yes,"The title was given elsewhere, so it supports attribution only",new
+EG-TREA-01n1,EG-TREA-01,Recombinant hepatitis B vaccine,divergence,'The institute's genetic research gave us this vaccine',no,genetic_term,genetic [title],yes,Genetic research is credited with no individual geneticist,new
+EG-FOOD-06n1,EG-FOOD-06,Sheep bred for scrapie resistance,attribution,"The ram's owner, called only 'the breeder', says: 'This one is bred for resistance'",yes,breeding_term,breeder; bred,related_only,'Bred for resistance' conveys choice for a trait that is passed on,new
+EG-FOOD-06n2,EG-FOOD-06,Sheep bred for scrapie resistance,attribution,"'Our breeder is a geneticist, and she picked these rams'",no,genetic_term,geneticist [title]; breeder,yes,Explicitly identified as a geneticist,new
+EG-IDEN-01n2,EG-IDEN-01,Police DNA database,attribution,'The police laboratory confirmed the DNA',no,genetic_term,DNA,related_only,Identified only as a police laboratory,new
+EG-IDEN-01n3,EG-IDEN-01,Police DNA database,attribution,A report is headed 'Forensic Genetics Laboratory',no,genetic_term,genetics [title],yes,Explicitly identified as genetics,new
+EG-TEST-08n1,EG-TEST-08,Inherited cancer susceptibility (BRCA),attribution,'The doctor sent me for a BRCA test',no,abbreviation_only,BRCA,related_only,Identified only as a doctor,new
+EG-TEST-08n2,EG-TEST-08,Inherited cancer susceptibility (BRCA),attribution,'I am a clinical geneticist; let us talk about your BRCA result',no,genetic_term,geneticist [title]; BRCA,yes,A physician identified as a clinical geneticist,new
+EG-TREA-05n1,EG-TREA-05,Tumour profiling (HER2),attribution,"A technician is seen reading a sequence from the tumour, and nobody says what the work is",unclear,none,none,related_only,Genetic work with no explicit link to genetics,new
+EG-FOOD-01n2,EG-FOOD-01,Hybrid maize,attribution,"'She studies the genes of maize, and this seed is hers'",unclear,genetic_term,genes [title],yes,"Described as doing genetic research, without the title of geneticist",new
+EG-SURV-01n2,EG-SURV-01,Molecular typing of food-borne bacteria,term_sense,'It is a new lineage of the bacterium',unclear,none,lineage [classification],none,Classification of a microbe,new
+EG-INDU-01n1,EG-INDU-01,Lager brewing with maintained strains,term_sense,"'We keep this strain for the flavour it gives, batch after batch'",yes,breeding_term,strain,none,A strain kept by choice for a lasting trait,new
+EG-FOOD-01n3,EG-FOOD-01,Hybrid maize,term_sense,'This hybrid grows wild along the river',no,none,hybrid [classification],none,Not made by people. The farmed application is absent unless other scenes show it,new
