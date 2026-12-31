@@ -1,0 +1,84 @@
+{
+  "imdb_id": "tt3843168",
+  "health_acts": {
+    "repair": [3, 4, 15, 60, 61, 74, 78, 87, 101, 103, 107, 110],
+    "parts": [],
+    "reproductive": [],
+    "guided": [],
+    "treat": [77],
+    "prevent": [79, 80],
+    "remedy": [8, 16, 17, 20, 55, 57, 67, 68, 84]
+  },
+  "therapy": {
+    "value": "mixed",
+    "without_unblamed_harm": "mixed",
+    "result": "both",
+    "acts": [3, 4, 15, 60, 61, 74, 77, 78, 79, 80, 87, 101, 103, 107, 110],
+    "reason": "The cure is the goal the heroes serve and is honoured at the end: Sun Mei's cure makes her human again (\"I did it.\", \"The vaccine works.\") and she dies to protect it, 10K is brought back by bite and vaccine, and Lucy gives her life to save her father with her bites. Against this, Merch forces the vaccine on Doyle, who can then not die and begs to be killed; Becky is caught in a loop of being made human and dying; Zona's vaccine drives mad those who took it; and Caligari is swallowed by the hand he grafted on himself (\"My knowledge exceeded my wisdom.\"). Both sides keep real weight, and the series closes with the cure in the hands of Murphy and his ambiguous laugh."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [1, 2, 5, 6, 10, 13, 21, 23, 26, 33, 42, 44, 47, 48, 50, 51, 56, 58, 59, 63, 66, 81, 83, 92, 93, 95, 106, 108],
+    "reason": "Kurian's virus, from bioweapon work, destroys the world, and his false vaccine is meant to make \"a zombie slave army\" and turns on its makers. Murphy's Blends lose their will and Merch kills herself rather than go on making them; the peace and electric light of Murphytown are real gains but do not outweigh this. Zona's Reset, to kill everybody else and refill the earth from its own \"gene pool\", is mass murder that the heroes fight, and Caligari agrees that grafting zombie qualities onto people was insane \"in retrospect\"."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "Merch's vaccine and the cures from the blood or bites of Murphy and Lucy are taken as genetic: the maker is a gene splicer, the vaccine turns Murphy into a hybrid, and the blood is that of altered beings; the files never say it outright.",
+    "Acts 3 and 4 as repair: Doyle is already infected and is told it is 'for your own good', but he refuses and it is the first human trial; the alternative is remedy.",
+    "Acts 16 and 17 as remedy: the prisoners are infected on purpose to test the vaccine for others; the alternative for 17 is prevent, since it saves Murphy.",
+    "Acts 15 and 87 as repair, because altered tissue or an altered being's bite overcomes the made virus; the alternative is treat.",
+    "Act 74 as repair: 10K is ill from 'all the substances he has been given', which the files show to be mainly Murphy's bite, the vaccine and its boosters; the alternative is treat.",
+    "Act 78 as repair: how Zona cured Murphy is not told, nor whether he asked for it.",
+    "Act 101 as repair, as the step that finds the blood then given to Becky and made into the cure; the alternative is remedy, since the gene itself is never isolated.",
+    "Act 67 as remedy: it is only an inference about inherited immunity, but it starts the search for Lucy as a source of the cure; the alternative is no kind.",
+    "Act 23 in the other applications: Murphy bites the dying Cassandra and says 'I gave her life', but his aim is not stated and she becomes his servant; the alternative is treat, in both.",
+    "Act 66 in the other applications only: the Blend vaccine also protects from zombies, but it is given to control and to make a new kind; the alternative is prevent, in both.",
+    "Act 26 in the other applications: Kurian speaks of remaking the vaccine, but under a false name and to get hold of Murphy; the alternative is remedy.",
+    "Act 7, the vaccine from the Founder's own blood, is left out as an ordinary vaccine, since nothing says that he was genetically altered.",
+    "Acts 81 and 95: the bacteria are not called genetic in the files; they are listed because they carry out Zona's plan for a new humanity.",
+    "Therapy without unblamed harm: the alternative is positive, since the harm to Becky, Lucy and Zona's people is blamed on nobody and only Doyle and Caligari remain.",
+    "The storylines disagree: Murphy's blood and Sun Mei's cure, which closes the series, weigh most; the one-episode stories of the fungus and the grafts weigh little."
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "act 74: treat",
+      "coder2": "act 74: repair",
+      "decision": "act 74: repair",
+      "reason": "10K is very ill 'after all the substances he has been given', and the files show these to be Murphy's bite, the vaccine and its boosters, all taken as genetic by both coders. The treatment therefore cures what genetics itself caused, and repair comes first in the table.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "kinds",
+      "coder1": "act 101: remedy",
+      "coder2": "act 101: repair",
+      "decision": "act 101: repair",
+      "reason": "The search finds that Murphy's blood holds the protection, and that blood is then injected into Becky (103) and made into the cure given to Sun Mei (107, 110). A remedy is one that no patient is given; here the steps that get what is given take the kind of the treatment, which both coders call repair.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "kinds",
+      "coder1": "act 67: no kind",
+      "coder2": "act 67: remedy",
+      "decision": "act 67: remedy",
+      "reason": "Sun Mei's inference that Lucy 'could have inherited his immunity' is coded with the purpose to heal and sets the group looking for her as a source of the cure, which no patient receives from her in this way. Both coders already give remedy to the seizures of Lucy for the same end (68, 84). The sheet does not say whether an act of argument is a health act.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "therapy",
+      "coder1": "acts without 101",
+      "coder2": "acts with 101",
+      "decision": "acts with 101",
+      "reason": "This follows from giving act 101 the kind repair. The value, mixed, is the same in both answers.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other",
+      "coder1": "acts include 48, and not 5, 42, 71, 90",
+      "coder2": "acts include 5, 42, 71, 90, and not 48",
+      "decision": "acts include 5, 42 and 48, and not 71 or 90; the value, negative, is the same in both",
+      "reason": "Act 5 is an accidental harm from the made virus, which the sheet puts here; act 42 judges Lucy by her descent, and act 48 takes the hybrid's blood for possession, as a continuation of 47. Acts 71 and 90 are a plea to stop the Blends and a confession: they show how the applications are judged but apply nothing. The sheet settles act 5 but does not say which acts of argument belong in the list.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

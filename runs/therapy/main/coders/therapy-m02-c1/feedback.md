@@ -1,0 +1,8 @@
+# Feedback, therapy-m02-c1
+
+- **Cure sought and stopped (Hulk).** `remedy` covers a cure that no patient is given, but `no_effect` also covers a therapy "stopped before it can act or be given". The two overlap for David's attempt to cure his son. I used `remedy`, so `not_shown`.
+- **Ordinary transfusion against a genetic change (Star Trek: Nemesis).** "Undoing a genetic change is always genetic, whatever the antidote is made of" and "an ordinary transfusion is not genetic because of its effects" point opposite ways when a transfusion would stop a decay caused by engineering. I followed the second. The sheet should say which prevails.
+- **Vaccine for a made germ (Body Armor).** The maker knows the virus's genetic structure, but nothing says how the vaccine is made. I took it as not genetic. This one rule moves the work from `mixed` to `not_shown`.
+- **Crimes committed to obtain a therapy (The Lions of Nemea).** The sheet speaks of harm that comes from the therapy, not of harm done by someone to secure it. I counted it, giving `mixed`; `positive` is defensible.- **Harm to a villain used as donor (The Fly II).** "Harm to whoever was used to supply the parts" counts against the therapy unless the work presents it otherwise; poetic justice is a half-way case. I chose `mixed`.
+- **Appearance or illness (The Nutty Professor).** Obesity is called something to cure, but he takes the serum for love and shame. It is unclear whether such motives put the act in both activities.
+- **Which acts to list under `other`.** It is not clear whether to include inheritance of an alteration, accidents, arguments about heredity, or confinement of the altered person. I listed those that carry the judgement.

@@ -1,0 +1,66 @@
+{
+  "imdb_id": "tt0965394",
+  "health_acts": {
+    "repair": [54, 107, 123],
+    "parts": [],
+    "reproductive": [],
+    "guided": [],
+    "treat": [108],
+    "prevent": [],
+    "remedy": []
+  },
+  "therapy": {
+    "value": "positive",
+    "without_unblamed_harm": "positive",
+    "result": "both",
+    "acts": [54, 107, 108, 123],
+    "reason": "The genetic cures are the heroine's rescues, and they succeed: Will and Danny return to normal after the Cabal's injection (54); Will, whom Praxis wanted killed, is brought back with his own DNA carried by the spores and thanks Magnus (107); the dying Tesla revives with the queen's vampire blood and celebrates his 'sweet, sweet resurrection' (108); Abby is freed of the DNA that was overwriting hers and the love story ends well (123). Will's reproach that Abby's operation, done without consent, should never have happened, and Magnus's regret at having prolonged Druitt's life with her blood ('Trying to undo that mistake'), are reservations that do not outweigh the cures."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [1, 2, 3, 5, 6, 9, 17, 37, 48, 49, 50, 55, 56, 60, 62, 63, 65, 67, 76, 77, 78, 79, 81, 84, 86, 87, 91, 92, 96, 110, 112, 118, 124],
+    "reason": "Making soldiers, races and plagues is mostly the villains' work and ends in ruin: the Cabal's Lazarus and its hybrids, made from Ashley and the orphans of Project Montana ('far too close to a eugenics project'), cost Ashley her life; Tesla's secret vampire gene turns patients into killers; Afina's 'new master race' and Caleb's virus ('Evil, but brilliant') are destroyed. Magnus vows: 'I will not see another Cabal, another Lazarus virus, another Ashley created in pursuit of source blood.' The Oxford experiment, which gave the Five their gifts, and the indulgence towards Tesla soften this but do not balance it."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "therapy value: mixed is the alternative, for the open dispute over Abby's consent (122, 123) and the 'mistake' of treating Druitt",
+    "act missing from the facts: Magnus gave the dying Druitt her own blood to prolong his life, 'But it all went wrong' (S1E2); counted as treat, because her blood was altered by the serum, though that episode gives no genetic explanation",
+    "result: 'both' rests on Druitt's case; without it the value would be 'helps' (Abby's heart stops during the operation, but she recovers)",
+    "acts missing from the facts: the DNA inhibitors and DNA locks that fail on Abby before act 123 (S4E8) would be repair, without effect; they change no value",
+    "act 107: repair, as a genetic cure that undoes a change of the DNA; treat is the alternative, because the spores are natural",
+    "act 54: repair, although how the men were changed and turned back is not explained",
+    "act 108: treat only, because Magnus's aim is to save a dying man; it also gives him back his vampire nature, so it could be in both",
+    "act 86: not therapy, because Laura sees being a vampire as a gain and does not want to be cured; repair is the alternative, since Magnus means to heal her",
+    "act 84: done to contain and punish, not for the health of the young vampires; other applications only",
+    "act 64: the cure for Lazarus is left out, because the files do not show that the cure itself is genetic; if it were, it would be repair and favourable",
+    "act 9: could be read as prevent; the work presents it as eugenics, so it is in the other applications",
+    "acts 17, 92, 96: drugs that suppress or unleash the Lycans' inborn nature, counted as control of an inherited trait; the drugs themselves are not shown to be genetic",
+    "other value: mixed is the alternative, for the gifts of the Five and the comic, forgiving treatment of Tesla"
+  ],
+  "adjudication": [
+    {
+      "answer": "result",
+      "coder1": "both",
+      "coder2": "helps",
+      "decision": "both",
+      "reason": "The four coded acts help, but the sheet says that an act missing from the facts and told in the files still counts. Magnus gave the dying Druitt her blood, changed by the source-blood serum: it prolonged his life, 'But it all went wrong', and she calls it a mistake she has spent the years trying to undo. That is notable benefit and notable harm in different patients.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "kinds",
+      "coder1": "108 is treat only; acts_in_both is empty",
+      "coder2": "108 is treat and also in acts_in_both and other.acts",
+      "decision": "108 is treat only; acts_in_both is empty",
+      "reason": "An act is in both only when it also seeks another end. Magnus injects Tesla because he is dying of a wound, and becoming a vampire again is the means by which he heals; in S3E4 she refused him the blood when he wanted it for his powers. That he welcomes the change is a result, not a second aim of hers.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other",
+      "coder1": "acts include 37, 48, 91, 92, 96 (value negative)",
+      "coder2": "acts leave out 37, 48, 91, 92, 96 (value negative)",
+      "decision": "include 37, 48, 91, 92, 96 (value negative)",
+      "reason": "Act 37 makes obedient vampires with Tesla's altered DNA, act 48 makes Gregory design the Cabal's fighter, and act 91 takes a larva for its source blood, as acts 63 and 81, which both coders list, take blood. Acts 92 and 96 use a drug on the Lycans' inborn change to rule them, the same kind of control as act 17, which both list. The value is the same either way.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "imdb_id": "tt15478076",
+  "health_acts": {"repair": [], "parts": [], "reproductive": [], "guided": [], "treat": [2, 3, 11], "prevent": [], "remedy": [5]},
+  "therapy": {
+    "value": "mixed",
+    "without_unblamed_harm": "mixed",
+    "result": "harms",
+    "acts": [2, 3, 11],
+    "reason": "The CRISPR therapy is explained with respect ('reintroduced back into the patient where it replicates, repairing the body') and its author refuses to sell it. But the only treatment seen is forced on Sam by his father in spite of Beck's warning that it 'could trigger seizures ... and it might not even work': the boy reacts badly, flatlines and is 'still not stable' at the end. The episode gives weight both to the promise and to the danger of rushing it."
+  },
+  "other": {
+    "value": "not_shown",
+    "acts": [],
+    "reason": "Nobody in the story uses genetics for an end other than health. What comes nearest is the CIA contact's talk of an arms race for 'super soldiers' whose modifications 'all get passed down', which sends the investigators after a false lead; the embryo editing that ParGen speaks of is meant to eliminate diseases before birth."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "therapy: mixed; the alternative is positive, if the boy's collapse is laid only on the father who forces an untested use",
+    "other: not_shown; the alternative is negative with act 7, because the arms race for super soldiers is told as real and threatening, though only in talk and as a red herring",
+    "5: Sam's exclusion from the trial is a treatment not given; placed in remedy, but it could be left without a kind",
+    "8: Lonner only argues for editing embryos against disease and nobody does it, so it has no kind; the alternative is reproductive, which is not judged either",
+    "result: harms rests on Sam alone; how the patients of the trial fare is not told"
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "reproductive: 8",
+      "coder2": "act 8 has no kind",
+      "decision": "act 8 has no kind",
+      "reason": "In act 8 Lonner argues to Gaines for editing embryos, which 'is illegal in this country'; no embryo is chosen or changed by anybody. The sheet says that a mere mention is not enough. The kind is not judged, so no value depends on it.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other",
+      "coder1": "not_shown; no acts",
+      "coder2": "negative; act 7",
+      "decision": "not_shown; no acts",
+      "reason": "The super soldiers exist only in what the CIA contact tells the team; no character makes one, and the lead it opens proves false. The sheet keeps not_shown for a work that does not have the activity, and says that a mere mention is not enough. It says so in the step on health acts and does not say how to treat an activity reported as real but never seen, so negative remains arguable.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

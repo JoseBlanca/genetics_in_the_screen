@@ -1,0 +1,6 @@
+- tt0084684 Silent Rage (1982): `runs/therapy/pilot/packets/tt0084684/`
+- tt0768212 The Last Mimzy (2007): `runs/therapy/pilot/packets/tt0768212/`
+- tt0948470 The Amazing Spider-Man (2012): `runs/therapy/pilot/packets/tt0948470/`
+- tt0076590 Rabid (1977): `runs/therapy/pilot/packets/tt0076590/`
+- tt32123395 Altered (2024): `runs/therapy/pilot/packets/tt32123395/`
+- tt0078062 Parts: The Clonus Horror (1979): `runs/therapy/pilot/packets/tt0078062/`

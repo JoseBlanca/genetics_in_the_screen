@@ -1,0 +1,8 @@
+# Feedback, therapy-r01-c1
+
+- **`repair` weighed against a failed `treat`** (The Amazing Spider-Man). The limb serum is condemned and the antidote that undoes it is the heroes' victory. The sheet does not say how much such an antidote weighs. I chose `mixed`; `negative` is close.
+- **Powers by accident** (The Amazing Spider-Man). The sheet counts them for the other applications, so a superhero's origin pulls the value towards `mixed` even when the only deliberate change of people is condemned. 
+- **`remedy` and the other applications** (Vector). A scientist releases a germ on unaware people to show which strain a vaccine needs. By the rule on tests it could be `remedy`, not judged, yet it is the crime of the episode. I first gave it that kind and also `acts_in_both`; the check refused, so I left it without a kind. The sheet could say that a `remedy` is never in both.
+- **When a cure for a made germ is genetic** (Vector, Medusa). The definition of `repair` asks for a genetic technique, but its example is "a cure for a made germ". In Vector the files say only that the treatment is made "from the related strain", so I answered `not_shown`; `positive` is the alternative. In Medusa the cure comes from the engineered virus itself, so I counted it.
+- **A transfusion that changes what the patient is** (Medusa, act 4). Unaltered blood turns J'onn into another kind of Martian. I left it out; the sheet does not cover ordinary means with a hereditary effect. Act 16 depends on this.
+- **Analysis on the way to a cure** (Medusa, act 7). It is unclear whether it is a step that "gets or makes what is given".

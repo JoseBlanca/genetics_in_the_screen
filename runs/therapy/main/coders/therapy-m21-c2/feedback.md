@@ -1,0 +1,8 @@
+# Feedback, therapy-m21-c2
+
+- **Reserve bodies and immortality (Pandora).** The sheet has two rules that pull apart: bodies "kept in reserve for people who are healthy now are `parts`", and a new body to go on living for ever, for somebody not ill, is not therapy. Fried's chamber of clone bodies (acts 33, 35) fits both. I used the second. The same doubt touches the organs he harvests (8, 9): is a "frail body" at 175 an illness or only age? I took it as `parts` and in both.
+- **Cure for a made germ that mutates its hosts (Pandora S1E4).** The antidote comes from natural blood (not genetic), but the germ causes mutations, and "undoing a genetic change is always genetic". The man cured was infected and not shown mutated, so I left it out. With the other reading the therapy would be `mixed`.
+- **A claimed treatment by a liar (No Ordinary Family).** King says that he cured a prisoner by force out of compassion; the files do not settle whether he meant it. The rule on false treatments needs the giver's real aim, which is not always told.
+- **A therapy that saves the heroine among several that go wrong (No Ordinary Family).** `negative` or `mixed` was close. The sheet does not say how much one success for a main character weighs.
+- **`other.acts`.** It is not clear whether to list only the making and altering, or also the uses of what was made and the DNA tests that identify somebody. I listed the tests and the main uses, and left out acts of confining, arguing, revealing or freeing.
+- **Accidental powers.** They count for the other applications, but nobody applies anything. In No Ordinary Family they alone make the value `mixed` instead of `negative`.

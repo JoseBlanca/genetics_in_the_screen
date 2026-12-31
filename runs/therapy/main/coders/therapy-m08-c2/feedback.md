@@ -1,0 +1,9 @@
+# Feedback, therapy-m08-c2
+
+- **Mission of the Darians (tt0706330):** organs are taken from people selected for being free of mutation, to keep healthy officers alive for centuries. The `parts` row ("chosen or bred for it") and the rule on living for ever pull apart. I followed the second, so the therapy is `not_shown`. It would help to say that the rule on living for ever comes first when the organs are used at once and nobody is ill.
+- **Strange New World (tt0073754):** the reverse case, organs in reserve in a deathless city, is well covered by the sheet. Less clear: an attempt to clone blood to restore immunity (`remedy` or other application), and natural blood taken by force for the same end (not genetic, but a direct consequence of the therapy).
+- **Unnatural Selection (tt0636177):** the files never say that the experiment on the dying daughter was genetic, only that her disorder was and that the man is a geneticist. The sheet covers "the work calls it genetic", not "the work implies it".
+- **The Incredible Hulk (tt0076190):** a failed, harmless cure tried with sympathy. The sheet does not say whether sympathy for the search is enough for `positive` or whether this is `neutral`. I chose `positive`.
+- **X-Men: Days of Future Past (tt1877832):** the serum works, but the story asks the hero to give it up. I read this as `negative`; `mixed` is close. It is also unclear whether a price the patient accepts knowingly (the lost telepathy) is a harm "blamed on nobody".
+- **The Mutations (tt0070423):** a cure promised and never given is `remedy` if sincere, and an other application if false. The files leave the sincerity open.
+- The sheet does not say which acts belong in `other.acts` beyond the applications themselves (arguments, discoveries, halts). I listed the applications and the arguments for them, and left out the halts.

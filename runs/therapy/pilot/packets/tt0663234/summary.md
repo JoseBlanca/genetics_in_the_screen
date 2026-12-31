@@ -1,0 +1,17 @@
+<!-- dossier: tt0663234; model: claude-opus; sources: https://numb3rs.fandom.com/wiki/Vector -->
+# Vector (2005)
+
+*Numb3rs*, season 1, episode 3, first aired 4 February 2005; written by Jeff Vlaming, directed by David Von Ancken; guest stars CCH Pounder (Lt. Havercamp), J.K. Simmons (Dr. Clarence Weaver) and Rainn Wilson (Martin Grolsch) [https://numb3rs.fandom.com/wiki/Vector].
+
+## Synopsis
+People across Los Angeles fall ill and die of an unknown disease; the neighbourhood is quarantined and the Public Health Service, led by Lt. Havercamp, treats it as possible bioterrorism. Charlie Eppes, who has top security clearance from past NSA work, models the spread to find patient zero [https://numb3rs.fandom.com/wiki/Vector]. The disease turns out to be the 1918 pandemic ("Spanish") flu. Four labs study it, one in Los Angeles, where only three scientists, including Dr. Weaver, have access [https://numb3rs.fandom.com/wiki/Vector]. With Larry's help Charlie finds that the infection spread from buses rather than from Union Station, and that two different strains were released, the second from a lab in Maryland [https://numb3rs.fandom.com/wiki/Vector]. Weaver, who used to work for the Maryland lab, had brought a sample of its strain across the country in a competition for a pharmaceutical contract; bus-depot tapes place him at the release, and he is arrested [https://numb3rs.fandom.com/wiki/Vector]. In custody he admits releasing both strains to prove that his lab's virus was the more deadly, so that vaccines would be made from the right pathogen [dialogue].
+
+## Genetic content
+The threat is a lab-made pathogen: Gen-O's Los Angeles lab revived the 1918 flu from RNA fragments recovered from a victim in the Alaskan permafrost, "stitching together" RNA from a standard lab flu strain with genes from the 1918 virus, so that pharmaceutical companies could develop a vaccine [dialogue]. The two strains differ genetically, and genetic markers identify the second as coming from Russell Labs in Maryland, which leads to the culprit [dialogue]. The practitioner is a respected lab scientist who deliberately releases the engineered viruses on two buses, killing about 20 people, and justifies it as protecting millions in a future pandemic [dialogue].
+
+## Dialogue
+- Terry: "The virus may have been created in a lab. 4 bio-labs are working with strains of Spanish flu. One of them's here in Los Angeles." [dialogue]
+- Weaver: "50 years ago, scientists uncovered victims of the 1918 pandemic from the Alaskan permafrost. They found intact pieces of Spanish flu RNA in the lungs of a young soldier..." "So, what, you're sayin' you resurrected the 1918 strain?" "...That's why we've revived the virus. The pharmaceutical companies will need it to develop a vaccine specific to the Spanish flu." [dialogue]
+- Dr. Renfro (CDC): "They are 2 different strains of the Spanish flu. The incongruity is genetic, one gene in particular. But when Gen-O resurrected the Spanish flu, they didn't bring back the actual thing. They stitched together RNA fragments from a standard lab flu strain with genes from the 1918 flu." [dialogue]
+- "It carries genetic markers unique to Russell Labs in Maryland." [dialogue]
+- An agent: "You wanted to prove your virus was more powerful, so you tested it on innocent people?" Weaver: "Yes. I had to, to save lives... If the vaccines and treatments are made from the wrong pathogen, and the Spanish flu reemerges, which, I assure you, it will, we will not be ready. Millions will die." [dialogue]

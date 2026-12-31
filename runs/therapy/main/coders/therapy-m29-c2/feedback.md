@@ -1,0 +1,8 @@
+# Feedback, therapy-m29-c2
+
+- **"The work calls it genetic" (Sherlock Holmes, tt0218791, act 5).** Holmes is revived by "cellular rejuvenation", reported from a "journal of DNA science". The files say it is not framed as genetic, so I left it out. This decides the therapy value: negative without it, probably mixed with it. A rule for cell techniques that are only near genetics would help.
+- **`parts` for profit (Sherlock Holmes, act 16).** Organs are cloned for the black market and no recipient is seen. The sheet says to judge by the aim; the maker's aim is money, the organs' use is transplant. I read it as `parts`. It could also be asked whether it belongs in `acts_in_both`; I said no, because profit is a motive and not another use.
+- **Result with no patient on screen (Sherlock Holmes).** "Cloned organs fail without warning" is a general statement. I chose `not_told`; the sheet does not say whether a general statement is enough for `harms`.
+- **Forensic DNA and kinship tests (both works).** The sheet does not say whether identifying people counts among the other applications ("sort" could cover it). I left them out. In Sherlock Holmes there are many, all useful, and they could push the value to mixed.
+- **Aborting fetuses with a "psychopath gene" (Mouse, tt13634792).** `reproductive` asks for a hereditary disease. The aim here is to prevent crime, so I put it in the other applications. A line on traits of behaviour would settle it.
+- **Ending that accepts what the story condemned (Mouse).** The experiment is exposed, but the abortion law passes by vote and the files do not say how the work presents that. I chose negative, with mixed as the alternative.

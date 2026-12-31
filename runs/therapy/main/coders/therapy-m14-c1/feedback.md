@@ -1,0 +1,8 @@
+# Feedback, therapy-m14-c1
+
+- **A cure made and never clearly given (Blood).** The sheet says that the steps of a meant treatment take its kind, but also that a remedy made and given to no patient is `remedy`. When the story ends before the cure is seen to work, both rules fit. I chose `treat` because the treated blood is put into a dying patient; as `remedy`, the honoured cure would not be judged at all.
+- **One product with two aims (Blood).** The vaccine from the virus's genes is meant to cure the chairman and to lengthen life. I put its making in both, and the trial on deceived patients in the other applications. The rule on tests points to `remedy`, which would leave the villain's worst act unjudged.
+- **Healing blood of a being that is naturally a hybrid (Vampires).** Doina's blood heals two people, but she was neither altered nor bred for it, so I left it out. The sheet could say whether inherited, unmade powers make a treatment genetic. The value may depend on it.
+- **Is vampirism an illness (Vampires)?** The mother says yes, the community no, and the heroine changes her mind. The rule for powers looks at the wish of the one treated, but does not say what to do with a small child treated by a parent.
+- **Fantastic healing (Guilty Crown).** Curing by song, by 'Voids' and by sacrifice works through a 'genomic resonance'. I counted it as genetic because the work names it so. `repair` or `treat` was hard to choose: the virus is natural, but genetic means unleashed it.
+- **A heroic power from a genetic weapon (Guilty Crown).** Its weight against the villains' plan decided between `negative` and `mixed` for the other applications.

@@ -1,0 +1,41 @@
+{
+  "imdb_id": "tt1181919",
+  "health_acts": {"repair": [], "parts": [], "reproductive": [], "guided": [], "treat": [], "prevent": [12, 13, 14, 16], "remedy": []},
+  "therapy": {
+    "value": "positive",
+    "without_unblamed_harm": "positive",
+    "result": "helps",
+    "acts": [12, 13, 14, 16],
+    "reason": "Kiriko studies the new virus 'down to the gene level', makes a vaccine and risks her own life to prove it: 'If I live, mankind wins!', then 'It's morning! 12 hours passed. Mankind won.' The resistance hands the vaccine out to the crowd at the Expo festival, and the film presents it as atonement and as part of the victory over Friend."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [1, 2, 5, 6, 17],
+    "reason": "The man-made viruses are the villain's instrument of mass murder and rule: 150,000 dead in 2000, then '2 billion people. Then, World President.' Kiriko calls her part in making them 'Something I can't make up for even with my life', and the heroes' victory is that Friend's last release is stopped ('Mankind will not perish')."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "12, 13, 14, 16: taken as genetic because the vaccine comes from research on the made virus 'down to the gene level'; the alternative is an ordinary vaccine, and then the therapy would be not_shown",
+    "14: prevent, because she injects herself knowingly and is protected from the virus she then faces; the alternative is remedy, as it is above all a test",
+    "4: the first vaccine is not counted, because nothing in the files makes it genetic; the alternative is prevent, with the same value",
+    "3, 8, 9, 10, 11: concealing or revealing who spread the virus and talk of descent are not counted as applications; the alternative is to list them, with the same value"
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "prevent: 12, 13, 14, 16",
+      "coder2": "prevent: 13, 14, 16",
+      "decision": "prevent: 12, 13, 14, 16",
+      "reason": "Act 12 is Kiriko's research on the virus 'down to the gene level', done to protect and leading straight to the vaccine of act 13. The sheet says that the steps that get or make what is given take its kind. It is also the act that makes the vaccine genetic.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other",
+      "coder1": "negative; acts 1, 2, 3, 5, 6, 8, 9, 10, 11, 17",
+      "coder2": "negative; acts 1, 2, 5, 6, 17",
+      "decision": "negative; acts 1, 2, 5, 6, 17",
+      "reason": "The value is agreed; only the list of acts differs. Making and releasing the viruses are uses of genetic technique, while concealing or revealing who did it (3, 8) and private talk of descent (9, 10, 11) are not uses of it for an end. The sheet does not say outright whether such talk and concealment are listed.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

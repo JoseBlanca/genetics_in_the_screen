@@ -1,0 +1,8 @@
+# Feedback, therapy-m02-c2
+
+- **Harm to the one who pays for the cure (The Fly II, tt0097368).** The sheet counts harm to "whoever was made or used to supply the parts", "unless the work presents it otherwise". Here the victim is the villain and the harm is his punishment. I was unsure whether that is "otherwise"; I chose `mixed` because the hero had refused the cure for that very reason.
+- **Transfusion against an engineered decay (Star Trek: Nemesis, tt0253754).** Two rules pull apart: undoing a genetic change is always genetic "whatever the antidote is made of", but an ordinary transfusion is not genetic because of its effects. I followed the first (`repair`). The sheet could say which one wins.
+- **Therapy wanted by the villain (same work).** It is hard to separate the judgement of the therapy from that of the crime committed to get it. The same happens, the other way, in Lewis (tt3695904), where a sympathetic father murders to protect the treatment: I laid the murders on him, not on the therapy.
+- **Vaccine for a made germ (Body Armor, tt0119961).** The virus and the vaccine are made together, but the files do not say that one comes from the other. I took it as not genetic, so the therapy is `not_shown`; a looser reading changes the value completely.
+- **A cure sought for a named patient and stopped (Hulk, tt0286716).** `remedy` (nobody is given it) and `repair` with `no_effect` ("stopped before it can act or be given") both seem to fit. I chose `remedy`, as the files speak only of trying to find a cure. In Nemesis I used `repair`, because the cure was known and the attempt to take it was under way.
+- **Obesity (The Nutty Professor, tt0117218).** Illness or looks? I followed the word "cure" and the hero's wish.

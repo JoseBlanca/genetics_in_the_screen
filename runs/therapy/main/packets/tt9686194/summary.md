@@ -1,0 +1,18 @@
+<!-- dossier: tt9686194; model: claude-opus; sources: https://waroftheworlds.fandom.com/wiki/War_of_the_Worlds_(2019_TV_series), https://en.wikipedia.org/wiki/War_of_the_Worlds_(2019_TV_series), https://looper.com/637699/the-ending-of-war-of-the-worlds-season-2-explained, https://www.denofgeek.com/?p=785065 -->
+# War of the Worlds (2019)
+
+British-French science-fiction series reimagining the H. G. Wells novel [https://waroftheworlds.fandom.com/wiki/War_of_the_Worlds_(2019_TV_series)], written by Howard Overman, produced by Fox Networks Group and StudioCanal; three seasons of eight episodes (2019, 2021, 2022) [https://en.wikipedia.org/wiki/War_of_the_Worlds_(2019_TV_series)]. Added as a series: the candidate episode was season 2, episode 7 (tt12688204), but the genetic premise runs through seasons 1 and 2 and the virus threat carries into season 3.
+
+## Synopsis
+
+After a signal is received from exoplanet Ross 128 b, alien spacecraft land and a magnetic pulse kills most of humanity; survivors in England and France face lethal quadrupedal cyborgs. Blind teenager Emily Gresham can hear the alien pulses, which restore her sight, and feels connected to the invaders, as does the French teenager Sacha. The cyborgs take newborn babies and, in one case, remove a fetus from a pregnant woman. In season 2, neuroscientist Bill Ward develops a bioweapon based on dead humanoid aliens, discovers from hair samples that Emily's DNA is almost identical to the aliens', and tests the bioweapon on her [Wikipedia]. The invaders turn out to be a genetically deficient human population from the future, who have travelled back to stop Bill from creating the virus that kills their species; Emily and Sacha are their "Adam and Eve". In the season 2 finale Bill goes back in time and pushes Emily off a hospital roof to break the loop [https://looper.com/637699/the-ending-of-war-of-the-worlds-season-2-explained]. Adina, an invader trapped on Earth, holds a stolen vial of Bill's virus, which her people planned to reverse into a weapon against present-day humans [https://www.denofgeek.com/?p=785065].
+
+## Genetic content
+
+Genetics is the key to the series' mystery. The invaders are descendants of Emily and Sacha, who passed on their combined genetic conditions (his inherited muscular dystrophy, her Stargardt disease) to their offspring; the resulting genetically compromised society travelled back in time to cure itself by harvesting organs and stem cells from its genetically healthy ancestors [Den of Geek]. Bill's virus, which shuts down insulin production, is tested on Emily, who as their ancestor shares genetic material with the invaders, and is meant to be carried into the aliens' genome with a vector [Den of Geek; dialogue]. Looper reads the future humans as "the result of our current populations' unethical scientific advances" and the invasion as mankind attacked "as a result of its own actions" [Looper].
+
+## Dialogue (season 2, episode 7)
+
+- Bill: "We know that the virus works. It's shut down your body's production of insulin. But we need to combine it with a vector. ... So that you can infect the aliens." ... "Well, the vector itself is harmless... It's just a means of getting the virus into the alien's genome." [dialogue]
+- Chloe: "Sacha inherited muscular dystrophy, from his father." Catherine: "The aliens had a mutation in their dystrophin gene. They had muscular dystrophy." [dialogue]
+- Catherine: "They are the Adam and Eve of the alien race. ... He has muscular dystrophy. She has Stargardt's disease. It was their genes that caused the genetic mutations. Their descendants are the ones who have come back through time." [dialogue]

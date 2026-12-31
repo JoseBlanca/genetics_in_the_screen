@@ -1,0 +1,9 @@
+# Feedback, therapy-b02-c1
+
+- **Germline cure of a population (Altered, act 2).** `reproductive` says "prevents a hereditary disease in children to come", but its examples are only choosing embryos and avoiding births. Changing the genome of future children fits the definition and not the examples.- **`remedy` against a false treatment (The Amazing Spider-Man, act 10).** Veterans are given the serum as a flu shot, to test a cure for somebody else. `remedy` ("tried, and no patient is given it in the hope of helping them") and the false-treatment rule ("belongs to the other applications") both fit. Say which prevails.
+- **Test animals (The Amazing Spider-Man, acts 6 and 7).** A maimed mouse regrows its limb. Is it a treated animal or a test? I took it as a test.
+- **`without_unblamed_harm` (Rabid, The Amazing Spider-Man, Silent Rage).** Hard when a side effect was not foreseen but the giver had been warned or skipped the trials. I took the harm as blamed. A rule for "warned and went ahead" would help.
+- **One treatment coded as two acts** (a use and a modify: Silent Rage 4 and 5, Spider-Man 11 and 12). Should `acts_in_both` hold both or only the one with the second purpose?
+- **Getting the material for a treatment (The Last Mimzy, act 8; Altered, act 7).** The table does not say if preparatory acts take the kind of the treatment.
+- **Organs for clients who are not ill yet (Parts: The Clonus Horror).** Spare parts in reserve lie between `parts` and "to go on living for ever". This decides whether the other applications are `not_shown` or `negative`.
+- **Accidental effects (The Amazing Spider-Man, act 3).** It is unclear whether powers from an accidental bite count for the other applications. My `mixed` depends on it.

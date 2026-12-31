@@ -1,0 +1,6 @@
+- tt8128866 Triassic World (2018): `runs/therapy/main/packets/tt8128866/`
+- tt31036941 Jurassic World Rebirth (2025): `runs/therapy/main/packets/tt31036941/`
+- tt3450958 War for the Planet of the Apes (2017): `runs/therapy/main/packets/tt3450958/`
+- tt5544224 Flashburn (2017): `runs/therapy/main/packets/tt5544224/`
+- tt0844894 Species: The Awakening (2007): `runs/therapy/main/packets/tt0844894/`
+- tt14419076 Melancholic Megalomaniac (2021): `runs/therapy/main/packets/tt14419076/`

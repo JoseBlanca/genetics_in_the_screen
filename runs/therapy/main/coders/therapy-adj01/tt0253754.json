@@ -1,0 +1,17 @@
+{
+  "imdb_id": "tt0253754",
+  "health_acts": {"repair": [], "parts": [], "reproductive": [], "guided": [], "treat": [], "prevent": [], "remedy": []},
+  "therapy": {"value": "not_shown", "without_unblamed_harm": "not_shown", "result": "not_applicable", "acts": [], "reason": "The nearest is Shinzon's kidnapping of Picard to take his blood (act 7), since only 'a complete transfusion from the only donor with compatible DNA' can help him. It is an ordinary transfusion from a man born naturally, not a genetic technique, and Data frees Picard before it is done."},
+  "other": {"value": "negative", "acts": [1, 2, 3, 9], "reason": "The Romulans clone Picard without his knowledge to 'put a Romulan agent at the heart of Starfleet', engineer the clone to skip thirty years, and then abandon the project and send him to the mines to die. His 'cellular structure started breaking down', he feels himself 'a shadow, an echo', and he turns against his original and the Earth. The film clears his genes ('He is what his life has made him') but not those who made and discarded him."},
+  "acts_in_both": [],
+  "doubts": [
+    "Act 7: repair is the alternative, because the transfusion would stop a decay that the engineering caused and the donor must have compatible DNA; the therapy would then be negative (forced on the donor by the villain) and the result no_effect.",
+    "Other: mixed is the alternative, because Picard insists that the clone has 'the same potential'; that defends the clone, not the cloning."
+  ],
+  "adjudication": [
+    {"answer": "kinds", "coder1": "act 7 has no kind", "coder2": "act 7 repair", "decision": "act 7 has no kind", "reason": "The sheet says that an ordinary transfusion is not genetic because of its effects, and this is blood from a man who was neither altered, cloned nor bred for it. The files say that it would help the dying clone, not that it would change his genes or activate the missing sequencing. Against this, the sheet also says that undoing a genetic change is always genetic, and the decay comes from the engineering.", "sheet_settles_it": "no"},
+    {"answer": "therapy", "coder1": "not_shown", "coder2": "negative", "decision": "not_shown", "reason": "It follows from the kind of act 7, the only candidate. With no genetic treatment in the work there is no therapy to judge.", "sheet_settles_it": "yes"},
+    {"answer": "without_unblamed_harm", "coder1": "not_shown", "coder2": "negative", "decision": "not_shown", "reason": "The sheet gives it the same value as the therapy when this is not_shown.", "sheet_settles_it": "yes"},
+    {"answer": "result", "coder1": "not_applicable", "coder2": "no_effect", "decision": "not_applicable", "reason": "The sheet gives not_applicable when no therapy is shown. The transfusion is in any case never given.", "sheet_settles_it": "yes"}
+  ]
+}

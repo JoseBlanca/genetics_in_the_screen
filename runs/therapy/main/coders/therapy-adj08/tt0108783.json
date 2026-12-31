@@ -1,0 +1,66 @@
+{
+  "imdb_id": "tt0108783",
+  "health_acts": {"repair": [], "parts": [], "reproductive": [], "guided": [], "treat": [], "prevent": [], "remedy": [6, 25, 27]},
+  "therapy": {
+    "value": "not_shown",
+    "without_unblamed_harm": "not_shown",
+    "result": "not_applicable",
+    "acts": [],
+    "reason": "Cures are sought and promised, but the files show no patient receiving one meant to help. The Mutates' first antidote is smashed before Derek is given it, the second is refused by Talon and Claw, and whether Maggie drinks it is not shown. The nearest is the serum for the dying clones in \"Genesis Undone\", but Sevarius uses it as a trick to get the clan's DNA for Little Anton: the clones never get it, and the injection he gives Thailog is a \"clone virus\"."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [1, 2, 5, 11, 22, 34, 38, 39, 40, 45, 46, 52, 53, 54, 55, 59],
+    "reason": "Sevarius turns a homeless woman and Elisa's brother into Mutates by trick (\"He's the scientist. You're just the experiment\"), clones Thailog (\"I think I've created a monster\"), makes obedient clones that die of a defect, and prepares the carrier virus for Demona's plague. Goliath's narration in \"Genesis Undone\" calls the power to give life \"as intoxicating as it is perilous\". The sympathy goes to the made beings (\"That copy was a living being. And we all failed him\"), not to their making."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "Act 6: remedy, because the antidote is smashed before Derek is given it (and Xanatos later calls it a placebo); alternative repair stopped in time, with therapy mixed and result no_effect.",
+    "Act 28 (Maggie means to drink the vial) is an argument and is not sorted. The files say that the dialogue does not show whether she drinks it, though a note on the subtitles speaks of \"Maggie drinking the antidote\"; if she does, it is a repair with result not_told.",
+    "Acts 52 and 53, the clones' serum: taken as a false treatment, since Sevarius means to make Little Anton; alternative repair, because the clan and the clones mean it as a cure.",
+    "Act 22: called \"genetic therapy\" by the fan wiki, but it makes Wolf stronger and treats nothing.",
+    "Act 45: CV-1000 could carry \"a cure as contagious as any disease\", but this is only said; it is made for a plague."
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "act 6: repair; act 28: not sorted",
+      "coder2": "act 6: remedy; act 28: remedy",
+      "decision": "act 6: remedy; act 28: not sorted",
+      "reason": "The antidote of act 6 is made and smashed, so it undoes no change and no patient is given it, which is the definition of remedy. The sheet pulls the other way in one place: the result no_effect covers a therapy stopped before it can be given. Act 28 is an argument for taking the antidote, not a genetic act.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "therapy",
+      "coder1": "mixed",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "It follows from the kinds: with act 6 a remedy, no act is left in repair, parts, treat or prevent. The files do not settle whether Maggie drinks the second antidote, and the clones' serum is a false treatment for both coders.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "without_unblamed_harm",
+      "coder1": "mixed",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "The sheet gives it the same value as the therapy when that is not_shown.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "result",
+      "coder1": "no_effect",
+      "coder2": "not_applicable",
+      "decision": "not_applicable",
+      "reason": "No therapy is shown, so there is no result to judge. It would be no_effect only if act 6 were a repair.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other",
+      "coder1": "negative; acts without 21 and 48",
+      "coder2": "negative; acts with 21 and 48",
+      "decision": "negative; acts without 21 and 48",
+      "reason": "Both give the same value and only the lists of acts differ. Act 21 (Coyote's offer) and act 48 (Goliath's narration) are arguments about genetics, not uses of it. The narration still counts as evidence of how the work frames the activity and is cited in the reason.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

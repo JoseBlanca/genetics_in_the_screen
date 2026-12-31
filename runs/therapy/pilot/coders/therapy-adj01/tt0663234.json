@@ -1,0 +1,56 @@
+{
+  "imdb_id": "tt0663234",
+  "health_acts": {"repair": [16], "parts": [], "reproductive": [], "guided": [], "treat": [], "prevent": [], "remedy": [1, 2]},
+  "therapy": {
+    "value": "not_shown",
+    "without_unblamed_harm": "not_shown",
+    "result": "not_applicable",
+    "acts": [],
+    "reason": "No genetic treatment that can be judged is given to anybody. What comes nearest is the therapy that the infected respond to, which only cures the disease caused by the laboratory-made strains (repair), and the revival of the 1918 flu so that companies can develop a vaccine, which reaches no patient in the story."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [5],
+    "reason": "Weaver releases two laboratory-made strains of the 1918 flu on two buses to prove that his is the deadlier, and 20 people die. The episode treats it as a crime: his plea 'I had to, to save lives...' is met with 'you tested it on innocent people?' and he is arrested."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "Act 16: the files do not say how the therapy works; it may be made from the related strain. If it is not genetic it has no kind, and the therapy is not_shown all the same.",
+    "Acts 1 and 2: remedy, as their stated aim is a vaccine; the alternative is to count the remaking of a deadly virus also among the other applications, which would leave the value negative.",
+    "Act 5: Weaver claims to protect future victims, but he means no help to those he infects, so it is only another application."
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "act 16 in treat",
+      "coder2": "act 16 in repair",
+      "decision": "act 16 in repair",
+      "reason": "The patients of act 16 are ill with strains stitched together in a laboratory. The table is read from the top and its first row names 'a cure for a made germ', so repair comes before treat.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "therapy",
+      "coder1": "positive",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "With act 16 in repair, which is not judged, and acts 1 and 2 in remedy for both coders, no act remains in parts, treat or prevent. The value follows from the kinds.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "without_unblamed_harm",
+      "coder1": "positive",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "The sheet gives it the same value as the therapy when the therapy is not_shown.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "result",
+      "coder1": "helps",
+      "coder2": "not_applicable",
+      "decision": "not_applicable",
+      "reason": "No therapy in the sense of the sheet is shown. That the patients respond to the treatment is the result of a repair, which is not judged.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

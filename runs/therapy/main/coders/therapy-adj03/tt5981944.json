@@ -1,0 +1,41 @@
+{
+  "imdb_id": "tt5981944",
+  "health_acts": {"repair": [], "parts": [], "reproductive": [], "guided": [], "treat": [9], "prevent": [], "remedy": []},
+  "therapy": {
+    "value": "negative",
+    "without_unblamed_harm": "negative",
+    "result": "helps",
+    "acts": [9],
+    "reason": "The machine 'Uterus', which combines the children's genes to modify Yelena's DNA, does cure the illness that using their powers causes in Specials. But the film shows it as the villain's secret: Michele learns of it locked in a cell, Natasha accuses her mother of coming for them only because she needed them to heal, and the restored Yelena at once uses her strength to try to kill much of Trieste. The doctor who gives the cure also prepares the explosive."
+  },
+  "other": {
+    "value": "negative",
+    "acts": [2, 10, 17],
+    "reason": "Zavarov pays for torture experiments on the Specials to find 'the secret to create new and perfect ones' and calls those who die 'defective'; Katia dies in them. On the other side the call that the Specials are 'the evolution of the species' leads to a planned massacre of the normals, which the hero stops, and the ending chooses trust between the two groups."
+  },
+  "acts_in_both": [],
+  "doubts": [
+    "therapy: the alternative is mixed, because the illness is real, the cure works without harm to those treated and is offered to all Specials ('We have found the cure, we can heal you')",
+    "8: left out as an ordinary transfusion from children who were not altered, cloned or bred for it; the alternative is parts, because the donors are chosen for being second-generation Specials, with the same value",
+    "9: the alternative is to list it also in acts_in_both, because the restored Specials are wanted as allies for the attack",
+    "9: treat and not repair, because the illness comes from an inborn mutation that nobody made"
+  ],
+  "adjudication": [
+    {
+      "answer": "kinds",
+      "coder1": "parts: 8; treat: 9",
+      "coder2": "treat: 9; act 8 left out",
+      "decision": "treat: 9; act 8 left out",
+      "reason": "The sheet asks that the treatment itself be genetic: cells or tissues altered, cloned or bred for it, and it says that an ordinary transfusion is not genetic because of its effects. The children were born naturally and their blood is given as it is. The row for parts also speaks of a person 'chosen' for it, which could cover donors sought for their inherited difference, so the sheet pulls both ways.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "other",
+      "coder1": "negative; acts 2, 10, 14, 17; acts_in_both: none",
+      "coder2": "negative; acts 2, 9, 10, 17; acts_in_both: 9",
+      "decision": "negative; acts 2, 10, 17; acts_in_both: none",
+      "reason": "The enrichment corrects the summary: the machine is presented as a cure for an illness, not as a means to empower the villains, and the files give it no other declared aim. What the cured Yelena then does weighs on the therapy as harm done by the treated patient. Act 14 is a remark about inheriting a mother's evil, not a use of heredity for an end.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}
