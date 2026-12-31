@@ -1,0 +1,243 @@
+{
+ "imdb_id": "tt0076190",
+ "entries": [
+  {
+   "code": "AC-H1",
+   "conflict": "can the altered DNA make David a killer, or does his character hold?",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "the change in his body rules what he does",
+     "bearers": [
+      "DA"
+     ],
+     "acts": [
+      8
+     ]
+    },
+    {
+     "value": "will",
+     "whose": "not_applicable",
+     "at_stake": "the creature will not kill because David would not",
+     "bearers": [
+      "EL"
+     ],
+     "acts": [
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "will",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     5,
+     8,
+     9,
+     14
+    ],
+    "dossier": [
+     "\"it won't kill because David Banner won't kill.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "IK"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "David changes his own body to gain the strength he lacked",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "the body as given; David's own self, lost to the creature",
+     "bearers": [],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the strength that would have saved his wife",
+     "bearers": [
+      "DA"
+     ],
+     "acts": [
+      4,
+      5
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     5,
+     6,
+     10,
+     17
+    ],
+    "dossier": [
+     "\"I wanna be Dr. Banner, not Dr. Jekyll.\""
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [
+       "DA partner_of LA"
+      ],
+      "abstract": [
+       "KG"
+      ]
+     }
+    ],
+    "remainder": "no"
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "McGee's snooping sets off the fire that kills Elaina",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MC"
+   ],
+   "victims": [
+    "EL",
+    "DA"
+   ],
+   "acts": [
+    12,
+    13
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     12,
+     13,
+     14,
+     15,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "knowledge",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "MV-esteem",
+   "conflict": "the creature blamed for deaths it did not cause",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "MC"
+   ],
+   "victims": [
+    "DA"
+   ],
+   "acts": [
+    15
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     14,
+     15,
+     16,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "knowledge",
+    "vice": "not_stated",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": []
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "AC-H1: AC-G2 changed ('This creature is an outgrowth of David Banner') is close; the dispute is over what the creature will do",
+  "AC-H1 borne_out will: the creature kills nobody and rescues Elaina, though David ends uncured; not_nature was the alternative",
+  "MT-A1 rests on the harm that follows from the change itself: nobody names it as wrong, hence implicit",
+  "MV-esteem: near the threshold, since McGee believes what he says; kept because the ending dwells on the harm, and no listed vice fits an honest mistake",
+  "Laura's death (1) only sets off the research: no NV; nobody blames Ben for the uncalibrated machine: no entry"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-A1",
+   "conflict": "David changes his own body to gain the strength he lacked",
+   "issue": "other",
+   "analyst_1": "remainder no",
+   "analyst_2": "remainder yes",
+   "decision": "remainder no",
+   "reason": "Once changed, David wants only to be rid of the creature ('I wanna be Dr. Banner, not Dr. Jekyll.', enrichment); giving up the strength is never shown as a loss."
+  },
+  {
+   "code": "MV-esteem",
+   "conflict": "the creature blamed for deaths it did not cause",
+   "issue": "code",
+   "analyst_1": "MV-esteem, secondary: McGee has the creature blamed for deaths it did not cause",
+   "analyst_2": "MT-D1, central: the community's security against David's freedom, pole_2",
+   "decision": "MV-esteem, secondary",
+   "reason": "Security is not granted: McGee and the police act on a false belief (action 15) and a deceived supporter grants nothing (K5), while David's fear (8) never accepts the hunt; the accusation arises only at the end."
+  }
+ ]
+}

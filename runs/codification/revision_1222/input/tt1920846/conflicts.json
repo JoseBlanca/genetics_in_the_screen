@@ -1,0 +1,94 @@
+{
+ "imdb_id": "tt1920846",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "the biological-weapons experiment that turned humanity into the infected",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": ["CF", "PR"],
+   "victims": ["IN", "SU", "CF"],
+   "acts": [1, 2],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {"actions": [1, 2, 3, 4, 10], "dossier": []},
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {"relations": ["CF member_of PR"], "abstract": []}
+   }
+  },
+  {
+   "code": "MV-received_order",
+   "conflict": "the maker of the plague who says 'I am God'",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": ["CF"],
+   "victims": ["IN", "SU"],
+   "acts": [1],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {"actions": [1, 10], "dossier": ["the confessor: \"I am God\" [dialogue]"]},
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "esteem",
+    "vice": "hubris",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {"relations": ["CF member_of PR"], "abstract": []}
+   }
+  },
+  {
+   "code": "MV-knowledge",
+   "conflict": "a survivor hides that the plague is a weapons experiment",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": ["HS"],
+   "victims": ["SU"],
+   "acts": [5],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {"actions": [5, 6, 8], "dossier": []},
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "not_stated",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {"relations": [], "abstract": ["KN"]}
+   }
+  }
+ ],
+ "doubts": [
+  "genetic thread: the film never mentions genes; on §3's 'a made or altered cause in the background is on (an engineered virus behind a zombie world)': the pathogen is made by a weapons programme (VI origin engineered in the fact coding)",
+  "MV-welfare claimed_good esteem from 'This was my baby! The highlight of my career!' (motive ambition); the weapon's purpose (security) is never voiced as his aim and no real threat is shown",
+  "MV-welfare outcome defeated: CF is infected by his own making and dying, and confesses without regret ('I am God'); PR's fate is not told",
+  "MV-welfare vice recklessness ('it got out of hand'); 'I made sure there wouldn't be [a cure]' is close to ruthlessness or cruelty",
+  "MV-received_order on §6.2 'the maker included (\"I am God\")': a single line in the confession, kept secondary; the forged approvals ('falsified signatures') are a step of the same making",
+  "MV-knowledge: only HS's concealment is coded; CF also hid his part until the end, but the fact coding has no conceal by CF and the enrichment does not say HS and CF are one man",
+  "not coded: the accusation that 'obsessive curiosity got us here' (action 7) as MT-A2 or WK: unlabelled speaker, one line, no named bearer",
+  "not coded: AC-G1 for the infected: no one asks whether they are still persons; the loss of mind is the welfare harm",
+  "not coded: euthanasia, evil and grace (themes per enrich_2), and CF's hope for 'research subjects' (action 9): not shown as harms in scenes"
+ ],
+ "adjudication": [
+  {"code": "MV-welfare", "conflict": "the biological-weapons experiment", "issue": "cited", "analyst_1": "abstract []", "analyst_2": "abstract [KN]", "decision": "abstract []", "reason": "KN (the cause of the plague) is the topic of the concealment and reveal acts 5, 8 and 10 in the fact coding, not something the making rests on, so it is cited in the MV-knowledge entry only."},
+  {"code": "MV-welfare", "conflict": "the biological-weapons experiment", "issue": "evidence", "analyst_1": "dossier quote \"And it has no cure... I made sure there wouldn't be one!\"", "analyst_2": "no dossier quote", "decision": "no dossier quote", "reason": "The line is already in the fact coding (action 1, evidence_extra 'outcome built in (no cure)'), and §8 allows a quote only where the facts do not show it."},
+  {"code": "MV-received_order", "conflict": "the maker who says 'I am God'", "issue": "participants", "analyst_1": "victims IN, SU", "analyst_2": "victims IN", "decision": "victims IN, SU", "reason": "§7 counts everyone the work shows harmed or under threat by the wrong, and the survivors are attacked by the infected the making produced (action 4)."},
+  {"code": "MV-knowledge", "conflict": "a survivor hides the cause", "issue": "evidence", "analyst_1": "dossier quote 'Yes, it was biological weapons experiment...'", "analyst_2": "no dossier quote", "decision": "no dossier quote", "reason": "The quote is the evidence of fact actions 5 and 8, so §8 gives no room for a dossier quote."}
+ ]
+}

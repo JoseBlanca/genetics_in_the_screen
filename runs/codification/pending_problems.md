@@ -303,6 +303,25 @@ conflicts, judgements, practitioners_warnings). Decided so far:
   changing that mention the dead. The nearest cases: *Ben 10* (the revived mammoth: the story's machine works on genes and cells, so genetic) and *Godzilla vs. King
   Ghidorah* (the cyborg made from the monster's remains: technique `none`, but judged as machine engineering, direction 0, so it counts for nothing).
 
+## From the pilot on made beings (2026-12-28)
+
+- **Warnings, weapon and property (B3 and B4)** (curator, 2026-12-28; to apply before the next batch). Being made as a weapon and being treated as property are
+  independent and can coexist. Enter both when the evidence supports both: (a) the being is made or changed as a weapon or soldier; (b) it is treated as property, as a
+  disposable resource, or as something whose existence is entirely at the disposal of somebody else (owned, sold, claimed, kept as stock, ordered destroyed when no longer
+  wanted). Being commanded as a soldier is not enough for ownership. Do not infer ownership from the purpose it was made for; do not leave B4 out because B3 is
+  entered. Goes in `docs/agent_docs/sheets/warnings/warnings.md` §3 (a pair "B3, B4", and the pair "B4, B5", which now decides by purpose: "B4 when the beings were made
+  in order to be used") and in the shared sheets. Effect on nine works and two open questions (one harm under two warnings; beings made for another reason and owned later):
+  `runs/being_pilot/weapon_or_property.md`. Open: whether settled works are recoded.
+- **Ownership, appropriation, control** (curator, 2026-12-28; with the rule above). Two warnings for one being need evidence of **two distinct violations**, not one harm seen twice.
+  *Ownership*: treated as property, somebody claims to possess, transfer, exploit or dispose of it (B4). *Appropriation*: something that belongs to the being is taken or used without
+  its authorisation: its body, organs, genetic material, capacities (B6). *Control*: its agency is overridden or restricted (no warning of its own; the conflict MV-freedom).
+  They can coexist and none implies another. A bodily takeover is appropriation and loss of autonomy; ownership only when a claim of possession or disposal is shown. No new categories
+  if the present ones hold these.
+- **Ownership after the making** (curator, 2026-12-28): B4 counts whatever the being was made for, also when it is claimed later or by somebody who did not make it. This replaces "made in order to
+  be used" in the pair "B4, B5". Creator and owner may be different agents; the acts of the facts say who.
+- **Warnings, the word "people" in B4** (curator, 2026-12-28): kept. The pilot does not show that "living beings" codes better; nor does it show that the word has no
+  effect, since both trial sheets offered `animal` as a victim (`runs/being_pilot/README.md` §5).
+
 ## From the psychiatrists' works (2026-12-29)
 
 Raised by the coders of `runs/shared/run_r`, none ruled; examples, counts and the lesser ones are in `runs/shared/run_r/doubts.md`.

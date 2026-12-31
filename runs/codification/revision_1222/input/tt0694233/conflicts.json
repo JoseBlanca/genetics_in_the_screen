@@ -1,0 +1,85 @@
+{
+ "imdb_id": "tt0694233",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "McDee's careless genetic engineering threatens extinction",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MC"
+   ],
+   "victims": [
+    "HU"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "yes",
+    "claimed_good": "welfare",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "KW",
+      "ID"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MV-welfare rather than MT-B3 (K5, granted at the cost): Sapphire grants the vaccine's good but not its risk; only McDee accepts the risk, and the work condemns his carelessness; framing_disputed yes since McDee argues 'the only real danger is to the millions who may die without my vaccine' and Sapphire grants the lives saved",
+  "made threat never released: MV-welfare by its maker (K6); no one names the making wrong in itself (Steel: 'Others will come later, they will find a means to control and use genetic engineering'), so no MV-received_order",
+  "outcome defeated from the whole story: McDee's death and the fire destroy the virus (act 2, agent not stated; [enrich_3]: 'far from an accident'); within Part 3 it is only foretold",
+  "the ministry (MI), which backs the secret project, not added as violator: the work blames McDee's carelessness, not the commission of a vaccine",
+  "the deaths of Veronica and Tony Purnell (time's interference) are not tied to the genetic work in this part: not coded"
+ ],
+ "adjudication": [],
+ "revision": [
+  {
+   "rule": 6,
+   "change": "field",
+   "entries": [
+    "MT-B3: McDee's vaccine against the extinction it will cause"
+   ],
+   "field": "code",
+   "before": "MT-B3 tension (pole 1 the vaccine's millions, bearer MC; pole 2 all life, bearers ST, SA; answer pole_2; opposition)",
+   "after": "MV-welfare \"McDee's careless genetic engineering threatens extinction\": violator MC, victims HU, acts [1], claimed_good welfare, vice recklessness, framing_disputed yes, outcome defeated, central",
+   "reason": "Sapphire only wants the vaccine's good ('It will save thousands of lives') and does not accept the risk; the one who accepts it is McDee, whom the work condemns for it ('He will cause the extinction of life on this planet by his carelessness'), so the vaccine side is not granted and its good becomes claimed_good."
+  },
+  {
+   "rule": 4,
+   "change": "field",
+   "entries": [
+    "MV-welfare: McDee's careless genetic engineering threatens extinction"
+   ],
+   "field": "other.outcome",
+   "before": "(no outcome: was a tension)",
+   "after": "defeated",
+   "reason": "Over the whole story McDee dies on June 22nd and the fire destroys the virus before it escapes (dossier, [televisionheaven]; act 2), which answers this very wrong."
+  }
+ ],
+ "recheck": []
+}

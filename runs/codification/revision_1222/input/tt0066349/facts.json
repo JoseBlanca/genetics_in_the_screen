@@ -1,0 +1,881 @@
+{
+ "imdb_id": "tt0066349",
+ "title": "Secrets of Sex",
+ "coder": "facts-b01-c1",
+ "central_conflict": "A scientist who learns that she may pass on a gene that deforms sons marries the rich older man who wants only an heir from her, and knowingly bears him a malformed child; the film's other stories set men against women without genetics.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "the dialogue gives a risk, for a male child only, not a likelihood for any child nor a certainty",
+   "quote": "on discovering that she carries a defective gene and that any child of hers will likely be born deformed, she decides to bear Sacha a child, knowing it will be born a monster",
+   "replacement": "on discovering that a defective gene runs in her family and that a son of hers may be born malformed, she marries Sacha and bears him a child, knowing the risk"
+  }
+ ],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "units",
+   "chosen": "the whole film, coded only on the Mary-Clare story",
+   "alternative": "one unit for the episode",
+   "why": "an anthology film with a single genetic story; units are for more than one"
+  },
+  {
+   "where": "action 7",
+   "chosen": "agency intentional, by_heredity yes, motive not_stated",
+   "alternative": "motive redress or cruelty",
+   "why": "she knew the risk; that she had the child against Sacha is a reviewer's reading, and her motive is not spoken"
+  },
+  {
+   "where": "action 7, consent of SA",
+   "chosen": "unaware",
+   "alternative": "not_applicable",
+   "why": "he learns afterwards from Rilke that she knew; that she had hidden it is implied, so no conceal is coded"
+  },
+  {
+   "where": "CH, story_end",
+   "chosen": "death at action 7",
+   "alternative": "[]",
+   "why": "the death is a prognosis of a few days, not shown"
+  },
+  {
+   "where": "action 2, topic",
+   "chosen": "practice PS",
+   "alternative": "an idea with claim natural_order",
+   "why": "the narrator blames scientists, not the mastery of heredity; no claim value fits"
+  },
+  {
+   "where": "MC, genetic_status",
+   "chosen": "disease_variant",
+   "alternative": "none",
+   "why": "Rilke calls her perfectly normal; she carries the factor, and passes it on"
+  }
+ ],
+ "participants": [
+  {
+   "id": "MC",
+   "name": "Mary-Clare",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "inherited",
+   "knows_origin": "no",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist",
+   "changes": [
+    {
+     "trait": "knows_origin",
+     "value": "yes",
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "on discovering that she carries a defective gene",
+    "you yourself are perfectly normal."
+   ]
+  },
+  {
+   "id": "MM",
+   "name": "Mary-Clare's mother",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "inherited",
+   "knows_origin": "not_stated",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "the gene first shows deterioration in the female, as in your mother's case"
+   ]
+  },
+  {
+   "id": "SA",
+   "name": "Sacha Seremona",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "a rich older man, Sacha Seremona (Kenneth Benda)"
+   ]
+  },
+  {
+   "id": "RI",
+   "name": "Dr. Rilke",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Dr. Rilke (Reid Anderson; head of the laboratory)"
+   ]
+  },
+  {
+   "id": "CH",
+   "name": "the child of Mary-Clare and Sacha",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "disease_variant"
+   ],
+   "variant_origin": "inherited",
+   "knows_origin": "not_applicable",
+   "mind": "sentient",
+   "life_stage": "child",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "Firstly they would only affect a male child"
+   ]
+  },
+  {
+   "id": "KG",
+   "name": "the defective gene in Mary-Clare's family and how it is inherited",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "KR",
+   "name": "that Mary-Clare knew the risk when she had the child",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  },
+  {
+   "id": "PS",
+   "name": "scientists' pursuit of knowledge",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "practice"
+  },
+  {
+   "id": "IS",
+   "name": "a man goes on in his son, and the woman is only the vehicle",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "idea",
+   "claim": "group",
+   "polarity": "asserts",
+   "borne_out": "open",
+   "decided_by": [
+    "not_applicable"
+   ],
+   "built_to_test": "no"
+  },
+  {
+   "id": "IH",
+   "name": "a woman with the defective gene in her family will bear malformed sons and should have no children",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "idea",
+   "claim": "health",
+   "polarity": "asserts",
+   "borne_out": "yes",
+   "decided_by": [
+    "not_applicable"
+   ],
+   "built_to_test": "yes"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "MM"
+   ],
+   "agency": "nonvolitional",
+   "act": "transmit",
+   "technique": [
+    "natural_reproduction"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "MC",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "on discovering that she carries a defective gene and that any child of hers will likely be born deformed",
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "defies": [
+    "not_applicable"
+   ],
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "backstory": "yes",
+   "expression": "not_shown",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "The very disease your own mother suffers from."
+    },
+    {
+     "slot": "expression",
+     "quote": "you yourself are perfectly normal."
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "the_work"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The mummy narrator introduces the episode: \"Scientists in pursuit of knowledge can also inflict anguish\", on those they hold most precious",
+   "stance": "against",
+   "motive": [
+    "belief"
+   ],
+   "success": "not_applicable",
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "for me, women are just a vehicle for the most important thing in a man's life, his son.",
+   "stance": "for",
+   "purpose": [
+    "reproduce"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "SA"
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "not_stated"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KG",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Mary-Clare works in a laboratory on \"the blood groups of mice, rats and monkeys\", and her superior Dr. Rilke shows her a paper linking that work to the degenerative disease her mother suffers from",
+   "stance": "not_applicable",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MC"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "trait",
+     "quote": "this shows exactly how the defective gene works."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Altogether a woman with this factor in her background would do better to avoid having children.",
+   "caused_by": [
+    4
+   ],
+   "stance": "for",
+   "purpose": [
+    "protect"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MC"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MC",
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "then marries Sacha, who longs for a son",
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "bond",
+    "reproduce"
+   ],
+   "success": "achieved",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "It's quite a scientific point of view. But you can still have a son."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "transmit",
+   "technique": [
+    "natural_reproduction"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "foreseen"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "foreseen"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "reproduction",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "she decides to bear Sacha a child, knowing it will be born a monster",
+   "caused_by": [
+    1,
+    4,
+    6
+   ],
+   "by_heredity": "yes",
+   "defies": [
+    "warning"
+   ],
+   "expression": "as_predicted",
+   "purpose": [
+    "reproduce"
+   ],
+   "success": "achieved",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The child is born malformed and, Rilke says, \"will only live a few days at most\""
+    },
+    {
+     "slot": "agency",
+     "quote": "She knew the risk she was taking."
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "disease"
+   ],
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "After the birth he tells Sacha she knew",
+   "stance": "not_applicable",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "success": "achieved",
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "beneficiary": [
+    "not_stated"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "MM",
+   "relation": "genetic_parent_of",
+   "b": "MC",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "The very disease your own mother suffers from."
+  },
+  {
+   "a": "MC",
+   "relation": "genetic_parent_of",
+   "b": "CH",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "she decides to bear Sacha a child"
+  },
+  {
+   "a": "SA",
+   "relation": "genetic_parent_of",
+   "b": "CH",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "she decides to bear Sacha a child"
+  },
+  {
+   "a": "MC",
+   "relation": "partner_of",
+   "b": "SA",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Mary-Clare (Yvonne Quenet), a scientist, is the lover of a rich older man, Sacha Seremona"
+  },
+  {
+   "a": "MC",
+   "relation": "works_under",
+   "b": "RI",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [
+    {
+     "status": "ends",
+     "after": 5,
+     "because_of": [
+      "not_stated"
+     ]
+    }
+   ],
+   "evidence": "Mary-Clare works in a laboratory on \"the blood groups of mice, rats and monkeys\", and her superior Dr. Rilke shows her a paper linking that work to the degenerative disease her mother suffers from"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "natural_only",
+  "access": "not_applicable",
+  "realism": "real",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "disability_health",
+   "sex_gender"
+  ]
+ }
+}

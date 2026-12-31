@@ -1,0 +1,154 @@
+{
+ "imdb_id": "tt0347016",
+ "entries": [
+  {
+   "code": "NV",
+   "conflict": "the fetus's chromosome defect",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "FE",
+    "AN",
+    "FR"
+   ],
+   "acts": [
+    1
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "natural",
+    "outcome": "no_ending",
+    "cites": {
+     "relations": [
+      "AN genetic_parent_of FE",
+      "FR genetic_parent_of FE"
+     ],
+     "abstract": [
+      "KN"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "continue or end the pregnancy after an uncertain result",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "welfare",
+     "whose": "kin",
+     "at_stake": "the life of a child who may be healthy",
+     "bearers": [
+      "AN"
+     ],
+     "acts": [
+      6
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "own",
+     "at_stake": "the couple spared a severely handicapped child",
+     "bearers": [
+      "AN",
+      "FR"
+     ],
+     "acts": [
+      9
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "open",
+   "borne_out": "not_applicable",
+   "mode": "dilemma",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     6,
+     9
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "not_applicable",
+    "pole_cites": [
+     {
+      "relations": [
+       "AN genetic_parent_of FE"
+      ],
+      "abstract": [
+       "KN"
+      ]
+     },
+     {
+      "relations": [
+       "FR genetic_parent_of FE"
+      ],
+      "abstract": [
+       "KN"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MT-D3: no listed tension fits a selective termination exactly; nobody names it wrong in itself, so not MT-A1",
+  "MT-D3, pole 1: nobody argues in words for keeping the child; it rests on Anna asking Kate to heal it, and action 6 has Kate as agent",
+  "MT-D3 answer: open, since the film stops at the hospital and shows no judgement; tragic is the alternative",
+  "NV outcome: no_ending because the harm is only a 5 to 10% risk; the entry rests on the parents' distress",
+  "Anna's exposure of Kate and Kate's suicide (actions 7, 8) are only set off by the genetic news: off the genetic thread, no entry"
+ ],
+ "adjudication": [
+  {
+   "code": "NV",
+   "conflict": "the fetus's chromosome defect",
+   "issue": "cited",
+   "analyst_1": "AN genetic_parent_of FE",
+   "analyst_2": "no relation",
+   "decision": "both parents' relations",
+   "reason": "Anna and Frank are victims as the parents of the fetus (actions 3, 5)."
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "continue or end the pregnancy after an uncertain result",
+   "issue": "cited",
+   "analyst_1": "KN on pole 2 only; Anna's relation only",
+   "analyst_2": "KN on both poles; Frank's relation on pole 2",
+   "decision": "analyst 2's citations",
+   "reason": "The uncertain result feeds both sides: 'The baby could be normal' and 'at worst it may be severely handicapped' (dossier), and Frank bears pole 2."
+  },
+  {
+   "code": "MT-D3",
+   "conflict": "continue or end the pregnancy after an uncertain result",
+   "issue": "evidence",
+   "analyst_1": "no quote",
+   "analyst_2": "quotes 'we'd better get rid of it'",
+   "decision": "no quote",
+   "reason": "The line is already in the fact coding (action 9, evidence_extra), and a quote is only for what the facts do not show."
+  }
+ ]
+}

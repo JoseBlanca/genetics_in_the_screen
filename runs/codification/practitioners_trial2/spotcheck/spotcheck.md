@@ -14,7 +14,7 @@ On a remote island, a small research team tries to control the genes for body si
 
 **1. Does one goal (the genetic work, or what it serves) come before everything else?**
 
-- [ ] Yes: they sacrifice or override people, safety, law or their own life for it
+- [x] Yes: they sacrifice or override people, safety, law or their own life for it
 - [ ] No: the story shows them putting other things first
 - [ ] The story does not show it
 
@@ -22,11 +22,11 @@ On a remote island, a small research team tries to control the genes for body si
 
 - [ ] Yes
 - [ ] No: they keep to limits they recognise, or heed warnings
-- [ ] The story does not show it
+- [x] The story does not show it
 
 **3. How do they regard their own genetic work, before any change of heart?**
 
-- [ ] Committed: they stand by it
+- [x] Committed: they stand by it
 - [ ] Doubting: misgivings, but they go on
 - [ ] Regretful: they repent of it
 - [ ] The story does not show it
@@ -35,11 +35,11 @@ On a remote island, a small research team tries to control the genes for body si
 
 - [ ] Warm
 - [ ] Cold: detached, or people are means to an end
-- [ ] The story does not show it
+- [x] The story does not show it
 
 **5. Where does the story leave them?**
 
-- [ ] Downfall: death, ruin, capture, or a foiled plan
+- [x] Downfall: death, ruin, capture, or a foiled plan
 - [ ] Success: they get what they sought, or are saved
 - [ ] Mixed: a real gain and a real loss
 - [ ] Unchanged: nothing comes of it for them
@@ -47,7 +47,7 @@ On a remote island, a small research team tries to control the genes for body si
 
 **6. Does the story present that ending as following from what they did?**
 
-- [ ] Yes, as a punishment
+- [x] Yes, as a punishment
 - [ ] Yes, as a reward
 - [ ] Neither: chance, or someone else's doing
 - [ ] The story does not show it
@@ -62,7 +62,7 @@ Twelve-year-old Anna Hart discovers that she is one of several clones of Anna Zi
 
 **1. Does one goal (the genetic work, or what it serves) come before everything else?**
 
-- [ ] Yes: they sacrifice or override people, safety, law or their own life for it
+- [x] Yes: they sacrifice or override people, safety, law or their own life for it
 - [ ] No: the story shows them putting other things first
 - [ ] The story does not show it
 
@@ -70,11 +70,11 @@ Twelve-year-old Anna Hart discovers that she is one of several clones of Anna Zi
 
 - [ ] Yes
 - [ ] No: they keep to limits they recognise, or heed warnings
-- [ ] The story does not show it
+- [x] The story does not show it
 
 **3. How do they regard their own genetic work, before any change of heart?**
 
-- [ ] Committed: they stand by it
+- [x] Committed: they stand by it
 - [ ] Doubting: misgivings, but they go on
 - [ ] Regretful: they repent of it
 - [ ] The story does not show it
@@ -82,12 +82,12 @@ Twelve-year-old Anna Hart discovers that she is one of several clones of Anna Zi
 **4. How do they treat people in general?**
 
 - [ ] Warm
-- [ ] Cold: detached, or people are means to an end
+- [x] Cold: detached, or people are means to an end
 - [ ] The story does not show it
 
 **5. Where does the story leave them?**
 
-- [ ] Downfall: death, ruin, capture, or a foiled plan
+- [x] Downfall: death, ruin, capture, or a foiled plan
 - [ ] Success: they get what they sought, or are saved
 - [ ] Mixed: a real gain and a real loss
 - [ ] Unchanged: nothing comes of it for them
@@ -95,7 +95,7 @@ Twelve-year-old Anna Hart discovers that she is one of several clones of Anna Zi
 
 **6. Does the story present that ending as following from what they did?**
 
-- [ ] Yes, as a punishment
+- [x] Yes, as a punishment
 - [ ] Yes, as a reward
 - [ ] Neither: chance, or someone else's doing
 - [ ] The story does not show it

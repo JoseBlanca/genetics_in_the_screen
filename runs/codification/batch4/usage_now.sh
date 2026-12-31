@@ -14,5 +14,5 @@ print -r -- "$ev" | jq -c --argjson now "$(date +%s)" '.rate_limit_info.unifiedW
   {written_at: $now,
    five_hour: {used_percentage: (($w.five_hour.utilization // 0) * 100 | floor), resets_at: $w.five_hour.resetsAt},
    seven_day: {used_percentage: (($w.seven_day.utilization // 0) * 100 | floor), resets_at: $w.seven_day.resetsAt}}' \
-  > cache/usage/batch4.json.tmp && mv cache/usage/batch4.json.tmp cache/usage/batch4.json
+  > cache/usage/batch4.json.$$ && mv cache/usage/batch4.json.$$ cache/usage/batch4.json
 cat cache/usage/batch4.json

@@ -1,0 +1,349 @@
+{
+ "imdb_id": "tt0190273",
+ "analyst": "judgements-b06-c2",
+ "units": [],
+ "judgements": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "a woman engineered to carry a cure for every disease"
+    }
+   ],
+   "carried_value": "contested",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "the making itself brings the harm: the blood is a drug that enslaves (4, 7), gives Lix her need and leads to killing (10)",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the technicians lock Lix up and feed on her blood"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "Dyson himself comes to use Lix's blood as a drug"
+    },
+    {
+     "code": "MV-belonging",
+     "conflict": "Dyson's addiction to Lix breaks his marriage"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Dyson and Lix kill for blood"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "DY",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "judged",
+   "entries": [
+    {
+     "code": "MT-A1",
+     "conflict": "a woman engineered to carry a cure for every disease"
+    },
+    {
+     "code": "MV-dignity",
+     "conflict": "Dyson himself comes to use Lix's blood as a drug"
+    },
+    {
+     "code": "MV-welfare",
+     "conflict": "Dyson and Lix kill for blood"
+    },
+    {
+     "code": "MV-belonging",
+     "conflict": "Dyson's addiction to Lix breaks his marriage"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "yes",
+   "minimum_set": "yes",
+   "reason": "MT-A1 'a woman engineered to carry a cure for every disease' (contested) against MV-dignity 'Dyson himself comes to use Lix's blood as a drug', MV-welfare 'Dyson and Lix kill for blood' and MV-belonging 'Dyson's addiction to Lix breaks his marriage' (condemned): he starts with a cure as his aim and saves Lix twice, then falls (see changes)",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     5,
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "LX",
+   "unit": "not_applicable",
+   "value": "contested",
+   "source": "overridden",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Dyson and Lix kill for blood"
+    }
+   ],
+   "carried_value": "condemned",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "she kills with Dyson (10), but from a need engineered into her (1), after being locked up and drained (4, 7)",
+   "evidence": {
+    "actions": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "element": "participant",
+   "ref": "TE",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "source": "carried",
+   "entries": [
+    {
+     "code": "MV-dignity",
+     "conflict": "the technicians lock Lix up and feed on her blood"
+    }
+   ],
+   "carried_value": "not_applicable",
+   "clash": "no",
+   "minimum_set": "yes",
+   "reason": "none",
+   "evidence": {
+    "actions": [],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "directions": [
+  {
+   "element": "action",
+   "ref": 1,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "engineering a person to carry a cure (D7)"
+  },
+  {
+   "element": "action",
+   "ref": 4,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "uses an engineered person as a means (D7)"
+  },
+  {
+   "element": "action",
+   "ref": 7,
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "the maker exploits what he made (D5)"
+  },
+  {
+   "element": "action",
+   "ref": 10,
+   "unit": "not_applicable",
+   "direction": 0,
+   "reason": "killings to feed a need the making left, themselves no genetic act (D5b)"
+  },
+  {
+   "element": "participant",
+   "ref": "DY",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "maker of Lix and head of the project (D7)"
+  },
+  {
+   "element": "participant",
+   "ref": "TE",
+   "unit": "not_applicable",
+   "direction": 1,
+   "reason": "project staff who exploit its product (D5)"
+  }
+ ],
+ "fates": [
+  {
+   "participant": "VI",
+   "unit": "not_applicable",
+   "ending_action": 10,
+   "fate_earned": "no",
+   "fate_just": "no",
+   "entries": [
+    {
+     "code": "MV-welfare",
+     "conflict": "Dyson and Lix kill for blood"
+    }
+   ],
+   "evidence": {
+    "actions": [
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  }
+ ],
+ "changes": [
+  {
+   "participant": "DY",
+   "unit": "not_applicable",
+   "value": "condemned",
+   "after": 7,
+   "because_of": [
+    7,
+    10
+   ]
+  }
+ ],
+ "scientists": [
+  {
+   "participant": "DY",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "description": "The genetic scientist who headed Project Elixir and created Lix in his laboratory at the RICA Institute, to give the world a blood that would conquer every disease and be passed on by birth [web_1] [enrich_1]. When the project closed he gave Lix to three laboratory technicians to save her from termination, and they locked her in a cellar; a reviewer links this to a possible guilt [enrich_2]. Years later, successful and comfortably married, he rescues her, takes her home and forges papers that make her his sister [enrich_1] [web_1]. He is tempted by her blood and becomes addicted; a lecture of his dissolves into rambling, his wife leaves in disgust, and he and Lix become lovers who hijack blood vans and kill [web_1]. A reviewer finds the true horror in \"the breakdown of Carl's life\" [enrich_2]. The sources do not say whether he regrets having made Lix, nor how it ends for him.",
+   "evidence": {
+    "actions": [
+     1,
+     3,
+     5,
+     7,
+     10
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "TE",
+   "unit": "not_applicable",
+   "weighs_people_first": "no",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "Three laboratory technicians, presented as a group and not described one by one. Dyson gave them Lix to save her when the project closed, and they locked her in a cellar and used her blood as a drug [enrich_2] [enrich_1]. They are the addicts, hooked on her blood, from whom Dyson rescues her at the opening [web_1]. The sources say nothing of their work on the project, nor of what becomes of them.",
+   "evidence": {
+    "actions": [
+     4
+    ],
+    "relations": [],
+    "dossier": []
+   }
+  },
+  {
+   "participant": "RI",
+   "unit": "not_applicable",
+   "weighs_people_first": "not_applicable",
+   "turn_after": "none",
+   "expertise": [
+    "scientist"
+   ],
+   "description": "not_applicable",
+   "evidence": {
+    "actions": [],
+    "relations": [
+     "DY member_of RI"
+    ],
+    "dossier": []
+   }
+  }
+ ],
+ "intervention_outcome": {
+  "value": "negative",
+  "reason": "the engineered blood cures nobody: it enslaves those who drink it, makes Lix a captive and leads to killings"
+ },
+ "portrayal": [
+  {
+   "unit": "not_applicable",
+   "value": "negative",
+   "reason": "An attempt to engineer a person whose blood would cure every disease produces a drug instead, and all that follows comes from it: Lix's captivity, her maker's addiction, his broken marriage and the killings. The good aim is granted, but no cure is ever shown."
+  }
+ ],
+ "doubts": [
+  "thin dossier: no dialogue and no account of the ending; the values rest on reviews of the plot",
+  "LX: MV-welfare 'Dyson and Lix kill for blood' names her as violator beside Dyson; the sources say little of her will, and she may be better left out as violator",
+  "TE as practitioners: taken as project staff who exploit its product; alternative: only users of a made being, no direction",
+  "RI: the institute where Lix was made, but no act of its own is coded; not taken as a practitioner",
+  "VI has no story_end in the facts, but action 10 kills the group, so a fate is given",
+  "DY: contested as the starting value and condemned after action 7; alternative: condemned throughout"
+ ],
+ "proposals": []
+}

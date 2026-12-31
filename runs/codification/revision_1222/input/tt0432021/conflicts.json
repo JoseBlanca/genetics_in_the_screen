@@ -1,0 +1,222 @@
+{
+ "imdb_id": "tt0432021",
+ "entries": [
+  {
+   "code": "MV-dignity",
+   "conflict": "Umbrella clones Alice, tests the copies to death and hunts her for her blood",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "IS",
+    "WE",
+    "UM"
+   ],
+   "victims": [
+    "CL",
+    "C2",
+    "AL"
+   ],
+   "acts": [
+    3,
+    5,
+    9,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     5,
+     9,
+     10,
+     18,
+     19,
+     20,
+     21
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "mixed",
+    "outcomes": {
+     "IS": "defeated",
+     "WE": "no_ending",
+     "UM": "no_ending"
+    },
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "AL genetic_source_of CL",
+      "AL genetic_source_of C2"
+     ],
+     "abstract": [
+      "K3"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Isaacs makes super zombies and sends them against the convoy",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "IS"
+   ],
+   "victims": [
+    "CV",
+    "AL",
+    "IS"
+   ],
+   "acts": [
+    6,
+    10
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     10,
+     13,
+     14,
+     18
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "SZ works_under IS"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "NV",
+   "conflict": "the T-virus plague takes the survivors",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [],
+   "victims": [
+    "LJ",
+    "CA",
+    "CV",
+    "ZO",
+    "EN"
+   ],
+   "acts": [
+    2,
+    4,
+    11
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     4,
+     11,
+     12,
+     16,
+     17
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "source": "unknown",
+    "outcome": "survived_at_cost",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "K3"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "NV or MV-welfare for the T-virus: this film's files never say who made or released it (facts: origin not_stated), so NV with source unknown; the fact coding's central_conflict calls it 'man-made'",
+  "NV, centrality: secondary as the premise of the hunt; central was the alternative, since the infections of L.J. and Carlos run through the convoy's story",
+  "MV-dignity, outcome of Wesker and Umbrella: no_ending (plans 'unchanged', Alice and her clones coming for them); prevails was the alternative",
+  "MV-dignity: Alice's capture and remote control are kept inside as steps toward using her blood; a separate MV-freedom was considered",
+  "no AC-G1: nobody asks whether the clones are persons",
+  "no entry for L.J. hiding his bite: the files do not show the work weighing it as a wrong"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-dignity",
+   "conflict": "Umbrella clones Alice, tests the copies to death and hunts her for her blood",
+   "issue": "acts",
+   "analyst_1": "[3, 5, 9, 10]",
+   "analyst_2": "[3, 5, 9]",
+   "decision": "acts: [3, 5, 9, 10]",
+   "reason": "Alice is a victim through the hunt for her blood, and action 10 is its capture attempt (purpose acquire, her liberty harmed; 'Her blood, her genetic structure, is the key')."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Umbrella clones Alice, tests the copies to death and hunts her for her blood",
+   "issue": "evidence",
+   "analyst_1": "{\"actions\": [3, 5, 9, 10, 18, 19, 21], \"dossier\": [\"Her body is dumped into a pit with dozens of other failed Alice clones\"]}",
+   "analyst_2": "{\"actions\": [3, 5, 9, 18, 19, 20, 21], \"dossier\": []}",
+   "decision": "evidence: {\"actions\": [3, 5, 9, 10, 18, 19, 20, 21], \"dossier\": []}",
+   "reason": "Action 20 (the facility lost) supports the outcomes; the quote on the pit of clones is already the evidence of action 5, so no quote is needed (sheet §8)."
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "Umbrella clones Alice, tests the copies to death and hunts her for her blood",
+   "issue": "cited",
+   "analyst_1": "{\"relations\": [\"AL genetic_source_of CL\", \"AL genetic_source_of C2\"], \"abstract\": []}",
+   "analyst_2": "{\"relations\": [\"AL genetic_source_of CL\", \"AL shares_genome_with C2\"], \"abstract\": [\"K3\"]}",
+   "decision": "other.cites: {\"relations\": [\"AL genetic_source_of CL\", \"AL genetic_source_of C2\"], \"abstract\": [\"K3\"]}",
+   "reason": "The wrong is that Alice is the source of the copies, so the source relation is the one at issue; her blood as cure (K3) is what she is hunted for."
+  },
+  {
+   "code": "NV",
+   "conflict": "the T-virus plague takes the survivors",
+   "issue": "centrality",
+   "analyst_1": "central",
+   "analyst_2": "secondary",
+   "decision": "centrality: secondary",
+   "reason": "The genetic main plot is Umbrella's cloning and hunt of Alice, whose climax is Isaacs's death in the laser corridor; the five-year-old plague is its premise, and the resolution leaves it unsettled."
+  },
+  {
+   "code": "NV",
+   "conflict": "the T-virus plague takes the survivors",
+   "issue": "participants",
+   "analyst_1": "[\"LJ\", \"CA\", \"CV\", \"ZO\", \"EN\"]",
+   "analyst_2": "[\"LJ\", \"CA\", \"CV\"]",
+   "decision": "victims: [\"LJ\", \"CA\", \"CV\", \"ZO\", \"EN\"]",
+   "reason": "Both cite action 2 as an act of the harm, and its patients are the people turned into zombies and the living world ('causing ecological destruction and turning most life into zombies')."
+  },
+  {
+   "code": "NV",
+   "conflict": "the T-virus plague takes the survivors",
+   "issue": "evidence",
+   "analyst_1": "{\"actions\": [2, 4, 8, 11, 12, 16, 17], \"dossier\": []}",
+   "analyst_2": "{\"actions\": [2, 4, 11, 12, 16], \"dossier\": []}",
+   "decision": "evidence: {\"actions\": [2, 4, 11, 12, 16, 17], \"dossier\": []}",
+   "reason": "Action 17 (the cure in Alice's blood) is the counter-act that K3, cited by both, refers to; action 8 is a fight with infected crows and adds nothing on the suffering of the victims."
+  }
+ ]
+}

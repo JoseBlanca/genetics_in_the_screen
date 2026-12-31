@@ -1,0 +1,118 @@
+{
+  "imdb_id": "tt0460745",
+  "entries": [
+    {
+      "code": "AC-H1",
+      "conflict": "whether blood or raising makes Frank Jesse's father",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "nature", "whose": "not_applicable", "at_stake": "the father is the one whose blood the child carries", "bearers": ["BU"], "acts": [11]},
+        {"value": "nurture", "whose": "not_applicable", "at_stake": "the father is the one who raised and loved her", "bearers": ["SU", "FR"], "acts": [14, 16]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "nurture",
+      "mode": "not_applicable",
+      "evidence": {"actions": [5, 6, 7, 8, 11, 14, 15, 16], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "pole_cites": [
+          {"relations": ["BU genetic_parent_of JE"], "abstract": ["ID"]},
+          {"relations": ["FR rearing_parent_of JE"], "abstract": []}
+        ]
+      }
+    },
+    {
+      "code": "MT-E3",
+      "conflict": "Frank between punishing and forgiving the betrayal the test revealed",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "punish", "whose": "not_applicable", "at_stake": "the betrayal answered: he stays away and goes after Buddy", "bearers": ["FR"], "acts": [7, 12]},
+        {"value": "help", "whose": "not_applicable", "at_stake": "the marriage and the family mended", "bearers": ["FR", "SU", "BU"], "acts": [13, 14, 15, 16]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_2",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {"actions": [2, 6, 7, 12, 13, 14, 15, 16], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": []},
+          {"relations": ["FR partner_of SU", "FR rearing_parent_of JE"], "abstract": []}
+        ],
+        "position": "wronged"
+      }
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Buddy's claim to his biological daughter against Frank's family",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "belonging", "whose": "kin", "at_stake": "Frank, Susan and Jesse kept as a family", "bearers": ["SU", "BU"], "acts": [13, 14]},
+        {"value": "belonging", "whose": "own", "at_stake": "Buddy's place as Jesse's father, with Susan", "bearers": ["BU"], "acts": [11]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [9, 11, 13, 14, 15], "dossier": ["I wish Jesse thought of me as her father. But all they do is love you."]},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {"relations": ["FR rearing_parent_of JE", "FR partner_of SU"], "abstract": []},
+          {"relations": ["BU genetic_parent_of JE"], "abstract": ["ID"]}
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "AC-H1: the claim is about what makes someone a father (a role by birth or by raising), not about character; pole 2 could be nurture+will, but Susan's reasons are the years of care",
+    "MT-E3: the infidelity itself is ordinary; on the thread because the chromosome diagnosis reveals it and genetic fatherhood is what it puts at stake",
+    "MT-E3, mode: dilemma is read from Frank acting on both poles in turn; no single scene of wavering is reported; alternative 'opposition'",
+    "MT-D1 against MT-B2 (Susan between two men's claims): D1 because the claim is Buddy's own; pole 1 'kin' stands for a family as a whole, not Buddy's relatives",
+    "Frank's attempt to kill Buddy (action 12): no MV-welfare; it fails, is followed by his rescue and is cited in MT-E3",
+    "Frank's inborn sterility: no NV, as the doctor calls the condition harmless and what he suffers from is the lost fatherhood",
+    "no MT-A2: the dossier does not say whether Susan knew before the test"
+  ],
+  "adjudication": [
+    {
+      "code": "MT-D1",
+      "conflict": "Buddy's claim to his biological daughter against Frank's family",
+      "issue": "code",
+      "analyst_1": "MT-B2, Susan standing between two claims of the same kind",
+      "analyst_2": "MT-D1, Buddy's own claim against Frank's family",
+      "decision": "MT-D1",
+      "reason": "Take away Buddy's own gain (his wooing of Susan and 'she's ours', action 11) and the conflict disappears, which M5 and M6 send to D1; nor are the husband and the old friend at the same distance from Susan, as B2 requires."
+    },
+    {
+      "code": "MT-D1",
+      "conflict": "Buddy's claim to his biological daughter against Frank's family",
+      "issue": "poles",
+      "analyst_1": "pole 1 whose partner, bearer SU; pole 2 whose one_person",
+      "analyst_2": "pole 1 whose kin, bearers SU and BU; pole 2 whose own",
+      "decision": "pole 1 whose kin, bearers SU and BU; pole 2 whose own",
+      "reason": "Under D1 the agent is Buddy, so the second good is his own and the first a family's as a whole; Buddy also acts for that family when he saves Frank and tells him that Susan loves him (action 13)."
+    },
+    {
+      "code": "MT-E3",
+      "conflict": "Frank between punishing and forgiving the betrayal the test revealed",
+      "issue": "poles",
+      "analyst_1": "help borne by FR",
+      "analyst_2": "help borne by FR, SU, BU",
+      "decision": "help borne by FR, SU, BU",
+      "reason": "Susan argues for mending the family (action 14) and Buddy rescues Frank and sends him back to her (action 13), so each acts for the pole in a described scene."
+    }
+  ]
+}

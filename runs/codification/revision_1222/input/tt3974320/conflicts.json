@@ -1,0 +1,223 @@
+{
+ "imdb_id": "tt3974320",
+ "entries": [
+  {
+   "code": "MT-A1",
+   "conflict": "rewriting Erik's genes to save him",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "the human genome and the mortal body left as given",
+     "bearers": [],
+     "acts": []
+    },
+    {
+     "value": "welfare",
+     "whose": "partner",
+     "at_stake": "Erik's life, threatened by cancer",
+     "bearers": [
+      "JU",
+      "ER",
+      "RE"
+     ],
+     "acts": [
+      4,
+      5
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "implicit",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     13
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "yes",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [
+       "JU partner_of ER"
+      ],
+      "abstract": [
+       "PR"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Erik's virus carrier puts humanity at risk",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "ER"
+   ],
+   "victims": [
+    "HU",
+    "JU"
+   ],
+   "acts": [
+    11
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "no_ending",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "PR",
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "our genes make us who we are",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "20,000 genes and three billion base pairs make us who we are",
+     "bearers": [],
+     "acts": [
+      1
+     ]
+    },
+    {
+     "value": "not_applicable",
+     "whose": "not_applicable",
+     "at_stake": "not_applicable",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nature",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1
+    ],
+    "dossier": [
+     "That make us into who we are."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": []
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MT-A1 rests on the catastrophe that follows from the making (the body attacking its new genes, the side effects); 'hubris' and 'Gods' are the interviewer's reading and are not used",
+  "MT-A1 mode: dilemma is possible, since Julia hesitates before proposing the serum, but no scene shows her torn over the order itself",
+  "the virus: MT-B3 (Erik's life against everyone's) considered; nobody but Erik accepts the risk to humanity, so MV-welfare",
+  "Erik's cancer not coded as NV: it only sets off the genetic act; his life is pole 2 of MT-A1",
+  "Rebecca's 'guinea pig' charge gives no MV-dignity: Erik agrees to the serum ('Do it')",
+  "AC-H1 rests on one line of the opening voice-over, contested by nothing; its speaker is not named, so pole 1 has no bearer"
+ ],
+ "adjudication": [
+  {
+   "code": "MT-A1",
+   "conflict": "rewriting Erik's genes to save him",
+   "issue": "mode",
+   "analyst_1": "opposition",
+   "analyst_2": "implicit",
+   "decision": "implicit",
+   "reason": "Rebecca objects to Erik being used as a guinea pig (action 7) and Julia to the virus (action 13): neither speaks for the received order against the cure, so only the catastrophe does (sheet §7, mode)."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "rewriting Erik's genes to save him",
+   "issue": "participants",
+   "analyst_1": "pole 1 bearers RE, JU (acts 7, 13); pole 2 bearers JU, ER",
+   "analyst_2": "pole 1 no bearers; pole 2 bearers JU, ER, RE",
+   "decision": "pole 1 no bearers, no acts; pole 2 bearers JU, ER, RE",
+   "reason": "Pole 1 follows from the mode; Rebecca is an agent of the modification that saves Erik (action 5)."
+  },
+  {
+   "code": "MT-A1",
+   "conflict": "rewriting Erik's genes to save him",
+   "issue": "evidence",
+   "analyst_1": "does not cite action 1",
+   "analyst_2": "cites action 1",
+   "decision": "action 1 cited",
+   "reason": "The fact coding reads the opening voice-over (action 1) as the work's argument on the idea ID, which pole 1 cites."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Erik's virus carrier puts humanity at risk",
+   "issue": "cited",
+   "analyst_1": "ID",
+   "analyst_2": "PR, ID",
+   "decision": "PR, ID",
+   "reason": "Erik argues for PR, changing people's genes, when he defends the virus (action 12)."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "our genes make us who we are",
+   "issue": "acts",
+   "analyst_1": "pole 1 acts: action 1",
+   "analyst_2": "pole 1 acts: none",
+   "decision": "pole 1 acts: action 1",
+   "reason": "The claim is made in the opening voice-over, which is action 1 itself (an argue by the_work)."
+  }
+ ]
+}

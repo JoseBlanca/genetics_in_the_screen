@@ -1,0 +1,202 @@
+{
+  "imdb_id": "tt1256118",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Rigdon's man-made smallpox hybrid, carelessly stored, kills six",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "RI"
+      ],
+      "victims": [
+        "VT",
+        "FI",
+        "RU",
+        "PU",
+        "RY",
+        "PB"
+      ],
+      "acts": [
+        1,
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          7,
+          11,
+          12,
+          13,
+          15
+        ],
+        "dossier": [
+          "I made a careless mistake Jacob"
+        ]
+      },
+      "other": {
+        "framing_disputed": "yes",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "PR"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Rigdon hides that the virus is his",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "RI"
+      ],
+      "victims": [
+        "HO"
+      ],
+      "acts": [
+        6
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          5,
+          6,
+          10,
+          11
+        ],
+        "dossier": [
+          "I'm sorry Jacob"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "redeemed",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KR"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-security",
+      "conflict": "Pulido holds the public hostage with the vials",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "PU"
+      ],
+      "victims": [
+        "PB",
+        "RI"
+      ],
+      "acts": [
+        9,
+        14
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          9,
+          14
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "none",
+        "vice": "terror",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": []
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare against MT-B3: Rigdon defends the research sincerely, but nobody the work does not condemn accepts the deaths as its cost; his good goes in claimed_good",
+    "MV-welfare: the careless storage (action 2) is an omission, the making an act; by_omission no covers the entry as a whole",
+    "MV-knowledge, outcome: he admits it only when confronted (defeated is the alternative); redeemed rests on the confession and \"I'm sorry Jacob\", whose object the subtitles do not show",
+    "MV-knowledge, victims: the wrongly suspected Guatemalan family is not a participant",
+    "No MV-received_order: \"something manmade\" names an origin, not a wrong in the making",
+    "No MT-D1 for Rachel's quarantine: nobody contests it, and she is released once the exposure proves to be chickenpox",
+    "No entry for Hood's lie to the public (action 4): nobody weighs its harm"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Rigdon's man-made smallpox hybrid, carelessly stored, kills six",
+      "issue": "participants",
+      "analyst_1": "victims without RY",
+      "analyst_2": "victims with RY",
+      "decision": "RY included",
+      "reason": "Rachel is confined because of the outbreak (action 7, caused by 3) and believed exposed; people put under threat by the wrong are victims."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Rigdon's man-made smallpox hybrid, carelessly stored, kills six",
+      "issue": "framing_disputed",
+      "analyst_1": "yes",
+      "analyst_2": "no",
+      "decision": "yes",
+      "reason": "The work stages the dispute in a scene: Rigdon defends the research for \"better vaccines\" and Hood answers \"You've killed six people\" (actions 12, 13)."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "Rigdon hides that the virus is his",
+      "issue": "participants",
+      "analyst_1": "victims HO, PB",
+      "analyst_2": "victim HO",
+      "decision": "HO",
+      "reason": "The only one shown deceived is Hood (action 6); no particular harm of the lie to the city is shown."
+    },
+    {
+      "code": "MV-security",
+      "conflict": "Pulido holds the public hostage with the vials",
+      "issue": "code",
+      "analyst_1": "MV-security, vice terror",
+      "analyst_2": "MV-welfare, vice greed",
+      "decision": "MV-security, vice terror",
+      "reason": "He \"holds the public hostage for his money\" (enrichment) and is stopped before he can expose the crowd (action 14): what is harmed is safety, and no life is taken."
+    },
+    {
+      "code": "MV-security",
+      "conflict": "Pulido holds the public hostage with the vials",
+      "issue": "participants",
+      "analyst_1": "victims PB, RI",
+      "analyst_2": "victim PB",
+      "decision": "PB, RI",
+      "reason": "Act 9, which both cite, is the demand of $75,000 made to Rigdon, who is under that threat (enrichment)."
+    }
+  ]
+}

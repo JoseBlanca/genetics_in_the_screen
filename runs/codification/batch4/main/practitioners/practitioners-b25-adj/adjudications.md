@@ -1,0 +1,5 @@
+- tt0830161, LIAM, Cal's descent, fate_as: c1 reward, c2 neither -> neither. His release (Suki's asking) and the reunion with Mai (freed by Cal's friends) are others' doing; the cannon is his, but this storyline turns on the family.
+- tt0830161, PAL, Palidor's graft, organisation: c1 independent, c2 heads -> independent. A private aim for his own body, unknown to the council; the sheet makes a private aim pursued from inside an organisation `independent`.
+- tt0830161, HAM, Palidor's graft, fate_as: c1 neither, c2 punishment -> punishment. He is drugged by Nara's friends ("a little taste of your own medicine") and forced with his own confession into the act he is deported for: his wrongs catch up with him.
+- tt0830161, DAM, Cal's descent, fate: c1 downfall, c2 not_shown -> downfall. The sources reach the end of the series; his attack fails, and a foiled plan is a downfall even if his own end is not told.
+- tt0830161, DAM, Cal's descent, fate_as: c1 neither, c2 not_shown -> neither. Follows from the fate; nothing presents the defeat as payment for the blood test or other deeds.

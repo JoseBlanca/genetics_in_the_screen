@@ -1,0 +1,146 @@
+{
+  "imdb_id": "tt0114746",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Peters releases the virus that kills almost all of humanity",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "PE"
+      ],
+      "victims": [
+        "HU",
+        "CO"
+      ],
+      "acts": [
+        11
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "received_order",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "PE works_under LG"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "Cole used by the scientists of the future to trace the virus",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "dignity",
+          "whose": "one_person",
+          "at_stake": "Cole's life as his own, not an instrument of the mission",
+          "bearers": [
+            "CO"
+          ],
+          "acts": [
+            7
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "the_many",
+          "at_stake": "a cure and the return to the surface for the survivors",
+          "bearers": [
+            "FU",
+            "JO"
+          ],
+          "acts": [
+            2
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          2,
+          7,
+          9,
+          10
+        ],
+        "dossier": [
+          "Not to volunteer could be a real mistake."
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [
+              "CO partner_of KR"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "CO works_under FU"
+            ],
+            "abstract": [
+              "KW"
+            ]
+          }
+        ],
+        "user_relation": "scientist"
+      }
+    }
+  ],
+  "doubts": [
+    "Genetic thread: the virus is only called man-made, with one line on 'D.N.A. viruses'; taken as a made virus, as the fact coding does.",
+    "MV-welfare, claimed_good: received_order (the planet against 'the excesses of the human race'); he never states a reason for the release itself.",
+    "MV-welfare: the theft of the strains is a step toward the release, so no MV-possession.",
+    "MT-C1 against MV-dignity: the scientists' purpose is taken as granted because humanity's ruin is shown as a loss and Cole himself pursues the mission; the threats would support a violation with claimed_good welfare.",
+    "MT-C1, answer: open, because the work leaves the scientists' motives and the mission's success unsettled.",
+    "No MV-received_order or MT-A1: Goines's Prometheus speech warns of a danger, and the virus's makers are never shown."
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Peters releases the virus that kills almost all of humanity",
+      "issue": "participants",
+      "analyst_1": "victims HU, CO, KR",
+      "analyst_2": "victims HU, CO",
+      "decision": "victims HU, CO",
+      "reason": "Railly's coded harm is the loss of Cole to a shot fired by airport security (fact action 10), not to the release (action 11), while Cole himself lives in the world the virus ruined."
+    },
+    {
+      "code": "MT-C1",
+      "conflict": "Cole used by the scientists of the future to trace the virus",
+      "issue": "poles",
+      "analyst_1": "pole 1 whose: own",
+      "analyst_2": "pole 1 whose: one_person",
+      "decision": "pole 1 whose: one_person",
+      "reason": "The acting side of the use is the scientists, who select and send Cole (fact action 2), and pole 2 (the_many) is already named from their side; for them he is one unrelated person."
+    }
+  ]
+}

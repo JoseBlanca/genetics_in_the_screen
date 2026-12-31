@@ -1,0 +1,123 @@
+{
+  "imdb_id": "tt1871717",
+  "entries": [
+    {
+      "code": "MV-knowledge",
+      "conflict": "Adam hides the hamster's death from Echo with a clone",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "AD"
+      ],
+      "victims": [
+        "EC"
+      ],
+      "acts": [
+        1,
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "deceit",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CL shares_genome_with HA"
+          ],
+          "abstract": [
+            "KC"
+          ]
+        }
+      }
+    },
+    {
+      "code": "AC-G2",
+      "conflict": "can a clone stand in for Echo's hamster? No: it is another",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "body",
+          "whose": "not_applicable",
+          "at_stake": "a genetically identical hamster is exactly the same",
+          "bearers": [
+            "AD"
+          ],
+          "acts": [
+            1,
+            3
+          ]
+        },
+        {
+          "value": "mind",
+          "whose": "not_applicable",
+          "at_stake": "her own hamster is the one she had, not its copy",
+          "bearers": [
+            "EC"
+          ],
+          "acts": [
+            9
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "not_applicable",
+      "borne_out": "pole_2",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "situation": "copy",
+        "pole_cites": [
+          {
+            "relations": [
+              "CL shares_genome_with HA",
+              "CL continues HA"
+            ],
+            "abstract": []
+          },
+          {
+            "relations": [],
+            "abstract": []
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "MV-knowledge: a light sitcom lie by a sympathetic protagonist; coded because it drives the plot and Echo is hurt on learning it; MT-D1 rejected, since nobody defends the lie",
+    "MV-knowledge outcome: defeated, as a confession forced by events with no regret stated; the happy ending makes the cost small",
+    "AC-G2: thin, because Adam means to deceive rather than to argue identity, and the being is a pet; coded because the plot tests the replacement and ends with two different hamsters",
+    "AC-G2 pole 2: Echo's question 'Where's my hamster?' has no act of her own in the facts, so only her keeping the clone as a friend for her hamster is cited",
+    "the giant clone's rampage is not an entry: only assignments are lost, for laughs, and the episode blames the growth hormones and not the cloning (no MT-A1)",
+    "the sample apparently taken from Echo is a closing gag with no harm weighed: no entry"
+  ]
+}

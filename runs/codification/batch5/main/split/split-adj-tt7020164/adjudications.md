@@ -1,0 +1,4 @@
+# tt7020164, The Fatal Mission: differences settled
+
+- **The weapon of the Kachin Hills, and with it the basis:** splitter 1 made it a second arc (episodes 41 and 43; basis units); splitter 2 left it out as setting only (basis whole). Chosen: splitter 2. The biological part is one phrase in episode 41, no organism is named, the deaths come from "a leak of high energy", and the finale mentions no germ; one genetic story remains, so the basis is whole.
+- **Episode 41 in the Tengchong story:** splitter 1 put it in, for Kamio's death; splitter 2 left it out (its alternative arc ends at episode 35). Chosen: splitter 2. The conflict over the experiments ends in episode 35 (programme removed, laboratory buried, prisoners freed); Kamio's death is a battle scene with no germ at stake. With basis whole no episode list is recorded, so this stands as a doubt.

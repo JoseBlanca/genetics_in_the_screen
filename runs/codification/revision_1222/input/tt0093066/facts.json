@@ -1,0 +1,1255 @@
+{
+ "imdb_id": "tt0093066",
+ "title": "G.I. Joe: The Movie",
+ "coder": "facts-b04-c1",
+ "central_conflict": "The ruler of a hidden prehistoric civilization uses the terrorist army he secretly steers, and its genetically made emperor, to rain mutating spores on the Earth and reduce humankind to beasts, and a military team must stop him in time.",
+ "units": [],
+ "coding_basis": "complete",
+ "amendments": [
+  {
+   "field": "genetics_summary",
+   "problem": "omits that Cobra Commander was himself a scientist",
+   "quote": "Cobra Commander, exposed to the spores, mutates irreversibly into a snake",
+   "replacement": "Cobra Commander, once a Cobra-La nobleman and scientist of biological weapons disfigured in a laboratory accident, is exposed to the spores as a punishment and mutates irreversibly into a snake."
+  }
+ ],
+ "proposals": [
+  {
+   "slot": "kind",
+   "term": "fungus",
+   "definition": "a fungus that is neither a plant nor a microbe in the story",
+   "why": "giant fungi whose spore pods will \"degenerate all organisms they touch\""
+  }
+ ],
+ "doubts": [
+  {
+   "where": "action 2, agents",
+   "chosen": "Mindbender, instigated by Golobulus",
+   "alternative": "contested: Mindbender or Golobulus",
+   "why": "both claim the making; Mindbender did it with an implanted idea and skill"
+  },
+  {
+   "where": "action 1",
+   "chosen": "use, unaware",
+   "alternative": "part of action 2",
+   "why": "no act fits putting an idea and a skill into a mind"
+  },
+  {
+   "where": "the spores' technique",
+   "chosen": "contagion, evolution",
+   "alternative": "mutagenesis",
+   "why": "spores change those they touch and make them 'primitive', but they do not spread from host to host"
+  },
+  {
+   "where": "action 9",
+   "chosen": "coded, agent G.I. Joe",
+   "alternative": "agent not_stated",
+   "why": "the sources say Cobra-La is destroyed as the Joes storm it, not by whom"
+  },
+  {
+   "where": "ideas",
+   "chosen": "none listed",
+   "alternative": "natural_order or mind",
+   "why": "no idea about heredity is put to the test; the characters only claim the work"
+  },
+  {
+   "where": "kind of the people of Cobra-La",
+   "chosen": "human",
+   "alternative": "contested",
+   "why": "a prehistoric civilization that sets itself apart from humans; Cobra Commander says 'I was a man!'"
+  }
+ ],
+ "participants": [
+  {
+   "id": "GO",
+   "name": "Golobulus",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "loss"
+    }
+   ],
+   "evidence": [
+    "Golobulus, ruler of Cobra-La, explains that it was a prehistoric civilization driven into hiding by an ice age"
+   ]
+  },
+  {
+   "id": "CL",
+   "name": "Cobra-La",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "loss"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "MB",
+   "name": "Doctor Mindbender",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "SE",
+   "name": "Serpentor",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "engineered",
+   "genetic_status": [
+    "trait_variant"
+   ],
+   "variant_origin": "induced",
+   "knows_origin": "no",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "changes": [
+    {
+     "trait": "knows_origin",
+     "value": "yes",
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "Serpentor, Cobra's emperor, was made by genetic engineering",
+    "It was I who created you, Serpentor."
+   ]
+  },
+  {
+   "id": "CB",
+   "name": "Cobra",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "CC",
+   "name": "Cobra Commander",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting",
+   "changes": [
+    {
+     "trait": "origin",
+     "value": "altered",
+     "after": 5,
+     "because_of": [
+      5
+     ]
+    },
+    {
+     "trait": "kind",
+     "value": [
+      "animal"
+     ],
+     "after": 5,
+     "because_of": [
+      5
+     ]
+    },
+    {
+     "trait": "mind",
+     "value": "sentient",
+     "after": 5,
+     "because_of": [
+      5
+     ]
+    }
+   ],
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "transformation"
+    }
+   ],
+   "evidence": [
+    "Cobra Commander is himself described as a scientist of biological weapons disfigured in a laboratory accident",
+    "loses sentience and slithers away"
+   ]
+  },
+  {
+   "id": "LE",
+   "name": "history's most powerful leaders",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "SP",
+   "name": "the mutative fungi and their spores",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "plant"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "engineered",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "non_sentient",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "giant fungi whose spore pods will \"degenerate all organisms they touch\""
+   ]
+  },
+  {
+   "id": "GJ",
+   "name": "G.I. Joe",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "FA",
+   "name": "Lt. Falcon",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "HU",
+   "name": "humanity",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "mixed",
+   "sex": "mixed",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "BE",
+   "name": "the Broadcast Energy Transmitter",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "thing"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "PR",
+   "name": "the spore weapon project",
+   "units": [
+    "not_applicable"
+   ],
+   "kind": [
+    "thing"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": []
+  },
+  {
+   "id": "OR",
+   "name": "who really made Serpentor",
+   "units": [
+    "not_applicable"
+   ],
+   "abstract": "knowledge"
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MB",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "I implanted the idea and skill in Doctor Mindbender's rather pedestrian brain with this, a psychic motivator.",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "after Cobra Commander's failures Golobulus inspired Doctor Mindbender to create Serpentor through dream manipulation"
+    }
+   ],
+   "backstory": "yes",
+   "purpose": [
+    "acquire",
+    "control"
+   ],
+   "motive": [
+    "power"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GO"
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "MB"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "ability",
+    "behaviour"
+   ],
+   "patients": [
+    {
+     "id": "SE",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "LE",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Serpentor is the product of my genetic engineering!",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "we combed the tombs of history's most powerful leaders for DNA!"
+    }
+   ],
+   "backstory": "yes",
+   "caused_by": [
+    1
+   ],
+   "expression": "not_shown",
+   "purpose": [
+    "control"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "GO"
+   ],
+   "beneficiary": [
+    "CB",
+    "GO"
+   ],
+   "unit": "not_applicable",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "GO",
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "ability"
+   ],
+   "patients": [
+    {
+     "id": "SP",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Behold, the culmination of centuries! The ultimate fruit of hypergenetic manipulation, a weapon no enemy can withstand!",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "swore to exterminate humanity to recover the planet"
+    }
+   ],
+   "backstory": "yes",
+   "expression": "as_predicted",
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CL"
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique": [
+    "none"
+   ],
+   "trait": [
+    "identity"
+   ],
+   "patients": [
+    {
+     "id": "SE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "MB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "OR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "It was I who created you, Serpentor.",
+   "evidence_extra": [],
+   "stance": "not_applicable",
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "inform",
+    "control"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GO"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "technique": [
+    "contagion",
+    "evolution"
+   ],
+   "trait": [
+    "whole_genome",
+    "appearance",
+    "intelligence"
+   ],
+   "patients": [
+    {
+     "id": "CC",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "he punishes Cobra Commander by exposing him to the spores, which slowly turn him into a snake",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "the spores will degenerate all organisms they touch, mutating them into primitive, incompetent life forms"
+    },
+    {
+     "slot": "consent",
+     "quote": "sentences Cobra Commander for \"failure\" and has him exposed to the spores"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "expression": "as_predicted",
+   "purpose": [
+    "punish"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SE",
+    "CB"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "GJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Cobra steals the BET",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "enlists Serpentor to lead Cobra in an attempt to steal the Broadcast Energy Transmitter (BET)"
+    },
+    {
+     "slot": "purpose",
+     "quote": "use the BET to hatch them, dooming humanity"
+    }
+   ],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "acquire",
+    "weapon"
+   ],
+   "motive": [
+    "orders"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "GO"
+   ],
+   "beneficiary": [
+    "CL"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "GO",
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique": [
+    "contagion",
+    "evolution"
+   ],
+   "trait": [
+    "whole_genome",
+    "intelligence"
+   ],
+   "patients": [
+    {
+     "id": "HU",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "SP",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Golobulus plans to launch pods of mutative spores into space and use the BET to hatch them, dooming humanity",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "Those orbiting pods contain degenerative spores"
+    },
+    {
+     "slot": "purpose",
+     "quote": "reduce the entire human race into mindless beasts"
+    }
+   ],
+   "caused_by": [
+    3,
+    6
+   ],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "CL"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FA",
+    "GJ"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "whole_genome",
+    "intelligence"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SP",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "GO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Falcon reconfigures the BET to incinerate the spore pods in space",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "HU"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "GJ",
+    "FA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "GO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Escapes at the end while Cobra-La is destroyed",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Lt. Falcon, the Renegades and the rookie Joes storm Cobra-La"
+    }
+   ],
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "HU"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ],
+   "motive": [
+    "not_stated"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "GO",
+   "relation": "member_of",
+   "b": "CL",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Golobulus, ruler of Cobra-La"
+  },
+  {
+   "a": "CC",
+   "relation": "member_of",
+   "b": "CL",
+   "known_at_start": "secret_to_others",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Cobra Commander is a Cobra-La citizen sent out to conquer Earth"
+  },
+  {
+   "a": "SE",
+   "relation": "member_of",
+   "b": "CB",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Serpentor, Cobra's emperor"
+  },
+  {
+   "a": "MB",
+   "relation": "member_of",
+   "b": "CB",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "At his trial Cobra Commander calls on \"Doctor Mindbender\" among others to defend him"
+  },
+  {
+   "a": "SE",
+   "relation": "works_under",
+   "b": "GO",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [
+    {
+     "status": "begins",
+     "after": 3,
+     "because_of": "not_stated"
+    }
+   ],
+   "evidence": "enlists Serpentor to lead Cobra in an attempt to steal the Broadcast Energy Transmitter"
+  },
+  {
+   "a": "FA",
+   "relation": "member_of",
+   "b": "GJ",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "Lt. Falcon, the Renegades and the rookie Joes storm Cobra-La"
+  },
+  {
+   "a": "LE",
+   "relation": "genetic_source_of",
+   "b": "SE",
+   "known_at_start": "known",
+   "revealed_late": "no",
+   "changes": [],
+   "evidence": "we combed the tombs of history's most powerful leaders for DNA!"
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "clandestine",
+  "access": "imposed",
+  "realism": "impossible",
+  "register": [
+   "dramatic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ }
+}

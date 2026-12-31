@@ -1,0 +1,139 @@
+{
+  "imdb_id": "tt0840304",
+  "entries": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Marks secretly speeds up the spiders' growth and they kill",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MA"],
+      "victims": ["LT", "CV", "SO", "DH", "FS", "MA"],
+      "acts": [2],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [2, 3, 4, 5, 6, 9, 10, 11, 14, 17], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "recklessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["LT works_under MA", "SO works_under MA"], "abstract": ["KG", "PR"]}
+      }
+    },
+    {
+      "code": "MT-A1",
+      "conflict": "engineering the spiders as playing God, against the lives they would save",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {"value": "received_order", "whose": "god", "at_stake": "creatures not to be remade further", "bearers": ["SO"], "acts": [8]},
+        {"value": "welfare", "whose": "group", "at_stake": "soldiers' lives, by armour and weapons from the silk", "bearers": ["SO", "MA"], "acts": [1, 11]}
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {"actions": [1, 2, 5, 8, 11, 14, 17, 19], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "no",
+        "pole_cites": [
+          {"relations": [], "abstract": ["ID"]},
+          {"relations": [], "abstract": ["PR"]}
+        ]
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "Marks turns on Dash and Sommers to save the programme",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": ["MA"],
+      "victims": ["DH", "SO"],
+      "acts": [15, 16],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [11, 13, 14, 15, 16, 17], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": ["SO works_under MA", "BK works_under MA"], "abstract": ["PR"]}
+      }
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the government covers up what killed the people at the resort",
+      "unit": "not_applicable",
+      "centrality": "secondary",
+      "poles": [],
+      "violator": ["AG"],
+      "victims": ["SO", "DH", "FS", "JO", "CV"],
+      "acts": [19, 20],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {"actions": [13, 19, 20], "dossier": []},
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "welfare",
+        "vice": "cover-up",
+        "by_omission": "no",
+        "outcome": "prevails",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {"relations": [], "abstract": ["KS"]}
+      }
+    }
+  ],
+  "doubts": [
+    "MV-welfare (growth): Sommers calls herself as responsible as anyone, but the work lays the deaths on Marks's secret acceleration; she is not listed as violator",
+    "MV-welfare (growth): the facts code the growth as a non-genetic treatment; on the thread because the killers are engineered beings",
+    "MT-A1 against MV-received_order: A1 because Sommers, a heroine who took part in the making, defends the project as 'designed to save lives'; if only Marks's further step is meant, MV-received_order with vice hubris",
+    "MT-A1, mode: Sommers bears both poles but is not shown torn before acting: opposition",
+    "MV-welfare (Marks turns on them): the order to arrest Sommers could be MV-freedom, but it is stopped and serves the same aim; the attack on Dash may be revenge for the blast (claimed_good esteem)",
+    "MV-knowledge: the agent gives no reason; claimed_good is that of the programme the cover-up protects"
+  ],
+  "adjudication": [
+    {
+      "code": "MV-welfare",
+      "conflict": "Marks secretly speeds up the spiders' growth and they kill",
+      "issue": "participants",
+      "analyst_1": "victims LT, CV, SO, DH, FS, MA",
+      "analyst_2": "victims LT, CV, SO",
+      "decision": "victims LT, CV, SO, DH, FS, MA",
+      "reason": "Dash is attacked and flees, Frank is nearly killed (dossier; action 10), and Marks is killed by a spider he changed (action 17): the sheet counts people put in danger and a wrongdoer killed by their own creation."
+    },
+    {
+      "code": "MT-A1",
+      "conflict": "engineering the spiders as playing God, against the lives they would save",
+      "issue": "poles",
+      "analyst_1": "pole 1 whose god; pole 2 whose group",
+      "analyst_2": "pole 1 whose nature; pole 2 whose strangers",
+      "decision": "pole 1 whose god; pole 2 whose group",
+      "reason": "Sommers's own words are 'We were already playing God' (action 8), and the lives to be saved are those of soldiers as a kind, among whom Marks fought (enrichment)."
+    },
+    {
+      "code": "MV-knowledge",
+      "conflict": "the government covers up what killed the people at the resort",
+      "issue": "participants",
+      "analyst_1": "victims SO, DH, CV",
+      "analyst_2": "victims SO, DH, FS, JO, CV",
+      "decision": "victims SO, DH, FS, JO, CV",
+      "reason": "The agent demands that the survivors keep quiet (action 20), and Frank and Johnny are survivors in the dossier as Sommers and Dash are."
+    }
+  ]
+}

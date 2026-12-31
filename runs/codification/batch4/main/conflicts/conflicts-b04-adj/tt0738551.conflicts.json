@@ -1,0 +1,193 @@
+{
+ "imdb_id": "tt0738551",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Diana's reckless clone escapes and kills",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "DI"
+   ],
+   "victims": [
+    "PO",
+    "EL",
+    "CL"
+   ],
+   "acts": [
+    3,
+    5
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "GC"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-dignity",
+   "conflict": "a girl copied from stolen blood to be the source of an antitoxin",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "DI"
+   ],
+   "victims": [
+    "CL",
+    "EL"
+   ],
+   "acts": [
+    2,
+    3,
+    6
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "exploitation",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "EL genetic_source_of CL",
+      "CL shares_genome_with EL",
+      "SU works_under DI"
+     ],
+     "abstract": []
+    }
+   }
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "the clone is drawn to the one she came from",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [
+    {
+     "value": "nature",
+     "whose": "not_applicable",
+     "at_stake": "a creature seeks to reunite with its source",
+     "bearers": [
+      "CL"
+     ],
+     "acts": [
+      11
+     ]
+    },
+    {
+     "value": "not_applicable",
+     "whose": "not_applicable",
+     "at_stake": "not_applicable",
+     "bearers": [],
+     "acts": []
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "not_applicable",
+   "borne_out": "nature",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     11,
+     13
+    ],
+    "dossier": [
+     "You were the source of her life, Elizabeth. Her beginning."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "pole_cites": [
+     {
+      "relations": [
+       "EL genetic_source_of CL"
+      ],
+      "abstract": [
+       "SO"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "MV-received_order not coded: Dennis's objections ('dangerous game', 'never should have interfered with its DNA structure') are about danger and loss of control, not a wrong in itself",
+  "claimed_good welfare: an antitoxin for her people; security (ending the war) was the alternative. Not granted: only Diana's side argues for it",
+  "the policeman's killing is evidence of Diana's wrong: whether the clone deliberates is not stated",
+  "Diana's outcome: defeated because the clone is lost and the plan fails; she herself is not punished",
+  "MV-freedom for the clone's confinement not coded: she escapes, but no one in the work weighs her captivity",
+  "the woman who supplies the blood is not a violator: Diana holds her husband",
+  "AC-H1: the claim is voiced in a closing scene by an unnamed speaker (act 13), so the pole cites the clone's own act",
+  "AC-G2 not coded: 'That's not Elizabeth' identifies the double and asks nothing"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Diana's reckless clone escapes and kills",
+   "issue": "participants",
+   "analyst_1": "victims PO, EL, CL",
+   "analyst_2": "victims PO, EL",
+   "decision": "victims PO, EL, CL",
+   "reason": "The clone too dies of the failed experiment ('both' destroyed; fact 12, life harm caused by her escape), and §7 lists everyone the work shows harmed by the wrong."
+  },
+  {
+   "code": "AC-H1",
+   "conflict": "the clone is drawn to the one she came from",
+   "issue": "participants",
+   "analyst_1": "pole 1 without bearers or acts",
+   "analyst_2": "pole 1 bearers CL, acts 11",
+   "decision": "bearers CL, acts 11",
+   "reason": "The clone acts for the pole in the story: she finds Elizabeth, spares her and saves her life (fact 11), which the closing line explains by the pull of the source."
+  }
+ ]
+}

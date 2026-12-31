@@ -1,0 +1,190 @@
+{
+ "imdb_id": "tt5258074",
+ "entries": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Miller has the creature stolen for profit and it kills",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "MR",
+    "OM",
+    "MC"
+   ],
+   "victims": [
+    "LT",
+    "RY",
+    "TE"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     6,
+     8,
+     9,
+     10,
+     12
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "MC works_under MR",
+      "MR member_of OM",
+      "MR works_under PR"
+     ],
+     "abstract": [
+      "KO"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-security",
+   "conflict": "the theft of the bred weapon risks war with the Sharak Ti",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "MR",
+    "OM",
+    "MC"
+   ],
+   "victims": [
+    "PR"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     3,
+     8,
+     9
+    ],
+    "dossier": [
+     "You mean to tell me that you hijacked a hostile alien vessel for profit?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "lawlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "MC works_under MR",
+      "MR member_of OM",
+      "MR works_under PR"
+     ],
+     "abstract": [
+      "KO"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "claimed_good: welfare from Miller's 'using alien DNA to benefit ours'; the same line dwells on the pay, so none is the alternative",
+  "MV-welfare, outcome: Miller is dismissed and abandoned to the creature, his death not stated; the mercenaries are killed",
+  "MV-security: the people of Earth, also at risk of war, are not a participant; the President stands for them",
+  "MV-security, vice: lawlessness is the closest listed; greed is listed under welfare",
+  "the Sharak Ti breeding a living weapon: no entry; alternative a secondary MV-welfare",
+  "the team leaving Miller to the creature: no entry, nothing shows the work condemning it"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-welfare",
+   "conflict": "Miller has the creature stolen for profit and it kills",
+   "issue": "participants",
+   "analyst_1": "violators MR, MC",
+   "analyst_2": "violators MR, OM, MC",
+   "decision": "MR, OM, MC",
+   "reason": "The dossier says the mercenaries were hired by Omni Tech, Miller's company; the company that commissions the wrong is a violator even off screen (§7)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Miller has the creature stolen for profit and it kills",
+   "issue": "participants",
+   "analyst_1": "victims LT, RY, TE, MC",
+   "analyst_2": "victims LT, RY, TE",
+   "decision": "LT, RY, TE",
+   "reason": "The mercenaries are killed by Ryker's team (fact 5), not by the creature they stole."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Miller has the creature stolen for profit and it kills",
+   "issue": "evidence",
+   "analyst_1": "actions 2, 3, 6, 8, 9, 10, 12; no quote",
+   "analyst_2": "actions 3, 6, 8, 9, 10, 12; one quote",
+   "decision": "actions 3, 6, 8, 9, 10, 12; no quote",
+   "reason": "The breeding (2) is not Miller's act, and fact 8 already shows his motive, so no quote is needed (§8)."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Miller has the creature stolen for profit and it kills",
+   "issue": "cited",
+   "analyst_1": "MC works_under MR, MR member_of OM",
+   "analyst_2": "the same and MR works_under PR",
+   "decision": "with MR works_under PR",
+   "reason": "The President's dismissal of Miller is part of the outcome."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "the Sharak Ti breed a living weapon",
+   "issue": "presence",
+   "analyst_1": "no entry (only a doubt)",
+   "analyst_2": "MV-welfare, secondary",
+   "decision": "dropped",
+   "reason": "The makers never appear, a character only says they 'seem to have' made it, and the dossier shows no judgement of their making; the deaths are laid to Miller's theft (thresholds, MV: a named, shown violator the work condemns)."
+  },
+  {
+   "code": "MV-security",
+   "conflict": "the theft of the bred weapon risks war with the Sharak Ti",
+   "issue": "code",
+   "analyst_1": "MV-security, victim PR",
+   "analyst_2": "MV-possession, victim ST",
+   "decision": "MV-security, victim PR",
+   "reason": "What the work weighs in the hijack is the danger of war (the mission 'before war breaks out', 'The Sharak Ti are coming for it', the reporter's question), and nobody weighs the owners' loss."
+  },
+  {
+   "code": "MV-security",
+   "conflict": "the theft of the bred weapon risks war with the Sharak Ti",
+   "issue": "vice",
+   "analyst_1": "not_stated",
+   "analyst_2": "theft (under MV-possession)",
+   "decision": "lawlessness",
+   "reason": "A cabinet member secretly hijacking a foreign vessel is a crime that puts the peace at risk, the appendix's form of MV-security; theft goes with the code dropped."
+  },
+  {
+   "code": "MV-security",
+   "conflict": "the theft of the bred weapon risks war with the Sharak Ti",
+   "issue": "participants",
+   "analyst_1": "violators MR, MC",
+   "analyst_2": "violators MR, MC",
+   "decision": "MR, OM, MC",
+   "reason": "It is the same commissioned hijack as in the MV-welfare entry, so the same company is responsible."
+  }
+ ]
+}

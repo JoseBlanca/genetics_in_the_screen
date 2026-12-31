@@ -1,0 +1,184 @@
+{
+ "imdb_id": "tt15048024",
+ "entries": [
+  {
+   "code": "MT-A1",
+   "conflict": "changing a shark's genes to obtain a cancer drug",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [
+    {
+     "value": "received_order",
+     "whose": "nature",
+     "at_stake": "the shark's nature left unchanged, beyond human control",
+     "bearers": [
+      "YX"
+     ],
+     "acts": [
+      1
+     ]
+    },
+    {
+     "value": "welfare",
+     "whose": "strangers",
+     "at_stake": "a cure for cancer patients",
+     "bearers": [
+      "YX",
+      "QC",
+      "LS"
+     ],
+     "acts": [
+      2,
+      3,
+      10
+     ]
+    }
+   ],
+   "violator": [],
+   "victims": [],
+   "acts": [],
+   "answer": "pole_1",
+   "borne_out": "not_applicable",
+   "mode": "opposition",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     5,
+     10,
+     11
+    ],
+    "dossier": [
+     "It was meant to save patients, but..."
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "remainder": "no",
+    "pole_cites": [
+     {
+      "relations": [],
+      "abstract": [
+       "ID"
+      ]
+     },
+     {
+      "relations": [],
+      "abstract": []
+     }
+    ]
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Qian orders the risky experiment despite the warnings",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "QC"
+   ],
+   "victims": [
+    "LS",
+    "IP"
+   ],
+   "acts": [
+    3
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     1,
+     2,
+     3,
+     5,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "welfare",
+    "vice": "recklessness",
+    "by_omission": "no",
+    "outcome": "unpunished",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "YX works_under QC",
+      "LS works_under QC"
+     ],
+     "abstract": [
+      "ID"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Qian keeps the killer shark alive for profit, as a weapon",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "QC"
+   ],
+   "victims": [
+    "IP",
+    "SY",
+    "YX"
+   ],
+   "acts": [
+    8,
+    9
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "dossier": [
+     "So you think humans are not as important as this monster?"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "QC member_of CO"
+     ],
+     "abstract": [
+      "PR"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "MT-A1 against MV-received_order: nobody calls the making wrong in itself; MT-A1 by the catastrophe that follows from it and because Ye Xin, whom the work does not condemn, defends the medical aim",
+  "MT-A1, pole 1: Ye Xin's warning is about danger as much as about nature; she bears the pole because the facts tie the warning to the idea that genetic modification cannot be controlled; mode implicit is the alternative",
+  "MT-A1: Ye Xin holds both poles, but Qian decides and is not torn, so opposition and not dilemma",
+  "two MV-welfare by Qian: separate aims staged apart (the drug rushed for investors; the escaped shark kept as a weapon)",
+  "first MV-welfare, outcome: Qian's fate is not told; the deaths stand and were not intended, so unpunished",
+  "second MV-welfare, outcome: defeated because no capture succeeds and no weapon is made; whether the shark dies is not clear",
+  "second MV-welfare, claimed_good: he also says the shark can save more people (line unlabelled), but for the weapon he names only money",
+  "the company (CO) is not listed as violator: it acts only through Qian",
+  "no AC-H1: the shark is not treated as a person"
+ ]
+}

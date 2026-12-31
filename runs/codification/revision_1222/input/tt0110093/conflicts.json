@@ -1,0 +1,230 @@
+{
+ "imdb_id": "tt0110093",
+ "entries": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "Chess hides that LDF causes cancer",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CH"
+   ],
+   "victims": [
+    "PU"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "cover-up",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "BK works_under CH"
+     ],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Chess has the whistle-blower and witnesses killed",
+   "unit": "not_applicable",
+   "centrality": "central",
+   "poles": [],
+   "violator": [
+    "CH",
+    "VA"
+   ],
+   "victims": [
+    "BK",
+    "BM",
+    "PB",
+    "SP"
+   ],
+   "acts": [
+    7,
+    8
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "dossier": []
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "ruthlessness",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [
+      "VA works_under CH",
+      "BK works_under CH"
+     ],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Chess knowingly sells a hormone that causes cancer",
+   "unit": "not_applicable",
+   "centrality": "secondary",
+   "poles": [],
+   "violator": [
+    "CH"
+   ],
+   "victims": [
+    "PU"
+   ],
+   "acts": [
+    4
+   ],
+   "answer": "not_applicable",
+   "borne_out": "not_applicable",
+   "mode": "not_applicable",
+   "evidence": {
+    "actions": [
+     2,
+     3,
+     4,
+     11
+    ],
+    "dossier": [
+     "You can't put a label on a carton of milk, 'This product has been known to cause cancer in laboratory animals.'"
+    ]
+   },
+   "other": {
+    "framing_disputed": "no",
+    "claimed_good": "none",
+    "vice": "greed",
+    "by_omission": "no",
+    "outcome": "defeated",
+    "outcomes": {},
+    "torn": "no",
+    "cites": {
+     "relations": [],
+     "abstract": [
+      "K1"
+     ]
+    }
+   }
+  }
+ ],
+ "doubts": [
+  "on the thread: LDF is a genetically engineered product; the cancer risk comes from the made product, and the cover-up and the murders hide that risk (a cover-up that kills a witness → MV-knowledge and MV-welfare, sheet §6.1)",
+  "claimed_good none for both (revision): the company's profit and standing, money for its own sake; welfare only if the mortgaged company were read as a need",
+  "two MV-welfare entries, one per aim: the murders protect the secret (ruthlessness); the hiding of the cancer finding is merged into the sale (greed), its only aim (revision)",
+  "Chess's fate is given only as exposure, Vargas is killed: both read as defeated",
+  "'Franken-cow' and the tour guide's 'fine-tuning Mother Nature' are a quip and a sales line, not the making named wrong in itself: no MV-received_order",
+  "Hervey's going along with faked results is only the reporters' theory: no MV-integrity; lab animals given cancer (2): no one weighs it"
+ ],
+ "adjudication": [
+  {
+   "code": "MV-knowledge",
+   "conflict": "Chess hides that LDF causes cancer",
+   "issue": "evidence",
+   "analyst_1": "actions 3, 4, 5, 6, 9, 11",
+   "analyst_2": "actions 2, 3, 4, 5, 6, 9, 11",
+   "decision": "actions 2, 3, 4, 5, 6, 9, 11",
+   "reason": "Action 2 is the test that produced the hidden finding K1 ('the hidden test results showing that LDF causes cancer in lab animals are the secret behind the murders', dossier), so it belongs among the evidence."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Chess has the whistle-blower and witnesses killed",
+   "issue": "cited",
+   "analyst_1": "relations VA works_under CH, BK works_under CH; abstract K1",
+   "analyst_2": "relations VA works_under CH; abstract none",
+   "decision": "relations VA works_under CH, BK works_under CH; abstract K1",
+   "reason": "Chess kills Beekman, his own researcher, because he 'was gonna blow the whistle' about K1 (enrichment), so both the employment relation and the hidden finding are what the entry rests on."
+  },
+  {
+   "code": "MV-welfare",
+   "conflict": "Chess knowingly sells a hormone that causes cancer",
+   "issue": "evidence",
+   "analyst_1": "actions 2, 3, 4, 11; quote Willy's 'You can't put a label on a carton of milk...'",
+   "analyst_2": "actions 3, 4, 11; quote 'both newspapers run the story of Chess knowingly selling...'",
+   "decision": "analyst 1's actions and quote",
+   "reason": "Willy's carton line (enrichment) shows him choosing to sell despite the cancer finding, which no fact slot carries, while the newspaper sentence is already action 11's evidence (sheet §8: quote only what the facts do not show)."
+  }
+ ],
+ "revision": [
+  {
+   "rule": 1,
+   "change": "merged",
+   "entries": [
+    "MV-welfare: Chess knowingly sells a hormone that causes cancer",
+    "MV-knowledge: Chess hides that LDF causes cancer"
+   ],
+   "field": "",
+   "before": "two entries: MV-knowledge (central, vice cover-up) and MV-welfare (secondary, vice greed)",
+   "after": "one MV-welfare entry 'Chess hides that LDF causes cancer to sell it', central, vice greed, evidence 2, 3, 4, 5, 6, 9, 11",
+   "reason": "Chess hides the cancer finding only so the hormone can be sold ('You can't put a label on a carton of milk...', 'It had to fly!'), so the cover-up is a step toward the sale; the murders keep their own entry, having their own aim of silencing the whistle-blower and witnesses."
+  },
+  {
+   "rule": 7,
+   "change": "field",
+   "entries": [
+    "MV-welfare: Chess has the whistle-blower and witnesses killed"
+   ],
+   "field": "other.claimed_good",
+   "before": "welfare",
+   "after": "none",
+   "reason": "Chess's motive is the company's profit ('$1 billion a year', LDF 'could put them right back on top', 'I mortgaged our company's future in this thing'): money for its own sake, not shown serving a need."
+  },
+  {
+   "rule": 7,
+   "change": "field",
+   "entries": [
+    "MV-welfare: Chess hides that LDF causes cancer to sell it"
+   ],
+   "field": "other.claimed_good",
+   "before": "welfare",
+   "after": "none",
+   "reason": "Chess's motive is the company's profit ('$1 billion a year', LDF 'could put them right back on top', 'I mortgaged our company's future in this thing'): money for its own sake, not shown serving a need."
+  }
+ ],
+ "recheck": [
+  {
+   "merge": "MV-welfare: Chess knowingly sells a hormone that causes cancer; MV-knowledge: Chess hides that LDF causes cancer",
+   "decision": "restored",
+   "reason": "The hidden cancer finding is the secret the reporters chase through the film (the hidden tests 2, the investigation 5, 6, 9, the exposure 11), so the cover-up has scenes of its own, while the sale puts consumers' lives in danger, a grave harm weighed on its own ('You can't put a label on a carton of milk...')."
+  }
+ ]
+}

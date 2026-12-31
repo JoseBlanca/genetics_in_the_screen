@@ -1,0 +1,101 @@
+# Adjudications, practitioners-b30-adj
+
+Work, person, unit, trait: coder 1 | coder 2 | settled | why.
+No agreed value was reopened.
+
+- tt7588054, ALL, Jones's followers and the way to Oasis, fixation: not_shown | balanced | **balanced** | she gave up her own search and names the danger of obsession; both coders record this turn in the cure storyline
+- tt7588054, ALL, Shivani, the cure and the mist, overreach: not_shown | measured | **not_shown** | wishing that Shivani would let Nicole go is not about limits in her own genetic work
+- tt7588054, ALL, Shivani, the cure and the mist, fate: not_shown | mixed | **mixed** | the finale does leave her somewhere: Shivani in treatment and visited, their daughter lost
+- tt7588054, ALL, Shivani, the cure and the mist, fate_as: not_shown | neither | **neither** | neither the illness nor the addiction follows from her deeds
+- tt7588054, CLY, Jones's followers and the way to Oasis, organisation: aligned | independent | **independent** | Jones is dead; he serves the cause outwardly for his own passage and goes alone (sheet: `independent`)
+- tt7588054, DIE, Liz's medicine from alien DNA, capacity: other | scientist | **other** | his part is recruiting; the sources show no genetic work of his in the storyline
+- tt7588054, DIE, Liz's medicine from alien DNA, fixation: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, overreach: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, attitude_to_own_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, warmth: not_applicable | warm | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, mental_state: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, manner: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, practical_sense: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, life_outside_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, method: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, works_with: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, organisation: not_applicable | aligned | **not_applicable** | follows from capacity `other`
+- tt7588054, DIE, Liz's medicine from alien DNA, fate: success | mixed | **mixed** | Liz takes the post, but the laboratory he wanted for the company blows up as he arrives
+- tt7588054, FLI, The weapon that targets DNA, overreach: not_shown | overreaching | **not_shown** | the objection is legal and moral (treaty, genocide), not a warning that the work can get out of control
+- tt7588054, HEA, Max, the Dictator's clone, organisation: independent | aligned | **independent** | partner of Jones for a private aim, the healing of Dallas (sheet: `independent`)
+- tt7588054, HEA, Max, the Dictator's clone, changes of fixation: none | balanced (when Liz finds him at the university and after) | **balanced (when Liz finds him at the university and after)** | he gives the bag back, returns to Liz's side and, held in the air, shouts to her not to give in
+- tt7588054, HEA, Max, the Dictator's clone, changes of organisation: coerced (when Jones holds him in the mansion); independent (after he leaves the mansion with the sheriff) | against (after Liz offers to help him save Dallas) | **coerced (when Jones holds him in the mansion); independent (after he leaves the mansion with the sheriff)** | captive and working for his life, then free and working with Liz at Deep Sky; evidence of the second change replaced by a clearer one
+- tt7588054, HEA, Shivani, the cure and the mist, overreach: measured | not_shown | **measured** | wants the mixture tested first and injects only when there is no time: recognises the limit
+- tt7588054, ISO, The serum and the antidote, fate: success | mixed | **mixed** | powers and the truth regained, but her husband is the killer and Max lies apparently dead
+- tt7588054, JES, The weapon that targets DNA, overreach: not_shown | overreaching | **not_shown** | the objection (genocide) is moral, about the intended use, not a warning of loss of control
+- tt7588054, JON, Jones's followers and the way to Oasis, fate_as: punishment | neither | **neither** | here his death is only a given; Liz's line is about his victims, not the cause of his end
+- tt7588054, KYL, Jones's followers and the way to Oasis, overreach: measured | not_shown | **measured** | he states the limits of medicine, "even the alien kind"
+- tt7588054, KYL, Liz's medicine from alien DNA, fixation: balanced | not_shown | **balanced** | helps, but sets a limit and wants distance; "Come back to Earth, Liz."
+- tt7588054, KYL, Liz's medicine from alien DNA, organisation: independent | not_shown | **independent** | acts behind the hospital's back, for no organisation
+- tt7588054, KYL, Liz's medicine from alien DNA, remorse: not_shown | shown | **not_shown** | the harm comes from the theft of a machine, not from genetic work
+- tt7588054, KYL, Liz's medicine from alien DNA, redemption: not_shown | redeemed | **not_shown** | no harm from his genetic work
+- tt7588054, KYL, Maria's descent and the Caulfield trial, fate: success | not_shown | **not_shown** | the rescue from the car is an incident of 2.7, not where the storyline leaves him
+- tt7588054, KYL, Maria's descent and the Caulfield trial, fate_as: neither | not_shown | **not_shown** | follows from fate `not_shown`
+- tt7588054, KYL, Max, the Dictator's clone, fixation: balanced | not_shown | **balanced** | he rejects "success at any cost" and will not get Max's blood for Liz
+- tt7588054, KYL, Max, the Dictator's clone, attitude_to_own_work: not_shown | committed | **not_shown** | the evidence is about treating Max's failing heart, which is not genetic work
+- tt7588054, KYL, Max, the Dictator's clone, method: rigorous | not_shown | **rigorous** | he checks the timing in Max's blood before he says he is sure
+- tt7588054, KYL, Max, the Dictator's clone, organisation: independent | not_shown | **independent** | treats Max privately and burns the file; no organisation
+- tt7588054, KYL, Shivani, the cure and the mist, overreach: measured | not_shown | **measured** | he states the limits of medicine, "even the alien kind"
+- tt7588054, KYL, Shivani, the cure and the mist, method: not_shown | rigorous | **rigorous** | asks how the hypothesis could be tested
+- tt7588054, KYL, Shivani, the cure and the mist, fate: success | not_shown | **success** | what he sought in it, Liz off the mist, comes about
+- tt7588054, KYL, Shivani, the cure and the mist, fate_as: reward | not_shown | **reward** | his confrontation of Liz and his ideas help to bring it about
+- tt7588054, KYL, The serum and the antidote, organisation: not_shown | coerced | **coerced** | the injection was made under Isobel's influence; `coerced` includes mind control
+- tt7588054, KYL, The serum and the antidote, fate_as: neither | reward | **reward** | he survives by his own foresight: the vest and the prepared injection
+- tt7588054, LIZ, Ep 1.1 "Pilot", attitude_to_own_work: not_shown | committed | **committed** | challenged over the cells, she defends the analysis
+- tt7588054, LIZ, Ep 1.1 "Pilot", remorse: not_shown | shown | **shown** | she apologises to the person whose cells she took, and the scene turns to his fear of the laboratory
+- tt7588054, LIZ, Ep 1.1 "Pilot", redemption: not_shown | redeemed | **redeemed** | she promises secrecy and Max vouches for her
+- tt7588054, LIZ, Jones's followers and the way to Oasis, fixation: balanced | obsessive | **balanced** | balanced for most of the storyline; the obsession comes with the mist
+- tt7588054, LIZ, Jones's followers and the way to Oasis, mental_state: sound | unstable | **sound** | lucid until the breakdown after the mist, which raises the question (sheet: `sound` with a change)
+- tt7588054, LIZ, Jones's followers and the way to Oasis, fate: mixed | success | **mixed** | Clyde stopped and engaged, but Max leaves for Oasis
+- tt7588054, LIZ, Jones's followers and the way to Oasis, changes of fixation: obsessive (while she takes the mist) | balanced (after her escape from Clyde) | **obsessive (while she takes the mist); balanced (after her escape from Clyde)** | both changes hold in sequence: obsessive under the mist, balanced after the escape
+- tt7588054, LIZ, Jones's followers and the way to Oasis, changes of mental_state: unstable (after she stops the mist) | none | **unstable (after she stops the mist)** | follows from the starting value `sound`
+- tt7588054, LIZ, Jones's followers and the way to Oasis, changes of organisation: coerced (when Clyde abducts her); independent (after she injects Clyde and escapes) | coerced (while Clyde holds her in the mine) | **coerced (when Clyde abducts her); independent (after she injects Clyde and escapes)** | same coercion in both; coder 1 also records its end
+- tt7588054, LIZ, Liz's medicine from alien DNA, method: intuitive | rigorous | **intuitive** | her claims run ahead of the evidence and Steph is treated untested; formal dictation does not outweigh it
+- tt7588054, LIZ, Max, the Dictator's clone, life_outside_work: balanced | sacrificed | **sacrificed** | the work has cost her Max at the start; she reconciles the two at the end
+- tt7588054, LIZ, Max, the Dictator's clone, method: not_shown | rigorous | **rigorous** | records hypotheses and works out timing, resistance and the speed of the ligands before acting
+- tt7588054, LIZ, Max, the Dictator's clone, changes of life_outside_work: none | balanced (at the end, before the swap) | **balanced (at the end, before the swap)** | follows from the starting value `sacrificed`; the evidence holds
+- tt7588054, LIZ, Shivani, the cure and the mist, changes of warmth: cold (while she takes the mist); warm (in hospital, after her rescue) | none | **none** | quarrels and belittling while drugged are not detachment; she says that she took the mist to protect her friends
+- tt7588054, LOC, Maria's descent and the Caulfield trial, works_with: not_shown | team | **team** | a clinical staff, Patricia (a clinician) among them
+- tt7588054, LOU, Maria's descent and the Caulfield trial, fate: downfall | mixed | **mixed** | she loses her baby, but the child lives and gets the home she asked for
+- tt7588054, LOU, Max, the Dictator's clone, organisation: heads | against | **heads** | the rebels lead their own group with nobody above them (sheet: `heads`); they do not do the work inside Jones's organisation
+- tt7588054, MAG, Liz's medicine from alien DNA, fate: success | mixed | **mixed** | same outcome as Diego: she gets Liz and loses the laboratory
+- tt7588054, MIC, Jones's followers and the way to Oasis, fate_as: reward | neither | **reward** | he refuses to marry there, works on the fuel and gets the wedding at home that he chose
+- tt7588054, MIC, Liz's medicine from alien DNA, capacity: other | scientist | **other** | no episode dossier shows genetic work of his here; he only helps set up the laboratory
+- tt7588054, MIC, Liz's medicine from alien DNA, fixation: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, overreach: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, attitude_to_own_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, warmth: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, mental_state: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, manner: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, practical_sense: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, life_outside_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, method: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, works_with: not_applicable | team | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Liz's medicine from alien DNA, organisation: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, Shivani, the cure and the mist, method: intuitive | not_shown | **not_shown** | admitting that he does not know what he is doing is not a leap ahead of the evidence
+- tt7588054, MIC, The serum and the antidote, capacity: other | scientist | **other** | he supplies pod fluid and stolen antidote but analyses and makes nothing genetic
+- tt7588054, MIC, The serum and the antidote, fixation: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, overreach: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, attitude_to_own_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, warmth: not_applicable | warm | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, mental_state: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, manner: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, practical_sense: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, life_outside_work: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, method: not_applicable | not_shown | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, works_with: not_applicable | alone | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, organisation: not_applicable | independent | **not_applicable** | follows from capacity `other`
+- tt7588054, MIC, The serum and the antidote, fate: downfall | mixed | **mixed** | he finds his mother and loses her; Max heals his hand
+- tt7588054, NOR, Jones's followers and the way to Oasis, organisation: heads | against | **heads** | the rebels lead their own group with nobody above them (sheet: `heads`); they do not do the work inside Jones's organisation
+- tt7588054, NOR, Max, the Dictator's clone, organisation: heads | against | **heads** | the rebels lead their own group with nobody above them (sheet: `heads`); they do not do the work inside Jones's organisation
+- tt7588054, PAT, Maria's descent and the Caulfield trial, works_with: not_shown | team | **team** | works under Lockhart among the staff of the trial
+- tt7588054, SHV, Jones's followers and the way to Oasis, mental_state: not_shown | unstable | **not_shown** | addiction and blindness about Nicole, but no scene of delusion or breakdown
+- tt7588054, SHV, Jones's followers and the way to Oasis, manner: not_shown | eccentric | **eccentric** | "visionary futurist", "brilliant and... unconventional" (4.2)
+- tt7588054, SHV, Jones's followers and the way to Oasis, works_with: not_shown | alone | **alone** | makes the formula away from Senovative with only Clyde, no scientist, by her
+- tt7588054, THE, Jones's followers and the way to Oasis, organisation: heads | against | **heads** | the rebels lead their own group with nobody above them (sheet: `heads`); they do not do the work inside Jones's organisation
+- tt7588054, THE, Max, the Dictator's clone, fixation: balanced | not_shown | **balanced** | refused twice, even when his wife was ill: his goal does not come first

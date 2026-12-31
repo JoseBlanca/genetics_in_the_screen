@@ -1,0 +1,199 @@
+{
+  "imdb_id": "tt2000353",
+  "entries": [
+    {
+      "code": "MV-freedom",
+      "conflict": "Mark shut in a closet while his clone takes his place",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CA",
+        "CM"
+      ],
+      "victims": [
+        "ML"
+      ],
+      "acts": [
+        2,
+        3
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          7,
+          10,
+          12
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "mixed",
+        "outcomes": {
+          "CA": "prevails",
+          "CM": "defeated"
+        },
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "ML genetic_source_of CM",
+            "CM continues ML"
+          ],
+          "abstract": []
+        }
+      }
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the clone murders Tad and shoots Grimes",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CM"
+      ],
+      "victims": [
+        "TA",
+        "FG",
+        "ML"
+      ],
+      "acts": [
+        5,
+        8
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          6,
+          8,
+          10
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "ruthlessness",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [],
+          "abstract": [
+            "KP"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Callie framed, jailed and silenced by a threat",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [
+        "CM"
+      ],
+      "victims": [
+        "CA"
+      ],
+      "acts": [
+        5
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "dossier": [
+          "Clone Mark has threatened to kill the real Mark if she speaks out"
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "claimed_good": "esteem",
+        "vice": "coercion",
+        "by_omission": "no",
+        "outcome": "defeated",
+        "outcomes": {},
+        "torn": "no",
+        "cites": {
+          "relations": [
+            "CA partner_of ML"
+          ],
+          "abstract": [
+            "KP"
+          ]
+        }
+      }
+    }
+  ],
+  "doubts": [
+    "First MV-freedom: claimed_good is Callie's, the leader's (the tournament won, read as esteem); the clone's own is keeping the place he took.",
+    "First MV-freedom: the clone is put to death for the murder, not for the closet; his fall is counted here because it ends the replacement too.",
+    "MV-welfare: claimed_good esteem as revenge for Callie's supposed plan; welfare (his own survival) is the alternative, since action 5 gives both motives.",
+    "MV-welfare: the threat to kill Mark has no action of its own in the fact coding; action 6, which it causes, stands for it.",
+    "MV-dignity not coded: the clone is made as a tool, killed and scrapped for parts, but it is played as a joke and nobody weighs it as a wrong.",
+    "MV-knowledge not coded: Callie hiding the clone's origin from Mark is a closing joke, with no harm weighed.",
+    "AC-H1 not coded: the clone is unlike Mark, but only a passing joke ('literally in his DNA') touches heredity.",
+    "AC-G1 and AC-G2 not coded: nobody asks whether the clone is a person or whether he is Mark."
+  ],
+  "adjudication": [
+    {
+      "code": "MV-freedom",
+      "conflict": "Mark shut in a closet while his clone takes his place",
+      "issue": "outcome",
+      "analyst_1": "CA prevails, CM defeated",
+      "analyst_2": "CA unpunished, CM defeated",
+      "decision": "CA prevails, CM defeated",
+      "reason": "Callie ordered the harm herself ('Put him in the closet'), it was done as intended (action 2), and she never answers for it; unpunished is for a harm unintended or only partly done."
+    },
+    {
+      "code": "MV-welfare",
+      "conflict": "the clone murders Tad and shoots Grimes",
+      "issue": "participants",
+      "analyst_1": "victims TA, FG",
+      "analyst_2": "victims TA, FG, ML",
+      "decision": "victims TA, FG, ML",
+      "reason": "The clone threatens to kill the real Mark if Callie speaks (dossier; action 6), and people put under threat are victims by sheet §7."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Callie framed, jailed and silenced by a threat",
+      "issue": "participants",
+      "analyst_1": "victims CA, ML",
+      "analyst_2": "victims CA",
+      "decision": "victims CA",
+      "reason": "The jail and the forced silence fall on Callie (actions 5, 6); the threat to Mark is against his life, counted in MV-welfare, and his captivity is the first MV-freedom."
+    },
+    {
+      "code": "MV-freedom",
+      "conflict": "Callie framed, jailed and silenced by a threat",
+      "issue": "vice",
+      "analyst_1": "coercion",
+      "analyst_2": "ruthlessness",
+      "decision": "coercion",
+      "reason": "What holds her in prison is the threat to kill Mark if she speaks (dossier; action 6), a threat that brings about one act, as sheet §4 defines coercion; the ruthlessness is in the killing, coded apart."
+    }
+  ]
+}

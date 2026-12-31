@@ -1,0 +1,1576 @@
+{
+ "imdb_id": "tt1234462",
+ "title": "The Middleman \"The Pilot Episode Sanction\"",
+ "coder": "facts-b01-c1",
+ "central_conflict": "A new recruit and a fixer of exotic problems trace a string of Mob murders to a scientist who uses her genetically engineered, mind-controlled gorillas to seize the Mafia's rackets, and stop her.",
+ "units": [],
+ "relations": [
+  {
+   "a": "GI",
+   "relation": "works_under",
+   "b": "GV",
+   "known_at_start": "known",
+   "changes": [],
+   "evidence": "This is a federally funded lab.",
+   "revealed_late": "no"
+  },
+  {
+   "a": "SP",
+   "relation": "member_of",
+   "b": "AP",
+   "known_at_start": "known",
+   "changes": [],
+   "evidence": "Spanky's mind is controlled by the mainframe, like all subjects.",
+   "revealed_late": "no"
+  },
+  {
+   "a": "AP",
+   "relation": "works_under",
+   "b": "GI",
+   "known_at_start": "known",
+   "changes": [
+    {
+     "status": "ends",
+     "after": 12,
+     "because_of": [
+      11,
+      12
+     ]
+    }
+   ],
+   "evidence": "These apes don't have a single thought that I don't control through this computer.",
+   "revealed_late": "no"
+  },
+  {
+   "a": "SP",
+   "relation": "works_under",
+   "b": "GI",
+   "known_at_start": "secret_to_others",
+   "revealed_late": "yes",
+   "changes": [
+    {
+     "status": "ends",
+     "after": 12,
+     "because_of": [
+      11,
+      12
+     ]
+    }
+   ],
+   "evidence": "Gibbs claims that the ape Spanky died escaping, but in the end she is revealed to be controlling the \"big boss\" ape herself (secret from the Middleman and Wendy)"
+  },
+  {
+   "a": "WE",
+   "relation": "works_under",
+   "b": "MM",
+   "known_at_start": "known",
+   "changes": [
+    {
+     "status": "begins",
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    }
+   ],
+   "evidence": "Recruited as Middleman-in-training",
+   "revealed_late": "no"
+  },
+  {
+   "a": "IA",
+   "relation": "works_under",
+   "b": "MM",
+   "known_at_start": "known",
+   "changes": [],
+   "evidence": "In the Middleman's base: \"DNA match for genetically engineered ape spit.\"",
+   "revealed_late": "no"
+  }
+ ],
+ "amendments": [
+  {
+   "field": "plot",
+   "problem": "Gibbs does not say Spanky died escaping: she says his pod crashed in a simulator.",
+   "quote": "Gibbs claims that the ape Spanky died escaping",
+   "replacement": "Gibbs claims that Spanky died when his pod crashed in the lab's flight simulator [dialogue]"
+  },
+  {
+   "field": "plot",
+   "problem": "Two outcomes merged: the Middleman plans to frame Gibbs for the murders; the newscast says she was arrested when activists exposed illegal mind control experiments.",
+   "quote": "the Middleman stops her, she is framed for the murders, and the apes are freed by Wendy's animal-activist roommate Lacey and returned to the wild",
+   "replacement": "the Middleman tranquilizes her and plans to put the murder gun in her hand; a newscast reports her arrest after activists exposed illegal mind control experiments, and the apes go to a sanctuary in the wild through Lacey's group, on Wendy's idea [dialogue]"
+  },
+  {
+   "field": "genetics_summary",
+   "problem": "Left out: the DNA clue is genetically engineered spittle on a banana at a murder scene, examined by Ida.",
+   "quote": "A DNA match on ape saliva found at the crime scene points the heroes to the lab [dialogue].",
+   "replacement": "Ida finds genetically engineered ape spittle on a banana from a murder scene; the DNA match points the heroes to the Simionics lab [enrich_1] [dialogue]."
+  }
+ ],
+ "proposals": [],
+ "doubts": [
+  {
+   "where": "settled storylines",
+   "chosen": "whole work, units []",
+   "alternative": "units",
+   "why": "The prompt lists no storylines for this episode; it is one episode with one main genetic plot and an opening incident."
+  },
+  {
+   "where": "actions 2-4 (A.N.D. monster)",
+   "chosen": "coded as on the thread",
+   "alternative": "setting only, left out",
+   "why": "The monster comes from 'some whacked-out genetic experiment' at a lab 'rescrambling your DNA' (S1 (b)); it brings Wendy into the story, but no method is given."
+  },
+  {
+   "where": "participant MO, origin and hybrid",
+   "chosen": "engineered, hybrid yes",
+   "alternative": "assembled ('made out of body parts'), hybrid not_stated",
+   "why": "enrich_1 calls it 'a composite DNA monster made up of dozens of limbs and tentacles'; the lab's work is DNA, so a made genome of mixed parts; Wendy's 'body parts' could suggest assembly."
+  },
+  {
+   "where": "action 3",
+   "chosen": "free by the A.N.D. scientists, intentional, outcome unforeseen",
+   "alternative": "by_omission yes, or agency contested",
+   "why": "An accident: the experiment 'goes wrong and releases' the monster; no failure of containment is named."
+  },
+  {
+   "where": "participants AP, SP, origin and mind",
+   "chosen": "altered; mind person",
+   "alternative": "engineered; sentient or contested",
+   "why": "Wendy says the apes 'got kidnapped, experimented on': wild gorillas whose IQ was boosted, so altered; they pilot shuttles and are called 'supergenius', but their minds are run by a computer and Wendy says 'They didn't know what they were doing'."
+  },
+  {
+   "where": "action 5, consent",
+   "chosen": "overridden",
+   "alternative": "unaware",
+   "why": "'forced to do evil' through computer mind control; Wendy also says they did not know what they were doing."
+  },
+  {
+   "where": "actions 5 and 6, agents",
+   "chosen": "Gibbs with Spanky as co-agent (a made being, §5.3)",
+   "alternative": "Gibbs alone",
+   "why": "She controls the ape through the computer; the sheet makes a made subordinate a co-agent."
+  },
+  {
+   "where": "action 5, by_heredity",
+   "chosen": "no",
+   "alternative": "yes (she uses them for their engineered intelligence)",
+   "why": "The use rests on the computer control and on the apes' ability; the dossier does not say she chose them because of what they inherit."
+  },
+  {
+   "where": "participant GI, affiliation",
+   "chosen": "civil_government",
+   "alternative": "academia or unknown",
+   "why": "'This is a federally funded lab'; no university is named."
+  },
+  {
+   "where": "participant AN, affiliation",
+   "chosen": "corporation",
+   "alternative": "unknown",
+   "why": "A.N.D. Laboratories has a commercial phone greeting; its type is not stated."
+  },
+  {
+   "where": "actions 11-13: the end",
+   "chosen": "Middleman's damage (tranquilizer, framing) with the arrest as its outcome; Lacey frees the apes; Lacey's exposure halts the project",
+   "alternative": "the arrest as its own confine by the authorities, or the halt by the Middleman",
+   "why": "Sources merge two outcomes (the framing plan and the newscast's arrest after the activists' exposure); the halt is the activists' exposure that ends the 'illegal mind control experiments'."
+  },
+  {
+   "where": "action 13, halt technique",
+   "chosen": "engineering; intelligence (the project it ends)",
+   "alternative": "not_applicable (the exposure is of the mind control, which is not genetic)",
+   "why": "A7: a halt takes the technique and trait of the project it ends; the project made 'smarter apes'."
+  },
+  {
+   "where": "context, regime",
+   "chosen": "exceptional",
+   "alternative": "clandestine",
+   "why": "The engineering is open and federally funded in one lab; what is illegal and secret is the mind control and the crimes."
+  },
+  {
+   "where": "actions, count",
+   "chosen": "13 actions",
+   "alternative": "about 10",
+   "why": "Over the target by three: the opening A.N.D. incident adds three actions, and the ending's free and halt are kept."
+  },
+  {
+   "where": "Gibbs's 'dream' of an army of engineered apes",
+   "chosen": "not coded as an action (a plan never carried out); kept as motive evidence on action 5",
+   "alternative": "an argue by Gibbs, stance for",
+   "why": "§5.2: plans never carried out are not coded."
+  }
+ ],
+ "participants": [
+  {
+   "id": "WE",
+   "name": "Wendy Watson",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "changes": [
+    {
+     "trait": "expertise",
+     "value": [
+      "investigator"
+     ],
+     "after": 4,
+     "because_of": [
+      4
+     ]
+    }
+   ],
+   "story_end": [],
+   "evidence": [
+    "Wendy Watson, a Cuban semi-abstract expressionist artist, is temping as a receptionist at A.N.D. Laboratories",
+    "Recruited as Middleman-in-training, she investigates the massacre of a Mafia family"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "MM",
+   "name": "the Middleman",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "investigator",
+    "operative"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "protagonist",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "the Middleman, a clean-living fixer of \"exotic problems\""
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "IA",
+   "name": "Ida",
+   "kind": [
+    "machine"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Ida doubles as a scanning electron microscope",
+    "Ida \"examining the banana ... finds genetically engineered spittle\""
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "AN",
+   "name": "the scientists of A.N.D. Laboratories",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [
+    "Thank you for calling A.N.D. Laboratories, rescrambling your DNA.",
+    "Those idiots were working on some whacked-out genetic experiment that went bonkers"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "MO",
+   "name": "the tentacle monster",
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "yes",
+   "collectivity": "single",
+   "origin": "engineered",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "sentient",
+   "life_stage": "not_applicable",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 4,
+     "fate": "death"
+    }
+   ],
+   "evidence": [
+    "a composite DNA monster made up of dozens of limbs and tentacles",
+    "this monster made out of body parts attacked me"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "GI",
+   "name": "Dr. Gibbs",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "captivity"
+    }
+   ],
+   "evidence": [
+    "the Simionics laboratory of Dr. Gibbs",
+    "This is a federally funded lab.",
+    "the head of the project to genetically engineer intelligent gorillas"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "GV",
+   "name": "the federal government (funder of the Simionics lab)",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "organisation",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "AP",
+   "name": "the Simionics gorillas",
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "population",
+   "origin": "altered",
+   "genetic_status": [
+    "trait_variant"
+   ],
+   "variant_origin": "induced",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "mixed",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "freedom"
+    }
+   ],
+   "evidence": [
+    "These western lowland gorillas are genetically engineered. Their higher brain functions are controlled by one of the most complex computers in the world.",
+    "they're just innocent apes who got kidnapped, experimented on, mindfrakked by a supercomputer and forced to do evil"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "SP",
+   "name": "Spanky, the \"big boss\" ape",
+   "kind": [
+    "animal"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "altered",
+   "genetic_status": [
+    "trait_variant"
+   ],
+   "variant_origin": "induced",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "male",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "changes": [],
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "freedom"
+    }
+   ],
+   "evidence": [
+    "Spanky's mind is controlled by the mainframe, like all subjects.",
+    "a supergenius primate with knowledge of computer systems and astroscience"
+   ],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "MF",
+   "name": "the Mafia family",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "group",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "not_stated",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "LA",
+   "name": "Lacey, Wendy's animal-activist roommate",
+   "kind": [
+    "human"
+   ],
+   "hybrid": "no",
+   "collectivity": "single",
+   "origin": "natural",
+   "genetic_status": [
+    "none"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "person",
+   "life_stage": "adult",
+   "sex": "female",
+   "gender": "not_applicable",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "community",
+   "narrative_role": "minor",
+   "changes": [],
+   "story_end": [],
+   "evidence": [],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "SL",
+   "name": "the Simionics ape project",
+   "kind": [
+    "thing"
+   ],
+   "hybrid": "not_applicable",
+   "collectivity": "single",
+   "origin": "not_applicable",
+   "genetic_status": [
+    "not_applicable"
+   ],
+   "variant_origin": "not_applicable",
+   "knows_origin": "not_applicable",
+   "mind": "not_applicable",
+   "life_stage": "not_applicable",
+   "sex": "not_applicable",
+   "gender": "not_applicable",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "changes": [],
+   "story_end": [],
+   "evidence": [],
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "KN",
+   "name": "where the ape spit came from and who controls the killer ape",
+   "abstract": "knowledge",
+   "units": [
+    "not_applicable"
+   ]
+  },
+  {
+   "id": "WP",
+   "name": "genetically engineering primates and controlling their minds",
+   "abstract": "practice",
+   "units": [
+    "not_applicable"
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "order": 1,
+   "agents": [
+    "GI"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "AP",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SP",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "These western lowland gorillas are genetically engineered.",
+   "backstory": "yes",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "intelligence"
+   ],
+   "expression": "as_predicted",
+   "experimental": "yes",
+   "purpose": [
+    "enhance",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "GV"
+   ],
+   "beneficiary": [
+    "GV"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "they're just innocent apes who got kidnapped, experimented on"
+    },
+    {
+     "slot": "instigator",
+     "quote": "Every year the government is less and less interested in making smarter apes, and every year they slash my budget."
+    },
+    {
+     "slot": "expression",
+     "quote": "We had to boost his IQ three times to get him to stop painting those damn soup cans."
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 2,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Those idiots were working on some whacked-out genetic experiment that went bonkers",
+   "technique": [
+    "not_stated"
+   ],
+   "trait": [
+    "not_stated"
+   ],
+   "expression": "contrary",
+   "experimental": "yes",
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "Thank you for calling A.N.D. Laboratories, rescrambling your DNA."
+    },
+    {
+     "slot": "expression",
+     "quote": "an experiment goes wrong and releases a tentacle monster"
+    }
+   ],
+   "unit": "not_applicable",
+   "caused_by": [],
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 3,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      }
+     ]
+    },
+    {
+     "id": "WE",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "unforeseen",
+       "after": 4
+      }
+     ]
+    }
+   ],
+   "evidence": "an experiment goes wrong and releases a tentacle monster",
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "the incident costs Wendy her job but brings her into his world"
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the Middleman, a clean-living fixer of \"exotic problems\", destroys it",
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WE"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "beneficiary",
+     "quote": "this monster made out of body parts attacked me"
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 5,
+   "agents": [
+    "GI",
+    "SP"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "AP",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SP",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "in the end she is revealed to be controlling the \"big boss\" ape herself, using the apes to take over the Mob's rackets for money",
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth",
+    "ambition"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "GI"
+   ],
+   "revealed_late": "yes",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Money. Fast, tax-free cash money."
+    },
+    {
+     "slot": "motive",
+     "quote": "To build an army of genetically engineered apes ... and take over the world."
+    },
+    {
+     "slot": "consent",
+     "quote": "These apes don't have a single thought that I don't control through this computer."
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GI",
+    "SP"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MF",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the episode features a super-intelligent ape who murders members of the Italian Mafia and spouts catchphrases from Mafia films",
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "GI"
+   ],
+   "revealed_late": "yes",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "put the gun that killed those mobsters in her hand"
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 7,
+   "agents": [
+    "IA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "SP",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "DNA match for genetically engineered ape spit.",
+   "technique": [
+    "molecular_test"
+   ],
+   "trait": [
+    "identity"
+   ],
+   "stance": "not_applicable",
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MM",
+    "WE"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Only one place in town that could have come from."
+    },
+    {
+     "slot": "patients",
+     "quote": "the DNA clue is \"genetically engineered spittle\" from a banana found at a murder scene, examined by Ida"
+    }
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 8,
+   "agents": [
+    "GI"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "MM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "WE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Gibbs claims that the ape Spanky died escaping",
+   "stance": "not_applicable",
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "GI"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "evidence",
+     "quote": "Spanky was one of our failures. We don't like to talk about him."
+    },
+    {
+     "slot": "evidence",
+     "quote": "It was a tragic loss. He sleeps with the fishes."
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 9,
+   "agents": [
+    "MM",
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "in the end she is revealed to be controlling the \"big boss\" ape herself",
+   "stance": "not_applicable",
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MF"
+   ],
+   "revealed_late": "yes",
+   "evidence_extra": [
+    {
+     "slot": "evidence",
+     "quote": "Spanky must have found a way to break free from that computer"
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 10,
+   "agents": [
+    "MM"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "GI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "WP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "If there's one thing I hate more than scientists trying to take over the world, it's scientists who twist innocent primates with computer-enhanced mind control to live out their sick and perverted fantasies of criminal power.",
+   "stance": "against",
+   "technique": [
+    "not_applicable"
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AP"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 11,
+   "agents": [
+    "MM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "GI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the Middleman stops her, she is framed for the murders",
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "punish",
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "stick Dr. Evil with a tranquilizer dart, put the gun that killed those mobsters in her hand and let Johnny Law do the algebra"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "a leading researcher [was] arrested when animal rights activists exposed illegal mind control experiments"
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 12,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "AP",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "SP",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the apes are freed by Wendy's animal-activist roommate Lacey and returned to the wild",
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "WE"
+   ],
+   "beneficiary": [
+    "AP",
+    "SP"
+   ],
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Wendy had the idea and phoned Lacey"
+    },
+    {
+     "slot": "purpose",
+     "quote": "They didn't know what they were doing. They don't deserve to live in a lab."
+    }
+   ],
+   "technique": [
+    "not_applicable"
+   ],
+   "trait": [
+    "none"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  },
+  {
+   "order": 13,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "patients": [
+    {
+     "id": "SL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "GI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "a leading researcher [was] arrested when animal rights activists exposed illegal mind control experiments",
+   "technique": [
+    "engineering"
+   ],
+   "trait": [
+    "intelligence"
+   ],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "instigator": [
+    "WE"
+   ],
+   "beneficiary": [
+    "AP",
+    "SP"
+   ],
+   "unit": "not_applicable",
+   "backstory": "no",
+   "by_heredity": "no",
+   "by_omission": "no",
+   "experimental": "no",
+   "revealed_late": "no",
+   "evidence_extra": [],
+   "expression": "not_applicable",
+   "stance": "not_applicable",
+   "defies": [
+    "none"
+   ]
+  }
+ ],
+ "context": {
+  "based_on_real_events": "fiction",
+  "time": "contemporary",
+  "regime": "exceptional",
+  "access": "not_applicable",
+  "realism": "impossible",
+  "register": [
+   "comic"
+  ],
+  "social_axis": [
+   "none"
+  ]
+ },
+ "coding_basis": "complete"
+}

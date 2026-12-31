@@ -1,0 +1,38 @@
+# tt0429416 Project ARMS
+
+Entries both coders made:
+- not_applicable: B3 (A secret organisation and its rival breed, clone and genetically alter people to be soldiers and carriers of living weapons; one cloned unit is set on a city of 520,000 people as a test, and people are killed and besieged.)
+- not_applicable: B5 (To produce people who can carry the ARMS implant or have special powers, two secret organisations experiment on children, clones and carriers of a gene who never agreed to it, and many of the subjects die.)
+- not_applicable: B4 (The organisation treats the engineered and cloned people it makes as material: the older unit is used as a source of data and then killed off, the next one is disposable too, and the founder uses his own clones as pawns.)
+- not_applicable: A6 (Soldiers given cloned bodies, grown at speed and genetically configured, turn out to be defective: at midnight they all age and die within moments, without having known that it would happen.)
+- not_applicable: A7 (A scientist has himself cloned and his clones used for experiments; one clone destroys the laboratory and kills him, and when he comes back two others fight him until he falls into a chasm.)
+- not_applicable: A8 (The organisation uses genetic manipulation and implants to create a superior race meant to rule the world over ordinary humanity, and the made teenagers have to stop it.)
+- not_applicable: C2 (The clones of one man are told that they have no free will and that their fate is fixed, but some of them refuse this and claim lives of their own.)
+- not_applicable: C4 (Teenagers bred in a laboratory project learn that the parents who raised them are not their own, and are left not knowing who their parents were or why they were born.)
+- not_applicable: B8 (When a scientist turns against the secret experiments and tells the subjects the truth, the organisation sends troops who destroy the laboratory and burn the village, killing its people.)
+
+## tt0429416-2: unit not_applicable, B5
+Differ in: **sufferers**: made_beings | subjects
+- coder 1:
+  - sentence: To produce people who can carry the ARMS implant or have special powers, two secret organisations experiment on children, clones and carriers of a gene who never agreed to it, and many of the subjects die.
+  - sufferers: made_beings, weight: central, how: shown, stance: endorsed, framing: genetic
+  - acts [4, 6, 12, 13, 16], agents ['BM', 'KL', 'SH', 'EG', 'SC', 'KW']
+  - evidence: Keith Blue: "Countless experiments...and many sacrifices later... at last, four 'Arms' were born." [dialogue: tt1169867] / Cliff remembers the laboratory where he and Yugo were "guinea pigs" [dialogue: tt1169876]
+- coder 2:
+  - sentence: Two rival organisations use children and other people as experimental subjects in the search for bodies that can carry a living weapon, and many of them die.
+  - sufferers: subjects, weight: central, how: shown, stance: endorsed, framing: genetic
+  - acts [4, 13, 16], agents ['EG', 'SC', 'KW', 'BM', 'SH', 'KL']
+  - evidence: Blue: "Countless experiments...and many sacrifices later... at last, four 'Arms' were born." [dialogue: tt1169867] / Alice tried to free the children used in the experiments, but White caught her and ordered them slaughtered [enrich_1]
+
+## tt0429416-10: unit not_applicable, A5
+Entered by coder 2 only.
+- coder 2:
+  - sentence: Children bred to carry a living implant are given it, and one of them is later taken over by the raging monster that lives in him.
+  - sufferers: made_beings, weight: central, how: shown, stance: endorsed, framing: not_genetic
+  - acts [12, 13], agents ['BM', 'SH', 'KL']
+  - evidence: Believing Katsumi dead, Ryo is taken over by Jabberwock, which fully awakens [dialogue: tt1169865] [enrich_1] / Jabberwock rages that it was born to destroy all life [dialogue: tt1169873]
+
+Doubts of coder 1: ['B3, sufferers: population (the city besieged by the Red Caps), following the rule that B3 names those attacked; made_beings (those made into soldiers) was the alternative.', 'B5, sufferers: made_beings, because the subjects who live were bred, cloned, engineered or implanted; subjects would fit the failed subjects and the children killed by White.', "A6, weight: central because the siege arc ends with the soldiers' decay; passing was close. Keith Blue's failed implant is a lesser case, left out of the sentence because the implant is not genetic.", 'A7, stance: endorsed because the turning happens and kills, though the work sides with the clones against White.', 'A8 or B1: A8, because the plan is a superior race that rules the world, not remaking people to serve the powerful.', "A8, weight: central as the villains' goal and the reason the teens are asked to fight; passing was possible because it is stated rather than followed.", "C2, how: voiced, because the lack of a self is only asserted; White taking over Black's body could make it both, but there the original takes the copy's place, and it is entered under B4.", 'C4, stance: endorsed because the teens really are cut off from their kin; rejected was close, since the adoptive families are shown as homes to come back to.', "B8: the files do not state why the village is burnt; read as silencing because it answers Katz's leak and leaves no survivors.", "C5 not entered: White returns from the dead in his clone's body, but the files say that how is not stated (shared genes or ARMS); Gauss Gall's promised eternal life ends in the harm entered as A6.", 'A5 and A9 not entered: Jabberwock taking Ryo over, and its power to wipe out humanity, come from the alien nanomachine and not from changed genes; Yugo\'s fear that they will become "inhuman" is one remark.', 'D1 not entered: a townsman tries to drive the teens away for being ARMS (S2E3), but no serious harm follows.', 'B9 not entered: carriers of the gene "tried to reproduce", and the files do not say whether they were forced.', 'B6 not entered: the Red Caps are made from data extracted from the Ex-Armis, but the harm is the use and disposal of the subjects, entered as B4 and B5.']
+
+Doubts of coder 2: ['B3 sufferers: population, the people of Aisora as those attacked; the people made into soldiers are covered by B4 and A6.', 'B5 sufferers: subjects, for the failed subjects and the children killed; made_beings would fit the four teens and the Ex-Armis.', 'B4 and B5: action 16 is in both, B4 for beings made to be used, B5 for the tests on Cliff and Yugo as children.', "A8 or B1: A8 chosen, because the stated goal is a superior race that rules the world. Weight central because it is the enemy's goal, though few lines state it.", 'A5: the takeover comes from a nanomachine implant, not from changed genes; entered because the hosts were bred for it, framing not_genetic although Ryo says that it "hijacked my DNA". The alternative is no entry.', 'A5 stance: endorsed, because the takeover happens; Ryo masters Jabberwock in the end, so open is the alternative.', "C2 stance: rejected, by Violet, Blue and the last scene; White taking over Black's body speaks for open. That takeover is entered under B4.", "C4 stance: endorsed, because the boys' kin stay unknown to them; the adoptive families hold, so open is the alternative.", "B8: no file states that the village is burnt to keep the secret; this is inferred from the burning following Katz's disclosure and from Yamano's threat to her.", 'C5 left out: how White comes back to life is not stated, and the eternal life offered to Gauss ends in the harm already under A6.', 'D1 left out: a townsman tries to drive the teens away for being ARMS, a passing hostility to the implant with no serious harm in the files.']
+

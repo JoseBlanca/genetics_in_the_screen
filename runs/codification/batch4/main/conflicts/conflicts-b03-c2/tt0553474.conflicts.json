@@ -1,0 +1,192 @@
+{
+  "imdb_id": "tt0553474",
+  "entries": [
+    {
+      "code": "NV",
+      "conflict": "the Barnes family's hereditary disease",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [],
+      "violator": [],
+      "victims": [
+        "DI",
+        "CB",
+        "PB",
+        "SI",
+        "JB"
+      ],
+      "acts": [
+        1,
+        2
+      ],
+      "answer": "not_applicable",
+      "borne_out": "not_applicable",
+      "mode": "not_applicable",
+      "evidence": {
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "source": "natural",
+        "outcome": "no_ending",
+        "cites": {
+          "relations": [
+            "DI genetic_parent_of CB",
+            "DI genetic_parent_of PB",
+            "DI genetic_parent_of SI",
+            "CB genetic_parent_of JB"
+          ],
+          "abstract": [
+            "KD"
+          ]
+        }
+      }
+    },
+    {
+      "code": "MT-A2",
+      "conflict": "whether to tell Sue Ellen that her baby may have the disease",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "kin",
+          "at_stake": "Sue Ellen's peace of mind (the news could push her over the edge)",
+          "bearers": [
+            "PB"
+          ],
+          "acts": [
+            6
+          ]
+        },
+        {
+          "value": "knowledge",
+          "whose": "one_person",
+          "at_stake": "a mother's right to know of the danger to her baby",
+          "bearers": [
+            "CB"
+          ],
+          "acts": [
+            5
+          ]
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "open",
+      "borne_out": "not_applicable",
+      "mode": "opposition",
+      "evidence": {
+        "actions": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "dossier": []
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "not_applicable",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "SE genetic_parent_of JB"
+            ],
+            "abstract": [
+              "KB"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "MT-D3",
+      "conflict": "Pam gives up having a child so as not to pass on the disease",
+      "unit": "not_applicable",
+      "centrality": "central",
+      "poles": [
+        {
+          "value": "welfare",
+          "whose": "kin",
+          "at_stake": "the children she would have, who could inherit the disease and die",
+          "bearers": [
+            "PB",
+            "DI"
+          ],
+          "acts": [
+            9,
+            10
+          ]
+        },
+        {
+          "value": "welfare",
+          "whose": "own",
+          "at_stake": "her wish to have a baby with Bobby",
+          "bearers": [
+            "PB"
+          ],
+          "acts": []
+        }
+      ],
+      "violator": [],
+      "victims": [],
+      "acts": [],
+      "answer": "pole_1",
+      "borne_out": "not_applicable",
+      "mode": "dilemma",
+      "evidence": {
+        "actions": [
+          4,
+          8,
+          9,
+          10
+        ],
+        "dossier": [
+          "Pam: \"Bobby and I have been trying to have a baby. How do I tell him I can't?\""
+        ]
+      },
+      "other": {
+        "framing_disputed": "no",
+        "remainder": "yes",
+        "pole_cites": [
+          {
+            "relations": [],
+            "abstract": []
+          },
+          {
+            "relations": [
+              "PB partner_of BO"
+            ],
+            "abstract": [
+              "RC"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "doubts": [
+    "NV, outcome: no_ending because the harm to the baby and to future children is only foretold; the two infants' deaths are past losses, alternative lost",
+    "MT-A2, answer: Pam's view prevails in the episode, but nothing shows the episode ranking it above Cliff's; alternative pole_1",
+    "MT-A2, whose of pole 1: kin, Sue Ellen being Pam's sister-in-law; the list has no value for relatives by marriage",
+    "MT-D3 rather than MT-B2 or MT-D1: without Pam's own loss there is no conflict, and the claim is her would-be children's; whose could also be future_people",
+    "MT-D3, answer: Pam's choice is backed by the doctors' warnings and by Digger, and her loss is shown; alternative open, since Digger leaves the decision to Cliff and the series goes on",
+    "Pam's refusal to tell Bobby why (action 11) has no entry: it arises in the last scene and no good is given for the silence; alternative a secondary MT-A2",
+    "No AC-H1: the inheritance concerns a disease, not what made someone who they are"
+  ]
+}

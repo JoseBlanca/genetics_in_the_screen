@@ -1,0 +1,7 @@
+# Scope check: questions for the curator (0 works)
+
+1 works agreed (both checkers and the entry); 0 not ready.
+
+## Agreed, with doubts the checkers raised
+
+- The Burning Zone (tt0115123): Is the series' relevance 'relevant' or 'mention'? → relevant, because the rules list weaponised pathogens as genetics content without requiring genetic work on them. If they counted only when genetically made, the series would be a mention, resting on Shiroma alone. | Does the capsule of 'Midnight of the Carrier' hold a pathogen, and does the episode voice racial or eugenic ideas? → Recorded as a possible weapon storyline, not used to decide the work's relevance; eugenics not given. | How relevant are the plagues to The Dawn's storyline, and in which episodes is it? → relevant, with an empty episode list, since no source names the episodes. | Is there genetic content inside the episodes that the summaries omit? → Decided from what is documented; nothing assumed. | Relevant or mention? → relevant, because the rule lists weaponised pathogens as genetics content without requiring that they be engineered. If the curator wants a genetic framing, the series falls to mention. | Is the capsule in 'Midnight of the Carrier' (tt0533940) a weaponised pathogen, and does the episode raise eugenics? → Not listed as a storyline and no eugenics group: the evidence does not show either. | Could an episode contain genetic scenes the sources miss? → Did not count undocumented genetics or the critic's label.
