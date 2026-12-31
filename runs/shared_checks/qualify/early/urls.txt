@@ -1,0 +1,223 @@
+SHOW tail -c +23900 early_in.json; cd /Users/jose/analyses/film_and_genetics; sed -n 1,60p code/webget.py; uv run code/webget.py --help; uv run code/subtitle_corpus.py --help; uv run code/subtitle_corpus.p
+SHOW uv run code/subtitle_corpus.py get tt0077269 tt0084651 tt0090172 tt0092271 tt0093731 tt0094964 tt4607682 tt0081821 tt0087184 tt0094373 tt0564430 tt11519178 tt11519188 tt0653727 tt0072730 tt0084090 tt0
+SHOW uv run show.py -n 5000 01_1 02_1 03_1 04_1 05_1 07_2
+SHOW uv run show.py -n 4000 08_1 10_1 11_1 11_2 12_1 12_2 13_1 14_1
+SHOW uv run show.py -n 4000 20_1 21_1 22_1 22_2 26_1 27_1 31_1 32_2
+SHOW uv run show.py -n 3600 33_1 34_1 34_2 36_1 36_2 38_1 39_1 40_2 42_1
+SHOW uv run show.py -n 3300 43_1 45_1 47_1 48_1 49_1 50_1 52_1 56_2
+SHOW uv run show.py -n 4200 58_1 59_1 60_1 64_1 65_1 65_2 66_1
+SHOW uv run show.py -n 5000 -g "Candle of Hope|Substitute Womb|Seed of Doubt|insemin|Shot in the Dark|Surrogate Mother|Great Manhunt|Baby Love|Accurate Conception|Sperminator|sperm" 06_1 15_1 17_1 32_1 40_
+SHOW uv run show.py -n 6000 -c 0 -g "insemin|artificial|sperm|semen|embryo|uterus|womb|pregnan" 09_1 19_1 19_2 23_1 29_1 35_1 41_1 62_1
+SHOW uv run show.py -n 5500 10_1 11_1 11_2 12_2 13_1
+SHOW uv run show.py -n 5000 -c 0 -g "insemin|steril|father|child|baby|surrog|artificial" 08_1 12_1 14_1 14_2
+SHOW uv run show.py -n 6500 -c 0 -g "Max|Albert|laborator|test.?tube|partheno|incubat" 41_1
+SHOW uv run show.py -n 5000 -c 2 -g "insemin|sperm|embryo|test.?tube|in vitro|IVF|donor|implant|fertili[sz]|surrogate|semen" tt0077269 tt0084651 tt0090172 tt0092271 tt0093731
+SHOW uv run show.py -n 5000 -c 2 -g "insemin|sperm|embryo|test.?tube|in vitro|IVF|donor|implant|infertil|fertili[sz]|surrogate|semen|tubes" tt0094964 tt4607682 tt0081821 tt0087184 tt0094373 tt0564430
+SHOW uv run show.py -n 5000 -c 2 -g "insemin|sperm|embryo|test.?tube|in vitro|IVF|donor|implant|fertili[sz]|surrogate|semen|incubat" tt11519178 tt11519188 tt0653727 tt0744030 tt0744056 tt0644550
+SHOW uv run show.py -n 5000 -c 2 -g "insemin|sperm|embryo|test.?tube|in vitro|IVF|donor|implant|fertili[sz]|surrogate|semen|clon" tt0624115 tt0098107 tt0096584 tt0082886 tt0715482 tt0065441
+WS | Medic 1955 TV episode "Candle of Hope" childless Greek Orthodox couple infertility plot artificial inseminatio
+WS | "Frucht ohne Liebe" 1956 Film Handlung künstliche Befruchtung Barbara Kling Dr. Kolb
+WS | "The Bold Ones: The New Doctors" "A Substitute Womb" 1972 episode plot embryo transplant sister
+WS | שתי דפיקות לב סרט 1972 תורם זרע הזרעה מלאכותית עלילה
+WS | "Marcus Welby, M.D." "To Father a Child" 1974 episode artificial insemination husband
+WS | "Il gatto mammone" 1975 film Buzzanca trama erede inseminazione artificiale
+WS | "Jugando a papás" 1978 película Joaquín Coll Espona argumento inseminación artificial matrimonio anuncio
+WS | "The Seeding of Sarah Burns" 1979 TV movie Kay Lenz embryo transplant plot
+WS | "Voulez-vous un bébé Nobel" 1980 film Robert Pouret synopsis insémination artificielle
+WS | "The Gift of Life" 1982 TV movie Susan Dey surrogate mother artificial insemination plot
+WS | "Tomorrow's Child" 1982 TV movie Stephanie Zimbalist William Atherton artificial womb in vitro plot
+WS | "Glass Babies" 1985 Australian mini series Rowena Wallace IVF plot embryo Joan Simpson Dr Gloria McCrae
+WS | "To Have and to Hold" 1986 LWT Amanda Redman Marion Bailey surrogate sister artificial insemination drama
+WS | "Inseminación artificial" 1983 película Arturo Martínez sinopsis México
+WS | "La banque du sperme" 1976 court métrage film
+WS | "Mulher de Proveta" 1984 filme José Rady sinopse
+WS | "When Did You Last See Your Pater" "Batch Mix Donor" 1983 episode
+WS | "Meçhul Tohum" "Tüp Bebek" 1988 film konusu
+WS | "L'Amère porteuse" 1987 épisode série télévisée mère porteuse
+WS | "Künstliche Befruchtung" 1984 Fernsehserie Folge Episode "Die Leihmutter" 1986 Ehen vor Gericht OR "Wie würden
+GET FAIL 103 https://m.imdb.com/title/tt0235429/plotsummary
+GET ok 2601 https://en.wikipedia.org/wiki/Il_gatto_mammone
+GET ok 3407 https://www.thetvdb.com/movies/playing-parents
+GET ok 85 https://israelfilmcenterstream.org/?p=4597
+GET ok 2160 https://thetvdb.com/movies/inseminacion-artificial
+SHOW uv run show.py -n 20000 tt0084651
+SHOW uv run show.py -n 18000 tt0093731
+SHOW uv run show.py -n 16000 tt0653727
+SHOW uv run show.py -n 9000 -c 1 -g "baby|child|pregnan|mother|adopt|surrog|birth|conceiv" tt0715482
+SHOW uv run show.py -n 9000 -c 2 -g "baby|child|pregnan|heir|conceiv|sleep with|make love|doctor" tt0081821
+WS | "Finder of Lost Loves" 1985 episode "Surrogates" plot
+WS | Love Boat season 7 "The Babymakers" "Love Is Blind" "The Lady and the Maid" 1984 episode plot baby couple
+WS | "Trapper John, M.D." season 1 "The Surrogate" 1979 episode synopsis surrogate
+WS | Play for Today "The Network" 1979 BBC Rose Devon Christina Stuttgart Fiona Dunkerley baby broker surrogate ins
+WS | Luna 1983 Micky Dolenz children's sci-fi series episode guide "Batch Mix Donor" OR "Pater Batch" habiviron plo
+WS | "King of Kensington" "Fertility for Two" 1976 episode Larry Cathy baby plot
+WS | "D.C. Follies" 1988 episode Nixon "surrogate mother"
+WS | Maguy "L'amère porteuse" épisode résumé Rosy Varte Caroline mère porteuse Pierre
+WS | "Wie würden Sie entscheiden" ZDF Rechtsfälle im Urteil des Bürgers Folge 54 "Künstliche Befruchtung" 1984 Spie
+WS | "O Bem-Amado" série 1982 episódio bebê de proveta inseminação artificial Odorico Sucupira
+WS | "Inseminación artificial" película 1983 1984 Julio Alemán María Kosty Charly Bravo argumento
+WS | "Mulher de Proveta" 1984 pornochanchada filme elenco sinopse Cinemateca Brasileira bebê de proveta cientista
+WS | "La banque du sperme" Pierre Chabal Philippe Genet Gazolines FHAR court métrage synopsis
+WS | "La donneuse" 1976 Jean-Marie Pallardy Willeke van Ammelrooy insémination artificielle mère porteuse film
+WS | "Tiu fa" OR "Surrogate Women II" OR "跳花" OR "借腹" 1988 Hong Kong Taiwan movie surrogate women sequel
+WS | "Bayi Tabung" film 1988 Widyawati Jelina embrio sewa rahim sinopsis lengkap
+WS | "Tomorrow's Child" 1982 television film "Genesis" review ectogenesis baby glass womb laboratory in vitro ferti
+WS | "90 Days" 1985 Giles Walker film review Alex Laura sperm donor briefcase artificial insemination plot
+WS | "Glass Babies" 1985 miniseries plot surrogate Joan Simpson Craig family IVF clinic murder blackmail
+WS | Medic "Candle of Hope" Richard Boone Panagakis sterility episode review husband wife treatment
+SHOW uv run show.py -n 5000 -c 4 -g "insemin|genetic|test tube|IVF|born that way|artificial" tt0087184 tt0094373 tt0061675 tt0072730
+SHOW uv run show.py -n 6000 -c 1 -g "baby|babies|father|genes|sleep with|conceiv|pregnan" tt0564430 tt0624115
+SHOW uv run show.py -n 7000 -c 2 -g "genetic|test tube|created|parents|father|mother|experiment|human" tt0744056
+SHOW uv run show.py -n 9000 tt4607682
+SHOW uv run show.py -n 5000 -c 2 -g "artificial|laborator|test.?tube|reproduc|parthenog|womb|birth|born|incubator|cell" tt0088083 tt0080468
+SHOW uv run show.py -n 5000 -c 2 -g "baby|child|pregnan|conceiv|bed" tt0065441
+SHOW uv run show.py -n 6000 -c 2 -g "insemin|baby|child|pregnan|embryo|father" tt1102882 tt0744030
+SHOW uv run show.py -n 5000 -c 6 -g "A Substitute Womb" 15_1
+SHOW uv run show.py -n 12000 -c 40 -g "FATHERING MY CHILD|KNOW ABOUT ARTIFICIAL" tt0564430
+SHOW uv run show.py -n 6000 -c 25 -g "You have your test tubes|So, as to eggs|This is Her Excellency\." tt0088083
+SHOW uv run show.py -n 6000 -c 3 -g "hatcher|embryo|ovar|egg|fertili|vivipar|clone|bottle|decant" tt0080468
+SHOW uv run show.py -n 6000 tt0094373
+SHOW uv run show.py -n 6000 -c 5 -g "sperm|semen" tt0092271
+SHOW uv run show.py -n 5000 -c 1 -g "infertil|fertility|pregnan|baby|babies|hormone|children" tt0094964
+GET ok 2159 https://thetvdb.com/series/trapper-john-m-d/episodes/112597
+GET ok 9121 https://cinemacanada.athabascau.ca/index.php/cinema/article/download/2927/2970.pdf
+GET ok 11076 https://ctva.biz/US/Drama/FinderOfLostLoves.htm
+WS | "The Network" Play for Today 1979 synopsis "Fiona Dunkerley" three women baby broker writer director cast
+WS | Luna ITV 1983 series episode 6 "When Did You Last See Your Pater" Batch Mix Donor synopsis Luna wants to find 
+WS | "Il gatto mammone" 1975 Nando Cicero trama finale Rosalia incinta inseminazione artificiale clinica Svizzera L
+WS | Marcus Welby M.D. "To Father a Child" Brecht couple artificial insemination donor episode synopsis 1974
+WS | "Mulher de Proveta" filme brasileiro José Rady 1984 sinopse enredo
+WS | "Inseminación artificial" 1983 coproducción México España Julio Alemán María Kosty María José Cantudo sinopsis
+WS | King of Kensington CBC sitcom season 2 premiere September 1976 "Fertility for Two" Larry fertility test Cathy 
+WS | Love Boat "The Babymakers" segment 1984 couple trying to conceive guest stars synopsis surrogate OR sperm OR o
+WS | "Meçhul Tohum" 1988 Türk filmi Sevtap Parman Kemal Duru tüp bebek konusu yönetmen
+WS | "A Substitute Womb" Bold Ones New Doctors Julie Garner embryo transplanted sister Liz Sheila Larken heart cond
+GET ok 9137 https://www.5harfliler.com/bu-cocuk-kime-benziyor/
+GET FAIL 101 https://filmow.com/mulher-de-proveta-t93160/
+GET ok 9190 https://en.wikipedia.org/wiki/Luna_(TV_series)
+GET ok 9211 https://luna.randomstatic.net/memories.php
+GET FAIL 104 https://www.filmaffinity.com/us/film441655.html
+GET ok 433 https://www.tvmaze.com/episodes/61848/play-for-today-10x10-the-network
+GET ok 6444 https://www.bmoviesheroes.com/wordpress/2014/09/13/il-gatto-mammone/
+GET FAIL 128 https://www.screenaustralia.gov.au/the-screen-guide/t/glass-babies/2254
+WS | "Glass Babies" 1985 Nine Network mini-series synopsis John Craig lawyer Keller IVF Sally Michael surrogate Joa
+WS | Love Boat 1984 "Babymakers" Kin Shriner Jenilee Harrison childless couple scientific method backfires
+WS | Play for Today "The Network" 1979 Stephen Fagan Derek Lister babies surrogate mothers adoption racket review
+WS | Maguy saison 2 "L'amère porteuse" résumé épisode sitcom Antenne 2 1987
+WS | "Wie würden Sie entscheiden?" ZDF Episodenguide "Künstliche Befruchtung" "Die Leihmutter" Gerd Jauch nachgeste
+WS | "O Bem-Amado" seriado Globo 1982 episódio "bebê de proveta" OR "inseminação" OR "banco de sêmen" lista de epis
+WS | "La Banque du sperme" 1976 Gazolines film Philippe Genet Pierre Chabal gay short plot sperm bank
+WS | "Surrogate Women II" 1988 film Tiu fa Taiwan OR "Hong Kong" 代孕 OR 借腹生子 電影
+WS | Medic TV series 1955 "Candle of Hope" sterility Greek couple artificial insemination OR "fertility" episode re
+WS | Trapper John M.D. "The Surrogate" 1979 Joan Hackett Christopher Connelly Robbie Rist boy father not biological
+WS | "90 Days" 1985 Canadian film Alex Laura $10,000 sperm donor proposition doctor clinic review
+WS | "Alraune" 1918 Eugen Illés "die rote Hanne" Handlung Film künstliche Befruchtung Ewers oder andere Handlung
+WS | "Finder of Lost Loves" "Wayward Dreams" 1985 sperm donor seeks biological child Jack Coleman episode
+SHOW uv run show.py -n 9000 -c 1 -g "child|conceive|woman|womb|carry|clone|incubat|lab|transplant|frozen" tt0098107
+GET ok 10310 https://en.wikipedia.org/wiki/Luna_(TV_series)
+GET ok 3305 https://nostalgiacentral.com/television/tv-by-decade/tv-shows-1980s/glass-babies/
+GET FAIL 112 https://observatoriodatv.com.br/teledramaturgia/o-bem-amado-a-serie/
+GET ok 3590 https://unobtainium13.com/2026/05/27/retro-television-review-the-love-boat-7-22-the-lady-and-the-maid-love-is-blind-the-babymakers/
+GET ok 101 https://www.wunschliste.de/spielfilm/alraune-die-henkerstochter-genannt-die-rote-hanne
+GET ok 2157 https://eofftv.com/alraune-die-henkerstochter-genannt-die-rote-hanne-1918/
+GET ok 3192 https://www.filmesdetv.com/mulher-de-proveta.html
+GET ok 71 https://www.fernsehserien.de/wie-wuerden-sie-entscheiden
+GET ok 3116 https://www.cine.com/pelicula/inseminacion-artificial
+GET ok 5236 https://www.tvguide.com/tvshows/king-of-kensington/episodes-season-2/1060522357/
+GET ok 465 https://www.allocine.fr/series/ficheserie-6492/saison-12865/
+WS | "O bebê de proveta" "O Bem-Amado" 1982 episódio enredo Odorico Zeca Diabo irmãs Cajazeira
+WS | "The Network" 1979 BBC Play for Today surrogate mothers "artificial insemination" OR "surrogate" OR "babies fo
+WS | HKMDB "Surrogate Women II" 1988 Paragon Films synopsis Chinese title cast
+GET ok 2486 https://luna.randomstatic.net/
+GET ok 560 https://luna.randomstatic.net/ep6.php
+GET ok 987 https://luna.randomstatic.net/technotalk.php
+GET FAIL 223 https://genome.ch.bbc.co.uk/search/0/20?q=%22Fiona+Dunkerley%22
+GET FAIL 122 https://hkmdb.com/db/companies/view.mhtml?id=1620&display_set=eng
+GET ok 1332 https://www.mijnserie.nl/medic/afleveringen/seizoen_2/aflevering_8
+WS | "Wie würden Sie entscheiden?" ZDF Sendung 1974–2000 Konzept Rechtsfälle Spielszenen Schauspieler Studiogäste U
+WS | Hades Project Zeorymer OVA plot Masato Miku test tube embryo Masaki Kihara clone fertilized eggs
+SHOW uv run show.py -n 6000 -c 3 -g "bag|donor|ovu|parents|zip" tt0644550
+GET FAIL 3143 https://de.wikipedia.org/wiki/Wie_würden_Sie_entscheiden%3F
+GET FAIL 96 https://infantv.com.br/infantv/?p=15893
+GET ok 2700 https://de.wikipedia.org/wiki/Wie_w%C3%BCrden_Sie_entscheiden%3F
+
+01_1.txt 3002 URL https://it.wikipedia.org/wiki/Alraune,_die_Henkerstochter,_genannt_die_rote_Hanne Alraune, die Henkerstoch
+02_1.txt 8844 URL https://en.wikipedia.org/wiki/Alraune_(1928_film) Alraune (1928 film) - Wikipedia  Jump to content  From W
+03_1.txt 13077 URL https://de.wikipedia.org/wiki/Alraune_(1930) Alraune (1930) – Wikipedia  Zum Inhalt springen  aus Wikipedi
+03_2.txt 6809 URL https://en.wikipedia.org/wiki/Alraune_(1930_film) Alraune (1930 film) - Wikipedia  Jump to content  From W
+04_1.txt 3815 URL https://en.wikipedia.org/wiki/Test_Tube_Babies_(film) Test Tube Babies (film) - Wikipedia  Jump to content
+05_1.txt 16353 URL https://en.wikipedia.org/wiki/Alraune_(1952_film) Alraune (1952 film) - Wikipedia  Jump to content  From W
+06_1.txt 20748 URL https://en.wikipedia.org/wiki/List_of_Medic_episodes List of Medic episodes - Wikipedia  Jump to content  
+07_1.txt 235 URL https://www.filmportal.de/print/24397  ERR     HTTP 503 from https://www.filmportal.de/print/24397; waitin
+07_2.txt 2885 URL https://thetvdb.com/movies/frucht-ohne-liebe Frucht ohne Liebe - TheTVDB.com   Toggle navigation   Discove
+08_1.txt 14109 URL https://en.wikipedia.org/wiki/A_Question_of_Adultery A Question of Adultery - Wikipedia  Jump to content  
+08_2.txt 8168 URL https://www.bfi.org.uk/features/question-adultery-how-x-rated-1950s-drama-tackled-subject-artificial-insem
+09_1.txt 32806 URL https://en.wikipedia.org/wiki/Picnic_on_the_Grass Picnic on the Grass - Wikipedia  Jump to content  From W
+10_1.txt 3015 URL https://it.wikipedia.org/wiki/Aborto_procurato_(film) Aborto procurato (film) - Wikipedia  Vai al contenut
+11_1.txt 1783 URL https://eiga.com/movie/70443/ 処女受胎 : 作品情報・キャスト・あらすじ - 映画.com   ホーム > 作品情報 > 映画「処女受胎」  処女受胎   劇場公開日：1966年10
+11_2.txt 1215 URL https://movie.jorudan.co.jp/film/22041/ 処女受胎の上映スケジュール・映画情報｜映画の時間  高野愛子は繊細、優雅な画風をもって、画壇ではユニークな存在である。今日の個展も盛
+12_1.txt 7232 URL https://en.wikipedia.org/wiki/Flame_and_Women Flame and Women - Wikipedia  Jump to content  From Wikipedia
+12_2.txt 1226 URL https://movie.jorudan.co.jp/film/22303/ 炎と女の上映スケジュール・映画情報｜映画の時間   [Amazon購入(PR)]  造船技師伊吹真五と立子の間には一年七ヵ月のひとり
+13_1.txt 1284 URL https://www.ne.jp/asahi/gensou/kan/eigahyou17/harakashionna.html 腹貸し女  TOP  映画評index  な  た  さ  か  あ  に  ち 
+14_1.txt 5436 URL https://en.wikipedia.org/wiki/The_Baby_Maker The Baby Maker - Wikipedia  Jump to content  From Wikipedia, 
+14_2.txt 3239 URL https://de.wikipedia.org/wiki/100_Dollar_mehr,_wenn%E2%80%99s_ein_Junge_wird 100 Dollar mehr, wenn’s ein J
+15_1.txt 20938 URL https://en.wikipedia.org/wiki/List_of_The_Bold_Ones:_The_New_Doctors_episodes List of The Bold Ones: The N
+16_1.txt 353 URL https://he.wikipedia.org/wiki/שתי_דפיקות_לב  ERR rs/jose/.local/share/uv/python/cpython-3.15.0-macos-aarch
+17_1.txt 18774 URL https://en.wikipedia.org/wiki/List_of_Owen_Marshall,_Counselor_at_Law_episodes List of Owen Marshall, Coun
+17_2.txt 18839 URL https://wikipedia.com/wiki/List_of_Owen_Marshall:_Counselor_at_Law_episodes List of Owen Marshall, Counsel
+18_1.txt 133 URL https://s.media-imdb.com/title/tt0641992  ERR ERROR fetching https://s.media-imdb.com/title/tt0641992: HTT
+19_1.txt 21468 URL https://en.wikipedia.org/wiki/A_Boy_and_His_Dog_(1975_film) A Boy and His Dog (1975 film) - Wikipedia  Jum
+19_2.txt 11507 URL https://de.wikipedia.org/wiki/Der_Junge_und_sein_Hund Der Junge und sein Hund – Wikipedia  Zum Inhalt spri
+19_3.txt 8924 URL https://zh.wikipedia.org/wiki/%E7%8B%82%E7%8A%AC%E5%A6%99%E6%90%AD%E6%AA%94 狂犬妙搭檔 - 维基百科，自由的百科全书  跳转到内容  维
+20_1.txt 690 URL https://ko.wikipedia.org/wiki/%EC%94%A8%EB%B0%9B%EC%9D%B4_%EB%8C%80%EC%86%8C%EB%8F%99 씨받이 대소동 - 위키백과, 우리 모
+21_1.txt 7043 URL https://en.wikipedia.org/wiki/Embryo_(1976_film) Embryo (film) - Wikipedia  Jump to content  From Wikipedi
+22_1.txt 3567 URL https://en.wikipedia.org/wiki/Feelings_(1974_film) Feelings (1974 film) - Wikipedia  Jump to content  From
+22_2.txt 3634 URL https://www.tvguide.com/movies/whose-child-am-i/2000030734/ Whose Child Am I? - Where to Watch and Stream 
+23_1.txt 19611 URL https://en.wikipedia.org/wiki/Demon_Seed Demon Seed - Wikipedia  Jump to content  From Wikipedia, the free
+26_1.txt 2331 URL https://www.comedy.co.uk/film/whats_up_superdoc/ What's Up Superdoc - film - British Comedy Guide   Skip t
+27_1.txt 6909 URL https://fi.wikipedia.org/wiki/Koeputkiaikuinen_ja_Simon_enkelit Koeputkiaikuinen ja Simon enkelit – Wikipe
+29_1.txt 7712 URL https://en.wikipedia.org/wiki/Brave_New_World_(1980_film) Brave New World (1980 film) - Wikipedia  Jump to
+30_1.txt 175 URL https://www.unifrance.org/film/1881/voulez-vous-un-bebe-nobel  ERR ERROR fetching https://www.unifrance.or
+30_2.txt 367 URL https://fr.wikipedia.org/wiki/Voulez-vous_un_bébé_Nobel_?  ERR jose/.local/share/uv/python/cpython-3.15.0-
+31_1.txt 5700 URL https://en.wikipedia.org/wiki/Avan_Aval_Adhu Avan Aval Adhu - Wikipedia  Jump to content  From Wikipedia, 
+32_1.txt 58544 URL https://en.wikipedia.org/wiki/List_of_One_Day_at_a_Time_(1975_TV_series)_episodes List of One Day at a Tim
+32_2.txt 1063 URL https://thetvdb.com/series/one-day-at-a-time/episodes/42194 One Day at a Time - A Shot in the Dark - TheTV
+33_1.txt 6004 URL https://en.wikipedia.org/wiki/By_Design By Design - Wikipedia  Jump to content  From Wikipedia, the free e
+34_1.txt 6277 URL https://en.wikipedia.org/wiki/Paternity_(film) Paternity (film) - Wikipedia  Jump to content  From Wikiped
+34_2.txt 4263 URL https://de.wikipedia.org/wiki/Ich_brauche_einen_Erben Ich brauche einen Erben – Wikipedia  Zum Inhalt spri
+35_1.txt 32430 URL https://en.wikipedia.org/wiki/Inseminoid Inseminoid - Wikipedia  Jump to content  From Wikipedia, the free
+35_2.txt 6505 URL https://ja.wikipedia.org/wiki/%E6%82%AA%E9%AD%94%E3%81%AE%E5%8F%97%E8%83%8E 悪魔の受胎 - Wikipedia  コンテンツにスキップ 
+36_1.txt 3460 URL https://tcm.com/tcmdb/title/468068/the-gift-of-life Watch Turner Classic Movies on TCM.com  Watch Turner C
+36_2.txt 639 URL https://www.allmovie.com/movie/the-gift-of-life-v125828 The Gift of Life (1982) - Jerry London | Synopsis,
+38_1.txt 3459 URL https://tcm.com/tcmdb/title/414056/tomorrows-child Watch Turner Classic Movies on TCM.com  Watch Turner Cl
+39_1.txt 3195 URL https://en.wikipedia.org/wiki/Doosri_Dulhan Doosri Dulhan - Wikipedia  Jump to content  From Wikipedia, th
+39_2.txt 7942 URL https://scroll.in/reel/815397/expect-the-unexpected-the-surrogacy-debate-as-seen-by-bollywood Expect the u
+40_1.txt 14201 URL https://en.wikipedia.org/wiki/List_of_Fantasy_Island_episodes List of Fantasy Island episodes - Wikipedia 
+40_2.txt 1651 URL https://thetvdb.com/series/fantasy-island/episodes/255393 Fantasy Island - Surrogate Mother / The Ideal Wo
+41_1.txt 15322 URL https://en.wikipedia.org/wiki/Sexmission Sexmission - Wikipedia  Jump to content  From Wikipedia, the free
+42_1.txt 3096 URL https://ca.wikipedia.org/wiki/Cuentos_imposibles Cuentos imposibles - Viquipèdia, l'enciclopèdia lliure  V
+43_1.txt 3154 URL https://en.wikipedia.org/wiki/90_Days_(film) 90 Days (film) - Wikipedia  Jump to content  From Wikipedia, 
+45_1.txt 2287 URL https://en.wikipedia.org/wiki/Glass_Babies Glass Babies - Wikipedia  Jump to content  From Wikipedia, the 
+46_1.txt 89341 URL https://en.wikipedia.org/wiki/List_of_227_episodes List of 227 episodes - Wikipedia  Jump to content  From
+47_1.txt 4853 URL https://en.wikipedia.org/wiki/Palimos_ng_Pag-ibig_(film) Palimos ng Pag-ibig (film) - Wikipedia  Jump to c
+48_1.txt 3959 URL https://es.wikipedia.org/wiki/Mujer_comprada_(telenovela_argentina) Mujer comprada (telenovela argentina) 
+49_1.txt 1840 URL https://criticsir.com/media/tv/327985 To Have and to Hold · Critic, Sir! — Critic, Sir!  Back  TV ShowEnde
+50_1.txt 5061 URL https://en.wikipedia.org/wiki/The_Surrogate_Woman The Surrogate Woman - Wikipedia  Jump to content  From W
+50_2.txt 4073 URL https://de.wikipedia.org/wiki/Die_Leihmutter Die Leihmutter – Wikipedia  Zum Inhalt springen  aus Wikipedi
+50_3.txt 1980 URL https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%90%E3%82%B8 シバジ - Wikipedia  コンテンツにスキップ  出典: フリー百科事典『ウィキペディア
+52_1.txt 3701 URL https://en.wikipedia.org/wiki/The_Last_Straw_(1987_film) The Last Straw (1987 film) - Wikipedia  Jump to c
+55_1.txt 108315 URL https://en.wikipedia.org/wiki/List_of_Murphy_Brown_episodes List of Murphy Brown episodes - Wikipedia  Jum
+56_1.txt 3450 URL https://tcm.com/tcmdb/title/457451/baby-m Watch Turner Classic Movies on TCM.com  Watch Turner Classic Mov
+56_2.txt 5789 URL https://www.tvguide.com/movies/baby-m/2000279321/ Baby M - Where to Watch and Stream - TV Guide  Baby M 19
+58_1.txt 9340 URL https://en.wikipedia.org/wiki/First_Born_(TV_serial) First Born (TV serial) - Wikipedia  Jump to content  
+59_1.txt 4531 URL https://en.wikipedia.org/wiki/Looking_for_Eternity Looking for Eternity - Wikipedia  Jump to content  From
+60_1.txt 2162 URL https://id.wikipedia.org/wiki/Bayi_Tabung_(film) Bayi Tabung (film) - Wikipedia bahasa Indonesia, ensiklop
+61_1.txt 17674 URL https://en.wikipedia.org/wiki/The_Golden_Girls_season_5 The Golden Girls season 5 - Wikipedia  Jump to con
+61_2.txt 11347 URL https://goldengirlsfashion.com/2018/03/24/artificial-insemination-and-old-lace/ Artificial Insemination an
+62_1.txt 34583 URL https://en.wikipedia.org/wiki/War_of_the_Worlds_(1988_TV_series) War of the Worlds (1988 TV series) - Wiki
+64_1.txt 7279 URL https://en.wikipedia.org/wiki/Dasharatham Dasharatham - Wikipedia  Jump to content  From Wikipedia, the fr
+65_1.txt 8169 URL https://en.wikipedia.org/wiki/Alraune_(1918_film) Alraune (1918 film) - Wikipedia  Jump to content  From W
+65_2.txt 10352 URL https://de.wikipedia.org/wiki/Alraune_(1918) Alraune (1918) – Wikipedia  Zum Inhalt springen  Gesichtet  a
+66_1.txt 2739 URL https://www.allocine.fr/film/fichefilm_gen_cfilm=204541.html La donneuse - Film 1976 - AlloCiné  Rembobine
+74_1.txt 83710 URL https://en.wikipedia.org/wiki/L.A._Law_season_3 List of L.A. Law episodes - Wikipedia  Jump to content  Fr
+90_1.txt 359 URL https://pt.wikipedia.org/wiki/O_Bem-Amado_(série)  ERR jose/.local/share/uv/python/cpython-3.15.0-macos-aa

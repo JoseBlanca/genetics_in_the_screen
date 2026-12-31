@@ -1,0 +1,184 @@
+<title>Scientist Types</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of decision cards under a sticky bar with section filters and progress. */
+:root {
+  --bg: #f4f6f5; --panel: #ffffff; --fg: #1b2321; --muted: #5d6a66; --line: #d9e0dd; --quote: #eef2f0;
+  --accent: #23695a; --accent-ink: #ffffff; --accent-soft: #dcebe6;
+  --rec: #7a5b10; --rec-bg: #f7efd8;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "IBM Plex Serif", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121715; --panel: #1a211f; --fg: #e3e9e6; --muted: #98a6a1; --line: #2c3532; --quote: #202926;
+  --accent: #74c3ab; --accent-ink: #0e1412; --accent-soft: #1f3530;
+  --rec: #e3c675; --rec-bg: #342c16; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121715; --panel: #1a211f; --fg: #e3e9e6; --muted: #98a6a1; --line: #2c3532; --quote: #202926;
+  --accent: #74c3ab; --accent-ink: #0e1412; --accent-soft: #1f3530;
+  --rec: #e3c675; --rec-bg: #342c16; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 50rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+header.top { padding-block: 2rem 1rem; display: grid; gap: .6rem; }
+h1 { font-family: var(--serif); font-weight: 500; font-size: 1.9rem; margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); max-width: 65ch; margin: 0; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-block: .6rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; }
+.tabs { display: flex; flex-wrap: wrap; gap: .35rem; }
+.tabs button { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--panel); color: var(--fg); padding: .3rem .7rem; border-radius: 999px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.progress { font-family: var(--mono); font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.status { font-size: .8rem; color: var(--muted); }
+section.sec { display: grid; gap: 1rem; padding-top: 1.5rem; }
+.sec-head h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 .3rem; font-weight: 600; }
+.sec-head p { margin: 0; max-width: 65ch; color: var(--muted); font-size: .9rem; }
+article.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.2rem; display: grid; gap: .75rem; min-width: 0; }
+article.card.done { border-color: var(--accent); }
+.head { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: baseline; }
+.head h3 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 1.2rem; }
+.meta { color: var(--muted); font-size: .85rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.chip { font-family: var(--mono); font-size: .72rem; padding: .1rem .45rem; border-radius: 4px; background: var(--accent-soft); color: var(--fg); }
+.q { font-weight: 600; margin: 0; }
+.doubt { margin: 0; color: var(--muted); font-size: .9rem; }
+.label { font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 .25rem; }
+.context { margin: 0; }
+blockquote { margin: 0; padding: .5rem .8rem; background: var(--quote); border-radius: 4px; font-family: var(--serif); font-style: italic; font-size: .93rem; }
+blockquote cite { display: block; font-family: var(--mono); font-style: normal; font-size: .72rem; color: var(--muted); margin-top: .2rem; }
+.quotes { display: grid; gap: .4rem; }
+.nosrc { margin: 0; font-size: .9rem; color: var(--muted); font-style: italic; }
+.rec { background: var(--rec-bg); color: var(--fg); border-radius: 4px; padding: .5rem .8rem; font-size: .9rem; }
+.rec b { color: var(--rec); }
+details { font-size: .9rem; }
+details summary { cursor: pointer; color: var(--accent); }
+details p { margin: .4rem 0 0; max-width: 65ch; }
+.opts { display: flex; flex-wrap: wrap; gap: .4rem; }
+.opts button { font: inherit; font-size: .9rem; padding: .4rem .8rem; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+.opts button:hover { border-color: var(--accent); }
+.opts button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.opts button.is-rec::after { content: " · suggested"; font-size: .75rem; opacity: .75; }
+textarea { font: inherit; font-size: .9rem; width: 100%; box-sizing: border-box; min-height: 2.6rem; border: 1px solid var(--line); border-radius: 6px; padding: .4rem .6rem; background: var(--bg); color: var(--fg); resize: vertical; }
+button:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.saved { font-size: .78rem; color: var(--muted); min-height: 1em; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Scientist types</h1>
+    <p class="lede">Candidate types for describing the scientists in our films and series, to be coded on each practitioner alongside hero or villain. A character can have several types. For each, decide whether to use it, merge it with another (say which in the note) or leave it out. Pilot examples come from Claude's coding of 50 practitioners; the local model's coding follows tonight.</p>
+  </header>
+  <div class="bar">
+    <div class="tabs" id="tabs" role="toolbar" aria-label="Sections"></div>
+    <div><span class="progress" id="progress"></span> <span class="status" id="status">Connecting…</span></div>
+  </div>
+  <main id="main"></main>
+</div>
+
+<script id="data" type="application/json">[{"key": "alchemist", "id": "alchemist", "sec": "haynes", "title": "Alchemist", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "Obsessed or maniacal, driven towards an arcane intellectual goal with overtones of evil. Haynes notes it has returned as the sinister biologist making new species by genetic engineering.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Creating life, conquering death or perfecting the species, at any cost: the Frankenstein line. Pilot: 3 of about 27 scientists.", "evidence": [{"quote": "Birkin experiments on orphans for the G-virus and, to save his life's work, injects himself and becomes a monster, though he also tries to protect his family.", "source": "Dr. William Birkin, Resident Evil: Welcome to Raccoon City (2021)"}, {"quote": "Dastari defies the Time Lords to wrest the secret of time travel from the Doctor's cells, implanting Androgum inheritance to serve the augmented Chessene, and realises too late he cannot control her and is shot by her.", "source": "Dastari, The Two Doctors (1985)"}], "rec": "Include", "why": "Haynes herself ties it to genetic engineering."}, {"key": "stupid_virtuoso", "id": "stupid_virtuoso", "sec": "haynes", "title": "Stupid virtuoso", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "Absent-minded, wrapped up in trivial private science, out of touch with the social world; more comic than sinister, but a moral failure by neglect of his responsibilities.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Rare in our corpus, which has few comedies about science. Pilot: 1.", "evidence": [{"quote": "Rosetta is an isolated, eccentric scientist in a playful satire who makes clones of herself for company and chores and then loses control of them, without being a threat.", "source": "Rosetta Stone, Teknolust (2002)"}], "rec": "Include", "why": "Rare here, but it marks the comic register."}, {"key": "unfeeling", "id": "unfeeling", "sec": "haynes", "title": "Unfeeling (Romantic) scientist", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "Has reneged on human relationships and suppressed affection for the sake of science. Haynes calls it the most enduring stereotype; her chapter on the impersonal scientist extends it.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "None in the pilot, perhaps because the sample was small and half of it was not scientists. Worth keeping to test on the full set.", "evidence": [], "rec": "Include", "why": "Haynes's most enduring type; the pilot was too small to rule it out."}, {"key": "heroic_adventurer", "id": "heroic_adventurer", "sec": "haynes", "title": "Heroic adventurer", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "Explores new physical or intellectual territory, towering over others; appears in periods of scientific optimism, popular in comics and space opera.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "The action scientist. Pilot: 2.", "evidence": [{"quote": "Shearing, the surviving Outcome scientist, becomes an active co-lead who flees with Cross, injects him with the virus in Manila and helps infiltrate the plant.", "source": "Dr. Marta Shearing, The Bourne Legacy (2012)"}, {"quote": "Tyler engineers the Judas breed to stop a disease killing children, the breed evolves beyond her safeguards, and she goes into the tunnels to fight it and lures the fertile male to its death.", "source": "Dr. Susan Tyler, Mimic (1997)"}], "rec": "Include", "why": ""}, {"key": "helpless", "id": "helpless", "sec": "haynes", "title": "Helpless scientist", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "Has lost control either of the discovery, which grows monster-like beyond expectations, or of how it is used, often by the military.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "The most common type in the pilot (12). Haynes's two forms behave differently in genetics stories: the creation escapes (Mimic, Man's Best Friend), or a company or army takes the work over (Mission: Impossible II, Resident Evil: Apocalypse). Splitting them would show which dominates.", "evidence": [{"quote": "Jarret is a cruel mad-scientist villain whose spliced dog escapes his control and kills, and his effort to recover Max ends with his own death; no goal beyond control is given.", "source": "Dr. Robert Jarret / EMAX, Man's Best Friend (1993)"}, {"quote": "Ashford created the T-virus to treat his daughter's genetic disease, Umbrella took it for its own ends, and he can only try to rescue her from the outbreak it caused.", "source": "Dr. Charles Ashford, Resident Evil: Apocalypse (2004)"}, {"quote": "Nekhorvich built Chimera for Biocyte, is alarmed by its weaponisation and can only inject himself to try to keep it from misuse before he is killed.", "source": "Dr. Vladimir Nekhorvich, Mission: Impossible II (2000)"}], "rec": "Include, merged with another (say which in the note)", "why": "Proposal: split into 'loses control of the creation' and 'loses control of its use'."}, {"key": "idealist", "id": "idealist", "sec": "haynes", "title": "Idealist", "year": "", "type": "Haynes: six stereotypes", "series": "", "question": "Use this type?", "doubt": "The one unambiguously acceptable scientist: offers a science-based utopia or, more often, fights a technological system that fails individual human values.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Curing disease, ending hunger, saving the species. Pilot: 5.", "evidence": [{"quote": "Chambers studies the A-virus, develops a vaccine and helps distribute the cure to the city.", "source": "Professor Rebecca Chambers, Resident Evil: Vendetta (2017)"}, {"quote": "Christian built the Transcoder to eliminate all illness, but its side effects poisoned Olympia and the device is stolen, leaving him chasing his own invention.", "source": "Christian, The Gene Generation (2007)"}, {"quote": "Sandeman founded Manticore and made the first transgenics but hid sequences in Max's DNA to give humanity immunity against the cult, a world-saving aim pursued through military bioengineering.", "source": "Sandeman, Dark Angel (2000)"}], "rec": "Include", "why": ""}, {"key": "power_maniac", "id": "power_maniac", "sec": "later", "title": "Power maniac", "year": "", "type": "Haynes: later chapters", "series": "", "question": "Use this type?", "doubt": "Haynes's 'mad, bad and dangerous' scientists: power-seekers and world destroyers; her biologists exploit their power over living beings for wealth, fame or power.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Distinct from the alchemist: the goal is power or domination, not arcane knowledge. Not offered to the pilot coders.", "evidence": [], "rec": "Include", "why": "Many genetics villains want power, not knowledge."}, {"key": "amoral", "id": "amoral", "sec": "later", "title": "Amoral scientist", "year": "", "type": "Haynes: later chapters", "series": "", "question": "Use this type?", "doubt": "Pursues knowledge for its own sake, 'let there be knowledge though the world perish'; ethical concerns are irrelevant to them. Often respectable advisers to the military-industrial complex.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Fits the human-experimentation stories: the researcher who does it because it can be done. Not offered to the pilot coders.", "evidence": [], "rec": "Include", "why": "Probably common in human-experimentation stories."}, {"key": "against_authority", "id": "against_authority", "sec": "later", "title": "Scientist against authority (insider who resists)", "year": "", "type": "Haynes: later chapters", "series": "", "question": "Use this type?", "doubt": "Struggles not against the invention but against the authorities who demand it; the conscientious scientist the government cannot understand.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Merges two pilot patterns: the whistleblower or scientist who quits, and the insider who quietly subverts the system.", "evidence": [{"quote": "Stockton used the virus to save a dying man, then saw the work turned into a supersoldier programme and the subject become a monster he cannot stop, and quits on ethical grounds.", "source": "Dr. Jim Stockton, Mind Ripper (1995)"}, {"quote": "Lamar is the company doctor who runs the genetic checks yet knowingly lets Vincent pass, rejecting the determinism his job enforces.", "source": "Dr. Lamar, GATTACA (1997)"}, {"quote": "Darnoff is tied to the Russian project and explains the spiders' alien-DNA origin, then helps the heroes escape the military; the sources give no drive or creation of his own.", "source": "Dr. Darnoff, Spiders 3D (2013)"}], "rec": "Include", "why": "Haynes's figure and our 'insider subverting the system' are the same type."}, {"key": "detective", "id": "detective", "sec": "later", "title": "Scientist as detective", "year": "", "type": "Haynes: later chapters", "series": "", "question": "Use this type?", "doubt": "Solves a crime the police cannot, by scientific analysis and deduction; Sherlock Holmes is the prototype.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "The forensic geneticist of DNA identification stories (our forensics group).", "evidence": [{"quote": "Beckett's role in the episode is to analyse Teyla's DNA and Wraith lab findings competently to solve the mystery, with no further characterisation.", "source": "Dr. Carson Beckett, The Gift (2005)"}], "rec": "Include", "why": "Matches the forensics group."}, {"key": "organisation_scientist", "id": "organisation_scientist", "sec": "new", "title": "Company or military scientist", "year": "", "type": "New: from our pilot", "series": "", "question": "Use this type?", "doubt": "Works for a corporate or military patron and does what the patron needs; may be coerced, complicit or just employed. Includes technicians who make clones or creatures to order.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "The most frequent new pattern in the pilot. It overlaps Haynes's impersonal and amoral scientists, and the 'loses control of its use' form of the helpless scientist, but the defining trait is the institution, not the personality.", "evidence": [{"quote": "Donovan creates Superboy for LexCorp, tries to save him from Luthor and is killed by his own failed clones sent by Luthor.", "source": "Dr. Dabney Donovan, Reign of the Supermen (2019)"}, {"quote": "The Kaminoans are courteous technicians and administrators who manufacture the clone army as a commissioned product, without obsession, idealism or loss of control.", "source": "Kaminoan cloners (Prime Minister Lama Su), Star Wars: Episode II - Attack of the Clones (2002)"}, {"quote": "Stephen Raj simply clones Suryaprakash when asked; the sources give him no motive, temperament or fate.", "source": "Stephen Raj, Viyabari (2007)"}], "rec": "Include", "why": "Specific to modern biotech stories, where science sits inside companies and armies."}, {"key": "saving_loved_one", "id": "saving_loved_one", "sec": "new", "title": "Scientist saving a loved one", "year": "", "type": "New: from our pilot", "series": "", "question": "Use this type?", "doubt": "Experiments to save or cure a particular person they love (a wife, a daughter, a partner); a private goal, neither idealist nor alchemist.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Several pilot cases, often with tragic results.", "evidence": [{"quote": "Boone is a pharmaceutical scientist with ZFT bioweapon ties whose whole arc is a personal, self-destroying effort to cure his wife, which is neither a world-saving nor an arcane goal.", "source": "Nicholas Boone, Midnight (2009)"}, {"quote": "Ashford created the T-virus to treat his daughter's genetic disease, Umbrella took it for its own ends, and he can only try to rescue her from the outbreak it caused.", "source": "Dr. Charles Ashford, Resident Evil: Apocalypse (2004)"}, {"quote": "Jacki gives Tom a feline-DNA implant to cure him, partly from possessive love, and the treatment turns him into a monster who kills her.", "source": "Jacki Eddington, Tomcat: Dangerous Desires (1993)"}], "rec": "Include", "why": "A distinct motive with its own story shape."}, {"key": "ordinary_professional", "id": "ordinary_professional", "sec": "new", "title": "Ordinary professional", "year": "", "type": "New: from our pilot", "series": "", "question": "Use this type?", "doubt": "A competent, dedicated working scientist with no stereotype; Haynes's last chapter, on the rehabilitated scientist, is the nearest.", "options": ["Include", "Include, merged with another (say which in the note)", "Leave out"], "groups": [], "prominence": "not_applicable", "rationale": "", "portrayal": "", "outcome": "", "portrayal_why": "", "plot": "", "summary": "", "context": "Biopics and realistic dramas (Life Story's Rosalind Franklin), and team scientists in series. Useful so that 'no type' becomes a positive finding.", "evidence": [{"quote": "Franklin is shown as a patient, methodical experimentalist overtaken by Watson and Crick in a male-built institution, which fits none of the types.", "source": "Rosalind Franklin, Life Story (1987)"}, {"quote": "White is an animal psychologist teaching the dog to communicate who then helps protect it; the film shows no obsession, coldness or world-saving aim.", "source": "Barbara White, Watchers II (1990)"}], "rec": "Include", "why": "Measures how often films show a realistic scientist."}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const SECS = [["haynes", "Haynes's six stereotypes", "From the introduction of From Faust to Strangelove (1994). Counts are from the pilot: about 27 real scientists among 50 sampled practitioners, coded by Claude."], ["later", "Other figures in Haynes's chapters", "Figures that Haynes develops in later chapters and that seem to fit genetics stories. They were not offered to the pilot coders."], ["new", "New types from our pilot", "Patterns the pilot coder described when no Haynes type fitted."]];
+const DONT = "Don't know (keep as is)";
+const state = {};   // key -> {choice, note}
+let db = null, filter = "all";
+
+function esc(s) { const d = document.createElement("div"); d.textContent = s ?? ""; return d.innerHTML; }
+
+function card(it) {
+  const tags = [...it.groups.map(g => g.replace("_", " ")), it.prominence !== "not_applicable" ? it.prominence.replace("_", " ") : null,
+    it.sec === "rating" ? `portrayal: ${it.portrayal}` : null, it.sec === "rating" ? `outcome: ${it.outcome}` : null].filter(Boolean);
+  const kind = it.series ? `${it.series} episode` : it.type;
+  const quotes = it.evidence.length
+    ? `<div class="quotes">${it.evidence.map(q => `<blockquote>${esc(q.quote)}<cite>${esc(q.source)}</cite></blockquote>`).join("")}</div>`
+    : `<p class="nosrc">No pilot examples.</p>`;
+  const opts = [...it.options, DONT].map(o =>
+    `<button type="button" data-opt="${esc(o)}" class="${o === it.rec ? "is-rec" : ""}" aria-pressed="false">${esc(o)}</button>`).join("");
+  return `<article class="card" id="c-${it.key}" data-key="${it.key}">
+    <div class="head"><h3>${esc(it.title)}</h3><span class="meta">${esc(it.type)}</span></div>
+    
+    <p class="q">${esc(it.question)}</p>
+    <p class="doubt">${esc(it.doubt)}</p>
+    <div><p class="label">In genetics stories</p><p class="context">${esc(it.context)}</p></div>
+    ${quotes}
+    <div class="rec"><b>Suggested: ${esc(it.rec)}.</b> ${esc(it.why)}</div>
+    
+    <div class="opts" role="group" aria-label="Decision">${opts}</div>
+    <textarea id="n-${it.key}" placeholder="Note (optional)" aria-label="Note for ${esc(it.title)}"></textarea>
+    <div class="saved" aria-live="polite"></div>
+  </article>`;
+}
+
+function render() {
+  const main = document.getElementById("main");
+  main.innerHTML = SECS.map(([k, name, text]) => {
+    const its = ITEMS.filter(i => i.sec === k);
+    return `<section class="sec" data-sec="${k}"><div class="sec-head"><h2>${name} (${its.length})</h2><p>${text}</p></div>${its.map(card).join("")}</section>`;
+  }).join("");
+  const tabs = document.getElementById("tabs");
+  tabs.innerHTML = [["all", "All"], ["open", "Unanswered"], ...SECS.map(s => [s[0], s[1]])]
+    .map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${k === filter}">${n}</button>`).join("");
+}
+
+function paint() {
+  let done = 0;
+  for (const it of ITEMS) {
+    const el = document.getElementById("c-" + it.key), s = state[it.key] || {};
+    if (s.choice) done++;
+    el.classList.toggle("done", !!s.choice);
+    el.querySelectorAll(".opts button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.opt === s.choice)));
+    const ta = el.querySelector("textarea");
+    if (document.activeElement !== ta && s.note !== undefined) ta.value = s.note;
+    const sec = el.closest("section").dataset.sec;
+    el.hidden = filter === "open" ? !!s.choice : (filter !== "all" && filter !== sec);
+  }
+  document.querySelectorAll("section.sec").forEach(sec => { sec.hidden = filter !== "all" && filter !== "open" && sec.dataset.sec !== filter; });
+  document.getElementById("progress").textContent = `${done} / ${ITEMS.length} answered`;
+}
+
+async function save(key, patch, el) {
+  state[key] = { ...(state[key] || {}), ...patch };
+  paint();
+  const msg = el.querySelector(".saved");
+  if (!db) { msg.textContent = "Not saved: storage is unavailable in this view."; return; }
+  try {
+    await db.doc("decisions/" + key).set({ ...state[key], at: new Date().toISOString() });
+    msg.textContent = "Saved";
+  } catch (e) { msg.textContent = "Not saved (" + (e?.code || "error") + "). Try again."; }
+}
+
+render(); paint();
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button[data-f]"); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  paint();
+});
+document.getElementById("main").addEventListener("click", e => {
+  const b = e.target.closest(".opts button"); if (!b) return;
+  const el = b.closest("article");
+  save(el.dataset.key, { choice: b.dataset.opt }, el);
+});
+const timers = {};
+document.getElementById("main").addEventListener("input", e => {
+  if (e.target.tagName !== "TEXTAREA") return;
+  const el = e.target.closest("article"), key = el.dataset.key;
+  clearTimeout(timers[key]);
+  timers[key] = setTimeout(() => save(key, { note: e.target.value }, el), 700);
+});
+
+(async () => {
+  const status = document.getElementById("status");
+  const timer = setTimeout(() => { status.textContent = "Answers are not being saved in this view."; }, 10000);
+  try { db = await window.claude?.use?.("db"); } catch { db = null; }
+  if (!db) { clearTimeout(timer); status.textContent = "Answers are not being saved in this view."; return; }
+  db.collection("decisions").onSnapshot(snap => {
+    clearTimeout(timer);
+    snap.docs.forEach(d => { const v = d.data() || {}; state[d.id] = { choice: v.choice, note: v.note }; });
+    status.textContent = "Saving on";
+    paint();
+  }, err => { clearTimeout(timer); status.textContent = "Could not load saved answers (" + err.code + ")."; });
+})();
+</script>
