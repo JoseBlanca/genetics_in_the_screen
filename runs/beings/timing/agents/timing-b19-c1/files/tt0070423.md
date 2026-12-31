@@ -1,0 +1,18 @@
+<!-- dossier: tt0070423; model: claude-opus; sources: https://en.wikipedia.org/wiki/The_Mutations, https://de.wikipedia.org/wiki/Das_Labor_des_Grauens_%E2%80%93_The_Freakmaker -->
+# The Mutations (1974)
+
+British science-fiction horror film directed by Jack Cardiff, starring Donald Pleasence and Tom Baker; also known as *The Freakmaker* [https://en.wikipedia.org/wiki/The_Mutations] [https://de.wikipedia.org/wiki/Das_Labor_des_Grauens_%E2%80%93_The_Freakmaker].
+
+## Synopsis
+Professor Nolter is a deranged geneticist whose goal is to break through to the next stage of human evolution by crossing carnivorous plants with students abducted from his own class, to "create a race of plants that can walk, and men that can take root" through certain nucleic acids [https://en.wikipedia.org/wiki/The_Mutations]. His failed experimental mutants go to Mr. Lynch, the deformed owner of a circus freak show, who helps him obtain victims in the hope that the professor will cure him [https://en.wikipedia.org/wiki/The_Mutations] [https://de.wikipedia.org/wiki/Das_Labor_des_Grauens_%E2%80%93_The_Freakmaker]. One of the students, Tony, falls victim to Nolter, and the inquiries of the visiting American Redford expose what is happening while Hedi has to fight off the mutated Tony [https://de.wikipedia.org/wiki/Das_Labor_des_Grauens_%E2%80%93_The_Freakmaker]. The freak-show performers turn on Lynch, and the laboratory ends in flames [https://en.wikipedia.org/wiki/The_Mutations] [dialogue]. The film is inspired by *Freaks* (1932) and features real sideshow performers [https://en.wikipedia.org/wiki/The_Mutations].
+
+## Genetic content
+Nolter lectures on mutation as the engine of evolution and on inducing mutations "by genetic manipulation" to "change our species... or improve it"; he speaks of nucleic acids, DNA, cloning and recreating a dinosaur, and cites Lysenko's claim that heredity can be changed in one generation [dialogue]. His experiments aim at a plant–animal hybrid and "a new race of man", which he justifies as an answer to famine and overpopulation [dialogue]. Wikipedia calls him a geneticist performing "cutting-edge but illegal experiments" [https://en.wikipedia.org/wiki/The_Mutations]; the German article describes them as crossings of plant and human DNA [https://de.wikipedia.org/wiki/Das_Labor_des_Grauens_%E2%80%93_The_Freakmaker]. He is a mad-scientist villain, and his victims become monsters. Critics noted its "pseudo-scientific jargon" [https://en.wikipedia.org/wiki/The_Mutations].
+
+## Dialogue
+- Nolter's lecture: "We don't know yet how these mutations happen, but we do know that mutations can be... induced. So that instead of endless accidental changes we may be able to create the mutations of our choice and change our species... or improve it." [dialogue]
+- "Think of the glorious creatures of the future to be induced by genetic manipulation. The mysterious essence called Nucleic Acid theoretically can be blended to create new strains, new forms of life, or to recreate extinct forms of life." [dialogue]
+- "Lysenko believed that heredity could be changed in one generation. I believe it can be changed in one day." ... "The secret lies in the DNA." [dialogue]
+- "I have spent my life trying to achieve the synthesis of two life forms, Mr. Redford, the creation of a new race of man with all the miraculous properties of a plant." [dialogue]
+- In the lab: "His cells and also my plants, a new species at last... an influenced mutation." [dialogue]
+- To Lynch: "This is a new virus, I'm developing a mutation I hope it will, eh, reverse the effects of your deformity." [dialogue]

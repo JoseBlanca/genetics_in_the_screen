@@ -48,3 +48,34 @@ def check_order(b):
 old_standing, old_events = old.check_standing, old.check_events
 old.CHECKS |= {"standing": check_standing, "events": check_events, "order": check_order}
 assert JUDGED
+
+
+def check_mind(b):
+    if b.get("applies") == "no":
+        return [], ["applies"]
+    minds = {"person", "sentient", "non_sentient", "contested", NS}
+    bad = check_slots(b, {"applies": {"yes"}, "mind": minds, "changes": YN, "other_mind": minds | {"none"}})
+    if not bad and (b["changes"] == "yes") == (b["other_mind"] in {"none", b["mind"]}):
+        bad.append("other_mind: another value of mind when changes is yes, else none")
+    return bad, ["mind"] * (b.get("mind") != NS) + ["changes"] * (b.get("changes") == "yes")
+
+
+def check_timing(b):
+    if not is_text(b.get("which")):
+        return ["which: one line, or none"], []
+    if b["which"] == "none":
+        return [], []
+    views = {"approved", "condemned", "divided", "no_side", NS}
+    slots = {"danger_before": YN, "danger_at": YN, "harm_innocents": HAPPENS, "harm_responsible": HAPPENS, "harm_responsible_when": {"in_the_act", "after", "both", NS, NA}, "view_at_the_time": views, "view_by_the_end": views}
+    bad = check_slots(b, slots)
+    if bad:
+        return bad, []
+    if (b["harm_responsible"] in HAPPENED) == (b["harm_responsible_when"] == NA):
+        bad.append("harm_responsible_when: not_applicable exactly when harm_responsible is not yes or attempted")
+    changed = b["view_at_the_time"] != b["view_by_the_end"] and NS not in {b["view_at_the_time"], b["view_by_the_end"]}
+    if not is_text(b.get("view_changes_with")) or (b["view_changes_with"] != "none") != changed:
+        bad.append("view_changes_with: the event when both views are shown and differ, else none")
+    return bad, [k for k in slots if b[k] in HAPPENED | {"approved", "condemned", "divided"}]
+
+
+old.CHECKS |= {"mind": check_mind, "timing": check_timing}

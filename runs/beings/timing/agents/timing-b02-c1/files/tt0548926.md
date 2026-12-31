@@ -1,0 +1,24 @@
+<!-- dossier: tt0548926; model: claude-opus; sources: https://www.themoviedb.org/tv/10814-counterstrike/season/3/episode/9, https://en.wikipedia.org/wiki/Counterstrike_%281990_TV_series%29 -->
+# Cyborg (1992)
+
+*Counterstrike*, season 3, episode 9, first aired on 21 November 1992; directed by William Fruet [https://www.themoviedb.org/tv/10814-counterstrike/season/3/episode/9]. *Counterstrike* is a Canadian-French action series in which the industrialist Alexander Addington runs a clandestine team, led by Peter Sinclair, that fights terrorism around the world [https://en.wikipedia.org/wiki/Counterstrike_%281990_TV_series%29]. The available subtitles are a noisy automatic transcript; quotes below are verbatim from it.
+
+## Synopsis
+
+Dr. Arno, a Nobel-winning genetic scientist, and two security guards are brutally murdered in his secured lab inside the Krestline compound, and his assistant Moya is gone. Krestline is a recent Addington acquisition, and Alexander asks Peter to find out who killed Arno and who took Moya [https://www.themoviedb.org/tv/10814-counterstrike/season/3/episode/9]. The team learns that Arno, an East German, was courted by Western companies after the fall of East Germany and came to Krestline, a biotechnology firm, to pursue genetic research; that Moya was not his assistant but the subject of his research, kept locked up; and that she has a twin sister, Ari, who lives on the Krestline grounds and claims a telepathic bond with her [dialogue]. Arno had worked for the KGB and the Stasi in a secret East German "political retraining" facility run by Klaus Reichman, who is about to testify before a US Senate committee investigating human rights violations in East Germany [dialogue]. A Krestline executive finally admits that Arno engineered Moya before birth into a "perfect killing machine", that she killed Arno and the guards, and that she is now hunting Reichman; with Ari's help the team intercepts her at the airport as Reichman is flown to Washington, and Reichman later gives the committee full evidence [dialogue].
+
+## Genetic content
+
+Genetic engineering is the episode's premise and its central revelation [dialogue; https://www.themoviedb.org/tv/10814-counterstrike/season/3/episode/9]. Before the twins were born, Arno extracted genetic material, modified it and put it into Moya, engineering her "to fit certain specifications": a linguistic chameleon who can blend into any society, with "heightened aggression" that human contact triggers, a "perfect killing machine"; Scotland Yard later links her to the murders of three undercover agents, and Reichman admits to three other similar secret operations [dialogue]. Her twin Ari, who was not modified, is used to find her [dialogue]. Krestline's interest is commercial: its executive says Arno's work "could potentially yield genes" to cure cancer and make billions, and the company kept Moya locked up and treated with drugs and electroshock rather than reveal that it was "harboring a genetic Frankenstein" [dialogue]. The closing scene blames "the ethics and the motives of the creators" while acknowledging that the possibilities "could have been extraordinary", and warns that, having let the genie out of the bottle, we must keep it a servant, not a master [dialogue].
+
+## Dialogue
+
+(Automatic transcript, unpunctuated; names are garbled: "Arno" also appears as "Arnold" or "honors".)
+
+On Krestline's research: "our nose work could potentially yield genes that could cure everything from age the cancer and make billions of dollars" ... "our nose experiments were concentrated on Moya and her genetic makeup" [dialogue]
+
+The admission: "basically Moya's genetic material was engineered by / Arnold to fit certain specifications what specifications she's fluent in five languages she can integrate herself into any society without even getting a second glance from him she's virtually a chameleon is that why you felt it was necessary to keep her locked up ... like what massive drug therapy electroshock isolation" ... "before they were born arno extracted genetic material from / Barry modified it and put it into Moya what did you create / arno augmented Moya's arousal with heightened aggression human contact triggers her she's the perfect killing machine" ... "how can I admit that we were harboring a genetic Frankenstein" [dialogue]
+
+To the senator: "this particular assassin is one of his own creations ... it's a woman he's developed her as the perfect killing machine" [dialogue]
+
+Closing: "it's the ethics and the motives of the creators that have to be blamed forgetting that though the results of our nose experiments were / truly tragic the possibilities could have been extraordinary / we watched eagerly when they let the genie out of his Buffalo and now we have to learn to keep it more servants not master" [dialogue]

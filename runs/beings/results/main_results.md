@@ -4,6 +4,9 @@
 Separate coders judged how the story sees each being and what happens to it. The definitions and main comparisons were frozen before the results (`private/plan_main.md`). Whatever was decided later is marked **exploratory** (`private/after_the_results.md`).
 Percentages first average the beings of a work and then the works, unless a line says "beings". Intervals are 95%, redrawing works. Nothing here says that one thing causes another.
 
+> **Read with `position_harm_and_mind.md` (later the same day), which corrects two points here.** (1) "The story takes no side" is less firm than written below: it follows partly from a rule of the coders' sheet, and other coders with another sheet mostly answer "the files do not let us tell".
+> (2) The four beings of section 2 are not misclassified: the settled coding records that they become persons, and this report used only their first state.
+
 ## In short
 1. **Stories side with the breaking away of beings they treat as somebody, and hardly ever with that of the others:** 58% against 2%.
 2. **The others are not condemned. The story takes no side:** 41 of 44. Open condemnation is rare in both groups (about 4% of beings).

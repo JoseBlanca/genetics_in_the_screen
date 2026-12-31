@@ -1,0 +1,9 @@
+# Feedback on the timing sheet (timing-b06-c1)
+
+- **`which`, choosing one act.** Long series offer several: Michael and the Beckett clone (tt0374455), Samira and Maria (tt1321713), and the trio of The Imperfects (tt14502728), where the hunt for Sarkov is a course of action rather than an act. Sarkov himself was made and handled without knowing it, so his "breaking away" is only visible afterwards.
+- **`which`, beings already loose.** Nomak (tt0187738), the clones (tt3223980) and the Newcomers (tt0109078) got away before the story starts. I took a later act for the first and the last, and the untold escape for the clones; the sheet does not say which to prefer.
+- **`which`, nobody made or held them.** McKay and Sheppard (tt0374455) are changed, not made or kept. I coded `none` for McKay and the escape from confinement for Sheppard.
+- **`danger_at` / `harm_innocents`, who is innocent.** Unclear for guards, colleagues and retrieval teams: Sgt. Cole and Teyla (tt0374455), the staff in Morgan (tt4520364), the team in Crossbreed (tt5258074), Nyssa (tt0187738). I counted anyone who held or guarded the being as responsible.
+- **`danger_at`.** Harm to those responsible in the act has no place here, so a very violent act can be `no` (tt4520364, Morgan).
+- **`harm_responsible_when`.** With `harm_responsible` = `not_shown` I first answered `not_shown`; after the format check I changed it to `not_applicable` (tt0738551 CL; tt1321713 SA and MA). The sheet glosses `not_applicable` as "no such harm", which reads as `harm_responsible` = `no` only; it could say that it also covers `not_shown`. `harm_responsible` itself stays `not_shown` in all three.
+- **`view_at_the_time`.** Plot summaries seldom tell how a moment is framed. Most answers other than `not_shown` rest on characters' lines or on the being's standing as hero or villain (tt2000353, tt1321713 Maria, tt0109078).

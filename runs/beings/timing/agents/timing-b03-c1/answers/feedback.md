@@ -1,0 +1,11 @@
+# Feedback: timing-b03-c1
+
+- **`which`, choosing one act.** Several beings have rival acts. The Rain, Rasmus (`RA`): fleeing the base, leaving Simone, or killing Sten. ReGenesis, Bob (`BM`): leaving with Roth, or hiding with Nina and the clone. All the time fields depend on this choice, so coders may differ throughout.
+- **`which`, loose cases.** Bob, Oliver Rex (`OL`), the ASH (`AS`) and the Judas breed (`JB`) are not held creatures that break out. I stretched "turns against or gets out of the control of its makers" to fit; the sheet could say whether `none` is preferred.
+- **Backstory acts.** Mimic 2 (`JB`) and Theodore Rex (`OL`): the act lies before the story or is only reported. `danger_before` and `view_at_the_time` then have little meaning; I used `not_shown` where the files were silent.
+- **`harm_innocents`, "because it is out of control".** Superman IV (`NU`): he defies Lex, then serves him. I counted only the kidnapping he does for himself.
+- **`harm_responsible`.** Mimic 2: Remi is both a maker and a victim; I put her under the makers. Theodore Rex (`OL`): it is unclear whether threatening to expose the maker is attempted ruin; I said `no`.
+- **`harm_responsible_when` when `harm_responsible` is `not_shown`.** Cade (`PA`), Skyscraper Hunting (`AS`), Terminus (`MA`), ReGenesis (`BM`): I first wrote `not_shown`, since the sheet explains `not_applicable` as "no such harm" and here the harm is unknown, not absent. Changed to `not_applicable` after the format check; `harm_responsible` stays `not_shown`. The sheet could state this rule.
+- **The two views.** Most dossiers sum up the plot without telling how a scene is framed, hence many `not_shown`. Cade (`PA`), Skyscraper Hunting (`AS`) and Resident Evil (`JA`) are inferred from who is hero and who is villain.
+- **Missing files.** ReGenesis: I could not read the dossiers of 3.12, 4.1, 4.8 and 4.11. The ids found in other files for 3.12 (tt1046754) and 4.11 (tt1229313) are not in `files/episodes/`; no file gives the ids of 4.1 and 4.8, and the enrichment table lists episode numbers without ids. Guessed ids were not found either.
+- **Order of work.** The Rain's dossier and enrichment were opened just before the ReGenesis answer was written; nothing from them was used in it.

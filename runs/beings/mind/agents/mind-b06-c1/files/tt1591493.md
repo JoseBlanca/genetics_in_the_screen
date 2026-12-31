@@ -1,0 +1,16 @@
+<!-- dossier: tt1591493; model: claude-opus; sources: https://en.wikipedia.org/wiki/No_Ordinary_Family -->
+# No Ordinary Family (2010–2011)
+
+## Synopsis
+An American science-fiction comedy drama aired on ABC from 28 September 2010 to 5 April 2011 and cancelled after one season of 20 episodes [https://en.wikipedia.org/wiki/No_Ordinary_Family]. The Powells, a family in fictional Pacific Bay, California, gain special powers after their plane crashes in Brazil's Amazon rainforest: police sketch artist Jim gets super strength, his wife Stephanie, a research scientist at Global Tech, super speed, their daughter Daphne telepathy and their son JJ a super-brain [https://en.wikipedia.org/wiki/No_Ordinary_Family]. Jim fights crime with his friend George, while Stephanie and her assistant Katie secretly research a mysterious plant [https://en.wikipedia.org/wiki/No_Ordinary_Family]. Stephanie's boss, Dr. Dayton King, seeks to replicate what happened to the Powells with a serum; he conducts human experiments on criminals, his enforcer the Watcher depends on injections of it, and Global Tech's CEO, Mrs. X, wants the secret of the powers' permanence [https://en.wikipedia.org/wiki/No_Ordinary_Family]. In episode 8, "No Ordinary Accident", Jim starts to lose his powers [https://en.wikipedia.org/wiki/No_Ordinary_Family]; Stephanie and Katie find that the cause is cinoxate in Stephanie's new lip gloss [dialogue].
+
+## Genetic content
+The series frames its powers partly in genetic terms. Stephanie's research plant, Trilsetum coronis, turns out to share "the same chromosomes as the family's superpowered DNA" [https://en.wikipedia.org/wiki/No_Ordinary_Family]. Dr. King's "mutant serum" (as Dr. Chiles reveals) gives powers to the people he experiments on; King took the serum to heal his cancer and had injected his adoptive son Joshua (the Watcher) with it as a child, and Stephanie is injected with the Trilsetum coronis serum to save her life [https://en.wikipedia.org/wiki/No_Ordinary_Family]. Katie gains telekinesis through her pregnancy with Joshua's child, and the baby, which seems stillborn, revives, "presumably as a result of its Trilsetum coronis DNA" [https://en.wikipedia.org/wiki/No_Ordinary_Family]. In "No Ordinary Accident", Katie's lab work finds that the "super-cells" in Jim's body have been altered, she runs a viral screen of his DNA, and the resolution rests on the plant sharing Jim's DNA structure [dialogue].
+
+## Dialogue
+From "No Ordinary Accident" (S1E8) [dialogue]:
+> Katie: "The structure of the super-cells in Jim's body has kind of been completely altered. The only thing that could alter genetic code is a virus."
+> Katie: "I mean, your family's genetic code is so unique and unexplored. I mean, we're like scientific spelunkers here."
+> Stephanie: "An allergen could provoke a systemic reaction, causing Jim's immune system to attack the mutations in his cells."
+> Stephanie: "Well, Katie conducted a viral screen of your DNA, and it came back negative."
+> Katie: "Look what happens when I dose the Trilsetum with just a tiny amount of it. And since Jim and the plant share the same DNA structure, do you realize what we've just discovered?" / "Jim's kryptonite."

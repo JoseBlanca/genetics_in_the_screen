@@ -1,0 +1,9 @@
+# Feedback, timing-b08-c1
+
+- **`which`, several acts.** "The act that the story gives most weight" was a real choice in tt6917250 (SH: reported escape from the laboratory, or the killing of Park; SJ), tt0238552 (RP: three acts), tt0497532 (BA) and tt8880894 (NM). The other answers depend on it: for SH, `harm_innocents` goes from `no` to `yes` if the escape is taken.
+- **`which`, no clear act.** The sheet says that every being breaks away at some time, but the files barely show it for tt0756486 (ED, and BE, who changed himself and whom nobody controls) and tt0702794 (AL). I took the nearest act and noted that `none` would be defensible.
+- **Who is "responsible".** Unclear for a captor who is not the maker (tt0756486), for a guard of the workforce (tt0830161) and for the original of a clone (tt8880894, Miles).
+- **Danger caused through another.** The sheet does not say whether danger counts when it comes from somebody else: the OXCOM that follows the dog (tt0096425, answered `no`), the killer let go (tt0238552, answered `yes` for `danger_at`, since letting him go is the act itself).
+- **`harm_responsible_when`** when `harm_responsible` is `not_shown`: the sheet explains `not_applicable` only as "no such harm", so I first used `not_shown` (tt0702794 AL, tt0636177 RN). The format check wants `not_applicable` whenever `harm_responsible` is not `yes` or `attempted`; both are corrected. `harm_responsible` itself stays `not_shown`. The sheet could state this rule.
+- **The two views.** Most files are plot summaries, so `view_at_the_time` is often `not_shown`. `approved` by the end mostly rests on a happy ending in which the others accept the act (tt5605076, tt8880894), which is close to the sheet's warning that a good result is not by itself approval. No work here gave evidence of a change of view.
+- **Groups.** In tt0702794 and tt0830161 some members act and others do not; "as a whole" had to rest on what part of the group does.

@@ -1,0 +1,10 @@
+# Feedback, timing-b10-c2
+
+- **Who counts as "people who have done nothing to it" (`danger_*`, `harm_innocents`)**: the hardest line to draw. Guards, pilots and staff who hold or use the being were counted as responsible, even when ignorant or kind: tt0112159 EV (Shinji, Rei), tt13654226 HM (Levi, Drasa), tt4520364 MO (all the staff), tt0374455 MI (Cole, Teyla) and SH (Weir). The other reading would change several answers; the sheet should say which.
+- **Several acts (`which`)**: tt0112159 EV, tt0756509 JE and tt0069795 ED break away more than once, and the answers depend on the act chosen. In tt0756509 the act chosen (S2E14) is the most decisive one against her controllers, not the first.
+- **A being nobody holds**: tt1071203 RL is free; his apparent attack on the clinic that made him does not fit "whoever controls it", so `none`. tt4520364 WE only hints at a break: `none`. tt15239678 PA was planned, not held, but openly defies the planners, so he was coded.
+- **The act is itself the harm**: in tt1071203 MS and tt0095525 MT, "in the act" and "after" cannot be separated; the harm was entered in both `danger_at` and `harm_innocents`.
+- **Views**: plot summaries seldom say how a moment is framed, so `not_shown` is frequent. Dossiers judge the being ("victim who becomes a monster", tt4520364, tt0069795), not the act.
+- **`harm_responsible_when`**: with `harm_responsible` = `not_shown` (tt0112159 AD), `not_shown` was used at first; the format check requires `not_applicable`, so it was corrected. The sheet explains `not_applicable` only as "no such harm", which does not clearly cover harm that is not shown.
+- **`ruin`**: unclear whether a dismissal counts (tt0756509, Ballantine); counted as yes.
+- **Reading, tt0374455**: the episode dossiers of the retrovirus and Michael's hybrids stories were read. Those of the other stories (the ATA gene and the rest), in which Sheppard also appears as a team member, were not. For tt0756509 the dossiers of Jessi's story and of the Latnok story were read, not those of Kyle's origin or S3E7.

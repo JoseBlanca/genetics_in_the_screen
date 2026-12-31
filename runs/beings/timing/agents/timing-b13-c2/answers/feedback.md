@@ -1,0 +1,10 @@
+# Feedback, timing-b13-c2
+
+- **`which`, several breaks.** Black Lightning (JA, TW) and Star Trek Into Darkness (KH) have two or more acts of similar weight, and the choice changes the later fields. Black Lightning's Jace and Tobias are made only in the sense of taking an anti-aging serum; who "controls" them (the A.S.A.) is not who made them.
+- **`which`, groups.** Speed Grapher (EU): only one faction of the club members turns on Suitengu. "A group is answered as a whole" does not say whether a faction is enough. I answered for the faction; `none` would also be defensible.
+- **`which`, no single moment.** Dark Waters (SH): loss of control is a lasting state, so before, at and after run together.
+- **`danger_before`: before in the story or in the telling?** Doom (MS), DNA (BA) and Star Trek (KH) reveal the break, or its cause, only later. I went by what the work has presented before the act, and used `not_shown` where the story opens with it.
+- **Innocent or responsible?** Carers, partners and unwilling staff fall between the two: Mary in Closer to God (ET), Lynn in Black Lightning (JA, TW), Shen May in Resident Evil (JA). I counted carers and supervisors as responsible, partners as innocent.
+- **`harm_responsible`, someone who only wakes the being.** Den of the Sleeping Demon (DE): Judag neither made nor held it. I counted him as one who used it.
+- **`harm_responsible_when`.** With harm shown but its time unknown (Closer to God, ET) I used `not_shown`; with harm itself `not_shown` (Dark Waters, SH) I first also used `not_shown`, reading `not_applicable` ("no such harm") as meant for `no` only. Changed to `not_applicable` after the format check; the sheet could say that it covers both `no` and `not_shown`.
+- **Views.** Most dossiers retell the plot and do not say how a moment is framed, hence many `not_shown` (Dark Waters, Closer to God, Doom, Demon, DNA). Where I gave a view it was inferred from whose side the scene is told from; the weakest are Black Lightning (JA, TW) and Speed Grapher (EU).
