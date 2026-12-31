@@ -1,0 +1,615 @@
+{
+ "title": "Lee Dae-ro Can't Die",
+ "activity": "medical",
+ "activity_acts": [
+  2,
+  3,
+  5,
+  9,
+  10
+ ],
+ "participants": [
+  {
+   "id": "LD",
+   "name": "Lee Dae-ro",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "HJ",
+   "name": "Hyun-ji",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "DC",
+   "name": "the clinic doctor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JU",
+   "name": "Jung-ae",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "JP",
+   "name": "Jung-ae's partner",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "YS",
+   "name": "Kim Young-sook",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JT",
+   "name": "Jong-tae",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "CW",
+   "name": "Dae-ro's colleagues and wife",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "investigator",
+    "lay"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KT",
+   "name": "Dae-ro's fatal brain tumour"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "what he takes for anaemia and dizziness is a malignant tumour that has infiltrated the brain wall",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A doctor diagnoses Dae-ro and gives him three or four months",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "The diagnosis: given by a hospital doctor as a matter of course"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "LD"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A doctor tells him that what he takes for anaemia and dizziness is a malignant tumour that has infiltrated the brain wall: three or four months, and he could faint and never wake",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "He thinks of dying at once"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "LD"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "LD"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "He decides to die on duty so that Hyun-ji is paid",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "His reckless attempts turn him into a hero"
+    },
+    {
+     "slot": "act",
+     "quote": "He cuts the brakes of a car so that his death would look like duty"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "acquire",
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "HJ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "LD"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "JT",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He tells a colleague, Jong-tae",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "LD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "HJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He looks for Young-sook, now \"Jina\", who refuses the child and says that if he doubts paternity he can get a blood test; he declines",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "he finds Hyun-ji's birth mother for her"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect",
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "HJ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "HJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "He looks for Young-sook, now \"Jina\", who refuses the child",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "YS"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Jung-ae accepts him and offers to raise Hyun-ji; Hyun-ji rejects Jung-ae and calls her a gold digger",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "plan to send Hyun-ji to an orphanage once paid"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "JU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JU",
+    "JP"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jung-ae and a partner have checked at the hospital that Dae-ro has three or four months, complain that \"those cancer cells are so slow\", and plan to send Hyun-ji to an orphanage once paid",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    8
+   ],
+   "purpose": [
+    "know",
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JU",
+    "JP"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "CW"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "LD",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "his colleagues and wife later learn that he is incurably ill and that he finds Hyun-ji's birth mother for her",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

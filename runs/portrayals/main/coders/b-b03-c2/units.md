@@ -1,0 +1,8 @@
+- `tt0049363-medical_research`: Indestructible Man, activity `medical_research`; packet `runs/portrayals/main/packets/tt0049363-medical_research/`
+- `tt0201391-genetic`: Roswell, activity `genetic`; packet `runs/portrayals/main/packets/tt0201391-genetic/`
+- `tt0098184-psychiatric`: Relentless, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0098184-psychiatric/`
+- `tt0315312-psychiatric`: Borderline, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0315312-psychiatric/`
+- `tt28541577-genetic`: Sardar 2, activity `genetic`; packet `runs/portrayals/main/packets/tt28541577-genetic/`
+- `tt0251075-medical_research`: Evolution, activity `medical_research`; packet `runs/portrayals/main/packets/tt0251075-medical_research/`
+- `tt21065316-nature_study`: Jurassic Domination, activity `nature_study`; packet `runs/portrayals/main/packets/tt21065316-nature_study/`
+- `tt5017936-psychiatric`: Prodigy, activity `psychiatric`; packet `runs/portrayals/main/packets/tt5017936-psychiatric/`

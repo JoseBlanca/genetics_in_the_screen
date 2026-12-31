@@ -1,0 +1,719 @@
+{
+ "title": "Episode #2.1",
+ "activity": "medical",
+ "activity_acts": [
+  5,
+  6,
+  9,
+  10,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "YS",
+   "name": "Yoo Se-poong",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "GY",
+   "name": "Gye Ji-han",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SE",
+   "name": "Seo Eun-woo",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "RP",
+   "name": "the royal physicians of the Medical Office",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "KG",
+   "name": "the King",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "ST",
+   "name": "the student under pressure from the exam",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CM",
+   "name": "the sick court maids",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "GM",
+   "name": "the maid with glaucoma who sees ghosts",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KX",
+   "name": "what made the maids ill and see a ghost"
+  },
+  {
+   "id": "KE",
+   "name": "what ails the maid who sees ghosts"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In Hanyang he takes a student's textbooks as treatment for the pressure that the exam and the mother's wish put on the boy",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "As his physician, I must take his burden"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Treating the mind: set apart from ordinary practice"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "ST"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "KG",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "The King, who has hallucinations and cannot sleep, has his pulse taken and is told to relax",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "RP"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KG",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The King, who has hallucinations and cannot sleep, has his pulse taken and is told to relax",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Pulse reading, decoctions, acupuncture: ordinary practice in clinic and court"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KG"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "More court maids fall ill with nausea and seizures; the Medical Office holds it is food poisoning",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RP"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "More court maids fall ill with nausea and seizures; the Medical Office holds it is food poisoning",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "identify",
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Yoo says it is neither food poisoning nor an epidemic and, offered a reward, asks for medicinal herbs and funding for the clinic",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "although summoning Yoo is against court statute, the King has Yoo brought in"
+    }
+   ],
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "identify",
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "KG"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "KG"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KG",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Yoo offers a decoction, the Medical Office objects and proposes another, and the King follows the Medical Office",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "KG"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RP"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KG",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Yoo offers a decoction, the Medical Office objects and proposes another, and the King follows the Medical Office",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "KG"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "GY",
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The Gyesoo side concludes that the maids took a poison; the Medical Office denies it and refuses them herbs, so they take their own stock to the palace",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "identify",
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "RP"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The Gyesoo side concludes that the maids took a poison; the Medical Office denies it and refuses them herbs, so they take their own stock to the palace",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "GY",
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The Gyesoo side concludes that the maids took a poison; the Medical Office denies it and refuses them herbs, so they take their own stock to the palace",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "the Gyesoo side takes a court maid as their patient"
+    },
+    {
+     "slot": "motive",
+     "quote": "you must treat and help the ill"
+    }
+   ],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "GY",
+    "YS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "GM",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A maid who sees ghosts is found to have a form of glaucoma",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "YS",
+    "SE"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KX",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "That night they go to where the ghost was seen, notice a smell of lilies by a well, and the princess cries that she saw a ghost",
+   "evidence_extra": [
+    {
+     "slot": "caused_by",
+     "quote": "Yoo tells her he believes those who saw ghosts were poisoned"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

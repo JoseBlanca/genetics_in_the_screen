@@ -1,0 +1,8 @@
+- `tt18988202-medical`: El Justiciero, activity `medical`; packet `runs/portrayals/main/packets/tt18988202-medical/`
+- `tt0094962-medical_research`: The Dead Next Door, activity `medical_research`; packet `runs/portrayals/main/packets/tt0094962-medical_research/`
+- `tt0479697-medical`: Lee Dae-ro Can't Die, activity `medical`; packet `runs/portrayals/main/packets/tt0479697-medical/`
+- `tt0057006-medical`: The Ape Woman, activity `medical`; packet `runs/portrayals/main/packets/tt0057006-medical/`
+- `tt1186818-psychiatric`: Paper Covers Rock, activity `psychiatric`; packet `runs/portrayals/main/packets/tt1186818-psychiatric/`
+- `tt0106421-genetic`: Black Jack: The Movie, activity `genetic`; packet `runs/portrayals/main/packets/tt0106421-genetic/`
+- `tt9288892-genetic`: Cagaster of an Insect Cage, activity `genetic`; packet `runs/portrayals/main/packets/tt9288892-genetic/`
+- `tt12280196-medical`: Labor, Lies and Murder, activity `medical`; packet `runs/portrayals/main/packets/tt12280196-medical/`

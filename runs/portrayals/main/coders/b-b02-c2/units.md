@@ -1,0 +1,8 @@
+- `tt1463481-medical`: Chapter 8: Xing xing, activity `medical`; packet `runs/portrayals/main/packets/tt1463481-medical/`
+- `tt0116768-medical_research`: Kids in the Hall: Brain Candy, activity `medical_research`; packet `runs/portrayals/main/packets/tt0116768-medical_research/`
+- `tt4309834-nature_study`: Away and Back, activity `nature_study`; packet `runs/portrayals/main/packets/tt4309834-nature_study/`
+- `tt0747915-psychiatric`: The Violet Hour, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0747915-psychiatric/`
+- `tt0115123-genetic`: The Burning Zone, activity `genetic`; packet `runs/portrayals/main/packets/tt0115123-genetic/`
+- `tt0329485-nature_study`: The Butterfly, activity `nature_study`; packet `runs/portrayals/main/packets/tt0329485-nature_study/`
+- `tt13648286-medical_research`: Jango, activity `medical_research`; packet `runs/portrayals/main/packets/tt13648286-medical_research/`
+- `tt5580252-psychiatric`: The Mad Whale, activity `psychiatric`; packet `runs/portrayals/main/packets/tt5580252-psychiatric/`

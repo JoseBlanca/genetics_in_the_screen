@@ -1,0 +1,1037 @@
+{
+ "title": "La mort mystérieuse de Nina Chéreau",
+ "activity": "psychiatric",
+ "activity_acts": [
+  2,
+  3,
+  4,
+  6,
+  8,
+  11,
+  14,
+  17
+ ],
+ "participants": [
+  {
+   "id": "BN",
+   "name": "Dr. Martin Bennett",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 17,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "AR",
+   "name": "Ariel Dubois",
+   "kind": [
+    "contested",
+    "human",
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "SU",
+   "name": "Suzanne, Ariel's mother (Madame Lafont)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "NI",
+   "name": "Nina Chéreau",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "DU",
+   "name": "Dr. Dumont",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "AS",
+   "name": "the state asylum and its medical committee",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EX",
+   "name": "the medical and legal experts who judged Ariel",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician",
+    "legal"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MR",
+   "name": "Inspector Marais",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "VI",
+   "name": "the person killed at the end",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KM",
+   "name": "whether Ariel is insane"
+  },
+  {
+   "id": "KN",
+   "name": "who killed Nina Chéreau"
+  },
+  {
+   "id": "ID",
+   "name": "a doctor who listens can cure a patient whom his colleagues only shut away"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "NI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ariel then tells Bennett that her name is Elizabeth Bathory, that she killed Nina for her blood, and that thanks to him she will live and kill again",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "says \"You would have died a natural death. I shall never die.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "EX"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AR",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She was judged insane and confined for life [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "her confinement was decided by \"distinguished medical and legal advisors\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "AS"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ariel was judged insane and confined for life, brought in a straitjacket and kept in one for months on large doses of Thorazine",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Ariel was a threat to others and to herself; \"We're here to help her\" [dialogue]."
+    },
+    {
+     "slot": "practice_status",
+     "quote": "ordinary practice of the asylum"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "contain",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "EX"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bennett sets the table with pretend objects so that she relives the night",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "\"I entered this profession to help people\" [dialogue]"
+    },
+    {
+     "slot": "technique_mind",
+     "quote": "Her psychiatrist, Dr. Martin Bennett, has seen her three times a week for months [dialogue]."
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion",
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she says that her mother, Suzanne, who made her call her by her first name, appeared with a knife beside Nina",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AR",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bennett holds that she is traumatised but not insane and asks to bring her mother in",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "identify",
+    "know"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "DU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bennett to Dumont: \"She is sick, but I can cure her.\" [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "AS",
+    "DU"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dumont refuses, and the medical committee unanimously rejects the recommendation",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "his recommendation to move Ariel to a private clinic has been discussed by colleagues"
+    }
+   ],
+   "caused_by": [
+    6,
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ariel then escapes",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bennett finds Ariel in the cathedral where she and Nina used to sit, lends her his car and arranges to meet her again",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "warns Bennett that he will arrest him if he hides Ariel"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bennett arranges to meet the mother in a café and does not warn Ariel; the mother attacks Ariel, who accuses Bennett of using her as an experiment",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Ariel says the confrontation brought back her memory"
+    },
+    {
+     "slot": "defies",
+     "quote": "Dumont refuses, and the medical committee unanimously rejects the recommendation"
+    },
+    {
+     "slot": "motive",
+     "quote": "she asks \"What am I to you? Some experiment?\" and he answers he \"took a chance\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    6,
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bennett arranges to meet the mother in a café and does not warn Ariel; the mother attacks Ariel, who accuses Bennett of using her as an experiment",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "MR"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "BN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Marais arrests Bennett, shows him the Bathory book found in his hotel room, and releases him in order to reach Ariel",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "BN"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "AS",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Dumont asks Bennett to return to the asylum; he offers his resignation",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "resigns (\"The hell with my career!\") [dialogue]"
+    }
+   ],
+   "caused_by": [
+    8,
+    10
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ariel then tells Bennett that her name is Elizabeth Bathory, that she killed Nina for her blood, and that thanks to him she will live and kill again",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    11
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "says \"You would have died a natural death. I shall never die.\" [dialogue]; someone is killed",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Ariel disappears."
+    },
+    {
+     "slot": "purpose",
+     "quote": "Ariel revealed as a woman who needs the blood of virgins to stay young"
+    }
+   ],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "MR"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "BN",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "is taken away in a straitjacket crying that he is a doctor and is not mad",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Marais concludes that Bennett's obsession has led him to murder"
+    }
+   ],
+   "caused_by": [
+    15,
+    16
+   ],
+   "purpose": [
+    "contain",
+    "punish"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

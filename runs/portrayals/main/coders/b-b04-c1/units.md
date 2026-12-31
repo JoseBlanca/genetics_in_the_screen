@@ -1,0 +1,8 @@
+- `tt0335163-psychiatric`: Hunger Point, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0335163-psychiatric/`
+- `tt1582465-nature_study`: A Birder's Guide to Everything, activity `nature_study`; packet `runs/portrayals/main/packets/tt1582465-nature_study/`
+- `tt1580030-nature_study`: Turkles, activity `nature_study`; packet `runs/portrayals/main/packets/tt1580030-nature_study/`
+- `tt12280196-medical`: Labor, Lies and Murder, activity `medical`; packet `runs/portrayals/main/packets/tt12280196-medical/`
+- `tt0101591-genetic`: Class of Nuke 'Em High Part II: Subhumanoid Meltdown, activity `genetic`; packet `runs/portrayals/main/packets/tt0101591-genetic/`
+- `tt5807050-medical`: Lockdown, activity `medical`; packet `runs/portrayals/main/packets/tt5807050-medical/`
+- `tt5580688-nature_study`: Hoax, activity `nature_study`; packet `runs/portrayals/main/packets/tt5580688-nature_study/`
+- `tt4520364-genetic`: Morgan, activity `genetic`; packet `runs/portrayals/main/packets/tt4520364-genetic/`

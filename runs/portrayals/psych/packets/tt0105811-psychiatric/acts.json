@@ -1,0 +1,970 @@
+{
+ "title": "Whispers in the Dark",
+ "activity": "psychiatric",
+ "activity_acts": [
+  3,
+  4,
+  6,
+  9
+ ],
+ "participants": [
+  {
+   "id": "AN",
+   "name": "Ann Hecker",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "LE",
+   "name": "Leo Green",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 17,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "SA",
+   "name": "Sarah Green",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EV",
+   "name": "Eve Abergray",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "JO",
+   "name": "Johnny Castillo",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "DO",
+   "name": "Doug McDowell",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MO",
+   "name": "Detective Larry Morgenstern",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TA",
+   "name": "Ann's session files and tapes",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KL",
+   "name": "Leo's love for his patient Ann"
+  },
+  {
+   "id": "KS",
+   "name": "what the patients said in their sessions"
+  },
+  {
+   "id": "KD",
+   "name": "who Eve's lover is"
+  },
+  {
+   "id": "KJ",
+   "name": "the death of Doug's wife Jenny, told by Ann in confidence"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Leo was her therapist when she was a medical student; she asks to resume therapy with him and he says he will think about it.",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AN"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She finds Leo's tapes of her old therapy sessions (\"patient 347\"), in which he says he has fallen in love with her and has hidden it from Sarah.",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "LE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "EV",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ann treats Eve (twice a week, tranquillizers prescribed) and Johnny (sessions, free association).",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Ann begins to have recurring sexual dreams from Eve's stories"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "EV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Johnny says the sight of the woman whose session follows his (Eve) provokes violent fantasies; Ann changes his day and proposes more sessions.",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "JO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ann goes to the restaurant where Eve says she meets her lover every Wednesday and sees Doug having lunch with her.",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "goes to the restaurant to spy on a patient's lover although Sarah says she cannot"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "curiosity"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "EV",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ann proposes that they review their work together; Eve takes this as being jilted.",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "tries to end the treatment without saying why"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "EV"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "TA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Eve then sees Ann with Doug, accuses her of sleeping with her man, and says she has taken files and tapes from Ann's office and will use them to hurt her.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "punish",
+    "weapon"
+   ],
+   "motive": [
+    "jealousy",
+    "redress"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "EV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "EV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Over dinner Leo, drunk, says he killed Eve after going to her home to get Ann's tapes, and killed Morgenstern with an ice pick.",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "admits being obsessed with her"
+    },
+    {
+     "slot": "success",
+     "quote": "Morgenstern recovers the stolen tapes, listens to them and keeps them as evidence."
+    }
+   ],
+   "caused_by": [
+    2,
+    7
+   ],
+   "purpose": [
+    "acquire",
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ann refuses to disclose what Eve told her or to give up her session notes.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "asks Ann for Johnny's session notes, which she refuses"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "EV",
+    "JO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "MO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Morgenstern recovers the stolen tapes, listens to them and keeps them as evidence.",
+   "evidence_extra": [],
+   "caused_by": [
+    7,
+    9
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Johnny breaks into Ann's apartment, ties and gags her and accuses her of helping to frame him; he gives an alibi, a man called Karsch, and climbs out on a ledge.",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "self_preservation",
+    "redress"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "JO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "contested",
+    "MO",
+    "none"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "contested"
+      }
+     ]
+    }
+   ],
+   "evidence": "Morgenstern arrives, and Johnny falls to his death while being held by the wrist.",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Wikipedia says the fall is accidental; Ann later says Morgenstern may have dropped him on purpose."
+    }
+   ],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KJ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ann tells Leo about Jenny, and Leo, as her \"proxy\", passes it to Morgenstern; she calls this a betrayal.",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Over dinner Leo, drunk, says he killed Eve after going to her home to get Ann's tapes, and killed Morgenstern with an ice pick.",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She finds Leo's tapes of her old therapy sessions (\"patient 347\"), in which he says he has fallen in love with her and has hidden it from Sarah.",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "LE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "SA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He knocks Sarah out, chases Ann to the beach and tries to drown her; she kills him with a pole hook.",
+   "evidence_extra": [],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "LE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "He knocks Sarah out, chases Ann to the beach and tries to drown her; she kills him with a pole hook.",
+   "evidence_extra": [],
+   "caused_by": [
+    16
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

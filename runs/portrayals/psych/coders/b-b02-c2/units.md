@@ -1,0 +1,8 @@
+- `tt9249086-psychiatric`: The Truth Will Set You Free (And Other Lies), activity `psychiatric`; packet `runs/portrayals/psych/packets/tt9249086-psychiatric/`
+- `tt9108686-psychiatric`: Fire Pink, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt9108686-psychiatric/`
+- `tt0061496-psychiatric`: Prescription: Murder, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0061496-psychiatric/`
+- `tt5989336-psychiatric`: The Manor, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt5989336-psychiatric/`
+- `tt0094910-psychiatric`: The Couch Trip, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0094910-psychiatric/`
+- `tt0120001-psychiatric`: Regeneration, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0120001-psychiatric/`
+- `tt11405300-psychiatric`: Episode #1.1, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt11405300-psychiatric/`
+- `tt0407236-psychiatric`: Lunacy, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0407236-psychiatric/`

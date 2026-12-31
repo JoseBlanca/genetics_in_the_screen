@@ -1,0 +1,1153 @@
+{
+ "title": "Crispr Sistr",
+ "activity": "medical_research",
+ "activity_acts": [
+  3,
+  4,
+  5,
+  6,
+  8,
+  13,
+  15,
+  17
+ ],
+ "participants": [
+  {
+   "id": "SU",
+   "name": "Dr. Sue Pham",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "AM",
+   "name": "Dr. Ambrosia Pham",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "BR",
+   "name": "Brad Morton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "MB",
+   "name": "Brad's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JE",
+   "name": "Jenny Cooper",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "MC",
+   "name": "Detective Donovan McAvoy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KB",
+   "name": "Dr. Kam Bouden",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "GO",
+   "name": "Gordon, Jenny's father",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RA",
+   "name": "the rats bred to have Huntington's disease",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "LB",
+   "name": "the twins' two laboratories and their secret research",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "what the lab really studies and on whom: Huntington's disease, a human subject, the sisters themselves"
+  },
+  {
+   "id": "PR",
+   "name": "trying the gene-editing treatment on people"
+  },
+  {
+   "id": "ID",
+   "name": "cutting out the unwanted gene can rid people of their diseases"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "MB"
+   ],
+   "agency": "nonvolitional",
+   "act": "transmit",
+   "patients": [
+    {
+     "id": "BR",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Hereditary disease: Huntington's disease, explicitly hereditary, affects the victim (inherited from his mother) and both twin scientists",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "nonvolitional",
+   "act": "transmit",
+   "patients": [
+    {
+     "id": "SU",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "AM",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Both sisters have Huntington's and have been injecting each other with the experimental treatment through the brain stem",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Hereditary disease: Huntington's disease, explicitly hereditary, affects the victim (inherited from his mother) and both twin scientists"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dr. Sue Pham's lab, funded for animal tests only, breeds rats for Huntington's disease and makes a grad student with the disease a human subject [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "On the rat found at the lab: \"How much you wanna bet that this thing was... bred to have Huntington Disease?\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "self_preservation",
+    "love"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Sue's lab was secretly studying Huntington's, using rats bred to carry it, and had coerced Brad into human trials.",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "States that the grant covers animal testing only and that \"Testing on humans would be a serious ethical violation.\""
+    }
+   ],
+   "caused_by": [
+    1,
+    2,
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "self_preservation",
+    "love"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "SU",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "SU",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "AM",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The sisters inject an experimental CRISPR treatment through the brain stem, \"We were experimenting\" [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Sue's symptoms have worsened through \"an off-target effect of the treatment\"."
+    },
+    {
+     "slot": "foresight",
+     "quote": "We inject the treatment through the brain stem. It's risky."
+    },
+    {
+     "slot": "purpose",
+     "quote": "The same injections are an untried treatment for their own disease; one sister's symptoms worsen [dialogue]"
+    },
+    {
+     "slot": "success",
+     "quote": "Warned that they are killing each other with the injections: \"I don't care.\" \"There's still a chance.\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "motive": [
+    "self_preservation",
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Unethical human trials: the victim was coerced into being a test subject, and the scientists experiment on themselves [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "described to Jenny as \"a new technique where they cut out the gene and then they allow the body to repair itself\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "self_preservation",
+    "love"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "contested",
+    "SU",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Each sister confesses to killing Brad, who threatened to expose them; both are arrested, and both labs are shut down for fraud.",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Jenny gives their motives as self-preservation for one and love for the other [dialogue]."
+    }
+   ],
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "evade",
+    "preserve"
+   ],
+   "motive": [
+    "self_preservation",
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SU",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "says they did not know the study was on Huntington's [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "evidence",
+     "quote": "The woman posing as Sue: \"we're experimenting with CRISPR technology to eradicate Lewy Body Dementia.\" [dialogue]."
+    },
+    {
+     "slot": "agents",
+     "quote": "so the opening lines about Brad and the dementia mission are Ambrosia's [dialogue]."
+    }
+   ],
+   "caused_by": [
+    4,
+    5,
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "patients": [
+    {
+     "id": "SU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The woman who receives the investigators as \"Dr. Sue Pham\" at the start is later revealed to be Ambrosia posing as her",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "GO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jenny, whose father may benefit, tells him about a study that will \"remove the gene\" behind his dementia.",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "GO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ambrosia: \"We have the potential to eradicate the ills of humanity by clipping away the unwanted DNA.\" [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "prove"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BR",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Huntington's test: ordered by the coroner and done as a matter of course [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "trait",
+     "quote": "Tests show that Brad had Huntington's disease, \"like his mom. It's hereditary\", and that he had been a human subject"
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "JE"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "JE",
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SU",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "AM",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "So Brad wasn't just euthanizing rats, he was a lab rat.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Has advanced Huntington's: involuntary jerking and loss of motor function (Jenny's observation) [dialogue]."
+    }
+   ],
+   "caused_by": [
+    8,
+    12
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "KB"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "PR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "States that the grant covers animal testing only and that \"Testing on humans would be a serious ethical violation.\" (unlabelled, apparently Bouden)",
+   "evidence_extra": [],
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "SU",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Both sisters have Huntington's and have been injecting each other with the experimental treatment through the brain stem; Sue's symptoms have worsened through \"an off-target effect of the treatment\".",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "one says \"I'm living a death sentence.\" and offers to take the blame, the other says \"No. I killed Brad.\" and that it was \"to save her\" [dialogue]."
+    }
+   ],
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "SU",
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "MC",
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "SU",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AM",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Each sister confesses to killing Brad, who threatened to expose them; both are arrested, and both labs are shut down for fraud.",
+   "evidence_extra": [],
+   "caused_by": [
+    7,
+    15
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "patients": [
+    {
+     "id": "LB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "AM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "both are arrested, and both labs are shut down for fraud.",
+   "evidence_extra": [],
+   "caused_by": [
+    13,
+    15
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jenny decides that \"CRISPR technology isn't guaranteed\" and that she would rather keep her father \"flawed and intact\" [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    10,
+    15
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  }
+ ]
+}

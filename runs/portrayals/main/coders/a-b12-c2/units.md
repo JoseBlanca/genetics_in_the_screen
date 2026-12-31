@@ -1,0 +1,7 @@
+- `tt3164782-medical_research`: From Dark, activity `medical_research`; packet `runs/portrayals/main/packets/tt3164782-medical_research/`
+- `tt1516009-genetic`: Alleged, activity `genetic`; packet `runs/portrayals/main/packets/tt1516009-genetic/`
+- `tt1054832-genetic`: Chapter Eleven 'Powerless', activity `genetic`; packet `runs/portrayals/main/packets/tt1054832-genetic/`
+- `tt8189142-medical`: Episode #1.26, activity `medical`; packet `runs/portrayals/main/packets/tt8189142-medical/`
+- `tt1043813-genetic`: Titans, activity `genetic`; packet `runs/portrayals/main/packets/tt1043813-genetic/`
+- `tt0098184-psychiatric`: Relentless, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0098184-psychiatric/`
+- `tt4378456-medical`: Second Chance, activity `medical`; packet `runs/portrayals/main/packets/tt4378456-medical/`

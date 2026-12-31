@@ -1,0 +1,8 @@
+- `tt0082425-psychiatric`: Full Moon High, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0082425-psychiatric/`
+- `tt0430912-psychiatric`: Basic Instinct 2, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0430912-psychiatric/`
+- `tt9249086-psychiatric`: The Truth Will Set You Free (And Other Lies), activity `psychiatric`; packet `runs/portrayals/psych/packets/tt9249086-psychiatric/`
+- `tt0095689-psychiatric`: La mort mystérieuse de Nina Chéreau, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0095689-psychiatric/`
+- `tt0106655-psychiatric`: Damini, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0106655-psychiatric/`
+- `tt0120001-psychiatric`: Regeneration, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0120001-psychiatric/`
+- `tt0180073-psychiatric`: Quills, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0180073-psychiatric/`
+- `tt9108686-psychiatric`: Fire Pink, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt9108686-psychiatric/`

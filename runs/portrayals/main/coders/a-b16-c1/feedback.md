@@ -1,0 +1,7 @@
+# Feedback, a-b16-c1
+
+- **Repairing one's own harm (tt3570210-medical).** The vaccination that caused the catastrophe is a listed medical act, and so is the serum routine, generations of events later and by other people. I took the serum as `only_repairs`, since it holds back what the vaccination released. The sheet does not say whether "the same activity" still applies when other practitioners do the repairing.
+- **Harm by doctors outside the listed acts (tt0106421-medical).** The infected transfusion given to Lisa and the failed live-brain operation look medical, but are not in `activity_acts`. I took the list as given and left them out, which makes the unit plainly `positive`; counting them would point to `mixed`.
+- **Healing a villain (tt1054832-medical).** The cure gives a murderer his powers back as the closing threat. The sheet does not say whether a benefit to a villain, with menace but no harm yet shown, counts for or against. I counted no harm.
+- **Attempted but refused (tt15574988-medical_research).** Andre arranges a trial place for Cynthia without asking her and presses her, but she refuses. I wrote `no` in `against_will`, as nothing was done to her. A word on pressure and attempts would help.
+- **Neglect of people close to the researcher (tt15574988-medical_research).** I counted it as blamed harm of the research because Andre himself ties it to being "too consumed" by the work. It could also be read as his personal failing.

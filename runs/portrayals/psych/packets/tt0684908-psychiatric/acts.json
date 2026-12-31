@@ -1,0 +1,707 @@
+{
+ "title": "Steeling the Show",
+ "activity": "psychiatric",
+ "activity_acts": [
+  3,
+  4,
+  6,
+  8
+ ],
+ "participants": [
+  {
+   "id": "VE",
+   "name": "Veronica Kirk",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "JE",
+   "name": "Jennifer Kirk",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "LA",
+   "name": "Laura Holt",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "ST",
+   "name": "Remington Steele",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "HV",
+   "name": "Phil Haver",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HO",
+   "name": "Eddie Howell",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MP",
+   "name": "Mickey Prentice",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "DU",
+   "name": "Dr. Dudworth",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "WS",
+   "name": "the staff of the psychiatric ward",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KH",
+   "name": "who shot Howell, and why"
+  },
+  {
+   "id": "KC",
+   "name": "Veronica's commitment to the psychiatric ward"
+  },
+  {
+   "id": "PC",
+   "name": "locking Veronica away in a psychiatric institution"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "HV"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Phil Haver, a producer planning Veronica's comeback, says Jennifer wants to lock his star away \"in some loony bin\" to control her money [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Haver is buying the rights to Veronica's old films and had insured her, so he profits without filming [dialogue]."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "HV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "MP"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "HO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "VE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "It is explained that Prentice loved Veronica, staged the attempts on her life to make her drop Haver's film, shot Howell and put the body in her room so that she would be committed and not believed [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "she was found standing over the body with the gun [dialogue]."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MP"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "WS"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Jennifer says that \"they took one look at her\" and put her in the psychiatric ward, and that she now has power of attorney over her mother's money; she dismisses the agency [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Commitment to a psychiatric ward: done at once and as a matter of course (\"They took one look at her\") [dialogue]."
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jennifer: \"They took one look at her and practically shot-putted her into the psychiatric ward.\" [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "JE"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Jennifer says that \"they took one look at her\" and put her in the psychiatric ward, and that she now has power of attorney over her mother's money; she dismisses the agency [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DU",
+    "WS"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the hospital Dr. Dudworth, the psychiatric administrator, speaks of the patient, and an employee bars Laura and Steele from the locked ward for the criminally insane [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Calls Veronica \"the shooter\" and asks for proof of kinship [dialogue]"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "ST",
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "patients": [
+    {
+     "id": "WS",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "That night Steele gets admitted to the ward by behaving like a dog, and Laura enters as an inspector of the State Board of Health; they take Veronica out [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "WS"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ward staff take in Steele, who behaves like a dog, and speak of Thorazine; Laura poses as a health inspector [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Sedation with Thorazine: spoken of as routine handling of a difficult arrival [dialogue]."
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "ST",
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Steele is admitted while pretending to be a dog; Laura and he remove Veronica by a ruse [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "VE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Veronica says she woke with a gun in her hand and Howell dead, and recalls no shots [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "VE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "In the last scene Veronica has a guest part on The Love Boat [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

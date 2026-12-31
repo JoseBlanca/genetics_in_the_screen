@@ -1,0 +1,8 @@
+- `tt13159924-genetic`: Gen V, activity `genetic`; packet `runs/portrayals/main/packets/tt13159924-genetic/`
+- `tt1712931-nature_study`: Lost: Epilogue - The New Man in Charge, activity `nature_study`; packet `runs/portrayals/main/packets/tt1712931-nature_study/`
+- `tt1147511-genetic`: Doraemon: Nobita and the Birth of Japan, activity `genetic`; packet `runs/portrayals/main/packets/tt1147511-genetic/`
+- `tt0095756-medical_research`: Not of This Earth, activity `medical_research`; packet `runs/portrayals/main/packets/tt0095756-medical_research/`
+- `tt0816711-medical`: World War Z, activity `medical`; packet `runs/portrayals/main/packets/tt0816711-medical/`
+- `tt0080966-medical`: Joni, activity `medical`; packet `runs/portrayals/main/packets/tt0080966-medical/`
+- `tt4309834-nature_study`: Away and Back, activity `nature_study`; packet `runs/portrayals/main/packets/tt4309834-nature_study/`
+- `tt10872880-medical`: Lego Jurassic World: Legend of Isla Nublar, activity `medical`; packet `runs/portrayals/main/packets/tt10872880-medical/`

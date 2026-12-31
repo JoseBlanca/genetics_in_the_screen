@@ -1,0 +1,1182 @@
+{
+ "title": "LX 2048",
+ "activity": "genetic",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  8,
+  14,
+  16,
+  19
+ ],
+ "participants": [
+  {
+   "id": "AB",
+   "name": "Adam Bird",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "RE",
+   "name": "Reena Bird",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "AR",
+   "name": "the replica of Adam",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "RR",
+   "name": "the replica of Reena",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "ST",
+   "name": "Donald Stein",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MA",
+   "name": "Maria",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SV",
+   "name": "the clone of Stein's virtual lover",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RH",
+   "name": "Dr. Rhys",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "DM",
+   "name": "Dr. Maple",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "CW",
+   "name": "the clone workers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "FP",
+   "name": "the families insured under Premium 3",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "GV",
+   "name": "the State",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "IR",
+   "name": "a clone can take a dead person's place in the family"
+  },
+  {
+   "id": "IC",
+   "name": "clones have reason but no instinct or compassion"
+  },
+  {
+   "id": "PP",
+   "name": "Premium 3, the insurance that replaces a dead parent with a clone"
+  },
+  {
+   "id": "PL",
+   "name": "Lithium X, the drug everyone takes against distress"
+  },
+  {
+   "id": "KH",
+   "name": "the state of Adam's heart"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "CW",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Cloning was developed to make workers for the sunlit day; clones have \"augmented pigmentation\"",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "\"our very own chief genetic engineer\" (State clerk); \"the father of human cloning\" (Adam)"
+    },
+    {
+     "slot": "trait",
+     "quote": "he calls the products \"enhanced human beings\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "labour",
+    "enhance"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GV"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GV"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "GV"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "FP",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The government has instituted an insurance system for parents of three children or more. Under this system, if one parent dies, a clone takes their place",
+   "evidence_extra": [
+    {
+     "slot": "caused_by",
+     "quote": "Stein is the State's chief genetic engineer who designed Premium 3"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "replicate",
+    "preserve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FP"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "SV",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Stein cloned his virtual lover with State resources",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "it really does something to a man -- creating life, out of nothing."
+    },
+    {
+     "slot": "defies",
+     "quote": "done once secretly by Stein, who lost his post; illegal enough that he \"should've gone to jail\""
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "bond",
+    "mastery"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ST"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "GV"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "he says he was ousted for cloning a virtual lover, and bought his way out of jail with his CHIP patents",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Adam discovers that he has serious heart disease",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "RH"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"Dr. Rhys\" is the doctor who diagnoses the heart",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "RH"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dr. Rhys tells Adam the heart is failing; a donor heart would save him; a clone organ needs a request the spouse must file",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Adam: \"What about a clone organ?\" Dr. Rhys: \"When you're dead, you'll be eligible for a total upgrade.\"",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "not allowed without a spouse's request, \"uncommon\" but possible"
+    }
+   ],
+   "caused_by": [
+    2,
+    7
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AB"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "DM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "I just can't relate emotionally to you people.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Adam: clones have \"reason, wisdom, but no instinct or compassion\""
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "DM"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "We're not robots, you know. We're all biologically reconstructed.",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "AB"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A drug everyone takes against pain and distress; Adam skips it; Reena reports this to the State; others urge him to take it",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "AB"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "PL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Adam: \"It's killing us all\" (of Lithium X)",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "GV"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "A drug everyone takes against pain and distress; Adam skips it; Reena reports this to the State; others urge him to take it",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "The custody loss and the contrast between Adam and others would weaken"
+    }
+   ],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "RE"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "GV"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AB",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "The State offers insurance that replaces a dead parent with a clone; the spouse may ask for changes; used to make a replacement Adam and a replacement Reena",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Reena: \"I made him better than you.\""
+    },
+    {
+     "slot": "trait",
+     "quote": "You can tailor your insurance spouse, a bit, so that maybe they come back to you just perfect."
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Virtual assassination to trigger Premium 3: a way \"without anyone actually dying\""
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "replicate",
+    "enhance"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "RE"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "says there is nothing wrong with the heart and that he can build a clone organ in his garage from one hair",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "he offers to bring Maria, Adam's avatar, to life; she appears in the flesh",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Advises Adam on love and connection"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Maria says he tested her body and senses after making her, and that he \"liberated\" her; Adam calls it rape",
+   "evidence_extra": [],
+   "caused_by": [
+    16
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Maria's arrival and leaving would go",
+   "evidence_extra": [],
+   "caused_by": [
+    16,
+    17
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 19,
+   "agents": [
+    "GV"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "RR",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RE",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "State officer: delivers the replica of Reena; offers Adam a therapist",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "used to make a replacement Adam and a replacement Reena"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "replicate"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "not_stated"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 20,
+   "agents": [
+    "contested",
+    "AB",
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Adam and the replica fight (the replica: \"I'm programmed with a self defense mechanism\") and a shovel digs; a man then greets Reena's replica and says he is \"a better man now\".",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Which of the two is alive is not stated in any source."
+    }
+   ],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 21,
+   "agents": [
+    "RR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "PP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Premium 3 is gonna save the world. ... If only we can just replace everyone.",
+   "evidence_extra": [],
+   "caused_by": [
+    19
+   ],
+   "purpose": [
+    "replicate"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

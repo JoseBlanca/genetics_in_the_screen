@@ -1,0 +1,724 @@
+{
+ "title": "Fire Pink",
+ "activity": "psychiatric",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  8
+ ],
+ "participants": [
+  {
+   "id": "BE",
+   "name": "Ben Davis",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "WE",
+   "name": "Wendy Byrde",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Marty Byrde",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HE",
+   "name": "Helen Pierce",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "ER",
+   "name": "Erin, Helen's daughter",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RU",
+   "name": "Ruth",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HO",
+   "name": "the hospital that held Ben",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JU",
+   "name": "the judge",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PO",
+   "name": "the police officer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CM",
+   "name": "committing the mentally ill to a hospital"
+  },
+  {
+   "id": "ID",
+   "name": "medication makes a mentally ill man safe to live among others"
+  },
+  {
+   "id": "IL",
+   "name": "Ben's illness and his time in hospital"
+  },
+  {
+   "id": "CK",
+   "name": "that Helen works for a drug cartel"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ben was committed to a hospital, where he was held and tranquillised; a judge rescinded the order and the hospital released him [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Marty to Ruth: \"we put him in the hospital because he is sick, 'cause he needs to get better?\" [dialogue]"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Commitment, a psychiatric hold, a court order and its rescinding, and medication are spoken of as ordinary procedures [dialogue]."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "WE",
+    "MA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "JU"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ben was committed to a hospital, where he was held and tranquillised; a judge rescinded the order and the hospital released him [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "He arrives at Ruth's, where Marty is asking why she got him released from the hospital where the Byrdes had had him committed [dialogue] [enrich_2]."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "RU"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "A hospital had held and tranquillised Ben after the Byrdes had him committed; a judge rescinds the order and the hospital releases him (both off screen) [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "JU"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ER",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "HE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ben says nobody may lock him up and tranquillise him, and that he has been to Helen's and told her 16-year-old daughter Erin that her mother works for a drug cartel [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Erin confirms Ben's story with Charlotte and Jonah, calls her mother a liar and leaves [dialogue] [enrich_2]."
+    },
+    {
+     "slot": "caused_by",
+     "quote": "Ben would not be loose, angry at the Byrdes, and telling Erin"
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Marty to Ruth: \"we put him in the hospital because he is sick, 'cause he needs to get better?\" [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ben to Marty: \"you do not get to lock me up in a hospital and tranquilize me like I'm some kind of fucking zoo animal.\" [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Wendy tries to keep him alive and get him somewhere to \"stay and get better\", then leaves him at a diner [dialogue] [enrich_2].",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "IL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Police wake them, having had a report that Ben is in danger from the cartel boss Navarro; Wendy says her brother is mentally ill and just out of a psychiatric hold, and persuades the officer to let them go [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WE",
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "HE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Helen tells Marty that there is no room for mental illness in their trade and that Ben has to die because he will tell others; Marty argues that he is no danger on his medication [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "HE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "HE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Marty to Helen, on whether Ben is a danger: \"He's not. Not when he's on his medication\" [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "WE"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "WE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Wendy leaves him there and drives away [dialogue] [enrich_1], and breaks down while Marty asks her to come home [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Marty and Wendy look for ways to keep their family safe [dialogue]."
+    },
+    {
+     "slot": "patients",
+     "quote": "Ben sees Nelson arrive [enrich_1]."
+    }
+   ],
+   "caused_by": [
+    4,
+    7,
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

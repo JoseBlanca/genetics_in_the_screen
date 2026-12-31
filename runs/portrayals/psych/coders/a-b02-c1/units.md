@@ -1,0 +1,8 @@
+- `tt0185371-psychiatric`: House on Haunted Hill, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0185371-psychiatric/`
+- `tt0067256-psychiatric`: The Case Is Closed, Forget It, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0067256-psychiatric/`
+- `tt0407236-psychiatric`: Lunacy, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0407236-psychiatric/`
+- `tt0114746-psychiatric`: 12 Monkeys, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0114746-psychiatric/`
+- `tt0105811-psychiatric`: Whispers in the Dark, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0105811-psychiatric/`
+- `tt3089978-psychiatric`: Sorrow and Joy, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt3089978-psychiatric/`
+- `tt0069698-psychiatric`: Alvin Purple, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0069698-psychiatric/`
+- `tt0225219-psychiatric`: The Boys of St. Vincent: 15 Years Later, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0225219-psychiatric/`

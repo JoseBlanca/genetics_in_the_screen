@@ -1,0 +1,950 @@
+{
+ "title": "Raven's Revenge",
+ "activity": "medical",
+ "activity_acts": [
+  6,
+  9,
+  10
+ ],
+ "participants": [
+  {
+   "id": "RA",
+   "name": "Raven",
+   "kind": [
+    "human",
+    "machine"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "BI",
+   "name": "Bird",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "CO",
+   "name": "Corbin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "AC",
+   "name": "Alternaceuticals",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "GV",
+   "name": "the government that funded the project",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PO",
+   "name": "the robot police officers",
+   "kind": [
+    "machine"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "VI",
+   "name": "the micro-algae virus",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "TW",
+   "name": "the Sartori twins",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "DU",
+   "name": "Stuck the duck boy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "CA",
+   "name": "the carnival's mutant performers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AB",
+   "name": "people with aberrant DNA",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PU",
+   "name": "the public",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KO",
+   "name": "Raven's origin in a genetic engineering project"
+  },
+  {
+   "id": "KP",
+   "name": "the virus and the eugenic plan behind the outbreak"
+  },
+  {
+   "id": "IL",
+   "name": "life must not be tampered with"
+  },
+  {
+   "id": "IE",
+   "name": "people with aberrant DNA are worth less and should be eliminated"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "You are the sole prototype if a government funded genetic engineering project.",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "\"manufactured\" by the corporation [enrich_3]"
+    },
+    {
+     "slot": "expression",
+     "quote": "Has made your immune system a model of efficiency."
+    },
+    {
+     "slot": "purpose",
+     "quote": "Your value as a test subject is priceless."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GV"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KO",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a human-machine whose memories are VR simulations",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "hidden from Raven herself, whose memories are simulations [dialogue]"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "VI",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "You created the virus. I merely improved its application.",
+   "evidence_extra": [
+    {
+     "slot": "field",
+     "quote": "Bird, an epidemiologist, created the virus and Corbin \"improved its application\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CO",
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "TW",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The micro-algae virus in their blood is part of chairman Corbin's \"eugenic master plan\" to eliminate people with \"aberrant DNA\".",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Slowly developing an expensive cure is good fiscal policy."
+    },
+    {
+     "slot": "purpose",
+     "quote": "It's part of an end game to eliminate mutant genes from the natural selection process."
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "weapon",
+    "shape_heredity",
+    "acquire"
+   ],
+   "motive": [
+    "wealth",
+    "belief"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "CO",
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "DU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the duck boy dies, the carnival and Raven's nightclub are bombed under \"virus control\" quarantine",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "in the dialogue he is reported killed (\"They killed the duck boy\")"
+    },
+    {
+     "slot": "by_heredity",
+     "quote": "Like your duck friend and the twins here."
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "shape_heredity"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "PU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The company's \"virus control\" declares a viral outbreak, quarantines and bombs; the dialogue presents it as staged, not as care",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Raven is hounded by robot police officers for being born with a DNA pattern that brands her as a freak",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KO",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "tells Raven she is \"the sole prototype of a government funded genetic engineering project\"",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "It's the initial phase of Corbin's eugenic master plan.",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RA",
+    "TW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "TW",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bird takes Raven and the twins into the company for a transfusion that cures them",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "There's a chance I can reverse the process."
+    },
+    {
+     "slot": "outcomes",
+     "quote": "The infected die and the plan goes ahead"
+    },
+    {
+     "slot": "consent",
+     "quote": "They break into Alternaceuticals for a transfusion that cures them"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RA",
+    "TW"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "RA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Raven, please forgive me. I've been wrong all along. You can't tamper with life, only hope to understand it.",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "none"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "BI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Eliminating the mutants and freaks is good science. Slowly developing an expensive cure is good fiscal policy.",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "wealth",
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "CO",
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "BI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bird dies taking Corbin with him (\"We'll fry in hell together, Corbin\")",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    12
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

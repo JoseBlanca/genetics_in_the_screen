@@ -1,0 +1,968 @@
+{
+ "title": "Evolution",
+ "activity": "medical_research",
+ "activity_acts": [
+  1,
+  5
+ ],
+ "participants": [
+  {
+   "id": "IK",
+   "name": "Dr Ira Kane",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "HB",
+   "name": "Harry Block",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "AR",
+   "name": "Dr Allison Reed",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "WO",
+   "name": "General Russell Woodman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority",
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "AM",
+   "name": "the US Army",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "operative",
+    "scientist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "SO",
+   "name": "the soldiers given the vaccine",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AL",
+   "name": "the alien organisms",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "CM",
+   "name": "the country club member who is killed",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "WG",
+   "name": "Wayne Grey",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "PE",
+   "name": "the people of the United States",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "SM",
+   "name": "Ira's samples, data and computer files",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "what the organisms are and how they evolve"
+  },
+  {
+   "id": "KV",
+   "name": "the side effects of Ira's vaccine"
+  },
+  {
+   "id": "ID",
+   "name": "the study of the organisms must be under government control"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "IK"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ira's experimental anthrax vaccine given to about 140,000 soldiers, with cramps, diarrhoea, memory loss, facial paralysis, blindness and other effects; none got anthrax; he was dismissed",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "experimental; \"as with any new vaccine, there were certain side effects\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "SO"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "IK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "he was dismissed from the Army research institute in 1997 after his experimental anthrax vaccine, given to nearly 140,000 soldiers, caused severe side effects",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ira: \"They're growing into more complex organisms. It's evolution.\"",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "\"200 million years worth in just a few hours.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "IK",
+    "HB"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ira finds single-celled organisms dividing fast whose DNA has ten base pairs, then multicellular ones: they are evolving",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Harry Block**: assists the genetic study"
+    },
+    {
+     "slot": "motive",
+     "quote": "five years \"exiled out here in Arizona\", the discovery is \"my ticket out of here\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "ambition",
+    "curiosity"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IK",
+    "HB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KV",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ira and Harry go to court; Ira's past is brought up: he was dismissed from the Army research institute in 1997 after his experimental anthrax vaccine, given to nearly 140,000 soldiers, caused severe side effects",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "dismisses the college science department; discredits Ira in court"
+    }
+   ],
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Says research must continue \"under careful government control\"",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "WO",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "SM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "HB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "They lose access, and their samples, data and computer files are taken",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "acquire",
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "AL"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "HB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "A creature kills a member of the country club where Wayne works",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "an alien insect gets into Harry's suit and body and is removed through the rectum by the base doctors"
+    },
+    {
+     "slot": "agents",
+     "quote": "Primate-like creatures break through the airlock and attack"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "IK"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "AR",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a dead beast is brought to Ira's lab, and he warns Allison that they are adapting",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "protect",
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "SM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Allison leaves and brings Ira's research files and original samples",
+   "evidence_extra": [
+    {
+     "slot": "beneficiary",
+     "quote": "later takes his files and samples so that he gets credit, and leaves the CDC side: \"Who wants to be deputy director of the C.D.C. anyway?\""
+    }
+   ],
+   "caused_by": [
+    7,
+    9
+   ],
+   "purpose": [
+    "acquire",
+    "reward"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IK"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "IK"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ira sees that fire speeds the organisms' growth, so napalm will make things worse",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "\"The napalm forced an evolutionary response, just like the match in the petri dish.\""
+    }
+   ],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "know",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "WO",
+    "AM"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "the army fires the napalm early, and the aliens become a giant amoeba-like creature about to divide",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "\"The napalm forced an evolutionary response, just like the match in the petri dish.\""
+    },
+    {
+     "slot": "defies",
+     "quote": "napalm will make things worse; Woodman refuses Allison's call"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "IK",
+    "HB",
+    "AR",
+    "WG"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "They pump shampoo into an opening of the creature and it bursts",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "The group fills a fire truck with shampoo"
+    }
+   ],
+   "caused_by": [
+    11,
+    12
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "IK",
+    "AR"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "IK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The governor announces the threat eradicated; Wayne is made a firefighter; Ira and Allison become a couple",
+   "evidence_extra": [],
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IK",
+    "AR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

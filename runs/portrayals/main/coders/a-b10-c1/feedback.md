@@ -1,0 +1,7 @@
+# Feedback, a-b10-c1
+
+- **`against_will`, small or benevolent cases.** The sheet does not say how small a deceit counts. In tt10872880-medical Claire hides from Owen the fatal symptom and her doubt about the vial; in tt0080966-medical Joni's head is shaved against her protests. I wrote `presented_as_right` for both; `no` would also be defensible. A threshold ("notable", as for harm) would help.
+- **`harm`, blame on children or amateurs.** In tt4309834-nature_study the children row to the nest after their father's warning and Kyle breaks an arm. I counted this as carelessness, so blamed, though nobody dwells on it.
+- **`harm`, blame without a verdict in the story.** In tt1712931-nature_study nobody condemns the bear research; the blame is only in the cold tone of the film. "Shown careless or cruel" covered it, barely. The value itself was close to `neutral`, and the strongest negative evidence (Room 23) lies outside the activity's acts.
+- **What a made being later does.** In tt13159924-genetic it is unclear how far the later deeds of people given powers (Marie's cures, the accidental killing of her parents) count as benefit or harm of the technique. I counted both, with less weight than the direct acts.
+- **Two unequal practitioners.** In tt0095756-medical_research the activity joins the alien's murderous research and the doctor's autopsy. I weighed them by place in the story; whether the autopsy's finding is a "notable" benefit was unsure (`none`).

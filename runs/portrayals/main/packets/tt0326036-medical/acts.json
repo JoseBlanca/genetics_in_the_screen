@@ -1,0 +1,748 @@
+{
+ "title": "Who Killed Bambi?",
+ "activity": "medical",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "IS",
+   "name": "Isabelle (\"Bambi\")",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "PH",
+   "name": "Dr. Philipp",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "VE",
+   "name": "Véronique",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EN",
+   "name": "the ENT specialist",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TN",
+   "name": "the nurse who trains the students",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "HO",
+   "name": "the hospital and its staff",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "PW",
+   "name": "the patients who wake during operations",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PA",
+   "name": "the patients abused under anaesthetic",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "YP",
+   "name": "the 20-year-old patient who dies",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KE",
+   "name": "what makes Isabelle dizzy"
+  },
+  {
+   "id": "KP",
+   "name": "who tampers with the anaesthetic, and what for"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "EN"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "IS",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A doctor finds that she has \"Cooper's syndrome\", a malformation of the inside of the ear, and advises an operation",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "an ENT specialist makes the diagnosis"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IS"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "PW",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "In the same week two patients wake during operations because of an anomaly in the dilution of the anaesthetic",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Isabelle begins to suspect him of taking anaesthetic from the stock bottles with a syringe"
+    },
+    {
+     "slot": "agency",
+     "quote": "there are two holes in its cap, and Dr. Philipp has looked at it and put it in his pocket"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "PA",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "The French article's cast list speaks of a \"first patient raped under anaesthetic\"",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "says she believes a surgeon puts patients to sleep to abuse them sexually"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PH",
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Isabelle has her ear operated on by a team led by him, although she tells Véronique she would rather not have him; the operation is called successful",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Not much more than an appendicitis operation"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IS"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "HO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "there are two holes in its cap, and Dr. Philipp has looked at it and put it in his pocket",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Dr. Philipp says there was nothing wrong with the product and that the rest of the bottle was probably thrown away"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PH"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Isabelle begins to suspect him of taking anaesthetic from the stock bottles with a syringe",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    5
+   ],
+   "purpose": [
+    "know",
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "YP",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "when she returns the patient is in a crisis and dies despite his attempts to revive her",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "YP"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "YP",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "when she returns the patient is in a crisis and dies despite his attempts to revive her",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "HO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PH",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "VE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the inquiry meeting Isabelle suggests that someone may be diluting the anaesthetic and asks for the analysis of the bottle",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "She says she is accusing him"
+    },
+    {
+     "slot": "success",
+     "quote": "Véronique, angry, refuses to believe her, also when Isabelle shows her a pendant that belonged to the vanished patient"
+    }
+   ],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "contested",
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Isabelle is then taken somewhere against her will by a man who says she has to disappear out of his life",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "At the end someone tells her through a yes-or-no dream game that she is not dead and has been saved"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "VE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "says she believes a surgeon puts patients to sleep to abuse them sexually, and that the niece she told is the nurse who has disappeared",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "from the content this is Véronique speaking of Isabelle"
+    }
+   ],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "IS"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "TN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "IS",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the end someone tells her through a yes-or-no dream game that she is not dead and has been saved",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "The last scene takes place in an ambulance, with the nurse who trains the students accompanying her trainee"
+    }
+   ],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IS"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Feedback, a-b13-c2
+
+- **tt5807050-medical (Lockdown).** The sheet does not say how to value a comedy where the activity is mostly a device. The quarantine does no realised good and little harm; I hesitated between `mixed` and `neutral`. It is also unclear whether a justified precaution that proves needless is a benefit (I put `none`), and whether confinement the work presents as right is still a harm.
+- **tt1043813-medical (Titans).** The most prominent doctor (Caulder) is condemned, while most medical acts are improvised rescues by heroes with no medical profession. Counting acts gives `positive`; weighing the figure of the doctor gives `mixed`. A word on lay care against professional practice would help. His worst deed (releasing the virus) is not among the listed acts, yet it changes the meaning of the cure, which is.
+- **tt2964360-medical (Finding Normal).** The only person compelled is the doctor, sentenced to serve. The sheet does not say whether `against_will` covers those who practise; I put `presented_as_right` because the sentence is a listed act.
+- **tt0201391-genetic (Roswell).** The activity made the protagonists. I counted their existence as a benefit, but the sheet does not say so. The second value was hard: much of the harm is unblamed, but what remains (Pierce) still has weight.
+- **tt0059215-genetic (Island of the Doomed).** Clear. Only `against_will` was doubtful: guests deceived about a danger, not used as subjects.

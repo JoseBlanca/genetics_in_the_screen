@@ -1,0 +1,8 @@
+- `tt13715982-medical`: Made in Oslo, activity `medical`; packet `runs/portrayals/main/packets/tt13715982-medical/`
+- `tt0768302-medical`: Fever, activity `medical`; packet `runs/portrayals/main/packets/tt0768302-medical/`
+- `tt0502809-psychiatric`: Voices Carry, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0502809-psychiatric/`
+- `tt1048159-medical`: Happiness, activity `medical`; packet `runs/portrayals/main/packets/tt1048159-medical/`
+- `tt0490240-genetic`: Warriors of Terra, activity `genetic`; packet `runs/portrayals/main/packets/tt0490240-genetic/`
+- `tt4378456-genetic`: Second Chance, activity `genetic`; packet `runs/portrayals/main/packets/tt4378456-genetic/`
+- `tt11460818-medical`: Helmet, activity `medical`; packet `runs/portrayals/main/packets/tt11460818-medical/`
+- `tt5017936-psychiatric`: Prodigy, activity `psychiatric`; packet `runs/portrayals/main/packets/tt5017936-psychiatric/`

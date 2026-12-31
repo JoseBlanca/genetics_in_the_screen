@@ -1,0 +1,232 @@
+CANNOT TELL, left out of the comparisons that use that column: []
+
+1. TRANSITIONS (settled > new), field samples
+nature_study     common          n=16 settled [1, 2, 2, 11] new [2, 3, 1, 10] same 14 {'neutral>negative': 1, 'positive>mixed': 1}
+nature_study     lenient         n=16 settled [1, 2, 2, 11] new [2, 3, 1, 10] same 14 {'neutral>negative': 1, 'positive>mixed': 1}
+nature_study     original_again  n=8 settled [1, 1, 0, 6] new [1, 1, 0, 6] same 8 {}
+medical          common          n=16 settled [2, 1, 3, 10] new [2, 1, 3, 10] same 16 {}
+medical          lenient         n=16 settled [2, 1, 3, 10] new [2, 1, 3, 10] same 16 {}
+medical          original_again  n=8 settled [1, 0, 2, 5] new [1, 0, 2, 5] same 8 {}
+medical_research common          n=16 settled [11, 4, 0, 1] new [12, 2, 0, 2] same 14 {'mixed>positive': 1, 'mixed>negative': 1}
+medical_research lenient         n=16 settled [11, 4, 0, 1] new [11, 3, 0, 2] same 13 {'mixed>positive': 1, 'negative>mixed': 1, 'mixed>negative': 1}
+medical_research original_again  n=8 settled [6, 1, 0, 1] new [5, 2, 0, 1] same 7 {'negative>mixed': 1}
+psychiatric      common          n=16 settled [9, 3, 2, 2] new [11, 2, 1, 2] same 13 {'mixed>negative': 2, 'neutral>mixed': 1}
+psychiatric      lenient         n=16 settled [9, 3, 2, 2] new [11, 2, 1, 2] same 13 {'mixed>negative': 2, 'neutral>mixed': 1}
+psychiatric      original_again  n=8 settled [4, 2, 1, 1] new [4, 3, 1, 0] same 7 {'positive>mixed': 1}
+genetics         common          n=16 settled [9, 5, 1, 1] new [11, 4, 0, 1] same 13 {'neutral>mixed': 1, 'mixed>negative': 2}
+genetics         lenient         n=16 settled [9, 5, 1, 1] new [10, 3, 1, 2] same 13 {'neutral>positive': 1, 'mixed>negative': 1, 'mixed>neutral': 1}
+genetics         original_again  n=8 settled [6, 1, 1, 0] new [6, 1, 1, 0] same 8 {}
+
+2. FULL-FIELD ESTIMATES: % and distance from genetics
+{'level': 'negative', 'rule': 'settled', 'field': 'nature_study', 'sample': 16, 'works_changed': 0, 'percent': '14', 'low': '7', 'high': '22', 'genetics_minus_field': '62', 'gap_low': '53', 'gap_high': '69'}
+{'level': 'negative', 'rule': 'settled', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '17', 'low': '10', 'high': '26', 'genetics_minus_field': '59', 'gap_low': '50', 'gap_high': '67'}
+{'level': 'negative', 'rule': 'settled', 'field': 'medical_research', 'sample': 16, 'works_changed': 0, 'percent': '65', 'low': '55', 'high': '75', 'genetics_minus_field': '11', 'gap_low': '0', 'gap_high': '21'}
+{'level': 'negative', 'rule': 'settled', 'field': 'psychiatric', 'sample': 16, 'works_changed': 0, 'percent': '52', 'low': '42', 'high': '61', 'genetics_minus_field': '24', 'gap_low': '14', 'gap_high': '35'}
+{'level': 'negative', 'rule': 'settled', 'field': 'genetics', 'sample': 16, 'works_changed': 0, 'percent': '76', 'low': '72', 'high': '80', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+{'level': 'negative', 'rule': 'common', 'field': 'nature_study', 'sample': 16, 'works_changed': 1, 'percent': '21', 'low': '9', 'high': '36', 'genetics_minus_field': '68', 'gap_low': '47', 'gap_high': '90'}
+{'level': 'negative', 'rule': 'common', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '17', 'low': '10', 'high': '26', 'genetics_minus_field': '71', 'gap_low': '55', 'gap_high': '91'}
+{'level': 'negative', 'rule': 'common', 'field': 'medical_research', 'sample': 16, 'works_changed': 1, 'percent': '71', 'low': '57', 'high': '88', 'genetics_minus_field': '17', 'gap_low': '-5', 'gap_high': '40'}
+{'level': 'negative', 'rule': 'common', 'field': 'psychiatric', 'sample': 16, 'works_changed': 2, 'percent': '64', 'low': '46', 'high': '85', 'genetics_minus_field': '24', 'gap_low': '-0', 'gap_high': '50'}
+{'level': 'negative', 'rule': 'common', 'field': 'genetics', 'sample': 16, 'works_changed': 2, 'percent': '89', 'low': '75', 'high': '107', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'nature_study', 'sample': 16, 'works_changed': 1, 'percent': '21', 'low': '9', 'high': '36', 'genetics_minus_field': '62', 'gap_low': '43', 'gap_high': '80'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '17', 'low': '10', 'high': '26', 'genetics_minus_field': '65', 'gap_low': '52', 'gap_high': '81'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'medical_research', 'sample': 16, 'works_changed': 2, 'percent': '65', 'low': '45', 'high': '85', 'genetics_minus_field': '17', 'gap_low': '-6', 'gap_high': '42'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'psychiatric', 'sample': 16, 'works_changed': 2, 'percent': '64', 'low': '47', 'high': '84', 'genetics_minus_field': '18', 'gap_low': '-5', 'gap_high': '41'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'genetics', 'sample': 16, 'works_changed': 1, 'percent': '82', 'low': '73', 'high': '97', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+{'level': 'positive', 'rule': 'settled', 'field': 'nature_study', 'sample': 16, 'works_changed': 0, 'percent': '61', 'low': '52', 'high': '70', 'genetics_minus_field': '-56', 'gap_low': '-66', 'gap_high': '-46'}
+{'level': 'positive', 'rule': 'settled', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '57', 'low': '47', 'high': '66', 'genetics_minus_field': '-52', 'gap_low': '-62', 'gap_high': '-42'}
+{'level': 'positive', 'rule': 'settled', 'field': 'medical_research', 'sample': 16, 'works_changed': 0, 'percent': '17', 'low': '10', 'high': '25', 'genetics_minus_field': '-12', 'gap_low': '-20', 'gap_high': '-5'}
+{'level': 'positive', 'rule': 'settled', 'field': 'psychiatric', 'sample': 16, 'works_changed': 0, 'percent': '14', 'low': '8', 'high': '22', 'genetics_minus_field': '-9', 'gap_low': '-17', 'gap_high': '-2'}
+{'level': 'positive', 'rule': 'settled', 'field': 'genetics', 'sample': 16, 'works_changed': 0, 'percent': '5', 'low': '3', 'high': '7', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+{'level': 'positive', 'rule': 'common', 'field': 'nature_study', 'sample': 16, 'works_changed': 1, 'percent': '55', 'low': '37', 'high': '68', 'genetics_minus_field': '-50', 'gap_low': '-63', 'gap_high': '-32'}
+{'level': 'positive', 'rule': 'common', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '57', 'low': '47', 'high': '66', 'genetics_minus_field': '-52', 'gap_low': '-62', 'gap_high': '-42'}
+{'level': 'positive', 'rule': 'common', 'field': 'medical_research', 'sample': 16, 'works_changed': 1, 'percent': '23', 'low': '11', 'high': '38', 'genetics_minus_field': '-18', 'gap_low': '-34', 'gap_high': '-6'}
+{'level': 'positive', 'rule': 'common', 'field': 'psychiatric', 'sample': 16, 'works_changed': 0, 'percent': '14', 'low': '8', 'high': '22', 'genetics_minus_field': '-9', 'gap_low': '-17', 'gap_high': '-2'}
+{'level': 'positive', 'rule': 'common', 'field': 'genetics', 'sample': 16, 'works_changed': 0, 'percent': '5', 'low': '3', 'high': '7', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'nature_study', 'sample': 16, 'works_changed': 1, 'percent': '55', 'low': '37', 'high': '68', 'genetics_minus_field': '-44', 'gap_low': '-61', 'gap_high': '-22'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'medical', 'sample': 16, 'works_changed': 0, 'percent': '57', 'low': '48', 'high': '66', 'genetics_minus_field': '-46', 'gap_low': '-60', 'gap_high': '-29'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'medical_research', 'sample': 16, 'works_changed': 1, 'percent': '23', 'low': '11', 'high': '39', 'genetics_minus_field': '-12', 'gap_low': '-31', 'gap_high': '7'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'psychiatric', 'sample': 16, 'works_changed': 0, 'percent': '14', 'low': '8', 'high': '22', 'genetics_minus_field': '-3', 'gap_low': '-15', 'gap_high': '13'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'genetics', 'sample': 16, 'works_changed': 1, 'percent': '11', 'low': '4', 'high': '24', 'genetics_minus_field': '0', 'gap_low': '0', 'gap_high': '0'}
+
+2b. CHANGE in points (new minus settled) and change in the distance genetics minus field
+{'level': 'negative', 'rule': 'common', 'field': 'nature_study', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '6.2', 'distance_low': '-12', 'distance_high': '25'}
+{'level': 'negative', 'rule': 'common', 'field': 'medical', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '12.5', 'distance_low': '0', 'distance_high': '31'}
+{'level': 'negative', 'rule': 'common', 'field': 'medical_research', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '6.2', 'distance_low': '-12', 'distance_high': '25'}
+{'level': 'negative', 'rule': 'common', 'field': 'psychiatric', 'works': 16, 'became': 2, 'stopped_being': 0, 'change': '12.5', 'low': '0', 'high': '31', 'distance_change': '0.0', 'distance_low': '-25', 'distance_high': '25'}
+{'level': 'negative', 'rule': 'common', 'field': 'genetics', 'works': 16, 'became': 2, 'stopped_being': 0, 'change': '12.5', 'low': '0', 'high': '31', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'nature_study', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '0.0', 'distance_low': '-19', 'distance_high': '19'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'medical', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '6.2', 'distance_low': '0', 'distance_high': '19'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'medical_research', 'works': 16, 'became': 1, 'stopped_being': 1, 'change': '0.0', 'low': '-19', 'high': '19', 'distance_change': '6.2', 'distance_low': '-12', 'distance_high': '25'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'psychiatric', 'works': 16, 'became': 2, 'stopped_being': 0, 'change': '12.5', 'low': '0', 'high': '31', 'distance_change': '-6.2', 'distance_low': '-25', 'distance_high': '12'}
+{'level': 'negative', 'rule': 'lenient', 'field': 'genetics', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+{'level': 'positive', 'rule': 'common', 'field': 'nature_study', 'works': 16, 'became': 0, 'stopped_being': 1, 'change': '-6.2', 'low': '-19', 'high': '0', 'distance_change': '6.2', 'distance_low': '0', 'distance_high': '19'}
+{'level': 'positive', 'rule': 'common', 'field': 'medical', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+{'level': 'positive', 'rule': 'common', 'field': 'medical_research', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '-6.2', 'distance_low': '-19', 'distance_high': '0'}
+{'level': 'positive', 'rule': 'common', 'field': 'psychiatric', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+{'level': 'positive', 'rule': 'common', 'field': 'genetics', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'nature_study', 'works': 16, 'became': 0, 'stopped_being': 1, 'change': '-6.2', 'low': '-19', 'high': '0', 'distance_change': '12.5', 'distance_low': '0', 'distance_high': '31'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'medical', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '6.2', 'distance_low': '0', 'distance_high': '19'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'medical_research', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '0.0', 'distance_low': '-19', 'distance_high': '19'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'psychiatric', 'works': 16, 'became': 0, 'stopped_being': 0, 'change': '0.0', 'low': '0', 'high': '0', 'distance_change': '6.2', 'distance_low': '0', 'distance_high': '19'}
+{'level': 'positive', 'rule': 'lenient', 'field': 'genetics', 'works': 16, 'became': 1, 'stopped_being': 0, 'change': '6.2', 'low': '0', 'high': '19', 'distance_change': '0.0', 'distance_low': '0', 'distance_high': '0'}
+
+3. RULE OR CODER? the 40 units judged under both sheets again
+{'field': 'nature_study', 'units': 8, 'settled_negative': 1, 'original_again_negative': 1, 'common_negative': 1, 'lenient_negative': 1, 'settled_positive': 6, 'original_again_positive': 6, 'common_positive': 6, 'lenient_positive': 6, 'settled_equals_original_again': 8, 'original_again_equals_common': 8, 'settled_equals_common': 8}
+{'field': 'medical', 'units': 8, 'settled_negative': 1, 'original_again_negative': 1, 'common_negative': 1, 'lenient_negative': 1, 'settled_positive': 5, 'original_again_positive': 5, 'common_positive': 5, 'lenient_positive': 5, 'settled_equals_original_again': 8, 'original_again_equals_common': 8, 'settled_equals_common': 8}
+{'field': 'medical_research', 'units': 8, 'settled_negative': 6, 'original_again_negative': 5, 'common_negative': 6, 'lenient_negative': 6, 'settled_positive': 1, 'original_again_positive': 1, 'common_positive': 1, 'lenient_positive': 1, 'settled_equals_original_again': 7, 'original_again_equals_common': 7, 'settled_equals_common': 8}
+{'field': 'psychiatric', 'units': 8, 'settled_negative': 4, 'original_again_negative': 4, 'common_negative': 6, 'lenient_negative': 6, 'settled_positive': 1, 'original_again_positive': 0, 'common_positive': 1, 'lenient_positive': 1, 'settled_equals_original_again': 7, 'original_again_equals_common': 5, 'settled_equals_common': 6}
+{'field': 'genetics', 'units': 8, 'settled_negative': 6, 'original_again_negative': 6, 'common_negative': 6, 'lenient_negative': 6, 'settled_positive': 0, 'original_again_positive': 0, 'common_positive': 0, 'lenient_positive': 1, 'settled_equals_original_again': 8, 'original_again_equals_common': 7, 'settled_equals_common': 7}
+{'field': 'all', 'units': 40, 'settled_negative': 18, 'original_again_negative': 17, 'common_negative': 20, 'lenient_negative': 20, 'settled_positive': 13, 'original_again_positive': 12, 'common_positive': 13, 'lenient_positive': 14, 'settled_equals_original_again': 38, 'original_again_equals_common': 35, 'settled_equals_common': 37}
+
+4. PAIRS, medicine against genetics
+{'works_kept': 'all', 'rule': 'settled', 'works': 20, 'medicine_better': 15, 'same_level': 5, 'genetics_better': 0, 'pos_neg': 8, 'neg_pos': 0}
+      {'rule': 'settled', 'medicine': 'negative', 'genetics_negative': 3, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'settled', 'medicine': 'mixed', 'genetics_negative': 3, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'settled', 'medicine': 'neutral', 'genetics_negative': 1, 'genetics_mixed': 0, 'genetics_neutral': 1, 'genetics_positive': 0}
+      {'rule': 'settled', 'medicine': 'positive', 'genetics_negative': 8, 'genetics_mixed': 3, 'genetics_neutral': 0, 'genetics_positive': 1}
+{'works_kept': 'all', 'rule': 'common', 'works': 20, 'medicine_better': 15, 'same_level': 5, 'genetics_better': 0, 'pos_neg': 8, 'neg_pos': 0}
+      {'rule': 'common', 'medicine': 'negative', 'genetics_negative': 4, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'common', 'medicine': 'mixed', 'genetics_negative': 2, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'common', 'medicine': 'neutral', 'genetics_negative': 2, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'common', 'medicine': 'positive', 'genetics_negative': 8, 'genetics_mixed': 3, 'genetics_neutral': 0, 'genetics_positive': 1}
+{'works_kept': 'all', 'rule': 'lenient', 'works': 20, 'medicine_better': 14, 'same_level': 6, 'genetics_better': 0, 'pos_neg': 8, 'neg_pos': 0}
+      {'rule': 'lenient', 'medicine': 'negative', 'genetics_negative': 4, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'lenient', 'medicine': 'mixed', 'genetics_negative': 2, 'genetics_mixed': 0, 'genetics_neutral': 0, 'genetics_positive': 0}
+      {'rule': 'lenient', 'medicine': 'neutral', 'genetics_negative': 1, 'genetics_mixed': 0, 'genetics_neutral': 1, 'genetics_positive': 0}
+      {'rule': 'lenient', 'medicine': 'positive', 'genetics_negative': 8, 'genetics_mixed': 3, 'genetics_neutral': 0, 'genetics_positive': 1}
+{'works_kept': 'all', 'rule': 'coder1', 'works': 20, 'medicine_better': 14, 'same_level': 6, 'genetics_better': 0, 'pos_neg': 7, 'neg_pos': 0}
+{'works_kept': 'all', 'rule': 'coder2', 'works': 20, 'medicine_better': 14, 'same_level': 6, 'genetics_better': 0, 'pos_neg': 8, 'neg_pos': 0}
+{'works_kept': 'no shared acts', 'rule': 'settled', 'works': 10, 'medicine_better': 8, 'same_level': 2, 'genetics_better': 0, 'pos_neg': 4, 'neg_pos': 0}
+{'works_kept': 'no shared acts', 'rule': 'common', 'works': 10, 'medicine_better': 9, 'same_level': 1, 'genetics_better': 0, 'pos_neg': 5, 'neg_pos': 0}
+{'works_kept': 'no shared acts', 'rule': 'lenient', 'works': 10, 'medicine_better': 8, 'same_level': 2, 'genetics_better': 0, 'pos_neg': 5, 'neg_pos': 0}
+{'works_kept': 'no shared acts', 'rule': 'coder1', 'works': 10, 'medicine_better': 9, 'same_level': 1, 'genetics_better': 0, 'pos_neg': 5, 'neg_pos': 0}
+{'works_kept': 'no shared acts', 'rule': 'coder2', 'works': 10, 'medicine_better': 8, 'same_level': 2, 'genetics_better': 0, 'pos_neg': 5, 'neg_pos': 0}
+{'works_kept': 'shared acts', 'rule': 'settled', 'works': 10, 'medicine_better': 7, 'same_level': 3, 'genetics_better': 0, 'pos_neg': 4, 'neg_pos': 0}
+{'works_kept': 'shared acts', 'rule': 'common', 'works': 10, 'medicine_better': 6, 'same_level': 4, 'genetics_better': 0, 'pos_neg': 3, 'neg_pos': 0}
+{'works_kept': 'shared acts', 'rule': 'lenient', 'works': 10, 'medicine_better': 6, 'same_level': 4, 'genetics_better': 0, 'pos_neg': 3, 'neg_pos': 0}
+{'works_kept': 'shared acts', 'rule': 'coder1', 'works': 10, 'medicine_better': 5, 'same_level': 5, 'genetics_better': 0, 'pos_neg': 2, 'neg_pos': 0}
+{'works_kept': 'shared acts', 'rule': 'coder2', 'works': 10, 'medicine_better': 6, 'same_level': 4, 'genetics_better': 0, 'pos_neg': 3, 'neg_pos': 0}
+   tt1697793 Outcasts | medicine positive > positive | genetics negative > negative
+   tt0816711 World War Z | medicine positive > positive | genetics positive > positive
+   tt0706806 Raven's Revenge | medicine positive > mixed | genetics negative > negative
+   tt13715982 Made in Oslo | medicine positive > positive | genetics mixed > mixed
+   tt0183355 Killing Moon | medicine positive > positive | genetics negative > negative
+   tt5108168 Isle of the Dead | medicine positive > positive | genetics negative > negative
+   tt3570210 The Last Chance | medicine mixed > negative | genetics negative > negative
+   tt13159924 Gen V | medicine neutral > neutral | genetics negative > negative
+   tt4935110 Collective Invention | medicine negative > negative | genetics negative > negative
+   tt1516009 Alleged | medicine negative > negative | genetics negative > negative
+   tt18988202 El Justiciero | medicine neutral > neutral | genetics neutral > negative
+   tt1054832 Chapter Eleven 'Powerless' | medicine positive > positive | genetics negative > negative
+   tt4378456 Second Chance | medicine positive > positive | genetics mixed > mixed
+   tt10872880 Lego Jurassic World: Legend of Isla Nublar | medicine positive > positive | genetics mixed > mixed
+   tt1043813 Titans | medicine positive > positive | genetics negative > negative
+   tt0912597 L: Change the World | medicine positive > positive | genetics negative > negative
+   tt6156584 Snowpiercer | medicine mixed > positive | genetics negative > negative
+   tt2302966 I | medicine mixed > mixed | genetics negative > negative
+   tt7400998 LX 2048 | medicine negative > negative | genetics negative > negative
+   tt0106421 Black Jack: The Movie | medicine positive > positive | genetics negative > negative
+
+5. SENSITIVITY: change in points negative (new minus settled) in the field samples
+{'check': 'settled third reading', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'settled third reading', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'settled third reading', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 12}
+{'check': 'settled third reading', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 11}
+{'check': 'settled third reading', 'field': 'genetics', 'works': 16, 'settled_negative': 9, 'new_negative': 11}
+{'check': 'first coders alone', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'first coders alone', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'first coders alone', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 12}
+{'check': 'first coders alone', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 11}
+{'check': 'first coders alone', 'field': 'genetics', 'works': 16, 'settled_negative': 9, 'new_negative': 9}
+{'check': 'second coders alone', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'second coders alone', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'second coders alone', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 12}
+{'check': 'second coders alone', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 10}
+{'check': 'second coders alone', 'field': 'genetics', 'works': 16, 'settled_negative': 9, 'new_negative': 11}
+{'check': 'without works coded in a trial', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'without works coded in a trial', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'without works coded in a trial', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 12}
+{'check': 'without works coded in a trial', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 11}
+{'check': 'without works coded in a trial', 'field': 'genetics', 'works': 13, 'settled_negative': 8, 'new_negative': 9}
+{'check': 'central works', 'field': 'nature_study', 'works': 8, 'settled_negative': 1, 'new_negative': 1}
+{'check': 'central works', 'field': 'medical', 'works': 10, 'settled_negative': 1, 'new_negative': 1}
+{'check': 'central works', 'field': 'medical_research', 'works': 11, 'settled_negative': 6, 'new_negative': 7}
+{'check': 'central works', 'field': 'psychiatric', 'works': 9, 'settled_negative': 6, 'new_negative': 7}
+{'check': 'central works', 'field': 'genetics', 'works': 10, 'settled_negative': 7, 'new_negative': 7}
+{'check': 'relevant works', 'field': 'nature_study', 'works': 8, 'settled_negative': 0, 'new_negative': 1}
+{'check': 'relevant works', 'field': 'medical', 'works': 6, 'settled_negative': 1, 'new_negative': 1}
+{'check': 'relevant works', 'field': 'medical_research', 'works': 5, 'settled_negative': 5, 'new_negative': 5}
+{'check': 'relevant works', 'field': 'psychiatric', 'works': 7, 'settled_negative': 3, 'new_negative': 4}
+{'check': 'relevant works', 'field': 'genetics', 'works': 3, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'prominence not checked', 'field': 'genetics', 'works': 3, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'lenient, first coders', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'lenient, first coders', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'lenient, first coders', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 11}
+{'check': 'lenient, first coders', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 10}
+{'check': 'lenient, first coders', 'field': 'genetics', 'works': 16, 'settled_negative': 9, 'new_negative': 9}
+{'check': 'lenient, second coders', 'field': 'nature_study', 'works': 16, 'settled_negative': 1, 'new_negative': 2}
+{'check': 'lenient, second coders', 'field': 'medical', 'works': 16, 'settled_negative': 2, 'new_negative': 2}
+{'check': 'lenient, second coders', 'field': 'medical_research', 'works': 16, 'settled_negative': 11, 'new_negative': 12}
+{'check': 'lenient, second coders', 'field': 'psychiatric', 'works': 16, 'settled_negative': 9, 'new_negative': 10}
+{'check': 'lenient, second coders', 'field': 'genetics', 'works': 16, 'settled_negative': 9, 'new_negative': 10}
+
+Harm, benefit, against will: counts
+field nature_study harm blamed 6 5
+field nature_study harm both 2 5
+field nature_study harm none 8 5
+field nature_study benefit none 3 5
+field nature_study benefit own 13 5
+field nature_study against_will counts_against 2 5
+field nature_study against_will no 13 5
+field nature_study against_will presented_as_right 1 5
+field medical harm blamed 4 1
+field medical harm none 9 1
+field medical harm unblamed 3 1
+field medical benefit none 4 1
+field medical benefit own 12 1
+field medical against_will counts_against 1 1
+field medical against_will no 13 1
+field medical against_will presented_as_right 2 1
+field medical_research harm blamed 14 2
+field medical_research harm both 1 2
+field medical_research harm unblamed 1 2
+field medical_research benefit none 7 2
+field medical_research benefit only_repairs 1 2
+field medical_research benefit own 8 2
+field medical_research against_will counts_against 10 2
+field medical_research against_will no 6 2
+field psychiatric harm blamed 13 4
+field psychiatric harm none 3 4
+field psychiatric benefit none 11 4
+field psychiatric benefit only_repairs 1 4
+field psychiatric benefit own 4 4
+field psychiatric against_will counts_against 9 4
+field psychiatric against_will no 6 4
+field psychiatric against_will presented_as_right 1 4
+field genetics harm blamed 9 0
+field genetics harm both 4 0
+field genetics harm unblamed 3 0
+field genetics benefit none 6 0
+field genetics benefit only_repairs 4 0
+field genetics benefit own 6 0
+field genetics against_will counts_against 11 0
+field genetics against_will no 5 0
+pair medical harm blamed 8 0
+pair medical harm none 11 0
+pair medical harm unblamed 1 0
+pair medical benefit none 4 0
+pair medical benefit only_repairs 2 0
+pair medical benefit own 14 0
+pair medical against_will counts_against 6 0
+pair medical against_will no 11 0
+pair medical against_will presented_as_right 3 0
+pair genetic harm blamed 14 2
+pair genetic harm both 3 2
+pair genetic harm none 2 2
+pair genetic harm unblamed 1 2
+pair genetic benefit none 6 2
+pair genetic benefit only_repairs 6 2
+pair genetic benefit own 8 2
+pair genetic against_will counts_against 14 2
+pair genetic against_will no 6 2

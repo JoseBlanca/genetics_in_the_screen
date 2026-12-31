@@ -1,0 +1,8 @@
+- `tt13159924-medical`: Gen V, activity `medical`; packet `runs/portrayals/main/packets/tt13159924-medical/`
+- `tt0102709-genetic`: Primal Rage, activity `genetic`; packet `runs/portrayals/main/packets/tt0102709-genetic/`
+- `tt6284544-nature_study`: Conni und Co 2 - Das Geheimnis des T-Rex, activity `nature_study`; packet `runs/portrayals/main/packets/tt6284544-nature_study/`
+- `tt1697793-genetic`: Outcasts, activity `genetic`; packet `runs/portrayals/main/packets/tt1697793-genetic/`
+- `tt0315312-psychiatric`: Borderline, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0315312-psychiatric/`
+- `tt4520364-genetic`: Morgan, activity `genetic`; packet `runs/portrayals/main/packets/tt4520364-genetic/`
+- `tt12876244-medical_research`: Party Unity, activity `medical_research`; packet `runs/portrayals/main/packets/tt12876244-medical_research/`
+- `tt0251075-medical_research`: Evolution, activity `medical_research`; packet `runs/portrayals/main/packets/tt0251075-medical_research/`

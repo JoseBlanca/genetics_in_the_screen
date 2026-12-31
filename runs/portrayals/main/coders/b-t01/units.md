@@ -1,0 +1,2 @@
+- `tt5580688-nature_study`: Hoax, activity `nature_study`; packet `runs/portrayals/main/packets/tt5580688-nature_study/`
+- `tt5352888-medical_research`: Doctor X: Gekai Daimon Michiko Special, activity `medical_research`; packet `runs/portrayals/main/packets/tt5352888-medical_research/`

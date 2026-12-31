@@ -1,0 +1,944 @@
+{
+ "title": "The Elephant Man",
+ "activity": "medical",
+ "activity_acts": [
+  4,
+  5,
+  6,
+  10
+ ],
+ "participants": [
+  {
+   "id": "TR",
+   "name": "Frederick Treves",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "scientist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "ME",
+   "name": "John Merrick",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "GO",
+   "name": "Carr Gomm",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HO",
+   "name": "the London Hospital",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "SA",
+   "name": "Miss Sandwich",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RO",
+   "name": "Ross",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KE",
+   "name": "Mrs Kendal",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "WI",
+   "name": "Will, a member of the hospital staff",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AU",
+   "name": "the audience of the demonstration",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "not_stated"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PS",
+   "name": "the pathological society",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BI",
+   "name": "the Bishop",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "religious",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "what Merrick's disorder is"
+  },
+  {
+   "id": "ID",
+   "name": "the hospital's care and its rules can give Merrick a normal, happy life"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In Whitechapel he comes across a freak show, pays the showman Ross, and takes Merrick to the hospital to examine him \"in the interest of science\"",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "he says he does not know what the disorder is, and that there seems to be a link between the skin growths and the bone deformities"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "curiosity"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "AU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "He demonstrates and describes Merrick's deformities to an audience; a listener protests that returning him to exhibition is an indecency",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "RO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ross, calling him a flop, keeps his savings and sends him back to London",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "TR",
+    "HO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Merrick is housed in an attic isolation ward, bathed daily and fed; no regular nurse will attend him",
+   "evidence_extra": [
+    {
+     "slot": "caused_by",
+     "quote": "At Liverpool Street station a crowd goes for him; Treves's card is found on him and Treves takes him to the hospital"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "\"to lead him to as normal a life as possible\""
+    },
+    {
+     "slot": "motive",
+     "quote": "Merrick: \"It is your standards we must abide by\" and \"You worry about anesthetics, you are merciful\""
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "protect",
+    "relieve"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Treves hires Miss Sandwich, who has worked in missionary hospitals, but she screams and refuses the job on seeing Merrick bathing",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "HO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "A letter by Gomm to the Times brings funds, and Merrick may stay for life",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Gomm notes that Merrick has brought the hospital good repute and money"
+    },
+    {
+     "slot": "purpose",
+     "quote": "\"he knows I used him to raise money for the hospital\""
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect",
+    "acquire"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ME",
+    "HO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "GO"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "WI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Two staff are caught peeping; one, Will, is dismissed despite his family, and Merrick asks about the children",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Calls discipline the first priority and dismisses Will"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Treves drills Merrick to say that rules make him happy because they are for his own good",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "reform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "PS",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He writes a report on Merrick for the pathological society",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "TR",
+    "KE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Treves asks the actress Mrs Kendal to meet Merrick and shake his hand, to help him lead a normal life",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "They talk about Romeo and Juliet, and she brings society visitors, including Princess Alexandra, who give him Christmas presents"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "bond",
+    "relieve"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "ME"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Treves walks in and reproaches them, and sends her away",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "reproaches him and Mrs Kendal (\"there are still standards that we abide by\"), later says \"Perhaps I was wrong\""
+    }
+   ],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "TR",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Merrick to Treves: \"If your mercy is so cruel, what do you have for justice?\" (the hospital's rules)",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Merrick questions Treves about heaven, standards, a patient whom ether nearly killed, and whether Mrs Kendal will return"
+    }
+   ],
+   "caused_by": [
+    7,
+    8,
+    11
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "GO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Treves says that the more normal Merrick becomes the nearer he is to death, speaks of his despair about his patients and English life, and asks the Bishop for help",
+   "evidence_extra": [],
+   "caused_by": [
+    10,
+    12
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "TR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Merrick finishes the model, lies down to sleep like others, and dies",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "The coroner calls it asphyxiation: the weight of his head crushed the windpipe"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

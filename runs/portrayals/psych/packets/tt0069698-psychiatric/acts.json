@@ -1,0 +1,931 @@
+{
+ "title": "Alvin Purple",
+ "activity": "psychiatric",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  9,
+  10,
+  12,
+  13
+ ],
+ "participants": [
+  {
+   "id": "AL",
+   "name": "Alvin Purple",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "SO",
+   "name": "Dr Liz Sort",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MC",
+   "name": "Dr McBurney",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "WO",
+   "name": "the women patients of the clinic",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "PR",
+   "name": "the newspapers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CT",
+   "name": "the court",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "legal",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "HU",
+   "name": "the husbands",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TI",
+   "name": "Tina Donovan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KA",
+   "name": "whether anything is wrong with Alvin's mind"
+  },
+  {
+   "id": "KQ",
+   "name": "that McBurney was never qualified"
+  },
+  {
+   "id": "KC",
+   "name": "what is done in the clinic"
+  },
+  {
+   "id": "CL",
+   "name": "McBurney's therapeutic clinic",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "IC",
+   "name": "closeness between doctor and patient makes the treatment work"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "KQ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "SO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "It emerges that McBurney was never a qualified medical practitioner, and that he had filmed Alvin with women through hidden cameras and sold the films.",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AL",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He consults Dr Liz Sort, a psychiatrist, who runs a word-association test and asks a senior colleague, Dr McBurney, about the case; she wonders whether it could be \"schizoid\".",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Sort tells Alvin he needs one particular person and must first get control of himself; he takes cold showers and runs round the block.",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "After sitting with her through a night he declares himself cured, having questioned whether a doctor-patient relationship should be so intimate."
+    },
+    {
+     "slot": "patients",
+     "quote": "McBurney then says Sort has asked him to take over the case because she was placed in a professionally embarrassing position."
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"The doctor-patient relationship has to be close if it's to get the best result.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He says Alvin is \"normal, excessively so\", needs vocational guidance rather than psychiatry, and makes him a proposal.",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform",
+    "labour"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MC",
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "McBurney sends women patients to Alvin, who treats them by having sex with them, presenting it as therapy.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The first, Miss Thorne (Patience), later gets engaged."
+    },
+    {
+     "slot": "patients",
+     "quote": "Alvin tires, falls asleep on a patient and McBurney worries for the business."
+    },
+    {
+     "slot": "motive",
+     "quote": "runs the clinic as a business (\"You must keep up your end of the business.\")"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Sort calls it \"highly irregular\" and McBurney says most people would misunderstand it"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal",
+    "acquire"
+   ],
+   "motive": [
+    "wealth",
+    "pleasure"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "WO",
+    "MC"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "WO",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    }
+   ],
+   "evidence": "secretly films Alvin with women and sells the films",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "acquire",
+    "spectacle"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Sort learns of the arrangement, says she had not been told, and threatens newspaper exposure unless Alvin gives her sex whenever she wants.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "pleasure"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "SO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the trial Sort testifies that Alvin is \"a satyromaniac\" and that she told the police.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "HU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "The newspapers report that a psychiatrist has been running a male brothel for neglected wives and that 220 husbands will sue; McBurney advises leaving the country and leaves.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "McBurney advises leaving the country and leaves.",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "SO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "CT",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the trial Sort testifies that Alvin is \"a satyromaniac\" and that she told the police.",
+   "evidence_extra": [],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "CT"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Alvin is found not guilty.",
+   "evidence_extra": [],
+   "caused_by": [
+    9,
+    10,
+    13
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "HU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Husbands come after him; he flees and ends up parachuting.",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    14
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "HU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "TI"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Tina has left her job and become a nun; she says she loves him but could not marry him.",
+   "evidence_extra": [
+    {
+     "slot": "story_end",
+     "quote": "Alvin becomes a gardener at the convent."
+    }
+   ],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+ "title": "Indestructible Man",
+ "activity": "medical_research",
+ "activity_acts": [
+  1,
+  3,
+  4,
+  5,
+  6
+ ],
+ "participants": [
+  {
+   "id": "BE",
+   "name": "Charles 'Butcher' Benton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "BR",
+   "name": "Dr. Bradshaw",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "AS",
+   "name": "Bradshaw's assistant",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "LB",
+   "name": "Bradshaw's laboratory animals",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CP",
+   "name": "people with cancer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "SA",
+   "name": "the state that executes Benton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "SQ",
+   "name": "Squeamy Ellis",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "JO",
+   "name": "Joe Marcelli",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "OF",
+   "name": "the police officers Benton kills",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "DW",
+   "name": "Professor Dwiggins",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "K1",
+   "name": "that Benton was brought back by an experiment"
+  },
+  {
+   "id": "K2",
+   "name": "how Benton can be stopped"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "LB",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a biochemist who has succeeded with laboratory animals",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CP"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He refuses to say where the money is and is executed in the gas chamber",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BR",
+    "AS"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "They inject it and pass 287,000 volts through it; the heart starts again, the cells multiply",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "needs a human body for a final experiment towards a cancer cure"
+    },
+    {
+     "slot": "consent",
+     "quote": "the subject is dead when used, and no consent is mentioned"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Benton lives, but the current has burnt his vocal cords; a needle will not pierce his skin"
+    },
+    {
+     "slot": "foresight",
+     "quote": "\"I tried an experiment on you and brought you back to life although I didn't intend that\""
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "CP"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bradshaw gives adrenaline to keep the reaction going",
+   "evidence_extra": [
+    {
+     "slot": "field",
+     "quote": "The adrenaline is given to prolong the reaction, so it is also part of the experiment"
+    },
+    {
+     "slot": "technique_care",
+     "quote": "Bradshaw gives adrenaline, tells him to lie still, says he wants to help"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE",
+    "CP"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "K1",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bradshaw to Benton: \"I tried an experiment on you and brought you back to life although I didn't intend that\"",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bradshaw tries to keep him in the laboratory",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "The doctor tries to take blood samples and to keep him quiet; both researchers are killed"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "AS",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Benton kills Bradshaw and the assistant",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "OF",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "kills two police officers whose bullets do not harm him",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "SQ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Benton kills Squeamy by throwing him from a fifth floor, and also kills a policeman; then Joe is killed",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Benton's partners Squeamy Ellis and Joe Marcelli have testified against him, $600,000 from an armoured car robbery is missing, and Benton swears to kill all three"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "K1",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The police match Benton's fingerprints and at first suppose a twin; a notebook in Bradshaw's laboratory links the experiments to a Professor Dwiggins of Caltech",
+   "evidence_extra": [],
+   "caused_by": [
+    8,
+    9
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "DW"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "PO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "K2",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dwiggins's advice that a flamethrower might stop Benton",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "PO"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "PO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "In the sewers they hit Benton with a bazooka and burn him; he flees to a power plant, climbs a crane and dies when it touches high-voltage lines",
+   "evidence_extra": [],
+   "caused_by": [
+    8,
+    9,
+    11
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

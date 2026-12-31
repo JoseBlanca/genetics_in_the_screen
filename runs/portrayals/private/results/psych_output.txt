@@ -1,0 +1,36 @@
+
+ first 16 settled {'negative': 9, 'mixed': 3, 'neutral': 2, 'positive': 2}
+   common {'negative': 11, 'mixed': 2, 'neutral': 1, 'positive': 2} same 13 {'mixed>negative': 2, 'neutral>mixed': 1}
+      {'works': 'first 16', 'rule': 'common', 'level': 'negative', 'settled_percent': '52', 'weighted': '70', 'low': '48', 'high': '85', 'difference_estimator': '64', 'genetics_minus_psychiatry': '11', 'gap_low': '-6', 'gap_high': '35'}
+      {'works': 'first 16', 'rule': 'common', 'level': 'positive', 'settled_percent': '14', 'weighted': '14', 'low': '8', 'high': '22', 'difference_estimator': '14', 'genetics_minus_psychiatry': '-9', 'gap_low': '-17', 'gap_high': '-3'}
+   lenient {'negative': 11, 'mixed': 2, 'neutral': 1, 'positive': 2} same 13 {'mixed>negative': 2, 'neutral>mixed': 1}
+      {'works': 'first 16', 'rule': 'lenient', 'level': 'negative', 'settled_percent': '52', 'weighted': '70', 'low': '47', 'high': '85', 'difference_estimator': '64', 'genetics_minus_psychiatry': '9', 'gap_low': '-8', 'gap_high': '32'}
+      {'works': 'first 16', 'rule': 'lenient', 'level': 'positive', 'settled_percent': '14', 'weighted': '14', 'low': '8', 'high': '22', 'difference_estimator': '14', 'genetics_minus_psychiatry': '-4', 'gap_low': '-15', 'gap_high': '2'}
+
+ new 32 settled {'negative': 18, 'mixed': 9, 'neutral': 1, 'positive': 4}
+   common {'negative': 21, 'mixed': 5, 'neutral': 1, 'positive': 5} same 28 {'mixed>negative': 3, 'mixed>positive': 1}
+      {'works': 'new 32', 'rule': 'common', 'level': 'negative', 'settled_percent': '52', 'weighted': '61', 'low': '49', 'high': '73', 'difference_estimator': '61', 'genetics_minus_psychiatry': '21', 'gap_low': '7', 'gap_high': '35'}
+      {'works': 'new 32', 'rule': 'common', 'level': 'positive', 'settled_percent': '14', 'weighted': '17', 'low': '9', 'high': '27', 'difference_estimator': '17', 'genetics_minus_psychiatry': '-12', 'gap_low': '-22', 'gap_high': '-4'}
+   lenient {'negative': 21, 'mixed': 5, 'neutral': 1, 'positive': 5} same 28 {'mixed>negative': 3, 'mixed>positive': 1}
+      {'works': 'new 32', 'rule': 'lenient', 'level': 'negative', 'settled_percent': '52', 'weighted': '61', 'low': '48', 'high': '73', 'difference_estimator': '61', 'genetics_minus_psychiatry': '18', 'gap_low': '5', 'gap_high': '32'}
+      {'works': 'new 32', 'rule': 'lenient', 'level': 'positive', 'settled_percent': '14', 'weighted': '17', 'low': '9', 'high': '27', 'difference_estimator': '17', 'genetics_minus_psychiatry': '-7', 'gap_low': '-21', 'gap_high': '1'}
+
+ all 48 settled {'negative': 27, 'mixed': 12, 'neutral': 3, 'positive': 6}
+   common {'negative': 32, 'mixed': 7, 'neutral': 2, 'positive': 7} same 41 {'mixed>negative': 5, 'neutral>mixed': 1, 'mixed>positive': 1}
+      {'works': 'all 48', 'rule': 'common', 'level': 'negative', 'settled_percent': '52', 'weighted': '63', 'low': '52', 'high': '75', 'difference_estimator': '62', 'genetics_minus_psychiatry': '18', 'gap_low': '5', 'gap_high': '32'}
+      {'works': 'all 48', 'rule': 'common', 'level': 'positive', 'settled_percent': '14', 'weighted': '16', 'low': '9', 'high': '25', 'difference_estimator': '16', 'genetics_minus_psychiatry': '-11', 'gap_low': '-20', 'gap_high': '-4'}
+   lenient {'negative': 32, 'mixed': 7, 'neutral': 2, 'positive': 7} same 41 {'mixed>negative': 5, 'neutral>mixed': 1, 'mixed>positive': 1}
+      {'works': 'all 48', 'rule': 'lenient', 'level': 'negative', 'settled_percent': '52', 'weighted': '63', 'low': '51', 'high': '74', 'difference_estimator': '62', 'genetics_minus_psychiatry': '16', 'gap_low': '3', 'gap_high': '29'}
+      {'works': 'all 48', 'rule': 'lenient', 'level': 'positive', 'settled_percent': '14', 'weighted': '16', 'low': '9', 'high': '25', 'difference_estimator': '16', 'genetics_minus_psychiatry': '-6', 'gap_low': '-18', 'gap_high': '1'}
+{'round': 'first', 'works': 8, 'settled_negative': 4, 'original_again_negative': 4, 'common_negative': 6, 'lenient_negative': 6, 'settled_equals_original_again': 7, 'settled_equals_common': 6, 'original_again_equals_common': 5, 'negative_only_with_common': 2, 'negative_only_with_original_again': 0}
+{'round': 'second', 'works': 16, 'settled_negative': 11, 'original_again_negative': 11, 'common_negative': 12, 'lenient_negative': 12, 'settled_equals_original_again': 15, 'settled_equals_common': 15, 'original_again_equals_common': 14, 'negative_only_with_common': 1, 'negative_only_with_original_again': 0}
+{'round': 'both', 'works': 24, 'settled_negative': 15, 'original_again_negative': 15, 'common_negative': 18, 'lenient_negative': 18, 'settled_equals_original_again': 22, 'settled_equals_common': 21, 'original_again_equals_common': 19, 'negative_only_with_common': 3, 'negative_only_with_original_again': 0}
+
+changed:
+   first Hunger Point mixed > negative | lenient negative | original again mixed | coders negative negative
+   first Episode #1.1 neutral > mixed | lenient mixed | original again not_applicable | coders mixed mixed
+   first Borderline mixed > negative | lenient negative | original again mixed | coders negative mixed
+   second Whispers in the Dark mixed > negative | lenient negative | original again not_applicable | coders negative negative
+   second Fire Pink mixed > negative | lenient negative | original again mixed | coders negative mixed
+   second La mort mystérieuse de Nina Chéreau mixed > negative | lenient negative | original again not_applicable | coders negative negative
+   second Episode #1.9 mixed > positive | lenient positive | original again not_applicable | coders positive positive

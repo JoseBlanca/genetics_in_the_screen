@@ -1,0 +1,8 @@
+- `tt2302966-medical`: I, activity `medical`; packet `runs/portrayals/main/packets/tt2302966-medical/`
+- `tt1650399-medical`: Denizden Gelen, activity `medical`; packet `runs/portrayals/main/packets/tt1650399-medical/`
+- `tt0329485-nature_study`: The Butterfly, activity `nature_study`; packet `runs/portrayals/main/packets/tt0329485-nature_study/`
+- `tt0183355-genetic`: Killing Moon, activity `genetic`; packet `runs/portrayals/main/packets/tt0183355-genetic/`
+- `tt11833724-psychiatric`: Episode #1.1, activity `psychiatric`; packet `runs/portrayals/main/packets/tt11833724-psychiatric/`
+- `tt18988202-genetic`: El Justiciero, activity `genetic`; packet `runs/portrayals/main/packets/tt18988202-genetic/`
+- `tt5169112-psychiatric`: The Scorpion and the Frog, activity `psychiatric`; packet `runs/portrayals/main/packets/tt5169112-psychiatric/`
+- `tt1580030-nature_study`: Turkles, activity `nature_study`; packet `runs/portrayals/main/packets/tt1580030-nature_study/`

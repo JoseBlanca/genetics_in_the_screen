@@ -1,0 +1,711 @@
+{
+ "title": "Two Many Georges",
+ "activity": "genetic",
+ "activity_acts": [
+  1,
+  2,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "OR",
+   "name": "Orwell Spacely",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "GE",
+   "name": "George Jetson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "CH",
+   "name": "the chimpanzee",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CC",
+   "name": "the duplicate chimpanzee",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "DG",
+   "name": "the duplicate George",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "FA",
+   "name": "George's family (Jane, Judy and Elroy)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "the instability of the copies: they dissolve"
+  },
+  {
+   "id": "ID",
+   "name": "genes decide what a man can do and what he is worth to others"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "OR"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "CC",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "none",
+       "foresight": "unforeseen",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "id": "CH",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "he takes a gene from a chimp, adds it to \"protoplasm\" and produces an exact duplicate",
+   "evidence_extra": [
+    {
+     "slot": "trait",
+     "quote": "I upgraded his math gene."
+    },
+    {
+     "slot": "motive",
+     "quote": "Progress calls for men of vision."
+    },
+    {
+     "slot": "experimental",
+     "quote": "now I'm ready for the big experiment"
+    },
+    {
+     "slot": "patients",
+     "quote": "The copies are unstable (the chimp duplicate dissolves)."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "replicate",
+    "enhance",
+    "know"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "OR"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "DG",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "none",
+       "foresight": "unforeseen",
+       "after": 8
+      }
+     ]
+    },
+    {
+     "id": "GE",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "unforeseen",
+       "after": 3
+      }
+     ]
+    }
+   ],
+   "evidence": "At George's request Orwell gives the copy improved traits (hockey, music, dancing).",
+   "evidence_extra": [
+    {
+     "slot": "trait",
+     "quote": "And a little help with music, dancing, vocabulary, patience, positive thinking and dandruff."
+    },
+    {
+     "slot": "purpose",
+     "quote": "On vacation but swamped by family errands, George Jetson is talked into cloning himself"
+    },
+    {
+     "slot": "experimental",
+     "quote": "offers it to George, who at first says it is too risky"
+    },
+    {
+     "slot": "patients",
+     "quote": "The copies are unstable (the chimp duplicate dissolves)."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "replicate",
+    "enhance",
+    "labour"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GE"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GE"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DG"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "FA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "The improved George shines at his son's hockey practice, his daughter's band and the dance with Jane",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The duplicate leads George to believe his family no longer needs him"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "labour"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GE",
+    "FA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GE"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "GE",
+    "OR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "DG",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "George, jealous, tries to remove him.",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "George and Orwell set out to remove the double with a vanishing spray"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "jealousy"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "GE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "I made a Super-dad for them. Now they'll have to settle for ol' Super-klutz again.",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "FA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "George is about to sign up for outer-space patrol",
+   "evidence_extra": [
+    {
+     "slot": "caused_by",
+     "quote": "The duplicate leads George to believe his family no longer needs him"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "The lab called. The duplicate chimp just dissolved.",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "DG",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The news of the copy's end: \"The lab called. The duplicate chimp just dissolved.\"",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "the double answers \"And I will too. Any minute.\""
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DG"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "DG",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "in the dialogue the double calls himself \"just a George-come-lately\", hears the news, says he too will dissolve, takes the paper and enlists so that the real George can stay with Jane",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GE",
+    "FA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "FA"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "GE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Back home, the family asks George to be his old, less perfect self",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GE",
+    "FA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "GE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "FA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "George, last line: \"I guess, it's all in the genes.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

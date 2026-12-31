@@ -1,0 +1,8 @@
+- `tt1065036-medical_research`: Jane 113, activity `medical_research`; packet `runs/portrayals/pilot/packets/tt1065036-medical_research/`
+- `tt0091415-nature_study`: Link, activity `nature_study`; packet `runs/portrayals/pilot/packets/tt0091415-nature_study/`
+- `tt0082910-genetic`: Piranha II: The Spawning, activity `genetic`; packet `runs/portrayals/pilot/packets/tt0082910-genetic/`
+- `tt0075425-nature_study`: Where Adam Stood, activity `nature_study`; packet `runs/portrayals/pilot/packets/tt0075425-nature_study/`
+- `tt0391908-genetic`: Dark Waters, activity `genetic`; packet `runs/portrayals/pilot/packets/tt0391908-genetic/`
+- `tt27199947-psychiatric`: The Jane Mysteries: Inheritance Lost, activity `psychiatric`; packet `runs/portrayals/pilot/packets/tt27199947-psychiatric/`
+- `tt23872910-medical`: Episode #2.1, activity `medical`; packet `runs/portrayals/pilot/packets/tt23872910-medical/`
+- `tt0119657-medical`: Men with Guns, activity `medical`; packet `runs/portrayals/pilot/packets/tt0119657-medical/`

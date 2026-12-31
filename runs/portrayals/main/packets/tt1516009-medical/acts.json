@@ -1,0 +1,777 @@
+{
+ "title": "Alleged",
+ "activity": "medical",
+ "activity_acts": [
+  3,
+  4,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "AB",
+   "name": "Abigail",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "RO",
+   "name": "Rose",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "CH",
+   "name": "Charles Anderson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "PH",
+   "name": "Uncle Phil",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "CO",
+   "name": "the colony",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "DA",
+   "name": "Clarence Darrow",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "JU",
+   "name": "the judge who orders the operation stopped",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BR",
+   "name": "William Jennings Bryan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "ME",
+   "name": "H. L. Mencken",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "DE",
+   "name": "the children Abigail might have",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "Abigail's mental ability"
+  },
+  {
+   "id": "KS",
+   "name": "that Abigail is to be sterilised, and why"
+  },
+  {
+   "id": "IE",
+   "name": "the human stock is improved by deciding who may bear children"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "PH",
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "A subplot concerns Rose's sister Abigail, held at a \"colony\" for tests by Rose's uncle Phil, who wants her sterilised",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "She is held at a home for the \"feebleminded\" [enrich_5] for \"aptitude tests\", \"I.Q. tests\" and \"observation\" [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AB",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Rose's sister Abigail undergoes \"aptitude tests\" at a colony",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Who gives the tests and who was to operate are not stated."
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AB",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "her uncle Phil announces a \"reproductive issue\" that requires sterilisation",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Attempting to sterilize people who aren't even told."
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Charles explains \"eugenics... It means 'good genes' – Improving the quality of the human gene pool\"",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RO",
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PH",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "You want to sterilize my sister – your niece – Based on an I.Q. test!",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "\"The law is shameful.\""
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "PH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Don't you think three generations of heartache... Is enough? Rose, if you sign the papers authorizing her surgery... Abigail goes home with you in a few days. Resist... And I may have to gain custody of her myself.",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Rose refuses at first; a review says she finally signs [enrich_5]"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "shape_heredity"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In court Bryan lists the \"fruits of a faith in Darwin's survival of the fittest\", among them \"a program of scientific breeding... Directing us as to who may and may not bear children\"",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "PH",
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "prevent",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "proxy",
+     "outcomes": []
+    },
+    {
+     "id": "DE",
+     "role": "prevented",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the operation is halted while Abigail is already under anaesthetic, by a judge's injunction obtained by Darrow",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Rose refuses at first; a review says she finally signs [enrich_5]"
+    },
+    {
+     "slot": "trait",
+     "quote": "the reason given is her low IQ and her mother's suicide"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "19 states now have sterilization laws... And more are being added all the time."
+    }
+   ],
+   "caused_by": [
+    2,
+    6
+   ],
+   "purpose": [
+    "shape_heredity"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "JU",
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "AB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "reproduction",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "But with this order, we had to stop the operation... We never touched her.",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "a review says Charles gets Darrow to help obtain it"
+    },
+    {
+     "slot": "patients",
+     "quote": "Abigail, after leaving the colony (mind)"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AB"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CH"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "AB"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "And so they marked and measured, marked and measured. Uncle Phil said he could tell from my face... That I'd be a good dishwasher.",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "ME"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Mencken's article on the closing arguments (genetic): a future \"Where indeed it is the fittest who survive\" and \"A moron a moron\".",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "CH",
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "CH",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "RO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Charles and Rose marry and leave for Washington",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CH",
+    "RO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

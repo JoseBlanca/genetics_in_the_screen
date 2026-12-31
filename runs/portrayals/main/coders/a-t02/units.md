@@ -1,0 +1,7 @@
+- `tt0365478-medical_research`: Man with the Screaming Brain, activity `medical_research`; packet `runs/portrayals/main/packets/tt0365478-medical_research/`
+- `tt1043813-medical`: Titans, activity `medical`; packet `runs/portrayals/main/packets/tt1043813-medical/`
+- `tt0347016-genetic`: In Your Hands, activity `genetic`; packet `runs/portrayals/main/packets/tt0347016-genetic/`
+- `tt1697793-genetic`: Outcasts, activity `genetic`; packet `runs/portrayals/main/packets/tt1697793-genetic/`
+- `tt18988202-genetic`: El Justiciero, activity `genetic`; packet `runs/portrayals/main/packets/tt18988202-genetic/`
+- `tt5807050-medical`: Lockdown, activity `medical`; packet `runs/portrayals/main/packets/tt5807050-medical/`
+- `tt0315312-psychiatric`: Borderline, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0315312-psychiatric/`

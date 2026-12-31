@@ -1,0 +1,641 @@
+{
+ "title": "The Whole Truth",
+ "activity": "medical_research",
+ "activity_acts": [
+  1,
+  3,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "RS",
+   "name": "the university researchers",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RD",
+   "name": "whoever tested the epilepsy drug",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MK",
+   "name": "the monkey",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AD",
+   "name": "the animals the epilepsy drug was tested on",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CA",
+   "name": "Caitlin Ryan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "LZ",
+   "name": "Liz O'Rourke",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KA",
+   "name": "Kathleen Mead",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TR",
+   "name": "Trish",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "ID",
+   "name": "experiments on animals are right because medicine needs them"
+  },
+  {
+   "id": "KB",
+   "name": "what animal testing has given medicine"
+  },
+  {
+   "id": "KE",
+   "name": "Caitlin's epilepsy and the drug tested on animals that controls it"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "RD"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "AD",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The drug I take to control my epilepsy was tested on animals",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "CA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Caitlin's epilepsy, controlled by a daily drug (\"as long as I take them it's like I don't have epilepsy\")",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "RS"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "MK",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "They put a window inside his head to watch the brain. When they're finished, they'll kill him",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "The tests they're doing on that monkey help understand diseases like epilepsy"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "LZ"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At Liz's home, Liz argues that rabbits are used to test cosmetics and that computer models and human tissue samples could replace animals, and shows a film of animal experiments",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "It's not right that 1,000 animals have to suffer just so one person can live"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief",
+    "compassion"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MK"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Caitlin decides on a whole series of articles and a boycott of cosmetics tested on animals, among them Laura V",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "Scientists are torturing an innocent monkey"
+    },
+    {
+     "slot": "act",
+     "quote": "The paper is sold with her article"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "MK"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "TR"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Trish, who has been helping with the paper and whose father works for Laura V, resigns because a boycott could cost him his job",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Kathleen objects that animals are still needed in research, that computer models and tissue samples cannot mimic the human system, and that animal testing keeps many people alive; she did a school project on it",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Caitlin goes to the school resource centre and reads",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "They're scientists. And because of animal testing they've stopped polio"
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "CA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "LZ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KE",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Caitlin then tells Liz she cannot go to the protest: she has epilepsy, the tests on the monkey help to understand diseases like epilepsy, and the drug she takes was tested on animals",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    2,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "CA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "LZ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "That helps, but they still need to test animals.",
+   "evidence_extra": [],
+   "caused_by": [
+    8,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "LZ"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Liz answers that she would rather be sick than hurt an animal",
+   "evidence_extra": [],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief",
+    "compassion"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  }
+ ]
+}

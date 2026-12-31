@@ -1,0 +1,866 @@
+{
+ "title": "From Dark",
+ "activity": "medical_research",
+ "activity_acts": [
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  13
+ ],
+ "participants": [
+  {
+   "id": "KA",
+   "name": "Kawano (Takashi)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "FU",
+   "name": "Professor Furuchi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 7,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "SA",
+   "name": "Sawamura (Masahiro)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "TA",
+   "name": "Taeko",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "LA",
+   "name": "the Furuchi laboratory",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "SU",
+   "name": "the substance from space",
+   "kind": [
+    "alien",
+    "thing"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "IN",
+   "name": "the infected",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "HU",
+   "name": "the people exposed to the attacks",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "VA",
+   "name": "the new vaccine",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "DR",
+   "name": "the hallucinogenic drug",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "the threat from the meteors and the vaccine against it"
+  },
+  {
+   "id": "KS",
+   "name": "the vaccine's side effects"
+  },
+  {
+   "id": "ID",
+   "name": "the laboratory's vaccine protects people against a real threat"
+  },
+  {
+   "id": "HM",
+   "name": "hospital medicine"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "SU"
+   ],
+   "agency": "nonvolitional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "IN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "an unidentified substance has fallen from outer space, and people infected with it attack others for blood",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "a black substance begins to pour from the sky"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "IN"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "HU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "people infected with it attack others for blood",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "the victims are increasing"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "KA",
+    "FU"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "VA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Kawano, who has worked on a new vaccine under Professor Furuchi, has chosen to be infected to pursue the research.",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"we must feed them\" or they will attack mankind, and that they developed a vaccine against this"
+    },
+    {
+     "slot": "success",
+     "quote": "the vaccine has side effects: without blood transfusion \"we will die in 5 days or so\""
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "HU"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "DR",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a hallucinogenic drug on the market was discovered in the Furuchi laboratory",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Kawano, who has worked on a new vaccine under Professor Furuchi, has chosen to be infected to pursue the research.",
+   "evidence_extra": [
+    {
+     "slot": "technique_care",
+     "quote": "the only way to prevent their attacks is to be vaccinated and become one of them"
+    },
+    {
+     "slot": "patients",
+     "quote": "without blood transfusion \"we will die in 5 days or so\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a voice complains that \"my theory\" is being kept secret, perhaps to avoid panic, and says they will not mind if more people die, so that others see the situation better",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "FU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "FU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Furuchi was found dead at home, apparently a suicide",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "the laboratory will be closed, and that the police are looking for the students",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "KA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "SA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "TA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He says some meteors reached the ground, that \"we must feed them\" or they will attack mankind, and that they developed a vaccine against this",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "His listeners answer that the drug affects his mind, and that Furuchi is dead"
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "HU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SA",
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "His listeners answer that the drug affects his mind, and that Furuchi is dead, while Takashi says Furuchi was there the night before",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Takashi insists on going to the basement; a tranquiliser from a bag is used on him, and he sleeps",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect",
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Someone proposes hospital; the answer is that he can be treated here, that preparations have been made, and that a hospital would call the police",
+   "evidence_extra": [],
+   "caused_by": [
+    11
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A voice says the vaccine has side effects: without blood transfusion \"we will die in 5 days or so\"",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "SA",
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Someone goes downstairs to get blood bags for him",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "His girlfriend Taeko visits the laboratory and tries to rescue him with his friend Sawamura, a medical practitioner in town"
+    }
+   ],
+   "caused_by": [
+    5,
+    12,
+    13
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "SA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "HM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Masahiro returns, having dropped his lighter, and proposes taking Takashi to hospital",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "KA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  }
+ ]
+}

@@ -1,0 +1,1413 @@
+{
+ "title": "Bats",
+ "activity": "nature_study",
+ "activity_acts": [
+  3,
+  7,
+  12,
+  15,
+  22
+ ],
+ "participants": [
+  {
+   "id": "MC",
+   "name": "Alexander McCabe",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 20,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "SC",
+   "name": "Sheila Casper",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "JS",
+   "name": "Jimmy Sands",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "EK",
+   "name": "Sheriff Emmett Kimsey",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority",
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "HD",
+   "name": "Tobe Hodge",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "GP",
+   "name": "the government's weapons project",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MI",
+   "name": "the army and the National Guard",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "operative",
+    "authority"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "PT",
+   "name": "the people of Gallup",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "VI",
+   "name": "McCabe's virus",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "BT",
+   "name": "the two altered flying foxes",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "SW",
+   "name": "the swarm of infected bats",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 22,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "TB",
+   "name": "the bat caught and tagged",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "RB",
+   "name": "the bats of the cave Sheila surveys",
+   "kind": [
+    "animal"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KR",
+   "name": "how many bats roost in the cave"
+  },
+  {
+   "id": "KW",
+   "name": "which animal made the wounds"
+  },
+  {
+   "id": "KO",
+   "name": "what McCabe did to the bats"
+  },
+  {
+   "id": "KD",
+   "name": "what the bats were designed for and who let them go"
+  },
+  {
+   "id": "KH",
+   "name": "whether the virus passes to people"
+  },
+  {
+   "id": "KL",
+   "name": "where the swarm roosts"
+  },
+  {
+   "id": "ID",
+   "name": "a made predator cannot be controlled, nor nature bettered"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "VI",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Used a \"host-specific virus\" to engineer the bats",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "McCabe, in a government weapons project, altered flying foxes with a virus to be intelligent, communal, aggressive and omnivorous"
+    },
+    {
+     "slot": "expression",
+     "quote": "the virus was designed not to pass beyond bats"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GP"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GP"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "BT",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "he genetically modified the bats to make them more intelligent and omnivorous",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"To be perfect killing machines.\" is how he says he designed them"
+    },
+    {
+     "slot": "motive",
+     "quote": "About evolution, when reproached: \"Apparently, I have\" done better"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "unheard of to those outside: Sheila finds the attacks impossible and \"not supposed to happen\""
+    },
+    {
+     "slot": "cost_to_animal",
+     "quote": "The bats released are endangered flying foxes brought from Indonesia"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "weapon",
+    "enhance"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GP"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "GP"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "SC",
+    "JS"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "RB",
+     "role": "source",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Sheila crawls into a cave and counts a roost, with Jimmy on the radio",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "says she has been \"bat-crazy\" since her father made her hold one as a child in Ohio"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "curiosity"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "patients": [
+    {
+     "id": "BT",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "PT",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated",
+       "after": 6
+      }
+     ]
+    }
+   ],
+   "evidence": "The dossier omits that McCabe let the bats go on purpose and that he says he called them to the school",
+   "evidence_extra": [
+    {
+     "slot": "revealed_late",
+     "quote": "Releasing them**: deliberate and concealed; first told as an escape"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "VI"
+   ],
+   "agency": "nonvolitional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "SW",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "mind",
+       "valence": "none",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "body",
+       "valence": "none",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "two bats from McCabe's laboratory infect others with the virus",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BT",
+    "SW"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "PT",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "residents begin dying from attacks suspected to be caused by bats",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KW",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Sheila, with Jimmy, identifies the species from a wound",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "The Centers for Disease Control and Prevention (CDC) recruits chiropterologists Dr. Sheila Casper and her assistant, Jimmy Sands, to investigate"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "HD"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "SC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "EK",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "HD",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KO",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dr. Alexander McCabe, a government scientist, initially keeps the situation secret",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "says he is not allowed to say what he did"
+    }
+   ],
+   "caused_by": [
+    2,
+    4,
+    6
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "orders"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "GP",
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "SC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KO",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "admits he genetically modified the bats to make them more intelligent and omnivorous",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "\"No, Dr. Casper, I made them omnivorous. Put my bats anywhere in the world and they will feed.\""
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "MC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"What arrogance to think that you could do better.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "PT",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Hodge reports preliminary blood tests of the two teenagers: the virus is host-specific and does not pass in active form to humans",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "know",
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "SC",
+    "JS",
+    "EK",
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "TB",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "They capture one bat and attach a tracking device, but upon release, the bat is killed by the swarm, which understands the strategy",
+   "evidence_extra": [
+    {
+     "slot": "cost_to_animal",
+     "quote": "a bat shot so that it can be caught; a transmitter injected under the skin, which she says will not hurt it"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "know",
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "EK",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Someone (unlabelled, by the scene Sheila) looks at and dresses the Sheriff's injury",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "EK"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "SW"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "PT",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "HD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "The bats invade the town, causing chaos and killing several people, including Dr. Hodge, who sacrifices himself to save Sheila",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    12
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "SC",
+    "JS",
+    "MI"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "SW",
+     "role": "source",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the roost is found in an abandoned mine",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "maps range and migration, nets and tags a bat, locates the roost and has it frozen"
+    }
+   ],
+   "caused_by": [
+    12,
+    14
+   ],
+   "purpose": [
+    "identify",
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "MI"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "SW",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "the military wires the mine with explosives during the night, intending to trap and freeze the bats without waiting for dawn",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The bats kill the soldiers and attack the school"
+    },
+    {
+     "slot": "defies",
+     "quote": "Refuses to wait for daybreak and later to halt the air strike"
+    }
+   ],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "contain",
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "MC",
+    "SW"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "SC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "EK",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JS",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "he says he called them to the school",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Sheila and the others defend themselves with electrified fences and blowtorches"
+    }
+   ],
+   "caused_by": [
+    16
+   ],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "SC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "EK",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JS",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "It is revealed that McCabe is insane and designed the bats to be the \"ultimate predator\" specifically to kill humans",
+   "evidence_extra": [],
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 19,
+   "agents": [
+    "MC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "they only need to be controlled, and understanding them as he does would allow it",
+   "evidence_extra": [],
+   "caused_by": [
+    18
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 20,
+   "agents": [
+    "SW"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "McCabe flees, believing he can control them, and is killed by the bats",
+   "evidence_extra": [],
+   "caused_by": [
+    19
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 21,
+   "agents": [
+    "SC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "MI",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KL",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "opposes the army's bombing, which would kill everything but the bats",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Emmett lies to the military, claiming they can activate the unit, but cannot cancel the airstrike"
+    }
+   ],
+   "caused_by": [
+    15,
+    16
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "conscience",
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 22,
+   "agents": [
+    "SC",
+    "EK",
+    "JS"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "SW",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "As they exit, Jimmy detonates the explosives, collapsing the mine entrance and trapping the bats inside to freeze",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "says every infected bat must be annihilated, to save the wider bat population and the balance of nature"
+    },
+    {
+     "slot": "patients",
+     "quote": "One bat survives, burrows out, and is crushed by the group’s car as they drive away"
+    }
+   ],
+   "caused_by": [
+    15,
+    21
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation",
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

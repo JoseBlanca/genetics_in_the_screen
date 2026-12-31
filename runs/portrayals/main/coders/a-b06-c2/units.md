@@ -1,0 +1,8 @@
+- `tt0460745-genetic`: Chaos Theory, activity `genetic`; packet `runs/portrayals/main/packets/tt0460745-genetic/`
+- `tt0816711-genetic`: World War Z, activity `genetic`; packet `runs/portrayals/main/packets/tt0816711-genetic/`
+- `tt13279628-psychiatric`: Secretos de familia, activity `psychiatric`; packet `runs/portrayals/main/packets/tt13279628-psychiatric/`
+- `tt0166593-medical`: The Elephant Man, activity `medical`; packet `runs/portrayals/main/packets/tt0166593-medical/`
+- `tt0347016-genetic`: In Your Hands, activity `genetic`; packet `runs/portrayals/main/packets/tt0347016-genetic/`
+- `tt5580252-psychiatric`: The Mad Whale, activity `psychiatric`; packet `runs/portrayals/main/packets/tt5580252-psychiatric/`
+- `tt28541577-genetic`: Sardar 2, activity `genetic`; packet `runs/portrayals/main/packets/tt28541577-genetic/`
+- `tt1463481-medical`: Chapter 8: Xing xing, activity `medical`; packet `runs/portrayals/main/packets/tt1463481-medical/`

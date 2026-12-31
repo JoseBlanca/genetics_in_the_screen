@@ -1,0 +1,8 @@
+- `tt0290230-psychiatric`: Lathe of Heaven, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0290230-psychiatric/`
+- `tt5352888-medical_research`: Doctor X: Gekai Daimon Michiko Special, activity `medical_research`; packet `runs/portrayals/main/packets/tt5352888-medical_research/`
+- `tt0057829-medical`: Intentions of Murder, activity `medical`; packet `runs/portrayals/main/packets/tt0057829-medical/`
+- `tt0557327-medical_research`: The Whole Truth, activity `medical_research`; packet `runs/portrayals/main/packets/tt0557327-medical_research/`
+- `tt0490240-genetic`: Warriors of Terra, activity `genetic`; packet `runs/portrayals/main/packets/tt0490240-genetic/`
+- `tt0059215-genetic`: Island of the Doomed, activity `genetic`; packet `runs/portrayals/main/packets/tt0059215-genetic/`
+- `tt0200469-nature_study`: Bats, activity `nature_study`; packet `runs/portrayals/main/packets/tt0200469-nature_study/`
+- `tt0080966-medical`: Joni, activity `medical`; packet `runs/portrayals/main/packets/tt0080966-medical/`

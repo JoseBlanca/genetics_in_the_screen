@@ -1,0 +1,696 @@
+{
+ "title": "Guardians",
+ "activity": "genetic",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  4,
+  7
+ ],
+ "participants": [
+  {
+   "id": "PA",
+   "name": "Patriot",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "DO",
+   "name": "Professor Dovenravov",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "KU",
+   "name": "Professor August Kuratov",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "military",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "GU",
+   "name": "the Guardians (Arsus, Khan, Ler, Xenia)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "VI",
+   "name": "the innocent people of Kuratov's underground experiments",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CL",
+   "name": "Kuratov's clone army",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "LA",
+   "name": "Major Elena Larina",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "MO",
+   "name": "Moscow's people",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "ID",
+   "name": "their makers' experiments made the Guardians what they are"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "contested",
+    "PA",
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "GU",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "During the Cold War a secret organisation, \"Patriot\", assembles a team of Soviet superheroes by genetically altering and augmenting selected individuals from different Soviet nationalities",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Ministry briefer (unlabelled): \"The human subjects he created will help us stop him.\" [dialogue]"
+    },
+    {
+     "slot": "consent",
+     "quote": "\"He promised to make me unbeatable. So I agreed to his hellish experiments.\" [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "enhance",
+    "weapon"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "PA"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "\"Kuratov stole the professor's research and began his own series of underground genetic experiments. This resulted in several innocent people becoming biological victims of his work.\"",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "he \"was jealous\" of Dovenravov; \"he too wanted to be seen as a great scientist\" [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know",
+    "enhance"
+   ],
+   "motive": [
+    "jealousy",
+    "reputation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "PA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "flees, bombs the Patriot laboratory, survives covered in chemicals",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "\"The chemicals released in the explosion altered his body's genetic structure. He possessed unbelievable strength.\""
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "CL",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "creates an army of clones",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "creates an army of clones \"to prove his genius to the world\" [wikipedia_en]"
+    },
+    {
+     "slot": "evidence",
+     "quote": "Kuratov: \"I already designed and built my own clone army.\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "reputation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "CL",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Kuratov: \"You are ready, my clone army, my children.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "weapon"
+   ],
+   "motive": [
+    "power"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "KU",
+    "CL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Kuratov takes control of military vehicles, invades Moscow and plans to control all technology through a satellite signal",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "power"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "LA",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "GU",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "In the present, Major Elena Larina revives Patriot and finds the four heroes",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "\"The human subjects he created will help us stop him. They must be found and convinced to help.\""
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "English Wikipedia says Larina sends Kuratov's former rival to examine a clone and Kuratov kills him with poison gas [wikipedia_en]",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "jealousy"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "KU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "GU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In the final fight: \"I created you!\"",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "power"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "GU"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "KU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "the Guardians destroy his tower and he falls to his death",
+   "evidence_extra": [],
+   "caused_by": [
+    6,
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "GU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Elena tells them that although he claimed to have created them, they created themselves",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GU"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  }
+ ]
+}

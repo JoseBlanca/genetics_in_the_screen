@@ -1,0 +1,1300 @@
+{
+ "title": "Man with the Screaming Brain",
+ "activity": "medical_research",
+ "activity_acts": [
+  1,
+  3,
+  9,
+  10,
+  11,
+  12,
+  14,
+  18,
+  19
+ ],
+ "participants": [
+  {
+   "id": "CO",
+   "name": "William Cole",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 18,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "JA",
+   "name": "Jackie Cole",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 19,
+     "fate": "transformation"
+    }
+   ]
+  },
+  {
+   "id": "YE",
+   "name": "Yegor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 9,
+     "fate": "transformation"
+    }
+   ]
+  },
+  {
+   "id": "TA",
+   "name": "Tatoya",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 17,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "IV",
+   "name": "Dr. Ivan Ivanovich Ivanov",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 20,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "PA",
+   "name": "Pavel",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "engineer"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HD",
+   "name": "the hospital doctor",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "IN",
+   "name": "Ivanov's anti-rejection inhibitor",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "WP",
+   "name": "the wall of protein",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "BI",
+   "name": "people with brain injuries",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KP",
+   "name": "Cole's hopeless condition"
+  },
+  {
+   "id": "KG",
+   "name": "what was done to Cole's brain"
+  },
+  {
+   "id": "ID",
+   "name": "with rejection overcome, brains and minds can be repaired, joined or replaced"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "IV"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "IN",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Meanwhile Dr. Ivanov, a research scientist, shows his assistant Pavel cells from two different DNA profiles living side by side and growing: his new inhibitor works; he toasts to being ready for human trials",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Anti-rejection drug: new, his discovery; Cole's company is said to be developing the same"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "IV",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He dictates a letter to Cole proposing his anti-rejection drug; Pavel rewrites it, and Cole rejects it as a scam from a quack",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Seeks money and a partner"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "IV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "IV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "rejects Ivanov's offer as a scam, saying he spends millions on research",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "BI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "YE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He chases her; she strikes him with a pipe, and shoots Yegor with his own gun",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A hospital doctor tells Jackie that Cole's brain is so injured he cannot breathe or sense on his own",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "JA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A hospital doctor tells Jackie that Cole's brain is so injured he cannot breathe or sense on his own",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "JA",
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she has life support stopped",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "states the prognosis and pulls the plug at the wife's order"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Life support withdrawal: ordinary hospital decision, on the wife's word"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "preserve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Jackie goes to kill Tatoya and is killed by her, thrown down the stairs",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "IV",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "YE",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Cole wakes in Ivanov's facility: the damaged right side of his brain has been replaced with tissue from the right side of Yegor's",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Ivanov sees the deaths as a chance to show Cole the value of his idea and has Pavel collect the bodies"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Yegor's mind is in his head and controls his left side"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Brain graft: first human use, after cell tests"
+    }
+   ],
+   "caused_by": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "purpose": [
+    "heal",
+    "prove",
+    "know"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "IV",
+    "CO"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "IV"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KG",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Tells Cole afterwards what was done; when Cole resists, says \"We are trying to save your life\"",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Cole has memories that are not his, and Ivanov wants to make adjustments to his temporal lobe; Cole resists and flees",
+   "evidence_extra": [],
+   "caused_by": [
+    9,
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "IV",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Ivanov puts Jackie's brain into a robot built by Pavel, because her body cannot be saved; she runs off, and Ivanov says her brain will die if its power runs out",
+   "evidence_extra": [
+    {
+     "slot": "experimental",
+     "quote": "Untried transfer of a brain into a machine"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "JA"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "CO",
+    "YE"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "YE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the two quarrel, fight over food and drink, and agree to find the woman who killed them both",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    9
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO",
+    "YE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "IV"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "WP",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ivanov struggles to make cells of one being accept those of another, and then hits on \"a wall of protein\" that binds and separates them",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO",
+    "YE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable",
+       "after": 17
+      }
+     ]
+    },
+    {
+     "id": "YE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable",
+       "after": 17
+      }
+     ]
+    }
+   ],
+   "evidence": "The two brains' cells are failing to live together",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Cole and Jackie declare their love as her power runs out, and he collapses too"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "TA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated",
+       "after": 17
+      }
+     ]
+    }
+   ],
+   "evidence": "Tatoya disables the robot; Cole kills Tatoya in the sewer and takes back the ring",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Cole/Yegor and the robot Jackie chase Tatoya through the city."
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Cole and Jackie declare their love as her power runs out, and he collapses too"
+    }
+   ],
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "TA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Tatoya disables the robot; Cole kills Tatoya in the sewer and takes back the ring",
+   "evidence_extra": [],
+   "caused_by": [
+    4,
+    13
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO",
+    "YE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "IV",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "YE",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Six months later Cole, his two brains now stable, goes to a brain-injury charity benefit with Jackie, whose brain is now in Tatoya's body",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Ivanov tells Pavel he has found a solution; Pavel is to bring back every body"
+    }
+   ],
+   "caused_by": [
+    14,
+    15
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO",
+    "YE"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 19,
+   "agents": [
+    "IV",
+    "PA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "JA",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "TA",
+     "role": "source",
+     "consent": "no_one",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Six months later Cole, his two brains now stable, goes to a brain-injury charity benefit with Jackie, whose brain is now in Tatoya's body",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Ivanov tells Pavel he has found a solution; Pavel is to bring back every body"
+    }
+   ],
+   "caused_by": [
+    16,
+    17
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JA"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 20,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "IV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Later, a man (from the content, Ivanov) accepts the Nobel prize and thanks his late mentor Alexander",
+   "evidence_extra": [],
+   "caused_by": [
+    18,
+    19
+   ],
+   "purpose": [
+    "reward"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "IV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 21,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "BI",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He has set up a brain damage fund",
+   "evidence_extra": [],
+   "caused_by": [
+    18
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "BI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

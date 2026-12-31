@@ -1,0 +1,8 @@
+- `tt0067256-psychiatric`: The Case Is Closed, Forget It, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0067256-psychiatric/`
+- `tt0114746-psychiatric`: 12 Monkeys, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0114746-psychiatric/`
+- `tt1256104-psychiatric`: Memoriam, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt1256104-psychiatric/`
+- `tt15825188-psychiatric`: What Remains, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt15825188-psychiatric/`
+- `tt0112883-psychiatric`: Don Juan DeMarco, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0112883-psychiatric/`
+- `tt0082425-psychiatric`: Full Moon High, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0082425-psychiatric/`
+- `tt2069189-psychiatric`: An Unjust Death, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt2069189-psychiatric/`
+- `tt0430912-psychiatric`: Basic Instinct 2, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0430912-psychiatric/`

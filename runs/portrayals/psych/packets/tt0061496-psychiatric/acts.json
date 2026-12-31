@@ -1,0 +1,887 @@
+{
+ "title": "Prescription: Murder",
+ "activity": "psychiatric",
+ "activity_acts": [
+  1,
+  3,
+  9,
+  10,
+  11
+ ],
+ "participants": [
+  {
+   "id": "FL",
+   "name": "Dr. Ray Flemming",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 15,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "JO",
+   "name": "Joan Hudson",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "CA",
+   "name": "Carol Flemming",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "CO",
+   "name": "Lieutenant Columbo",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "TO",
+   "name": "Tommy",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "HD",
+   "name": "the hospital doctors",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KM",
+   "name": "that Flemming killed his wife"
+  },
+  {
+   "id": "KT",
+   "name": "whether Tommy's confession is true"
+  },
+  {
+   "id": "KP",
+   "name": "what kind of man Columbo is, and what kind of man the murderer would be"
+  },
+  {
+   "id": "KJ",
+   "name": "that Joan is alive"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Flemming treats patients in his office, has treated Joan for about a year",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"With my nails gnawed off and every neurosis in the book.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "JO"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "FL",
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "meets Joan Hudson, an actress who is his patient and lover",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "tells Joan he loves her"
+    },
+    {
+     "slot": "consent",
+     "quote": "at the end says he never loved her and that she was available as an alibi"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "JO",
+    "FL"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Joan, at his office, gets sleeping pills and a briefing on impersonating Carol",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "sleeping pills handed over without comment"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "JO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": []
+    }
+   ],
+   "evidence": "uses her trust to make her his accomplice",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Flemming answers that he never loved her, that she was his alibi, and that if marriage had been required something like an accident might have been arranged"
+    },
+    {
+     "slot": "purpose",
+     "quote": "takes her as lover, gives her sleeping pills and coaches her to impersonate his wife"
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended",
+       "after": 7
+      }
+     ]
+    }
+   ],
+   "evidence": "On the night of the trip Flemming strangles Carol in their penthouse to keep her fortune",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "six months before she had told him to choose between her and his affairs or face a divorce, a scandal and the ruin of his practice"
+    },
+    {
+     "slot": "patients",
+     "quote": "she briefly regains consciousness and dies"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "acquire",
+    "preserve"
+   ],
+   "motive": [
+    "wealth",
+    "reputation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "substitute",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Joan arrives, puts on a wig, Carol's blue wool dress, gloves and dark glasses, telephones the cleaners as Mrs. Flemming, boards the plane with him, stages a quarrel and walks off before take-off",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Columbo urges him to confess, as he has lost the woman he loved"
+    }
+   ],
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "FL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "FL"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "HD"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Doctors treat the strangled Carol in a coma; she dies",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "CA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Flemming has her bring them, hides them in Carol's bureau and \"finds\" them before Columbo",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "kills his wife; is exposed"
+    }
+   ],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "FL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "TO",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Asked for his opinion, Flemming says the confession is false and the boy \"obviously neurotic\"",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Columbo says Tommy was discharged from the Army as mentally unstable and that his account does not fit the wounds"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CO"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Asked for his opinion, Flemming says the confession is false and the boy \"obviously neurotic\"",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CO"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "source",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "KP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Columbo asks to be taken as a patient; Flemming analyses Columbo (\"compensation\") and describes a hypothetical murderer",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "CO"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "CO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "JO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Columbo questions Joan at her film studio, tells her he is still on the case, accuses her of helping and says he will hound her until she talks",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "She telephones Flemming in fear"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "prove"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "CO",
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "FL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KJ",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The dead woman was a decoy: Joan has heard everything, and she agrees to testify against him",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "At her house Flemming sees a red-haired woman's body being taken from the pool; Columbo says she took barbiturates"
+    }
+   ],
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "prove"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    },
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Flemming answers that he never loved her, that she was his alibi, and that if marriage had been required something like an accident might have been arranged",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Joan has heard everything"
+    }
+   ],
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "none"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "JO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "FL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she agrees to testify against him; Columbo asks her to make a statement",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+- Only application shown and judged: it equals the judgement of the whole in (21, 25)
+- Only research shown: (7, 9)
+- Both shown: application equals the whole in (243, 285), research in (203, 285)
+- Trace of research, each work left out of its own rates: {('shown', 'yes'): 292, ('not shown', 'yes'): 26, ('shown', 'unclear'): 2}
+- Trace of application, each work left out of its own rates: {('shown', 'yes'): 303, ('not shown', 'yes'): 7, ('shown', 'unclear'): 6, ('not shown', 'none'): 2, ('shown', 'none'): 2}

@@ -1,0 +1,8 @@
+- `tt1287178-genetic`: Two Many Georges, activity `genetic`; packet `runs/portrayals/main/packets/tt1287178-genetic/`
+- `tt12875782-psychiatric`: Freaks: You're One of Us, activity `psychiatric`; packet `runs/portrayals/main/packets/tt12875782-psychiatric/`
+- `tt10872880-genetic`: Lego Jurassic World: Legend of Isla Nublar, activity `genetic`; packet `runs/portrayals/main/packets/tt10872880-genetic/`
+- `tt0059914-genetic`: Wild, Wild Planet, activity `genetic`; packet `runs/portrayals/main/packets/tt0059914-genetic/`
+- `tt0049363-medical_research`: Indestructible Man, activity `medical_research`; packet `runs/portrayals/main/packets/tt0049363-medical_research/`
+- `tt0365478-medical_research`: Man with the Screaming Brain, activity `medical_research`; packet `runs/portrayals/main/packets/tt0365478-medical_research/`
+- `tt1697793-medical`: Outcasts, activity `medical`; packet `runs/portrayals/main/packets/tt1697793-medical/`
+- `tt5108168-medical`: Isle of the Dead, activity `medical`; packet `runs/portrayals/main/packets/tt5108168-medical/`

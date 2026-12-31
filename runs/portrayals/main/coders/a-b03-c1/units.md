@@ -1,0 +1,8 @@
+- `tt3570210-genetic`: The Last Chance, activity `genetic`; packet `runs/portrayals/main/packets/tt3570210-genetic/`
+- `tt13715982-genetic`: Made in Oslo, activity `genetic`; packet `runs/portrayals/main/packets/tt13715982-genetic/`
+- `tt7400998-genetic`: LX 2048, activity `genetic`; packet `runs/portrayals/main/packets/tt7400998-genetic/`
+- `tt0326036-medical`: Who Killed Bambi?, activity `medical`; packet `runs/portrayals/main/packets/tt0326036-medical/`
+- `tt0345177-medical_research`: Ek Doctor Ki Maut, activity `medical_research`; packet `runs/portrayals/main/packets/tt0345177-medical_research/`
+- `tt1516009-medical`: Alleged, activity `medical`; packet `runs/portrayals/main/packets/tt1516009-medical/`
+- `tt0706806-medical`: Raven's Revenge, activity `medical`; packet `runs/portrayals/main/packets/tt0706806-medical/`
+- `tt8273982-nature_study`: The Land Before Tim, activity `nature_study`; packet `runs/portrayals/main/packets/tt8273982-nature_study/`

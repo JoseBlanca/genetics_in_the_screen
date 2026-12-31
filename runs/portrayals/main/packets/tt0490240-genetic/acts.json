@@ -1,0 +1,1025 @@
+{
+ "title": "Warriors of Terra",
+ "activity": "genetic",
+ "activity_acts": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10,
+  11,
+  12,
+  13,
+  16
+ ],
+ "participants": [
+  {
+   "id": "WO",
+   "name": "Dr. Sydney Woods",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MA",
+   "name": "Maya (Mia)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "TC",
+   "name": "the human test cases",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "VE",
+   "name": "the weakened Ebola strain carrying the spliced sequences",
+   "kind": [
+    "microbe"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "CP",
+   "name": "Chapel Pritchard",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "IS",
+   "name": "Peter Isaacs",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "AL",
+   "name": "Ali",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "CH",
+   "name": "Chris",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "AC",
+   "name": "the animal-rights activists",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "community",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "TU",
+   "name": "Turner, the security chief",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PU",
+   "name": "the public",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "what the company did to Maya and what she is"
+  },
+  {
+   "id": "ID",
+   "name": "a being made by a genetic experiment is an experiment, not a person"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "VE",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "after pig trials, he used \"a weakened strain of Ebola\" as the vector in humans",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "I spliced new sequences into the host DNA employing a common virus as the vector via a 10CC injection."
+    },
+    {
+     "slot": "motive",
+     "quote": "Aim of the work: a cure for cancer"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MA",
+    "TC"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "WO",
+    "CP"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "TC",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "a girl's cancer treatment was based on \"harvesting gene sequences\" from organisms studied for their regenerative capabilities and ability to survive harsh conditions",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "early success in pigs, then failure in human test cases"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "know",
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MA",
+    "TC"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "modify",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "genome",
+       "valence": "none",
+       "foresight": "intended"
+      },
+      {
+       "domain": "life",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "The cancer was cured in a day, but the girl's \"DNA mutated in ways we didn't predict\": her immune system and regeneration became extreme, and she now liquefies people's tissues to feed",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "\"I was trying to save her!\""
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MA"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CP"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The company kept her caged for ten years as an experiment while Woods tried to cure her",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "the executive treats her as a failed experiment owed to \"the shareholders\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know",
+    "contain"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "CP"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"Ten years you've tried to cure her.\"",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "We did this. We are obligated to try and undo it."
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "AL",
+    "CH",
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Inside they find the true nature of the experiments",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "Ali, a teenager who believes her scientist father carries out animal experiments in his cancer research, joins her boyfriend Chris and a group of animal-rights activists in a raid on the biotech company using her father's stolen key card"
+    },
+    {
+     "slot": "motive",
+     "quote": "his daughter says she wanted to \"give my Dad the finger / Make him notice me for once\""
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "know",
+    "prove"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "free",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "AC",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "a genetically mutated human with a taste for human flesh gets released; they become trapped in the lab and struggle to survive",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MA"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "CH",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    },
+    {
+     "id": "AC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "She injects people with a toxin that converts their tissues to liquid in order to feed.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "demands that a door be opened to what he calls very expensive stuff, and is killed by the creature"
+    }
+   ],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "IS",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"We are obligated to the shareholders. This experiment has provided no new data for far too long.\" / \"This experiment is a person.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "IS"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "its executive Peter Isaacs orders the \"experiment\" to be killed",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Orders her killed if she has left containment, prepares nerve gas (\"decontamination\") for the whole lab, with Woods's daughter inside"
+    },
+    {
+     "slot": "motive",
+     "quote": "the executive treats her as a failed experiment owed to \"the shareholders\""
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "CP"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "CH",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"I decided on a hunch to use a weakened strain of Ebola... as the vector.\" (Woods, journal)",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "(Woods, journal, watched by Woods and Chris)"
+    }
+   ],
+   "caused_by": [
+    3,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "TU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Woods to the security chief: \"It isn't a virus. It's a girl. She injects people with a toxin that converts their tissues to liquid in order to feed.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "conscience"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TU",
+    "MA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "WO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Ali's father, Dr. Sydney Woods, tries to lure the creature back into a containment tank to be gassed",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "stays behind to lure the creature into the containment tank so that the others are safe"
+    },
+    {
+     "slot": "motive",
+     "quote": "This is our mess, not theirs."
+    }
+   ],
+   "caused_by": [
+    8,
+    10
+   ],
+   "purpose": [
+    "protect",
+    "contain"
+   ],
+   "motive": [
+    "conscience",
+    "love"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "AL",
+    "AC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "MA"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "WO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "the dialogue shows him attacked while trying to inject the creature, then only sounds; no source states whether he survives",
+   "evidence_extra": [],
+   "caused_by": [
+    13
+   ],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "MA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the end Ali shouts at her: \"You're just a failed, fucking experiment!\"",
+   "evidence_extra": [],
+   "caused_by": [
+    8,
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "AL",
+    "AC"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "PU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "CP",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the survivors ask how much was webcast and hear \"Enough. / Everybody's gonna know about it.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform",
+    "prove"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

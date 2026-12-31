@@ -1,0 +1,581 @@
+{
+ "title": "Fever",
+ "activity": "medical",
+ "activity_acts": [
+  1,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "participants": [
+  {
+   "id": "AL",
+   "name": "ALF",
+   "kind": [
+    "alien"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "WT",
+   "name": "Willie Tanner",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "KT",
+   "name": "Kate Tanner",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "CR",
+   "name": "Dr. Cramer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KM",
+   "name": "where the Melmacians' immunity comes from"
+  },
+  {
+   "id": "KA",
+   "name": "that the sick one is ALF"
+  },
+  {
+   "id": "KI",
+   "name": "what illness the patient has"
+  },
+  {
+   "id": "KC",
+   "name": "that the Carl shrub looks like ragweed and may be a remedy"
+  },
+  {
+   "id": "ID",
+   "name": "ragweed cures a cold"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "KT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "WT",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Willie stays in bed, nursed by Kate with soup and tissues",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "He feels better, and ALF begins to sneeze"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Nursing a cold and phoning the family's doctor: done as a matter of course"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "relieve"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "WT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "none"
+   ],
+   "agency": "none",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_applicable",
+       "after": 7
+      }
+     ]
+    }
+   ],
+   "evidence": "Two days later Kate has Willie feel ALF's head: he is burning up",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "ALF, delirious, talks to Willie about a will and takes Kate for Annette Funicello"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "not_applicable"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "KM",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "WT",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Asked about his immunity, ALF says some Melmacian scientists thought it came from the pollen of a shrub in their diet, called Carl",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "KT",
+    "WT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Kate takes his temperature and fetches books for him",
+   "evidence_extra": [
+    {
+     "slot": "technique_care",
+     "quote": "ALF's (aspirin, temperature, soup, ice for a bath)"
+    },
+    {
+     "slot": "consent",
+     "quote": "ALF is on the couch with medicines, asking Willie to fluff his pillow and rub his feet"
+    },
+    {
+     "slot": "success",
+     "quote": "ALF worsens. The family brings ice for a bath in case the fever does not come down"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "heal",
+    "relieve"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "WT"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "patients": [
+    {
+     "id": "KA",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "CR",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Willie phones Dr. Cramer, pretending that he himself has ALF's symptoms",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"we're gonna have to risk taking him to a doctor.\""
+    }
+   ],
+   "caused_by": [
+    2,
+    4
+   ],
+   "purpose": [
+    "protect",
+    "know"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "CR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KI",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AL",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the doctor says only that \"there's something going around\"",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "WT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "ALF finds in a botany book a picture that looks like Carl: it is ragweed",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "heal",
+    "know"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "WT",
+    "KT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "AL",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Willie and Kate feed him the ragweed",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "ALF recovers and eats"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Ragweed as a remedy for a Melmacian: not tried before on Earth, chosen from a picture's likeness to the Carl shrub; given untested to save the patient"
+    },
+    {
+     "slot": "agents",
+     "quote": "Willie and Kate creep into the neighbours' yard to pull ragweed"
+    }
+   ],
+   "caused_by": [
+    7,
+    4
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "AL"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "announces that he will sell his ragweed cold cure",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "AL"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AL",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "he is told that ragweed will not work on people and makes many of them sick",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  }
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "title": "Party Unity",
+ "activity": "medical_research",
+ "activity_acts": [
+  2,
+  3,
+  4,
+  6,
+  8,
+  9
+ ],
+ "participants": [
+  {
+   "id": "DJ",
+   "name": "Don Jr.",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "family",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "ER",
+   "name": "Eric Trump",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "family",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "FA",
+   "name": "Dr. Anthony Fauci",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "LI",
+   "name": "Mike Lindell",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MU",
+   "name": "Elon Musk",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BU",
+   "name": "the buyers of MyCOVIDVaccine",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CT",
+   "name": "the court",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "legal",
+    "authority"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "VA",
+   "name": "MyCOVIDVaccine",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "KV",
+   "name": "what developing a vaccine takes"
+  },
+  {
+   "id": "KD",
+   "name": "that the vaccine kills"
+  },
+  {
+   "id": "ID",
+   "name": "MyCOVIDVaccine works"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DJ"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In their old childhood basement they recall Don \"curing\" Eric's hiccups with a hammer and insomnia with a book",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "ER"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "FA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "DJ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ER",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KV",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Fauci says vaccines can take years and that without a research lab it is not possible",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DJ",
+    "ER"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DJ"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Don doses Eric with cleaning fluids and other things from the supply closet, noting his reactions",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "aims as stated: a houseboat party, money, and time with Eric"
+    },
+    {
+     "slot": "consent",
+     "quote": "Plays \"lab rat\" willingly, asks for steel wool himself"
+    },
+    {
+     "slot": "success",
+     "quote": "Eric says the mixture cancels out and he feels good, and Don declares it the cure"
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "pleasure",
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DJ",
+    "ER"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "DJ"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "VA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Eric says the mixture cancels out and he feels good, and Don declares it the cure",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "the vaccine is worse than coronavirus and even holding the bottle can be fatal"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "pleasure",
+    "wealth"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "DJ",
+    "ER"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "DJ"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "MU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Don tries to sell it as a vaccine to Elon Musk, who declines, and then to Mike Lindell of MyPillow",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "if you take the vaccine yourself, you'll live forever!"
+    }
+   ],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "DJ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DJ",
+    "LI",
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "patients": [
+    {
+     "id": "BU",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "An infomercial sells \"MyCOVIDVaccine\", with Eric shown as cured",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Don Jr. tests household chemicals on Eric as a coronavirus cure and sells the result, which kills"
+    },
+    {
+     "slot": "outcomes",
+     "quote": "Eric is being sued in a class action for the wrongful death of thousands"
+    }
+   ],
+   "caused_by": [
+    4,
+    5
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DJ",
+    "LI"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CT"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "sued and jailed, then bailed",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "patients": [
+    {
+     "id": "DJ",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "MyCOVIDVaccine is actually worse than coronavirus.",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "DJ"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "ER",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "DJ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Eric, out on bail, rejoins him; Don feeds him again and Eric says the patient feels awful",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "misses the time when he simply fed Eric chemicals and wrote down what happened"
+    }
+   ],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "bond",
+    "know"
+   ],
+   "motive": [
+    "love",
+    "pleasure"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DJ",
+    "ER"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

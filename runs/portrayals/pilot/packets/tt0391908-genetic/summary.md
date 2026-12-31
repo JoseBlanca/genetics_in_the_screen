@@ -1,0 +1,24 @@
+<!-- dossier: tt0391908; model: claude-opus; sources: https://moviesandmania.com/2017/12/23/dark-waters-movie-film-action-sharks-2003-overview-review-reviews/, https://es.wikipedia.org/wiki/Muerte_en_las_profundidades -->
+# Dark Waters (2003)
+
+American direct-to-video action film directed by Phillip J. Roth from a screenplay co-written with Brett Orr, produced by Unified Film Organization and shot in Sofia, Bulgaria; starring Lorenzo Lamas (Dane Quatrell), Simmone Mackinnon (Robin Turner), Jeffrey Gorman (John Miklos), Ross Manarchy (Doctor Dane Quatrell II) and Bruce Gray (Summerville) [https://moviesandmania.com/2017/12/23/dark-waters-movie-film-action-sharks-2003-overview-review-reviews/]. Spanish title *Muerte en las profundidades* [https://es.wikipedia.org/wiki/Muerte_en_las_profundidades].
+
+## Synopsis
+
+Sharks attack an undersea base, and its owner hires an underwater explorer to rescue the people there [https://es.wikipedia.org/wiki/Muerte_en_las_profundidades]. Movies & Mania summarises it as a film "about the creator of bioengineered sharks who must destroy his monsters before they wreak havoc", noting that the protagonists end up stuck on a US Navy submarine and that there is little shark action; a review it quotes says the idea of "genetically engineered sharks was already done with Deep Blue Sea" [https://moviesandmania.com/2017/12/23/dark-waters-movie-film-action-sharks-2003-overview-review-reviews/].
+
+From the dialogue: Dane Quatrell, a marine explorer hunting for Atlantis and the son of a renowned marine biologist "whose research on sharks was the basis for over 30 medical research patents", is drugged and brought, with his partner Robin Turner, to Allister Summerville, his late father's former associate, whom Dane blames for his father's death 20 years earlier. Summerville recites their lawsuits ("nearly what? 100 lawsuits?") and judgments, notes that they have "lost everything but the research submarine", and hires it to inspect a sunken oil-rig station. Robin explains that Summerville made a deal with the government for Dane's father to work on "cutting-edge genetics... bio-alterations and cloning", and that when he wanted out "they killed him". A coordinated attack by sharks "on steroids" sinks their sub; the survivors are picked up by the USS Reprisal, a secret Navy "research submarine" with a shark tank and a laboratory, part of a black programme codenamed "Dark Waters" for "research using sharks as weapons". The lab's scientist, who did "marine biology, genetics, DNA coding" and "bred the sharks", says the CIA and NSC "all want weapons created by nature". He turns out to be Dane's father, alive after "20 years under the oceans", who arranged through Summerville to bring his son there; he dies in the confrontation when marines storm the lab, having set the sub to self-destruct. Dane and his companions escape in a mini-sub pursued by the sharks and kill one by luring it with blood [dialogue].
+
+## Genetic content
+
+- The central threat is a pack of sharks bred and genetically altered in a secret military programme to serve as weapons [dialogue] [https://moviesandmania.com/2017/12/23/dark-waters-movie-film-action-sharks-2003-overview-review-reviews/].
+- The geneticist is the hero's father, recruited for "cutting-edge genetics... bio-alterations and cloning" through a deal between an oil tycoon and the government; the programme is run by the Navy with the CIA [dialogue].
+- The father ends as a tragic figure who destroys his own programme; the film's genetics is backstory and premise, with little explanation of what was done to the sharks beyond "bio-alterations", "DNA coding" and breeding [dialogue].
+
+## Dialogue
+
+- Robin: "You know my dad started to work on genetics." ... "Summerville made a deal with the government to have my father work on cutting-edge genetics... Stuff like bio-alterations and cloning." — "25 years ago?" — "They were ahead of their time." ... "My dad wanted out... So they killed him." [dialogue]
+- Miklos: "The C.I.A. got wind of a new Navy weapon that was being tested. It's a top secret black program." ... "Something that was codenamed 'Dark Waters'..." [dialogue]
+- "Who the hell are you? What do you do here?" — "Marine biology, genetics, DNA coding." — "Oh, great. So, you're the psycho that bred the sharks." — "I was a part of it." [dialogue]
+- "Research using sharks as weapons." — "Yes." ... "C.I.A., N.S.C... they all want weapons created by nature." ... "And the world always needs a better weapon, right?" [dialogue]
+- The dying doctor: "I've spent 20 years under the oceans. I've made discoveries... that're gonna be lost to the rest of the world. That's why I brought you here... Son." Later: "Wanted to make sure if he ever decided to terminate this program, he would destroy everything." [dialogue]

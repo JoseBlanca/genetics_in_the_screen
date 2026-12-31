@@ -1,0 +1,8 @@
+- `tt0910935-medical`: A Parting Shot, activity `medical`; packet `runs/portrayals/main/packets/tt0910935-medical/`
+- `tt0335163-psychiatric`: Hunger Point, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0335163-psychiatric/`
+- `tt5580688-nature_study`: Hoax, activity `nature_study`; packet `runs/portrayals/main/packets/tt5580688-nature_study/`
+- `tt0557327-medical_research`: The Whole Truth, activity `medical_research`; packet `runs/portrayals/main/packets/tt0557327-medical_research/`
+- `tt0183355-medical`: Killing Moon, activity `medical`; packet `runs/portrayals/main/packets/tt0183355-medical/`
+- `tt0080715-nature_study`: The Falls, activity `nature_study`; packet `runs/portrayals/main/packets/tt0080715-nature_study/`
+- `tt0200469-nature_study`: Bats, activity `nature_study`; packet `runs/portrayals/main/packets/tt0200469-nature_study/`
+- `tt6341832-genetic`: Oxygen, activity `genetic`; packet `runs/portrayals/main/packets/tt6341832-genetic/`

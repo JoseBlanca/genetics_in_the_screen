@@ -1,0 +1,8 @@
+- `tt0115123-genetic`: The Burning Zone, activity `genetic`; packet `runs/portrayals/main/packets/tt0115123-genetic/`
+- `tt8461042-medical_research`: The Marijuana Conspiracy, activity `medical_research`; packet `runs/portrayals/main/packets/tt8461042-medical_research/`
+- `tt0912597-genetic`: L: Change the World, activity `genetic`; packet `runs/portrayals/main/packets/tt0912597-genetic/`
+- `tt6156584-genetic`: Snowpiercer, activity `genetic`; packet `runs/portrayals/main/packets/tt6156584-genetic/`
+- `tt21065316-nature_study`: Jurassic Domination, activity `nature_study`; packet `runs/portrayals/main/packets/tt21065316-nature_study/`
+- `tt4935110-genetic`: Collective Invention, activity `genetic`; packet `runs/portrayals/main/packets/tt4935110-genetic/`
+- `tt0057829-medical`: Intentions of Murder, activity `medical`; packet `runs/portrayals/main/packets/tt0057829-medical/`
+- `tt11580602-medical_research`: Crispr Sistr, activity `medical_research`; packet `runs/portrayals/main/packets/tt11580602-medical_research/`

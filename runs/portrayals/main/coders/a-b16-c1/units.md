@@ -1,0 +1,4 @@
+- `tt3570210-medical`: The Last Chance, activity `medical`; packet `runs/portrayals/main/packets/tt3570210-medical/`
+- `tt0106421-medical`: Black Jack: The Movie, activity `medical`; packet `runs/portrayals/main/packets/tt0106421-medical/`
+- `tt15574988-medical_research`: Harlem's Renaissance Man, activity `medical_research`; packet `runs/portrayals/main/packets/tt15574988-medical_research/`
+- `tt1054832-medical`: Chapter Eleven 'Powerless', activity `medical`; packet `runs/portrayals/main/packets/tt1054832-medical/`

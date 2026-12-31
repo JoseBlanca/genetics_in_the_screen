@@ -1,0 +1,8 @@
+- `tt0345177-medical_research`: Ek Doctor Ki Maut, activity `medical_research`; packet `runs/portrayals/main/packets/tt0345177-medical_research/`
+- `tt0095756-medical_research`: Not of This Earth, activity `medical_research`; packet `runs/portrayals/main/packets/tt0095756-medical_research/`
+- `tt8189142-medical`: Episode #1.26, activity `medical`; packet `runs/portrayals/main/packets/tt8189142-medical/`
+- `tt0349995-psychiatric`: The Soul Keeper, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0349995-psychiatric/`
+- `tt0247932-nature_study`: Anveshana, activity `nature_study`; packet `runs/portrayals/main/packets/tt0247932-nature_study/`
+- `tt1650399-medical`: Denizden Gelen, activity `medical`; packet `runs/portrayals/main/packets/tt1650399-medical/`
+- `tt0460745-genetic`: Chaos Theory, activity `genetic`; packet `runs/portrayals/main/packets/tt0460745-genetic/`
+- `tt0057006-medical`: The Ape Woman, activity `medical`; packet `runs/portrayals/main/packets/tt0057006-medical/`

@@ -1,0 +1,8 @@
+- `tt4935110-medical`: Collective Invention, activity `medical`; packet `runs/portrayals/main/packets/tt4935110-medical/`
+- `tt0247932-nature_study`: Anveshana, activity `nature_study`; packet `runs/portrayals/main/packets/tt0247932-nature_study/`
+- `tt0101591-genetic`: Class of Nuke 'Em High Part II: Subhumanoid Meltdown, activity `genetic`; packet `runs/portrayals/main/packets/tt0101591-genetic/`
+- `tt0780606-psychiatric`: Shock to the System, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0780606-psychiatric/`
+- `tt1582465-nature_study`: A Birder's Guide to Everything, activity `nature_study`; packet `runs/portrayals/main/packets/tt1582465-nature_study/`
+- `tt1281841-medical_research`: Hare Ram, activity `medical_research`; packet `runs/portrayals/main/packets/tt1281841-medical_research/`
+- `tt0116768-medical_research`: Kids in the Hall: Brain Candy, activity `medical_research`; packet `runs/portrayals/main/packets/tt0116768-medical_research/`
+- `tt5108168-genetic`: Isle of the Dead, activity `genetic`; packet `runs/portrayals/main/packets/tt5108168-genetic/`

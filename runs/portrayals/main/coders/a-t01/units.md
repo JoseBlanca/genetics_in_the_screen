@@ -1,0 +1,5 @@
+- `tt1043813-genetic`: Titans, activity `genetic`; packet `runs/portrayals/main/packets/tt1043813-genetic/`
+- `tt13159924-medical`: Gen V, activity `medical`; packet `runs/portrayals/main/packets/tt13159924-medical/`
+- `tt4600952-genetic`: Guardians, activity `genetic`; packet `runs/portrayals/main/packets/tt4600952-genetic/`
+- `tt3164782-medical_research`: From Dark, activity `medical_research`; packet `runs/portrayals/main/packets/tt3164782-medical_research/`
+- `tt11212786-nature_study`: Maggots, activity `nature_study`; packet `runs/portrayals/main/packets/tt11212786-nature_study/`

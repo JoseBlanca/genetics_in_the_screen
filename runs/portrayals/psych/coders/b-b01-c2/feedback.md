@@ -1,0 +1,7 @@
+# Feedback, b-b01-c2
+
+- **A good practitioner inside a faulted practice** (`tt0112883`, `tt0114746`, `tt0067256`). The sheet says to weigh both, but not when the person's merit makes the value `mixed`. I used `mixed` when the practitioner's own psychiatric work does good (Don Juan DeMarco), and `negative` when the person is sympathetic by leaving the practice (12 Monkeys) or the good decision protects nobody (The Case Is Closed).
+- **Small, considerate care** (`tt1256104`). The rows "competent, considerate care" (`positive`) and "only background" (`neutral`) both fit. The good comes from the doctor allowing the medication to stop, which made it harder still.
+- **A recommendation the story bears out, with no treatment shown** (`tt2069189`). I read it as `positive` through "an idea the story bears out", but that row is about acts and ideas, not the value of the whole. The character also takes back his diagnosis at gunpoint.
+- **Which acts count.** Some acts that shape the picture of the psychiatrist are outside `activity_acts`: Brand's plan to dissect and his shooting (`tt0082425`), Glass's sex with his patient (`tt0430912`), Railly's "latest religion" (`tt0114746`), Dr Mohikian's hypnosis (`tt1256104`). I used the first three as evidence of how the practitioner is presented, and left the last out. The sheet could say which is right.
+- **Reviews as the only source for a view** (`tt15825188`). That Anna damaged her patient is stated by a reviewer; I leaned on the dialogue instead.

@@ -1,0 +1,8 @@
+- `tt0747915-psychiatric`: The Violet Hour, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0747915-psychiatric/`
+- `tt1684927-nature_study`: Swamp Shark, activity `nature_study`; packet `runs/portrayals/main/packets/tt1684927-nature_study/`
+- `tt6156584-medical`: Snowpiercer, activity `medical`; packet `runs/portrayals/main/packets/tt6156584-medical/`
+- `tt2302966-genetic`: I, activity `genetic`; packet `runs/portrayals/main/packets/tt2302966-genetic/`
+- `tt5352888-medical_research`: Doctor X: Gekai Daimon Michiko Special, activity `medical_research`; packet `runs/portrayals/main/packets/tt5352888-medical_research/`
+- `tt0349995-psychiatric`: The Soul Keeper, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0349995-psychiatric/`
+- `tt7579446-psychiatric`: Tuscaloosa, activity `psychiatric`; packet `runs/portrayals/main/packets/tt7579446-psychiatric/`
+- `tt11212786-nature_study`: Maggots, activity `nature_study`; packet `runs/portrayals/main/packets/tt11212786-nature_study/`

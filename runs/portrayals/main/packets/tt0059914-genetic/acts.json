@@ -1,0 +1,531 @@
+{
+ "title": "Wild, Wild Planet",
+ "activity": "genetic",
+ "activity_acts": [
+  1,
+  5,
+  7
+ ],
+ "participants": [
+  {
+   "id": "NU",
+   "name": "Professor Nurmi",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "scientist",
+    "authority"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "CB",
+   "name": "CBM (Chem Bio Med), the research corporation running Delphos",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "scientist"
+   ],
+   "affiliation": "corporation",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "HA",
+   "name": "Commander Mike Halstead",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator",
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "CO",
+   "name": "Lieutenant Connie Gomez",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "affiliation": "military",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 8,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "VI",
+   "name": "the abducted world leaders and others (incl. Professor Cappin, Dr. Fryd)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "FA",
+   "name": "Nurmi's failures (\"rejected abortions\")",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AD",
+   "name": "Nurmi's four-armed androids",
+   "kind": [
+    "machine"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KN",
+   "name": "Nurmi's scheme of abduction, shrinking and fusion"
+  },
+  {
+   "id": "ID",
+   "name": "science can design a perfect, immortal man-made race"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "create",
+   "patients": [
+    {
+     "id": "FA",
+     "role": "product",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "He keeps \"failures ... Rejected abortions\" in what he calls \"my private hell\" and shows them with \"pity\" [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "technique",
+     "quote": "On Delphos: \"The result of 20 years research. First we reduced whole cells, then tissue, then organs. And now ... an entire being. Not by magic, Commander. But by method, reason and tests\" [dialogue]"
+    },
+    {
+     "slot": "motive",
+     "quote": "\"Nevertheless, I've worked in my own way. For the good of humanity.\" [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "enhance",
+    "mastery"
+   ],
+   "motive": [
+    "ambition",
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "yes",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "patients": [
+    {
+     "id": "FA",
+     "role": "affected",
+     "consent": "no_one",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He keeps \"failures ... Rejected abortions\" in what he calls \"my private hell\" and shows them with \"pity\" [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "NU"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "HA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Nurmi says \"Tissue grafts and transplants are vital operations. They are revolutionizing medicine and will transform mankind. In that way we can create a race of perfect men\" [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "evidence",
+     "quote": "Nurmi replies \"That's a refutal of science.\" [dialogue]"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "enhance"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "patients": [
+    {
+     "id": "NU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Halstead says of the organ experiments \"All these human bits, shrunken organs. It makes me sick to my stomach\" and \"It's tampering with nature\" (the second is spoken by an unlabelled colleague) [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "evidence",
+     "quote": "Halstead: \"I'm satisfied with people the way they are ... I want to live as I am and die as I am. I'm not looking to be superhuman.\" [dialogue]"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "NU",
+    "AD"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He utilizes four-armed androids (described as \"bald, four-armed zombies\" or \"heavies\") and beautiful women with superhuman strength to abduct influential world leaders and other people [wikipedia_en][web_1]. These victims are miniaturized to doll-size and transported in suitcases to Delphos [web_1].",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "Nurmi, on others: \"We'll use them as subjects for our experiments. These tests show that none of them qualify\" [dialogue]"
+    },
+    {
+     "slot": "defies",
+     "quote": "Halstead becomes suspicious of Nurmi's illegal activities and confronts him [wikipedia_en]."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "material",
+    "know",
+    "enhance"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "NU"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "patients": [
+    {
+     "id": "KN",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Halstead investigates further, uncovering Nurmi's scheme involving the abduction and miniaturization of people [web_1].",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "NU"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Nurmi's ultimate aim is to use Gomez in his experiments to build a \"genetically perfect, immortal race of humans\" [wikipedia_en]. Specifically, Nurmi intends to graft one side of his own body together with one side of Gomez's body to achieve this goal [web_1].",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Meanwhile, Nurmi seduces Halstead's girlfriend, Lieutenant Connie Gomez [wikipedia_en]."
+    },
+    {
+     "slot": "patients",
+     "quote": "She is seduced by Nurmi and taken to the planet Delphos [wikipedia_en][web_1]."
+    },
+    {
+     "slot": "by_heredity",
+     "quote": "\"I was admiring your physique ... A perfect body indicates an excellent and vital mind\" [dialogue]"
+    },
+    {
+     "slot": "purpose",
+     "quote": "Nurmi on Connie: \"The epitome of perfection ... she and I will become one person. And my flesh will absorb hers.\" [dialogue]"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "enhance",
+    "mastery"
+   ],
+   "motive": [
+    "ambition"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "NU"
+   ],
+   "experimental": "yes",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "HA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "patients": [
+    {
+     "id": "CO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The narrative culminates with Halstead coming to the rescue of Gomez in outer space [wikipedia_en].",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

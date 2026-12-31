@@ -1,0 +1,8 @@
+- `tt0684908-psychiatric`: Steeling the Show, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0684908-psychiatric/`
+- `tt0223154-psychiatric`: Dogra Magra, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0223154-psychiatric/`
+- `tt0112883-psychiatric`: Don Juan DeMarco, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0112883-psychiatric/`
+- `tt0071211-psychiatric`: Between Wars, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0071211-psychiatric/`
+- `tt0094910-psychiatric`: The Couch Trip, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0094910-psychiatric/`
+- `tt0493451-psychiatric`: The Skeptic, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt0493451-psychiatric/`
+- `tt2208020-psychiatric`: The Brain Man, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt2208020-psychiatric/`
+- `tt11405300-psychiatric`: Episode #1.1, activity `psychiatric`; packet `runs/portrayals/psych/packets/tt11405300-psychiatric/`

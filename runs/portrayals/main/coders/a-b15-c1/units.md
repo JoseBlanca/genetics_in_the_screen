@@ -1,0 +1,8 @@
+- `tt4600952-genetic`: Guardians, activity `genetic`; packet `runs/portrayals/main/packets/tt4600952-genetic/`
+- `tt0107027-nature_study`: Godzilla vs. Mechagodzilla II, activity `nature_study`; packet `runs/portrayals/main/packets/tt0107027-nature_study/`
+- `tt7400998-medical`: LX 2048, activity `medical`; packet `runs/portrayals/main/packets/tt7400998-medical/`
+- `tt13648286-medical_research`: Jango, activity `medical_research`; packet `runs/portrayals/main/packets/tt13648286-medical_research/`
+- `tt0290230-psychiatric`: Lathe of Heaven, activity `psychiatric`; packet `runs/portrayals/main/packets/tt0290230-psychiatric/`
+- `tt0119567-nature_study`: The Lost World: Jurassic Park, activity `nature_study`; packet `runs/portrayals/main/packets/tt0119567-nature_study/`
+- `tt0706806-genetic`: Raven's Revenge, activity `genetic`; packet `runs/portrayals/main/packets/tt0706806-genetic/`
+- `tt0912597-medical`: L: Change the World, activity `medical`; packet `runs/portrayals/main/packets/tt0912597-medical/`
