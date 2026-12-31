@@ -1,0 +1,5 @@
+- tt0075194 The Seven-Per-Cent Solution (1976): `runs/psychiatry_split/main/packets/tt0075194/`
+- tt2208020 The Brain Man (2013): `runs/psychiatry_split/main/packets/tt2208020/`
+- tt0225219 The Boys of St. Vincent: 15 Years Later (1992): `runs/psychiatry_split/main/packets/tt0225219/`
+- tt0091444 I Like Bats (1985): `runs/psychiatry_split/main/packets/tt0091444/`
+- tt3461252 The Blue Elephant (2014): `runs/psychiatry_split/main/packets/tt3461252/`

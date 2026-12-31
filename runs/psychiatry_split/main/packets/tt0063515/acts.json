@@ -1,0 +1,989 @@
+{
+ "title": "Rogue's Gallery",
+ "activity_acts": [
+  3,
+  4,
+  9,
+  11
+ ],
+ "participants": [
+  {
+   "id": "RO",
+   "name": "John Rogue",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 15,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "VA",
+   "name": "Valerie York",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "PE",
+   "name": "Dr. Jonas Pettingill",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "BE",
+   "name": "Roy Benz",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "therapist_not_stated"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "VD",
+   "name": "Edmund Van Dermot",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 14,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "FR",
+   "name": "Frank Sawyer",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 2,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "ME",
+   "name": "the members of the Temple of Hope Club",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MU",
+   "name": "Mrs. Hassanover and Oscar Ludman, members",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 5,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "PO",
+   "name": "the police",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KC",
+   "name": "that the club's members are murdered for their insurance"
+  },
+  {
+   "id": "KH",
+   "name": "whether Pettingill hypnotised Valerie to kill herself and threatens to commit her"
+  },
+  {
+   "id": "IT",
+   "name": "sharing their depression at the club gives suicidal people a reason to live"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "BE",
+    "VD"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "ME",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Benz's club offers talk among suicidal members and a 24-hour crisis line; it is a cover for insurance murders",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "she owns the club and the scheme was hers"
+    },
+    {
+     "slot": "practice_status",
+     "quote": "The club is presented as a recognised kind of help, \"Suicides Anonymous\", private, keys for members, recommended by a doctor"
+    },
+    {
+     "slot": "agents",
+     "quote": "family friend and club member who works with Benz"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE",
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "VA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "BE",
+    "VD"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "FR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "VA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Benz and Van Dermot had feared that Frank, whom she meant to marry, would find out, and eliminated him",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE",
+    "VD"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "VA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Pettingill has had Valerie as a patient for about two months, describes her problem, sedates her, keeps a case file",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "Psychiatric treatment is shown as ordinary private practice (a patient of two months, sessions, sedation, records)"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PE",
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "affected",
+     "consent": "deceived",
+     "outcomes": []
+    }
+   ],
+   "evidence": "hires him for 75 dollars a day to follow his patient Valerie York, a young woman from Europe who, he says, wants to kill herself, and to stop her even at the risk of his own life",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "she sought revenge on them and needed Rogue as a soldier and dupe, with Pettingill helping to set him up when he hired him"
+    }
+   ],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MU",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the club Rogue hears that Mrs. Hassanover, a member, killed herself with car fumes and Oscar Ludman hanged himself",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "it is a cover for insurance murders"
+    },
+    {
+     "slot": "beneficiary",
+     "quote": "Mrs. Hassanover's insurance pays 20,000 dollars to Benz; Ludman's too"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BE",
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "VA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "the Temple of Hope Club, run by Roy Benz, is a kind of \"Suicides Anonymous\" where people who think of suicide share their fits of depression and find a reason to live",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "\"It's a form of therapy through, uh, which they often find a new reason for living.\""
+    },
+    {
+     "slot": "success",
+     "quote": "\"Giving them a phony salvation then wiping them out like so many ants off a picnic table.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "says some members' \"death wish prevailed\" despite all efforts",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "self_preservation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "VA",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In her flat Valerie denies having met him and tries to jump from the window; he stops her and telephones Pettingill",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "PE"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "drug"
+   ],
+   "patients": [
+    {
+     "id": "VA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "telephones Pettingill, who gives her a sedative, accuses Rogue of making love to her, and dismisses him",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "fixes a sedative (\"It'll calm you.\")"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "RO"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "learns from the undertaker that Mrs. Hassanover's insurance pays 20,000 dollars to Benz; Ludman's too. He suspects forged policies and a racket",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    7
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "hypnosis",
+    "confinement"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She says that after the sedative Pettingill gave her a post-hypnotic command to kill herself, triggered by music on a tape",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "She says Pettingill threatens to have her committed, using his records"
+    }
+   ],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "shot Pettingill because he went over to the others",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Valerie arrives with a gun: she owns the club and the scheme was hers",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    2,
+    5
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "VA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "VD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "BE",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She means to kill all three and pin it on Van Dermot; there is a struggle. Van Dermot dies",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    13
+   ],
+   "purpose": [
+    "punish",
+    "evade"
+   ],
+   "motive": [
+    "redress",
+    "self_preservation"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "VA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "BE"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "PO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "RO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      },
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Benz tells the police everything, and Rogue's wanted notice is lifted",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

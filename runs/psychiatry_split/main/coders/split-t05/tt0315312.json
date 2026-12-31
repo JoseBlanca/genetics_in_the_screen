@@ -1,0 +1,79 @@
+{
+  "imdb_id": "tt0315312",
+  "acts": {
+    "care": [
+      1,
+      3,
+      14
+    ],
+    "imposed_care": [],
+    "experiment": [],
+    "other_ends": [
+      3,
+      4,
+      13,
+      15,
+      16
+    ],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "mixed",
+    "reason": "Lila is a devoted prison psychiatrist who calms the deluded Marvin, whom an inmate calls \"the finest human being there is\" and who hopes to break the cycle for her patients. But her three years with Baikman, said to be untreatable, breed the obsession that leads him to kill Paul and Jennifer, and her new colleague Kendler is taken in by him."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "Nearest is Baikman's therapy and Mellaril as parole conditions, but nothing shows that he objects."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nothing near it."
+  },
+  "other_ends": {
+    "value": "mixed",
+    "reason": "The assessment and parole meant to return Baikman safely to society fail, and murders follow; the court then sends the wrongly suspected Lila to be evaluated. Against that, her use of a last session to draw the truth out of Baikman works: he says that he did it himself, he is handcuffed, and Kendler and Lila are safe."
+  },
+  "doubts": [
+    "care: negative is the alternative, since the treatment is at the root of the murders.",
+    "other_ends: positive is the alternative, if the last session is what counts most.",
+    "Act 3 has both kinds: it serves the parole decision and is also meant for Baikman's good.",
+    "Act 4: parole with therapy and medication as conditions is reform by the state; care is the alternative, as he agrees.",
+    "Act 15: a warning about a patient to protect his new therapist; care is the alternative.",
+    "Missing from acts.json: Lila questions Baikman with the police listening (other_ends); it achieves little and does not change the value.",
+    "Acts 2 and 11, by Lila's own therapist Dr Burke, are left out: Burke's profession is not stated."
+  ],
+  "adjudication": [
+    {
+      "answer": "other_ends",
+      "coder1": "act 3: care and other_ends",
+      "coder2": "act 3: care",
+      "decision": "act 3: care and other_ends",
+      "reason": "The recommendation serves the authorities' decision on release and is also meant for Baikman's good; an assessment that serves both has both kinds.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "act 4: other_ends",
+      "coder2": "act 4: care",
+      "decision": "act 4: other_ends",
+      "reason": "The correctional and parole authorities release him under conditions in order to reform him, and reform is named under other_ends.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "care",
+      "coder1": "mixed",
+      "coder2": "negative",
+      "decision": "mixed",
+      "reason": "The therapy breeds the obsession behind two murders, which weighs most. But the film gives real weight to its heroine's devoted work: she calms Marvin, hopes to break the cycle, and an inmate calls her 'the finest human being there is'.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "mixed",
+      "coder2": "positive",
+      "decision": "mixed",
+      "reason": "The last session exposes Baikman and protects Kendler and Lila. Against it, the assessment and parole that belong here fail and let him kill, and the innocent Lila is confined for evaluation.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

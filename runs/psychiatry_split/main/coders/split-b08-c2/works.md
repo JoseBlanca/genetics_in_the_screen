@@ -1,0 +1,5 @@
+- tt0335163 Hunger Point (2003): `runs/psychiatry_split/main/packets/tt0335163/`
+- tt0067256 The Case Is Closed, Forget It (1971): `runs/psychiatry_split/main/packets/tt0067256/`
+- tt9249086 The Truth Will Set You Free (And Other Lies) (2019): `runs/psychiatry_split/main/packets/tt9249086/`
+- tt0112883 Don Juan DeMarco (1994): `runs/psychiatry_split/main/packets/tt0112883/`
+- tt5580252 The Mad Whale (2017): `runs/psychiatry_split/main/packets/tt5580252/`

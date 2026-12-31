@@ -1,0 +1,5 @@
+- tt2243399 Manasaare (2009): `runs/psychiatry_split/main/packets/tt2243399/`
+- tt0067256 The Case Is Closed, Forget It (1971): `runs/psychiatry_split/main/packets/tt0067256/`
+- tt0335163 Hunger Point (2003): `runs/psychiatry_split/main/packets/tt0335163/`
+- tt0185371 House on Haunted Hill (1999): `runs/psychiatry_split/main/packets/tt0185371/`
+- tt0684908 Steeling the Show (1983): `runs/psychiatry_split/main/packets/tt0684908/`

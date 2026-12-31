@@ -1,0 +1,1416 @@
+{
+ "title": "Quills",
+ "activity_acts": [
+  1,
+  2,
+  4,
+  5,
+  9,
+  10,
+  11,
+  16,
+  17,
+  19,
+  20
+ ],
+ "participants": [
+  {
+   "id": "MQ",
+   "name": "the Marquis de Sade",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 18,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "CM",
+   "name": "the Abbé de Coulmier",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "other"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 20,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "RC",
+   "name": "Dr. Royer-Collard",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 19,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "MD",
+   "name": "Madeleine LeClerc",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 15,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "WI",
+   "name": "the Marquise, the Marquis's wife",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "NA",
+   "name": "Napoleon",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "DB",
+   "name": "Delbené",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PT",
+   "name": "Royer-Collard's patient before the appointment",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BO",
+   "name": "Bouchon",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 16,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "IN",
+   "name": "the inmates of Charenton",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "population",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "ML",
+   "name": "Madeleine's mother",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "TH",
+   "name": "the inmates' theatre at Charenton",
+   "kind": [
+    "thing"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "not_applicable",
+   "story_end": []
+  },
+  {
+   "id": "ID",
+   "name": "the insane are cured by punishment and restraint"
+  },
+  {
+   "id": "KW",
+   "name": "the publication of the Marquis's asylum writings"
+  },
+  {
+   "id": "KT",
+   "name": "the Marquis's last story"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "confinement"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The Marquis de Sade is confined at Charenton, an asylum run by a priest, the Abbé de Coulmier, on his wife's influence, in place of prison.",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MQ"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "WI"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy",
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "IN",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Coulmier gives him a furnished room, books and writing materials, and encourages him to write as a way of purging his thoughts, not for sale.",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "Coulmier's means are writing, painting, music, theatre, conversation and privileges."
+    },
+    {
+     "slot": "outcomes",
+     "quote": "he reports the Marquis calmer under it"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "heal",
+    "reform"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MQ",
+    "IN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MQ",
+    "MD"
+   ],
+   "agency": "intentional",
+   "act": "conceal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KW",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The laundress Madeleine smuggles his manuscripts to a publisher; the novel Justine sells on the black market",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "encourages him to write as a way of purging his thoughts, not for sale"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MQ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "PT",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He applies an \"aggressive course of treatment\" to a patient",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"This may not be pretty, but it is mercy just the same.\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "PT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "NA"
+   ],
+   "agency": "intentional",
+   "act": "rule",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "RC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "His adviser Delbené proposes instead sending Dr. Royer-Collard, an alienist known for aggressive treatment, to cure him.",
+   "evidence_extra": [
+    {
+     "slot": "agents",
+     "quote": "appointed by the emperor to oversee Charenton"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "control",
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DB"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "warns that Charenton will be shut unless the Marquis is silenced",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "offers chair, leeches and flogging"
+    },
+    {
+     "slot": "motive",
+     "quote": "he favours aggressive treatment, comparing it to training a dog or a stallion"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RC",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ID",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Coulmier rejects a calming chair, leeches and flogging, and obtains the Marquis's promise.",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "\"So he'll learn to fear punishment... rather than to see virtue for its own rewards?\""
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "compassion",
+    "belief"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "MQ"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MQ",
+    "IN"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "RC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The Marquis stages with the inmates a play mocking the marriage",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "spectacle"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "halt",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "TH",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IN",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "during it the inmate Bouchon assaults Madeleine, who strikes him with an iron; Royer-Collard closes the theatre",
+   "evidence_extra": [
+    {
+     "slot": "field",
+     "quote": "\"sounds like a symptom of madness, not a cure.\""
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "harm",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Coulmier takes the quills and ink. The Marquis writes with wine on bed linen and with his blood on his clothes; Coulmier removes the furniture and then the clothing.",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Coulmier, under the threat of closure, strips him of quills, goods and clothes"
+    }
+   ],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "control",
+    "preserve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "RC"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "drug",
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "RC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "The Marquis's wife pays Royer-Collard from her husband's book income for \"treatments\" so that he will be cured or kept in check.",
+   "evidence_extra": [
+    {
+     "slot": "technique_mind",
+     "quote": "takes payment for opiates and restraints"
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "heal",
+    "control"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "WI",
+    "RC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "WI"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "A maid reports Madeleine, who is whipped on Royer-Collard's order until Coulmier offers his own back and says she will be sent away.",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "is whipped on Royer-Collard's order until Coulmier offers his own back and says she will be sent away",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "loves her and holds back"
+    }
+   ],
+   "caused_by": [
+    12
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MD"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "MQ",
+    "IN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "KT",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Before leaving, Madeleine asks for one last story. The Marquis dictates it through a chain of inmates, cell to cell.",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "It excites Bouchon, who breaks out and kills her"
+    }
+   ],
+   "caused_by": [
+    10,
+    13
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MD"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "It excites Bouchon, who breaks out and kills her",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "confinement"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bouchon is shut in an iron figure.",
+   "evidence_extra": [],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "contain",
+    "punish"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "CM"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Coulmier blames the Marquis, learns that Madeleine died a virgin, and cuts out the Marquis's tongue as punishment.",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Says he never expects to sleep again after the punishment"
+    }
+   ],
+   "caused_by": [
+    14,
+    15
+   ],
+   "purpose": [
+    "punish"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "MQ"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MQ",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "dying, he is given the last rites by Coulmier, swallows the crucifix and chokes",
+   "evidence_extra": [],
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 19,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "IN",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "RC",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "wealth",
+       "valence": "benefit",
+       "foresight": "intended"
+      },
+      {
+       "domain": "standing",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Royer-Collard now runs the hospital alone and has made it a press where the inmates print and bind the Marquis's books for profit.",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "Printing as inmate work: introduced by Royer-Collard as his \"policy\""
+    }
+   ],
+   "caused_by": [
+    5,
+    18
+   ],
+   "purpose": [
+    "labour",
+    "acquire"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "RC"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 20,
+   "agents": [
+    "RC"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "confinement"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Coulmier is a prisoner in the Marquis's old cell, begging for paper. Royer-Collard forbids it",
+   "evidence_extra": [],
+   "caused_by": [
+    17
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 21,
+   "agents": [
+    "ML"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Madeleine's mother passes him a quill, ink and paper, and he writes as the Marquis's voice narrates.",
+   "evidence_extra": [],
+   "caused_by": [
+    20
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "CM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "title": "Full Moon High",
+ "activity_acts": [
+  4,
+  5
+ ],
+ "participants": [
+  {
+   "id": "TO",
+   "name": "Tony Walker",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "WO",
+   "name": "the wolf that bites Tony",
+   "kind": [
+    "animal",
+    "supernatural"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "BR",
+   "name": "Dr. Jacob Brand",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "JF",
+   "name": "Jack Flynn",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator",
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "LE",
+   "name": "the man on the ledge",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "FI",
+   "name": "the firefighter at the ledge",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PU",
+   "name": "the pupils who see the film",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "MM",
+   "name": "Miss Montgomery",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "academia",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KW",
+   "name": "that Tony is a werewolf"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "WO"
+   ],
+   "agency": "instinctive",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "Lost in the streets, he is attacked and bitten by a wolf",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "Tony turns into a werewolf and attacks the hijackers"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_applicable"
+   ],
+   "motive": [
+    "drive"
+   ],
+   "success": "not_applicable",
+   "beneficiary": [
+    "not_applicable"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "TO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PU",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "JF",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KW",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "He shows Ricky's film at school; the pupils take it for pornography until they see the change, and Jack arrests him",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "After a night with Miss Montgomery, Tony decides he must be locked up"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "JF"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "the pupils take it for pornography until they see the change, and Jack arrests him",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Tony decides he must be locked up"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "LE",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    },
+    {
+     "id": "FI",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Brand deals with a man threatening to jump from a roof by insulting him; the man attacks him and a firefighter, and they fall (a bystander says \"He shamed him down\")",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "The man on the ledge: \"Can I get another doctor, please?\""
+    },
+    {
+     "slot": "practice_status",
+     "quote": "He belongs to the Ridicule and Insult School of Psychiatry."
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "LE"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KW",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Brand assesses Tony in the county jail, taping the session, and calls him \"deranged\"",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Brought in by Jack Flynn, who expects Brand to work on a werewolf for a percentage"
+    },
+    {
+     "slot": "success",
+     "quote": "then accepts the change (\"Then it's true, a real werewolf\")"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "wealth"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "JF"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Brand asks Tony to sign his body over to science and intends to skin and dissect him",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "asks Tony to sign a paper without reading it; the paper gives Brand his body for science"
+    },
+    {
+     "slot": "success",
+     "quote": "Nothing of the kind is carried out."
+    }
+   ],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "BR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "evidence": "goes in with a hypodermic to put him to sleep so that he can skin him; a shot meant for the wolf hits a camera and Tony escapes",
+   "evidence_extra": [],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "material",
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "BR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "TO"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "a shot meant for the wolf hits a camera and Tony escapes",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "BR"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Brand wants him shot so that he can dissect him, takes Flynn's gun and shoots him",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Tony falls, seems to die and is mourned, then gets up"
+    }
+   ],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "TO",
+    "MM"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "TO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "MM",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "At the end Miss Montgomery has become a werewolf too and asks him to bite her; both howl",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "TO",
+    "MM"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Feedback, split-b01-c1
+
+- **Who counts as a psychiatric institution.** In Zelig the hospital's non-psychiatrist doctors give bodily treatments for a condition of the mind; in Corporal Punishment an orderly on the psychiatric ward sells steroids and tampers with a detox drip. I counted both, the first as `care`, the second as `other_ends`. The sheet could say whether staff who are not psychiatrists, and bodily treatments, count.
+- **Escape as a sign of will.** Werth (Corporal Punishment) breaks out of the ward while psychotic and believing he is on a mission. I took it as resistance and put the same act in `care` and `imposed_care`. It is not clear whether a delusional escape shows refusal of the treatment, nor whether one act covering a whole treatment may be split this way.
+- **`neutral` or `mixed` for small comic scenes.** Ten Days Without Love has a running comic thread of patients, mild mockery and mild warmth, with no result either way. I chose `neutral`; "steady" mockery and "a passing joke" leave a wide middle.
+- **Study of people without trying anything.** The government study in An Unjust Death only observes the subjects. `experiment` asks for "trying something on people", but no other kind fits a study made to know, so I used it.
+- **Recording a treatment.** Filming the sessions in Zelig serves the record, not the patient. I sorted it with the treatment it records, as `imposed_care` because he was not told at first.
+- **Concealment for the patient's good.** In The Skeptic the psychiatrist keeps the patient's past from him. I read "without their knowledge" as covering it.

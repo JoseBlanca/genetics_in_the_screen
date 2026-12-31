@@ -1,0 +1,781 @@
+{
+ "title": "Beyond Therapy",
+ "activity_acts": [
+  2,
+  3,
+  7,
+  11,
+  12
+ ],
+ "participants": [
+  {
+   "id": "PR",
+   "name": "Prudence",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "BR",
+   "name": "Bruce",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 13,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "BO",
+   "name": "Bob",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "ST",
+   "name": "Stuart (Dr. Framingham)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "CH",
+   "name": "Charlotte (Mrs. Wallace)",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "IT",
+   "name": "psychiatrists help people with their lives"
+  },
+  {
+   "id": "IS",
+   "name": "a therapist may have sex with a patient"
+  },
+  {
+   "id": "IH",
+   "name": "homosexuality is a sickness that psychiatry may judge"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "ST",
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    },
+    {
+     "id": "ST",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Prudence has had an affair of \"two lousy nights\" with Stuart; she objects that he cannot be her therapist, and he answers with insults",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "ST",
+    "PR"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bruce and Prudence, two Manhattanites, seek stable relationships with the help of their psychiatrists, Stuart and Charlotte, each of whom suggests that the patient place a personal ad",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "Prudence, of Stuart: \"He's a terrible therapist.\""
+    },
+    {
+     "slot": "technique_mind",
+     "quote": "Stuart calls her names and writes down \"You are a fag hag\""
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Psychotherapy, individual and group: ordinary"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "PR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bruce and Prudence, two Manhattanites, seek stable relationships with the help of their psychiatrists, Stuart and Charlotte, each of whom suggests that the patient place a personal ad",
+   "evidence_extra": [
+    {
+     "slot": "outcomes",
+     "quote": "The second meeting comes from the revised ad"
+    },
+    {
+     "slot": "technique_mind",
+     "quote": "Charlotte confuses words and shows Bruce a child's drawing"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal",
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "ST",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Prudence to Stuart: \"Obviously you can't be my therapist after we've had an affair.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "PR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IS",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "When told it is wrong for therapists and patients: \"Not in California.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "pleasure"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "ST"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "ST"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Prudence goes to Stuart (\"Dr. Framingham\"), who tries to get her to have sex with him",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "she objects that he cannot be her therapist, and he answers with insults"
+    }
+   ],
+   "caused_by": [
+    2,
+    5
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "pleasure"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "ST"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Charlotte questions Bob about his sex life with Bruce and calls gay people \"sick\"; Bob accuses her of being one of those who have oppressed gays",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "Bruce takes Bob to Charlotte (\"Mrs. Wallace\") without an appointment"
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "BR"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Charlotte questions Bob about his sex life with Bruce and calls gay people \"sick\"",
+   "evidence_extra": [],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IH",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Bob: \"It's people like you who've oppressed gays for centuries.\"",
+   "evidence_extra": [],
+   "caused_by": [
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "BO"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "CH",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the restaurant Bob fires a starter's pistol",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "Prudence comes to dinner at Bruce's flat, where Bob is jealous"
+    }
+   ],
+   "caused_by": [
+    7
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "jealousy"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "CH"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "BO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Charlotte, unhurt, tells him that drawing his toy pistol \"is the beginning of mental health\"",
+   "evidence_extra": [],
+   "caused_by": [
+    10
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "BO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy",
+    "drug"
+   ],
+   "patients": [
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Stuart follows Prudence there, says he will give her a sedative and drive her home; she ends the therapy, and Bruce tells him to leave",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    6
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "PR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "BR",
+    "PR"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "PR",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Bruce asks Prudence to marry him and she says yes",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    3,
+    12
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "BR",
+    "PR"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

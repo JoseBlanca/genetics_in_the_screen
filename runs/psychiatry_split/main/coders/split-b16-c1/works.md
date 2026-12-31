@@ -1,0 +1,5 @@
+- tt0067601 The Possession of Joel Delaney (1972): `runs/psychiatry_split/main/packets/tt0067601/`
+- tt4560970 Showdown (2015): `runs/psychiatry_split/main/packets/tt4560970/`
+- tt6318608 Nightwatch: Demons Are Forever (2023): `runs/psychiatry_split/main/packets/tt6318608/`
+- tt0896815 Missing (2008): `runs/psychiatry_split/main/packets/tt0896815/`
+- tt0094910 The Couch Trip (1988): `runs/psychiatry_split/main/packets/tt0094910/`

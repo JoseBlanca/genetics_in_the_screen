@@ -1,0 +1,23 @@
+{
+  "imdb_id": "tt4459156",
+  "acts": {"care": [1, 14], "imposed_care": [2, 3, 6, 9, 11, 17], "experiment": [14], "other_ends": [3, 15], "not_sorted": [5]},
+  "care": {"value": "positive", "reason": "The doctor who consults short-term patients about their drugs reports improvement and a better relationship with them: 'they only keep taking their medication if they trust their doctors'. This is the psychiatry the film argues for, a dialogue that helps doctors 'better perform their true role... as healers'."},
+  "imposed_care": {"value": "negative", "reason": "Eleanor is drugged under threat of needles, given Mellaril although her bladder was known to be damaged, held down, injected and locked in. Colette calls it 'a form of chemical rape', and the story backs the lawsuit that wins patients the right to consent; the claim that the drugs are the only effective treatment is the losing side's."},
+  "experiment": {"value": "positive", "reason": "The one trial, a doctor who 'experimented with' the Riese decision on short-term patients, reports improvement and a better relationship between doctor and patient, and it supports the heroines' cause."},
+  "other_ends": {"value": "negative", "reason": "Force used to control 'a very explosive patient' who protests, locked in a room where she cannot get to the bathroom, and a note that she was medicated for being sarcastic, are presented as abuse. Later the gravely ill Eleanor is put in the psychiatric wing because 'they don't like mental patients'."},
+  "doubts": [
+    "Act 3 has two kinds: treatment by force, and control of a patient who protests; imposed_care alone is the alternative.",
+    "Acts 9, 11 and 17 are court rulings, sorted by what they are about (drugging without consent); not_sorted is the alternative.",
+    "Act 14 has two kinds: care, and the trial of a new practice whose result is reported; care alone, with experiment not_shown, is the alternative.",
+    "Act 15, not in activity_acts, added to other_ends: a bodily ill former patient is put in the psychiatric wing out of dislike; it could be seen as a general hospital's act and left out.",
+    "Act 6: the release takes the kind of the stay it ends, which had become involuntary; care is the alternative.",
+    "Act 5 is by a lawyer who fights the hospital from outside, so not_sorted; the tying down of Karen that it ends has no act of its own and is counted as imposed_care.",
+    "That the forced drugs killed Eleanor is said only by a reviewer; the value does not depend on it."
+  ],
+  "adjudication": [
+    {"answer": "imposed_care", "coder1": "acts 9, 11, 17: imposed_care", "coder2": "acts 9, 11, 17: not_sorted", "decision": "acts 9, 11, 17: imposed_care", "reason": "Stopping or allowing takes the kind of what it is about, here drugging patients without their consent. The exception is for those who fight psychiatry from outside, and a court that rules on it is not one of them.", "sheet_settles_it": "no"},
+    {"answer": "experiment", "coder1": "act 14: not in this kind", "coder2": "act 14: experiment, besides care", "decision": "act 14: experiment, besides care", "reason": "The files say that the new practice is being 'experimented with' by a doctor who tries it on patients and reports the result, which is trying out a method as well as caring.", "sheet_settles_it": "no"},
+    {"answer": "experiment", "coder1": "not_shown", "coder2": "positive", "decision": "positive", "reason": "With act 14 in this kind it is shown; its only results are improvement and a better relationship with the patients, and the film uses it for the side it backs.", "sheet_settles_it": "yes"},
+    {"answer": "other_ends", "coder1": "act 15: not listed", "coder2": "act 15: other_ends", "decision": "act 15: other_ends", "reason": "A psychiatric wing is used to keep a bodily ill woman out of the medical wing because 'they don't like mental patients', an end that is neither her good nor knowledge.", "sheet_settles_it": "no"}
+  ]
+}

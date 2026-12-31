@@ -1,0 +1,785 @@
+{
+ "title": "Disrupted",
+ "activity_acts": [
+  1,
+  2,
+  6,
+  9
+ ],
+ "participants": [
+  {
+   "id": "DO",
+   "name": "Dr. Dornan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "independent",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "BA",
+   "name": "Graham Baxter",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "captivity"
+    }
+   ]
+  },
+  {
+   "id": "VI",
+   "name": "Vivian",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "SO",
+   "name": "Sofia",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "AN",
+   "name": "Anthony Abetemarco",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 11,
+     "fate": "gain"
+    }
+   ]
+  },
+  {
+   "id": "ER",
+   "name": "Erin Reagan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "legal"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "MD",
+   "name": "Madeline",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": [
+    {
+     "action": 3,
+     "fate": "death"
+    }
+   ]
+  },
+  {
+   "id": "OT",
+   "name": "the other person Baxter stabs",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "SU",
+   "name": "the surgeons and nurses who treat Dornan",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor",
+    "nurse_midwife"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "FL",
+   "name": "Detective Fleming",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KB",
+   "name": "who the attacker is, his illness and his fixation on other patients"
+  },
+  {
+   "id": "KV",
+   "name": "why Vivian sees the psychiatrist"
+  },
+  {
+   "id": "PC",
+   "name": "psychiatric confidentiality"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_stated"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the hospital Dornan says the man, Graham Baxter, is her patient, came to her months ago saying people were plotting against him, has schizophrenia, and has taken files after fixating on other patients",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "started accusing her of reading his thoughts"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "BA"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_stated"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Vivian consults Dornan about her daughter",
+   "evidence_extra": [
+    {
+     "slot": "beneficiary",
+     "quote": "she was seeing Dornan about Sofia's behaviour, not to move away"
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "VI",
+    "SO"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "MD",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "life",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Baxter takes patient files, attacks Dornan and her secretary and another person, and is caught",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "The secretary, Madeline, dies; Dornan goes into surgery"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "acquire"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "SU"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "The secretary, Madeline, dies; Dornan goes into surgery",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "What happens to Baxter after arrest, and to Dornan after surgery, is not told."
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "DO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "ER"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PC",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Erin Reagan, an assistant district attorney, tells Anthony no psychiatrist will break confidentiality to an ex-husband",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "DO"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "AN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At the hospital Dornan says the man, Graham Baxter, is her patient, came to her months ago saying people were plotting against him, has schizophrenia, and has taken files after fixating on other patients",
+   "evidence_extra": [
+    {
+     "slot": "defies",
+     "quote": "Cites confidentiality (\"He's my patient\") but says what she knows of Baxter when pressed"
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "BA"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "OT",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "He has stabbed someone else; Vivian's file is among those taken",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "AN"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "SO",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Anthony interferes with Detective Fleming's investigation and takes Vivian and Sofia to his own home, then, since Vivian gave him as her emergency contact, to Erin's",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "And if this psycho has her address, she's at risk"
+    }
+   ],
+   "caused_by": [
+    3,
+    6,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "VI",
+    "SO"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "VI"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "KV",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "ER",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Vivian tells Erin she was seeing Dornan about Sofia's behaviour, not to move away",
+   "evidence_extra": [],
+   "caused_by": [
+    2,
+    8
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "FL"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "BA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Fleming catches Baxter, and Anthony and Vivian agree to be more open with each other",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "contain"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "AN",
+    "VI"
+   ],
+   "agency": "intentional",
+   "act": "accept",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "AN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    },
+    {
+     "id": "VI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Fleming catches Baxter, and Anthony and Vivian agree to be more open with each other",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "bond"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "AN",
+    "VI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

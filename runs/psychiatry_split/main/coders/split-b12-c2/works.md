@@ -1,0 +1,5 @@
+- tt5017936 Prodigy (2017): `runs/psychiatry_split/main/packets/tt5017936/`
+- tt1186818 Paper Covers Rock (2008): `runs/psychiatry_split/main/packets/tt1186818/`
+- tt0063515 Rogue's Gallery (1968): `runs/psychiatry_split/main/packets/tt0063515/`
+- tt7583968 Night Howl (2017): `runs/psychiatry_split/main/packets/tt7583968/`
+- tt5989336 The Manor (2018): `runs/psychiatry_split/main/packets/tt5989336/`

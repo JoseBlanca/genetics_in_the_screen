@@ -1,0 +1,1064 @@
+{
+ "title": "Marionette",
+ "activity_acts": [
+  1,
+  2,
+  4,
+  8,
+  9,
+  10,
+  18,
+  19
+ ],
+ "participants": [
+  {
+   "id": "MW",
+   "name": "Dr. Marianne Winter",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "MY",
+   "name": "Manny",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "not_applicable"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "MV",
+   "name": "Dr. Albert McVittie",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": [
+    {
+     "action": 12,
+     "fate": "freedom"
+    }
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Dr. Mandelbaum",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician",
+    "authority"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "KI",
+   "name": "Kieran",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "JO",
+   "name": "Josh, Marianne's husband",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "PK",
+   "name": "what Manny is and whether he controls what happens"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "MV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "McVittie treated Manny, became obsessed, was sectioned and held in a mental hospital [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MY"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "confinement"
+   ],
+   "patients": [
+    {
+     "id": "MV",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "Sectioning McVittie is presented as an accomplished fact [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "yes",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "A man, the child psychiatrist Dr. McVittie, shouts \"Get out of my head\" and sets fire to himself [dialogue] [enrich_3].",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Marianne sees him in sessions, reads his drawings, seeks his records, visits his foster home, and at last abducts him [dialogue]",
+   "evidence_extra": [
+    {
+     "slot": "instigator",
+     "quote": "assigns, supervises and sends Marianne on leave [dialogue]."
+    },
+    {
+     "slot": "practice_status",
+     "quote": "Sessions, case files, records requests and case meetings are routine clinic work [dialogue]."
+    }
+   ],
+   "caused_by": [
+    1,
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MY"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "MA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "MY"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Manny, a ten-year-old who draws accidents and says he can \"make things happen\", including her [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    4
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A caller tells her to kill the boy before he kills her; Mandelbaum says it is McVittie, now institutionalised [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    4
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dismisses the strange call and McVittie's last notes, advises a fresh start with the patient, and later tells Marianne to take a break [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Treats Corinna and Manny, investigates his past, ends up holding him at gunpoint [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "A record says Manny was found malnourished after his mother's death, and Mo says McVittie set fire to himself on the mental hospital roof [dialogue]."
+    }
+   ],
+   "caused_by": [
+    5,
+    6
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "source",
+     "consent": "coerced",
+     "outcomes": []
+    },
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Manny draws Kieran drowning. Marianne shouts at the boy to make him explain [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "Later she threatens to take his drawing things away and shouts at him to talk [dialogue]."
+    }
+   ],
+   "caused_by": [
+    5,
+    8
+   ],
+   "purpose": [
+    "know",
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "MA"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MW",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "foreseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Mandelbaum, head of the clinic, tells her to take a break after the complaint and the smell of alcohol [dialogue]",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "obligation"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 11,
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "MW",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She visits McVittie in the mental hospital, who says Manny controls everything and tells her to kill him; he then gets away [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "inform",
+    "protect"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 12,
+   "agents": [
+    "MV"
+   ],
+   "agency": "intentional",
+   "act": "free",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MV",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "She visits McVittie in the mental hospital, who says Manny controls everything and tells her to kill him; he then gets away [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MV"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 13,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "KI",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "Trying to save Kieran, she unmoors the boat without knowing he is aboard, and he drowns or nearly drowns [enrich_2] [enrich_1].",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "KI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 14,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "confine",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "affected",
+     "consent": "overridden",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "harm",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "She takes Manny to a warehouse with a gun, demands her old life back while police surround them, and fires [dialogue] [enrich_1].",
+   "evidence_extra": [],
+   "caused_by": [
+    11,
+    13
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "redress"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "MW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 15,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "asks questions and waits; later she takes him at gunpoint and shoots [dialogue] [enrich_1].",
+   "evidence_extra": [],
+   "caused_by": [
+    14
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "MW"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 16,
+   "agents": [
+    "MY"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "MW",
+     "role": "affected",
+     "consent": "unaware",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "benefit",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Manny says it was a test that she failed and offers a last chance; he says her call caused Josh to fall downstairs, and news comes of a storm and a collapsed roof at home [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "She wakes in hospital after the car accident: Josh is alive and the other driver died [dialogue]."
+    }
+   ],
+   "caused_by": [
+    15
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "MY"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 17,
+   "agents": [
+    "MY"
+   ],
+   "agency": "contested",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "JO",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "body",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "Manny says it was a test that she failed and offers a last chance; he says her call caused Josh to fall downstairs, and news comes of a storm and a collapsed roof at home [dialogue].",
+   "evidence_extra": [],
+   "caused_by": [
+    16
+   ],
+   "purpose": [
+    "control"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "MY"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 18,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "PK",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In a session with a doctor she says none of this is real and that all exist in the mind of a ten-year-old who, after losing both parents, built a world he controls [dialogue] [enrich_2].",
+   "evidence_extra": [],
+   "caused_by": [
+    16,
+    17
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "yes",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 19,
+   "agents": [
+    "MW"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "talking_therapy"
+   ],
+   "patients": [
+    {
+     "id": "MY",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "As a voice in Manny's head she offers to help him come out into the world [dialogue].",
+   "evidence_extra": [
+    {
+     "slot": "motive",
+     "quote": "She begs him to leave her alone, then sees that he needs her [dialogue]."
+    }
+   ],
+   "caused_by": [
+    18
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "compassion"
+   ],
+   "success": "unresolved",
+   "beneficiary": [
+    "MY"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

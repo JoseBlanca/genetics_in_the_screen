@@ -1,0 +1,5 @@
+- tt0315312 Borderline (2002): `runs/psychiatry_split/main/packets/tt0315312/`
+- tt0095689 La mort mystérieuse de Nina Chéreau (1988): `runs/psychiatry_split/main/packets/tt0095689/`
+- tt0038202 A Friend Will Come Tonight (1946): `runs/psychiatry_split/main/packets/tt0038202/`
+- tt0661032 Trouble in Mind (1993): `runs/psychiatry_split/main/packets/tt0661032/`
+- tt0061409 Creature with the Blue Hand (1967): `runs/psychiatry_split/main/packets/tt0061409/`

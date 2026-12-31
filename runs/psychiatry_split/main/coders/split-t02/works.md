@@ -1,0 +1,5 @@
+- tt0056428 Der rote Rausch (1962): `runs/psychiatry_split/main/packets/tt0056428/`
+- tt11833724 Episode #1.1 (2021): `runs/psychiatry_split/main/packets/tt11833724/`
+- tt5169112 The Scorpion and the Frog (2016): `runs/psychiatry_split/main/packets/tt5169112/`
+- tt9364264 Disrupted (2019): `runs/psychiatry_split/main/packets/tt9364264/`
+- tt0747915 The Violet Hour (1982): `runs/psychiatry_split/main/packets/tt0747915/`

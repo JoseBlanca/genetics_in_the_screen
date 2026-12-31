@@ -1,0 +1,5 @@
+- tt0120001 Regeneration (1997): `runs/psychiatry_split/main/packets/tt0120001/`
+- tt12045640 Episode #1.9 (2020): `runs/psychiatry_split/main/packets/tt12045640/`
+- tt3832126 Crazy Famous (2017): `runs/psychiatry_split/main/packets/tt3832126/`
+- tt0407236 Lunacy (2005): `runs/psychiatry_split/main/packets/tt0407236/`
+- tt9364264 Disrupted (2019): `runs/psychiatry_split/main/packets/tt9364264/`

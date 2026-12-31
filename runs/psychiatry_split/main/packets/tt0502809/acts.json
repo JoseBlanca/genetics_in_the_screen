@@ -1,0 +1,638 @@
+{
+ "title": "Voices Carry",
+ "activity_acts": [
+  2,
+  3,
+  5,
+  9
+ ],
+ "participants": [
+  {
+   "id": "GN",
+   "name": "Gary Navarro",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "OS",
+   "name": "Dr. Ostman",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "not_stated",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "NT",
+   "name": "NTAC",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority",
+    "investigator"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "NS",
+   "name": "the National Security Agency",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "organisation",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "civil_government",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "CC",
+   "name": "the staff of the 4400 Center",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "community",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "JC",
+   "name": "Jordan Collier",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "authority"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "community",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "DP",
+   "name": "Ian Dravitt's people",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "operative"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "criminal",
+   "narrative_role": "antagonist",
+   "story_end": []
+  },
+  {
+   "id": "KG",
+   "name": "that Gary reads minds"
+  },
+  {
+   "id": "PD",
+   "name": "antipsychotic drugs"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "not_stated"
+   ],
+   "agency": "not_stated",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      },
+      {
+       "domain": "standing",
+       "valence": "harm",
+       "foresight": "not_applicable"
+      }
+     ]
+    }
+   ],
+   "evidence": "begins to hear the thoughts of everyone around him, shouts at teammates and is stopped from practice",
+   "evidence_extra": [],
+   "caused_by": [],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "OS"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "drug"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "a Dr. Ostman gives him haloperidol, which quiets the noise",
+   "evidence_extra": [
+    {
+     "slot": "success",
+     "quote": "\"IT CALMED HIM DOWN,QUIETED THE NOISE SOME.\""
+    },
+    {
+     "slot": "consent",
+     "quote": "asks to have it taken away"
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "NT"
+   ],
+   "agency": "intentional",
+   "act": "use",
+   "technique_mind": [
+    "drug"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "coerced",
+     "outcomes": []
+    }
+   ],
+   "evidence": "A small transmitter is put under the skin behind his ear, he is given two weeks of haloperidol, and he is promised he will be \"fixed\"",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "NTAC decides to use him as a spy: to go into Jordan Collier's 4400 Center and learn what Collier wants with Ian Dravitt, an arms dealer"
+    },
+    {
+     "slot": "consent",
+     "quote": "\"AND WE'LL HELP HIM. / BUT HE'S GOT TO HELP US FIRST.\""
+    },
+    {
+     "slot": "success",
+     "quote": "They learn that Collier was to pay $30 million for a coup in São Tomé"
+    }
+   ],
+   "caused_by": [
+    2
+   ],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "NT"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "CC"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "PD",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "\"TAKING ANYTHING THAT SUPPRESSES YOUR NATURAL OPENNESS / IS COUNTERINTUITIVE TO OUR PROGRAM\"",
+   "evidence_extra": [],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "enhance"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "CC"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "drug"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": [
+      {
+       "domain": "mind",
+       "valence": "harm",
+       "foresight": "unforeseen"
+      }
+     ]
+    }
+   ],
+   "evidence": "His pills are taken away by the staff, who say such drugs suppress openness; the voices return",
+   "evidence_extra": [
+    {
+     "slot": "foresight",
+     "quote": "At the Center he poses as a returnee with no ability"
+    },
+    {
+     "slot": "consent",
+     "quote": "\"I NEED MY HALOPERIDOL.\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "relieve"
+   ],
+   "motive": [
+    "belief"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "GN"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DP",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "KG",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Caught spying and later asking for Collier, he lets out that he reads minds",
+   "evidence_extra": [],
+   "caused_by": [
+    5
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DP"
+   ],
+   "agency": "intentional",
+   "act": "damage",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Dravitt's people threaten him, and NTAC agents go in, armed, and take him out",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    6
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "NT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "liberty",
+       "valence": "benefit",
+       "foresight": "intended"
+      }
+     ]
+    }
+   ],
+   "evidence": "NTAC agents go in, armed, and take him out",
+   "evidence_extra": [],
+   "caused_by": [
+    3,
+    7
+   ],
+   "purpose": [
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "NT"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "not_stated"
+   ],
+   "patients": [
+    {
+     "id": "GN",
+     "role": "affected",
+     "consent": "agreed",
+     "outcomes": []
+    }
+   ],
+   "evidence": "NTAC then says the National Security Agency wants Gary for an operation of its own; an agent objects that Gary was given their word",
+   "evidence_extra": [
+    {
+     "slot": "act",
+     "quote": "\"YOU GUYS PROMISED TO HELP, / BUT YOU CAN'T DO THAT,CAN YOU?\""
+    }
+   ],
+   "caused_by": [
+    3
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "NS"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "GN"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NT",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Gary tells them never to use him again",
+   "evidence_extra": [],
+   "caused_by": [
+    9
+   ],
+   "purpose": [
+    "evade"
+   ],
+   "motive": [
+    "liberty"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "GN"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

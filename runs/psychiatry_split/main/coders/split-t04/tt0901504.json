@@ -1,0 +1,74 @@
+{
+  "imdb_id": "tt0901504",
+  "acts": {
+    "care": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "imposed_care": [],
+    "experiment": [],
+    "other_ends": [
+      10
+    ],
+    "not_sorted": [
+      9,
+      12
+    ]
+  },
+  "care": {
+    "value": "negative",
+    "reason": "The talks begin kindly (\"Whenever you feel ready\") and bring out the abuse by her father, but they relieve nothing: Roslyn calls Clement \"fucking useless\", and what she confides leads to the last session, where it is turned against her. The psychiatrist turns out to be the dead doctor of \"unorthodox\" ways who admitted her as a child, and that admission survives only as a file that discredits her."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "The nearest is Clement pressing his interpretation on Roslyn while she begs him to stop, but what he presses for is that she never have children, not her own good; the files do not say that she resisted her admission as a child."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nothing near it; Clement records the talks, but the files show no wish to learn or prove something by them."
+  },
+  "other_ends": {
+    "value": "negative",
+    "reason": "Clement uses what she confided to tell her that her mother wanted her dead and that \"you must never be allowed to have children\", going on while she begs him to stop. It is staged as a cruel assault in the climax, and she is left in terror and despair."
+  },
+  "doubts": [
+    "10: not in activity_acts; sorted because the psychiatrist does it to his patient with what she confided. other_ends because its end is to keep her from having children (the act's purpose is 'protect'); it could be imposed_care if read as a forced interpretation for her own insight.",
+    "2, 3: the files do not state the end of the childhood evaluation and admission, which came after she killed her father; taken as ordinary assessment and keeping of a patient, they could be not_sorted or serve the court (other_ends).",
+    "care: could be mixed, since the sessions are gentle at first and bring out her past; no relief is told.",
+    "Clement may be a ghost or imagined by Roslyn, so his sessions weigh less as events than as a view of psychiatry.",
+    "The baths that once calmed restless patients are only seen and mentioned; not judged.",
+    "Act 11: Beth tells of Clement's admission of Roslyn (act 3), so it takes its kind, care; she does not fight psychiatry.",
+    "Acts 9 and 12: a detective using the file to discount her, and Roslyn attacking the files, are by people outside psychiatry; not_sorted."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "negative (act 11 in care)",
+      "coder2": "negative (act 11 in not_sorted)",
+      "decision": "negative (act 11 in care)",
+      "reason": "Only the kind of act 11 differs. Telling takes the kind of what it is about, here Clement's admission of the child and his ways with patients.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "negative (act 10)",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "Act 10 is not for Roslyn's own good: Clement says she must never have children because she would carry on the cycle of abuse. No other act is shown to be against her will.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "not_shown",
+      "coder2": "negative (act 10)",
+      "decision": "negative (act 10)",
+      "reason": "The end shown is to protect others from her, which the sheet places in other_ends. It is played as cruelty while she begs him to stop.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

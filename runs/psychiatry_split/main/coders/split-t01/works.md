@@ -1,0 +1,5 @@
+- tt0086637 Zelig (1983): `runs/psychiatry_split/main/packets/tt0086637/`
+- tt2069189 An Unjust Death (2012): `runs/psychiatry_split/main/packets/tt2069189/`
+- tt0276863 Ten Days Without Love (2001): `runs/psychiatry_split/main/packets/tt0276863/`
+- tt8806104 The Dead Center (2018): `runs/psychiatry_split/main/packets/tt8806104/`
+- tt0058468 Die Physiker (1964): `runs/psychiatry_split/main/packets/tt0058468/`

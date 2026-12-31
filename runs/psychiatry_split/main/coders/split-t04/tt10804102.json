@@ -1,0 +1,56 @@
+{
+  "imdb_id": "tt10804102",
+  "acts": {
+    "care": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "imposed_care": [],
+    "experiment": [],
+    "other_ends": [],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "negative",
+    "reason": "Psychiatry gives Randall one label after another (deaf, retarded, schizophrenic, autistic) and no help: David himself says 'We just don't know enough yet'. What it offers, Bettelheim's theory and school, blames the mother and would part her from her son, and the notes and the theory hurt Lainey and feed the quarrel that ends the marriage; Nina looks back with irony on the 'Priests of the Mind'. David's good manner at work (a relative thanks him for his kindness, he praises the nurses) is a small counterweight."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "The nearest is David's journal, which notes Lainey as well as Randall without her knowledge, but she is not his patient and it is not done for her treatment."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nothing near it; Bettelheim's 'breakthrough work' is only mentioned."
+  },
+  "other_ends": {
+    "value": "not_shown",
+    "reason": "The nearest is David's wish to send Randall away, partly to relieve the family, but he presents it as the help the boy needs and it is not carried out."
+  },
+  "doubts": [
+    "care: the alternative is mixed, since David's case for qualified help is sincere and has some weight, and his hospital work is shown as kind.",
+    "Act 2: the journal serves David's own understanding more than treatment; sorted as care for Randall, though Lainey was unaware of being noted (imposed_care possible).",
+    "Act 6 is the mother's refusal of the residential school; it takes the kind of the treatment it stops.",
+    "Missing from acts.json: David teaches trainee doctors about a manic-depressive patient, and was kind over a relative's senile parent; both judged under care.",
+    "Act 3 is left out: David argues with his wife, who is not his patient, over a theory; its harm is weighed under care."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "mixed",
+      "coder2": "negative",
+      "decision": "negative",
+      "reason": "The labels that change without helping Randall and the theory that blames Lainey and would part her from him weigh on the whole part. David's kindness at work is a scene or two, and his plea for qualified help is sincere but brings no good; together they stay under a third.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "negative (acts 2, 3)",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "Lainey is David's wife and not his patient ('as though we're your damn patients!'), and his notes are to organize his thoughts, not to treat her. Act 3 is an argument between parents, not something done to a patient.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

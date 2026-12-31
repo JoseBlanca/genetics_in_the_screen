@@ -1,0 +1,5 @@
+- tt10804102 Part I (1993): `runs/psychiatry_split/main/packets/tt10804102/`
+- tt1186818 Paper Covers Rock (2008): `runs/psychiatry_split/main/packets/tt1186818/`
+- tt0091444 I Like Bats (1985): `runs/psychiatry_split/main/packets/tt0091444/`
+- tt0901504 Psych:9 (2010): `runs/psychiatry_split/main/packets/tt0901504/`
+- tt0142431 Khamoshi (1969): `runs/psychiatry_split/main/packets/tt0142431/`

@@ -1,0 +1,5 @@
+- tt0058468 Die Physiker (1964): `runs/psychiatry_split/main/packets/tt0058468/`
+- tt0780606 Shock to the System (2006): `runs/psychiatry_split/main/packets/tt0780606/`
+- tt15825188 What Remains (2022): `runs/psychiatry_split/main/packets/tt15825188/`
+- tt0099173 Brain Dead (1990): `runs/psychiatry_split/main/packets/tt0099173/`
+- tt8806104 The Dead Center (2018): `runs/psychiatry_split/main/packets/tt8806104/`

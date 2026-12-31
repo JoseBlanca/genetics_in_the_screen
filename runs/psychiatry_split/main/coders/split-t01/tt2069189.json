@@ -1,0 +1,62 @@
+{
+  "imdb_id": "tt2069189",
+  "acts": {
+    "care": [
+      5,
+      6
+    ],
+    "imposed_care": [],
+    "experiment": [
+      1
+    ],
+    "other_ends": [
+      2,
+      3,
+      4,
+      9,
+      12
+    ],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "positive",
+    "reason": "In a small side strand, Lloyd notices that Julianne's cheerfulness comes from dropping her medication, says he is concerned and objects to her self-medicating; she tells him he is sweet and cares. His concern is presented as kind and well-founded, and nothing bad is told of the medication itself."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "The nearest is the recommended commitment and drugging of Damien, but its declared end is to stop a killer, not to do him good."
+  },
+  "experiment": {
+    "value": "neutral",
+    "reason": "The government study of the criminal mind, in which the young Lloyd studied Damien and Brent, is an ordinary past assignment that explains how he knows them; no good or harm of it and no view of it is told."
+  },
+  "other_ends": {
+    "value": "positive",
+    "reason": "Lloyd told the court that Damien had to be institutionalised and drugged, \"the only way you could stop someone with a drive to kill\". He was not heeded, and Damien escapes from an ordinary prison and kills, Charlie among others; the story backs Lloyd's \"Nobody believed me when I said Damien should be institutionalized. Please believe me now\"."
+  },
+  "doubts": [
+    "Acts 3 and 12 (the recommendation at the trial and its repetition after Charlie's death) are not in activity_acts; added as the psychiatric opinion itself, given to protect others.",
+    "Act 1 (the government study) is not in activity_acts; added as experiment, though nothing is said to be tried on the men and Lloyd's profession is not stated in the episode.",
+    "care: neutral is the alternative, since the strand is very small and no result is told.",
+    "other_ends: mixed is the alternative, for \"My diagnosis was wrong on every account\", read here as said in anger at gunpoint.",
+    "Act 4 is the confinement that was not carried out; the harm comes from its absence."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "neutral",
+      "coder2": "positive",
+      "decision": "positive",
+      "reason": "The act is small, but the episode takes a view of it: Lloyd reads her cheerfulness as the effect of stopping the medication, is concerned for her, and she tells him he is sweet and cares. Nothing bad is set against it.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "act 12 not included",
+      "coder2": "act 12 included",
+      "decision": "act 12 included",
+      "reason": "In act 12 Lloyd repeats his psychiatric recommendation to confine Damien for the safety of others, so it takes the kind of what it is about, like act 3, which both added. The value is positive in both answers.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

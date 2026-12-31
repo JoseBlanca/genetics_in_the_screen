@@ -1,0 +1,61 @@
+{
+  "imdb_id": "tt0896815",
+  "acts": {
+    "care": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13
+    ],
+    "imposed_care": [],
+    "experiment": [],
+    "other_ends": [
+      9
+    ],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "mixed",
+    "reason": "The hospital brings Gao out of her 'world of her own': her tests are back to normal and she goes home. Against this, the amobarbital hypnosis that Tang warned 'could be very damaging' fails and brings loss of control and the onset of the visions, Simon is not helped, and full recovery is put at 20%. The film's voices call medication 'still very primitive' and say 'Medicine can't keep up with man's problems'."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "Nearest are Xiao Kai's 'Being unstable doesn't mean I need medication' about the tranquillisers Gao prescribed, and Gao's stay in hospital, but the files show nobody treated by force, by deceit or against a refusal."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nearest is the hypnosis with amobarbital, a known procedure given at her request to recover her memory; healing mental illness by diving is only a wish of Gao's."
+  },
+  "other_ends": {
+    "value": "neutral",
+    "reason": "Gao asks her patient Simon, \"Can you help me?\", to see her dead boyfriend. He agrees, and she does see ghosts; the files show no harm that the film ties to her request and no view of it as an abuse."
+  },
+  "doubts": [
+    "Act 9 is not in activity_acts: Gao uses her patient Simon for an end of her own; he agrees. other_ends: mixed is the alternative.",
+    "Act 6 is not in activity_acts: Tang's warning to Gao before the hypnosis is part of her care.",
+    "care: negative is the alternative, given the failed hypnosis and the lines on the limits of psychiatry.",
+    "The summary mentions tranquillisers prescribed to Xiao Kai, missing from acts.json; a mere mention, not judged.",
+    "The hypnosis and Simon's treatment may belong to Gao's fantasy; given less weight than the hospital stay."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "act 6: care",
+      "coder2": "act 6: left out",
+      "decision": "act 6: care",
+      "reason": "Tang, the psychiatrist who treats Gao, warns her for her own good before the hypnosis; a telling takes the kind of what it is about.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "mixed",
+      "coder2": "neutral",
+      "decision": "neutral",
+      "reason": "Simon agrees, the files tie no notable harm to Gao's request, and they give no view of it as an abuse. The ghost's comfort is not presented as a good of using a patient.",
+      "sheet_settles_it": "no"
+    }
+  ]
+}

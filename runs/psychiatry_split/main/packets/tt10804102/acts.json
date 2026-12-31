@@ -1,0 +1,658 @@
+{
+ "title": "Part I",
+ "activity_acts": [
+  1,
+  2,
+  6,
+  7
+ ],
+ "participants": [
+  {
+   "id": "DA",
+   "name": "David Eberlin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "psychiatrist"
+   ],
+   "affiliation": "medical_institution",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "LA",
+   "name": "Lainey Eberlin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": [
+    {
+     "action": 10,
+     "fate": "loss"
+    }
+   ]
+  },
+  {
+   "id": "RA",
+   "name": "Randall Eberlin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "NI",
+   "name": "Nina Eberlin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "protagonist",
+   "story_end": []
+  },
+  {
+   "id": "MK",
+   "name": "Mack Eberlin",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "single",
+   "expertise": [
+    "lay"
+   ],
+   "profession": [
+    "not_applicable"
+   ],
+   "affiliation": "not_applicable",
+   "narrative_role": "supporting",
+   "story_end": []
+  },
+  {
+   "id": "DX",
+   "name": "the doctors who diagnosed Randall",
+   "kind": [
+    "human"
+   ],
+   "collectivity": "group",
+   "expertise": [
+    "clinician"
+   ],
+   "profession": [
+    "doctor"
+   ],
+   "affiliation": "unknown",
+   "narrative_role": "minor",
+   "story_end": []
+  },
+  {
+   "id": "KR",
+   "name": "what is wrong with Randall"
+  },
+  {
+   "id": "IB",
+   "name": "autism comes from the mother's rejection, and parting the child from her cures him"
+  },
+  {
+   "id": "IP",
+   "name": "psychiatry knows what an autistic child has and can help him"
+  }
+ ],
+ "acts": [
+  {
+   "order": 1,
+   "agents": [
+    "DX"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "RA",
+     "role": "source",
+     "consent": "not_stated",
+     "outcomes": []
+    },
+    {
+     "id": "KR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she says medicine has diagnosed Randall as deaf, retarded, schizophrenic and now autistic and may be wrong",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "\"There's only a few people that know about the disease that he has\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "identify"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "partly",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 2,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "discover",
+   "technique_mind": [
+    "assessment"
+   ],
+   "patients": [
+    {
+     "id": "RA",
+     "role": "source",
+     "consent": "proxy",
+     "outcomes": []
+    },
+    {
+     "id": "LA",
+     "role": "source",
+     "consent": "unaware",
+     "outcomes": []
+    },
+    {
+     "id": "KR",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "In the journal of July 1950 David records that Randall, aged two, does not point, hug, feed himself or respond to noise",
+   "evidence_extra": [
+    {
+     "slot": "consent",
+     "quote": "Lainey finds the journal and accuses him of writing about them as patients and of blaming her"
+    },
+    {
+     "slot": "purpose",
+     "quote": "He says he was \"just trying to organize my thoughts\""
+    }
+   ],
+   "caused_by": [],
+   "purpose": [
+    "know"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 3,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "notes Bruno Bettelheim's theory that autism comes from the mother's rejection of the child, which Lainey does not accept; she refuses to be parted from Randall",
+   "evidence_extra": [
+    {
+     "slot": "purpose",
+     "quote": "\"to be apart from her is the only hope for his recovery\""
+    }
+   ],
+   "caused_by": [
+    1,
+    2
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "RA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 4,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "prevent",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "NI",
+     "role": "prevented",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "She is pregnant again, will not discuss a second autistic child, and does not answer when he suggests a termination; the pregnancy is Nina",
+   "evidence_extra": [],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 5,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IB",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "Lainey finds the journal and accuses him of writing about them as patients and of blaming her",
+   "evidence_extra": [
+    {
+     "slot": "patients",
+     "quote": "\"since Bettelheim blames the mother!\""
+    }
+   ],
+   "caused_by": [
+    2,
+    3
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 6,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "care",
+   "technique_mind": [
+    "other"
+   ],
+   "patients": [
+    {
+     "id": "RA",
+     "role": "affected",
+     "consent": "not_stated",
+     "outcomes": []
+    }
+   ],
+   "evidence": "At Christmas 1954 David wants Randall sent to the Orthogenic School in Chicago and Lainey refuses",
+   "evidence_extra": [
+    {
+     "slot": "practice_status",
+     "quote": "\"he is doing breakthrough work with emotionally disturbed children\""
+    },
+    {
+     "slot": "motive",
+     "quote": "she refuses to be parted from Randall"
+    }
+   ],
+   "caused_by": [
+    3,
+    5
+   ],
+   "purpose": [
+    "heal"
+   ],
+   "motive": [
+    "love"
+   ],
+   "success": "stopped",
+   "beneficiary": [
+    "RA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "DA"
+   ],
+   "stance": "not_applicable"
+  },
+  {
+   "order": 7,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "reveal",
+   "technique_mind": [
+    "none"
+   ],
+   "patients": [
+    {
+     "id": "MK",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "where Mack asks why his father does not cure Randall; David says it is another kind of psychiatry and little is known",
+   "evidence_extra": [
+    {
+     "slot": "stance",
+     "quote": "on curing Randall, \"We just don't know enough yet\""
+    }
+   ],
+   "caused_by": [
+    1
+   ],
+   "purpose": [
+    "inform"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "MK"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 8,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "David says Randall needs qualified help and that the family is sacrificed for him; Lainey speaks of his psychiatric ego",
+   "evidence_extra": [
+    {
+     "slot": "beneficiary",
+     "quote": "wants what is best for the whole family"
+    }
+   ],
+   "caused_by": [
+    6
+   ],
+   "purpose": [
+    "heal",
+    "protect"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "failed",
+   "beneficiary": [
+    "RA",
+    "MK",
+    "NI"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "for"
+  },
+  {
+   "order": 9,
+   "agents": [
+    "LA"
+   ],
+   "agency": "intentional",
+   "act": "argue",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "DA",
+     "role": "addressee",
+     "consent": "not_applicable",
+     "outcomes": []
+    },
+    {
+     "id": "IP",
+     "role": "topic",
+     "consent": "not_applicable",
+     "outcomes": []
+    }
+   ],
+   "evidence": "she says medicine has diagnosed Randall as deaf, retarded, schizophrenic and now autistic and may be wrong",
+   "evidence_extra": [],
+   "caused_by": [
+    1,
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "not_stated",
+   "beneficiary": [
+    "not_stated"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "against"
+  },
+  {
+   "order": 10,
+   "agents": [
+    "DA"
+   ],
+   "agency": "intentional",
+   "act": "reject",
+   "technique_mind": [
+    "not_applicable"
+   ],
+   "patients": [
+    {
+     "id": "LA",
+     "role": "affected",
+     "consent": "not_applicable",
+     "outcomes": [
+      {
+       "domain": "bonds",
+       "valence": "harm",
+       "foresight": "not_stated"
+      }
+     ]
+    }
+   ],
+   "evidence": "That night the children are woken and told that their father is gone",
+   "evidence_extra": [
+    {
+     "slot": "beneficiary",
+     "quote": "she wants to end their affair and he wants to be with her"
+    }
+   ],
+   "caused_by": [
+    6,
+    8
+   ],
+   "purpose": [
+    "not_stated"
+   ],
+   "motive": [
+    "not_stated"
+   ],
+   "success": "achieved",
+   "beneficiary": [
+    "DA"
+   ],
+   "experimental": "no",
+   "backstory": "no",
+   "by_omission": "no",
+   "revealed_late": "no",
+   "instigator": [
+    "none"
+   ],
+   "stance": "not_applicable"
+  }
+ ]
+}

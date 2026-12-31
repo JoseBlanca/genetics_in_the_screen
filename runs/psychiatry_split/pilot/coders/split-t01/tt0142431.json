@@ -1,0 +1,87 @@
+{
+  "imdb_id": "tt0142431",
+  "acts": {
+    "care": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "imposed_care": [
+      5,
+      7,
+      10,
+      11,
+      14,
+      15
+    ],
+    "experiment": [
+      1,
+      4,
+      5,
+      7,
+      14,
+      15
+    ],
+    "other_ends": [],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "mixed",
+    "reason": "Dev recovers under Radha's devoted nursing and leaves to marry, and the ward takes in Arun and finally Radha herself in order to help them. But nursing Dev leaves her in love and wounded, bringing Sulekha to Arun's room makes him worse, and her own admission closes the film as a sad end with no recovery told."
+  },
+  "imposed_care": {
+    "value": "mixed",
+    "reason": "Arun is cured by a love he is not told is a treatment, and Radha's patience and her rescue of him are shown as admirable. Against it, the electric shock he is dragged to (\"They will kill me, please save me\") is shown as a threat, the Colonel's revelation that it was \"nothing more than acting, a drama\" shatters him, and the love she had to give breaks Radha down."
+  },
+  "experiment": {
+    "value": "mixed",
+    "reason": "The Colonel's trial succeeds: a relationship cures Dev and then Arun without shock or strong medicines, and congratulations arrive. But Radha accuses him (\"you are just experimenting and that is why you just need sick people!\"), he presses her into the second trial blind to what it costs her, and it ends with her as a patient and him regretting that he saw only a nurse and not the woman."
+  },
+  "other_ends": {
+    "value": "not_shown",
+    "reason": "Nearest is Sulekha being forced to come by means of her letters, but that is done for Arun's cure."
+  },
+  "doubts": [
+    "experiment: negative is the alternative, since the ending turns the success into Radha's ruin and the Colonel's regret; the two cures still stand, so mixed.",
+    "Acts 5 and 7: Arun does not refuse the clinic's care as such, but the nurse's love is presented to him as real and he learns otherwise only at the end, so by deceit; care is the alternative.",
+    "Act 1: the same method was used on Dev, but the files do not say that he was deceived, so care.",
+    "Act 8: Sulekha is coerced, but she is not the patient, and nothing shows that Arun was told or refused, so care.",
+    "Acts 14 and 15 tell the truth about the method used on Arun, so they take both its kinds.",
+    "The harm to Radha, who is not the patient, is counted because it comes from the treatment and the work makes it its tragedy; it weighs on all three kinds."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "positive",
+      "coder2": "mixed",
+      "decision": "mixed",
+      "reason": "Dev's cure is a real good, but nursing him leaves Radha in love and wounded, bringing Sulekha in makes Arun worse, and her own admission closes the film sadly. Arun's cure, coder 1's main ground, comes from the acted love he was not told of, so it belongs to imposed_care.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "care",
+      "coder1": "acts 4, 7, 8, 16",
+      "coder2": "acts 1, 4, 8, 16",
+      "decision": "acts 1, 4, 8, 16",
+      "reason": "Act 1: the files do not say that Dev was deceived, and a patient of whom they say nothing is care. Act 7 is one act of nursing by a love that Arun is not told is a treatment, so it is not also willing care.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "acts 1, 5, 7, 10, 11, 14, 15",
+      "coder2": "acts 5, 7, 10, 11, 14, 15",
+      "decision": "acts 5, 7, 10, 11, 14, 15",
+      "reason": "Act 1 is out: that Dev was not told is only inferred from his being treated the same way.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "experiment",
+      "coder1": "acts 1, 4, 5, 7",
+      "coder2": "acts 1, 4, 5, 7, 14, 15",
+      "decision": "acts 1, 4, 5, 7, 14, 15",
+      "reason": "Telling takes the kind of what it is about: acts 14 and 15 are about the acted love of act 7, which is both imposed care and the Colonel's trial.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

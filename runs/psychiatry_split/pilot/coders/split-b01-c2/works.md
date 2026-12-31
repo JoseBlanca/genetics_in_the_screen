@@ -1,0 +1,5 @@
+- tt0661032 Trouble in Mind (1993): `runs/psychiatry_split/pilot/packets/tt0661032/`
+- tt0430912 Basic Instinct 2 (2006): `runs/psychiatry_split/pilot/packets/tt0430912/`
+- tt0086637 Zelig (1983): `runs/psychiatry_split/pilot/packets/tt0086637/`
+- tt0067256 The Case Is Closed, Forget It (1971): `runs/psychiatry_split/pilot/packets/tt0067256/`
+- tt0142431 Khamoshi (1969): `runs/psychiatry_split/pilot/packets/tt0142431/`

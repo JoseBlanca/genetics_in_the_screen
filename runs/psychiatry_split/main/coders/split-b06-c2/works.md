@@ -1,0 +1,5 @@
+- tt0098184 Relentless (1989): `runs/psychiatry_split/main/packets/tt0098184/`
+- tt1256104 Memoriam (2008): `runs/psychiatry_split/main/packets/tt1256104/`
+- tt11405300 Episode #1.1 (1993): `runs/psychiatry_split/main/packets/tt11405300/`
+- tt0080691 The Inventor (1980): `runs/psychiatry_split/main/packets/tt0080691/`
+- tt0747915 The Violet Hour (1982): `runs/psychiatry_split/main/packets/tt0747915/`

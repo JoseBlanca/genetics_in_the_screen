@@ -1,0 +1,5 @@
+- tt0095958 Rampage (1987): `runs/psychiatry_split/main/packets/tt0095958/`
+- tt0105811 Whispers in the Dark (1992): `runs/psychiatry_split/main/packets/tt0105811/`
+- tt0056428 Der rote Rausch (1962): `runs/psychiatry_split/main/packets/tt0056428/`
+- tt13279628 Secretos de familia (2022): `runs/psychiatry_split/main/packets/tt13279628/`
+- tt27199947 The Jane Mysteries: Inheritance Lost (2023): `runs/psychiatry_split/main/packets/tt27199947/`

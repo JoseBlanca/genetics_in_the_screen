@@ -1,0 +1,5 @@
+- tt0513227 De-Zanitized/The Monkey Song/Nighty-Night Toon (1993): `runs/psychiatry_split/pilot/packets/tt0513227/`
+- tt0061496 Prescription: Murder (1968): `runs/psychiatry_split/pilot/packets/tt0061496/`
+- tt0080691 The Inventor (1980): `runs/psychiatry_split/pilot/packets/tt0080691/`
+- tt0896815 Missing (2008): `runs/psychiatry_split/pilot/packets/tt0896815/`
+- tt0747915 The Violet Hour (1982): `runs/psychiatry_split/pilot/packets/tt0747915/`

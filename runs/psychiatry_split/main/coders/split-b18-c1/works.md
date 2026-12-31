@@ -1,0 +1,5 @@
+- tt0402249 The Dark Hours (2005): `runs/psychiatry_split/main/packets/tt0402249/`
+- tt0289765 Red Dragon (2002): `runs/psychiatry_split/main/packets/tt0289765/`
+- tt0502809 Voices Carry (2005): `runs/psychiatry_split/main/packets/tt0502809/`
+- tt0143826 Raptus (1969): `runs/psychiatry_split/main/packets/tt0143826/`
+- tt3089978 Sorrow and Joy (2013): `runs/psychiatry_split/main/packets/tt3089978/`

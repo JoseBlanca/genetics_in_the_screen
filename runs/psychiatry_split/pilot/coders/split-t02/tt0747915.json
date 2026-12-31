@@ -1,0 +1,20 @@
+{
+  "imdb_id": "tt0747915",
+  "acts": {"care": [8], "imposed_care": [4, 5, 6], "experiment": [], "other_ends": [2, 3, 6], "not_sorted": []},
+  "care": {"value": "neutral", "reason": "The sister's pills to calm the president are 'offered as a matter of course'; no effect on him is told and nobody comments on them. He signs the authorisation to select nuclear targets in the same thread, but the files do not tie it to the pills."},
+  "imposed_care": {"value": "negative", "reason": "The brain operation is a black joke at psychiatry's expense: the news announces 'a little routine brain surgery' for a man who insists 'I'm not crazy', and then 'Dr Weinigger could find nothing wrong with you, sir. The lobotomy was not necessary.' It is a needless threat that Cyclops rejects ('If anybody tries to give me a lobotomy, they'll get a piece of my mind!'), and nothing good is said of it."},
+  "experiment": {"value": "not_shown", "reason": "Nothing near it: the tests judge the president's fitness, not an idea or a method."},
+  "other_ends": {"value": "negative", "reason": "The tests to decide whether the president may return to duty are a farce: Weinigger pours a vase of water over his head, remarks 'And yet, you said nothing', and asks what he is holding and sitting on. The verdict goes from not 'quite ready for the rigours of normal work' to nothing wrong, and no use comes of it."},
+  "doubts": [
+    "Acts 4 and 5: whether he was asked about the surgery is not stated, and his refusal of a lobotomy comes after he hears it was not necessary; they could be care, which would then be negative.",
+    "Acts 2 and 3: they lead to the planned surgery, so they could also be care; the end the files state is the return to duty.",
+    "Act 6 has two kinds: it reports both the result of the fitness tests and the cancelled lobotomy.",
+    "Act 8: the Deacon may want him calm so that he signs (other_ends), but the files do not show it.",
+    "other_ends: neutral is the alternative, since the tests do no lasting harm and the president may be as much the target of the satire.",
+    "Visual action and speakers are mostly unknown, so the tone is read from the dialogue and the satirical genre."
+  ],
+  "adjudication": [
+    {"answer": "care", "coder1": "neutral", "coder2": "negative", "decision": "neutral", "reason": "Coder 2's negative rests on the tests and the surgery, which belong to other kinds: an assessment takes the kind of what it serves, here the return to duty (acts 2 and 3 other_ends), and the surgery is imposed_care. Only the pills (act 8) are left, given as a matter of course with no effect told or view expressed.", "sheet_settles_it": "yes"},
+    {"answer": "imposed_care", "coder1": "negative", "coder2": "not_shown", "decision": "negative", "reason": "The care default is for a patient who does not object or of whom the files say nothing; all they tell of Cyclops's will is that he insists he is not crazy and rejects a lobotomy, so acts 4, 5 and the lobotomy side of 6 are imposed_care. The work makes the operation a needless, absurd threat.", "sheet_settles_it": "no"}
+  ]
+}

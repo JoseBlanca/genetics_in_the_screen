@@ -1,0 +1,5 @@
+- tt2243399 Manasaare (2009): `runs/psychiatry_split/main/packets/tt2243399/`
+- tt12875782 Freaks: You're One of Us (2020): `runs/psychiatry_split/main/packets/tt12875782/`
+- tt0290230 Lathe of Heaven (2002): `runs/psychiatry_split/main/packets/tt0290230/`
+- tt9108686 Fire Pink (2020): `runs/psychiatry_split/main/packets/tt9108686/`
+- tt7579446 Tuscaloosa (2019): `runs/psychiatry_split/main/packets/tt7579446/`

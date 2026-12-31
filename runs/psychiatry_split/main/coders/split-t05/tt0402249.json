@@ -1,0 +1,75 @@
+{
+  "imdb_id": "tt0402249",
+  "acts": {
+    "care": [],
+    "imposed_care": [],
+    "experiment": [
+      3
+    ],
+    "other_ends": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "not_sorted": []
+  },
+  "care": {
+    "value": "not_shown",
+    "reason": "Nothing is shown being done for a patient's own good. The nearest is a line in the restaurant scene about having counselled a voyeur as an intern and changed his life, a mere mention."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "The raised haloperidol, sedation and isolation come nearest, but the files show them as control of difficult inmates, not as help."
+  },
+  "experiment": {
+    "value": "negative",
+    "reason": "Sam secretly injects her patient Harlan at night with a drug barred from human trials, to find the dose for herself, and puts him in a coma. The drug was shrinking his tumour, but the story is built on his accusation (\"You experimented on me\", \"You were my doctor\", \"I am a human being\"), and she ends by saying she is sorry and cutting off a part of herself."
+  },
+  "other_ends": {
+    "value": "negative",
+    "reason": "Sam has Harlan moved to her institution and uses her power over him to save herself, betraying a patient who says she was his only hope. Isolation and sedation serve to subdue Wegman and Harlan, and her \"We never punish anyone\" is belied; that dangerous offenders are kept in counts for little in the story."
+  },
+  "doubts": [
+    "Act 3 is not in activity_acts: added because Sam does it to her own patient by her power over him; experiment (to find the dose) and other_ends (to save herself).",
+    "imposed_care: negative is the alternative, if the raised haloperidol of acts 2 and 6 is taken as treatment.",
+    "care: the counselling of a voyeur is told in one line by an unlabelled speaker, in a scene that may be imagined; positive is the alternative if it counts.",
+    "Act 5 is an assessment for release, so other_ends; it could also serve treatment.",
+    "Act 4 (Sam takes the drug herself) is left out: it is treatment of her tumour, not psychiatry.",
+    "Much of the cottage story may be imagined by Sam; the experiment is confessed there."
+  ],
+  "adjudication": [
+    {
+      "answer": "other_ends",
+      "coder1": "act 3: experiment",
+      "coder2": "act 3: experiment and other_ends",
+      "decision": "act 3: experiment and other_ends",
+      "reason": "Sam wants to learn the dose and also to save herself: she has Harlan moved to her institution and uses her power over him for a plan of her own. The files show both ends.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "acts 2 and 6: other_ends",
+      "coder2": "acts 2 and 6: imposed_care and other_ends",
+      "decision": "acts 2 and 6: other_ends",
+      "reason": "The files show the medication, isolation and sedation as control of difficult inmates. Two kinds need both ends shown, and no end of helping Wegman or Harlan is shown in these acts.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "care",
+      "coder1": "not_shown",
+      "coder2": "positive",
+      "decision": "not_shown",
+      "reason": "The only care by agreement is one line about having counselled a voyeur, by an unlabelled speaker; a mere mention is not enough.",
+      "sheet_settles_it": "yes"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "not_shown",
+      "coder2": "negative",
+      "decision": "not_shown",
+      "reason": "No act is left in this kind once acts 2 and 6 are taken as control only, and the summary tells of no other.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

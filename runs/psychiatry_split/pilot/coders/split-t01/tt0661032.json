@@ -1,0 +1,82 @@
+{
+  "imdb_id": "tt0661032",
+  "acts": {
+    "care": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16
+    ],
+    "imposed_care": [],
+    "experiment": [],
+    "other_ends": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "not_sorted": [
+      17
+    ]
+  },
+  "care": {
+    "value": "mixed",
+    "reason": "The chain of analyses ends well: the Sarge is found \"completely sane\", Benson discovers what he always wanted, and all declare themselves cured. But the work makes the practice absurd: the findings are a father in a pink dress and a wish to teach a chicken the mouth organ, the psychiatrist never wanted to be one and begs not to be analysed, and the closing \"And people say psychiatry is a load of rubbish\" comes right after a cure by chicken."
+  },
+  "imposed_care": {
+    "value": "not_shown",
+    "reason": "Nearest is Benson begging not to be analysed when his turn comes, but that is done to cure the Sarge and the others, and he then analyses himself."
+  },
+  "experiment": {
+    "value": "not_shown",
+    "reason": "Nothing near it: controlled experiments are only named in the dispute in psychiatric terms."
+  },
+  "other_ends": {
+    "value": "negative",
+    "reason": "The analysis ordered by the court is held over Bell with the threat of prison when he wants to stop, and he is hypnotised without consent. It leaves him bursting into \"I've got a lovely bunch of coconuts\" at his name, and yields the farcical finding that the horse stood for Carter, with no relief for him, since Benson's brief was \"simply to discover why\"."
+  },
+  "doubts": [
+    "care: positive is the alternative, since the ending cures everybody and the mockery is affectionate.",
+    "other_ends: mixed is the alternative, since the court's analysis does find a cause and starts the chain that ends in the cure.",
+    "Acts 4 to 6 could also be imposed care, as Benson goes on to name a remedy (act 7); he says his brief was only to find why, so they are sorted as serving the court.",
+    "Act 13: Benson is analysed against his wish but for the Sarge's cure, so it is sorted as care of the Sarge; imposed_care is the alternative.",
+    "Act 17 (Benson leaves psychiatry) is about his job, not about a patient, so it is not sorted."
+  ],
+  "adjudication": [
+    {
+      "answer": "care",
+      "coder1": "acts 9, 10, 11, 12, 14, 16",
+      "coder2": "acts 9, 10, 11, 12, 13, 14, 16",
+      "decision": "acts 9, 10, 11, 12, 13, 14, 16",
+      "reason": "Act 13 is set up to cure the Sarge, and through him the others, by letting him analyse someone, so it is care of him. The sheet does not say who counts as the patient when the one analysed is not the one to be cured.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "act 13",
+      "coder2": "no acts",
+      "decision": "no acts",
+      "reason": "Benson begs not to be analysed, but it is not done for his own good, which imposed_care requires.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "imposed_care",
+      "coder1": "positive",
+      "coder2": "not_shown",
+      "decision": "not_shown",
+      "reason": "With act 13 sorted as care of the Sarge, no act is left in this kind.",
+      "sheet_settles_it": "no"
+    },
+    {
+      "answer": "other_ends",
+      "coder1": "mixed",
+      "coder2": "negative",
+      "decision": "negative",
+      "reason": "The court's analysis is held over Bell with prison, he is hypnotised without consent, is left bursting into 'I've got a lovely bunch of coconuts', and gets a farcical finding with no relief. The cure comes later, from Benson's self-analysis and the chicken, which are care.",
+      "sheet_settles_it": "yes"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- tt0082425 Full Moon High (1981): `runs/psychiatry_split/main/packets/tt0082425/`
+- tt0135444 Help Me... I'm Possessed (1974): `runs/psychiatry_split/main/packets/tt0135444/`
+- tt8237272 Marionette (2020): `runs/psychiatry_split/main/packets/tt8237272/`
+- tt0108530 Web of Deception (1994): `runs/psychiatry_split/main/packets/tt0108530/`
+- tt0069698 Alvin Purple (1973): `runs/psychiatry_split/main/packets/tt0069698/`
